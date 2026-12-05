@@ -1,22 +1,25 @@
 # Ask
 
-<a href="images/index.md#ask"><picture><source media="(prefers-color-scheme: dark)" srcset="images/ask-dark.png"><img alt="Ask comparing the commentators on 1 John 1:1" src="images/ask-light.png"></picture></a>
+<a href="images/index.md#ask"><picture><source media="(prefers-color-scheme: dark)" srcset="images/ask-dark.png"><img alt="Ask comparing the commentators on Romans 8:28" src="images/ask-light.png"></picture></a>
 
 Ask answers questions about whatever you're looking at: a passage, a word, search results, a
 journal entry or a book. It answers from your own commentaries, lexicons and dictionaries, and
 names its sources.
 
-- Chats stay on this Mac. Find them under **Recent** on any Ask panel.
-- Opening an old chat takes you back to where it started.
-- An answer can be added to your journal in one click.
-- After each answer the box offers a next question in grey; → or Tab types it in. Settings › AI assistant › **Suggest a next question** turns it off.
+- Chats stay on your computer: find them under **Recent** on any Ask panel. Opening one takes you back to where it started.
+- **Add to journal**, under an answer, saves it as a new journal entry.
+- After each answer, the question box suggests a next question in grey; → or Tab types it in. Turn it off in Settings › AI assistant › **Suggest a next question**.
 - Ask also knows this guide, so you can ask how to do something in the app ("how do I hide my
   highlights?").
 
+<!-- github -->
+**Contents:** [Claude Code, Codex, Antigravity or Copilot](#claude-code-codex-antigravity-or-copilot) · [Answers from your library](#answers-from-your-library) · [What is sent](#what-is-sent) · [Where it keeps things](#where-it-keeps-things)
+<!-- /github -->
+
 ## Claude Code, Codex, Antigravity or Copilot
 
-Ask runs an AI tool you already have installed and signed in on this Mac, so it uses your own
-account:
+Ask runs an AI tool you already have installed and signed in on this computer, so it uses your
+own account:
 
 - **Claude Code**: Claude Opus, Sonnet and Haiku, each the newest of its kind (a new Sonnet shows up without an app update).
 - **Codex**: the models your Codex account offers.
@@ -28,8 +31,23 @@ account:
 Choose a model from the menu on any Ask panel; it becomes the default. Settings › AI assistant
 shows which tools were found.
 
-**If no tool is installed, Ask is hidden.** Install one and sign in (run Codex or Antigravity
-once in Terminal), then open Settings, and Ask appears.
+**If no tool is installed, Ask is hidden.** Install one and sign in<!-- mac --> (run Codex or Antigravity
+once in Terminal)<!-- /mac -->, then open Settings, and Ask appears.
+
+<!-- windows -->
+On Windows, install each tool in the Windows account you use the app in: a tool and its sign-in
+belong to one account.
+
+| Tool | Install it with |
+|---|---|
+| Claude Code | `irm https://claude.ai/install.ps1 \| iex` in PowerShell |
+| Antigravity | `irm https://antigravity.google/cli/install.ps1 \| iex` in PowerShell |
+| Codex | `npm install -g @openai/codex` |
+| GitHub Copilot | `npm install -g @github/copilot` |
+
+Then sign in: `claude`, `agy`, `codex login` or `copilot` (type `/login`). A terminal opened before
+the install may not find the tool: sign out of Windows and back in.
+<!-- /windows -->
 
 ## Answers from your library
 
@@ -41,21 +59,21 @@ and reference books that cite the verses.
   commentators differ?" makes it read and compare them.
 - It's told to name the source for each point, and to say when your library has nothing.
 - **Include my journal** (Settings › AI assistant, off at first) adds your entries on the passage.
-- **Search my library** off gives it only the passage text.
+- Turn off **Search my library** (Settings › AI assistant) to give it only the passage text.
 
 Books and devotionals work the same way: the assistant can search the whole book.
 
 ## What is sent
 
-The first question goes with what you're looking at, such as the passage or the open journal
+The first question goes with what you're looking at, such as the passage or open journal
 entry. After that, only what the assistant chooses to read is sent.
 
 **Licensed text.** Turn off Settings › AI assistant › **Licensed text** and no copyrighted
 module's text is sent. A licensed Bible is swapped for a public-domain one, and licensed
 commentaries, dictionaries and books are left out.
 
-**What the assistant can do.** Each tool is given only its read and search tools, and none of
-them can change files.
+**What the assistant can do.** Each AI tool is allowed only to read and search. None of them can
+change files.
 
 - Claude Code, Antigravity and Copilot are kept to the chat's own folder. Your Claude Code
   settings still load, and an allow rule there could widen that.

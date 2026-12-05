@@ -9,12 +9,14 @@
 import { useState } from "react";
 import { Working } from "./Ask";
 import { api } from "./api";
+import { t } from "./i18n";
 import { Icon, Play } from "./icons";
 import { usePlayer } from "./speech";
 import { useApp } from "./state";
 import { PickedSongs } from "./PickedSongs";
 import { Popover } from "./ui";
 import { Picked, pickChapterSongs, setChapterPlaying } from "./worship";
+import { isMac } from "./keys";
 
 const COUNTS = [1, 2, 3, 4, 5, 6, 8];
 let lastCount = 4; // what was asked for last, this session
@@ -42,7 +44,7 @@ export function SongsButton({ about, label, text }: { about: string; label?: str
     api
       .musicPlay(p.songs.map((x) => x.id))
       .then((found) => {
-        if (!found) return app.toast("Couldn't find the songs in Music");
+        if (!found) return app.toast(isMac ? t("Couldn't find the songs in Music") : t("Couldn't find the songs in your Music folder"));
         setChapterPlaying(p.songs);
         // The songs, not the chapter read aloud: its player stops and closes.
         player.stop();
@@ -56,8 +58,8 @@ export function SongsButton({ about, label, text }: { about: string; label?: str
       <button
         className="ibtn"
         type="button"
-        aria-label="Songs for this chapter"
-        title="Songs for this chapter: worship songs from Music that relate to it"
+        aria-label={t("Songs for this chapter")}
+        title={t("Songs for this chapter: worship songs from Music that relate to it")}
         onClick={(e) => setA(e.currentTarget.getBoundingClientRect())}
       >
         <Icon name="music" />
@@ -65,11 +67,11 @@ export function SongsButton({ about, label, text }: { about: string; label?: str
       {a && (
         <Popover anchor={a} onClose={() => setA(null)} width={460}>
           <div style={{ padding: "14px 16px 16px", display: "flex", flexDirection: "column", gap: 10 }}>
-            <span className="label">Songs for {label ?? about}</span>
+            <span className="label">{t("Songs for {what}", { what: label ?? about })}</span>
             {!cur ? (
               <>
                 <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-                  <span className="n">How many</span>
+                  <span className="n">{t("How many")}</span>
                   <div className="seg">
                     {COUNTS.map((k) => (
                       <button key={k} type="button" className={k === n ? "on" : ""} onClick={() => setN(k)}>
@@ -77,24 +79,29 @@ export function SongsButton({ about, label, text }: { about: string; label?: str
                       </button>
                     ))}
                   </div>
-                  <button className="btn primary small" type="button" style={{ marginLeft: "auto" }} onClick={choose}>
-                    Choose songs
+                  <button className="btn primary small" type="button" style={{ marginInlineStart: "auto" }} onClick={choose}>
+                    {t("Choose songs")}
                   </button>
                 </div>
                 <div className="hint" style={{ fontSize: 12.5 }}>
-                  The AI assistant picks them from the worship songs in your Music library.
+                  {t("The AI assistant picks them from the worship songs in your Music library.")}
                 </div>
               </>
             ) : !p ? (
-              <Working text="Choosing songs" />
+              <Working text={t("Choosing songs")} />
             ) : (
               <>
                 <PickedSongs intro={p.intro} note={p.note} songs={p.songs} />
                 <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
                   {p.songs.length > 0 && (
-                    <button className="btn primary" type="button" title="Play these songs in Music" onClick={() => play(p)}>
+                    <button
+                      className="btn primary"
+                      type="button"
+                      title={isMac ? t("Play these songs in Music") : t("Play these songs")}
+                      onClick={() => play(p)}
+                    >
                       <Play size={12} />
-                      Play songs
+                      {t("Play songs")}
                     </button>
                   )}
                   <button
@@ -105,7 +112,7 @@ export function SongsButton({ about, label, text }: { about: string; label?: str
                       setAgain(true);
                     }}
                   >
-                    Choose again
+                    {t("Choose again")}
                   </button>
                 </div>
               </>

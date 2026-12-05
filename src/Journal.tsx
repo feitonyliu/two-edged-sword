@@ -9,6 +9,7 @@ import { fmtRef, parseRef, Ref } from "./bible";
 import { plainText, wordRangeAt } from "./esword";
 import { escHtml } from "./dom";
 import { Icon } from "./icons";
+import { intlLocale, pn, t } from "./i18n";
 import { HL_PAINT, htmlToMd, mdPlain, mdToHtml } from "./md";
 import { HighlightsButton, HL_DOT, hlLabel } from "./Read";
 import { SearchField, Topbar } from "./Shell";
@@ -21,10 +22,11 @@ import { useSpelling } from "./spelling";
 import { useFind } from "./find";
 import { journalParas, speechBlocks, useListenKey, usePlayer } from "./speech";
 import { MONTH_NAMES } from "./plans";
-import { ExportDialog, longDate } from "./JournalExport";
+import { longDate, PrintDialog } from "./JournalPrint";
 import { JournalAsk } from "./JournalAsk";
 import { HighlightPicker, RefPrompt, SpellMenu, tagOptions, TagPicker } from "./JournalPickers";
 import { useEscExitsFocus } from "./ReadingColumn";
+import { cmdKey, FILES_APP, shortcut } from "./keys";
 
 // Worked out once per entry (the objects are kept until an entry changes): with thousands of
 // entries, doing it on every keystroke made typing slow.
@@ -46,6 +48,13 @@ const hay = (e: JournalEntry) => {
   }
   return t;
 };
+/** The journal's copy is the one being typed, as saved (its title trimmed): nothing to show from it. */
+const sameAsSaved = (j: JournalEntry, d: JournalEntry) =>
+  j.title === (d.title.trim() || "Untitled") &&
+  j.body === d.body &&
+  j.created === d.created &&
+  j.verses.join("\n") === d.verses.join("\n") &&
+  j.tags.join("\n") === d.tags.join("\n");
 
 /** One entry in the list; drawn again only when it or its selection changes. */
 const EntryRow = memo(function EntryRow({ e, selected, onSelect }: { e: JournalEntry; selected: boolean; onSelect: (id: string) => void }) {
@@ -64,9 +73,9 @@ const EntryRow = memo(function EntryRow({ e, selected, onSelect }: { e: JournalE
         boxShadow: selected ? "inset 0 0 0 1px var(--ring)" : undefined,
       }}
     >
-      <b style={{ fontSize: 13.5 }}>{e.title || "Untitled"}</b>
+      <b style={{ fontSize: 13.5 }}>{e.title || t("Untitled")}</b>
       <span className="n">
-        {d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" })}
+        {d.toLocaleDateString(intlLocale(), { weekday: "short", day: "numeric", month: "short" })}
         {e.verses.length ? ` · ${e.verses.join(", ")}` : ""}
       </span>
       <span
@@ -102,7 +111,7 @@ export function JournalScreen({
   const [tag, setTag] = useState<string | null>(null);
   const [saved, setSaved] = useState<string>("");
   const [err, setErr] = useState<string | null>(null);
-  const [exporting, setExporting] = useState(false);
+  const [printing, setPrinting] = useState(false);
   const saveTimer = useRef<number | undefined>(undefined);
   const pendingSave = useRef<{ id: string; run: () => void } | null>(null);
   // The save being written now, which a delete waits for (or the save would bring the entry back).
@@ -144,8 +153,9 @@ export function JournalScreen({
   // Once the journal has a copy of this entry that wasn't saved from here (a change in the vault)
   // and no save is waiting, show the file's copy, so a change made elsewhere appears.
   useEffect(() => {
+    // Not while a save is being written either: a reload landing mid-save brings the older copy.
     const j = draft && app.journal.find((e) => e.id === draft.id);
-    if (j && !pendingSave.current && j !== lastSaved.current) setDraft(null);
+    if (j && !pendingSave.current && !saving.current && j !== lastSaved.current && !sameAsSaved(j, draft)) setDraft(null);
   }, [app.journal]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const entries = useMemo(() => {
@@ -166,6 +176,7 @@ export function JournalScreen({
   );
   const [allTags, setAllTags] = useState(false);
   const shownTags = allTags ? tags : tags.slice(0, 5).concat(tag && tags.indexOf(tag) >= 5 ? [tag] : []);
+  const listedLabel = tag ? `entries tagged #${tag}` : filter.trim() ? `entries matching “${filter.trim()}”` : "your whole journal";
   const cur = (draft && draft.id === selId ? draft : app.journal.find((e) => e.id === selId)) ?? null;
 
   const persist = (e: JournalEntry) => {
@@ -184,7 +195,10 @@ export function JournalScreen({
       try {
         await p;
         setSaved(
-          `Saved to Me. Journal - ${e.created.slice(0, 7)}.md · ${new Date().toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" })}`,
+          t("Saved to {file} · {time}", {
+            file: `Me. Journal - ${e.created.slice(0, 7)}.md`,
+            time: new Date().toLocaleTimeString(intlLocale(), { hour: "2-digit", minute: "2-digit" }),
+          }),
         );
         setErr(null);
       } catch (x) {
@@ -209,8 +223,9 @@ export function JournalScreen({
   };
   const remove = async () => {
     if (!cur) return;
-    if (!(await confirmDelete(`“${cur.title || "Untitled"}”`))) return;
-    if (pendingSave.current?.id === cur.id) {
+    if (!(await confirmDelete(`“${cur.title || t("Untitled")}”`))) return;
+    const cancelled = pendingSave.current?.id === cur.id ? pendingSave.current : null;
+    if (cancelled) {
       window.clearTimeout(saveTimer.current);
       pendingSave.current = null;
     }
@@ -219,6 +234,11 @@ export function JournalScreen({
       if (app.journal.some((e) => e.id === cur.id) || lastSaved.current?.id === cur.id) await app.deleteEntry(cur.id);
     } catch (x) {
       setErr(String(x));
+      // Not deleted: the edit it cancelled is still to be saved.
+      if (cancelled && !pendingSave.current) {
+        pendingSave.current = cancelled;
+        saveTimer.current = window.setTimeout(cancelled.run, 600);
+      }
       return;
     }
     setDraft(null);
@@ -227,7 +247,7 @@ export function JournalScreen({
 
   useEffect(() => {
     const k = (e: KeyboardEvent) => {
-      if (e.metaKey && e.key === "n") {
+      if (cmdKey(e) && e.key === "n") {
         create();
         e.preventDefault();
       }
@@ -249,7 +269,7 @@ export function JournalScreen({
     }
     pendingSave.current?.run();
     const paras = journalParas(cur.body);
-    if (paras.length) player.playDoc("journal", cur.title || "Untitled entry", paras, 0, "reference", { id: cur.id });
+    if (paras.length) player.playDoc("journal", cur.title || t("Untitled entry"), paras, 0, "reference", { id: cur.id });
   };
   useListenKey(listen);
   // When the reading moves on to another entry (F9, F7), show that one, if the one it left was showing.
@@ -270,8 +290,12 @@ export function JournalScreen({
             <button
               className={`ibtn ${listening && !player.state.paused ? "on" : ""}`}
               type="button"
-              aria-label="Listen"
-              title={listening ? `${player.state.paused ? "Play" : "Pause"} (Space · ⌘P)` : "Listen to this entry (⌘P)"}
+              aria-label={t("Listen")}
+              title={shortcut(
+                listening
+                  ? t("{state} (Space · ⌘P)", { state: player.state.paused ? t("Play") : t("Pause") })
+                  : t("Listen to this entry (⌘P)"),
+              )}
               disabled={!cur?.body.trim()}
               onClick={listen}
             >
@@ -280,8 +304,8 @@ export function JournalScreen({
             <button
               className={`ibtn ${focus ? "on" : ""}`}
               type="button"
-              aria-label="Focus mode"
-              title={focus ? "Leave focus mode (Esc)" : "Focus mode (⌘.)"}
+              aria-label={t("Focus mode")}
+              title={focus ? t("Leave focus mode (Esc)") : shortcut(t("Focus mode (⌘.)"))}
               onClick={() => setFocus(!focus)}
             >
               <Icon name="focus" />
@@ -291,6 +315,13 @@ export function JournalScreen({
       >
         <SearchField onOpen={openPalette} />
       </Topbar>
+      {/* Settings unreadable, or the journal's folder can't be listed: entries can't be shown or saved. */}
+      {app.journalError && (
+        <div className="missing" role="alert" style={{ margin: "12px 16px 0" }}>
+          <Icon name="info" />
+          <span>{app.journalError}</span>
+        </div>
+      )}
       <div
         style={{
           flexGrow: 1,
@@ -303,7 +334,7 @@ export function JournalScreen({
         <div
           style={{
             display: focus ? "none" : "flex",
-            borderRight: "1px solid var(--border)",
+            borderInlineEnd: "1px solid var(--border)",
             padding: "14px 12px 0",
             flexDirection: "column",
             gap: 10,
@@ -311,10 +342,11 @@ export function JournalScreen({
           }}
         >
           <div style={{ display: "flex", alignItems: "center", gap: 8, padding: "0 4px" }}>
-            <h1 style={{ margin: 0, font: "500 26px/1.2 var(--display)" }}>Journal</h1>
-            <button className="btn primary" type="button" style={{ marginLeft: "auto" }} onClick={create}>
+            <h1 style={{ margin: 0, font: "500 26px/1.2 var(--display)" }}>{t("Journal")}</h1>
+            <button className="btn primary" type="button" style={{ marginInlineStart: "auto" }} onClick={create}>
               <Icon name="plus" />
-              New entry<span style={{ opacity: 0.75 }}>⌘N</span>
+              {t("New entry")}
+              <span style={{ opacity: 0.75 }}>{shortcut("⌘N")}</span>
             </button>
           </div>
           <label className="field" style={{ margin: "0 4px" }}>
@@ -329,15 +361,15 @@ export function JournalScreen({
                   setFilter("");
                 }
               }}
-              placeholder="Filter entries, tags or verses"
-              aria-label="Filter entries"
+              placeholder={t("Filter entries, tags or verses")}
+              aria-label={t("Filter entries")}
             />
             <ClearButton show={!!filter} onClear={() => setFilter("")} />
           </label>
           {tags.length > 0 && (
             <div style={{ display: "flex", gap: 5, padding: "0 4px", flexWrap: "wrap" }}>
               <button type="button" className={`chip ${!tag ? "on" : ""}`} onClick={() => setTag(null)}>
-                All
+                {t("All")}
               </button>
               {shownTags.map((t) => (
                 <button key={t} type="button" className={`chip ${tag === t ? "on" : ""}`} onClick={() => setTag(tag === t ? null : t)}>
@@ -346,7 +378,7 @@ export function JournalScreen({
               ))}
               {tags.length > 5 && (
                 <button type="button" className="chip" onClick={() => setAllTags(!allTags)}>
-                  {allTags ? "Fewer" : `+${tags.length - 5} more`}
+                  {allTags ? t("Fewer") : t("+{n} more", { n: tags.length - 5 })}
                 </button>
               )}
             </div>
@@ -354,7 +386,7 @@ export function JournalScreen({
           <div className="scroll" style={{ flexGrow: 1, paddingBottom: 20 }}>
             {!entries.length && (
               <div className="empty">
-                {app.journal.length ? "Nothing matches." : "No entries yet. Start one with New entry, or press N on a verse."}
+                {app.journal.length ? t("Nothing matches.") : t("No entries yet. Start one with New entry, or press N on a verse.")}
               </div>
             )}
             {entries.map((e) => {
@@ -384,16 +416,16 @@ export function JournalScreen({
             saved={saved}
             err={err}
             onDelete={remove}
-            onExport={() => setExporting(true)}
+            onPrint={() => setPrinting(true)}
             listed={entries}
             tagCounts={tagCounts}
-            listedLabel={tag ? `entries tagged #${tag}` : filter.trim() ? `entries matching “${filter.trim()}”` : "your whole journal"}
+            listedLabel={listedLabel}
           />
         ) : (
-          <div className="empty">Choose an entry, or start a new one.</div>
+          <div className="empty">{t("Choose an entry, or start a new one.")}</div>
         )}
       </div>
-      {exporting && <ExportDialog current={cur} onClose={() => setExporting(false)} />}
+      {printing && <PrintDialog current={cur} listed={entries} listedLabel={listedLabel} onClose={() => setPrinting(false)} />}
     </div>
   );
 }
@@ -405,7 +437,7 @@ function Editor({
   saved,
   err,
   onDelete,
-  onExport,
+  onPrint,
   listed,
   listedLabel,
   tagCounts,
@@ -415,7 +447,7 @@ function Editor({
   saved: string;
   err: string | null;
   onDelete: () => void;
-  onExport: () => void;
+  onPrint: () => void;
   listed: JournalEntry[];
   listedLabel: string;
   /** How often each tag is used in the journal, for the tags offered. */
@@ -436,6 +468,20 @@ function Editor({
   // What the editor holds. A body arriving that isn't it was changed elsewhere (in the vault):
   // show it. While typing, the entry shown is the unsaved copy, so this never replaces an edit.
   const shown = useRef(entry.body);
+  // The editor's own Markdown as last filled or saved. A body written elsewhere (Obsidian's soft
+  // breaks, `1)` lists, code fences) needn't read back the same, so only a change from this is saved.
+  const baseline = useRef(entry.body);
+  // The entry and its onChange as last drawn, for what finishes after an await.
+  const latest = useRef({ entry, onChange });
+  useEffect(() => {
+    latest.current = { entry, onChange };
+  });
+  /** Saves a body read from the editor (with any other changes). */
+  const putBody = (body: string, more: Partial<JournalEntry> = {}) => {
+    shown.current = body;
+    baseline.current = body;
+    latest.current.onChange({ ...more, body });
+  };
   const [verseAt, setVerseAt] = useState<DOMRect | null>(null);
   const [linkAt, setLinkAt] = useState<DOMRect | null>(null);
   const [tagAt, setTagAt] = useState<DOMRect | null>(null);
@@ -451,23 +497,24 @@ function Editor({
     // Every line is a <p>, so Enter, lists and quotes act on one line at a time.
     document.execCommand("defaultParagraphSeparator", false, "p");
     // References are links (htmlToMd reads them back as their text); ones typed now link next time.
-    if (ed.current) ed.current.innerHTML = mdToHtml(entry.body) || "<p><br></p>";
+    if (ed.current) {
+      ed.current.innerHTML = mdToHtml(entry.body) || "<p><br></p>";
+      baseline.current = htmlToMd(ed.current);
+    }
     shown.current = entry.body;
   }, [entry.id]); // eslint-disable-line react-hooks/exhaustive-deps
   // Only a real change is saved: clicking in and out must not write back a copy made before the
-  // file changed elsewhere (in Obsidian, say).
+  // file changed elsewhere (in a notes app, say).
   const sync = () => {
     if (!ed.current) return;
     const body = htmlToMd(ed.current);
-    if (body !== entry.body) {
-      shown.current = body;
-      onChange({ body });
-    }
+    if (body !== baseline.current) putBody(body);
   };
   useEffect(() => {
     if (entry.body === shown.current || !ed.current) return;
     shown.current = entry.body;
     ed.current.innerHTML = mdToHtml(entry.body) || "<p><br></p>";
+    baseline.current = htmlToMd(ed.current);
     spell.recheck(50);
   }, [entry.body]); // eslint-disable-line react-hooks/exhaustive-deps
   const spell = useSpelling(ed, entry.id, () => sync(), app.settings.journalGrammar ?? true);
@@ -501,7 +548,7 @@ function Editor({
       s.addRange(saved_range.current);
     }
     if (!s || s.isCollapsed || !ed.current?.contains(s.anchorNode)) {
-      if (!picking) app.toast("Select the text to highlight");
+      if (!picking) app.toast(t("Select the text to highlight"));
       return;
     }
     document.execCommand("hiliteColor", false, HL_PAINT[c ?? "none"]);
@@ -517,7 +564,8 @@ function Editor({
     if (!r) return false;
     const bible = app.settings.bible;
     const [p] = await api.passages(bible, [{ book: r.book, chapter: r.chapter, from: r.verse ?? 1, to: r.to ?? r.verse ?? 999 }]);
-    if (!p.verses.length) return false;
+    // Another entry opened while the verses were fetched: not put in that one.
+    if (!p.verses.length || latest.current.entry.id !== entry.id || !ed.current) return false;
     const txt = p.verses.map((v) => plainText(v.text)).join(" ");
     const html = `<blockquote class="verse" dir="auto">${escHtml(txt)}<cite>${escHtml(fmtRef(r))} ${escHtml(app.mod("bible", bible)?.abbrev ?? "")}</cite></blockquote><p><br></p>`;
     ed.current?.focus();
@@ -527,7 +575,8 @@ function Editor({
       s?.addRange(saved_range.current);
     }
     document.execCommand("insertHTML", false, html);
-    if (!entry.verses.includes(fmtRef(r))) onChange({ verses: [...entry.verses, fmtRef(r)], body: htmlToMd(ed.current!) });
+    const now = latest.current.entry;
+    if (!now.verses.includes(fmtRef(r))) putBody(htmlToMd(ed.current), { verses: [...now.verses, fmtRef(r)] });
     else sync();
     return true;
   };
@@ -536,7 +585,7 @@ function Editor({
     const root = ed.current;
     if (!root) return;
     if (reading) {
-      app.toast("Stop the reading to add this to the entry");
+      app.toast(t("Stop the reading to add this to the entry"));
       return;
     }
     root.focus();
@@ -554,7 +603,7 @@ function Editor({
     document.execCommand("insertHTML", false, mdToHtml(md));
     // The themes Ask named for the answer join the entry's tags.
     const add = tags.filter((t) => !entry.tags.includes(t));
-    if (add.length) onChange({ tags: [...entry.tags, ...add], body: htmlToMd(root) });
+    if (add.length) putBody(htmlToMd(root), { tags: [...entry.tags, ...add] });
     else sync();
     spell.recheck();
   };
@@ -562,7 +611,7 @@ function Editor({
   // "- ", "1. ", "> " and "### " at the start of a line become a list, quote or heading.
   const keys = (e: React.KeyboardEvent) => {
     if (hashTag.onKey(e)) return;
-    if (e.metaKey && (e.key === "b" || e.key === "i")) {
+    if (cmdKey(e) && (e.key === "b" || e.key === "i")) {
       e.preventDefault();
       cmd(e.key === "b" ? "bold" : "italic");
       return;
@@ -608,10 +657,7 @@ function Editor({
     sync();
   };
   // Typing # in the entry offers tags; the one picked joins the entry's tags and the #text goes.
-  const hashTag = useHashTag(ed, entry, themes, tagCounts, tagIdx, setTagIdx, (body, tags) => {
-    shown.current = body;
-    onChange({ body, tags });
-  });
+  const hashTag = useHashTag(ed, entry, themes, tagCounts, tagIdx, setTagIdx, (body, tags) => putBody(body, { tags }));
   const words = mdPlain(entry.body).split(/\s+/).filter(Boolean).length;
 
   const { reading, wrap, boxes } = useReadAloud(ed, entry.id, sync);
@@ -638,6 +684,13 @@ function Editor({
         canAsk={canAsk}
         ask={ask}
         setAsk={setAsk}
+        onReveal={() =>
+          revealItemInDir(`${app.journalDir}/Me. Journal - ${entry.created.slice(0, 7)}.md`).catch(() =>
+            app.toast(t("Save the entry first")),
+          )
+        }
+        onPrint={onPrint}
+        onDelete={onDelete}
       />
       {!reading && find.bar}
       <div className="scroll" style={{ flexGrow: 1, padding: "28px 0 40px" }}>
@@ -649,17 +702,17 @@ function Editor({
         >
           <div style={{ display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
             <span className="label">{longDate(entry.created)}</span>
-            <span style={{ marginLeft: "auto", display: "flex", gap: 5, flexWrap: "wrap" }}>
-              {entry.tags.map((t) => (
+            <span style={{ marginInlineStart: "auto", display: "flex", gap: 5, flexWrap: "wrap" }}>
+              {entry.tags.map((g) => (
                 <button
-                  key={t}
+                  key={g}
                   type="button"
                   className="chip"
-                  title="Remove tag"
+                  title={t("Remove tag")}
                   disabled={reading}
-                  onClick={() => onChange({ tags: entry.tags.filter((x) => x !== t) })}
+                  onClick={() => onChange({ tags: entry.tags.filter((x) => x !== g) })}
                 >
-                  #{t}
+                  #{g}
                   <Icon name="x" size={11} />
                 </button>
               ))}
@@ -676,8 +729,8 @@ function Editor({
                 ed.current?.focus();
               }
             }}
-            placeholder="Title"
-            aria-label="Title"
+            placeholder={t("Title")}
+            aria-label={t("Title")}
             style={{
               border: 0,
               outline: 0,
@@ -688,7 +741,7 @@ function Editor({
             }}
           />
           <div style={{ display: "flex", gap: 6, flexWrap: "wrap", alignItems: "center" }}>
-            <span className="n">{entry.verses.length ? "Linked to" : "No verses linked"}</span>
+            <span className="n">{entry.verses.length ? t("Linked to") : t("No verses linked")}</span>
             {entry.verses.map((v) => {
               const r = parseRef(v);
               const d = r ? null : parseDocLabel(v);
@@ -707,7 +760,7 @@ function Editor({
                     className="ibtn"
                     type="button"
                     disabled={reading}
-                    aria-label={`Unlink ${v}`}
+                    aria-label={t("Unlink {ref}", { ref: v })}
                     style={{ width: 16, height: 16 }}
                     onClick={() => onChange({ verses: entry.verses.filter((x) => x !== v) })}
                   >
@@ -761,7 +814,7 @@ function Editor({
                 e.preventDefault();
                 document.execCommand("insertText", false, e.clipboardData.getData("text/plain"));
               }}
-              data-placeholder="Write here…"
+              data-placeholder={t("Write here…")}
               style={{ font: "400 calc(var(--read-size) - 2px)/1.7 var(--serif)", outline: "none", minHeight: 300 }}
             />
             {/* After the editor: drawn over a quote's card, under the words (styles.css, .editor blockquote). */}
@@ -780,7 +833,7 @@ function Editor({
               }}
             >
               <Icon name="chat" />
-              Stuck? Ask for a prompt to start
+              {t("Stuck? Ask for a prompt to start")}
             </button>
           )}
         </article>
@@ -798,35 +851,13 @@ function Editor({
           fontSize: 12,
         }}
       >
-        <span>
-          {words} word{words === 1 ? "" : "s"}
-        </span>
+        <span>{pn(words, "{n} word", "{n} words")}</span>
         {entry.verses.length > 0 && (
           <>
             <span>·</span>
-            <span>Shows beside {entry.verses.join(", ")} in Read</span>
+            <span>{t("Shows beside {refs} in Read", { refs: entry.verses.join(", ") })}</span>
           </>
         )}
-        <button
-          className="btn"
-          type="button"
-          style={{ marginLeft: "auto" }}
-          onClick={() =>
-            revealItemInDir(`${app.journalDir}/Me. Journal - ${entry.created.slice(0, 7)}.md`).catch(() =>
-              app.toast("Save the entry first"),
-            )
-          }
-        >
-          <Icon name="finder" />
-          Show in Finder
-        </button>
-        <button className="btn" type="button" onClick={onExport}>
-          <Icon name="export" />
-          Export…
-        </button>
-        <button className="ibtn" type="button" aria-label="Delete entry" title="Delete entry" disabled={reading} onClick={onDelete}>
-          <Icon name="trash" />
-        </button>
       </div>
       {ask && (
         <JournalAsk
@@ -844,11 +875,11 @@ function Editor({
       {verseAt && (
         <RefPrompt
           anchor={verseAt}
-          label="Insert a verse"
+          label={t("Insert a verse")}
           onClose={() => setVerseAt(null)}
-          onSubmit={async (t) => {
-            const ok = await insertVerse(t).catch((e) => {
-              app.toast(`Couldn't insert the verse: ${e}`);
+          onSubmit={async (q) => {
+            const ok = await insertVerse(q).catch((e) => {
+              app.toast(t("Couldn't insert the verse: {error}", { error: String(e) }));
               return null;
             });
             if (ok) setVerseAt(null);
@@ -859,10 +890,10 @@ function Editor({
       {linkAt && (
         <RefPrompt
           anchor={linkAt}
-          label="Link a verse to this entry"
+          label={t("Link a verse to this entry")}
           onClose={() => setLinkAt(null)}
-          onSubmit={async (t) => {
-            const r = parseRef(t);
+          onSubmit={async (q) => {
+            const r = parseRef(q);
             if (!r) return false;
             const s = fmtRef(r);
             if (!entry.verses.includes(s)) onChange({ verses: [...entry.verses, s] });
@@ -908,7 +939,8 @@ function Editor({
   );
 }
 
-/** The editor's toolbar: formatting, highlighting, verses and tags, find, how the save went, and Ask.
+/** The editor's toolbar: formatting, highlighting, verses and tags, find, how the save went, the
+ *  entry's file, Print and Delete, and Ask.
  *  Its buttons keep the selection in the entry, so what they do acts on it. */
 function Toolbar({
   reading,
@@ -927,6 +959,9 @@ function Toolbar({
   canAsk,
   ask,
   setAsk,
+  onReveal,
+  onPrint,
+  onDelete,
 }: {
   reading: boolean;
   cmd: (c: string, v?: string) => void;
@@ -945,13 +980,16 @@ function Toolbar({
   canAsk: boolean;
   ask: boolean;
   setAsk: (a: boolean) => void;
+  onReveal: () => void;
+  onPrint: () => void;
+  onDelete: () => void;
 }) {
   return (
     <div
       role="toolbar"
-      aria-label="Formatting"
+      aria-label={t("Formatting")}
       aria-disabled={reading}
-      title={reading ? "Being read aloud: stop or close the player to edit" : undefined}
+      title={reading ? t("Being read aloud: stop or close the player to edit") : undefined}
       style={{
         display: "flex",
         alignItems: "center",
@@ -967,8 +1005,8 @@ function Toolbar({
       <button
         className="ibtn"
         type="button"
-        aria-label="Heading"
-        title="Heading"
+        aria-label={t("Heading")}
+        title={t("Heading")}
         style={{ font: "600 14px var(--display)", color: "var(--text)" }}
         onClick={() => cmd("formatBlock", "h3")}
       >
@@ -977,8 +1015,8 @@ function Toolbar({
       <button
         className="ibtn"
         type="button"
-        aria-label="Bold"
-        title="Bold ⌘B"
+        aria-label={t("Bold")}
+        title={shortcut(t("Bold ⌘B"))}
         style={{ fontWeight: 700, color: "var(--text)" }}
         onClick={() => cmd("bold")}
       >
@@ -987,8 +1025,8 @@ function Toolbar({
       <button
         className="ibtn"
         type="button"
-        aria-label="Italic"
-        title="Italic ⌘I"
+        aria-label={t("Italic")}
+        title={shortcut(t("Italic ⌘I"))}
         style={{ fontStyle: "italic", fontFamily: "var(--serif)", color: "var(--text)" }}
         onClick={() => cmd("italic")}
       >
@@ -997,8 +1035,8 @@ function Toolbar({
       <button
         className="ibtn"
         type="button"
-        aria-label={`Highlight: ${hlLabel(hlLast, names)}`}
-        title={`Highlight (${hlLabel(hlLast, names)})`}
+        aria-label={t("Highlight: {colour}", { colour: hlLabel(hlLast, names) })}
+        title={t("Highlight ({colour})", { colour: hlLabel(hlLast, names) })}
         style={{ flexDirection: "column", gap: 1, color: "var(--text)" }}
         onClick={() => highlight(hlLast)}
       >
@@ -1008,9 +1046,9 @@ function Toolbar({
       <button
         className="ibtn"
         type="button"
-        aria-label="Highlight colour"
-        title="Highlight colour"
-        style={{ width: 16, marginLeft: -2 }}
+        aria-label={t("Highlight colour")}
+        title={t("Highlight colour")}
+        style={{ width: 16, marginInlineStart: -2 }}
         onClick={(e) => {
           remember();
           setHlAt(e.currentTarget.getBoundingClientRect());
@@ -1020,20 +1058,20 @@ function Toolbar({
       </button>
       <HighlightsButton />
       <span style={{ width: 1, height: 18, background: "var(--border)", margin: "0 4px" }} />
-      <button className="ibtn" type="button" aria-label="Bulleted list" onClick={() => cmd("insertUnorderedList")}>
+      <button className="ibtn" type="button" aria-label={t("Bulleted list")} onClick={() => cmd("insertUnorderedList")}>
         <Icon name="list" />
       </button>
-      <button className="ibtn" type="button" aria-label="Numbered list" onClick={() => cmd("insertOrderedList")}>
+      <button className="ibtn" type="button" aria-label={t("Numbered list")} onClick={() => cmd("insertOrderedList")}>
         <Icon name="olist" />
       </button>
-      <button className="ibtn" type="button" aria-label="Quote" onClick={() => cmd("formatBlock", "blockquote")}>
+      <button className="ibtn" type="button" aria-label={t("Quote")} onClick={() => cmd("formatBlock", "blockquote")}>
         <Icon name="quote" />
       </button>
       <button
         className="ibtn"
         type="button"
-        aria-label="Plain paragraph"
-        title="Plain paragraph"
+        aria-label={t("Plain paragraph")}
+        title={t("Plain paragraph")}
         onClick={() => cmd("formatBlock", "p")}
         style={{ fontSize: 12, color: "var(--text)" }}
       >
@@ -1050,23 +1088,29 @@ function Toolbar({
         }}
       >
         <Icon name="read" />
-        Insert verse
+        {t("Insert verse")}
       </button>
       <button className="btn small" type="button" style={{ border: 0 }} onClick={(e) => setLinkAt(e.currentTarget.getBoundingClientRect())}>
         <Icon name="link" />
-        Link verse
+        {t("Link verse")}
       </button>
       <button className="btn small" type="button" style={{ border: 0 }} onClick={(e) => onTag(e.currentTarget.getBoundingClientRect())}>
         <Icon name="plus" />
-        Tag
+        {t("Tag")}
       </button>
       <span style={{ width: 1, height: 18, background: "var(--border)", margin: "0 4px" }} />
-      <button className="ibtn" type="button" aria-label="Find and replace" title="Find ⌘F · Replace ⌥⌘F" onClick={onFind}>
+      <button
+        className="ibtn"
+        type="button"
+        aria-label={t("Find and replace")}
+        title={shortcut(t("Find ⌘F · Replace ⌥⌘F"))}
+        onClick={onFind}
+      >
         <Icon name="search" />
       </button>
       <div
         style={{
-          marginLeft: "auto",
+          marginInlineStart: "auto",
           display: "flex",
           alignItems: "center",
           gap: 6,
@@ -1084,12 +1128,28 @@ function Toolbar({
               </>
             )}
       </div>
+      <span style={{ width: 1, height: 18, background: "var(--border)", margin: "0 4px 0 10px" }} />
+      <button
+        className="ibtn"
+        type="button"
+        aria-label={t("Show in {app}", { app: FILES_APP })}
+        title={t("Show in {app}", { app: FILES_APP })}
+        onClick={onReveal}
+      >
+        <Icon name="finder" />
+      </button>
+      <button className="ibtn" type="button" aria-label={t("Print")} title={t("Print or save as PDF")} onClick={onPrint}>
+        <Icon name="print" />
+      </button>
+      <button className="ibtn" type="button" aria-label={t("Delete entry")} title={t("Delete entry")} onClick={onDelete}>
+        <Icon name="trash" />
+      </button>
       {canAsk && (
         <>
-          <span style={{ width: 1, height: 18, background: "var(--border)", margin: "0 4px 0 10px" }} />
+          <span style={{ width: 1, height: 18, background: "var(--border)", margin: "0 4px" }} />
           <button className={`btn small ${ask ? "on" : ""}`} type="button" onClick={() => setAsk(!ask)}>
             <Icon name="chat" />
-            Ask
+            {t("Ask")}
           </button>
         </>
       )}

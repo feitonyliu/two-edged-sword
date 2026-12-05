@@ -6,7 +6,8 @@ Septuagint of 1587 that the KJV's translators used.
 
     python3 tools/lxx/build.py
 
-Writes to the app's modules folder, where the app finds it after Library → Rescan.
+Writes to the app's modules folder, where the app finds it after Library → Rescan; tools/core builds it
+into the app (src-tauri/modules), reading only the built-in KJV and RV.
 
 Source: eBible.org's grcbrent (https://ebible.org/Scriptures/grcbrent_usfm.zip), "The Greek
 Septuagint with Apocrypha, compiled by Sir Lancelot C. L. Brenton", public domain, in USFM. Brenton
@@ -20,10 +21,23 @@ numbers one lower, and its splits and joins; Jeremiah's chapters 25–51, in ano
 11–23, which is Nehemiah; Greek Esther and Daniel), and from the Hebrew to the KJV's (Malachi 4,
 Joel 2–3, the Psalms' titles, and the rest). Rules here cover what the tables don't: eBible's
 3 Kingdoms has chapters 20 and 21 the other way round (Naboth's vineyard first); Malachi ends
-with Elijah before "Remember the law of Moses", the KJV's 4:4; its
-Proverbs has the Hebrew 30:1–14 as 24:22a–t (spread over the KJV's fourteen verses in order),
-30:15–33 and 31:1–9 as 24:35–62, and no chapter 30; and in a chapter eBible already numbers as the
-KJV does (Deuteronomy 28–29), the verses keep their numbers.
+with Elijah before "Remember the law of Moses", the KJV's 4:4; 2 Esdras 17 (Nehemiah 7) has no verse 68,
+as the KJV's numbering hasn't, so from 69 its verses keep their numbers; eBible's English Brenton has
+Nehemiah as a book of its own too, numbered as the KJV, which is read instead of 2 Esdras 11–23; its
+Proverbs has the Hebrew 30:1–14 as 24:22f–t (after five verses of its own, 24:22a–e, which stay with
+24:22), 30:15–33 and 31:1–9 as 24:35–62, and no chapter 30; and in a chapter eBible already numbers as
+the KJV does (Deuteronomy 28–29), the verses keep their numbers.
+
+Where the Septuagint orders a passage otherwise and no table moves it, PLACES puts each verse at the
+KJV verse it translates, worked out verse by verse against the KJV: Exodus 36–39 (the making of the
+tabernacle in another order), Numbers 10:34–36, 21:20–22, 26:15–47 (the tribes in another order) and
+27:4–8, Joshua 24:29–31, 1 Kings 6:1a–d and 7 (Solomon's house after the temple's furnishings), Proverbs 31:26–27,
+Ezekiel 7:3–9.
+
+In Leviticus 8, Sirach 30–36 and the additions to Esther each verse is placed by its words: eBible's
+English Brenton matched with the KJV, or with the RV's Apocrypha, which numbers the additions Esther 10:4–16:24 as the
+Vulgate does (aligned; the Greek numbers its verses as the English). Lettered verses that fill a gap in
+the numbering take its numbers (Tobit 4:7a–l are 4:8–18).
 
 What the KJV has no verse for is joined to the verse before it, as tools/vulgate does: a Psalm's
 title to its verse 1; the Septuagint's added verses (1 Kings 2:35a–o, 12:24a–z, and the other
@@ -38,13 +52,21 @@ Lamentations 1:1. Where the Septuagint lacks a verse the KJV has, there is none.
 SIL's tables are taken at a fixed commit (eBible.org's zip has no fixed version to take).
 Downloads are cached in ~/Library/Caches/Two-edged Sword/lxx.
 """
-import html, io, re, sys, zipfile
+
+import html
+import io
+import math
+import re
+import sqlite3
+import sys
+import zipfile
 from functools import lru_cache
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from books import USFM as BOOK_CODES  # noqa: E402
-from modules import CACHES, LIBRARY, chapter_lengths, fetch, find, module  # noqa: E402
+from modules import BUNDLED, CACHES, LIBRARY, chapter_lengths, fetch, find, module  # noqa: E402
+
 CACHE = CACHES / "lxx"
 USFM = "https://ebible.org/Scriptures/grcbrent_usfm.zip"
 VRS = "https://raw.githubusercontent.com/sillsdev/libpalaso/0e913f4b4ee64c9d42b1891254513b83dbb4906c/SIL.Scripture/Resources/{}.vrs.txt"
@@ -52,16 +74,29 @@ VRS = "https://raw.githubusercontent.com/sillsdev/libpalaso/0e913f4b4ee64c9d42b1
 # The canon's Paratext codes in e-Sword's order (1–39).
 CANON = BOOK_CODES[:39]
 # The Apocrypha as e-Sword (and the library's Brenton, Latin and Douay-Rheims) numbers them.
-APOCRYPHA = {"TOB": 67, "JDT": 68, "WIS": 69, "SIR": 70, "BAR": 71, "1MA": 72, "2MA": 73, "1ES": 74, "3MA": 76, "4MA": 77, "MAN": 78}
+APOCRYPHA = {
+    "TOB": 67,
+    "JDT": 68,
+    "WIS": 69,
+    "SIR": 70,
+    "BAR": 71,
+    "1MA": 72,
+    "2MA": 73,
+    "1ES": 74,
+    "3MA": 76,
+    "4MA": 77,
+    "MAN": 78,
+}
 
 
 def get(url, name):
     return fetch(url, CACHE / name, timeout=300).read_bytes()
 
 
-def usfm():
-    """{book code: [(chapter, verse label, text)]} in the files' order, and the copyright page."""
-    z = zipfile.ZipFile(io.BytesIO(get(USFM, "grcbrent_usfm.zip")))
+def usfm(url=USFM):
+    """{book code: [(chapter, verse label, text)]} in the files' order, and the copyright page, of
+    eBible's grcbrent (or another of its Septuagints, the English eng-Brenton)."""
+    z = zipfile.ZipFile(io.BytesIO(get(url, url.rsplit("/", 1)[1])))
     books, about = {}, ""
     for name in sorted(z.namelist()):
         if name.endswith("copr.htm"):
@@ -92,6 +127,195 @@ def usfm():
             verses[0] = (c1, n1, f"{clean(ip.group(1))} {t1}")
         books[code] = verses
     return books, about
+
+
+ENG = "https://ebible.org/Scriptures/eng-Brenton_usfm.zip"
+# Where the Septuagint orders a passage otherwise and no table moves it, the KJV verse each of its verses translates,
+# worked out verse by verse: (book, chapter, its verses, the KJV's chapter, verse). "9-38" go to consecutive verses
+# from there, "18,19,20" all to the one verse (joined, in order), as do the verses of several entries that name one.
+# A verse the Septuagint lacks is left empty (Exodus 36:10-33, the curtains' loops and the boards; 1 Kings 7:31). The Greek numbers its
+# verses as the English, so the same places serve both.
+PLACES = [
+    # Exodus 36-39: the priests' garments first (36:8-38, the KJV's 39:1-31), then the tabernacle and its court
+    # (37), the ark, table, candlestick and altars (38), the metals and the finished work (39).
+    ("EXO", 36, "8", 39, 1),
+    ("EXO", 36, "9-38", 39, 2),
+    ("EXO", 37, "1-2", 36, 8),
+    ("EXO", 37, "3-6", 36, 35),
+    ("EXO", 37, "7-21", 38, 9),
+    ("EXO", 38, "1-3", 37, 1),
+    ("EXO", 38, "4", 37, 5),
+    ("EXO", 38, "5-9", 37, 6),
+    ("EXO", 38, "10", 37, 13),
+    ("EXO", 38, "11-12", 37, 15),
+    ("EXO", 38, "13-16", 37, 17),
+    ("EXO", 38, "17", 37, 23),
+    ("EXO", 38, "18,19,20", 36, 34),  # the posts gilded, and rings and chapiters the Hebrew hasn't
+    ("EXO", 38, "21", 38, 20),
+    ("EXO", 38, "22", 38, 1),
+    ("EXO", 38, "23", 38, 3),
+    ("EXO", 38, "24", 38, 4),
+    ("EXO", 38, "25", 37, 29),
+    ("EXO", 38, "26,27", 38, 8),  # the laver, and what it was for
+    ("EXO", 39, "1-4", 38, 24),
+    ("EXO", 39, "5", 38, 27),
+    ("EXO", 39, "6-9", 38, 28),
+    ("EXO", 39, "10", 38, 30),
+    ("EXO", 39, "11", 39, 32),
+    ("EXO", 39, "12,13", 39, 1),  # the gold and the blue that were left
+    ("EXO", 39, "14", 39, 33),
+    ("EXO", 39, "15", 39, 35),
+    ("EXO", 39, "16", 39, 38),
+    ("EXO", 39, "17", 39, 37),
+    ("EXO", 39, "18", 39, 36),
+    ("EXO", 39, "19", 39, 41),
+    ("EXO", 39, "20", 39, 40),
+    ("EXO", 39, "21", 39, 34),
+    ("EXO", 39, "22-23", 39, 42),
+    # Numbers: the ark's setting out before the cloud; the stations to Pisgah in one verse; the tribes counted in
+    # another order (Judah, Issachar and Zebulun before Gad, Asher before Manasseh); the daughters' plea in one verse.
+    ("NUM", 10, "34-35", 10, 35),
+    ("NUM", 10, "36", 10, 34),
+    ("NUM", 21, "20-21", 21, 21),
+    ("NUM", 21, "22", 21, 22),
+    ("NUM", 26, "15-18", 26, 19),
+    ("NUM", 26, "19-21", 26, 23),
+    ("NUM", 26, "22-23", 26, 26),
+    ("NUM", 26, "24-27", 26, 15),
+    ("NUM", 26, "28-31", 26, 44),
+    ("NUM", 26, "32-38", 26, 28),
+    ("NUM", 26, "39-41", 26, 35),
+    ("NUM", 26, "42-45", 26, 38),
+    ("NUM", 26, "46-47", 26, 42),
+    ("NUM", 27, "4-7", 27, 5),
+    ("NUM", 27, "8", 27, 8),
+    # Joshua's people serving the Lord before his death and burial, and the knives buried with him.
+    ("JOS", 24, "29", 24, 31),
+    ("JOS", 24, "30-31", 24, 29),
+    ("JOS", 24, "31a", 24, 30),
+    # 3 Kingdoms 6:1a-d: the foundation stones (the KJV's 5:17-18) and the years of the building (6:37-38).
+    ("1KI", 6, "1a", 5, 17),
+    ("1KI", 6, "1b", 5, 18),
+    ("1KI", 6, "1c", 6, 37),
+    ("1KI", 6, "1d", 6, 38),
+    # 3 Kingdoms 7: Hiram and the temple's furnishings (the KJV's 7:13-51) before Solomon's house (7:1-12).
+    ("1KI", 7, "1-2", 7, 13),
+    ("1KI", 7, "3-6", 7, 15),
+    ("1KI", 7, "7", 7, 21),
+    ("1KI", 7, "8", 7, 19),
+    ("1KI", 7, "9", 7, 20),
+    ("1KI", 7, "10-11", 7, 23),
+    ("1KI", 7, "12", 7, 26),
+    ("1KI", 7, "13", 7, 25),
+    ("1KI", 7, "14-17", 7, 27),
+    ("1KI", 7, "18-31", 7, 32),
+    ("1KI", 7, "32", 7, 47),
+    ("1KI", 7, "33", 7, 46),
+    ("1KI", 7, "34-37", 7, 48),
+    ("1KI", 7, "38-49", 7, 1),
+    ("1KI", 7, "50", 7, 1),  # "and Solomon finished all his house", the end of the KJV's 7:1
+    # The good wife's household (the KJV's 31:27) before her mouth opened in wisdom (31:26).
+    ("PRO", 31, "26", 31, 27),
+    ("PRO", 31, "27", 31, 26),
+    # Ezekiel 7: "the end is come" (the KJV's 7:6-9) before "now is the end come upon thee" (7:3-5).
+    ("EZK", 7, "3-6", 7, 6),
+    ("EZK", 7, "7-9", 7, 3),
+]
+
+
+def places():
+    """PLACES as {(book code, chapter, verse label): (e-Sword book, chapter, verse)}."""
+    out = {}
+    for code, c, labels, kc, kv in PLACES:
+        if "-" in labels:
+            a, b = map(int, labels.split("-"))
+            pairs = [(str(n), kv + n - a) for n in range(a, b + 1)]
+        else:
+            pairs = [(x, kv) for x in labels.split(",")]
+        for label, v in pairs:
+            assert (code, c, label) not in out, f"PLACES: {code} {c}:{label} twice"
+            out[(code, c, label)] = (CANON.index(code) + 1, kc, v)
+    return out
+
+
+# Where the Septuagint orders or numbers a passage so differently that no table moves it and the passage is too long
+# to place by hand, its verses are placed by their words: Brenton's English matched with the KJV's (Leviticus 8) or
+# with the RV's Apocrypha (Sirach 30-36, where the Greek has two sections the other way round; Esther's additions,
+# at Esther 10:4-16:24, as the Vulgate and the RV number them). The Greek numbers its verses as the English does, so
+# the same places serve it.
+ALIGN = [
+    ("LEV", range(8, 9), "kjv.bbli", 3, range(8, 9)),
+    ("SIR", range(30, 37), "rv.bbli", 70, range(30, 37)),
+    ("ESG", range(1, 11), "rv.bbli", 17, range(1, 17)),
+]
+STOP = set(
+    "the and of to in that he his him they them a for i is be it unto with was shall all not which their thou "
+    "thee thy ye you your my me we our upon by from as but this were are so have had an at on or who".split()
+)
+
+
+def words(t):
+    return {w for w in re.findall(r"[a-z]+", re.sub(r"<[^>]+>", " ", t).lower()) if w not in STOP and len(w) > 2}
+
+
+@lru_cache(maxsize=1)
+def aligned():
+    """{(book code, chapter, verse label): (e-Sword book, chapter, verse)} for the passages in ALIGN: each Brenton
+    verse at the reference verse whose words it shares most (cosine of their words, 0.3 at least), the best
+    matches placed first, one Brenton verse to a reference verse. A verse left unmatched is placed as before."""
+    eng, _ = usfm(ENG)
+    out = {}
+    for code, chs, ref_file, book, ref_chs in ALIGN:
+        path = (
+            BUNDLED / ref_file if (BUNDLED / ref_file).is_file() else find(ref_file)
+        )  # the built-in RV has the Apocrypha; e-Sword's hasn't
+        db = sqlite3.connect(f"file:{path}?immutable=1", uri=True)
+        ref = {
+            (c, v): words(t)
+            for c, v, t in db.execute("SELECT Chapter, Verse, Scripture FROM Bible WHERE Book=?", (book,))
+            if c in ref_chs
+        }
+        db.close()
+        src = [(c, label, words(t)) for c, label, t in eng.get(code, []) if c in chs]
+        scores = sorted(
+            (
+                (len(w & rw) / math.sqrt(len(w) * len(rw)), i, k)
+                for i, (_, _, w) in enumerate(src)
+                if w
+                for k, rw in ref.items()
+                if rw and w & rw
+            ),
+            reverse=True,
+        )
+        got, taken = {}, set()
+        for score, i, k in scores:
+            if score >= 0.3 and i not in got and k not in taken:
+                got[i] = k
+                taken.add(k)
+        out |= {(code, src[i][0], src[i][1]): (book, *k) for i, k in got.items()}
+    return out
+
+
+def fill_gaps(vs):
+    """Lettered verses that fill a gap in the numbering take its numbers: Tobit 4:7a-7l, then 19, are 4:8-18."""
+    out, k = list(vs), 0
+    while k < len(out):
+        c, label, _ = out[k]
+        run = k + 1
+        while run < len(out) and out[run][0] == c and re.fullmatch(rf"{re.escape(label)}[a-z]", out[run][1]):
+            run += 1
+        if (
+            label.isdigit()
+            and run > k + 1
+            and run < len(out)
+            and out[run][0] == c
+            and out[run][1].isdigit()
+            and int(out[run][1]) - int(label) - 1 == run - k - 1
+        ):
+            for j in range(k + 1, run):
+                out[j] = (c, str(int(label) + j - k), out[j][2])
+        k = run
+    return out
 
 
 def clean(body):
@@ -152,8 +376,8 @@ def proverbs(c, label):
     base, seg = re.fullmatch(r"(\d+)([a-z]*)", label).groups()
     base = int(base)
     if c == 24 and base == 22 and seg:
-        k = GREEK_LETTERS.index(seg)  # 22a–22t: 19 pieces of the Hebrew 30:1–14
-        return ("PRO", 30, 1 + k * 14 // 19)
+        k = GREEK_LETTERS.index(seg)  # 22a–e are the Septuagint's own, after 24:22; 22f–t the Hebrew 30:1–14
+        return ("PRO", 24, 22) if k < 5 else ("PRO", 30, k - 4)
     if c == 24 and 35 <= base <= 53:
         return ("PRO", 30, base - 20)
     if c == 24 and 54 <= base <= 62:
@@ -161,8 +385,20 @@ def proverbs(c, label):
     return None
 
 
-def build():
-    books, about = usfm()
+def build(url=USFM):
+    books, about = usfm(url)
+    if "NEH" in books:  # Nehemiah twice (the English): its own book, not 2 Esdras 11-23
+        books["EZR"] = [x for x in books["EZR"] if x[0] <= 10]
+    books = {code: fill_gaps(vs) for code, vs in books.items()}
+    # Proverbs 24:22f ends the Septuagint's own verses ("…and repent.]") and begins Agur's words (the KJV's 30:1):
+    # the first part goes with 24:22e
+    pro = books.get("PRO", [])
+    for i, (c, label, text) in enumerate(pro):
+        if (c, label) == (24, "22f") and "] " in text and pro[i - 1][:2] == (24, "22e"):
+            head, rest = text.split("] ", 1)
+            pro[i - 1] = (24, "22e", f"{pro[i - 1][2]} {head}]")
+            pro[i] = (c, label, rest)
+    placed_by_words, by_hand = aligned(), places()
     lxx, to_eng = {}, {}
     for a, b in versification("lxx")[0]:
         lxx.setdefault(a, b)  # the first for a verse wins
@@ -180,6 +416,10 @@ def build():
 
     def target(code, c, label):
         """Where a Greek verse goes: (e-Sword book, chapter, verse, how it was placed)."""
+        if (code, c, label) in by_hand:
+            return *by_hand[(code, c, label)], "rule"
+        if (code, c, label) in placed_by_words:
+            return *placed_by_words[(code, c, label)], "aligned"
         base = int(re.match(r"\d+", label).group())
         if code == "SUS":
             return 27, 13, base, "own"
@@ -191,7 +431,17 @@ def build():
             return APOCRYPHA[code], c, base, "own"
         o = proverbs(c, label) if code == "PRO" else None
         if code == "MAL" and c == 3 and base in (22, 23, 24):
-            o = ("MAL", 3, {22: 23, 23: 24, 24: 22}[base])  # Elijah (the Hebrew 3:23–24) before "Remember the law of Moses" (3:22)
+            o = (
+                "MAL",
+                3,
+                {22: 23, 23: 24, 24: 22}[base],
+            )  # Elijah (the Hebrew 3:23–24) before "Remember the law of Moses" (3:22)
+        if code == "NEH":  # the English's Nehemiah, beside 2 Esdras 11-23 (left out), is numbered as the KJV
+            return 16, c, base, "own"
+        if code == "EZR" and c == 17 and base >= 69:
+            # 2 Esdras 17 (Nehemiah 7) has no verse 68, as the KJV's numbering hasn't: from 69 the numbers are the KJV's,
+            # where the table moves the Hebrew's 7:68-72 to 7:69-73
+            return 16, 7, base, "own"
         if code == "1KI" and c in (20, 21):
             o = ("1KI", 41 - c, base)  # 3 Kingdoms 20 is Naboth's vineyard (the KJV's 21), 21 the siege of Samaria (20)
         how = "rule" if o else None
@@ -223,7 +473,7 @@ def build():
         for c, label, text in vs:
             b, ch, v, how = target(code, c, label)
             placed.append((code, c, label, text, b, ch, v, how))
-            if how in ("table", "rule") and not re.search(r"[a-z]", label):
+            if how in ("table", "rule", "aligned") and not re.search(r"[a-z]", label) or how == "aligned":
                 claimed.add((b, ch, v))
 
     out, order, joined, notes = {}, [], 0, []
@@ -232,8 +482,13 @@ def build():
         if v == 0:
             v = 1  # a Psalm's title opens verse 1
         key = (b, ch, v)
-        extra = bool(re.search(r"[a-z]", label)) and how != "rule"  # a lettered verse a rule places isn't an addition
-        homeless = b <= 39 and how != "own" and key not in kjv_verses()
+        extra = bool(re.search(r"[a-z]", label)) and how not in (
+            "rule",
+            "aligned",
+        )  # a lettered verse a rule places isn't an addition
+        homeless = (
+            b <= 39 and how not in ("own", "aligned") and key not in kjv_verses()
+        )  # Esther 10:4-16:24 are the additions' own
         if (extra or homeless or (how == "same" and key in claimed)) and last and last[0] == b:
             key = last  # joined to the verse before it
             joined += 1
@@ -244,8 +499,18 @@ def build():
             order.append(key)
         out[key].append(text)
         last = key
-    rows = [(b, c, v, " ".join(t for t in out[(b, c, v)] if t)) for b, c, v in sorted(out)]
+    rows = [(b, c, v, joined_text(out[(b, c, v)])) for b, c, v in sorted(out)]
     return rows, about, joined, notes
+
+
+def joined_text(parts):
+    """The verses joined into one, a verse that follows a full stop with a capital ("…thirteen years. And Solomon")."""
+    out = ""
+    for t in (t for t in parts if t):
+        if re.search(r"[.!?][\]\)'’\"”]*$", out):
+            t = re.sub(r"^([^\w]*)(\w)", lambda m: m[1] + m[2].upper(), t, count=1)
+        out = f"{out} {t}" if out else t
+    return out
 
 
 @lru_cache(maxsize=1)
@@ -253,19 +518,28 @@ def kjv_verses():
     return frozenset((b, c, v) for (b, c), n in kjv_lengths().items() for v in range(1, n + 1))
 
 
-def main():
+def main(into=None):
+    """Writes lxx_brenton.bbli to the app's modules folder, or to `into`."""
     if not find("kjv.bbli").exists():
         sys.exit(f"no kjv.bbli in {LIBRARY}, e-Sword X's library or the app")
     rows, about, joined, notes = build()
     have = {(b, c, v) for b, c, v, _ in rows}
     missing = sorted(k for k in kjv_verses() if k[0] <= 39 and k not in have)
     print(f"{len(rows)} verses; {joined} Greek verses joined to the verse before them")
-    print(f"  canon: {sum(1 for r in rows if r[0] <= 39)} of the KJV's {sum(1 for k in kjv_verses() if k[0] <= 39)} Old Testament verses; apocrypha: {sum(1 for r in rows if r[0] > 39)}")
+    print(
+        f"  canon: {sum(1 for r in rows if r[0] <= 39)} of the KJV's {sum(1 for k in kjv_verses() if k[0] <= 39)} Old Testament verses; apocrypha: {sum(1 for r in rows if r[0] > 39)}"
+    )
     if missing:
         by = {}
         for b, c, v in missing:
             by.setdefault((b, c), []).append(v)
-        print(f"  KJV verses with no Greek: {len(missing)}: " + "; ".join(f"{CANON[b - 1]} {c}:{','.join(map(str, vs[:8]))}{'…' if len(vs) > 8 else ''}" for (b, c), vs in list(by.items())[:40]))
+        print(
+            f"  KJV verses with no Greek: {len(missing)}: "
+            + "; ".join(
+                f"{CANON[b - 1]} {c}:{','.join(map(str, vs[:8]))}{'…' if len(vs) > 8 else ''}"
+                for (b, c), vs in list(by.items())[:40]
+            )
+        )
     # Greek verses with no KJV verse, in runs: "DAG 3:24–90 -> 27:3:23".
     runs = []
     for n in notes:
@@ -276,17 +550,26 @@ def main():
         else:
             runs.append([code, c, v, v, to])
     if runs:
-        print("  Greek verses with no KJV verse, joined to the one before: " + "; ".join(f"{a} {c}:{v}{'–' + str(w) if w != v else ''} → {t}" for a, c, v, w, t in runs))
+        print(
+            "  Greek verses with no KJV verse, joined to the one before: "
+            + "; ".join(f"{a} {c}:{v}{'–' + str(w) if w != v else ''} → {t}" for a, c, v, w, t in runs)
+        )
 
     dated = re.search(r"source files dated ([^<\n]+)", about)
-    info = ("<p>The Greek Septuagint with Apocrypha, compiled by Sir Lancelot C. L. Brenton (1844), from eBible.org's "
-            "grcbrent: public domain. Brenton printed the Vatican text as Valpy's edition had it, which is the Sixtine "
-            "edition's (Rome, 1587), the Septuagint the KJV's translators had.</p><p>The verses are moved to the KJV's "
-            "numbering with SIL's versification tables (lxx.vrs, eng.vrs); what the KJV has no verse for (Psalm titles, "
-            "the Septuagint's added verses, the Greek additions to Esther and Daniel 3) is joined to the verse before it. "
-            "Susanna and Bel are Daniel 13–14, the Letter of Jeremiah Baruch 6. Built by Two-edged Sword's tools/lxx.</p>"
-            + (f"<p>eBible.org's text of {html.escape(dated.group(1).strip())}.</p>" if dated else ""))
-    with module("lxx_brenton.bbli", "Septuagint (Greek, Brenton 1844)", "LXX-Brenton", info, nt=False, apocrypha=True) as db:
+    info = (
+        "<p>The Greek Septuagint with Apocrypha, compiled by Sir Lancelot C. L. Brenton (1844), from eBible.org's "
+        "grcbrent: public domain. Brenton printed the Vatican text as Valpy's edition had it, which is the Sixtine "
+        "edition's (Rome, 1587), the Septuagint the KJV's translators had.</p><p>The verses are moved to the KJV's "
+        "numbering with SIL's versification tables (lxx.vrs, eng.vrs), and where the Septuagint orders a passage otherwise "
+        "(Exodus 36–39, Numbers 26, 1 Kings 7, Sirach 30–36 and others) each verse is at the verse it is; a Psalm's "
+        "title opens its verse 1, and the Septuagint's added verses and Daniel 3's are joined to the verse before them. "
+        "The additions to Esther are Esther 10:4–16:24, as in the Vulgate and the Revised Version; Susanna and Bel are Daniel 13–14, the Letter of "
+        "Jeremiah Baruch 6. Built by Two-edged Sword's tools/lxx.</p>"
+        + (f"<p>eBible.org's text of {html.escape(dated.group(1).strip())}.</p>" if dated else "")
+    )
+    with module(
+        "lxx_brenton.bbli", "Septuagint (Greek, Brenton 1844)", "LXX-Brenton", info, nt=False, apocrypha=True, into=into
+    ) as db:
         db.executemany("INSERT INTO Bible VALUES (?,?,?,?)", rows)
     print(f"lxx_brenton.bbli: {len(rows)} verses")
 

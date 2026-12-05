@@ -17,6 +17,47 @@
     }
   },
   {
+    "name": "read-verse",
+    "loc": {
+      "book": 43,
+      "chapter": 3,
+      "verse": 16
+    },
+    "settings": {
+      "bible": "kjv",
+      "studyPane": true,
+      "studyTab": "commentary",
+      "favBibles": [
+        "kjv",
+        "asv",
+        "ylt"
+      ]
+    }
+  },
+  {
+    "name": "read-dictionary",
+    "loc": {
+      "book": 19,
+      "chapter": 23
+    },
+    "settings": {
+      "bible": "kjv",
+      "studyPane": true,
+      "studyTab": "dictionary",
+      "favBibles": [
+        "kjv",
+        "asv",
+        "ylt"
+      ]
+    },
+    "pending": {
+      "article": {
+        "module": "easton",
+        "topic": "Shepherd"
+      }
+    }
+  },
+  {
     "name": "help",
     "loc": {
       "book": 62,
@@ -37,8 +78,9 @@
   {
     "name": "ask",
     "loc": {
-      "book": 62,
-      "chapter": 1
+      "book": 45,
+      "chapter": 8,
+      "verse": 28
     },
     "chatFile": "ask-chat.json",
     "settings": {
@@ -114,8 +156,8 @@
   {
     "name": "books",
     "doc": {
-      "module": "foxes_book_of_martyrs",
-      "title": "Chapter 1"
+      "module": "foxe",
+      "title": "Chapter 2: The Ten Primitive Persecutions"
     },
     "selectPara": 2,
     "click": ".vtool .dot:nth-child(3)",
@@ -125,7 +167,27 @@
   },
   {
     "name": "quiet-time",
-    "screen": "plans"
+    "screen": "plans",
+    "prayerFile": "prayer.json"
+  },
+  {
+    "name": "prayer",
+    "screen": "prayer",
+    "prayerFile": "prayer.json"
+  },
+  {
+    "name": "prayer-through",
+    "screen": "prayer",
+    "prayerFile": "prayer.json",
+    "click": ".pr-sp + .pr-btn",
+    "settle": 8
+  },
+  {
+    "name": "prayer-answered",
+    "screen": "prayer",
+    "prayerFile": "prayer.json",
+    "click": ".pr-seg button:last-child",
+    "settle": 8
   },
   {
     "name": "worship",
@@ -187,16 +249,39 @@
     },
     "crop": [
       400,
-      650,
+      455,
       790,
-      185
+      168
+    ]
+  },
+  {
+    "name": "read-arabic",
+    "loc": {
+      "book": 1,
+      "chapter": 1
+    },
+    "settings": {
+      "bible": "kjv",
+      "studyPane": true,
+      "studyTab": "commentary",
+      "language": "ar"
+    }
+  },
+  {
+    "name": "settings-language",
+    "screen": "settings",
+    "scrollTo": "[data-help=\"appearance\"]",
+    "crop": [
+      400,
+      0,
+      790,
+      620
     ]
   },
   {
     "name": "journal",
     "screen": "journal",
-    "entriesFile": "journal-entries.json",
-    "journal": "scene-rest",
+    "journal": "demo-shepherd",
     "settings": {
       "bible": "kjv"
     }
@@ -204,8 +289,7 @@
   {
     "name": "journal-ask",
     "screen": "journal",
-    "entriesFile": "journal-entries.json",
-    "journal": "scene-rest",
+    "journal": "demo-shepherd",
     "click": "[role=toolbar] > button:last-child",
     "settings": {
       "bible": "kjv"
@@ -219,10 +303,9 @@
   },
   {
     "name": "ask-models",
-    "settle": 12,
+    "settle": 19,
     "screen": "journal",
-    "entriesFile": "journal-entries.json",
-    "journal": "scene-rest",
+    "journal": "demo-shepherd",
     "click": [
       "[role=toolbar] > button:last-child",
       "label:has(textarea[aria-label=\"Question\"]) button.btn.small"
@@ -268,7 +351,7 @@
       "verse": 33
     },
     "settings": {
-      "bible": "beza1598+",
+      "bible": "byz+",
       "layout": "verse",
       "studyPane": false
     },
@@ -303,7 +386,30 @@
   },
   {
     "name": "kjv-history",
-    "screen": "history"
+    "screen": "history",
+    "settings": {
+      "historyView": "before"
+    }
+  },
+  {
+    "name": "kjv-history-after",
+    "screen": "history",
+    "settings": {
+      "historyView": "after"
+    }
+  },
+  {
+    "name": "maps-place",
+    "loc": {
+      "book": 43,
+      "chapter": 4
+    },
+    "settings": {
+      "bible": "kjv",
+      "studyPane": true,
+      "studyTab": "maps"
+    },
+    "click": ".map-spot[aria-label=\"Capernaum\"]"
   },
   {
     "name": "library",

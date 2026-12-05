@@ -98,7 +98,10 @@ def _without_allowed(line: str) -> str:
 # vocabulary that is almost never about code -- an HR process, or money
 # attached to a person -- and says where that material belongs instead.
 HR_PATTERNS = [
-    re.compile(r"(?i)\b(performance review|performance improvement plan|\bPIP\b|"
+    # PIP, but not the Python installer: "pip install numpy" in a bug log is
+    # the first thing it cried wolf at. Any other "pip" still counts.
+    re.compile(r"(?i)\b(performance review|performance improvement plan|"
+               r"\bPIP\b(?!\s+(?:install|uninstall|freeze|list|show|download|wheel)\b)|"
                r"disciplinary|grievance|probation review|redundanc|severance|"
                r"succession plan|talent review|calibration session)\b"),
     # An amount, not any digit: "W20" sitting near the word "compensation" is
@@ -187,7 +190,8 @@ def run(ctx: Ctx, cfg: Config,
     # --- W21: two clones, one decision id ----------------------------------
     # Union merge keeps both records now instead of merging them into one, so
     # nothing is lost -- but two records answering to `D-20260916-01` make every
-    # citation of it ambiguous, and only a person can say which keeps the number.
+    # citation of it ambiguous, and `sift decisions --renumber`
+    # keeps the earliest on it and lists the citations only a person can attribute.
     if want("W21"):
         from . import journal as journal_mod
         seen: Dict[str, int] = {}
@@ -199,8 +203,8 @@ def run(ctx: Ctx, cfg: Config,
                 issues.append(Issue("W21", SEV_WARNING, ctx.rel(ctx.decisions), 1,
                                     "{} records share the id {} - two clones decided on "
                                     "the same day".format(count, did),
-                                    "renumber all but one to the next free id for that "
-                                    "date and fix any reference to it"))
+                                    "run `sift decisions --renumber`, then check the "
+                                    "citations it lists"))
 
     # --- every document in the sift directory, as text -------------------------------
     # Not "every page": there are no pages. Anything committed under the sift directory

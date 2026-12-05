@@ -9,8 +9,52 @@ import { createContext, ReactNode, useCallback, useContext, useEffect, useMemo, 
 import type { Song } from "./worship";
 import type { Closing } from "./closing";
 import { listen } from "@tauri-apps/api/event";
+import { invoke } from "@tauri-apps/api/core";
+import {
+  checkPayload,
+  clamp,
+  entryKey,
+  forget,
+  keepBoth,
+  Ledger,
+  Items,
+  merge,
+  payload as syncPayload,
+  Payload,
+  refuseMassRemoval,
+  removedKeys,
+  settle,
+  SYNC_LIMIT,
+  stable,
+  stamp,
+  vanished,
+  withoutJournal,
+  withoutPrayer,
+} from "./sync";
+
+/** The most journal entries one sync may delete; a phone that removes more is refused. */
+const MAX_SYNC_DELETES = SYNC_LIMIT;
+
+/** Bookmarks, highlights or plans empty here though the ledger knew many: their ledger entries are
+ *  forgotten, so nothing is taken for removed and a phone sends them back. (The journal is stricter:
+ *  journalVanished stops sync, rather than refill a journal folder.) */
+const forgetVanished = (l: Ledger, now: Record<string, unknown>) => {
+  const gone = vanished(l, now);
+  gone.delete("j");
+  if (gone.size) console.error(`sync: ${[...gone].join(", ")} empty here but known before; taken from the phone`);
+  return forget(l, gone);
+};
+
+/** The journal is empty but the ledger knows many entries in it: taken for unreadable rather than
+ *  emptied, so nothing is stamped and nothing syncs until it reads again. */
+const journalVanished = (l: Ledger, journal: unknown[]) =>
+  journal.length === 0 && Object.entries(l).filter(([k, e]) => k.startsWith("j|") && !e.del).length > MAX_SYNC_DELETES;
+import { fromItems, itemsOf, placesOf, Synced } from "./syncHub";
+import { EMPTY_PRAYER, isPrayerKey, PrayerList, readPrayer } from "./prayer";
 import { api, JournalEntry, LibraryInfo, ModuleInfo } from "./api";
 import { claudeAlias } from "./assistant";
+import { Lang, setLang, t } from "./i18n";
+import { firstBibleFor } from "./biblepref";
 import { Ref } from "./bible";
 import { Plan, WebDevotional, ymd } from "./plans";
 import { forgetSizes } from "./sizes";
@@ -22,6 +66,8 @@ export type Model = string;
 
 export interface Settings {
   theme: Theme;
+  /** The interface language (src/i18n.ts); "en" until chosen. */
+  language: Lang;
   readSize: number;
   readFont: ReadFont;
   redLetters: boolean;
@@ -29,13 +75,23 @@ export interface Settings {
   kjvGlosses: boolean;
   /** Read e-Sword X's library as well as the app's own modules (skipped quietly if it isn't there). */
   readEsword: boolean;
+  /** Modules ("commentary:wesley") read from e-Sword X where the app has its own copy too: the app's, otherwise. */
+  eswordCopies: string[];
   layout: "verse" | "paragraph";
   bible: string;
   compare: string[];
+  /** KJV History: where the KJV came from, or the English Bibles since. */
+  historyView: "before" | "after";
   /** Up to three Bibles, for the buttons left of Paragraph and Verse in the reader. */
   favBibles: string[];
   hiddenBibles: string[];
   commentaryOrder: string[];
+  /** Height in px of the module-chip shelf in the study pane, set by dragging the handle under it. */
+  studyChipsH: number;
+  /** Width in px of the study pane, set by dragging the grip at its edge. */
+  studyW: number;
+  /** The cross-references shown under the commentary (a module in `xrefs`): "" for the first. */
+  crossRefs: string;
   dictionaryOrder: string[];
   voice: string;
   /** Voices for Bibles in Hebrew (and Aramaic) and in Greek: "" for the best one installed. */
@@ -71,6 +127,10 @@ export interface Settings {
   /** After each answer, a second call suggests the next question, offered in the empty box. */
   askSuggest: boolean;
   allowLicensed: boolean;
+  /** When the app opens, offer the Getting started guide (Welcome.tsx); "Don't ask me again" turns it off. */
+  offerGuide: boolean;
+  /** Getting started walk-throughs finished, by id (Help.tsx). */
+  guidesDone: Record<string, boolean>;
   reminder: boolean;
   reminderTime: string;
   whenBehind: "ask" | "move" | "catchup" | "skip";
@@ -80,7 +140,7 @@ export interface Settings {
   /** The study pane as it was left: its tab, the commentary and dictionary entry chosen, and whether it follows the reading. */
   studyTab: StudyTab;
   /** The study pane beside a book: its tab. */
-  docTab: "notes" | "dictionary" | "ask";
+  docTab: "notes" | "dictionary" | "ask" | "about";
   studyCommentary: string | null;
   studyDict: DictAt | null;
   dictModule: string | null;
@@ -96,6 +156,7 @@ export interface Settings {
 
 const DEFAULTS: Settings = {
   theme: "auto",
+  language: "en",
   readSize: 19,
   readFont: "atkinson",
   studyTab: "commentary",
@@ -107,12 +168,17 @@ const DEFAULTS: Settings = {
   redLetters: true,
   kjvGlosses: true,
   readEsword: true,
+  eswordCopies: [],
   layout: "verse",
   bible: "kjv",
   compare: ["kjv", "asv", "kjv+"],
+  historyView: "before",
   favBibles: [],
   hiddenBibles: [],
   commentaryOrder: ["barnes", "henry", "clarke", "gill", "jfb", "wesley", "darby", "meyer"],
+  studyChipsH: 120,
+  studyW: 520,
+  crossRefs: "",
   dictionaryOrder: ["isbe", "smith", "nave", "cyclopedia"],
   voice: "",
   voiceHebrew: "",
@@ -136,6 +202,8 @@ const DEFAULTS: Settings = {
   includeCommentaries: true,
   askJournal: false,
   askSuggest: true,
+  offerGuide: true,
+  guidesDone: {},
   allowLicensed: true,
   reminder: false,
   reminderTime: "06:30",
@@ -148,11 +216,23 @@ const DEFAULTS: Settings = {
 };
 
 /** Faces for Scripture, commentary and notes. Greek and Hebrew stay in --display. */
+// In the order Settings lists them, the default first, as the phone app does.
+// The bundled faces cover Latin script only, so every stack ends with the system faces for the
+// scripts the library's Bibles and interface languages use (Windows WebView2 and macOS ship them;
+// unknown names in a CSS list are skipped) before the generic family — the theme effect below
+// overwrites --serif at runtime, so styles.css alone would do nothing here.
+// Nirmala UI: Devanagari–Malayalam + Thai · Khmer UI, Myanmar Text, Gadugi (Cherokee), Ebrima
+// (Ethiopic), Sylfaen (Armenian, Georgian) and Estrangelo Edessa (Syriac) are Windows' own.
+const SCRIPT_FALLBACKS =
+  '"Segoe UI", "PingFang SC", "Microsoft YaHei", "Microsoft JhengHei", "Yu Gothic", "Malgun Gothic", "Noto Sans CJK SC", "Noto Sans KR", "Noto Sans Arabic", "Noto Sans Hebrew", "Geeza Pro", "Arial Hebrew", "Nirmala UI", "Khmer UI", "Myanmar Text", "Gadugi", "Ebrima", "Sylfaen", "Estrangelo Edessa"';
 export const READ_FONTS = {
-  literata: { label: "Literata", stack: '"Literata Variable", Georgia, serif' },
-  source: { label: "Source Serif", stack: '"Source Serif 4 Variable", "Source Serif 4", Georgia, serif' },
-  inter: { label: "Inter", stack: '"Inter Variable", -apple-system, sans-serif' },
-  atkinson: { label: "Atkinson", stack: '"Atkinson Hyperlegible Next Variable", -apple-system, sans-serif' },
+  atkinson: { label: "Atkinson", stack: `"Atkinson Hyperlegible Next Variable", -apple-system, ${SCRIPT_FALLBACKS}, sans-serif` },
+  literata: { label: "Literata", stack: `"Literata Variable", Georgia, ${SCRIPT_FALLBACKS}, serif` },
+  source: {
+    label: "Source Serif",
+    stack: `"Source Serif 4 Variable", "Source Serif 4", Georgia, ${SCRIPT_FALLBACKS}, serif`,
+  },
+  inter: { label: "Inter", stack: `"Inter Variable", -apple-system, ${SCRIPT_FALLBACKS}, sans-serif` },
 };
 export type ReadFont = keyof typeof READ_FONTS;
 
@@ -238,9 +318,11 @@ export interface Pending {
   commentary?: string;
 }
 
-export type Screen = "read" | "compare" | "search" | "word" | "journal" | "plans" | "library" | "history" | "settings";
+export type Screen = "read" | "compare" | "search" | "word" | "journal" | "plans" | "prayer" | "library" | "history" | "settings";
 
-/** A passage or book chapter opened lately: of the Bible, or (with `doc`) of a reference book or devotional. `verse`/`to` are the verses it was opened at, if any; one entry per chapter, the latest open. */
+/** A passage or book chapter opened lately: of the Bible, or (with `doc`) of a reference book or devotional. `verse`/`to` are the verses it was opened at, if any; one entry per chapter, the latest open.
+ *  A passage also keeps the interface `lang` and `bible` it was read in: the sidebar names the book
+ *  in that language, and clicking it again restores both. Entries saved before either existed have neither. */
 export interface Recent {
   book: number;
   chapter: number;
@@ -248,6 +330,8 @@ export interface Recent {
   to?: number;
   at: string;
   doc?: Doc;
+  lang?: Lang;
+  bible?: string;
 }
 
 /** One entry in the back/forward history. `word` is a Strong's number or an English word looked
@@ -259,6 +343,8 @@ export interface Place {
   word: string | null;
   search: string | null;
   /** The Bible being read there. */ bible?: string;
+  /** Compare's columns there, when they aren't the saved ones (Settings › compare): a pair opened from KJV History. */
+  compare?: string[];
   /** Where each scrolling area was when the user moved on (scrollsNow). */ scroll?: number[];
 }
 /** A place with what was open in it: a book's paragraph (from 1), a journal entry. */
@@ -350,16 +436,30 @@ interface Doc {
 type DocKind = "reference" | "devotional";
 
 /** One part of a Quiet time: a chapter (or part of one), a devotional's reading, or an online devotional. */
-export type QuietStep = { key: string; label: string } & (
-  | { kind: "bible"; bible: string; b: number; c: number; v?: number; v2?: number }
-  | { kind: "devotional"; module: string; title: string }
-  /** `window`: the site won't be shown inside the app, so it opens in a window of its own. */
-  | { kind: "online"; id: string; url: string; window?: boolean }
-  /** Songs for the day's reading; `picked` once they are chosen (worship.ts), with why when it had to guess. */
-  | { kind: "worship"; songs: number; when: "before" | "after"; picked?: Song[]; intro?: string; note?: string }
-  /** The last part: a verse or passage chosen to wrap up the day (closing.ts); `picked` once it is. */
-  | { kind: "closing"; bible: string; picked?: Closing }
-);
+export type QuietStep = { key: string; label: string } &
+  /** `every`: the favourite passage, read every day, rather than the day's reading. */
+  (
+    | { kind: "bible"; bible: string; b: number; c: number; v?: number; v2?: number; every?: boolean }
+    | { kind: "devotional"; module: string; title: string }
+    /** `window`: the site won't be shown inside the app, so it opens in a window of its own. */
+    | { kind: "online"; id: string; url: string; window?: boolean }
+    /** Songs for the day's reading; `picked` once they are chosen (worship.ts), with why when it had to guess. */
+    | {
+        kind: "worship";
+        songs: number;
+        when: "before" | "after";
+        style?: "praise" | "worship";
+        picked?: Song[];
+        intro?: string;
+        note?: string;
+      }
+    /** The last part: a verse or passage chosen to wrap up the day (closing.ts); `picked` once it is. */
+    | { kind: "closing"; bible: string; picked?: Closing }
+    /** Pray through the prayer list (PrayerBoard.tsx PrayThrough). */
+    | { kind: "prayer" }
+    /** A quiet pause of some minutes (QuietTime.tsx StillCard). */
+    | { kind: "still"; minutes: number }
+  );
 export interface Session {
   planId: string;
   dayKey: string;
@@ -380,8 +480,10 @@ interface Ctx {
   lexicon: string | null;
   concordance: string | null;
   tsk: string | null;
+  /** The cross-reference modules, shown under the commentary rather than among the commentaries: the TSK, then OpenBible's. */
+  xrefs: string[];
   /** Looks for modules again; `esword` says whether to read e-Sword X's library (the setting if left out). */
-  rescan: (esword?: boolean) => Promise<void>;
+  rescan: (esword?: boolean, eswordCopies?: string[]) => Promise<void>;
 
   /** The settings, with `bible` the Bible being read this session (see set). */
   settings: Settings;
@@ -397,10 +499,14 @@ interface Ctx {
   loc: Loc;
   /** `replace`: in place of the current history entry, for a step that corrects where the user already is. */
   open: (l: Loc, screen?: Screen, replace?: boolean) => void;
+  /** Opens a Recent passage back in the language and Bible it was read in. */
+  openRecent: (r: Recent) => void;
   back: () => void;
   forward: () => void;
   /** Reads on in another Bible, as a step back can undo (the favourite translations). */
   openBible: (id: string) => void;
+  /** Compare with just these columns, without changing the saved ones; back returns to where the user was. */
+  compareWith: (ids: string[]) => void;
   canBack: boolean;
   canForward: boolean;
 
@@ -432,10 +538,15 @@ interface Ctx {
 
   journal: JournalEntry[];
   journalDir: string;
+  /** Why the journal can't be read or saved (Settings or its folder unreadable); null when it can. */
+  journalError: string | null;
   saveEntry: (e: JournalEntry) => Promise<void>;
   deleteEntry: (id: string) => Promise<void>;
 
   plans: Plan[];
+  /** The prayer list (src/prayer.ts). */
+  prayer: PrayerList;
+  setPrayer: (f: (l: PrayerList) => PrayerList) => void;
   /** Settings and plans have been read from the store, so they are the user's and not the defaults. */
   plansReady: boolean;
   setPlans: (f: (p: Plan[]) => Plan[]) => void;
@@ -478,11 +589,17 @@ export const useApp = () => {
 
 // Saves waiting on their debounce, written at once when the window hides, loses focus or unloads
 // (closing only hides it, and Quit exits without warning the page), or before the app restarts
-// into an update (the "flush" event, from updates.rs).
-const flushers = new Set<() => void>();
-const flushAll = () => flushers.forEach((f) => f());
+// into an update (the "flush" event, from updates.rs). A flusher may answer its write's promise, which
+// flushAll waits for, and then for the journal's writes queued by them.
+const flushers = new Set<() => unknown>();
+/** The journal's writes queued so far (the provider's journalWrite), finished. */
+let journalWritten: () => Promise<unknown> = () => Promise.resolve();
+const flushAll = async () => {
+  await Promise.allSettled([...flushers].map((f) => f()));
+  await journalWritten().catch(() => {});
+};
 /** Adds a pending save to those written at once; returns its removal. */
-export const onFlush = (f: () => void) => {
+export const onFlush = (f: () => unknown) => {
   flushers.add(f);
   return () => {
     flushers.delete(f);
@@ -493,7 +610,8 @@ window.addEventListener("blur", flushAll);
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "hidden") flushAll();
 });
-void listen("flush", flushAll);
+// Before a restart into an update: updates.rs waits for flush_done (a few seconds at most).
+void listen("flush", () => flushAll().finally(() => invoke("flush_done").catch(() => {})));
 
 /** A JSON document in the store, loaded once and written back (debounced) on change. Nothing is
  *  written until the read has succeeded, so a failed read never overwrites the file with defaults;
@@ -510,7 +628,7 @@ function useStored<T>(name: string, initial: T): [T, (f: (v: T) => T) => void, b
     window.clearTimeout(timer.current);
     const d = due.current;
     due.current = null;
-    if (d) api.storeWrite(name, d.v).catch((e) => console.error(name, e));
+    return d ? api.storeWrite(name, d.v).catch((e) => console.error(name, e)) : undefined;
   }, [name]);
   const save = useCallback(
     (next: T) => {
@@ -580,8 +698,8 @@ export const vkey = (b: number, c: number, v: number) => `${b}.${c}.${v}`;
 export function AppProvider({ children }: { children: ReactNode }) {
   const [lib, setLib] = useState<LibraryInfo | null>(null);
   const [settings, setSettings, settingsLoaded, f1] = useStored<Settings>("settings", DEFAULTS);
-  const [bookmarks, setBookmarks, , f2] = useStored<Bookmark[]>("bookmarks", []);
-  const [highlights, setHighlights, , f3] = useStored<Record<string, HlColor>>("highlights", {});
+  const [bookmarks, setBookmarks, bookmarksLoaded, f2] = useStored<Bookmark[]>("bookmarks", []);
+  const [highlights, setHighlights, highlightsLoaded, f3] = useStored<Record<string, HlColor>>("highlights", {});
   // The last word studied is kept with the place, so Word Study reopens on it.
   const [nav, setNav, navLoaded, f4] = useStored<{
     loc: Loc;
@@ -592,6 +710,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
   }>("place", { loc: { book: 43, chapter: 1 }, recent: [], doc: null, docAt: {}, word: null });
   const [plans, setPlans, plansLoaded, f5] = useStored<Plan[]>("plans", []);
   const [chats, setChats, , f6] = useStored<Chat[]>("chats", []);
+  const [prayerRaw, setPrayer, prayerLoaded, f7] = useStored<PrayerList>("prayer", EMPTY_PRAYER);
+  const prayer = useMemo(() => readPrayer(prayerRaw), [prayerRaw]);
   const [screen, setScreen] = useState<Screen>("read");
   // Back and forward: every place the user goes (a screen, a passage, a book's chapter, a word
   // studied, a search) is pushed here, and back/forward restore one.
@@ -601,6 +721,10 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const curPlace = useRef<Place | null>(null);
   const [, bump] = useState(0);
   const [journal, setJournal] = useState<JournalEntry[]>([]);
+  /** The folder whose journal has been read. Sync waits until it is the folder Settings names: before
+   *  that the journal is empty only because it hasn't been read, and an empty journal would be taken for
+   *  every entry deleted (which happened once, on a hot reload in development). */
+  const [journalLoadedFor, setJournalLoadedFor] = useState<string | null>(null);
   const [defaultDir, setDefaultDir] = useState("");
   const wordStudy = nav.word ?? null;
   const [journalSeed, setJournalSeed] = useState<JournalSeed | null>(null);
@@ -619,9 +743,9 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     // "midnight" was a trial of the GitHub palette that became Dark; a setting saved then still means dark.
-    const t = (settings.theme as string) === "midnight" ? "dark" : settings.theme;
-    if (t === "auto") document.documentElement.removeAttribute("data-theme");
-    else document.documentElement.setAttribute("data-theme", t);
+    const theme = (settings.theme as string) === "midnight" ? "dark" : settings.theme;
+    if (theme === "auto") document.documentElement.removeAttribute("data-theme");
+    else document.documentElement.setAttribute("data-theme", theme);
     document.documentElement.style.setProperty("--read-size", `${settings.readSize}px`);
     // Headings (--display) follow the reading font too, so the whole app changes with it.
     const stack = READ_FONTS[settings.readFont]?.stack ?? READ_FONTS.atkinson.stack;
@@ -629,38 +753,104 @@ export function AppProvider({ children }: { children: ReactNode }) {
     document.documentElement.style.setProperty("--display", stack);
   }, [settings.theme, settings.readSize, settings.readFont]);
   useEffect(() => {
+    setLang(settings.language);
+    // Rust needs the tag too: tray reminders and update notices are worded there (src-tauri/src/i18n.rs).
+    void invoke("set_language", { lang: settings.language }).catch(() => {});
+  }, [settings.language]);
+  useEffect(() => {
     document.documentElement.classList.toggle("hide-hl", settings.showHighlights === false);
   }, [settings.showHighlights]);
 
-  const journalDir = settings.journalDir || defaultDir;
+  // Settings couldn't be read: the folder it names isn't known, so the journal is neither read nor
+  // written (the default folder would be the wrong one, and a journal there would start afresh).
+  const settingsFailed = f1;
+  const journalDir = settingsFailed ? "" : settings.journalDir || defaultDir;
+  const [journalReadError, setJournalReadError] = useState<string | null>(null);
+  const journalError = settingsFailed
+    ? t("Couldn't read Settings, so the journal's folder isn't known. The journal isn't shown or saved until the app is restarted.")
+    : journalReadError;
+  /** The journal as it is now, ahead of React's state: a save changes it at once, and sync reads it. */
+  const journalNow = useRef<JournalEntry[]>([]);
+  const putJournal = useCallback((f: (js: JournalEntry[]) => JournalEntry[]) => {
+    journalNow.current = f(journalNow.current);
+    setJournal(journalNow.current);
+  }, []);
   // Only the latest listing is kept: at startup the default folder's can arrive after the chosen one's.
   const journalSeq = useRef(0);
   /** The journal files' fingerprint as last seen, so a save made here isn't mistaken for an edit elsewhere. */
   const journalStamp = useRef<string | null>(null);
+  /** Bumped when a write here notes the new fingerprint, so a check begun before it can't put back an older one. */
+  const stampSeq = useRef(0);
+  /** Journal writes waiting or under way (saves, deletes, a sync's): the files aren't read back meanwhile. */
+  const journalWriting = useRef(0);
+  const reloadAfter = useRef(false);
+  const journalQueue = useRef<Promise<unknown>>(Promise.resolve());
   const reloadJournal = useCallback(async () => {
     if (!journalDir) return;
+    // Not while writing: the listing could miss a write under way. Once, after.
+    if (journalWriting.current) {
+      reloadAfter.current = true;
+      return;
+    }
     const n = ++journalSeq.current;
     try {
       const js = await api.journalList(journalDir);
-      if (n === journalSeq.current) setJournal(js);
+      if (journalWriting.current) reloadAfter.current = true;
+      else if (n === journalSeq.current) {
+        putJournal(() => js);
+        setJournalLoadedFor(journalDir);
+        setJournalReadError(null);
+      }
     } catch (e) {
       console.error(e);
+      if (n === journalSeq.current)
+        setJournalReadError(t("Couldn't read the journal: {error}", { error: String(e).replace(/^Error: /, "") }));
     }
-  }, [journalDir]);
+  }, [journalDir, putJournal]);
+  const reloadRef = useRef(reloadJournal);
+  reloadRef.current = reloadJournal;
+  /** Runs a journal write after those before it, so a save and a sync's writes never cross. */
+  const journalWrite = useCallback(<T,>(f: () => Promise<T>): Promise<T> => {
+    journalWriting.current++;
+    const run = journalQueue.current.then(f).finally(() => {
+      if (--journalWriting.current === 0 && reloadAfter.current) {
+        reloadAfter.current = false;
+        reloadRef.current();
+      }
+    });
+    journalQueue.current = run.catch(() => {});
+    return run;
+  }, []);
+  journalWritten = () => journalQueue.current;
+  /** Before a write here: if the files changed elsewhere since last seen (the window was hidden, so they
+   *  weren't checked), they're read again once the writes are done, as the write's own fingerprint would
+   *  otherwise hide that change. */
+  const changedElsewhere = async (dir: string) => {
+    const st = await api.journalStamp(dir).catch(() => null);
+    if (st !== null && journalStamp.current !== null && st !== journalStamp.current) reloadAfter.current = true;
+  };
+  /** The files' fingerprint after a write here, so it isn't taken for an edit elsewhere. */
+  const noteStamp = async (dir: string) => {
+    const n = ++stampSeq.current;
+    const st = await api.journalStamp(dir).catch(() => null);
+    if (st !== null && n === stampSeq.current) journalStamp.current = st;
+  };
   useEffect(() => {
     reloadJournal();
   }, [reloadJournal]);
-  // Edits made elsewhere (Obsidian) are picked up: the files are checked every few seconds while
+  // Edits made elsewhere (in a notes app) are picked up: the files are checked every few seconds while
   // the window is showing, and at once when it comes back to the front.
   useEffect(() => {
     if (!journalDir) return;
     let dead = false;
     journalStamp.current = null;
     const check = async () => {
-      if (document.visibilityState === "hidden") return;
+      if (document.visibilityState === "hidden" || journalWriting.current) return;
+      const n = stampSeq.current;
       try {
         const s = await api.journalStamp(journalDir);
-        if (dead) return;
+        // A write here since began: its own fingerprint is the newer one.
+        if (dead || n !== stampSeq.current || journalWriting.current) return;
         if (journalStamp.current !== null && s !== journalStamp.current) reloadJournal();
         journalStamp.current = s;
       } catch {
@@ -687,6 +877,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const lexicon = find("lexicon", ["strong"], (m) => /strong/i.test(m.title));
   const concordance = find("lexicon", ["kjc"], (m) => /concordance/i.test(m.title));
   const tsk = find("commentary", ["tsk"], (m) => /treasury/i.test(m.title));
+  const openbible = find("commentary", ["openbible_xref"], (m) => /cross-ref/i.test(m.title));
+  const xrefs = useMemo(() => [tsk, openbible].filter((x): x is string => !!x), [tsk, openbible]);
 
   // Fall back to the first Bible if the saved one is gone.
   useEffect(() => {
@@ -694,6 +886,9 @@ export function AppProvider({ children }: { children: ReactNode }) {
       setSettings((s) => ({ ...s, bible: bibles[0].id }));
   }, [settingsLoaded, bibles, settings.bible, setSettings]);
 
+  // Moving to another language takes its Bible with it: the first of the target language in the
+  // picker's order — the most popular one the library has. Only on a change; startup keeps the
+  // saved Bible, and a language with no Bible in the library changes nothing.
   // A Claude model saved before the aliases ("claude-sonnet-5") becomes its family's ("claude:sonnet").
   useEffect(() => {
     if (settingsLoaded && claudeAlias(settings.model) !== settings.model) setSettings((s) => ({ ...s, model: claudeAlias(s.model) }));
@@ -711,9 +906,36 @@ export function AppProvider({ children }: { children: ReactNode }) {
       off.then((f) => f()).catch(() => {});
     };
   }, []);
+
+  // Moving to another language takes its Bible with it: the first of the target language in the
+  // picker's order — the most popular one the library has. Only on a change; startup keeps the
+  // saved Bible, and a language with no Bible in the library changes nothing. A Bible picked for
+  // this session only is dropped, so the new default shows. Clicking a Recent entry names the
+  // Bible to take instead (recentBible), so the passage comes back in the translation it was read in.
+  const langBefore = useRef<Lang | null>(null);
+  const recentBible = useRef<string | null>(null);
+  useEffect(() => {
+    if (!settingsLoaded) return;
+    const was = langBefore.current;
+    langBefore.current = settings.language;
+    if (was === null || was === settings.language) return;
+    const want = recentBible.current;
+    recentBible.current = null;
+    const first = (want && bibles.find((b) => b.id === want)) || firstBibleFor(bibles, settings.language);
+    if (first) {
+      setSettings((s) => ({ ...s, bible: first.id }));
+      setSessionBible(null);
+    }
+  }, [settingsLoaded, settings.language, bibles, setSettings]);
+  // Compare's columns for the current place when they aren't the saved ones (Place.compare).
+  const [placeCompare, setPlaceCompare] = useState<string[] | null>(null);
   const view = useMemo(
-    () => (sessionBible && sessionBible !== settings.bible ? { ...settings, bible: sessionBible } : settings),
-    [settings, sessionBible],
+    () => ({
+      ...settings,
+      ...(sessionBible && sessionBible !== settings.bible ? { bible: sessionBible } : {}),
+      ...(placeCompare ? { compare: placeCompare } : {}),
+    }),
+    [settings, sessionBible, placeCompare],
   );
 
   // Each place remembers its Bible, so back after switching to a favourite translation returns to
@@ -723,6 +945,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const here = (): Place => ({ screen, loc: nav.loc, doc: nav.doc, word: wordStudy, search: searchFor, bible: bibleNow.current });
   const show = (pl: Place) => {
     curPlace.current = pl;
+    setPlaceCompare(pl.compare ?? null);
     if (pl.bible && pl.bible !== bibleNow.current && bibles.some((b) => b.id === pl.bible)) {
       bibleNow.current = pl.bible;
       setSessionBible(pl.bible === settings.bible ? null : pl.bible);
@@ -736,7 +959,9 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const navigate = (patch: Partial<Place>, replace = false) => {
     const h = hist.current;
     const cur = curPlace.current ?? here();
-    const next: Place = { ...cur, bible: bibleNow.current, scroll: undefined, ...patch };
+    // A one-off set of Compare columns lasts while the user stays in Compare (turning pages), not beyond.
+    const keep = cur.compare && (patch.screen ?? cur.screen) === "compare" && cur.screen === "compare";
+    const next: Place = { ...cur, bible: bibleNow.current, scroll: undefined, compare: keep ? cur.compare : undefined, ...patch };
     if (samePlace(next, h.stack[h.i] ?? cur) && samePlace(next, cur)) return;
     if (replace && h.i >= 0) h.stack[h.i] = next;
     else {
@@ -755,9 +980,34 @@ export function AppProvider({ children }: { children: ReactNode }) {
     a.doc || b.doc ? a.doc?.module === b.doc?.module && a.doc?.title === b.doc?.title : a.book === b.book && a.chapter === b.chapter;
   const addRecent = (r: Recent) => setNav((n) => ({ ...n, recent: [r, ...n.recent.filter((x) => !sameRecent(x, r))].slice(0, 50) }));
 
-  const open = (l: Loc, s?: Screen, replace = false) => {
-    addRecent({ book: l.book, chapter: l.chapter, ...(l.verse ? { verse: l.verse, to: l.to } : {}), at: new Date().toISOString() });
+  const open = (l: Loc, s?: Screen, replace = false, seen?: { lang: Lang; bible: string }) => {
+    addRecent({
+      book: l.book,
+      chapter: l.chapter,
+      ...(l.verse ? { verse: l.verse, to: l.to } : {}),
+      at: new Date().toISOString(),
+      lang: seen?.lang ?? settings.language,
+      bible: seen?.bible ?? bibleNow.current,
+    });
     navigate({ loc: l, doc: null, ...(s ? { screen: s } : {}) }, replace);
+  };
+
+  /** Opens a Recent passage back the way it was read: its language and, if the library still has
+   *  it, its Bible; otherwise that language's usual Bible, as any language change brings. */
+  const openRecent = (r: Recent) => {
+    const lang = r.lang ?? settings.language;
+    const bible = r.bible && bibles.some((b) => b.id === r.bible) ? r.bible : undefined;
+    if (lang !== settings.language) {
+      recentBible.current = bible ?? null;
+      setSettings((s) => ({ ...s, language: lang }));
+    } else if (bible && bible !== bibleNow.current) setSessionBible(bible === settings.bible ? null : bible);
+    open(
+      { book: r.book, chapter: r.chapter, verse: r.verse, to: r.to },
+      "read",
+      false,
+      // What the re-added entry records: the Bible that will actually show, once the language settles.
+      { lang, bible: bible ?? (lang !== settings.language ? firstBibleFor(bibles, lang)?.id : undefined) ?? bibleNow.current },
+    );
   };
 
   // Seed the history with where the reader was last time, once the saved place has loaded.
@@ -801,10 +1051,256 @@ export function AppProvider({ children }: { children: ReactNode }) {
       undo ? 6000 : 2600,
     );
   }, []);
-  const readFailed = [f1, f2, f3, f4, f5, f6].some(Boolean);
+  const readFailed = [f1, f2, f3, f4, f5, f6, f7].some(Boolean);
   useEffect(() => {
-    if (readFailed) toast("Couldn't read your saved data — changes this session won't be saved");
+    if (readFailed) toast(t("Couldn't read your saved data — changes this session won't be saved"));
   }, [readFailed, toast]);
+
+  // Sync with the phone app (syncHub.ts, sync.ts; the server is sync.rs). The ledger notes when each
+  // synced thing last changed here, so a newer change on a phone wins and an older one doesn't.
+  const ledger = useRef<Ledger | null>(null);
+  const ledgerLoading = useRef(false);
+  /** The ledger couldn't be read: nothing syncs until it can, rather than start afresh over it. */
+  const ledgerFailed = useRef(false);
+  /** The journal folder the ledger's journal entries are from; they're forgotten when it changes. */
+  const ledgerDir = useRef<string | null>(null);
+  /** What was here at the last stamp: something gone since was removed here (a sync's own changes reset it). */
+  const seen = useRef<Record<string, unknown> | null>(null);
+  /** Removed here on purpose since the last stamp; only these are synced as removed (the journal's from
+   *  deleteEntry alone, as an entry missing from the files may only be unread). */
+  const removedHere = useRef(new Set<string>());
+  const webDevotionals = settings.webDevotionals;
+  const synced = useRef<Synced>({ bookmarks, highlights, docAt: nav.docAt, plans, recent: nav.recent, journal, prayer, webDevotionals });
+  synced.current = { bookmarks, highlights, docAt: nav.docAt, plans, recent: nav.recent, journal, prayer, webDevotionals };
+  const syncedNow = (): Synced => ({ ...synced.current, journal: journalNow.current });
+  const journalLoaded = settingsLoaded && !!journalDir && journalLoadedFor === journalDir;
+  // Not when saved data couldn't be read: what's here would be taken for everything removed.
+  const syncReady = bookmarksLoaded && highlightsLoaded && navLoaded && plansLoaded && prayerLoaded && journalLoaded && !readFailed;
+  const syncReadyRef = useRef(false);
+  syncReadyRef.current = syncReady;
+  const readFailedRef = useRef(readFailed);
+  readFailedRef.current = readFailed;
+  const journalDirRef = useRef(journalDir);
+  journalDirRef.current = journalDir;
+  const ledgerTimer = useRef<number | undefined>(undefined);
+  const writeLedger = useCallback(async () => {
+    window.clearTimeout(ledgerTimer.current);
+    ledgerTimer.current = undefined;
+    if (ledger.current) await api.storeWrite("sync-ledger", ledger.current).catch((e) => console.error("sync ledger", e));
+  }, []);
+  const saveLedger = () => {
+    window.clearTimeout(ledgerTimer.current);
+    ledgerTimer.current = window.setTimeout(writeLedger, 500);
+  };
+  useEffect(() => onFlush(() => (ledgerTimer.current !== undefined ? writeLedger() : undefined)), [writeLedger]);
+  /** Brings the ledger up to date with what's here; false if it can't be (not read, or the journal unread). */
+  const stampNow = (): boolean => {
+    const l = ledger.current;
+    if (!l || ledgerFailed.current) return false;
+    const cur = syncedNow();
+    const now = itemsOf(cur);
+    let base = l;
+    const dir = journalDirRef.current;
+    if (ledgerDir.current !== dir) {
+      // Another journal folder: the entries the ledger knew are another journal's, so they're forgotten
+      // (neither removed here nor sent), and this folder's are new.
+      if (ledgerDir.current !== null) {
+        base = Object.fromEntries(Object.entries(l).filter(([k]) => !k.startsWith("j|")));
+        console.error("sync: the journal's folder changed; its entries are taken as new");
+      }
+      ledgerDir.current = dir;
+      api.storeWrite("sync-ledger-dir", dir).catch((e) => console.error("sync ledger", e));
+    }
+    if (journalVanished(base, cur.journal)) return false;
+    if (seen.current) for (const k of removedKeys(seen.current, now, (k) => k.startsWith("j|"))) removedHere.current.add(k);
+    seen.current = now;
+    ledger.current = stamp(forgetVanished(base, now), now, removedHere.current);
+    removedHere.current.clear();
+    saveLedger();
+    return true;
+  };
+  const stampRef = useRef(stampNow);
+  stampRef.current = stampNow;
+  useEffect(() => {
+    if (!syncReady) return;
+    if (ledger.current || ledgerFailed.current) {
+      stampNow();
+      return;
+    }
+    if (ledgerLoading.current) return;
+    ledgerLoading.current = true;
+    Promise.all([api.storeRead<Ledger>("sync-ledger"), api.storeRead<string>("sync-ledger-dir").catch(() => null)]).then(
+      ([l, d]) => {
+        ledgerDir.current = typeof d === "string" ? d : null;
+        if (l && typeof l === "object") ledger.current = l;
+        else {
+          // Never synced: what's here is stamped as of long ago, so a phone's own values win the first sync.
+          const now = itemsOf(syncedNow());
+          seen.current = now;
+          ledger.current = stamp({}, now, new Set(), 0);
+        }
+        stampRef.current();
+      },
+      (e) => {
+        // Not taken for empty: that would send everything here as new and lose nothing, but a ledger that
+        // can't be read may be one a retry reads, and its removals would be lost.
+        ledgerFailed.current = true;
+        console.error("sync: couldn't read the sync ledger; not syncing", e);
+      },
+    );
+  }, [syncReady, bookmarks, highlights, nav.docAt, plans, journal, prayer, webDevotionals]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => {
+    /** A sync that didn't happen, and why; `red` when it needs the user rather than another try (shown so in
+     *  Settings and on the phone). */
+    const fail = (rid: number, error: string, red = false) => invoke("sync_reply", { rid, merged: { error, red } }).catch(() => {});
+    // One at a time, and in turn with the journal's saves: a copy of the bookmarks, highlights and plans
+    // files first (once a day), then the answer.
+    const un = listen<{ rid: number; payload: unknown }>("sync-request", ({ payload: { rid, payload: theirs } }) => {
+      journalWrite(() =>
+        api
+          .dataBackup()
+          .catch((e) => console.error("sync backup", e))
+          .then(() => answer(rid, theirs)),
+      ).catch((e) => {
+        console.error("sync", e);
+        fail(rid, t("The computer couldn't sync."));
+      });
+    });
+    const answer = async (rid: number, raw: unknown) => {
+      const checked = checkPayload(raw);
+      if (!checked) return fail(rid, t("The computer couldn't read what the phone sent."));
+      if (checked.dropped.length)
+        console.error(`sync: dropped ${checked.dropped.length} malformed items from a phone (${checked.dropped.slice(0, 5).join(", ")})`);
+      // A phone whose clock is ahead can't stamp its changes later than now.
+      const at = Date.now();
+      const theirs: Payload = {
+        ...checked.payload,
+        items: clamp(checked.payload.items, at),
+        recent: checked.payload.recent.map((p) => (p.at > at ? { ...p, at } : p)),
+      };
+      if (ledgerFailed.current) return fail(rid, t("The computer couldn't read its sync records, so nothing was synced."), true);
+      if (readFailedRef.current) return fail(rid, t("The computer couldn't read its saved data, so nothing was synced."), true);
+      if (!ledger.current || !syncReadyRef.current)
+        return fail(rid, t("Two-edged Sword on the computer is still starting. Try again in a moment."));
+      // Changed in another app while the window was hidden (and so not checked): read again first, so the
+      // sync goes from what's in the files.
+      const jdir = journalDirRef.current;
+      const st = jdir ? await api.journalStamp(jdir).catch(() => null) : null;
+      if (jdir && st !== null && journalStamp.current !== null && st !== journalStamp.current) {
+        try {
+          const js = await api.journalList(jdir);
+          ++journalSeq.current;
+          putJournal(() => js);
+          journalStamp.current = st;
+        } catch (e) {
+          console.error("sync: reading the journal", e);
+          return fail(rid, t("The computer couldn't read its journal, so nothing was synced."), true);
+        }
+      }
+      if (!stampRef.current() || !ledger.current)
+        return fail(rid, t("The computer couldn't read its journal, so nothing was synced."), true);
+      const cur = syncedNow();
+      const now = itemsOf(cur);
+      const mine = syncPayload(ledger.current, now, placesOf(cur.recent));
+      // A phone without the journal neither sends entries nor gets them; the computer's stay as they are.
+      // A result that would remove many of one kind (a phone that lost them) is refused, and they go back.
+      const { merged, refused } = refuseMassRemoval(
+        now,
+        merge(mine, {
+          ...theirs,
+          items: (theirs.prayer ? (x: Items) => x : withoutPrayer)(
+            theirs.journal ? keepBoth(mine.items, theirs) : withoutJournal(theirs.items),
+          ),
+        }),
+      );
+      if (refused.size) console.error(`sync: a phone would have removed many ${[...refused].join(", ")}; kept`);
+      const done = settle(merged);
+      const next = fromItems(done.now, merged.recent, cur, uid);
+      // Journal entries the phone added, changed or removed, written to the journal's files. Only an entry
+      // the phone itself removed is deleted here, never one this computer's own ledger had down as
+      // removed, and never more than a few in one sync: anything else is kept, and syncs back as it is.
+      const dir = journalDirRef.current;
+      const was = new Map(cur.journal.map((e) => [e.id, e]));
+      const writes: { id: string; run: () => Promise<void> }[] = [];
+      if (dir) {
+        const ids = new Set(next.journal.map((e) => e.id));
+        const gone = cur.journal.filter((e) => !ids.has(e.id));
+        const theyRemoved = gone.filter((e) => theirs.journal && theirs.items[entryKey(e.id)]?.del);
+        const removing = theyRemoved.length <= MAX_SYNC_DELETES ? theyRemoved : [];
+        if (theyRemoved.length > MAX_SYNC_DELETES)
+          console.error(`sync: a phone removed ${theyRemoved.length} journal entries; none were deleted`);
+        const kept = gone.filter((e) => !removing.includes(e));
+        next.journal = [...next.journal, ...kept].sort((a, b) => b.created.localeCompare(a.created));
+        for (const e of next.journal)
+          if (stable(was.get(e.id)) !== stable(e)) writes.push({ id: e.id, run: () => api.journalSave(dir, e) });
+        for (const e of removing) writes.push({ id: e.id, run: () => api.journalDelete(dir, e.id) });
+      }
+      // Only if sync.rs is still waiting for this answer: once it has told the phone the sync failed,
+      // nothing here changes (the phone tries again, and would otherwise get a second copy of its edits).
+      if (!(await invoke<boolean>("sync_claim", { rid }).catch(() => false))) return;
+      // The files first, then what's kept here: if a write fails, the ledger stays as it was and the phone
+      // is told, so it tries again rather than take the sync for done.
+      const skipped = new Set<string>();
+      if (writes.length) {
+        ++journalSeq.current;
+        try {
+          // A copy of the files first (journal-backups in the app's data folder): once a day, and always
+          // before a sync that changes many entries. If it can't be made, nothing is written.
+          await changedElsewhere(dir);
+          await api.journalBackup(dir, writes.length > 20);
+          for (const w of writes) {
+            // Changed here since this sync began (a save can't be under way, but a reload can have landed):
+            // what's here now is kept, and syncs as the newer.
+            if (journalNow.current.find((e) => e.id === w.id) !== was.get(w.id)) skipped.add(w.id);
+            else await w.run();
+          }
+        } catch (e) {
+          console.error("sync: writing the journal", e);
+          reloadAfter.current = true;
+          await noteStamp(dir);
+          return fail(
+            rid,
+            t("The computer couldn't save its journal, so the sync wasn't finished: {error}", { error: String(e).replace(/^Error: /, "") }),
+            true,
+          );
+        }
+        ++journalSeq.current;
+        await noteStamp(dir);
+      }
+      if (skipped.size)
+        next.journal = [...next.journal.filter((e) => !skipped.has(e.id)), ...journalNow.current.filter((e) => skipped.has(e.id))].sort(
+          (a, b) => b.created.localeCompare(a.created),
+        );
+      ledger.current = done.ledger;
+      seen.current = itemsOf(next);
+      await writeLedger();
+      setBookmarks(() => next.bookmarks);
+      setHighlights(() => next.highlights);
+      setNav((n) => ({ ...n, docAt: next.docAt, recent: next.recent }));
+      setPlans(() => next.plans);
+      setPrayer(() => next.prayer);
+      setSettings((s) => ({ ...s, webDevotionals: next.webDevotionals }));
+      putJournal(() => next.journal);
+      // Seen by the next answer at once, before React renders.
+      synced.current = { ...next };
+      // What changed each way, for Settings (sync.rs keeps it) and the phone's own line.
+      const differ = (a: Record<string, unknown>, b: Record<string, unknown>) =>
+        new Set([...Object.keys(a), ...Object.keys(b)].filter((k) => stable(a[k]) !== stable(b[k]))).size;
+      const theyHad = Object.fromEntries(Object.entries(theirs.items).flatMap(([k, e]): [string, unknown][] => (e.del ? [] : [[k, e.v]])));
+      const theyGet = Object.fromEntries(
+        Object.entries(done.now).filter(([k]) => (theirs.journal || !k.startsWith("j|")) && (theirs.prayer || !isPrayerKey(k))),
+      );
+      const stats = { sent: differ(theyHad, theyGet), received: differ(now, seen.current) };
+      const out: Payload = { ...merged, serverNow: Date.now() + 1, stats };
+      // The journal and the prayer list only go to a phone that syncs them, and the reply says this computer does.
+      const withJ: Payload = theirs.journal ? { ...out, journal: true } : { ...out, items: withoutJournal(out.items) };
+      const reply: Payload = theirs.prayer ? { ...withJ, prayer: true } : { ...withJ, items: withoutPrayer(withJ.items) };
+      invoke("sync_reply", { rid, merged: reply }).catch(() => {});
+    };
+    return () => {
+      un.then((u) => u());
+    };
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   const value: Ctx = {
     lib,
@@ -814,13 +1310,22 @@ export function AppProvider({ children }: { children: ReactNode }) {
     lexicon,
     concordance,
     tsk,
-    rescan: async (esword) => {
-      const l = await api.rescan(typeof esword === "boolean" ? esword : settings.readEsword);
+    xrefs,
+    rescan: async (esword, eswordCopies) => {
+      const l = await api.rescan(typeof esword === "boolean" ? esword : settings.readEsword, eswordCopies ?? settings.eswordCopies);
       forgetSizes(); // a Bible's chapters are read again: it may be another copy now
       setLib(l);
     },
     settings: view,
-    set: ({ bible, ...rest }) => {
+    set: ({ bible, compare, ...other }) => {
+      const rest: Partial<Settings> = other;
+      // In a one-off Compare, its columns change, not the saved ones.
+      if (compare !== undefined && curPlace.current?.compare) {
+        setPlaceCompare(compare);
+        const h = hist.current;
+        if (h.i >= 0) h.stack[h.i] = { ...h.stack[h.i], compare };
+        curPlace.current = { ...curPlace.current, compare };
+      } else if (compare !== undefined) rest.compare = compare;
       if (bible !== undefined) {
         setSessionBible(bible);
         bibleNow.current = bible;
@@ -838,6 +1343,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
     screen,
     go: (s) => navigate({ screen: s }),
     // Same passage in another translation: the verse at the top of the column stays at the top.
+    compareWith: (ids) => navigate({ screen: "compare", compare: ids }),
     openBible: (id) => {
       const at = topVerse();
       navigate({ bible: id });
@@ -845,6 +1351,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
     },
     loc: nav.loc,
     open,
+    openRecent,
     back: () => moveHist(-1),
     forward: () => moveHist(1),
     canBack: hist.current.i > 0,
@@ -903,22 +1410,40 @@ export function AppProvider({ children }: { children: ReactNode }) {
     },
     journal,
     journalDir,
+    journalError,
     // A save or delete updates the one entry here rather than reading the whole journal again
-    // (thousands of entries, on every pause in typing), and notes the files' new fingerprint.
-    saveEntry: async (e) => {
-      await api.journalSave(journalDir, e);
-      ++journalSeq.current; // a reload already under way would bring back the old copy
-      setJournal((js) => [e, ...js.filter((x) => x.id !== e.id)].sort((a, b) => b.created.localeCompare(a.created)));
-      journalStamp.current = await api.journalStamp(journalDir).catch(() => journalStamp.current);
+    // (thousands of entries, on every pause in typing), and notes the files' new fingerprint. Both wait
+    // their turn with the other journal writes (journalWrite).
+    saveEntry: (e) => {
+      const dir = journalDir;
+      if (!dir) return Promise.reject(new Error(journalError ?? t("The journal's folder isn't known yet.")));
+      return journalWrite(async () => {
+        ++journalSeq.current; // a reload already under way would bring back the old copy
+        await changedElsewhere(dir);
+        await api.journalSave(dir, e);
+        ++journalSeq.current;
+        putJournal((js) => [e, ...js.filter((x) => x.id !== e.id)].sort((a, b) => b.created.localeCompare(a.created)));
+        await noteStamp(dir);
+      });
     },
-    deleteEntry: async (id) => {
-      await api.journalDelete(journalDir, id);
-      ++journalSeq.current;
-      setJournal((js) => js.filter((x) => x.id !== id));
-      journalStamp.current = await api.journalStamp(journalDir).catch(() => journalStamp.current);
+    deleteEntry: (id) => {
+      const dir = journalDir;
+      if (!dir) return Promise.reject(new Error(journalError ?? t("The journal's folder isn't known yet.")));
+      return journalWrite(async () => {
+        ++journalSeq.current;
+        await changedElsewhere(dir);
+        await api.journalDelete(dir, id);
+        ++journalSeq.current;
+        // Deleted on purpose: the one way a journal entry is synced as removed.
+        removedHere.current.add(entryKey(id));
+        putJournal((js) => js.filter((x) => x.id !== id));
+        await noteStamp(dir);
+      });
     },
     plans,
     setPlans,
+    prayer,
+    setPrayer: (f) => setPrayer((l) => f(readPrayer(l))),
     plansReady: settingsLoaded && plansLoaded,
     chats,
     setChats,
@@ -959,7 +1484,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
         gone = bookmarks[i];
       setBookmarks((bs) => bs.filter((b) => b.id !== id));
       if (gone)
-        toast("Bookmark removed", () =>
+        toast(t("Bookmark removed"), () =>
           setBookmarks((bs) => (bs.some((b) => b.id === id) ? bs : [...bs.slice(0, i), gone, ...bs.slice(i)])),
         );
     },
@@ -968,7 +1493,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
         gone = nav.recent[i];
       setNav((n) => ({ ...n, recent: n.recent.filter((x) => !sameRecent(x, r)) }));
       if (gone)
-        toast("Removed from Recent", () =>
+        toast(t("Removed from Recent"), () =>
           setNav((n) => ({
             ...n,
             recent: n.recent.some((x) => sameRecent(x, gone)) ? n.recent : [...n.recent.slice(0, i), gone, ...n.recent.slice(i)],

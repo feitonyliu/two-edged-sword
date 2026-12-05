@@ -1,18 +1,21 @@
 // Copyright © 2026 Wayne Davies. Free software under the GNU General Public License, version 3 or later.
 // SPDX-License-Identifier: GPL-3.0-or-later. See LICENSE in the project root.
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { api, Verse } from "./api";
 import { AskPanel, useAskOpener, withheld } from "./Ask";
-import { apocryphaName, book, BookSizes, fmtRef, isApocrypha, Ref, stepChapter } from "./bible";
+import { apocryphaName, BookSizes, fmtRef, isApocrypha, Ref, stepChapter } from "./bible";
 import { plainText, Token, tokenize } from "./esword";
+import { t } from "./i18n";
 import { Icon } from "./icons";
 import { VerseText, WordPick } from "./Read";
+import { useListenKey, usePlayer } from "./speech";
 import { BibleSelect, RefButton, SearchField, Topbar } from "./Shell";
 import { useApp } from "./state";
-import { ApoPill, bibleSizes, Popover, RefPicker, SearchList, SideNav, Switch } from "./ui";
+import { ApoPill, bibleSizes, Popover, RefPicker, scrollToThird, SearchList, SideNav, Switch } from "./ui";
 import { WordLookup } from "./WordLookup";
 import { useAssistant } from "./assistant";
+import { bookName } from "./booknames";
 
 const norm = (s: string) => s.toLowerCase().replace(/[’']/g, "'");
 
@@ -39,25 +42,35 @@ function diffWords(a: string[], b: string[]): Set<number> {
   return out;
 }
 
-function Marked({
+/** A verse in one column; drawn again only when its props change (not for every word read aloud elsewhere). */
+const Marked = memo(function Marked({
   tokens,
   diff,
   red,
   showNums,
-  onWord,
+  onPick,
+  verse,
+  bible,
   activeWi,
+  speakingChar,
 }: {
+  /** Reading aloud: the character being read in this verse, to mark its word as the reader does. */
+  speakingChar?: number;
   tokens: Token[];
   diff: Set<number> | null;
   red: boolean;
   showNums: boolean;
-  onWord: (t: Token, el: HTMLElement) => void;
+  /** A word clicked, with the verse and Bible it is in. */
+  onPick: (t: Token, el: HTMLElement, verse: number, bible: string) => void;
+  verse: number;
+  bible: string;
   activeWi?: number;
 }) {
+  const onWord = useCallback((t: Token, el: HTMLElement) => onPick(t, el, verse, bible), [onPick, verse, bible]);
   // Numbers are drawn here, without their G/H, whether or not the verse has differences, so every
   // verse in a column looks the same (VerseText writes them in full).
   if ((!diff || !diff.size) && !showNums)
-    return <VerseText tokens={tokens} red={red} showNums={showNums} onWord={onWord} activeWi={activeWi} />;
+    return <VerseText tokens={tokens} red={red} showNums={showNums} onWord={onWord} activeWi={activeWi} speakingChar={speakingChar} />;
   return (
     <>
       {tokens.map((t, i) => {
@@ -67,12 +80,13 @@ function Marked({
               {t.italic ? <i className="added">{t.text}</i> : t.text}
             </span>
           );
-        const d = !!diff?.has(t.wi);
+        const speaking = speakingChar !== undefined && speakingChar >= t.at && speakingChar < t.at + t.text.length;
+        const d = !!diff?.has(t.wi) && !speaking;
         return (
           <span key={i}>
             <span
-              className={`w ${t.red && red ? "red" : ""} ${activeWi === t.wi ? "on" : ""}`}
-              style={d ? { background: "var(--hl-gold)", borderRadius: 3, padding: "0 2px" } : undefined}
+              className={`w ${t.red && red ? "red" : ""} ${activeWi === t.wi ? "on" : ""} ${speaking ? "speaking" : ""}`}
+              style={d ? { background: "var(--hl-yellow)", borderRadius: 3, padding: "0 2px" } : undefined}
               onClick={(e) => {
                 e.stopPropagation();
                 onWord(t, e.currentTarget);
@@ -96,7 +110,7 @@ function Marked({
       })}
     </>
   );
-}
+});
 
 export function CompareScreen({ openPalette }: { openPalette: () => void }) {
   const app = useApp();
@@ -112,9 +126,41 @@ export function CompareScreen({ openPalette }: { openPalette: () => void }) {
   useAskOpener(() => setAsk(true));
   const canAsk = useAssistant().available;
   const [word, setWord] = useState<(WordPick & { bible: string }) | null>(null);
+  const pickWord = useCallback(
+    (tok: Token, el: HTMLElement, verse: number, bible: string) => setWord({ token: tok, verse, rect: el.getBoundingClientRect(), bible }),
+    [],
+  );
   const [picker, setPicker] = useState<DOMRect | null>(null);
   const [sel, setSel] = useState<number | null>(loc.verse ?? null);
   const scroller = useRef<HTMLDivElement>(null);
+  // Reading aloud, as in the reader: the reading Bible's chapter from the selected verse, the verse being
+  // read followed, its word marked in that Bible's column (the KJV's for the KJV+, the same text), and on
+  // into the next chapter.
+  const player = usePlayer();
+  const ps = player.state;
+  const readBible = settings.bible;
+  const reading = ps.on && !ps.doc && ps.bible === readBible && ps.book === loc.book && ps.chapter === loc.chapter;
+  const listen = (from?: number) => player.play(readBible, loc.book, loc.chapter, from ?? sel ?? undefined);
+  useListenKey(() => listen());
+  useEffect(() => {
+    if (!reading) return;
+    setSel(ps.verse);
+    if (!ps.paused) scrollToThird(scroller.current?.querySelector(`[data-v="${ps.verse}"]`));
+  }, [reading, ps.verse]); // eslint-disable-line react-hooks/exhaustive-deps
+  const lastPlayed = useRef<[number, number] | null>(null);
+  useEffect(() => {
+    const prev = lastPlayed.current;
+    lastPlayed.current = [ps.book, ps.chapter];
+    if (
+      ps.on &&
+      !ps.doc &&
+      ps.bible === readBible &&
+      (ps.book !== loc.book || ps.chapter !== loc.chapter) &&
+      prev?.[0] === loc.book &&
+      prev[1] === loc.chapter
+    )
+      app.open({ book: ps.book, chapter: ps.chapter });
+  }, [ps.book, ps.chapter]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     let dead = false;
@@ -185,7 +231,10 @@ export function CompareScreen({ openPalette }: { openPalette: () => void }) {
     nc = stepChapter(loc.book, loc.chapter, 1, sizes);
   const go = (d: 1 | -1) => {
     const n = d > 0 ? nc : pc;
-    if (n) app.open({ book: n[0], chapter: n[1] });
+    if (!n) return;
+    app.open({ book: n[0], chapter: n[1] });
+    // Turning the page while it reads reads the new one, from the top.
+    if (reading) player.play(readBible, n[0], n[1], 1);
   };
   // ← and → turn the page, as in the reader.
   const goKey = useRef(go);
@@ -230,20 +279,45 @@ export function CompareScreen({ openPalette }: { openPalette: () => void }) {
       </Topbar>
       <div style={{ display: "flex", alignItems: "center", gap: 18, padding: "14px 28px 12px" }}>
         <h1 style={{ margin: 0, font: "500 30px/1 var(--display)" }}>
-          {book(loc.book).name} {loc.chapter}
+          {bookName(loc.book)} {loc.chapter}
         </h1>
         {isApocrypha(loc.book, loc.chapter) && <ApoPill title={apocryphaName(loc.book, loc.chapter)} />}
-        <div style={{ display: "flex", alignItems: "center", gap: 14, marginLeft: "auto" }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 14, marginInlineStart: "auto" }}>
           <Switch on={diff} onChange={setDiff}>
-            Highlight differences
+            {t("Highlight differences")}
           </Switch>
           <Switch on={nums} onChange={setNums}>
-            Strong's numbers
+            {t("Strong's numbers")}
           </Switch>
+          <button
+            type="button"
+            className={`ibtn ${reading ? "on" : ""}`}
+            aria-label={
+              reading
+                ? ps.paused
+                  ? t("Resume reading aloud")
+                  : t("Pause reading aloud")
+                : t("Listen to {book} {chapter} in {bible}", {
+                    book: bookName(loc.book),
+                    chapter: loc.chapter,
+                    bible: app.mod("bible", readBible)?.abbrev ?? readBible,
+                  })
+            }
+            title={
+              reading
+                ? t("Pause or resume reading aloud")
+                : sel
+                  ? t("Listen in {bible}, from verse {verse}", { bible: app.mod("bible", readBible)?.abbrev ?? readBible, verse: sel })
+                  : t("Listen in {bible}", { bible: app.mod("bible", readBible)?.abbrev ?? readBible })
+            }
+            onClick={() => (reading ? player.toggle() : listen())}
+          >
+            <Icon name="speaker" />
+          </button>
           {canAsk && (
             <button className={`btn ${ask ? "on" : ""}`} type="button" onClick={() => setAsk(!ask)}>
               <Icon name="chat" />
-              Ask
+              {t("Ask")}
             </button>
           )}
         </div>
@@ -277,15 +351,15 @@ export function CompareScreen({ openPalette }: { openPalette: () => void }) {
               </span>
               {i > 0 && diff && (
                 <span className="n" style={{ whiteSpace: "nowrap" }}>
-                  vs {app.mod("bible", cols[0])?.abbrev}
+                  {t("vs {name}", { name: app.mod("bible", cols[0])?.abbrev ?? "" })}
                 </span>
               )}
               {cols.length > 1 && (
                 <button
                   className="ibtn"
                   type="button"
-                  aria-label={`Remove ${m.abbrev}`}
-                  style={{ marginLeft: "auto" }}
+                  aria-label={t("Remove {name}", { name: m.abbrev })}
+                  style={{ marginInlineStart: "auto" }}
                   onClick={() => setCols(cols.filter((x) => x !== c))}
                 >
                   <Icon name="x" />
@@ -297,7 +371,7 @@ export function CompareScreen({ openPalette }: { openPalette: () => void }) {
         <button
           className="btn"
           type="button"
-          aria-label="Add a translation"
+          aria-label={t("Add a translation")}
           style={{
             height: 40,
             border: "1px dashed var(--dash)",
@@ -308,12 +382,12 @@ export function CompareScreen({ openPalette }: { openPalette: () => void }) {
           onClick={(e) => setAddMenu(e.currentTarget.getBoundingClientRect())}
         >
           <Icon name="plus" />
-          Add
+          {t("Add")}
         </button>
         {addMenu && (
           <Popover anchor={addMenu} onClose={() => setAddMenu(null)} width={380} style={{ padding: 0, overflow: "hidden" }}>
             <SearchList
-              placeholder="Find a translation to add"
+              placeholder={t("Find a translation to add")}
               onClose={() => setAddMenu(null)}
               onPick={(id) => {
                 setAddMenu(null);
@@ -343,19 +417,19 @@ export function CompareScreen({ openPalette }: { openPalette: () => void }) {
                   cursor: "default",
                 }}
               >
-                <div className="vn" style={{ textAlign: "left", lineHeight: "26px" }}>
+                <div className="vn" style={{ textAlign: "start", lineHeight: "26px" }}>
                   {v}
                 </div>
                 {cols.map((c, i) => {
-                  const t = toks[c]?.get(v);
-                  if (!t)
+                  const tk = toks[c]?.get(v);
+                  if (!tk)
                     return (
                       <div key={c} className="n">
                         —
                       </div>
                     );
                   const d = diffs.get(`${c}/${v}`) ?? null;
-                  const same = i > 0 && diff && d && d.size === 0 && t.filter((x) => x.word).length === baseLength;
+                  const same = i > 0 && diff && d && d.size === 0 && tk.filter((x) => x.word).length === baseLength;
                   return (
                     <div
                       key={c}
@@ -364,17 +438,24 @@ export function CompareScreen({ openPalette }: { openPalette: () => void }) {
                       style={{ font: "400 16px/1.65 var(--serif)", textWrap: "pretty" }}
                     >
                       <Marked
-                        tokens={t}
+                        tokens={tk}
                         diff={d}
                         red={settings.redLetters}
                         showNums={nums && !!app.mod("bible", c)?.strongs}
                         activeWi={word?.bible === c && word.verse === v ? word.token.wi : undefined}
-                        onWord={(tok, el) => setWord({ token: tok, verse: v, rect: el.getBoundingClientRect(), bible: c })}
+                        speakingChar={
+                          reading && ps.verse === v && settings.highlightWords && (c === readBible || `${c}+` === readBible)
+                            ? ps.char
+                            : undefined
+                        }
+                        onPick={pickWord}
+                        verse={v}
+                        bible={c}
                       />
                       {same && (
                         <div style={{ marginTop: 4 }}>
                           <span className="chip" style={{ minHeight: 20, fontSize: 11, color: "var(--muted)", cursor: "default" }}>
-                            Same as {app.mod("bible", cols[0])?.abbrev}
+                            {t("Same as {name}", { name: app.mod("bible", cols[0])?.abbrev ?? "" })}
                           </span>
                         </div>
                       )}
@@ -388,8 +469,8 @@ export function CompareScreen({ openPalette }: { openPalette: () => void }) {
           <div style={{ height: 120 }} />
         </div>
         <SideNav
-          prev={pc && { label: `Previous chapter: ${book(pc[0]).name} ${pc[1]} (←)`, go: () => go(-1) }}
-          next={nc && { label: `Next chapter: ${book(nc[0]).name} ${nc[1]} (→)`, go: () => go(1) }}
+          prev={pc && { label: t("Previous chapter: {book} {chapter} (←)", { book: bookName(pc[0]), chapter: pc[1] }), go: () => go(-1) }}
+          next={nc && { label: t("Next chapter: {book} {chapter} (→)", { book: bookName(nc[0]), chapter: nc[1] }), go: () => go(1) }}
         />
       </div>
       {ask && (
@@ -405,7 +486,7 @@ export function CompareScreen({ openPalette }: { openPalette: () => void }) {
           }}
         >
           <AskPanel
-            source="Compare"
+            source={t("Compare")}
             passage={selRef ?? { book: loc.book, chapter: loc.chapter }}
             about={selRef ? `${fmtRef(selRef)} in ${cols.map((c) => app.mod("bible", c)?.abbrev).join(", ")}` : undefined}
             context={askContext}
@@ -417,7 +498,7 @@ export function CompareScreen({ openPalette }: { openPalette: () => void }) {
                   ]
                 : []
             }
-            hint={selRef ? undefined : "Click a verse to ask about it in these translations, or ask about the whole chapter."}
+            hint={selRef ? undefined : t("Click a verse to ask about it in these translations, or ask about the whole chapter.")}
             seed={askSeed}
             clearSeed={() => setAskSeed(null)}
           />

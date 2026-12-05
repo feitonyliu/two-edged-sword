@@ -19,6 +19,8 @@ import "@fontsource-variable/atkinson-hyperlegible-next/wght-italic.css";
 import App from "./App";
 import { TrayWindow } from "./TrayWindow";
 import "./styles.css";
+import { isMac } from "./keys";
+import { applyStoredLang } from "./i18n";
 
 // WebKit's own right-click menu offers Reload, which throws away the app's state. Keep it only
 // where it's useful — in text fields and on selected text — and leave custom menus to their owners.
@@ -41,6 +43,13 @@ function showStartupError(msg: string) {
 }
 window.addEventListener("error", (e) => showStartupError(`${e.message}\n${e.error?.stack ?? ""}`.slice(0, 1200)));
 window.addEventListener("unhandledrejection", (e) => showStartupError(String(e.reason).slice(0, 1200)));
+
+// macOS's traffic lights sit over the page (styles.css); Windows has its own title bar.
+document.documentElement.classList.toggle("mac", isMac);
+
+// Last launch's language, from the mirror i18n.setLang leaves: an RTL user must not see the
+// layout flash LTR while settings load from disk. Settings win again as soon as they arrive.
+applyStoredLang();
 
 // The menu-bar window (src-tauri/src/tray.rs) runs the same page with ?view=tray.
 const tray = new URLSearchParams(location.search).get("view") === "tray";

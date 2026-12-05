@@ -1,17 +1,23 @@
 // Copyright © 2026 Wayne Davies. Free software under the GNU General Public License, version 3 or later.
 // SPDX-License-Identifier: GPL-3.0-or-later. See LICENSE in the project root.
 
-import { useEffect, useMemo, useRef, useState } from "react";
-import { api, Article, Commentary, Coverage, ModuleInfo, Verse } from "./api";
-import { book, fmtRef, mentionsPassage, Ref } from "./bible";
+import { ReactNode, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Cover, JUSTIFIED, licenceOf, SOURCE, splitCover } from "./About";
+import { api, Article, Commentary, Coverage, isMapBook, ModuleInfo, Verse } from "./api";
+import { book, BOOKS, fmtRef, mentionsPassage, Ref } from "./bible";
 import { AskPanel } from "./Ask";
 import { plainText, renderHtml, docSegments } from "./esword";
+import { intlLocale, t } from "./i18n";
 import { Icon } from "./icons";
+import { ImageViewer } from "./ImageViewer";
+import { imagePlaces, Place, PlacePopover } from "./MapPlaces";
+import { findRefs } from "./md";
 import { DictAt, useApp } from "./state";
 import { ClearButton, Popover, TrailButtons, useTrail, wordAt, wordHover } from "./ui";
 import { useAssistant } from "./assistant";
+import { bookName, fmtRefUI } from "./booknames";
 
-export type StudyTab = "commentary" | "dictionary" | "notes" | "maps" | "ask";
+export type StudyTab = "commentary" | "dictionary" | "notes" | "maps" | "ask" | "about";
 
 interface Props {
   tab: StudyTab;
@@ -110,10 +116,10 @@ export function useRefPreview(bible: string, side: "below" | "right" = "below") 
     <div className="popover" style={{ ...pos, width: 320, padding: "12px 14px", pointerEvents: "none" }}>
       <div style={{ display: "flex", justifyContent: "space-between", gap: 10, marginBottom: 6 }}>
         <b style={{ fontSize: 12, minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
-          {prev.r ? fmtRef(prev.r) : prev.head}
+          {prev.r ? fmtRefUI(prev.r) : prev.head}
         </b>
         <span className="n" style={{ flexShrink: 0 }}>
-          click to open
+          {t("click to open")}
         </span>
       </div>
       {prev.sub && <div style={{ font: "500 17px/1.25 var(--display)", marginBottom: 4 }}>{prev.sub}</div>}
@@ -137,6 +143,23 @@ export function useRefPreview(bible: string, side: "below" | "right" = "below") 
 // A dictionary's entry names, lower-cased to the real name; loaded once per module for "See X" links.
 const topicCache = new Map<string, Promise<Map<string, string>>>();
 /** Resolves a name to an entry of the dictionary (not `self`), once its names have loaded. */
+/** A dictionary's topics by the names a cross-reference may use ("See EKRON", "See PARABLE"): each topic's own name,
+ *  then the parts of a combined one ("Ekron; Ekronite"), without a numbered or bracketed qualifier ("Absalom (1)",
+ *  "Enon (Aenon)"), and singular or plural. A topic's own name always wins; else the first topic to claim a name. */
+export function topicNames(ts: string[]): Map<string, string> {
+  const m = new Map(ts.map((t) => [t.toLowerCase(), t]));
+  const add = (k: string, t: string) => k && !m.has(k) && m.set(k, t);
+  for (const t of ts)
+    for (const part of t.toLowerCase().split(/\s*;\s*/)) {
+      const bare = part.replace(/\s*\([^)]*\)\s*$/, "").trim();
+      for (const k of [part, bare]) {
+        add(k, t);
+        add(k.endsWith("s") ? k.slice(0, -1) : k + "s", t);
+      }
+    }
+  return m;
+}
+
 export function useTopics(module: string | undefined, self?: string) {
   const [names, setNames] = useState<Map<string, string> | null>(null);
   useEffect(() => {
@@ -144,7 +167,7 @@ export function useTopics(module: string | undefined, self?: string) {
     if (!module) return;
     let p = topicCache.get(module);
     if (!p) {
-      p = api.topics("dictionary", module, "", 200000).then((ts) => new Map(ts.map((t) => [t.toLowerCase(), t])));
+      p = api.topics("dictionary", module, "", 200000).then(topicNames);
       p.catch(() => topicCache.delete(module));
       topicCache.set(module, p);
     }
@@ -212,37 +235,46 @@ export function StudyPane(p: Props) {
   const app = useApp();
   const canAsk = useAssistant().available;
   const tabs: [StudyTab, string][] = [
-    ["commentary", "Commentary"],
-    ["dictionary", "Dictionary"],
-    ["notes", "Notes"],
-    ["maps", "Maps"],
-    ...(canAsk ? [["ask", "Ask"] as [StudyTab, string]] : []),
+    ["commentary", t("Commentary")],
+    ["dictionary", t("Dictionary")],
+    ["notes", t("Notes")],
+    ["maps", t("Maps")],
+    ...(canAsk ? [["ask", t("Ask")] as [StudyTab, string]] : []),
+    ["about", t("About")],
   ];
   const tips: Record<StudyTab, string> = {
-    commentary: "Every commentary on the verse, with cross-references",
-    dictionary: "Dictionary and encyclopedia articles",
-    notes: "Your journal entries on this passage",
-    maps: "Maps for this book",
-    ask: "Ask about the verse or chapter, answered from your library",
+    commentary: t("Every commentary on the verse, with cross-references"),
+    dictionary: t("Dictionary and encyclopedia articles"),
+    notes: t("Your journal entries on this passage"),
+    maps: t("Maps for this book"),
+    ask: t("Ask about the verse or chapter, answered from your library"),
+    about: t("About this Bible: its edition, source and terms"),
   };
   const vref: Ref = { book: p.book, chapter: p.chapter, verse: p.verse };
   const noteCount = app.journal.filter((e) => mentionsPassage(e, vref)).length;
   return (
-    <aside className="study" aria-label="Study pane">
+    <aside className="study" aria-label={t("Study pane")}>
       <div className="tabs">
         {tabs.map(([t, l]) => (
-          <button key={t} type="button" className={`tab ${p.tab === t ? "on" : ""}`} title={tips[t]} onClick={() => p.setTab(t)}>
+          <button
+            key={t}
+            type="button"
+            className={`tab ${p.tab === t ? "on" : ""}`}
+            title={tips[t]}
+            aria-label={t === "about" ? l : undefined}
+            onClick={() => p.setTab(t)}
+          >
             {t === "ask" && <Icon name="chat" />}
-            {l}
+            {t === "about" ? <Icon name="info" /> : l}
             {t === "notes" && noteCount > 0 && <span className="n">{noteCount}</span>}
           </button>
         ))}
         <button
           type="button"
           className={`chip ${p.follow ? "on" : ""}`}
-          style={{ marginLeft: "auto" }}
+          style={{ marginInlineStart: "auto" }}
           aria-pressed={p.follow}
-          title="Follow the selected verse"
+          title={t("Follow the selected verse")}
           onClick={() => p.setFollow(!p.follow)}
         >
           <Icon name="link" size={13} />
@@ -255,9 +287,10 @@ export function StudyPane(p: Props) {
       )}
       {p.tab === "notes" && <NotesTab vref={vref} selRef={p.selRef} />}
       {p.tab === "maps" && <MapsTab bookN={p.book} />}
+      {p.tab === "about" && <AboutTab m={app.mod("bible", app.settings.bible)} what={t("Bible")} />}
       {p.tab === "ask" && (
         <AskPanel
-          source="Read"
+          source={t("Read")}
           seed={p.askSeed}
           clearSeed={p.clearAskSeed}
           passage={p.selRef ?? { book: p.book, chapter: p.chapter }}
@@ -267,6 +300,109 @@ export function StudyPane(p: Props) {
         />
       )}
     </aside>
+  );
+}
+
+/** References written as text in a module's description ("John 3:16") as e-Sword's <ref>s, so they open. */
+function linkPlainRefs(html: string): string {
+  return html
+    .split(/(<[^>]+>)/)
+    .map((part, i) => {
+      if (i % 2) return part;
+      let out = "",
+        at = 0;
+      for (const h of findRefs(part)) {
+        const r = h.ref;
+        const b = BOOKS[r.book - 1];
+        if (!b) continue;
+        const v = `${b.abbr} ${r.chapter}${r.verse ? `:${r.verse}` : ""}${r.toChapter ? `-${r.toChapter}:${r.to}` : r.to ? `-${r.to}` : ""}`;
+        out += part.slice(at, h.index) + `<ref v="${v}">${part.slice(h.index, h.index + h.length)}</ref>`;
+        at = h.index + h.length;
+      }
+      return out + part.slice(at);
+    })
+    .join("");
+}
+
+/** The study pane's About tab: the Bible or book being read, as its module describes itself, with its terms
+ *  and where it came from. References in the description open the passage. */
+export function AboutTab({ m, what }: { m: ModuleInfo | undefined; what: string }) {
+  const app = useApp();
+  const { onRefHover, preview, hide } = useRefPreview(app.settings.bible);
+  // A cover the description opens with goes to the top right, the text round it.
+  const [cover, body] = useMemo(() => {
+    const [c, rest] = splitCover(m?.info ?? "");
+    return [c, m ? linkPlainRefs(rest) : ""];
+  }, [m]);
+  if (!m) return <div className="empty">{t("Nothing is known about this {what}.", { what })}</div>;
+  return (
+    <div className="scroll" style={{ flexGrow: 1, padding: "14px 22px 20px" }}>
+      {cover && <Cover src={cover} title={m.title} />}
+      <b style={{ display: "block", font: "500 20px var(--display)", marginBottom: 6 }}>{m.title}</b>
+      <div className="hint" style={{ fontSize: 12, marginBottom: 10 }}>
+        {licenceOf(m)} · {m.source === "bundled" ? t("Built in") : t("From {source}", { source: SOURCE[m.source] })}
+      </div>
+      {m.info.trim() ? (
+        <div className="es" style={{ fontSize: 13, lineHeight: 1.55, ...JUSTIFIED }}>
+          {renderHtml(body, {
+            onRef: (r) => {
+              hide();
+              app.open({ book: r.book, chapter: r.chapter, verse: r.verse, to: r.to }, "read");
+            },
+            onRefHover,
+          })}
+        </div>
+      ) : (
+        <div className="hint">{t("This {what} has no description.", { what })}</div>
+      )}
+      {preview}
+    </div>
+  );
+}
+
+/** The module chips above an article: a shelf that scrolls at a height the user drags (the handle
+ *  under it), remembered in settings, so the article below gets the rest of the pane. */
+function ChipShelf({ children }: { children: ReactNode }) {
+  const app = useApp();
+  const [drag, setDrag] = useState<number | null>(null);
+  const h = Math.max(40, drag ?? app.settings.studyChipsH);
+  const clamp = (n: number) => Math.round(Math.min(Math.max(n, 40), window.innerHeight * 0.6));
+  const start = (e: React.PointerEvent) => {
+    e.preventDefault();
+    const y0 = e.clientY;
+    const h0 = h;
+    const move = (ev: PointerEvent) => setDrag(clamp(h0 + ev.clientY - y0));
+    const up = (ev: PointerEvent) => {
+      window.removeEventListener("pointermove", move);
+      window.removeEventListener("pointerup", up);
+      setDrag(null);
+      app.set({ studyChipsH: clamp(h0 + ev.clientY - y0) });
+    };
+    window.addEventListener("pointermove", move);
+    window.addEventListener("pointerup", up);
+  };
+  return (
+    <>
+      <div
+        style={{
+          height: h,
+          flexShrink: 0,
+          overflowY: "auto",
+          display: "flex",
+          gap: 6,
+          padding: "10px 18px 0",
+          alignContent: "start",
+          flexWrap: "wrap",
+        }}
+      >
+        {children}
+      </div>
+      <div
+        onPointerDown={start}
+        title={t("Drag to resize the module list")}
+        style={{ height: 8, margin: "2px 18px", borderRadius: 4, cursor: "row-resize", background: "var(--border)", flexShrink: 0 }}
+      />
+    </>
   );
 }
 
@@ -302,10 +438,10 @@ function CommentaryTab(p: Props & { vref: Ref }) {
   const list = useMemo(
     () =>
       orderModules(
-        cov.filter((c) => c.id !== app.tsk && c.range),
+        cov.filter((c) => !app.xrefs.includes(c.id) && c.range),
         app.settings.commentaryOrder,
       ),
-    [cov, app.tsk, app.settings.commentaryOrder],
+    [cov, app.xrefs, app.settings.commentaryOrder],
   );
   const current = (p.commentary && list.find((c) => c.id === p.commentary)) || list[0];
   useEffect(() => {
@@ -341,10 +477,10 @@ function CommentaryTab(p: Props & { vref: Ref }) {
     app.open({ book: r.book, chapter: r.chapter, verse: r.verse, to: r.to });
   };
   const html = intro === "chapter" ? data?.chapter : intro === "book" ? data?.book : data?.verse.map((e) => e.html).join("");
-  const others = cov.filter((c) => c.id !== app.tsk && !c.range);
+  const others = cov.filter((c) => !app.xrefs.includes(c.id) && !c.range);
   return (
     <>
-      <div style={{ display: "flex", gap: 6, padding: "10px 18px 0", flexWrap: "wrap" }}>
+      <ChipShelf>
         {list.map((c) => (
           <button
             key={c.id}
@@ -362,10 +498,10 @@ function CommentaryTab(p: Props & { vref: Ref }) {
         ))}
         {others.length > 0 && (
           <span className="n" style={{ alignSelf: "center" }} title={others.map((o) => o.title).join(", ")}>
-            {others.length} with nothing here
+            {t("{n} with nothing here", { n: others.length })}
           </span>
         )}
-      </div>
+      </ChipShelf>
       <div className="scroll" style={{ flexGrow: 1, padding: "12px 22px 20px" }}>
         {current ? (
           <>
@@ -374,19 +510,19 @@ function CommentaryTab(p: Props & { vref: Ref }) {
               <span className="label">
                 {current.title} ·{" "}
                 {intro === "verse"
-                  ? fmtRef({ book: at.book, chapter: at.chapter, verse: current.range?.[1], to: current.range?.[3] })
+                  ? fmtRefUI({ book: at.book, chapter: at.chapter, verse: current.range?.[1], to: current.range?.[3] })
                   : intro === "chapter"
-                    ? `${book(at.book).name} ${at.chapter}`
-                    : book(at.book).name}
+                    ? `${bookName(at.book)} ${at.chapter}`
+                    : bookName(at.book)}
               </span>
-              <span style={{ marginLeft: "auto", display: "flex", gap: 4 }}>
+              <span style={{ marginInlineStart: "auto", display: "flex", gap: 4 }}>
                 {data?.chapter && (
                   <button
                     type="button"
                     className={`chip ${intro === "chapter" ? "on" : ""}`}
                     onClick={() => setIntro(intro === "chapter" ? "verse" : "chapter")}
                   >
-                    Chapter intro
+                    {t("Chapter intro")}
                   </button>
                 )}
                 {data?.book && (
@@ -395,7 +531,7 @@ function CommentaryTab(p: Props & { vref: Ref }) {
                     className={`chip ${intro === "book" ? "on" : ""}`}
                     onClick={() => setIntro(intro === "book" ? "verse" : "book")}
                   >
-                    Book intro
+                    {t("Book intro")}
                   </button>
                 )}
               </span>
@@ -413,17 +549,17 @@ function CommentaryTab(p: Props & { vref: Ref }) {
                   fontSize: 12.5,
                 }}
               >
-                <span>Following a note, away from {fmtRef(p.vref)}</span>
+                <span>{t("Following a note, away from {ref}", { ref: fmtRefUI(p.vref) })}</span>
                 <button
                   className="btn small"
                   type="button"
-                  style={{ marginLeft: "auto" }}
+                  style={{ marginInlineStart: "auto" }}
                   onClick={() => {
                     setIntro("verse");
                     trail.visit(reading);
                   }}
                 >
-                  Back to {p.chapter}:{p.verse}
+                  {t("Back to {chapter}:{verse}", { chapter: p.chapter, verse: p.verse })}
                 </button>
               </div>
             )}
@@ -437,20 +573,23 @@ function CommentaryTab(p: Props & { vref: Ref }) {
                     w.word,
                     w.rect,
                     { book: at.book, chapter: at.chapter, verse: at.verse },
-                    `${current.title} on ${fmtRef({ book: at.book, chapter: at.chapter, verse: at.verse })}`,
+                    t("{commentary} on {ref}", {
+                      commentary: current.title,
+                      ref: fmtRefUI({ book: at.book, chapter: at.chapter, verse: at.verse }),
+                    }),
                   );
               }}
             >
               {html ? (
                 renderHtml(html, { onRef: open, onRefHover, onStrongs: app.studyWord, onNote: note })
               ) : (
-                <span className="n">Nothing here.</span>
+                <span className="n">{t("Nothing here.")}</span>
               )}
             </div>
           </>
         ) : (
           <div className="empty">
-            No commentary in your library covers {fmtRef({ book: at.book, chapter: at.chapter, verse: at.verse })}.
+            {t("No commentary in your library covers {ref}.", { ref: fmtRefUI({ book: at.book, chapter: at.chapter, verse: at.verse }) })}
           </div>
         )}
       </div>
@@ -470,13 +609,16 @@ function CrossRefs({
   onRefHover: (r: Ref | null, el: HTMLElement | null) => void;
 }) {
   const app = useApp();
+  // The TSK and OpenBible's, a pill each as the commentaries have; the one chosen is kept.
+  const mods = app.xrefs.map((id) => app.mod("commentary", id)).filter((m): m is ModuleInfo => !!m);
+  const cur = mods.find((m) => m.id === app.settings.crossRefs) ?? mods[0];
   const [html, setHtml] = useState<string | null>(null);
   const [open, setOpen] = useState(true);
   useEffect(() => {
-    if (!app.tsk) return;
+    if (!cur) return;
     let dead = false;
     api
-      .commentary(app.tsk, vref.book, vref.chapter, vref.verse!)
+      .commentary(cur.id, vref.book, vref.chapter, vref.verse!)
       .then((c) => {
         if (!dead) setHtml(c.verse.map((e) => e.html).join("") || null);
       })
@@ -486,12 +628,12 @@ function CrossRefs({
     return () => {
       dead = true;
     };
-  }, [app.tsk, vref.book, vref.chapter, vref.verse]);
-  if (!app.tsk || !html) return null;
-  const count = (html.match(/<ref>/g) || []).length;
+  }, [cur?.id, vref.book, vref.chapter, vref.verse]); // eslint-disable-line react-hooks/exhaustive-deps
+  if (!cur) return null;
+  const count = (html?.match(/<ref>/g) || []).length;
   return (
     <section
-      aria-label="Cross-references"
+      aria-label={t("Cross-references")}
       style={{
         flexShrink: 0,
         borderTop: "1px solid var(--border)",
@@ -504,30 +646,53 @@ function CrossRefs({
         minHeight: 0,
       }}
     >
-      <button
-        type="button"
-        onClick={() => setOpen(!open)}
-        style={{
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "space-between",
-          border: 0,
-          background: "transparent",
-          padding: 0,
-          cursor: "pointer",
-        }}
-      >
-        <span className="label">Cross-references · Treasury of Scripture Knowledge</span>
-        <span style={{ display: "flex", alignItems: "center", gap: 6 }}>
+      <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
+        <span className="label" style={{ marginInlineEnd: 4 }}>
+          {t("Cross-references")}
+        </span>
+        {mods.length > 1 &&
+          mods.map((m) => (
+            <button
+              key={m.id}
+              type="button"
+              className={`chip ${cur.id === m.id ? "on" : ""}`}
+              title={m.title}
+              onClick={() => {
+                app.set({ crossRefs: m.id });
+                setOpen(true);
+              }}
+            >
+              {short(m)}
+            </button>
+          ))}
+        {mods.length === 1 && <span className="label">· {cur.title}</span>}
+        <button
+          type="button"
+          aria-label={open ? t("Hide the cross-references") : t("Show the cross-references")}
+          onClick={() => setOpen(!open)}
+          style={{
+            marginInlineStart: "auto",
+            display: "flex",
+            alignItems: "center",
+            gap: 6,
+            border: 0,
+            background: "transparent",
+            padding: 0,
+            cursor: "pointer",
+          }}
+        >
           <span className="n">{count}</span>
           <Icon name={open ? "down" : "up"} className="sm" />
-        </span>
-      </button>
-      {open && (
-        <div className="scroll es tsk" style={{ fontSize: 13, lineHeight: 1.9 }}>
-          {renderHtml(html, { onRef: onOpen, onRefHover })}
-        </div>
-      )}
+        </button>
+      </div>
+      {open &&
+        (html ? (
+          <div className="scroll es tsk" style={{ fontSize: 13, lineHeight: 1.9 }}>
+            {renderHtml(html, { onRef: onOpen, onRefHover })}
+          </div>
+        ) : (
+          <div className="n">{t("None in {module} for this verse.", { module: cur.title })}</div>
+        ))}
     </section>
   );
 }
@@ -642,7 +807,8 @@ export function DictionaryTab({
         ).then((has) => {
           if (!dead) setHits(new Set(dicts.filter((_, i) => has[i]).map((d) => d.id)));
         }),
-      120,
+      // A search in every dictionary: once typing pauses, not on each key.
+      300,
     );
     return () => {
       dead = true;
@@ -675,8 +841,8 @@ export function DictionaryTab({
           <Icon name="search" />
           <input
             value={q}
-            placeholder="Look up a word or name"
-            aria-label="Look up"
+            placeholder={t("Look up a word or name")}
+            aria-label={t("Look up")}
             onChange={(e) => {
               enter.current = false;
               setQ(e.target.value);
@@ -715,7 +881,7 @@ export function DictionaryTab({
           </div>
         )}
       </div>
-      <div style={{ display: "flex", gap: 6, padding: "10px 18px 0", flexWrap: "wrap" }}>
+      <ChipShelf>
         {shown.map((d) => (
           <button key={d.id} type="button" className={`chip ${module === d.id ? "on" : ""}`} title={d.title} onClick={() => switchTo(d)}>
             {d.abbrev}
@@ -723,10 +889,10 @@ export function DictionaryTab({
         ))}
         {others.length > 0 && (
           <span className="n" style={{ alignSelf: "center" }} title={others.map((o) => o.title).join(", ")}>
-            {others.length} with nothing here
+            {t("{n} with nothing here", { n: others.length })}
           </span>
         )}
-      </div>
+      </ChipShelf>
       <div className="scroll" style={{ flexGrow: 1, padding: "14px 22px 20px" }}>
         {art ? (
           <>
@@ -760,7 +926,7 @@ export function DictionaryTab({
             </div>
           </>
         ) : (
-          <div className="empty">Click a word in the text, or type one above.</div>
+          <div className="empty">{t("Click a word in the text, or type one above.")}</div>
         )}
       </div>
       {preview}
@@ -782,9 +948,9 @@ function NotesTab({ vref, selRef }: { vref: Ref; selRef: Ref | null }) {
       style={{ flexDirection: "column", alignItems: "flex-start", gap: 2, padding: "10px 12px" }}
       onClick={() => app.startEntry({ openId: e.id })}
     >
-      <b style={{ fontSize: 13.5 }}>{e.title || "Untitled"}</b>
+      <b style={{ fontSize: 13.5 }}>{e.title || t("Untitled")}</b>
       <span className="n">
-        {new Date(e.created).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" })} ·{" "}
+        {new Date(e.created).toLocaleDateString(intlLocale(), { weekday: "short", day: "numeric", month: "short", year: "numeric" })} ·{" "}
         {e.verses.join(", ")}
       </span>
       <span
@@ -805,22 +971,22 @@ function NotesTab({ vref, selRef }: { vref: Ref; selRef: Ref | null }) {
     <div className="scroll" style={{ flexGrow: 1, padding: "14px 16px" }}>
       <button type="button" className="btn primary" onClick={() => app.startEntry({ verses: [fmtRef(target)] })}>
         <Icon name="plus" />
-        New note on {fmtRef(target, "short")}
+        {t("New note on {ref}", { ref: fmtRef(target, "short") })}
       </button>
       <div className="label" style={{ padding: "16px 12px 4px" }}>
-        On {fmtRef(vref)}
+        {t("On {ref}", { ref: fmtRefUI(vref) })}
       </div>
       {onVerse.length ? (
         onVerse.map(item)
       ) : (
         <div className="n" style={{ padding: "4px 12px" }}>
-          No notes on this verse yet.
+          {t("No notes on this verse yet.")}
         </div>
       )}
       {rest.length > 0 && (
         <>
           <div className="label" style={{ padding: "16px 12px 4px" }}>
-            Elsewhere in {book(vref.book).name} {vref.chapter}
+            {t("Elsewhere in {book} {chapter}", { book: bookName(vref.book), chapter: vref.chapter })}
           </div>
           {rest.map(item)}
         </>
@@ -834,24 +1000,37 @@ function mapHint(b: number): RegExp {
   if (b === 1) return /patriarch|near east|ancient/i;
   if (b >= 2 && b <= 5) return /exodus|egypt|sinai/i;
   if (b >= 6 && b <= 8) return /canaan|tribal|division/i;
-  if (b >= 9 && b <= 14) return /saul|david|solomon|united|kingdoms of israel|judah/i;
-  if (b >= 15 && b <= 17) return /persian/i;
+  if (b >= 9 && b <= 14) return /saul|david|solomon|united|kingdoms of israel|judah|assyrian|old testament/i;
+  if (b >= 15 && b <= 17) return /persian|old testament/i;
   if (b === 27) return /persian|greek|babylon/i;
-  if (b >= 23 && b <= 39) return /assyrian|babylon|kingdoms of israel|judah/i;
-  if (b >= 40 && b <= 43) return /jesus|herod|roman rule|jerusalem/i;
-  if (b === 44) return /paul|apostles|early ministry|spread/i;
+  if (b >= 23 && b <= 39) return /assyrian|babylon|kingdoms of israel|judah|old testament/i;
+  if (b >= 40 && b <= 43) return /jesus|herod|roman rule/i;
+  if (b === 44) return /paul|apostles|early ministry|spread|roman empire/i;
   if (b >= 45 && b <= 65) return /paul|roman empire|new testament|spread/i;
+  if (b === 66) return /seven churches|roman empire|new testament/i;
   return /world of the new testament|roman empire|spread/i;
 }
 
 function MapsTab({ bookN }: { bookN: number }) {
   const app = useApp();
-  const refs = (app.lib?.modules ?? []).filter((m) => m.kind === "reference" && /map|chart/i.test(m.title));
+  const refs = (app.lib?.modules ?? []).filter(isMapBook);
   const [all, setAll] = useState<{ module: ModuleInfo; title: string }[]>([]);
   const [cur, setCur] = useState<{ module: string; title: string } | null>(null);
   const [art, setArt] = useState<Article | null>(null);
-  const [zoom, setZoom] = useState(1);
+  // The map shown over the whole window, to zoom into and move around.
+  const [full, setFull] = useState<string | null>(null);
   const [showAll, setShowAll] = useState<DOMRect | null>(null);
+  // A map's place list cites verses: each opens in the reader, and shows the verse on hover.
+  const { onRefHover, preview, hide } = useRefPreview(app.settings.bible);
+  const openRef = (r: Ref) => {
+    hide();
+    setPlace(null);
+    setFull(null);
+    app.open({ book: r.book, chapter: r.chapter, verse: r.verse, to: r.to }, "read");
+  };
+  // A place clicked on the map (its image map): a card of its verses.
+  const [place, setPlace] = useState<{ place: Place; rect: DOMRect } | null>(null);
+  const onPlace = useCallback((p: Place, rect: DOMRect) => setPlace({ place: p, rect }), []);
   useEffect(() => {
     let dead = false;
     Promise.all(
@@ -870,19 +1049,20 @@ function MapsTab({ bookN }: { bookN: number }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [app.lib]);
   const hint = mapHint(bookN);
-  const suggested = all.filter((x) => /map/i.test(x.module.title) && hint.test(x.title));
+  const suggested = all.filter((x) => /map|atlas/i.test(x.module.title) && hint.test(x.title));
   const chosen = cur ?? (suggested[0] ? { module: suggested[0].module.id, title: suggested[0].title } : null);
   useEffect(() => {
     if (!chosen) {
       setArt(null);
       return;
     }
-    setZoom(1);
     let dead = false;
     api
       .article("reference", chosen.module, chosen.title)
       .then((a) => {
-        if (!dead) setArt(a);
+        if (dead) return;
+        setArt(a);
+        setPlace(null);
       })
       .catch((e) => {
         console.error(e);
@@ -892,14 +1072,24 @@ function MapsTab({ bookN }: { bookN: number }) {
       dead = true;
     };
   }, [chosen?.module, chosen?.title]); // eslint-disable-line react-hooks/exhaustive-deps
-  if (!refs.length) return <div className="empty">No maps in your library.</div>;
+  // The map's pictures, for the viewer's ← and → when a map has more than one.
+  const mapImages = useMemo(() => (art ? Array.from(art.html.matchAll(/<img[^>]+src="(data:image\/[^"]+)"/gi), (m) => m[1]) : []), [art]);
+  // Each picture's places, for the full-screen viewer.
+  const mapPlaces = useMemo(() => {
+    if (!art) return [];
+    const doc = new DOMParser().parseFromString(art.html, "text/html");
+    return Array.from(doc.querySelectorAll("img"))
+      .filter((im) => (im.getAttribute("src") || "").startsWith("data:image/"))
+      .map(imagePlaces);
+  }, [art]);
+  if (!refs.length) return <div className="empty">{t("No maps in your library.")}</div>;
   return (
     <div style={{ display: "flex", flexDirection: "column", minHeight: 0, flexGrow: 1 }}>
       <div style={{ padding: "12px 18px 0", display: "flex", flexDirection: "column", gap: 8 }}>
         <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-          <span className="label">Maps for {book(bookN).name}</span>
-          <a style={{ marginLeft: "auto", fontSize: 12 }} onClick={(e) => setShowAll(e.currentTarget.getBoundingClientRect())}>
-            All {all.length} maps and charts
+          <span className="label">{t("Maps for {book}", { book: bookName(bookN) })}</span>
+          <a style={{ marginInlineStart: "auto", fontSize: 12 }} onClick={(e) => setShowAll(e.currentTarget.getBoundingClientRect())}>
+            {t("All {n} maps and charts", { n: all.length })}
           </a>
         </div>
         <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
@@ -914,7 +1104,7 @@ function MapsTab({ bookN }: { bookN: number }) {
               <span className="n">{x.module.abbrev.replace(/ Maps?$/, "")}</span>
             </button>
           ))}
-          {!suggested.length && <span className="n">No map is suggested for this book. Choose from all maps.</span>}
+          {!suggested.length && <span className="n">{t("No map is suggested for this book. Choose from all maps.")}</span>}
         </div>
       </div>
       <div
@@ -930,26 +1120,31 @@ function MapsTab({ bookN }: { bookN: number }) {
         }}
       >
         {art ? (
-          <div className="es" style={{ width: `${zoom * 100}%`, padding: 8 }}>
-            {renderHtml(art.html)}
+          <div className="es" style={{ padding: 8 }}>
+            {renderHtml(art.html, { onImage: setFull, onRef: openRef, onRefHover, onPlace, place: full ? null : place?.place })}
           </div>
         ) : (
-          <div className="empty">Choose a map.</div>
+          <div className="empty">{t("Choose a map.")}</div>
         )}
       </div>
       <div style={{ display: "flex", gap: 6, padding: "0 18px 14px" }}>
-        <button className="btn small" type="button" onClick={() => setZoom((z) => Math.min(4, z * 1.25))}>
-          <Icon name="plus" size={13} />
-          Zoom in
-        </button>
-        <button className="btn small" type="button" onClick={() => setZoom((z) => Math.max(1, z / 1.25))}>
-          <Icon name="minus" size={13} />
-          Zoom out
-        </button>
-        <span className="n" style={{ alignSelf: "center", marginLeft: "auto" }}>
+        <span className="n" style={{ alignSelf: "center", marginInlineStart: "auto" }}>
           {chosen?.title}
         </span>
       </div>
+      {full && art && (
+        <ImageViewer
+          images={mapImages}
+          start={Math.max(0, mapImages.indexOf(full))}
+          onClose={() => setFull(null)}
+          places={mapPlaces}
+          onRef={openRef}
+          onRefHover={onRefHover}
+        />
+      )}
+      {place && !full && (
+        <PlacePopover place={place.place} anchor={place.rect} onClose={() => setPlace(null)} onRef={openRef} onRefHover={onRefHover} />
+      )}
       {showAll && (
         <Popover anchor={showAll} onClose={() => setShowAll(null)} width={360}>
           <div style={{ padding: 6 }}>
@@ -978,6 +1173,7 @@ function MapsTab({ bookN }: { bookN: number }) {
           </div>
         </Popover>
       )}
+      {preview}
     </div>
   );
 }

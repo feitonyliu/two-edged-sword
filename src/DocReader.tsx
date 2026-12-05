@@ -3,10 +3,12 @@
 
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { api, Article, JournalEntry } from "./api";
-import { fmtRef } from "./bible";
-import { docSegments, plainText, renderHtml, wordRangeAt } from "./esword";
+import { docSegments, isTitlePara, plainText, renderHtml, wordRangeAt } from "./esword";
+import { ImageViewer } from "./ImageViewer";
+import { imagePlaces, Place, PlacePopover } from "./MapPlaces";
 import { SongsButton } from "./ChapterSongs";
 import { Icon } from "./icons";
+import { pn, t } from "./i18n";
 import { useListenKey, usePlayer } from "./speech";
 import { AskPanel, withheld } from "./Ask";
 import { HighlightsButton, TextSizeButton, textToken, WordPick } from "./Read";
@@ -15,10 +17,15 @@ import { docHlKey, docLabel, parseDocLabel } from "./docref";
 import { WordLookup } from "./WordLookup";
 import { SearchField, Topbar } from "./Shell";
 import { HlColor, hlName, useApp } from "./state";
-import { DictionaryTab, useRefPreview } from "./StudyPane";
+import { AboutTab, DictionaryTab, useRefPreview } from "./StudyPane";
 import { ClearButton, copyText, Popover, scrollToThird, SearchList, SideNav, wordAt, wordHover } from "./ui";
 import { dayTitle, today as readingDay } from "./plans";
 import { useAssistant } from "./assistant";
+import { shortcut } from "./keys";
+import { fmtRefUI } from "./booknames";
+
+/** What a devotional's days and a book's chapters are called in a sentence; translated when shown. */
+const unitName = (u: string) => (u === "reading" ? t("reading") : t("chapter"));
 
 /**
  * A reference book or a devotional in the reading column: its chapters (a devotional's days) down
@@ -43,7 +50,12 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
   const [loaded, setLoaded] = useState<{ module: string; titles: string[] }>({ module: "", titles: [] });
   const titles = useMemo(() => (loaded.module === doc.module ? loaded.titles : []), [loaded, doc.module]);
   const i = titles.indexOf(doc.title);
-  const [art, setArt] = useState<Article | null>(null);
+  // The chapter as last fetched, with which one it is: until the one open arrives, nothing is shown
+  // (nor read aloud, nor scrolled to) from the one before. `art` null once it has come: not found, or `err`.
+  const artKey = `${doc.module}\n${doc.title}`;
+  const [got, setGot] = useState<{ key: string; art: Article | null; err?: string }>({ key: "", art: null });
+  const art = got.key === artKey ? got.art : null;
+  const artLoading = !!doc.title && got.key !== artKey;
   const [filter, setFilter] = useState("");
   const scroller = useRef<HTMLElement>(null);
   const list = useRef<HTMLDivElement>(null);
@@ -52,12 +64,29 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
   const [image, setImage] = useState<string | null>(null);
   const segs = useMemo(() => (art ? docSegments(art.html) : []), [art]);
   const images = useMemo(() => segs.flatMap((h) => Array.from(h.matchAll(/<img[^>]+src="(data:image\/[^"]+)"/gi), (m) => m[1])), [segs]);
+  // A map's places (its dots): the one clicked, and each picture's for the full-screen viewer.
+  const [place, setPlace] = useState<{ place: Place; rect: DOMRect } | null>(null);
+  useEffect(() => setPlace(null), [doc.module, doc.title]);
+  const places = useMemo(
+    () =>
+      segs.flatMap((h) =>
+        Array.from(new DOMParser().parseFromString(h, "text/html").querySelectorAll("img"))
+          .filter((im) => (im.getAttribute("src") || "").startsWith("data:image/"))
+          .map(imagePlaces),
+      ),
+    [segs],
+  );
   // The paragraphs are rendered once per chapter, not on every word read aloud; their links call
   // the handlers of the latest render.
   const handlers = useRef({ app, hide, onRefHover });
   useLayoutEffect(() => {
     handlers.current = { app, hide, onRefHover };
   });
+  const openRef = (r: { book: number; chapter: number; verse?: number; to?: number }) => {
+    hide();
+    setPlace(null);
+    app.open({ book: r.book, chapter: r.chapter, verse: r.verse, to: r.to }, "read");
+  };
   const rendered = useMemo(
     () =>
       segs.map((h) =>
@@ -69,6 +98,7 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
           onRefHover: (r, el) => handlers.current.onRefHover(r, el),
           onStrongs: (n) => handlers.current.app.studyWord(n),
           onImage: setImage,
+          onPlace: (p, rect) => setPlace({ place: p, rect }),
         }),
       ),
     [segs],
@@ -86,7 +116,10 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
   // A word clicked in the text, looked up as a Bible word is; and a question it seeds for Ask.
   const [word, setWord] = useState<WordPick | null>(null);
   const [askSeed, setAskSeed] = useState<string | null>(null);
-  useEffect(() => setAsking(null), [doc.module, doc.title]);
+  useEffect(() => {
+    setAsking(null);
+    setWord(null);
+  }, [doc.module, doc.title]);
   const exported = useRef<{ module: string; p: Promise<{ dir: string; files: string[] }> } | null>(null);
   const exportBook = () => {
     if (exported.current?.module !== doc.module) {
@@ -170,16 +203,16 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
   };
   const curHl = sel && hlOf(sel.from) ? hlName(hlOf(sel.from)) : undefined;
   const copySel = () => {
-    const t = selText();
-    if (!t || !sel) return;
+    const txt = selText();
+    if (!txt || !sel) return;
     copyText(
-      `${t}\n— ${selLabel}`,
-      `Copied ${sel.from === sel.to ? "paragraph" : "paragraphs"} ${sel.from}${sel.to !== sel.from ? `–${sel.to}` : ""}`,
+      `${txt}\n— ${selLabel}`,
+      sel.from === sel.to ? t("Copied paragraph {n}", { n: sel.from }) : t("Copied paragraphs {from}–{to}", { from: sel.from, to: sel.to }),
       app.toast,
     );
   };
   // ⌘C copies the selected paragraphs, unless text is selected with the mouse or a field has focus.
-  useCopySelection(() => (sel ? { text: `${selText()}\n— ${selLabel}`, label: "Copied" } : null), app.toast);
+  useCopySelection(() => (sel ? { text: `${selText()}\n— ${selLabel}`, label: t("Copied") } : null), app.toast);
   const noteOnSel = () => {
     if (!sel) return;
     const quote = selText()
@@ -197,7 +230,7 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
     <div
       className="vtool fold-doc"
       role="toolbar"
-      aria-label="Paragraph actions"
+      aria-label={t("Paragraph actions")}
       style={{ top: -44, left: 44 }}
       onClick={(e) => e.stopPropagation()}
     >
@@ -207,30 +240,31 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
       <button
         type="button"
         className="tb"
-        title={selMarked ? "Remove the bookmark" : "Bookmark this paragraph"}
+        title={selMarked ? t("Remove the bookmark") : t("Bookmark this paragraph")}
         onClick={() => app.toggleDocBookmark({ module: doc.module, title: doc.title, kind, para: sel.from })}
       >
         <Icon name="bookmark" style={{ fill: selMarked ? "currentColor" : "none" }} />
-        <span className="lbl">{selMarked ? "Bookmarked" : "Bookmark"}</span>
+        <span className="lbl">{selMarked ? t("Bookmarked") : t("Bookmark")}</span>
       </button>
-      <button type="button" className="tb" title="Note: a journal entry quoting this, linked to it" onClick={noteOnSel}>
+      <button type="button" className="tb" title={t("Note: a journal entry quoting this, linked to it")} onClick={noteOnSel}>
         <Icon name="note" />
-        <span className="lbl">Note</span>
+        <span className="lbl">{t("Note")}</span>
       </button>
-      <button type="button" className="tb" title="Listen from here" onClick={() => listen(sel.from - 1)}>
+      <button type="button" className="tb" title={t("Listen from here")} onClick={() => listen(sel.from - 1)}>
         <Icon name="speaker" />
-        <span className="lbl">Listen from here</span>
+        <span className="lbl">{t("Listen from here")}</span>
       </button>
       {canAsk && (
-        <button type="button" className="tb" title="Ask about this" onClick={() => askAbout(sel.from - 1)}>
+        <button type="button" className="tb" title={t("Ask about this")} onClick={() => askAbout(sel.from - 1)}>
           <Icon name="chat" />
-          <span className="lbl">Ask</span>
+          <span className="lbl">{t("Ask")}</span>
         </button>
       )}
-      <button type="button" className="tb" title="Copy, with where it's from (⌘C)" onClick={copySel}>
+      <button type="button" className="tb" title={shortcut(t("Copy, with where it's from (⌘C)"))} onClick={copySel}>
         <Icon name="copy" />
         <span className="lbl">
-          Copy<span style={{ opacity: 0.6 }}> ⌘C</span>
+          {t("Copy")}
+          <span style={{ opacity: 0.6 }}> {shortcut("⌘C")}</span>
         </span>
       </button>
     </div>
@@ -329,22 +363,20 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
   }, [doc.title, doc.module, titles, app, devo, kind]);
 
   useEffect(() => {
-    if (!doc.title) {
-      setArt(null);
-      return;
-    }
+    if (!doc.title) return;
     const module = doc.module,
-      title = doc.title;
+      title = doc.title,
+      key = `${module}\n${title}`;
     let dead = false;
     (devo
       ? api.devotion(module, title).then((html) => (html ? { module, title: mod?.title ?? module, topic: title, html } : null))
       : api.article("reference", module, title)
     )
       .then((a) => {
-        if (!dead) setArt(a);
+        if (!dead) setGot({ key, art: a });
       })
-      .catch(() => {
-        if (!dead) setArt(null);
+      .catch((e) => {
+        if (!dead) setGot({ key, art: null, err: String(e) });
       });
     scroller.current?.scrollTo({ top: 0 });
     list.current?.querySelector<HTMLElement>("[aria-current=true]")?.scrollIntoView({ block: "nearest" });
@@ -373,8 +405,10 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
     const onKey = (e: KeyboardEvent) => {
       if (image || e.metaKey || e.ctrlKey || e.altKey || (e.target as HTMLElement)?.closest("input, textarea, select, [contenteditable]"))
         return;
-      if (e.key === "Escape" && focus) setFocus(false);
-      else if (e.key === "ArrowLeft") {
+      if (e.key === "Escape" && focus) {
+        setFocus(false);
+        e.preventDefault();
+      } else if (e.key === "ArrowLeft") {
         go(titles[i - 1]);
         e.preventDefault();
       } else if (e.key === "ArrowRight") {
@@ -397,8 +431,8 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
           <button
             className="ibtn"
             type="button"
-            aria-label="Previous chapter"
-            title={`Previous ${unit} (←)`}
+            aria-label={t("Previous chapter")}
+            title={t("Previous {unit} (←)", { unit: unitName(unit) })}
             disabled={i <= 0}
             onClick={() => go(titles[i - 1])}
           >
@@ -415,8 +449,8 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
           <button
             className={`ibtn ${reading ? "on" : ""}`}
             type="button"
-            aria-label="Listen"
-            title="Listen (Space · ⌘P)"
+            aria-label={t("Listen")}
+            title={shortcut(t("Listen (Space · ⌘P)"))}
             disabled={!segs.length}
             onClick={() => (reading ? player.toggle() : listen())}
           >
@@ -425,13 +459,14 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
           <HighlightsButton />
           <TextSizeButton />
           <button className="btn" type="button" onClick={() => setFocus(false)}>
-            Exit focus<span className="kbd">esc</span>
+            {t("Exit focus")}
+            <span className="kbd">esc</span>
           </button>
           <button
             className="ibtn"
             type="button"
-            aria-label="Next chapter"
-            title={`Next ${unit} (→)`}
+            aria-label={t("Next chapter")}
+            title={t("Next {unit} (→)", { unit: unitName(unit) })}
             disabled={i < 0 || i >= titles.length - 1}
             onClick={() => go(titles[i + 1])}
           >
@@ -445,8 +480,8 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
               <button
                 className={`ibtn ${reading ? "on" : ""}`}
                 type="button"
-                aria-label="Listen"
-                title="Listen (Space · ⌘P)"
+                aria-label={t("Listen")}
+                title={shortcut(t("Listen (Space · ⌘P)"))}
                 disabled={!segs.length}
                 onClick={() => (reading ? player.toggle() : listen())}
               >
@@ -465,14 +500,20 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
               )}
               <HighlightsButton />
               <TextSizeButton />
-              <button className="ibtn" type="button" aria-label="Focus mode" title="Focus mode (⌘.)" onClick={() => setFocus(true)}>
+              <button
+                className="ibtn"
+                type="button"
+                aria-label={t("Focus mode")}
+                title={shortcut(t("Focus mode (⌘.)"))}
+                onClick={() => setFocus(true)}
+              >
                 <Icon name="focus" />
               </button>
               <button
                 className={`ibtn ${app.settings.studyPane ? "on" : ""}`}
                 type="button"
-                aria-label="Study pane"
-                title="Study pane: notes, dictionaries and Ask (⌘\)"
+                aria-label={t("Study pane")}
+                title={shortcut(t("Study pane: notes, dictionaries and Ask (⌘\\)"))}
                 onClick={() => app.set({ studyPane: !app.settings.studyPane })}
               >
                 <Icon name="pane" />
@@ -480,14 +521,14 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
             </div>
           }
         >
-          <button className="btn" type="button" title="Back to the Bible" onClick={app.closeDoc}>
+          <button className="btn" type="button" title={t("Back to the Bible")} onClick={app.closeDoc}>
             <Icon name="read" />
-            {fmtRef(app.loc)}
+            {fmtRefUI(app.loc)}
           </button>
           <button
             className="btn"
             type="button"
-            aria-label="Reference book"
+            aria-label={t("Reference book")}
             style={{ maxWidth: 320 }}
             title={mod?.title}
             onClick={(e) => setBookMenu(e.currentTarget.getBoundingClientRect())}
@@ -498,7 +539,7 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
           {bookMenu && (
             <Popover anchor={bookMenu} onClose={() => setBookMenu(null)} width={380} style={{ padding: 0, overflow: "hidden" }}>
               <SearchList
-                placeholder={kind === "devotional" ? "Find a devotional" : "Find a book"}
+                placeholder={kind === "devotional" ? t("Find a devotional") : t("Find a book")}
                 current={doc.module}
                 onClose={() => setBookMenu(null)}
                 onPick={(id) => {
@@ -521,7 +562,7 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
         }}
       >
         {!focus && (
-          <aside style={{ display: "flex", flexDirection: "column", minHeight: 0, borderRight: "1px solid var(--border)" }}>
+          <aside style={{ display: "flex", flexDirection: "column", minHeight: 0, borderInlineEnd: "1px solid var(--border)" }}>
             {titles.length > 12 && (
               <label className="field" style={{ margin: "10px 12px 4px" }}>
                 <Icon name="search" />
@@ -535,8 +576,12 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
                       setFilter("");
                     }
                   }}
-                  placeholder={`Filter ${titles.length} ${devo ? "days" : "chapters"}`}
-                  aria-label="Filter chapters"
+                  placeholder={
+                    devo
+                      ? pn(titles.length, "Filter {n} day", "Filter {n} days")
+                      : pn(titles.length, "Filter {n} chapter", "Filter {n} chapters")
+                  }
+                  aria-label={t("Filter chapters")}
                 />
                 <ClearButton show={!!filter} onClear={() => setFilter("")} />
               </label>
@@ -556,7 +601,7 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
               ))}
               {!titles.length && (
                 <div className="n" style={{ padding: 10 }}>
-                  Loading…
+                  {t("Loading…")}
                 </div>
               )}
             </div>
@@ -596,7 +641,7 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
                 >
                   <div className="label">
                     {mod?.title}
-                    {titles.length ? ` · ${i + 1} of ${titles.length}` : ""}
+                    {titles.length ? ` · ${t("{n} of {total}", { n: i + 1, total: titles.length })}` : ""}
                   </div>
                   <h1 data-quiet-anchor style={{ margin: 0, font: "400 40px/1.1 var(--display)", letterSpacing: "0.02em" }}>
                     {doc.title}
@@ -606,7 +651,7 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
                 <div style={{ padding: "18px 0 14px" }}>
                   <div className="label">
                     {mod?.title}
-                    {titles.length ? ` · ${i + 1} of ${titles.length}` : ""}
+                    {titles.length ? ` · ${t("{n} of {total}", { n: i + 1, total: titles.length })}` : ""}
                   </div>
                   <h1 data-quiet-anchor style={{ margin: "6px 0 0", font: "500 30px/1.15 var(--display)" }}>
                     {doc.title}
@@ -632,6 +677,9 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
                   style={{ fontSize: focus ? "calc(var(--read-size) + 2px)" : "var(--read-size)", lineHeight: focus ? 1.85 : 1.7 }}
                 >
                   {segs.map((h, k) => {
+                    // A first paragraph that's only the chapter's title, shown just above: not shown again.
+                    // It keeps its number, so the paragraphs' numbers (bookmarks, journal references) don't move.
+                    if (k === 0 && segs.length > 1 && isTitlePara(h, doc.title)) return null;
                     // Laid out as a verse row: number, text (highlighted line by line), and markers.
                     const n = k + 1;
                     const isSel = !!sel && n >= sel.from && n <= sel.to;
@@ -649,7 +697,7 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
                       >
                         {isSel && sel!.from === n && toolbar}
                         <div className="vn dsegn">
-                          <span title="Click the paragraph (not a word) to select it · ⇧-click for a range">{n}</span>
+                          <span title={shortcut(t("Click the paragraph (not a word) to select it · ⇧-click for a range"))}>{n}</span>
                         </div>
                         <div className={`dsegtext ${onePara ? "inl" : ""}`}>
                           {reading && ps.verse === n && wordBoxes.map((b, j) => <span key={j} className="speakbox" style={b} />)}
@@ -661,8 +709,8 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
                             <button
                               className="ibtn"
                               style={{ width: 16, height: 16 }}
-                              aria-label="Journal notes on this paragraph"
-                              title="Journal notes on this paragraph"
+                              aria-label={t("Journal notes on this paragraph")}
+                              title={t("Journal notes on this paragraph")}
                               onClick={(e) => {
                                 e.stopPropagation();
                                 setTab("notes");
@@ -677,38 +725,66 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
                   })}
                 </div>
               ) : (
-                doc.title && <div className="n">Loading…</div>
+                doc.title && (
+                  <div className="n">
+                    {artLoading
+                      ? t("Loading…")
+                      : got.err
+                        ? t("This {unit} couldn’t be opened: {error}", { unit: unitName(unit), error: got.err })
+                        : t("This {unit} isn’t in the book.", { unit: unitName(unit) })}
+                  </div>
+                )
               )}
             </div>
           </main>
           <SideNav
-            prev={i > 0 ? { label: `Previous ${unit}: ${titles[i - 1]} (←)`, go: () => go(titles[i - 1]) } : null}
-            next={i >= 0 && i < titles.length - 1 ? { label: `Next ${unit}: ${titles[i + 1]} (→)`, go: () => go(titles[i + 1]) } : null}
+            prev={
+              i > 0
+                ? { label: t("Previous {unit}: {title} (←)", { unit: unitName(unit), title: titles[i - 1] }), go: () => go(titles[i - 1]) }
+                : null
+            }
+            next={
+              i >= 0 && i < titles.length - 1
+                ? { label: t("Next {unit}: {title} (→)", { unit: unitName(unit), title: titles[i + 1] }), go: () => go(titles[i + 1]) }
+                : null
+            }
           />
         </div>
         {!focus && pane && (
           <aside
             className="study"
-            aria-label="Study pane"
+            aria-label={t("Study pane")}
             style={{
               display: "flex",
               flexDirection: "column",
               minHeight: 0,
-              borderLeft: "1px solid var(--border)",
+              borderInlineStart: "1px solid var(--border)",
               background: "var(--panel)",
             }}
           >
             <div className="tabs">
               {(
                 [
-                  ["notes", "Notes", "Your journal entries on this " + unit],
-                  ["dictionary", "Dictionary", "Dictionary and encyclopedia articles"],
-                  ...(canAsk ? [["ask", "Ask", `Ask about this ${unit}, answered from the book`]] : []),
+                  ["notes", t("Notes"), t("Your journal entries on this {unit}", { unit: unitName(unit) })],
+                  ["dictionary", t("Dictionary"), t("Dictionary and encyclopedia articles")],
+                  ...(canAsk ? [["ask", t("Ask"), t("Ask about this {unit}, answered from the book", { unit: unitName(unit) })]] : []),
+                  [
+                    "about",
+                    t("About"),
+                    t("About this {what}: its edition, source and terms", { what: devo ? t("devotional") : t("book") }),
+                  ],
                 ] as [typeof tab, string, string][]
               ).map(([t, l, tip]) => (
-                <button key={t} type="button" className={`tab ${tab === t ? "on" : ""}`} title={tip} onClick={() => setTab(t)}>
+                <button
+                  key={t}
+                  type="button"
+                  className={`tab ${tab === t ? "on" : ""}`}
+                  title={tip}
+                  aria-label={t === "about" ? l : undefined}
+                  onClick={() => setTab(t)}
+                >
                   {t === "ask" && <Icon name="chat" />}
-                  {l}
+                  {t === "about" ? <Icon name="info" /> : l}
                   {t === "notes" && notes.length > 0 && <span className="n">{notes.length}</span>}
                 </button>
               ))}
@@ -723,6 +799,7 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
                 onNew={() => (sel ? noteOnSel() : app.startEntry({ verses: [docLabel(bookTitle, doc.title)], title: doc.title }))}
               />
             )}
+            {tab === "about" && <AboutTab m={mod} what={devo ? "devotional" : "book"} />}
             {tab === "dictionary" && (
               <DictionaryTab
                 dict={app.settings.studyDict}
@@ -744,9 +821,9 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
                     }}
                   >
                     <Icon name="chat" size={13} style={{ color: "var(--accent)" }} />
-                    <span>Asking about paragraph {asking + 1}</span>
-                    <button className="btn small" type="button" style={{ marginLeft: "auto" }} onClick={() => setAsking(null)}>
-                      Whole chapter
+                    <span>{t("Asking about paragraph {n}", { n: asking + 1 })}</span>
+                    <button className="btn small" type="button" style={{ marginInlineStart: "auto" }} onClick={() => setAsking(null)}>
+                      {t("Whole chapter")}
                     </button>
                   </div>
                 )}
@@ -760,12 +837,23 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
                     ? {
                         context: () =>
                           `The user is reading ${mod?.title ?? doc.title}, a licensed book; they have chosen not to send its text.`,
-                        hint: `${mod?.title ?? "This book"} is licensed, so its text isn't sent (Settings › AI assistant › Licensed text). Ask general questions, or turn that on.`,
+                        hint: t(
+                          "{book} is licensed, so its text isn't sent (Settings › AI assistant › Licensed text). Ask general questions, or turn that on.",
+                          { book: mod?.title ?? t("This book") },
+                        ),
                       }
                     : {
                         context: askContext,
                         bookDir: () => exportBook().then((x) => x.dir),
-                        hint: `Ask anything about ${asking === null ? `this ${unit}` : "this paragraph"}. The ${unit} goes with the question, and the model can search the rest of ${mod?.title ?? "the book"}${devo ? "" : " and look at its charts"} when it needs to.`,
+                        hint: t(
+                          "Ask anything about {what}. The {unit} goes with the question, and the model can search the rest of {book}{charts} when it needs to.",
+                          {
+                            what: asking === null ? t("this {unit}", { unit: unitName(unit) }) : t("this paragraph"),
+                            unit: unitName(unit),
+                            book: mod?.title ?? t("the book"),
+                            charts: devo ? "" : t(" and look at its charts"),
+                          },
+                        ),
                       })}
                   suggestions={suggestions}
                   seed={askSeed}
@@ -796,9 +884,19 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
           }}
         />
       )}
-      {focus && <FocusHints click="Click an image to see it full screen" />}
+      {focus && <FocusHints click={t("Click an image to see it full screen")} />}
       {image && (
-        <ImageViewer images={images.length ? images : [image]} start={Math.max(0, images.indexOf(image))} onClose={() => setImage(null)} />
+        <ImageViewer
+          images={images.length ? images : [image]}
+          start={Math.max(0, images.indexOf(image))}
+          onClose={() => setImage(null)}
+          places={images.length ? places : undefined}
+          onRef={openRef}
+          onRefHover={onRefHover}
+        />
+      )}
+      {place && !image && (
+        <PlacePopover place={place.place} anchor={place.rect} onClose={() => setPlace(null)} onRef={openRef} onRefHover={onRefHover} />
       )}
     </div>
   );
@@ -811,27 +909,27 @@ function docSuggestions(o: { devo: boolean; para: string | null; charts: number;
   return (
     para === null && devo
       ? [
-          "Summarise today's reading",
-          "What is the key verse here, and why?",
-          "How can I put this into practice today?",
-          "Give me a short prayer drawn from this",
-          o.refs >= 2 ? "Read me the verses it quotes" : "",
+          t("Summarise today's reading"),
+          t("What is the key verse here, and why?"),
+          t("How can I put this into practice today?"),
+          t("Give me a short prayer drawn from this"),
+          o.refs >= 2 ? t("Read me the verses it quotes") : "",
         ]
       : para === null
         ? [
-            "Summarise this chapter",
-            o.charts === 1 ? "Explain the chart in this chapter" : o.charts > 1 ? "Explain the main chart in this chapter" : "",
-            o.refs >= 5 ? "Which Scriptures does this chapter lean on most?" : "",
-            multi && !o.first ? "How does this build on the previous chapter?" : "",
-            multi ? "How does this chapter fit the book's overall scheme?" : "",
-            "How do other interpretive traditions see this?",
+            t("Summarise this chapter"),
+            o.charts === 1 ? t("Explain the chart in this chapter") : o.charts > 1 ? t("Explain the main chart in this chapter") : "",
+            o.refs >= 5 ? t("Which Scriptures does this chapter lean on most?") : "",
+            multi && !o.first ? t("How does this build on the previous chapter?") : "",
+            multi ? t("How does this chapter fit the book's overall scheme?") : "",
+            t("How do other interpretive traditions see this?"),
           ]
         : [
-            /<img/i.test(para) ? "Explain this chart" : "Explain this paragraph",
-            plainText(para).split(/\s+/).length > 80 ? "Put this in simpler words" : "",
-            /<ref>/i.test(para) ? "How do the verses cited here support this?" : "What Scriptures support this?",
-            multi ? (devo ? "Where else does this devotional touch on this?" : "Where else does the book discuss this?") : "",
-            "What would someone who disagrees say?",
+            /<img/i.test(para) ? t("Explain this chart") : t("Explain this paragraph"),
+            plainText(para).split(/\s+/).length > 80 ? t("Put this in simpler words") : "",
+            /<ref>/i.test(para) ? t("How do the verses cited here support this?") : t("What Scriptures support this?"),
+            multi ? (devo ? t("Where else does this devotional touch on this?") : t("Where else does the book discuss this?")) : "",
+            t("What would someone who disagrees say?"),
           ]
   )
     .filter(Boolean)
@@ -859,16 +957,20 @@ function DocNotes({
     <div className="scroll" style={{ flexGrow: 1, padding: "14px 18px", display: "flex", flexDirection: "column", gap: 10 }}>
       <button className="btn" type="button" style={{ alignSelf: "flex-start" }} onClick={onNew}>
         <Icon name="plus" size={13} />
-        {sel ? `New note on ¶${sel.from}${sel.to !== sel.from ? `–${sel.to}` : ""}` : `New note on this ${unit}`}
+        {sel
+          ? t("New note on {where}", { where: `¶${sel.from}${sel.to !== sel.from ? `–${sel.to}` : ""}` })
+          : t("New note on this {unit}", { unit: unitName(unit) })}
       </button>
       {notes.length === 0 && (
-        <div className="hint">No journal entries on this {unit} yet. Select a paragraph and choose Note, or start one here.</div>
+        <div className="hint">
+          {t("No journal entries on this {unit} yet. Select a paragraph and choose Note, or start one here.", { unit: unitName(unit) })}
+        </div>
       )}
       {notes.map((e) => {
         const where = e.verses
           .map(parseDocLabel)
           .filter((l) => l && l.book === bookTitle && l.chapter === title)
-          .map((l) => (l!.from ? `¶${l!.from}${l!.to !== l!.from ? `–${l!.to}` : ""}` : `whole ${unit}`))
+          .map((l) => (l!.from ? `¶${l!.from}${l!.to !== l!.from ? `–${l!.to}` : ""}` : t("whole {unit}", { unit: unitName(unit) })))
           .join(", ");
         return (
           <button
@@ -876,17 +978,17 @@ function DocNotes({
             type="button"
             className="card"
             style={{
-              textAlign: "left",
+              textAlign: "start",
               padding: "10px 12px",
               cursor: "pointer",
               display: "flex",
               flexDirection: "column",
               gap: 4,
             }}
-            title="Open in the journal"
+            title={t("Open in the journal")}
             onClick={() => app.startEntry({ openId: e.id })}
           >
-            <b style={{ fontSize: 13 }}>{e.title || "Untitled"}</b>
+            <b style={{ fontSize: 13 }}>{e.title || t("Untitled")}</b>
             <span className="n">
               {where} · {e.updated.slice(0, 10)}
             </span>
@@ -909,102 +1011,6 @@ function DocNotes({
   );
 }
 
-/** An image over the whole window: fitted, or at full size when clicked. ← → step through the chapter's images. */
-function ImageViewer({ images, start, onClose }: { images: string[]; start: number; onClose: () => void }) {
-  const [i, setI] = useState(start);
-  const [full, setFull] = useState(false);
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") {
-        e.stopPropagation();
-        onClose();
-      }
-      if (e.key === "ArrowLeft" && i > 0) {
-        setI(i - 1);
-        setFull(false);
-      }
-      if (e.key === "ArrowRight" && i < images.length - 1) {
-        setI(i + 1);
-        setFull(false);
-      }
-    };
-    window.addEventListener("keydown", onKey, true);
-    return () => window.removeEventListener("keydown", onKey, true);
-  }, [i, images.length, onClose]);
-  return (
-    <div className="viewer" role="dialog" aria-label="Image" onClick={onClose}>
-      <div
-        className="scroll"
-        style={{
-          position: "absolute",
-          inset: 0,
-          display: "flex",
-          alignItems: full ? "flex-start" : "center",
-          justifyContent: full ? "flex-start" : "center",
-          overflow: full ? "auto" : "hidden",
-          padding: full ? 0 : "56px 40px 40px",
-        }}
-      >
-        <img
-          src={images[i]}
-          alt=""
-          draggable={false}
-          onClick={(e) => {
-            e.stopPropagation();
-            setFull(!full);
-          }}
-          style={
-            full
-              ? { maxWidth: "none", margin: "auto", cursor: "zoom-out" }
-              : { maxWidth: "100%", maxHeight: "100%", objectFit: "contain", cursor: "zoom-in" }
-          }
-        />
-      </div>
-      <div
-        style={{ position: "absolute", top: 14, right: 16, display: "flex", alignItems: "center", gap: 8 }}
-        onClick={(e) => e.stopPropagation()}
-      >
-        {images.length > 1 && (
-          <span style={{ color: "#ccc", fontSize: 12, fontVariantNumeric: "tabular-nums" }}>
-            {i + 1} of {images.length}
-          </span>
-        )}
-        {images.length > 1 && (
-          <button
-            className="ibtn"
-            type="button"
-            aria-label="Previous image"
-            disabled={i === 0}
-            onClick={() => {
-              setI(i - 1);
-              setFull(false);
-            }}
-          >
-            <Icon name="back" />
-          </button>
-        )}
-        {images.length > 1 && (
-          <button
-            className="ibtn"
-            type="button"
-            aria-label="Next image"
-            disabled={i === images.length - 1}
-            onClick={() => {
-              setI(i + 1);
-              setFull(false);
-            }}
-          >
-            <Icon name="fwd" />
-          </button>
-        )}
-        <button className="ibtn" type="button" aria-label="Close" onClick={onClose}>
-          <Icon name="x" />
-        </button>
-      </div>
-    </div>
-  );
-}
-
 /** Opens a reference book or a devotional from the Bible reader; books read before come first. */
 export function BooksButton() {
   const app = useApp();
@@ -1016,15 +1022,20 @@ export function BooksButton() {
   const sorted = [...books].sort((x, y) => (last.includes(y.id) ? 1 : 0) - (last.includes(x.id) ? 1 : 0) || x.title.localeCompare(y.title));
   return (
     <>
-      <button className="btn" type="button" title="Read a reference book" onClick={(e) => setA(e.currentTarget.getBoundingClientRect())}>
+      <button
+        className="btn"
+        type="button"
+        title={t("Read a reference book")}
+        onClick={(e) => setA(e.currentTarget.getBoundingClientRect())}
+      >
         <Icon name="library" />
-        Books
+        {t("Books")}
         <Icon name="down" className="sm" style={{ color: "var(--muted)" }} />
       </button>
       {a && (
         <Popover anchor={a} onClose={() => setA(null)} width={380} style={{ padding: 0, overflow: "hidden" }}>
           <SearchList
-            placeholder="Find a book or devotional"
+            placeholder={t("Find a book or devotional")}
             onClose={() => setA(null)}
             onPick={(k) => {
               setA(null);
@@ -1033,12 +1044,12 @@ export function BooksButton() {
               else app.openDoc(id);
             }}
             items={[
-              ...devotionals.map((m) => ({ key: `d:${m.id}`, label: m.title, group: "Devotionals · today", terms: m.abbrev })),
+              ...devotionals.map((m) => ({ key: `d:${m.id}`, label: m.title, group: t("Devotionals · today"), terms: m.abbrev })),
               ...sorted.map((m) => ({
                 key: `b:${m.id}`,
                 label: m.title,
                 sub: app.docAt[m.id],
-                group: devotionals.length ? "Books" : undefined,
+                group: devotionals.length ? t("Books") : undefined,
                 terms: m.abbrev,
               })),
             ]}

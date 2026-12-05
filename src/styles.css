@@ -18,7 +18,7 @@
   --accentsoft: #ddf4ff;
   --ring: #80ccff;
   --red: #cf222e;
-  --hl-gold: #f3e2b3;
+  --amber: #bf8700;
   --hl-red: #f6d6d2;
   --hl-orange: #f8e2c8;
   --hl-yellow: #f4ebb8;
@@ -50,17 +50,26 @@
   --barsoft: #8fb8e8;
   --navon-bg: #ddf4ff;
   --navon-fg: #0969da;
-  --serif: "Source Serif 4 Variable", "Source Serif 4", Georgia, serif;
+  --serif:
+    "Source Serif 4 Variable", "Source Serif 4", Georgia, "Times New Roman", "Segoe UI", "PingFang SC", "Microsoft YaHei",
+    "Microsoft JhengHei", "Yu Gothic", "Malgun Gothic", "Noto Sans CJK SC", "Noto Sans KR", "Noto Sans Arabic", "Noto Sans Hebrew",
+    "Geeza Pro", "Arial Hebrew", serif;
   --display: "EB Garamond", Garamond, Georgia, serif;
   /* Greek and Hebrew words keep Garamond, whatever the reading font. */
-  --orig: "EB Garamond", Garamond, Georgia, serif;
-  --ui: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+  --orig:
+    "EB Garamond", Garamond, Georgia, "Times New Roman", "Segoe UI", "PingFang SC", "Microsoft YaHei", "Microsoft JhengHei", "Yu Gothic",
+    "Malgun Gothic", "Noto Sans CJK SC", "Noto Sans KR", "Noto Sans Arabic", "Noto Sans Hebrew", "Geeza Pro", "Arial Hebrew", serif;
+  --ui:
+    -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", "Segoe UI", "PingFang SC", "Microsoft YaHei", "Microsoft JhengHei",
+    "Yu Gothic", "Malgun Gothic", "Noto Sans CJK SC", "Noto Sans KR", "Noto Sans Arabic", "Noto Sans Hebrew", "Geeza Pro", "Arial Hebrew",
+    sans-serif;
   --mono: ui-monospace, "SF Mono", Menlo, monospace;
   --read-size: 19px;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
+    --plate: #fafafa;
     --bg: #0d1117;
     --panel: #161b22;
     --panel2: #11161d;
@@ -72,7 +81,7 @@
     --accentsoft: #132339;
     --ring: #1f6feb;
     --red: #ff7b72;
-    --hl-gold: #3d3012;
+    --amber: #d29922;
     --hl-red: #49211f;
     --hl-orange: #47301a;
     --hl-yellow: #3f3914;
@@ -109,6 +118,7 @@
 }
 :root[data-theme="dark"],
 .lyrics-body {
+  --plate: #fafafa;
   --bg: #0d1117;
   --panel: #161b22;
   --panel2: #11161d;
@@ -120,7 +130,7 @@
   --accentsoft: #132339;
   --ring: #1f6feb;
   --red: #ff7b72;
-  --hl-gold: #3d3012;
+  --amber: #d29922;
   --hl-red: #49211f;
   --hl-orange: #47301a;
   --hl-yellow: #3f3914;
@@ -213,6 +223,12 @@ textarea,
   outline: 2px solid var(--accent);
   outline-offset: 1px;
 }
+/* A directional icon (a back/forward arrow, a "go" chevron) that a component opts into flipping in a
+   right-to-left language; the page's dir does the rest. Icon() applies it to the navigation glyphs
+   (back, fwd, prev, next) and Play, so callers don't have to. */
+[dir="rtl"] .flip-x {
+  transform: scaleX(-1);
+}
 
 /* ---------- shell ---------- */
 .shell {
@@ -224,8 +240,8 @@ textarea,
   grid-template-columns: minmax(0, 1fr);
 }
 /* Without the sidebar the window's traffic lights sit over the top bar: leave them room. */
-.shell.nosidebar .topbar {
-  padding-left: 84px;
+.mac .shell.nosidebar .topbar {
+  padding-inline-start: 84px;
 }
 .main {
   display: flex;
@@ -235,12 +251,16 @@ textarea,
 }
 .sidebar {
   background: var(--sidebar);
-  border-right: 1px solid var(--sbborder);
+  border-inline-end: 1px solid var(--sbborder);
   padding: 44px 10px 14px;
   display: flex;
   flex-direction: column;
   gap: 20px;
   overflow-y: auto;
+}
+/* Windows has no traffic lights to clear: its window buttons are at the top right (.winctl). */
+html:not(.mac) .sidebar {
+  padding-top: 14px;
 }
 .brand {
   display: flex;
@@ -324,7 +344,7 @@ textarea,
   border-radius: 7px;
   background: transparent;
   width: 100%;
-  text-align: left;
+  text-align: start;
   cursor: pointer;
 }
 .nav:hover {
@@ -337,7 +357,7 @@ textarea,
   font-weight: 600;
 }
 .nav .k {
-  margin-left: auto;
+  margin-inline-start: auto;
   font-size: 11px;
   color: var(--muted);
 }
@@ -365,7 +385,7 @@ textarea,
   border: 0;
   background: transparent;
   width: 100%;
-  text-align: left;
+  text-align: start;
   cursor: pointer;
 }
 .bm:hover {
@@ -375,7 +395,7 @@ textarea,
 /* A row's remove ×: shown on hover in place of its date or Bible. */
 .bm .x {
   display: none;
-  margin-left: auto;
+  margin-inline-start: auto;
   width: 18px;
   height: 18px;
   border-radius: 5px;
@@ -398,7 +418,7 @@ textarea,
 }
 /* A small action beside a sidebar heading ("Clear"), shown on hover of the heading. */
 .lab .labbtn {
-  margin-left: auto;
+  margin-inline-start: auto;
   border: 0;
   background: transparent;
   color: var(--muted);
@@ -432,7 +452,7 @@ textarea,
 }
 .bm .r {
   color: var(--muted);
-  margin-left: auto;
+  margin-inline-start: auto;
   font-size: 11px;
   white-space: nowrap;
 }
@@ -450,12 +470,16 @@ textarea,
   background: transparent;
   color: var(--text);
   font-size: 12.5px;
-  text-align: left;
+  text-align: start;
   cursor: pointer;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
   flex-shrink: 0;
+}
+/* items under a group heading (the Bible picker's languages) sit in from it */
+.doclist button.grp {
+  padding-inline-start: 24px;
 }
 .doclist button:hover,
 .doclist button.at {
@@ -479,7 +503,7 @@ textarea,
   border-radius: 8px;
   background: var(--hover);
   border: 0;
-  text-align: left;
+  text-align: start;
   cursor: pointer;
   width: 100%;
 }
@@ -493,16 +517,77 @@ textarea,
   padding: 0 16px;
   border-bottom: 1px solid var(--border);
 }
-.drag {
+/* Where the window can be dragged, as macOS's title bar sits over the page. */
+.mac .drag {
   -webkit-app-region: drag;
 }
-.topbar > * {
+.mac .topbar > * {
   -webkit-app-region: no-drag;
 }
 .topbar .spacer {
   flex-grow: 1;
   align-self: stretch;
+}
+.mac .topbar .spacer {
   -webkit-app-region: drag;
+}
+/* Windows has no title bar either (src/WindowControls.tsx), so the same places drag the window, and
+   a double-click there maximises it. But Edge's engine makes a drag area part of the title bar,
+   everything inside it included, so nothing there scrolls or takes a click: only empty space drags,
+   the top bars' padding and spacer, the sidebar's wordmark and the space around a lone card. */
+html:not(.mac) .drag:not(.sidebar),
+html:not(.mac) .topbar .spacer,
+html:not(.mac) .sidebar .brand {
+  -webkit-app-region: drag;
+}
+html:not(.mac) .drag > :not(.spacer, .brand) {
+  -webkit-app-region: no-drag;
+}
+/* The bars keep clear of the window's buttons. */
+html:not(.mac) .topbar {
+  padding-inline-end: calc(16px + 3 * 46px);
+}
+
+/* The window's own buttons on Windows (src/WindowControls.tsx): as wide as the native ones (46px)
+   and as tall as the top bar above its divider, the glyph centred and the hover filling the whole
+   button. Over every screen and dialog, as the native ones are. Close turns Windows' red. */
+.winctl {
+  position: fixed;
+  top: 0;
+  inset-inline-end: 0;
+  z-index: 100;
+  display: flex;
+  -webkit-app-region: no-drag;
+}
+.winctl button {
+  width: 46px;
+  height: 51px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  background: none;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  cursor: default;
+}
+/* .hover: the pointer is on the snap-layout window over maximise (src-tauri/src/snap_win.rs). */
+.winctl button:hover,
+.winctl button.hover {
+  background: var(--hover);
+  color: var(--text);
+}
+.winctl button:active {
+  background: color-mix(in srgb, var(--text) 10%, transparent);
+}
+.winctl button.close:hover {
+  background: #c42b1c;
+  color: #fff;
+}
+.winctl button.close:active {
+  background: rgb(196 43 28 / 85%);
+  color: #fff;
 }
 
 /* ---------- controls ---------- */
@@ -532,7 +617,7 @@ svg.i.sm {
   cursor: pointer;
   white-space: nowrap;
 }
-.btn:hover {
+.btn:hover:not(:disabled) {
   border-color: var(--ring);
 }
 .btn:disabled {
@@ -543,6 +628,15 @@ svg.i.sm {
   background: var(--accent);
   border-color: var(--accent);
   color: var(--onaccent);
+}
+.btn.danger {
+  background: var(--bad);
+  border-color: var(--bad);
+  color: #fff;
+}
+.btn.danger:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
 }
 .btn.small {
   height: 24px;
@@ -567,7 +661,7 @@ svg.i.sm {
   cursor: pointer;
   flex-shrink: 0;
 }
-.ibtn:hover {
+.ibtn:hover:not(:disabled) {
   background: var(--hover);
   color: var(--text);
 }
@@ -611,10 +705,10 @@ svg.i.sm {
   box-shadow: 0 2px 8px var(--shadow);
 }
 .sidenav.left {
-  left: 4px;
+  inset-inline-start: 4px;
 }
 .sidenav.right {
-  right: 4px;
+  inset-inline-end: 4px;
 }
 .ibtn:disabled {
   opacity: 0.4;
@@ -635,9 +729,9 @@ svg.i.sm {
 }
 .chip.wrap {
   white-space: normal;
-  text-align: left;
+  text-align: start;
 }
-.chip:hover {
+.chip:hover:not(:disabled) {
   border-color: var(--ring);
 }
 .chip.on {
@@ -684,6 +778,9 @@ svg.i.sm {
   cursor: pointer;
   font-size: 12px;
   color: var(--muted);
+}
+.seg button:not(.on):hover {
+  color: var(--text);
 }
 .seg button.on {
   background: var(--panel);
@@ -750,7 +847,7 @@ svg.i.sm {
   background: transparent;
   cursor: pointer;
   font-size: 12.5px;
-  text-align: left;
+  text-align: start;
 }
 .trk {
   width: 28px;
@@ -765,18 +862,18 @@ svg.i.sm {
   content: "";
   position: absolute;
   top: 2px;
-  left: 2px;
+  inset-inline-start: 2px;
   width: 12px;
   height: 12px;
   border-radius: 50%;
   background: #fff;
-  transition: left 0.15s;
+  transition: inset-inline-start 0.15s;
 }
 .sw[aria-pressed="true"] .trk {
   background: var(--accent);
 }
 .sw[aria-pressed="true"] .trk::after {
-  left: 14px;
+  inset-inline-start: 14px;
 }
 .opt {
   display: flex;
@@ -798,7 +895,7 @@ button.opt {
   color: var(--text);
   font: inherit;
   font-size: 13px;
-  text-align: left;
+  text-align: start;
 }
 button.opt:hover {
   background: var(--hover);
@@ -864,7 +961,7 @@ input[type="range"] {
   flex: none;
 }
 .missing .btn {
-  margin-left: auto;
+  margin-inline-start: auto;
 }
 .err {
   color: var(--bad);
@@ -937,6 +1034,31 @@ input[type="range"] {
   border-top: 1px solid var(--border);
   background: var(--panel2);
 }
+/* confirmDelete's dialog (ui.tsx). */
+.confirm {
+  display: flex;
+  gap: 14px;
+  padding: 22px 22px 20px;
+}
+.confirm-icon {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  color: var(--bad);
+  background: color-mix(in srgb, var(--bad) 12%, transparent);
+}
+.confirm-title {
+  font: 500 20px/1.25 var(--display);
+  overflow-wrap: anywhere;
+}
+.confirm-detail {
+  margin-top: 6px;
+  color: var(--muted);
+}
 /* The update prompt (Update.tsx). */
 .update-head {
   display: flex;
@@ -966,7 +1088,7 @@ input[type="range"] {
 .update-notes ul,
 .update-notes ol {
   margin: 0 0 0.8em;
-  padding-left: 18px;
+  padding-inline-start: 18px;
 }
 .update-progress {
   display: flex;
@@ -999,7 +1121,7 @@ input[type="range"] {
 }
 .toast {
   position: fixed;
-  right: 18px;
+  inset-inline-end: 18px;
   bottom: 18px;
   z-index: 80;
   display: flex;
@@ -1017,17 +1139,22 @@ input[type="range"] {
 .es p {
   margin: 0 0 0.6em;
 }
+.es ul,
+.es ol {
+  margin: 0 0 0.6em;
+  padding-inline-start: 1.4em;
+}
 .es p:last-child {
   margin-bottom: 0;
 }
 .es .indent1 {
-  padding-left: 1.2em;
+  padding-inline-start: 1.2em;
 }
 .es .indent2 {
-  padding-left: 2.4em;
+  padding-inline-start: 2.4em;
 }
 .es .indent3 {
-  padding-left: 3.6em;
+  padding-inline-start: 3.6em;
 }
 .es .grk,
 .es .heb {
@@ -1041,7 +1168,7 @@ input[type="range"] {
   font: 500 0.52em var(--ui);
   color: var(--accent);
   vertical-align: super;
-  margin-left: 1px;
+  margin-inline-start: 1px;
   cursor: pointer;
   letter-spacing: 0.01em;
 }
@@ -1064,6 +1191,60 @@ input[type="range"] {
 }
 .es img.zoomable {
   cursor: zoom-in;
+}
+/* A drawing on a see-through background (dark ink, as in Dispensational Truth) would vanish on the dark
+   theme: it gets a near-white plate there (--plate), and in the image viewer, which is always dark. */
+.es img.clear {
+  padding: 8px;
+  background: var(--plate, transparent);
+}
+/* A map's places (MapPlaces.tsx): a target on each dot and name, the dot ringed on hover. The ring is white
+   and accent on any map, light or dark. */
+.map-pic {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  vertical-align: top;
+  line-height: 0;
+}
+.map-spots {
+  position: absolute;
+  pointer-events: none;
+}
+.map-spot,
+.map-label {
+  position: absolute;
+  pointer-events: auto;
+  cursor: pointer;
+}
+.map-spot {
+  transform: translate(-50%, -50%);
+  aspect-ratio: 1;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  transition:
+    box-shadow 0.12s,
+    background 0.12s;
+}
+.map-spot.on,
+.map-spot:focus-visible {
+  outline: none;
+  background: rgba(255, 255, 255, 0.28);
+  box-shadow:
+    0 0 0 2px #fff,
+    0 0 0 4px var(--accent),
+    0 2px 10px rgba(0, 0, 0, 0.35);
+}
+/* Over the full-screen viewer: the place's card and the verse previews. */
+body:has(.viewer) .popover {
+  z-index: 90;
+}
+.viewer img.clear {
+  padding: 12px;
+  border-radius: 6px;
+  background: #fafafa;
 }
 /* A book's paragraph is a verse row (.v): number, text and markers; these are the differences. */
 .dseg {
@@ -1112,9 +1293,58 @@ input[type="range"] {
   inset: 0;
   z-index: 80;
   background: rgba(12, 12, 14, 0.94);
+  -webkit-user-select: none;
+  user-select: none;
 }
 .viewer .ibtn {
   color: #eee;
+}
+/* A Bible's note markers (the ESV+'s): footnotes numbered, cross-references lettered. */
+.bnote-mark {
+  font: 600 11px var(--ui);
+  color: var(--accent);
+  margin-block: 0;
+  margin-inline: 2px 3px;
+  cursor: pointer;
+  user-select: none;
+}
+.bnote-mark:hover {
+  text-decoration: underline;
+}
+.bnote p {
+  margin: 0;
+  font: 400 14px/1.5 var(--serif);
+}
+.viewer-hint {
+  position: absolute;
+  top: 14px;
+  inset-inline-start: 16px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: rgba(12, 12, 14, 0.72);
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 12px;
+  pointer-events: none;
+  user-select: none;
+}
+/* The counter, arrows and ✕, on the same dark panel as the hint so a zoomed picture behind them doesn't hide them. */
+.viewer-ctrls {
+  position: absolute;
+  top: 10px;
+  inset-inline-end: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 3px;
+  border-radius: 8px;
+  background: rgba(12, 12, 14, 0.72);
+}
+.viewer-ctrls > span {
+  padding-inline-start: 6px;
+}
+/* Clear of the window's traffic lights. */
+.mac .viewer-hint {
+  inset-inline-start: 84px;
 }
 .viewer .ibtn:hover {
   background: rgba(255, 255, 255, 0.12);
@@ -1227,8 +1457,8 @@ input[type="range"] {
   box-shadow: inset 0 0 0 1.5px var(--accent);
 }
 .v.sel + .v.sel {
-  border-top-left-radius: 0;
-  border-top-right-radius: 0;
+  border-start-start-radius: 0;
+  border-start-end-radius: 0;
 }
 .vn {
   font: 600 12px/calc(var(--read-size) * 1.7) var(--ui);
@@ -1255,7 +1485,12 @@ i.added {
   font: 400 var(--read-size)/1.8 var(--serif);
   text-wrap: pretty;
 }
-/* Focus mode's text runs from margin to margin. */
+/* The mouse pointer while it's still in focus mode, on Windows (pointer.ts). */
+html.nopointer,
+html.nopointer * {
+  cursor: none !important;
+}
+/* Focus mode's text, and a chapter read by paragraph, runs from margin to margin. */
 .focusjust {
   text-align: justify;
   hyphens: auto;
@@ -1284,6 +1519,15 @@ i.added {
 }
 .ks-card.ks-have {
   border-color: var(--good);
+}
+/* The KJV itself, the tree's centre: everything above leads to it, everything below comes from it. */
+.ks-card.ks-main {
+  padding: 14px 18px;
+  border: 2px solid var(--accent);
+  background: var(--accentsoft);
+  box-shadow:
+    0 0 0 5px color-mix(in srgb, var(--accent) 16%, transparent),
+    0 10px 28px var(--shadow);
 }
 .ks-card.ks-near {
   border-color: var(--pufg);
@@ -1318,6 +1562,15 @@ button.ks-chip {
 .ks-chip-rel {
   background: var(--accentsoft);
   color: var(--accent);
+}
+/* Compare a card's Bible with what it came from, or with the KJV. */
+.ks-chip-cmp {
+  background: transparent;
+  color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+.ks-chip-cmp:hover {
+  background: var(--accentsoft);
 }
 
 /* Interlinear Bibles: each original word over its English and Strong's number (esword.tsx tokenize). */
@@ -1370,37 +1623,79 @@ button.ks-chip {
   vertical-align: super;
   margin-inline: 2px 3px;
 }
+/* Verse and journal highlights (.hl-*): a see-through tint of each colour's dot (HL_DOT), as the phone
+   app has them, stronger on the dark theme's page. */
+:root {
+  --hl-dot-red: #e59a92;
+  --hl-dot-orange: #efb97e;
+  --hl-dot-yellow: #e9d271;
+  --hl-dot-green: #a9cf9f;
+  --hl-dot-blue: #9fc0e6;
+  --hl-dot-purple: #c1a9e3;
+  --hl-dot-teal: #8fcfc6;
+  --hl-dot-grey: #aab3bf;
+  --hl-mix: 25%;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --hl-mix: 22%;
+  }
+}
+:root[data-theme="dark"] {
+  --hl-mix: 22%;
+}
+/* Drawn like a highlighter pen: a band over the lower part of the line, slanted chisel ends, the ink
+   heavier where the stroke starts and thinner along it, each wrapped line its own stroke. */
+.hl-red,
+.hl-orange,
+.hl-yellow,
+.hl-green,
+.hl-blue,
+.hl-purple,
+.hl-teal,
+.hl-grey {
+  --hlx: color-mix(in srgb, var(--hlc) calc(var(--hl-mix) * 1.6), transparent);
+  --hly: color-mix(in srgb, var(--hlc) var(--hl-mix), transparent);
+  background: linear-gradient(
+      100deg,
+      transparent 0.05em,
+      var(--hlx) 0.3em,
+      var(--hly) 30%,
+      var(--hlx) 85%,
+      var(--hly) calc(100% - 0.3em),
+      transparent calc(100% - 0.05em)
+    )
+    0 62% / 100% 78% no-repeat;
+  margin: 0 -0.35em;
+  padding: 0.05em 0.35em;
+  border-radius: 0.7em 0.25em 0.8em 0.3em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  color: inherit;
+}
 .hl-red {
-  background: var(--hl-red);
-  border-radius: 3px;
+  --hlc: var(--hl-dot-red);
 }
 .hl-orange {
-  background: var(--hl-orange);
-  border-radius: 3px;
+  --hlc: var(--hl-dot-orange);
 }
 .hl-yellow {
-  background: var(--hl-yellow);
-  border-radius: 3px;
+  --hlc: var(--hl-dot-yellow);
 }
 .hl-green {
-  background: var(--hl-green);
-  border-radius: 3px;
+  --hlc: var(--hl-dot-green);
 }
 .hl-blue {
-  background: var(--hl-blue);
-  border-radius: 3px;
+  --hlc: var(--hl-dot-blue);
 }
 .hl-purple {
-  background: var(--hl-purple);
-  border-radius: 3px;
+  --hlc: var(--hl-dot-purple);
 }
 .hl-teal {
-  background: var(--hl-teal);
-  border-radius: 3px;
+  --hlc: var(--hl-dot-teal);
 }
 .hl-grey {
-  background: var(--hl-grey);
-  border-radius: 3px;
+  --hlc: var(--hl-dot-grey);
 }
 .vtool {
   position: absolute;
@@ -1471,8 +1766,16 @@ button.ks-chip {
   background: var(--vt-sep);
   margin: 0 4px;
 }
+/* The grip between the reader and the study pane: a plain strip that lights up under the pointer
+ * and drags the pane's width (src/Read.tsx). */
+.pane-grip {
+  cursor: ew-resize;
+}
+.pane-grip:hover {
+  background: var(--accentsoft);
+}
 .study {
-  border-left: 1px solid var(--border);
+  border-inline-start: 1px solid var(--border);
   background: var(--panel2);
   display: flex;
   flex-direction: column;
@@ -1485,6 +1788,28 @@ button.ks-chip {
   gap: 4px;
   padding: 10px 14px;
   border-bottom: 1px solid var(--border);
+}
+/* A narrow study pane tightens its tabs, and the verse chip at their end is never pushed out of it. */
+.study {
+  container-type: inline-size;
+}
+.study .tabs > .chip {
+  flex-shrink: 0;
+}
+@container (max-width: 560px) {
+  .study .tabs {
+    gap: 0;
+    padding: 10px 10px;
+  }
+  .study .tabs .tab {
+    padding: 0 8px;
+  }
+}
+@container (max-width: 470px) {
+  .study .tabs .tab {
+    padding: 0 6px;
+    gap: 4px;
+  }
 }
 .prose {
   font: 400 15.5px/1.65 var(--serif);
@@ -1509,7 +1834,7 @@ button.ks-chip {
 .md ul,
 .md ol {
   margin: 0 0 0.8em;
-  padding-left: 1.4em;
+  padding-inline-start: 1.4em;
 }
 .md li {
   margin: 0.15em 0;
@@ -1562,10 +1887,12 @@ button.ks-chip {
   display: none;
 }
 @media print {
+  /* The app fills the window and scrolls inside it; printed, the page runs on as long as it needs. */
+  html,
   body {
+    height: auto;
     overflow: visible;
     background: #fff;
-    color: #1f1d19;
   }
   #root,
   #splash,
@@ -1574,45 +1901,547 @@ button.ks-chip {
   }
   #print-root {
     display: block;
-    font: 11.5pt/1.6 var(--serif);
-    padding: 0;
   }
-  #print-root section {
-    margin-bottom: 28pt;
-  }
-  #print-root section.pp {
-    page-break-after: always;
-  }
-  #print-root h1 {
-    font: 500 22pt/1.2 var(--display);
-    margin: 2pt 0 10pt;
-  }
-  #print-root .pd {
-    font: 600 8pt var(--ui);
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
-    color: #645e52;
-  }
-  #print-root blockquote {
-    margin: 0 0 10pt;
-    padding: 8pt 12pt;
-    border-left: 0;
-    background: #f8f5ee;
-    border: 1px solid #e2dccf;
-    border-radius: 6pt;
-    font-style: italic;
-  }
-  #print-root cite {
-    display: block;
-    font: 600 8pt var(--ui);
-    font-style: normal;
-    color: #645e52;
-    margin-top: 4pt;
-  }
+}
+/* The journal's printed document (journalDoc.ts): navy and the app's blue on white paper, the
+   display face for titles and the reading serif for the text. Its colours and faces are fixed,
+   whatever the app's theme and reading font. journalDoc.ts cuts it into pages (.jpage, the text in .jbody), each
+   printed with a forced break after it. */
+.jbody,
+.jcut {
+  display: flow-root;
+}
+.jbody > :first-child,
+.jcut > :first-child {
+  margin-top: 0 !important;
+}
+/* A page: the paper, its margins inside it. */
+.jpage {
+  position: relative;
+  box-sizing: border-box;
+  overflow: hidden;
+  break-after: page;
+  page-break-after: always;
+}
+.jpage:last-child {
+  break-after: auto;
+  page-break-after: auto;
+}
+.jfoot {
+  position: absolute;
+  display: flex;
+  justify-content: space-between;
+  font: 8pt var(--p-ui);
+  color: #8a929c;
+}
+/* Where a page ends part-way through something (.cut) and the next page carries on with it (.cont). */
+.jdoc .cut {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+  border-bottom: 0 !important;
+}
+.jdoc .vq.cut {
+  padding-bottom: 8pt !important;
+}
+.jdoc .cont {
+  margin-top: 0 !important;
+}
+.jdoc .vq.cont {
+  padding-top: 8pt;
+}
+.jdoc .vq.cont::before {
+  content: none;
+}
+.jdoc {
+  --p-navy: #0b2a4a;
+  --p-blue: #0969da;
+  --p-blue2: #2f81f7;
+  --p-wash: #eef5fd;
+  --p-wash2: #ddf4ff;
+  --p-ink: #1b2430;
+  --p-ink2: #4a5563;
+  --p-ink3: #7d8794;
+  --p-rule: #d6dee7;
+  /* Its own faces: the app's reading font doesn't change them. */
+  --p-display: "EB Garamond", Garamond, Georgia, serif;
+  --p-serif: "Source Serif 4 Variable", "Source Serif 4", Georgia, serif;
+  --p-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", sans-serif;
+  font: 10.5pt/1.62 var(--p-serif);
+  text-align: start;
+  color: var(--p-ink);
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+.jdoc h1,
+.jdoc h2,
+.jdoc h3,
+.jdoc h4 {
+  font-weight: 500;
+  margin: 0;
+  text-wrap: balance;
+}
+.jdoc .label {
+  font: 600 7.5pt/1.2 var(--p-ui);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--p-blue);
+}
+/* The parts run on one after another, with room between them. */
+.jdoc .sheet {
+  margin-top: 30pt;
+}
+
+/* The cover. */
+/* The band runs to the paper's edges, over the margins (--pm, set by journalDoc.ts). */
+.jdoc .band {
+  background: var(--p-navy);
+  color: #fff;
+  margin: calc(-1 * var(--pm, 0pt)) calc(-1 * var(--pm, 0pt)) 0;
+  padding: calc(var(--pm, 0pt) + 30pt) var(--pm, 32pt) 28pt;
+}
+.jdoc .band .label {
+  color: #8cc4ff;
+}
+.jdoc .band h1 {
+  font: 500 46pt/1 var(--p-display);
+  margin: 12pt 0 10pt;
+}
+.jdoc .lede {
+  font: italic 400 13.5pt/1.45 var(--p-display);
+  color: #c9dcf2;
+  margin: 0;
+}
+.jdoc .cv {
+  margin-top: 22pt;
+  padding-top: 12pt;
+  border-top: 0.75pt solid rgba(255, 255, 255, 0.2);
+  font: italic 400 12.5pt/1.5 var(--p-display);
+  color: #e6eef8;
+}
+.jdoc .band cite,
+.jdoc .vq cite {
+  display: block;
+  margin-top: 5pt;
+  font: 600 7pt/1 var(--p-ui);
+  font-style: normal;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #8cc4ff;
+}
+.jdoc .facts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12pt;
+  margin: 26pt 0 24pt;
+}
+.jdoc .facts b {
+  display: block;
+  font: 500 28pt/1 var(--p-display);
+  color: var(--p-navy);
+  font-variant-numeric: lining-nums;
+}
+.jdoc .facts span {
+  font: 500 8pt/1.4 var(--p-ui);
+  color: var(--p-ink2);
+}
+.jdoc .canon-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 7pt;
+}
+.jdoc .canon-head small {
+  font: 500 7.5pt var(--p-ui);
+  color: var(--p-ink3);
+}
+.jdoc .canon {
+  display: flex;
+  height: 24pt;
+  gap: 0.75pt;
+}
+.jdoc .bk {
+  position: relative;
+  min-width: 0.5pt;
+  background: var(--p-wash);
+}
+.jdoc .bk.nt {
+  background: #e9eef4;
+}
+.jdoc .bk.on {
+  background: var(--p-wash2);
+}
+.jdoc .bk .ch {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1.5pt;
+  margin-inline-start: -0.75pt;
+  background: var(--p-blue);
+}
+.jdoc .testaments {
+  display: flex;
+  margin-top: 4pt;
+  font: 600 6.5pt/1 var(--p-ui);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--p-ink3);
+}
+.jdoc .canon-keys {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4pt 16pt;
+  margin-top: 11pt;
+  font: 500 8.5pt/1.4 var(--p-ui);
+  color: var(--p-ink2);
+}
+.jdoc .canon-keys b {
+  font: 500 12pt var(--p-display);
+  color: var(--p-navy);
+  margin-inline-end: 5pt;
+}
+.jdoc .contents {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14pt;
+  margin-top: 24pt;
+  padding-top: 13pt;
+  border-top: 0.75pt solid var(--p-rule);
+  font: 500 8.5pt/1.45 var(--p-ui);
+  color: var(--p-ink2);
+}
+.jdoc .contents b {
+  display: block;
+  font: 500 13pt/1.2 var(--p-display);
+  color: var(--p-ink);
+  margin: 3pt 0 1pt;
+}
+
+/* The assistant's overview. */
+.jdoc .ov p {
+  margin: 0 0 10pt;
+  color: var(--p-ink2);
+}
+.jdoc .ov .lead p {
+  font: 400 15pt/1.5 var(--p-display);
+  color: var(--p-ink);
+  margin: 12pt 0 13pt;
+}
+.jdoc .ov .lead p::first-letter {
+  float: inline-start;
+  font: 500 46pt/0.82 var(--p-display);
+  color: var(--p-blue);
+  margin-block: 4pt 0;
+  margin-inline: 0 7pt;
+}
+.jdoc .themes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20pt;
+  margin-top: 18pt;
+  border-top: 1.25pt solid var(--p-navy);
+}
+.jdoc .theme {
+  width: calc(50% - 10pt);
+  padding: 10pt 0;
+  border-bottom: 0.75pt solid var(--p-rule);
+}
+.jdoc .theme h4 {
+  font: 500 13.5pt/1.25 var(--p-display);
+  color: var(--p-navy);
+  margin-bottom: 3pt;
+}
+.jdoc .theme p {
+  margin: 0;
+  font-size: 9.5pt;
+  line-height: 1.5;
+}
+.jdoc .theme .in {
+  margin-top: 4pt;
+  font: 500 7.5pt var(--p-ui);
+  color: var(--p-blue);
+}
+.jdoc .by {
+  margin-top: 12pt;
+  font: 500 7.5pt var(--p-ui);
+  color: var(--p-ink3);
+}
+
+/* In your words. */
+/* Two panels side by side, kept together; a panel on its own (the phrases) may run on to the next page. */
+.jdoc .iwrow {
+  display: flex;
+  gap: 26pt;
+  margin-top: 18pt;
+}
+.jdoc .iwrow > .iw {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.jdoc .iw.wide {
+  margin-top: 18pt;
+}
+.jdoc .iw h2 {
+  font: 500 17pt/1.2 var(--p-display);
+  color: var(--p-navy);
+}
+.jdoc .iw .note {
+  font: 400 8.5pt/1.5 var(--p-ui);
+  color: var(--p-ink3);
+  margin: 2pt 0 9pt;
+}
+.jdoc .names {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2pt 11pt;
+}
+.jdoc .names span {
+  font-family: var(--p-display);
+  line-height: 1.25;
+}
+.jdoc .names i {
+  font: 600 7pt var(--p-ui);
+  font-style: normal;
+  color: var(--p-blue);
+  margin-inline-start: 4pt;
+}
+.jdoc .bars {
+  display: grid;
+  grid-template-columns: max-content 1fr 1.6em;
+  gap: 3pt 8pt;
+  align-items: center;
+}
+.jdoc .bars .w {
+  font: 400 10.5pt var(--p-display);
+}
+.jdoc .bars .b i {
+  display: block;
+  height: 5pt;
+  background: linear-gradient(90deg, var(--p-blue), var(--p-blue2));
+  border-start-start-radius: 0;
+  border-start-end-radius: 3pt;
+  border-end-end-radius: 3pt;
+  border-end-start-radius: 0;
+}
+.jdoc .bars .n {
+  font: 600 7.5pt var(--p-ui);
+  color: var(--p-ink3);
+  text-align: end;
+}
+.jdoc .phr {
+  display: flex;
+  flex-direction: column;
+  gap: 8pt;
+}
+.jdoc .phr div {
+  font: italic 400 12.5pt/1.35 var(--p-display);
+}
+.jdoc .phr small {
+  display: block;
+  margin-top: 2pt;
+  font: 500 7.5pt/1.4 var(--p-ui);
+  font-style: normal;
+  color: var(--p-ink3);
+}
+.jdoc .clockrow {
+  display: flex;
+  gap: 12pt;
+  align-items: center;
+}
+.jdoc .clock {
+  width: 110pt;
+  height: 110pt;
+  flex: none;
+}
+.jdoc .clockrow p {
+  margin: 0;
+  font-size: 9.5pt;
+  color: var(--p-ink2);
+}
+.jdoc .marks {
+  display: flex;
+  flex-direction: column;
+  gap: 5pt;
+  font-size: 9.5pt;
+  line-height: 1.5;
+}
+
+/* A part of the entries (a book or a tag) and the entries in it. */
+.jdoc .grp {
+  margin-top: 26pt;
+}
+.jdoc .grp.sheet {
+  margin-top: 30pt;
+}
+.jdoc .part {
+  display: flex;
+  flex-direction: column;
+  gap: 6pt;
+  padding-bottom: 12pt;
+  margin-bottom: 22pt;
+  border-bottom: 1.25pt solid var(--p-navy);
+}
+.jdoc .pname {
+  font: 500 40pt/0.95 var(--p-display);
+  color: var(--p-navy);
+}
+.jdoc .pname.tag {
+  font-size: 28pt;
+}
+.jdoc .refs {
+  font: 500 8.5pt/1.5 var(--p-ui);
+  color: var(--p-ink2);
+}
+.jdoc .refs b {
+  color: var(--p-blue);
+  font-weight: 600;
+}
+/* The date rail floats beside the text, so a long entry can run on to the next page. */
+.jdoc .ent::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+.jdoc .ent {
+  padding-bottom: 22pt;
+  margin-bottom: 22pt;
+  border-bottom: 0.75pt solid var(--p-rule);
+}
+.jdoc .ent:last-child {
+  border-bottom: 0;
+  margin-bottom: 0;
+}
+.jdoc .ent.pp {
+  border-bottom: 0;
+}
+.jdoc .rail {
+  float: inline-start;
+  width: 82pt;
+  padding-top: 2pt;
+}
+.jdoc .rail .day {
+  font: 500 36pt/0.9 var(--p-display);
+  color: var(--p-blue);
+  font-variant-numeric: lining-nums;
+}
+.jdoc .rail .mon {
+  margin-top: 4pt;
+  font: 600 7.5pt/1.5 var(--p-ui);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--p-navy);
+}
+.jdoc .rail .tm {
+  font: 500 7.5pt/1.5 var(--p-ui);
+  color: var(--p-ink3);
+}
+.jdoc .rail .tags {
+  display: flex;
+  flex-direction: column;
+  gap: 2pt;
+  margin-top: 8pt;
+  font: 500 7.5pt/1.35 var(--p-ui);
+  color: var(--p-ink2);
+  overflow-wrap: anywhere;
+}
+.jdoc .main {
+  margin-inline-start: 102pt;
+}
+.jdoc .main h3 {
+  font: 500 21pt/1.12 var(--p-display);
+  margin-bottom: 11pt;
+}
+.jdoc .vq {
+  position: relative;
+  margin: 0 0 12pt;
+  padding-block: 10pt 9pt;
+  padding-inline: 30pt 14pt;
+  background: var(--p-wash);
+  border: 0;
+  border-radius: 1.5pt;
+  font: italic 400 12pt/1.5 var(--p-display);
+  color: var(--p-navy);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.jdoc .vq::before {
+  content: "\201C";
+  position: absolute;
+  inset-inline-start: 8pt;
+  top: 2pt;
+  font: 500 30pt/1 var(--p-display);
+  color: var(--p-blue2);
+  opacity: 0.55;
+}
+.jdoc .vq sup {
+  font: 600 6pt var(--p-ui);
+  font-style: normal;
+  color: var(--p-blue);
+  margin-inline-end: 2pt;
+}
+.jdoc .vq cite {
+  color: var(--p-blue);
+}
+.jdoc .text p {
+  margin: 0 0 8pt;
+  orphans: 3;
+  widows: 3;
+}
+.jdoc .text h3 {
+  font: 500 13.5pt var(--p-display);
+  margin: 12pt 0 4pt;
+}
+/* Quoted lines, and an Ask exchange put into an entry. */
+.jdoc .text blockquote {
+  margin: 0 0 8pt;
+  padding-inline-start: 10pt;
+  border-inline-start: 1.5pt solid var(--p-blue2);
+  font: 400 9pt/1.55 var(--p-ui);
+  color: var(--p-ink2);
+}
+.jdoc .text blockquote p {
+  margin: 0 0 4pt;
+}
+.jdoc .text ul,
+.jdoc .text ol {
+  margin: 0 0 8pt;
+  padding-inline-start: 16pt;
+}
+.jdoc mark {
+  color: inherit;
+  font-weight: inherit;
+  padding: 0.5pt 2pt;
+  border-radius: 2pt;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.jdoc mark.hl-red {
+  background: #f6d6d2;
+}
+.jdoc mark.hl-orange {
+  background: #f8e2c8;
+}
+.jdoc mark.hl-yellow {
+  background: #f4ebb8;
+}
+.jdoc mark.hl-green {
+  background: #dcead9;
+}
+.jdoc mark.hl-teal {
+  background: #d4ece8;
+}
+.jdoc mark.hl-blue {
+  background: #d8e6f5;
+}
+.jdoc mark.hl-purple {
+  background: #e6dcf4;
+}
+.jdoc mark.hl-grey {
+  background: #d9dee6;
 }
 
 mark {
-  background: var(--hl-gold);
+  background: var(--hl-yellow);
   color: inherit;
   border-radius: 3px;
   padding: 0 2px;
@@ -1752,44 +2581,45 @@ mark {
 }
 
 /* A misspelled word in the journal (spelling.ts). */
-/* The journal highlighter's paint (HL_PAINT in md.ts), shown in the theme's colours; saved as marks. */
-.editor span[style*="rgb(250, 1, 1)"] {
+/* The journal highlighter's paint (HL_PAINT in md.ts), shown in the theme's colours; saved as marks.
+   Safari's engine paints a span; Edge's (Windows) paints a highlight's own mark when all of it is chosen. */
+.editor [style*="rgb(250, 1, 1)"] {
   background-color: var(--hl-red) !important;
   border-radius: 3px;
 }
-.editor span[style*="rgb(250, 1, 2)"] {
+.editor [style*="rgb(250, 1, 2)"] {
   background-color: var(--hl-orange) !important;
   border-radius: 3px;
 }
-.editor span[style*="rgb(250, 1, 3)"] {
+.editor [style*="rgb(250, 1, 3)"] {
   background-color: var(--hl-yellow) !important;
   border-radius: 3px;
 }
-.editor span[style*="rgb(250, 1, 4)"] {
+.editor [style*="rgb(250, 1, 4)"] {
   background-color: var(--hl-green) !important;
   border-radius: 3px;
 }
-.editor span[style*="rgb(250, 1, 5)"] {
+.editor [style*="rgb(250, 1, 5)"] {
   background-color: var(--hl-blue) !important;
   border-radius: 3px;
 }
-.editor span[style*="rgb(250, 1, 6)"] {
+.editor [style*="rgb(250, 1, 6)"] {
   background-color: var(--hl-purple) !important;
   border-radius: 3px;
 }
-.editor span[style*="rgb(250, 1, 8)"] {
+.editor [style*="rgb(250, 1, 8)"] {
   background-color: var(--hl-teal) !important;
   border-radius: 3px;
 }
-.editor span[style*="rgb(250, 1, 9)"] {
+.editor [style*="rgb(250, 1, 9)"] {
   background-color: var(--hl-grey) !important;
   border-radius: 3px;
 }
 /* "No highlight" inside a highlight: painted in the background it sits on. */
-.editor span[style*="rgb(250, 1, 7)"] {
+.editor [style*="rgb(250, 1, 7)"] {
   background-color: var(--panel) !important;
 }
-.editor blockquote span[style*="rgb(250, 1, 7)"] {
+.editor blockquote [style*="rgb(250, 1, 7)"] {
   background-color: var(--panel2) !important;
 }
 .md mark[class^="hl-"] {
@@ -1866,6 +2696,16 @@ mark {
   z-index: 15;
   background: var(--bg);
 }
+/* A short fade under it, so the verses scrolling up go under it rather than being sliced at its edge. */
+.readcol .readhead::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: 100%;
+  height: 10px;
+  background: linear-gradient(var(--bg), transparent);
+  pointer-events: none;
+}
 .readcol [data-v] {
   scroll-margin-top: 80px;
 }
@@ -1883,10 +2723,23 @@ mark {
   cursor: help;
   flex: none;
 }
+/* KJV History, after the KJV: the Greek a Bible's New Testament follows (TR, MT, CT). */
+.ks-nt {
+  display: inline-flex;
+  align-items: center;
+  height: 15px;
+  padding: 0 4px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font: 600 9.5px/1 var(--ui);
+  letter-spacing: 0.04em;
+  cursor: help;
+}
 /* Highlights hidden (the Show highlights button): the readers' verse and paragraph colours, the journal's marks, and what its highlighter has just painted. */
 .hide-hl [class^="hl-"],
 .hide-hl [class*=" hl-"],
-.hide-hl .editor span[style*="rgb(250, 1,"] {
+.hide-hl .editor [style*="rgb(250, 1,"] {
   background: none !important;
   background-color: transparent !important;
 }
@@ -2126,7 +2979,7 @@ html.tray-view #root {
   color: var(--muted);
   font: inherit;
   font-size: 11px;
-  text-align: left;
+  text-align: start;
   cursor: pointer;
 }
 .tray-tile:hover {
@@ -2164,7 +3017,7 @@ html.tray-view #root {
   flex-shrink: 0;
 }
 .tray-go .kbd {
-  margin-left: 4px;
+  margin-inline-start: 4px;
   background: transparent;
   color: inherit;
   border-color: currentColor;
@@ -2194,7 +3047,7 @@ html.tray-view #root {
   background: transparent;
   color: var(--text);
   font: inherit;
-  text-align: left;
+  text-align: start;
   cursor: pointer;
 }
 .tray-item svg,
@@ -2238,7 +3091,7 @@ html.tray-view #root {
   min-width: 30px;
 }
 .song-time:first-child {
-  text-align: right;
+  text-align: end;
 }
 .song-track {
   width: 90px;
@@ -2258,7 +3111,7 @@ html.tray-view #root {
 .help-drawer {
   position: fixed;
   top: 52px;
-  right: 0;
+  inset-inline-end: 0;
   bottom: 0;
   z-index: 40;
   width: min(520px, calc(100vw - 260px));
@@ -2267,7 +3120,7 @@ html.tray-view #root {
   gap: 12px;
   padding: 14px 18px 0;
   background: var(--panel);
-  border-left: 1px solid var(--border);
+  border-inline-start: 1px solid var(--border);
   box-shadow: -12px 0 40px var(--shadow);
 }
 .help-head {
@@ -2323,7 +3176,7 @@ html.tray-view #root {
 }
 .help-text ul,
 .help-text ol {
-  padding-left: 18px;
+  padding-inline-start: 18px;
 }
 .help-text li {
   margin: 2px 0;
@@ -2351,7 +3204,7 @@ html.tray-view #root {
   font-size: 12.5px;
 }
 .help-text th {
-  text-align: left;
+  text-align: start;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.04em;
@@ -2367,7 +3220,7 @@ html.tray-view #root {
 }
 .help-text blockquote {
   padding: 8px 12px;
-  border-left: 3px solid var(--accent);
+  border-inline-start: 3px solid var(--accent);
   background: var(--panel2);
   border-radius: 6px;
   color: var(--muted);
@@ -2389,7 +3242,8 @@ html.tray-view #root {
   display: none;
 }
 .help-sec .help-text {
-  padding: 4px 0 2px 18px;
+  padding-block: 4px 2px;
+  padding-inline: 18px 0;
 }
 .help-chev {
   color: var(--muted);
@@ -2398,10 +3252,104 @@ html.tray-view #root {
 .help-sec[open] > summary .help-chev {
   transform: rotate(90deg);
 }
-.help-topics {
+/* rtl: the closed chevron is already flipped (it is a `fwd` icon), so the open state keeps the flip
+   and adds the turn — same function list, so the transition still interpolates. */
+[dir="rtl"] .help-sec[open] > summary .help-chev {
+  transform: scaleX(-1) rotate(90deg);
+}
+/* In the help, a link that takes you to a place in the app (or out to the web) carries a ↗; one that
+   opens more help doesn't (guides.ts inline). */
+.help-text a.help-place::after,
+.help-text a.help-out::after {
+  content: "↗";
+  font-size: 0.75em;
+  margin-inline-start: 1px;
+  vertical-align: super;
+  line-height: 0;
+}
+/* What a help button pointed at (Help.tsx showTarget): a ring that fades. */
+.help-flash {
+  animation: help-flash 1.6s ease-out;
+}
+@keyframes help-flash {
+  0%,
+  40% {
+    box-shadow: 0 0 0 3px var(--accent);
+  }
+  100% {
+    box-shadow: 0 0 0 3px transparent;
+  }
+}
+/* Under the help's search: Getting started and a menu of every topic, one click from any page. */
+.help-nav {
   display: flex;
-  flex-wrap: wrap;
   gap: 6px;
+}
+.help-guides {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.help-guide {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--text);
+  font: inherit;
+  font-size: 12.5px;
+  text-align: start;
+  cursor: pointer;
+}
+.help-guide:hover {
+  border-color: var(--accent);
+}
+.help-guide-t {
+  flex: 1;
+  font-weight: 500;
+}
+.help-done {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 11px;
+  color: var(--good);
+}
+.help-guidebox {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.help-steptitle {
+  margin: 0;
+  font: 500 18px/1.25 var(--display);
+}
+.help-steps {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 6px;
+}
+.help-dots {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+.help-dots i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--border);
+}
+.help-dots i.past {
+  background: var(--muted);
+}
+.help-dots i.on {
+  background: var(--accent);
 }
 .help-hit-topic {
   border: 0;
@@ -2414,4 +3362,278 @@ html.tray-view #root {
 .help-none {
   color: var(--muted);
   margin: 0;
+}
+
+/* Red letters in a highlighted verse: a deeper red (a lighter one on dark), so they stand out from the
+   highlighter's ink, the warm colours especially. */
+:root {
+  --red-on-hl: #9a0b1f;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --red-on-hl: #ffb0a9;
+  }
+}
+:root[data-theme="dark"] {
+  --red-on-hl: #ffb0a9;
+}
+.hl-red .red,
+.hl-orange .red,
+.hl-yellow .red,
+.hl-green .red,
+.hl-blue .red,
+.hl-purple .red,
+.hl-teal .red,
+.hl-grey .red {
+  color: var(--red-on-hl);
+}
+
+/* Sync with a phone isn't right (syncDevices.ts): a dot on the sidebar's Settings gear. Amber: syncs
+   failing for a while; red: it needs the user. Also on Settings › Phones and tablets' lines. */
+.navicon {
+  position: relative;
+  display: inline-flex;
+}
+.syncdot {
+  position: absolute;
+  top: -2px;
+  inset-inline-end: -3px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--sidebar);
+}
+.syncdot.sync-amber,
+.syncline.sync-amber::before {
+  background: var(--amber);
+}
+.syncdot.sync-red,
+.syncline.sync-red::before {
+  background: var(--red);
+}
+.syncline.sync-amber,
+.syncline.sync-red {
+  color: var(--text);
+}
+.syncline.sync-amber::before,
+.syncline.sync-red::before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-inline-end: 6px;
+  border-radius: 50%;
+  vertical-align: 1px;
+}
+
+/* Quiet time's steps on a plan's page (QuietSteps.tsx): the list, and the chosen step's settings beside it. */
+.qs {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+}
+.qs-list {
+  padding-block: 16px 18px;
+  padding-inline: 20px 18px;
+  border-inline-end: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+.qs-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.qs-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.qs-step {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-block: 7px;
+  padding-inline: 4px 6px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--panel);
+  cursor: pointer;
+  transition:
+    box-shadow 0.15s,
+    transform 0.15s;
+}
+.qs-step:hover {
+  background: var(--hover);
+}
+.qs-step.on {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+.qs-step.drag {
+  box-shadow: 0 10px 26px var(--shadow);
+  transform: scale(1.01);
+  border-color: var(--accent);
+  position: relative;
+  z-index: 1;
+}
+.qs-steps.dragging,
+.qs-steps.dragging * {
+  cursor: grabbing !important;
+  user-select: none;
+}
+.qs-grip {
+  border: 0;
+  background: none;
+  color: var(--muted);
+  padding: 4px 4px;
+  border-radius: 4px;
+  cursor: grab;
+  touch-action: none;
+  display: grid;
+  place-items: center;
+}
+.qs-grip:focus-visible {
+  outline: 2px solid var(--ring);
+}
+.qs-num {
+  width: 16px;
+  text-align: end;
+  color: var(--muted);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.qs-ico {
+  width: 28px;
+  height: 28px;
+  flex: none;
+  border-radius: 7px;
+  display: grid;
+  place-items: center;
+  /* Dark on the highlight colours, which are the same in both themes. */
+  color: #1f2328;
+}
+.qs-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.qs-text b {
+  font-weight: 600;
+}
+.qs-text span {
+  color: var(--muted);
+  font-size: 12px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.qs-text span.warn,
+.qs-warn {
+  color: var(--amber);
+}
+.qs-min {
+  color: var(--muted);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.qs-del {
+  color: var(--muted);
+}
+.qs-foot {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+/* Its right edge under the steps' minutes: the bin's width, the gap and the row's padding in from the end. */
+.qs-total {
+  margin-inline-start: auto;
+  padding-inline-end: 45px;
+  color: var(--muted);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.qs-total b {
+  color: var(--text);
+  font-weight: 600;
+  margin-inline-start: 6px;
+}
+.qs-kinds {
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+}
+.qs-kinds button {
+  border: 0;
+  background: none;
+  color: var(--text);
+  text-align: start;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 8px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+.qs-kinds button:hover {
+  background: var(--accentsoft);
+}
+.qs-kinds small {
+  display: block;
+  color: var(--muted);
+  font-size: 11.5px;
+}
+.qs-detail {
+  padding: 16px 20px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+.qs-dhead {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.qs-dhead h3 {
+  margin: 0;
+  font: 600 18px var(--display);
+}
+.qs-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.qs-field > span:not(.hint) {
+  font-size: 12px;
+  font-weight: 600;
+}
+.qs-field .seg {
+  flex-wrap: wrap;
+  align-self: flex-start;
+}
+.qs-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+@media (max-width: 1000px) {
+  .qs {
+    grid-template-columns: 1fr;
+  }
+  .qs-list {
+    border-inline-end: 0;
+    border-bottom: 1px solid var(--border);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .qs-step {
+    transition: none;
+  }
 }

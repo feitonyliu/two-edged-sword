@@ -23,6 +23,45 @@ pub fn chapter(lib: &Library, bible: &str, book: i64, chapter: i64) -> Result<Ve
     })
 }
 
+/// A Bible's own note on a verse (the ESV+'s cross-references and footnotes): `id` is the marker in
+/// the verse's text (<not>R8</not>, <not>N1</not>), `html` the note.
+#[derive(Serialize)]
+pub struct BibleNote {
+    pub v: i64,
+    pub id: String,
+    pub html: String,
+}
+
+/// Verse text without its note markers (<not>R8</not>), which aren't part of the text.
+pub fn drop_note_marks(html: &str) -> String {
+    let mut out = String::with_capacity(html.len());
+    let mut rest = html;
+    while let Some(i) = rest.find("<not>") {
+        out.push_str(&rest[..i]);
+        rest = rest[i..].find("</not>").map(|e| &rest[i + e + 6..]).unwrap_or("");
+    }
+    out.push_str(rest);
+    out
+}
+
+/// The chapter's notes, from the Bible's Notes table; none when it has no such table.
+pub fn bible_notes(lib: &Library, bible: &str, book: i64, chapter: i64) -> Result<Vec<BibleNote>, String> {
+    lib.with(Kind::Bible, bible, |c| {
+        if c.query_row("SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'Notes'", [], |_| Ok(())).optional()?.is_none() {
+            return Ok(Vec::new());
+        }
+        let mut st = c.prepare_cached("SELECT Verse, ID, Note FROM Notes WHERE Book = ?1 AND Chapter = ?2")?;
+        let rows = st.query_map(params![book, chapter], |r| {
+            Ok(BibleNote {
+                v: r.get(0)?,
+                id: r.get::<_, Option<String>>(1)?.unwrap_or_default(),
+                html: r.get::<_, Option<String>>(2)?.unwrap_or_default(),
+            })
+        })?;
+        rows.collect()
+    })
+}
+
 #[derive(Deserialize, Serialize, Clone, Copy)]
 pub struct Range {
     pub book: i64,
@@ -81,6 +120,14 @@ pub const OVERLAPS: &str = "Book = ?1 AND (ChapterBegin < ?2 OR (ChapterBegin = 
 pub fn num_like(number: &str) -> String {
     format!("%<num>{number}</num>%")
 }
+
+/// Text matched literally by `LIKE … ESCAPE '\'`: its own % and _ are not wildcards.
+pub fn like_escape(s: &str) -> String {
+    s.replace('\\', "\\\\").replace('%', "\\%").replace('_', "\\_")
+}
+
+/// The most rows a list the page asks for can have, whatever limit it sends.
+const MAX_LIMIT: usize = 5000;
 
 /// A chapter's or book's introduction, None where the module has none (or no table for them).
 fn intro(r: rusqlite::Result<Option<Option<String>>>) -> rusqlite::Result<Option<String>> {
@@ -227,8 +274,9 @@ pub fn topics(lib: &Library, kind: Kind, module: &str, prefix: &str, limit: usiz
     let (table, _) = table_for(kind);
     let key = key_col(kind);
     lib.with(kind, module, |c| {
-        let mut st = c.prepare(&format!("SELECT {key} FROM {table} WHERE {key} LIKE ?1 ORDER BY {key} COLLATE NOCASE LIMIT ?2"))?;
-        let rows = st.query_map(params![format!("{prefix}%"), limit as i64], |r| r.get::<_, String>(0))?;
+        let mut st =
+            c.prepare(&format!("SELECT {key} FROM {table} WHERE {key} LIKE ?1 ESCAPE '\\' ORDER BY {key} COLLATE NOCASE LIMIT ?2"))?;
+        let rows = st.query_map(params![format!("{}%", like_escape(prefix)), limit.min(MAX_LIMIT) as i64], |r| r.get::<_, String>(0))?;
         rows.collect()
     })
 }
@@ -245,8 +293,8 @@ pub fn reference_titles(lib: &Library, module: &str) -> Result<Vec<String>, Stri
 /// Verses in the Strong's Bible containing the number, counted per book.
 pub fn strongs_by_book(lib: &Library, bible: &str, number: &str) -> Result<Vec<(i64, i64)>, String> {
     lib.with(Kind::Bible, bible, |c| {
-        let mut st = c.prepare("SELECT Book, count(*) FROM Bible WHERE Scripture LIKE ?1 GROUP BY Book ORDER BY Book")?;
-        let rows = st.query_map(params![num_like(number)], |r| Ok((r.get(0)?, r.get(1)?)))?;
+        let mut st = c.prepare("SELECT Book, count(*) FROM Bible WHERE Scripture LIKE ?1 ESCAPE '\\' GROUP BY Book ORDER BY Book")?;
+        let rows = st.query_map(params![num_like(&like_escape(number))], |r| Ok((r.get(0)?, r.get(1)?)))?;
         rows.collect()
     })
 }
@@ -261,8 +309,8 @@ pub struct VerseHit {
 
 pub fn strongs_verses(lib: &Library, bible: &str, number: &str, book: Option<i64>, limit: usize) -> Result<Vec<VerseHit>, String> {
     lib.with(Kind::Bible, bible, |c| {
-        let mut st = c.prepare("SELECT Book, Chapter, Verse, Scripture FROM Bible WHERE Scripture LIKE ?1 AND (?2 IS NULL OR Book = ?2) ORDER BY Book, Chapter, Verse LIMIT ?3")?;
-        let rows = st.query_map(params![num_like(number), book, limit as i64], |r| Ok(VerseHit { book: r.get(0)?, chapter: r.get(1)?, verse: r.get(2)?, text: r.get::<_, Option<String>>(3)?.unwrap_or_default() }))?;
+        let mut st = c.prepare("SELECT Book, Chapter, Verse, Scripture FROM Bible WHERE Scripture LIKE ?1 ESCAPE '\\' AND (?2 IS NULL OR Book = ?2) ORDER BY Book, Chapter, Verse LIMIT ?3")?;
+        let rows = st.query_map(params![num_like(&like_escape(number)), book, limit.min(MAX_LIMIT) as i64], |r| Ok(VerseHit { book: r.get(0)?, chapter: r.get(1)?, verse: r.get(2)?, text: r.get::<_, Option<String>>(3)?.unwrap_or_default() }))?;
         rows.collect()
     })
 }
@@ -271,7 +319,7 @@ const MONTHS: [&str; 12] =
     ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 
 /// A devotional's day as a title: "September 24". Month 13 is how one module files a December day.
-fn day_title(month: i64, day: i64) -> String {
+pub fn day_title(month: i64, day: i64) -> String {
     format!("{} {day}", MONTHS[(month.clamp(1, 13) as usize - 1).min(11)])
 }
 
@@ -460,7 +508,7 @@ pub fn translit_search(lib: &Library, lexicon: &str, query: &str, limit: usize) 
     }
     starts.sort_by_key(|h| h.translit.chars().count());
     exact.extend(starts);
-    exact.truncate(limit);
+    exact.truncate(limit.min(MAX_LIMIT));
     Ok(exact)
 }
 
@@ -497,12 +545,17 @@ mod library_tests {
         let nums: Vec<&str> = love.iter().take(6).map(|w| w.num.as_str()).collect();
         assert!(nums.contains(&"G25") && nums.contains(&"G26") && nums.contains(&"H157"), "{nums:?}");
         assert!(love.iter().find(|w| w.num == "G25").unwrap().forms.iter().any(|(f, _)| f == "loved"));
-        let days = devotion_titles(&lib, "gordon").unwrap();
-        assert_eq!(days.first().map(String::as_str), Some("January 1"));
-        assert!(days.contains(&"December 3".to_string()) && days.len() == 365, "{}", days.len());
-        assert!(devotion(&lib, "gordon", "December 3").unwrap().unwrap().contains("NEVER FAILS"));
-        assert!(devotion(&lib, "gordon", "February 29").unwrap().is_some());
-        assert!(devotion(&lib, "spurgeon", "September 24").unwrap().unwrap().contains("Ezr 8:22"));
+        // The devotionals aren't built in: checked where the library has them.
+        if lib.module(Kind::Devotional, "gordon").is_ok() {
+            let days = devotion_titles(&lib, "gordon").unwrap();
+            assert_eq!(days.first().map(String::as_str), Some("January 1"));
+            assert!(days.contains(&"December 3".to_string()) && days.len() == 365, "{}", days.len());
+            assert!(devotion(&lib, "gordon", "December 3").unwrap().unwrap().contains("NEVER FAILS"));
+            assert!(devotion(&lib, "gordon", "February 29").unwrap().is_some());
+        }
+        if lib.module(Kind::Devotional, "spurgeon").is_ok() {
+            assert!(devotion(&lib, "spurgeon", "September 24").unwrap().unwrap().contains("Ezr 8:22"));
+        }
         let agape = translit_search(&lib, "strong", "agape", 10).unwrap();
         assert!(agape.iter().any(|h| h.num == "G26"), "{agape:?}");
     }
@@ -546,6 +599,17 @@ mod library_tests {
         let bethel = search::run(&lib, None, &q("Bethel")).unwrap().bible.count;
         assert!(bethel >= 55, "{bethel}"); // 59: its 66 in 59 verses
         assert_eq!(search::run(&lib, None, &q("beth-el")).unwrap().bible.count, bethel);
+        // The BSB+ and Webster+ (when built) are Strong's Bibles like the KJV+: numbers after the words.
+        for (id, loved) in [
+            ("bsb+", "loved<num>G25</num> the<num>G3588</num> world<num>G2889</num>"),
+            ("webster+", "so<num>G3779</num> loved<num>G25</num>"),
+        ] {
+            let Ok(m) = lib.module(Kind::Bible, id) else { continue };
+            assert!(m.strongs, "{id}");
+            assert!(chapter(&lib, id, 43, 3).unwrap()[15].text.contains(loved), "{id}");
+            assert!(strongs_for_word(&lib, id, "love").unwrap().iter().take(6).any(|w| w.num == "G25"), "{id}");
+            assert!(strongs_by_book(&lib, id, "H7225").unwrap().iter().any(|(b, n)| *b == 1 && *n > 0), "{id}");
+        }
         assert!(lib.modules.iter().all(|m| m.source == crate::library::Source::Bundled && !m.info.contains("Meyers")));
     }
 
@@ -563,7 +627,11 @@ mod library_tests {
         };
         let r = search::run(&lib, None, &q).unwrap();
         assert_eq!(r.bible.count, 3);
-        assert!(r.commentaries.iter().any(|m| m.module == "gill" && m.count > 50));
+        // Gill isn't built in: checked where the library has it; Henry always is.
+        if lib.module(Kind::Commentary, "gill").is_ok() {
+            assert!(r.commentaries.iter().any(|m| m.module == "gill" && m.count > 50));
+        }
+        assert!(r.commentaries.iter().any(|m| m.module == "henry" && m.count > 0));
         // The same through a freshly built index.
         let ix = crate::index::Index::new(std::env::temp_dir().join(format!("tes-index-{}.sqlite", std::process::id())));
         ix.update(lib.clone()).unwrap();

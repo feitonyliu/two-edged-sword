@@ -1,13 +1,15 @@
 // Copyright © 2026 Wayne Davies. Free software under the GNU General Public License, version 3 or later.
 // SPDX-License-Identifier: GPL-3.0-or-later. See LICENSE in the project root.
 
-import { ReactNode, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { ReactNode, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } from "react";
 import { APOCRYPHA, apocryphaName, BookSizes, BOOKS, book, isApocrypha, SECTIONS } from "./bible";
 import { api, isReadOnly } from "./api";
 import { bibleSizes } from "./sizes";
 import { Icon } from "./icons";
+import { t } from "./i18n";
 import { useApp } from "./state";
-import { confirm } from "@tauri-apps/plugin-dialog";
+import { wordAtPoint } from "./wordAt";
+import { bookName, sectionName } from "./booknames";
 
 /** Tooltips everywhere in the app, styled like its popovers in place of macOS's plain ones. Any element there with a title (or data-tip, or an icon-only button's aria-label) gets one: the title moves to data-tip
  *  so the native tooltip doesn't show as well. Shown after a short pause, below the element (above
@@ -46,13 +48,20 @@ export function Tooltips() {
         else setTip({ text, side: "below", x, y: r.bottom + 6 });
       }, 450);
     };
+    // The pointer left the page: off the window, or onto a window over it (on Windows, the one over
+    // the maximise button, src-tauri/src/snap_win.rs).
+    const out = (e: MouseEvent) => {
+      if (!e.relatedTarget) hide();
+    };
     document.addEventListener("mouseover", over);
+    document.addEventListener("mouseout", out);
     document.addEventListener("mousedown", hide, true);
     document.addEventListener("scroll", hide, true);
     window.addEventListener("blur", hide);
     return () => {
       hide();
       document.removeEventListener("mouseover", over);
+      document.removeEventListener("mouseout", out);
       document.removeEventListener("mousedown", hide, true);
       document.removeEventListener("scroll", hide, true);
       window.removeEventListener("blur", hide);
@@ -85,35 +94,11 @@ export function scrollToThird(el: Element | null | undefined, smooth = true) {
   });
 }
 
-/** The word under a click in rendered text (commentary, a book), and where it is, for the same
- *  look-up popup as a Bible word. Found from the click point rather than by wrapping every word in
- *  an element, so long HTML stays as it is. Null for links, numbers, images, a selection being
- *  made, or a click between words. */
+/** The word under a click in rendered text (commentary, a book), for the same look-up popup as a
+ *  Bible word (wordAt.ts). Null while a selection is being made. */
 export function wordAt(e: React.MouseEvent): { word: string; rect: DOMRect } | null {
   if (window.getSelection()?.toString()) return null;
   return wordAtPoint(e.clientX, e.clientY, e.target as HTMLElement);
-}
-
-function wordAtPoint(x: number, y: number, target: HTMLElement): { word: string; rect: DOMRect } | null {
-  if (target.closest("a, button, input, textarea, img, .strongs, [data-num], [role=button]")) return null;
-  const r = document.caretRangeFromPoint?.(x, y);
-  const node = r?.startContainer;
-  if (!r || !node || node.nodeType !== Node.TEXT_NODE) return null;
-  const text = node.textContent ?? "";
-  const isW = (c: string | undefined) => !!c && /[\p{L}\p{M}'’]/u.test(c);
-  let a = r.startOffset,
-    b = r.startOffset;
-  while (a > 0 && isW(text[a - 1])) a--;
-  while (b < text.length && isW(text[b])) b++;
-  while (a < b && /['’]/.test(text[a])) a++;
-  while (b > a && /['’]/.test(text[b - 1])) b--;
-  if (b - a < 2) return null;
-  const range = document.createRange();
-  range.setStart(node, a);
-  range.setEnd(node, b);
-  const rect = range.getBoundingClientRect();
-  if (x < rect.left - 2 || x > rect.right + 2 || y < rect.top - 2 || y > rect.bottom + 2) return null;
-  return { word: text.slice(a, b), rect };
 }
 
 // Pointing at a word in rendered text highlights it and shows a hand, as a Bible word does. The
@@ -156,10 +141,59 @@ export const wordHover = {
   },
 };
 
-/** Asks before anything is deleted, as a native macOS alert with Delete as its button.
+/** The delete being asked about now (ConfirmHost shows it), and who's waiting for the answer. */
+type Asking = { title: string; detail: string; answer: (ok: boolean) => void };
+let asking: Asking | null = null;
+const askingSubs = new Set<() => void>();
+const setAsking = (a: Asking | null) => {
+  asking = a;
+  askingSubs.forEach((f) => f());
+};
+
+/** Asks before anything is deleted, in the app's own dialog with Delete as its button.
  *  Used for every delete in the app, rather than window.confirm. */
-export function confirmDelete(what: string, detail = "This can't be undone."): Promise<boolean> {
-  return confirm(detail, { title: `Delete ${what}?`, kind: "warning", okLabel: "Delete", cancelLabel: "Cancel" }).catch(() => false);
+export function confirmDelete(what: string, detail = t("This can't be undone.")): Promise<boolean> {
+  asking?.answer(false);
+  return new Promise((answer) => setAsking({ title: t("Delete {what}?", { what }), detail, answer }));
+}
+
+/** The dialog confirmDelete opens. Rendered once, in App. Enter deletes, Esc cancels. */
+export function ConfirmHost() {
+  const a = useSyncExternalStore(
+    (f) => {
+      askingSubs.add(f);
+      return () => askingSubs.delete(f);
+    },
+    () => asking,
+  );
+  const ok = useRef<HTMLButtonElement>(null);
+  useEffect(() => ok.current?.focus(), [a]);
+  if (!a) return null;
+  const done = (yes: boolean) => {
+    setAsking(null);
+    a.answer(yes);
+  };
+  return (
+    <Dialog onClose={() => done(false)} width={400} label={a.title}>
+      <div className="confirm">
+        <span className="confirm-icon" aria-hidden>
+          <Icon name="trash" />
+        </span>
+        <div>
+          <div className="confirm-title">{a.title}</div>
+          <div className="confirm-detail">{a.detail}</div>
+        </div>
+      </div>
+      <div className="foot">
+        <button className="btn" type="button" style={{ marginInlineStart: "auto" }} onClick={() => done(false)}>
+          {t("Cancel")}
+        </button>
+        <button ref={ok} className="btn danger" type="button" onClick={() => done(true)}>
+          {t("Delete")}
+        </button>
+      </div>
+    </Dialog>
+  );
 }
 
 /** The popovers and dialogs open, last opened last: Escape closes only the top one. */
@@ -179,8 +213,9 @@ function useDismiss(ref: React.RefObject<HTMLElement | null>, onClose: () => voi
         close.current();
       }
     };
+    // A click in one opened over this (a delete being confirmed) isn't a click outside it.
     const down = (e: MouseEvent) => {
-      if (ref.current && !ref.current.contains(e.target as Node)) close.current();
+      if (layers[layers.length - 1] === me && ref.current && !ref.current.contains(e.target as Node)) close.current();
     };
     window.addEventListener("keydown", key, true);
     const t = window.setTimeout(() => window.addEventListener("mousedown", down), 0);
@@ -319,7 +354,7 @@ export function Dialog({
   useDismiss(ref, onClose, dismiss);
   return (
     <div className="scrim">
-      <div ref={ref} role="dialog" aria-label={label} className="dialog" style={{ width, height }}>
+      <div ref={ref} role="dialog" aria-modal="true" aria-label={label} className="dialog" style={{ width, height }}>
         {children}
       </div>
     </div>
@@ -347,7 +382,7 @@ export function Seg<T extends string | number>({
   return (
     <div className="seg">
       {options.map(([v, l]) => (
-        <button key={String(v)} type="button" className={v === value ? "on" : ""} onClick={() => onChange(v)}>
+        <button key={String(v)} type="button" className={v === value ? "on" : ""} aria-pressed={v === value} onClick={() => onChange(v)}>
           {l}
         </button>
       ))}
@@ -388,9 +423,9 @@ export function ApoPill({ title, small }: { title?: string; small?: boolean }) {
   return (
     <span
       className={`apopill ${small ? "small" : ""}`}
-      title={title ?? "Apocrypha: not in the Protestant canon (the KJV of 1611 printed it between the Testaments)"}
+      title={title ?? t("Apocrypha: not in the Protestant canon (the KJV of 1611 printed it between the Testaments)")}
     >
-      Apocrypha
+      {t("Apocrypha")}
     </span>
   );
 }
@@ -453,17 +488,17 @@ export function RefPicker({
             <button
               type="button"
               className="ibtn"
-              aria-label="Back to chapters"
+              aria-label={t("Back to chapters")}
               onClick={() => (chapters(b) === 1 ? setB(null) : setC(null))}
             >
               <Icon name="back" />
             </button>
             <b style={{ font: "500 22px var(--display)" }}>
-              {book(b).name} {c}
+              {bookName(b)} {c}
             </b>
             {isApocrypha(b, c) && <ApoPill title={apocryphaName(b, c)} />}
-            <button type="button" className="btn small" style={{ marginLeft: "auto" }} onClick={() => onPick(b, c)}>
-              Whole chapter
+            <button type="button" className="btn small" style={{ marginInlineStart: "auto" }} onClick={() => onPick(b, c)}>
+              {t("Whole chapter")}
             </button>
           </div>
           {count ? (
@@ -494,7 +529,7 @@ export function RefPicker({
             return (
               <div key={s.name} style={{ display: "grid", gridTemplateColumns: "84px minmax(0,1fr)", gap: 8, alignItems: "start" }}>
                 <span className="label" style={{ paddingTop: 5, color: apo ? "var(--pufg)" : undefined }}>
-                  {s.name}
+                  {apo ? t("Apocrypha") : sectionName(s.name)}
                 </span>
                 <div style={{ display: "flex", flexWrap: "wrap", gap: 4 }}>
                   {list.map((x) => (
@@ -502,10 +537,10 @@ export function RefPicker({
                       key={x.n}
                       type="button"
                       className={`chip ${apo ? "apo" : ""} ${x.n === initialBook ? "on" : ""}`}
-                      title={apo ? `${x.name} (Apocrypha)` : undefined}
+                      title={apo ? t("{name} (Apocrypha)", { name: bookName(x.n) }) : undefined}
                       onClick={() => (chapters(x.n) === 1 ? pickChapter(x.n, 1) : setB(x.n))}
                     >
-                      {x.name}
+                      {bookName(x.n)}
                     </button>
                   ))}
                 </div>
@@ -516,21 +551,22 @@ export function RefPicker({
       ) : (
         <div style={{ padding: 14, display: "flex", flexDirection: "column", gap: 10 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-            <button type="button" className="ibtn" aria-label="Back to books" onClick={() => setB(null)}>
+            <button type="button" className="ibtn" aria-label={t("Back to books")} onClick={() => setB(null)}>
               <Icon name="back" />
             </button>
-            <b style={{ font: "500 22px var(--display)" }}>{book(b).name}</b>
+            <b style={{ font: "500 22px var(--display)" }}>{bookName(b)}</b>
             {b > 66 && <ApoPill />}
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(10, minmax(0,1fr))", gap: 4 }}>
             {Array.from({ length: chapters(b) }, (_, i) => i + 1).map((c) => {
               const extra = b <= 66 && isApocrypha(b, c);
+              const apoName = extra ? apocryphaName(b, c) : undefined;
               return (
                 <button
                   key={c}
                   type="button"
                   className={`btn ${extra ? "apo" : ""}`}
-                  title={extra ? `${apocryphaName(b, c)} (Apocrypha)` : undefined}
+                  title={apoName ? t("{name} (Apocrypha)", { name: apoName }) : undefined}
                   style={{ justifyContent: "center", padding: 0 }}
                   onClick={() => pickChapter(b, c)}
                 >
@@ -576,8 +612,8 @@ export function TrailButtons({ trail, onGo }: { trail: { canBack: boolean; canFo
       <button
         className="ibtn"
         type="button"
-        aria-label="Back"
-        title="Back"
+        aria-label={t("Back")}
+        title={t("Back")}
         disabled={!trail.canBack}
         onClick={() => onGo(-1)}
         style={{ width: 24, height: 24 }}
@@ -587,8 +623,8 @@ export function TrailButtons({ trail, onGo }: { trail: { canBack: boolean; canFo
       <button
         className="ibtn"
         type="button"
-        aria-label="Forward"
-        title="Forward"
+        aria-label={t("Forward")}
+        title={t("Forward")}
         disabled={!trail.canForward}
         onClick={() => onGo(1)}
         style={{ width: 24, height: 24 }}
@@ -690,13 +726,13 @@ export function SearchList({
               type="button"
               data-i={i}
               title={it.title ?? it.label}
-              className={`${it.key === current ? "on" : ""} ${i === at ? "at" : ""}`}
+              className={`${it.key === current ? "on" : ""} ${i === at ? "at" : ""} ${it.group ? "grp" : ""}`}
               onMouseMove={() => setAt(i)}
               onClick={() => onPick(it.key)}
             >
               {it.label}
               {it.sub && (
-                <span className="n" style={{ marginLeft: 8 }}>
+                <span className="n" style={{ marginInlineStart: 8 }}>
                   {it.sub}
                 </span>
               )}
@@ -714,7 +750,7 @@ export function SearchList({
 }
 
 /** The x at the end of a search box, shown while it has text; clicking it keeps the box focused. */
-export function ClearButton({ show, onClear, label = "Clear" }: { show: boolean; onClear: () => void; label?: string }) {
+export function ClearButton({ show, onClear, label = t("Clear") }: { show: boolean; onClear: () => void; label?: string }) {
   if (!show) return null;
   return (
     <button

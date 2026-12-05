@@ -5,6 +5,7 @@
 // tools/screenshots/scenes.json); the app sets it up and saves nothing, so the user's settings,
 // chats and place are untouched. Outside screenshot mode none of this runs.
 
+import type { PrayerList } from "./prayer";
 import { api, JournalEntry, setReadOnly, setSceneJournal } from "./api";
 import { setSceneChat } from "./Ask";
 import { assistantChecked } from "./assistant";
@@ -18,6 +19,9 @@ import { installSceneClock } from "./sceneClock";
 import { Picked, setSceneChapterSongs } from "./worship";
 import { setSceneUpdate, UpdateShown } from "./Update";
 import { today as startOfToday, ymd } from "./plans";
+import { setSceneDevices } from "./syncDevices";
+import type { Device } from "./syncStatus";
+import { isMac } from "./keys";
 
 interface Scene {
   name: string;
@@ -46,6 +50,8 @@ interface Scene {
   session?: Omit<Session, "started">;
   /** Journal entries shown instead of the user's (from entriesFile). */
   entries?: JournalEntry[];
+  /** A prayer list shown instead of the user's (from prayerFile). */
+  prayer?: PrayerList;
   /** A journal entry to open, by id. */
   journal?: string;
   /** The help drawer open, at the screen's section. */
@@ -70,6 +76,12 @@ interface Scene {
   update?: UpdateShown;
   /** Its frames are taken on a stepped clock (sceneClock.ts): the song's picture waits for them. */
   stepped?: boolean;
+  /** The page as it is on Windows: its window buttons, Ctrl and Windows' wording (screenshot.rs
+   *  sets the user agent before the page loads). */
+  windows?: boolean;
+  /** Phones and tablets paired, and how their syncs went (sync.rs's sync_devices), instead of the user's:
+   *  none unless given. A time below zero is that many ms before now. */
+  syncDevices?: Device[];
 }
 
 let started = false;
@@ -85,19 +97,30 @@ export function runScene(app: ReturnType<typeof useApp>, still: (s: Partial<Play
       const sc: Scene = JSON.parse(json);
       setReadOnly(true);
       installSceneClock();
-      if (sc.entries) setSceneJournal(sc.entries);
+      if (sc.entries) {
+        setSceneJournal(sc.entries);
+        // The journal reads them on its next check for changes, which a focus starts: don't wait the
+        // 3 seconds between checks, or a slow start opens the entry before they're there.
+        for (const ms of [300, 1000, 2000]) window.setTimeout(() => window.dispatchEvent(new Event("focus")), ms);
+      }
       if (sc.variances) setSceneVariances(sc.variances);
       if (sc.chapterSongs) setSceneChapterSongs(sc.chapterSongs);
+      setSceneDevices(sc.syncDevices ?? []);
       // Give the stored settings and place a moment to load, so the scene is applied on top of them.
       window.setTimeout(() => {
+        if (sc.prayer) {
+          const l = sc.prayer;
+          app.setPrayer(() => l);
+        }
         if (sc.chat) {
           const chat = sc.chat;
           app.setChats(() => [chat]);
           setSceneChat(chat.id);
         }
         // The KJV unless the scene says otherwise: never the user's own choice, which may be licensed.
-        // Nor the user's highlight names, plans' Bibles or Recent list, which are theirs.
-        app.set({ bible: "kjv", hlNames: {}, ...sc.settings });
+        // Nor the user's highlight names, plans' Bibles or Recent list, which are theirs. Highlights
+        // shown and the text at its default size, whatever the user has, so the pictures stay alike.
+        app.set({ bible: "kjv", hlNames: {}, showHighlights: true, readSize: 19, ...sc.settings });
         const today = ymd(startOfToday());
         const unread = (d?: string[]) => (sc.unread && d ? d.filter((x) => x !== today) : d);
         app.setPlans((ps) =>
@@ -196,7 +219,8 @@ export function runScene(app: ReturnType<typeof useApp>, still: (s: Partial<Play
           if (sc.song.vision) setSceneVision(sc.song.vision, sc.song.visionAt, false, sc.song.visionDur, !!sc.stepped);
           app.openLyrics();
         }
-        if (sc.focus) window.setTimeout(() => window.dispatchEvent(new KeyboardEvent("keydown", { key: ".", metaKey: true })), 1500);
+        if (sc.focus)
+          window.setTimeout(() => window.dispatchEvent(new KeyboardEvent("keydown", { key: ".", metaKey: isMac, ctrlKey: !isMac })), 1500);
         if (sc.update) {
           const u = sc.update;
           window.setTimeout(() => setSceneUpdate(u), 1500);
