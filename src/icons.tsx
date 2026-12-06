@@ -12,6 +12,8 @@ const P: Record<string, string> = {
   search: "M7 2.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zM10.5 10.5L14 14",
   word: "M2 13L5.5 3 9 13M3.3 9.5h4.4M12 8.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM14 8v5",
   journal: "M3 13.5l.8-3.2L10.6 3.5l2.4 2.4-6.8 6.8zM9.2 4.9l2.4 2.4",
+  prayer:
+    "M7.3 2.2 5 7.6l-.3 3.2-2.2 2.1 1.4 1.6 3-2.4.3-1.9V2.6a.5.5 0 0 0-.6-.4zM8.7 2.2l2.3 5.4.3 3.2 2.2 2.1-1.4 1.6-3-2.4-.3-1.9V2.6a.5.5 0 0 1 .6-.4z",
   plans:
     "M4 3.5h8a1.5 1.5 0 0 1 1.5 1.5v7A1.5 1.5 0 0 1 12 13.5H4A1.5 1.5 0 0 1 2.5 12V5A1.5 1.5 0 0 1 4 3.5zM2.5 6.5h11M5.5 2v3M10.5 2v3M5.5 10l1.5 1.5 3-3",
   library: "M3 2.5v11M6 2.5v11M9 3.2l3.6 10",
@@ -28,6 +30,7 @@ const P: Record<string, string> = {
   x: "M4 4l8 8M12 4l-8 8",
   check: "M3.5 8.5l3 3 6-6.5",
   note: "M3 2.5h7l3 3v8H3zM5.5 7.5h5M5.5 10h3.5",
+  print: "M4.5 5.5v-3h7v3M4.5 11.5h-2v-6h11v6h-2M4.5 9h7v4.5h-7zM11.5 7.5h.01",
   copy: "M6.5 5h5.5A1.5 1.5 0 0 1 13.5 6.5v5.5a1.5 1.5 0 0 1-1.5 1.5H6.5A1.5 1.5 0 0 1 5 12V6.5A1.5 1.5 0 0 1 6.5 5zM3 11V3.5A1 1 0 0 1 4 2.5h7",
   speaker: "M2.5 6h2.5l3.5-3v10l-3.5-3H2.5zM11 5.5a3.5 3.5 0 0 1 0 5M12.8 3.7a6 6 0 0 1 0 8.6",
   textsize: "M1.5 12.5L4.5 4l3 8.5M2.5 10h4M9 12.5l2.5-6 2.5 6M9.8 10.8h3.4",
@@ -41,7 +44,8 @@ const P: Record<string, string> = {
   moon: "M13 9.5A5.5 5.5 0 1 1 6.5 3a4.5 4.5 0 0 0 6.5 6.5z",
   prev: "M4 3.5v9M12.5 3.5L6.5 8l6 4.5z",
   next: "M12 3.5v9M3.5 3.5l6 4.5-6 4.5z",
-  highlight: "M4.5 11.5l6-6 2 2-6 6h-2zM2 14.5h5",
+  // The pen alone: buttons draw the bar of colour beneath it, as the phone app does.
+  highlight: "M4.5 11.5l6-6 2 2-6 6h-2z",
   list: "M6 4h8M6 8h8M6 12h8M2.5 4h.5M2.5 8h.5M2.5 12h.5",
   olist: "M6.5 4h7.5M6.5 8h7.5M6.5 12h7.5M2.5 3l1-.5V6",
   quote: "M3 9.5h3v3.5H3zM3 9.5C3 6 4.5 4.5 6 4M9.5 9.5h3v3.5h-3zM9.5 9.5c0-3.5 1.5-5 3-5.5",
@@ -62,6 +66,10 @@ const P: Record<string, string> = {
     "M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM1.5 8h13M8 1.5c-1.8 1.8-2.7 4-2.7 6.5s.9 4.7 2.7 6.5c1.8-1.8 2.7-4 2.7-6.5S9.8 3.3 8 1.5z",
 };
 
+// Icons whose meaning is a direction the reader moves in; .flip-x mirrors them in right-to-left
+// languages (styles.css), so callers don't have to opt each one in.
+const FLIP = new Set(["back", "fwd", "prev", "next"]);
+
 export function Icon({
   name,
   size,
@@ -75,7 +83,7 @@ export function Icon({
 }) {
   return (
     <svg
-      className={`i ${className ?? ""}`}
+      className={`i ${FLIP.has(name) ? "flip-x " : ""}${className ?? ""}`}
       viewBox="0 0 16 16"
       aria-hidden="true"
       style={{ ...(size ? { width: size, height: size } : null), ...style }}
@@ -87,7 +95,7 @@ export function Icon({
 
 export function Play({ size = 14 }: { size?: number }) {
   return (
-    <svg viewBox="0 0 16 16" aria-hidden="true" style={{ width: size, height: size, fill: "currentColor" }}>
+    <svg className="flip-x" viewBox="0 0 16 16" aria-hidden="true" style={{ width: size, height: size, fill: "currentColor" }}>
       <path d="M4.5 2.8v10.4a.6.6 0 0 0 .9.5l8.2-5.2a.6.6 0 0 0 0-1L5.4 2.3a.6.6 0 0 0-.9.5z" />
     </svg>
   );

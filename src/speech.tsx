@@ -6,17 +6,23 @@
 // drive the highlight in the text; at the end of a chapter it carries on into the next one when
 // Settings says so.
 
-import { createContext, ReactNode, useCallback, useContext, useEffect, useRef, useState } from "react";
+import { createContext, ReactNode, useCallback, useContext, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { listen } from "@tauri-apps/api/event";
 import { api, TtsEvent, Verse, Voice } from "./api";
 import { useKeepAwake } from "./awake";
-import { book, psalmLabel, Ref, stepChapter } from "./bible";
+import { stepChapter } from "./bible";
 import { BLOCKS, escHtml } from "./dom";
-import { docSegments, plainText, tokenize } from "./esword";
-import { findRefs, mdToHtml } from "./md";
+import { docSegments, isTitlePara, plainText } from "./esword";
+import { t } from "./i18n";
+import { mdToHtml } from "./md";
 import { bibleSizes } from "./sizes";
 import { useApp } from "./state";
 import { Icon } from "./icons";
+import { Dialog } from "./ui";
+import { cmdKey, isMac } from "./keys";
+import { isLatin, scriptOf, speakable, speechText, spokenChapter, voicesFor } from "./spoken";
+import { bookName } from "./booknames";
+export { voiceOnline, voicesFor } from "./spoken";
 
 export interface PlayerState {
   on: boolean;
@@ -107,92 +113,6 @@ export const usePlayer = () => {
   return c;
 };
 
-/** How a chapter is announced: "Psalm 23", "First Samuel, chapter 3", "John, chapter 3, from verse 16". */
-function spokenChapter(b: number, c: number, fromVerse?: number): string {
-  const name = book(b).name.replace(/^1 /, "First ").replace(/^2 /, "Second ").replace(/^3 /, "Third ");
-  const ch = b === 19 ? `Psalm ${c}` : book(b).chapters === 1 ? name : `${name}, chapter ${c}`;
-  return fromVerse && fromVerse > 1 ? `${ch}, from verse ${fromVerse}` : ch;
-}
-
-/** A reference as it should be heard: "Exo 31:18" is "Exodus 31 18", "1 Cor 13" "First Corinthians 13". */
-function sayRef(r: Ref): string {
-  const name = psalmLabel(book(r.book).name).replace(/^1 /, "First ").replace(/^2 /, "Second ").replace(/^3 /, "Third ");
-  if (!r.verse) return `${name} ${r.chapter}`;
-  if (book(r.book).chapters === 1) return `${name} ${r.verse}${r.to && r.to !== r.verse ? ` to ${r.to}` : ""}`;
-  if (r.toChapter && r.toChapter !== r.chapter) return `${name} ${r.chapter} ${r.verse} to ${r.toChapter} ${r.to}`;
-  return `${name} ${r.chapter} ${r.verse}${r.to && r.to !== r.verse ? ` to ${r.to}` : ""}`;
-}
-
-// Apple's character voices, in every language: last when Automatic picks one.
-const NOVELTY =
-  /^(Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley|Bahh|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Bad News|Good News|Superstar|Albert|Fred|Junior|Kathy|Ralph)\b/;
-
-/** Voices best first: Premium, then Enhanced, then the rest, character voices last. */
-const rankVoices = (vs: Voice[]) =>
-  [...vs].sort((a, b) => Number(NOVELTY.test(a.name)) - Number(NOVELTY.test(b.name)) || b.quality - a.quality);
-
-/** The voices for Hebrew, Greek or Latin, best first. Latin has none of its own: an Italian voice
- *  says Church Latin as it's said. */
-export const voicesFor = (all: Voice[], lang: "he" | "el" | "la") =>
-  rankVoices(all.filter((v) => v.lang.startsWith(lang === "la" ? "it" : lang) || (lang === "la" && v.lang.startsWith("la"))));
-
-/** A Latin Bible: the Vulgates (Latin, Latin+, Vulg-C, Vulg-C+). */
-const isLatin = (m?: { title: string; abbrev: string }) => !!m && /\b(latin|vulg)/i.test(`${m.title} ${m.abbrev}`);
-
-/** "he" for a text mostly in Hebrew letters, "el" for Greek, else null. */
-function scriptOf(text: string): "he" | "el" | null {
-  const he = (text.match(/[\u0590-\u05FF]/g) ?? []).length,
-    el = (text.match(/[\u0370-\u03FF\u1F00-\u1FFF]/g) ?? []).length;
-  const en = (text.match(/[A-Za-z]/g) ?? []).length;
-  if (he > en && he >= el) return "he";
-  if (el > en) return "el";
-  return null;
-}
-
-/**
- * A verse as it is read aloud: its words as the reader shows them (tokenize), so a word-by-word
- * Bible is read in its own language without the English and grammar beneath each word, and the
- * character positions match the tokens' for the highlight. Another edition's reading (⟨ ⟩) is
- * blanked out, the same length.
- */
-function speechText(html: string): string {
-  return tokenize(html)
-    .map((t) => (t.variant ? " ".repeat(t.text.length) : t.text))
-    .join("");
-}
-
-/**
- * The text to speak, with its references said in full, and for each character of it the
- * character of `text` it stands for, so the word highlight still lands on the page's words.
- */
-function speakable(text: string): { spoken: string; at: number[] } {
-  // e-Sword writes references "Psa_82:1"; the same length with a space, so positions hold.
-  const t = text.replace(/([A-Za-z])_(\d)/g, "$1 $2");
-  let spoken = "",
-    last = 0;
-  const at: number[] = [];
-  const copy = (to: number) => {
-    for (let k = last; k < to; k++) at.push(k);
-    spoken += t.slice(last, to);
-  };
-  // References, and "v. 12" / "vv. 3–5" (said "verse", not "version"), in the order they come.
-  const said = findRefs(t, true).map((h) => ({ index: h.index, length: h.length, say: sayRef(h.ref) }));
-  for (const m of t.matchAll(/\b(vv?|vs|ver)\.\s*(?=\d)/gi))
-    if (!said.some((h) => m.index < h.index + h.length && h.index < m.index + m[0].length))
-      said.push({ index: m.index, length: m[0].length, say: /^vv$/i.test(m[1]) ? "verses " : "verse " });
-  said.sort((x, y) => x.index - y.index);
-  for (const h of said) {
-    copy(h.index);
-    const say = h.say;
-    // Each spoken character of the reference points into the written one, in proportion.
-    for (let k = 0; k < say.length; k++) at.push(h.index + Math.min(h.length - 1, Math.floor((k * h.length) / say.length)));
-    spoken += say;
-    last = h.index + h.length;
-  }
-  copy(t.length);
-  return { spoken, at };
-}
-
 const IDLE: PlayerState = {
   on: false,
   paused: false,
@@ -208,6 +128,72 @@ const IDLE: PlayerState = {
   sleepChoice: null,
   doc: null,
 };
+
+/** A language Listen is reading in the reading voice for want of its own (NoVoiceHost says so, once
+ *  per language on this computer), or null. */
+let noVoice: "he" | "el" | "la" | null = null;
+const noVoiceSubs = new Set<() => void>();
+const TOLD = "tes.voiceTold";
+function sayNoVoice(lang: "he" | "el" | "la") {
+  let told: string[] = [];
+  try {
+    told = JSON.parse(localStorage.getItem(TOLD) ?? "[]");
+  } catch {
+    /* none told, or no storage */
+  }
+  if (told.includes(lang) || noVoice === lang) return;
+  try {
+    localStorage.setItem(TOLD, JSON.stringify([...told, lang]));
+  } catch {
+    /* said again next time */
+  }
+  noVoice = lang;
+  noVoiceSubs.forEach((f) => f());
+}
+
+const NO_VOICE = { he: ["Hebrew", "Hebrew and Syriac"], el: ["Greek", "Greek"], la: ["Italian", "Latin"] } as const;
+
+/** Says, once, that a language is being read in the reading voice as the computer has none of its
+ *  own, and where to add one. Rendered once, in App. */
+export function NoVoiceHost() {
+  const lang = useSyncExternalStore(
+    (f) => {
+      noVoiceSubs.add(f);
+      return () => noVoiceSubs.delete(f);
+    },
+    () => noVoice,
+  );
+  if (!lang) return null;
+  const close = () => {
+    noVoice = null;
+    noVoiceSubs.forEach((f) => f());
+  };
+  const [voice, what] = NO_VOICE[lang];
+  return (
+    <Dialog onClose={close} width={420} label={`No ${voice} voice`}>
+      <div className="confirm">
+        <span className="confirm-icon" aria-hidden>
+          <Icon name="speaker" />
+        </span>
+        <div>
+          <div className="confirm-title">
+            This computer has no {voice} voice, so {what} is read in your English voice.
+          </div>
+          <div className="confirm-detail">
+            {isMac
+              ? `Add one in System Settings › Accessibility › Spoken Content › System Voice › Manage Voices, then choose it in Settings › Listening.`
+              : `Add one in Windows Settings › Time & language › Speech › Add voices, then choose it in Settings › Listening.`}
+          </div>
+        </div>
+      </div>
+      <div className="foot">
+        <button className="btn primary" type="button" style={{ marginInlineStart: "auto" }} onClick={close} autoFocus>
+          OK
+        </button>
+      </div>
+    </Dialog>
+  );
+}
 
 export function PlayerProvider({ children }: { children: ReactNode }) {
   const app = useApp();
@@ -277,6 +263,8 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
       const lang = latin ? "la" : scriptOf(text);
       const v = lang && langVoice(lang);
       if (v) return v;
+      // None for it (once the voices are known): said, once, rather than seeming to be a fault.
+      if (lang && text && voicesRef.current.length) sayNoVoice(lang);
       const all = voicesRef.current.filter((v) => v.lang.startsWith("en")),
         want = settings.current.voice;
       return (
@@ -330,11 +318,13 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
         const doc = { module, title: next, kind };
         announce.current = next;
         st.current = { ...st.current, doc, paused: false };
-        setState((p) => ({ ...p, doc, paused: false, verse: 1, count: segs.length, char: -1 }));
+        // A first paragraph that's only the chapter's title isn't read after the announcement.
+        const first = segs.length > 1 && isTitlePara(segs[0], next) ? 1 : 0;
+        setState((p) => ({ ...p, doc, paused: false, verse: first + 1, count: segs.length, char: -1 }));
         // Turn the page too, if the book is open.
         if (appRef.current.doc?.module === module && appRef.current.doc.title === title) appRef.current.openDoc(module, next, kind);
         window.setTimeout(() => {
-          if (g === gen.current) speakFrom(0);
+          if (g === gen.current) speakFrom(first);
         }, wait);
       })
       .catch(() => {
@@ -498,7 +488,9 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
               ? `${appRef.current.mod("devotional", module)?.abbrev || module}, ${title}`
               : title;
       verses.current = paragraphs.map((text, k) => ({ v: k + 1, text }));
-      const i = Math.max(0, Math.min(from, paragraphs.length - 1));
+      // From the start, a first paragraph that's only the chapter's title isn't read after the announcement.
+      const i =
+        from === 0 && paragraphs.length > 1 && isTitlePara(paragraphs[0], title) ? 1 : Math.max(0, Math.min(from, paragraphs.length - 1));
       const next = {
         ...st.current,
         on: true,
@@ -611,7 +603,7 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     const k = (e: KeyboardEvent) => {
       if (/^F[789]$/.test(e.key) && worship()) return;
-      if ((e.metaKey && !e.shiftKey && !e.altKey && !e.ctrlKey && e.key.toLowerCase() === "p") || e.key === "F8") {
+      if ((cmdKey(e) && !e.shiftKey && !e.altKey && !(e.metaKey && e.ctrlKey) && e.key.toLowerCase() === "p") || e.key === "F8") {
         e.preventDefault();
         playPause();
       } else if ((e.key === "F7" || e.key === "F9") && (st.current.on || quiet.current)) {
@@ -633,7 +625,7 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
   }, [playPause, step]);
 
   // Tell macOS what is being read, so the media keys and Control Centre come here.
-  const npTitle = !state.on ? null : state.doc ? state.doc.title : state.book ? `${book(state.book).name} ${state.chapter}` : null;
+  const npTitle = !state.on ? null : state.doc ? state.doc.title : state.book ? `${bookName(state.book)} ${state.chapter}` : null;
   useEffect(() => {
     api.mediaState(npTitle, state.on && !state.paused).catch(() => {});
   }, [npTitle, state.on, state.paused]);
@@ -740,8 +732,8 @@ export function SayButton({ word, num, pron, size = 14 }: { word: string; num: s
       role="button"
       tabIndex={0}
       className="ibtn say"
-      aria-label={`Pronounce ${word}`}
-      title="Pronounce"
+      aria-label={t("Pronounce {word}", { word })}
+      title={t("Pronounce")}
       onClick={go}
       onKeyDown={(e) => {
         if (e.key === "Enter" || e.key === " ") go(e);

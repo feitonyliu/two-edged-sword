@@ -1,0 +1,632 @@
+// Copyright © 2026 Wayne Davies. Free software under the GNU General Public License, version 3 or later.
+// SPDX-License-Identifier: GPL-3.0-or-later. See LICENSE in the project root.
+
+// Quiet time's steps on a plan's page: the parts of Quiet time in the order they come (plans.ts
+// PlanStep), any of them as often as wanted. Rows are dragged by their handle (or moved with the arrow
+// keys on it) and removed with their bin; the step chosen has its settings beside the list.
+
+import { useRef, useState } from "react";
+import { api } from "./api";
+import { parseRef, psalmLabel } from "./bible";
+import { Icon } from "./icons";
+import {
+  dayTitle,
+  fillDate,
+  onlineDevotionals,
+  partLabel,
+  Plan,
+  PlanStep,
+  planSteps,
+  refPart,
+  stepId,
+  StepKind,
+  today,
+  todayFor,
+  WebDevotional,
+  withSteps,
+} from "./plans";
+import { prayingNow } from "./prayer";
+import { pn, t } from "./i18n";
+import { uid, useApp } from "./state";
+import { InvertButton, inverts } from "./WebPage";
+import { HL_DOT } from "./ReaderTools";
+import type { HlColor } from "./state";
+import { Popover, Seg } from "./ui";
+
+/** Each kind of step: its name, icon (on one of the verse highlight colours), what it's for.
+ *  Built while rendering: a module-level list calling t() would freeze English at startup. */
+export const kinds = (): Record<StepKind, { name: string; icon: string; blurb: string; colour: HlColor }> => ({
+  prayer: { name: t("Prayer"), icon: "prayer", blurb: t("Pray through your prayer list"), colour: "purple" },
+  worship: { name: t("Worship"), icon: "music", blurb: t("Songs chosen for today's reading"), colour: "red" },
+  reading: { name: t("Reading"), icon: "read", blurb: t("From your plan: all of today's, or one part"), colour: "blue" },
+  devotional: { name: t("Devotional"), icon: "bible", blurb: t("From your library or online"), colour: "green" },
+  closing: { name: t("Closing verse"), icon: "quote", blurb: t("A verse that gathers up the day"), colour: "yellow" },
+  passage: { name: t("Favourite passage"), icon: "bookmark", blurb: t("The same passage every day"), colour: "orange" },
+  still: { name: t("Be still"), icon: "clock", blurb: t("A quiet pause, with a bell at the end"), colour: "teal" },
+});
+const ORDER: StepKind[] = ["prayer", "worship", "reading", "devotional", "closing", "passage", "still"];
+
+/** Ready-made orders to start from. Built while rendering, for the same reason as `kinds`. */
+const presets = (): { name: string; steps: () => PlanStep[] }[] => [
+  {
+    name: t("Songs, reading, songs"),
+    steps: () => [
+      { id: stepId(), kind: "worship", songs: 1 },
+      { id: stepId(), kind: "prayer" },
+      { id: stepId(), kind: "reading" },
+      { id: stepId(), kind: "worship", songs: 2 },
+      { id: stepId(), kind: "closing" },
+    ],
+  },
+  { name: t("Reading only"), steps: () => [{ id: stepId(), kind: "reading" }] },
+  {
+    name: t("Prayer and reading"),
+    steps: () => [
+      { id: stepId(), kind: "still", minutes: 2 },
+      { id: stepId(), kind: "prayer" },
+      { id: stepId(), kind: "reading" },
+      { id: stepId(), kind: "closing" },
+    ],
+  },
+];
+
+type Names = { devotional: (id: string) => string; part: (i: number) => string };
+
+/** A step's name in the list. */
+export function stepName(x: PlanStep, n: Names): string {
+  if (x.kind === "reading") return x.part === undefined ? t("Today's reading") : n.part(x.part);
+  if (x.kind === "devotional") return n.devotional(x.devotional);
+  if (x.kind === "worship" && x.style === "praise") return t("Praise");
+  return kinds()[x.kind].name;
+}
+
+/** The line under a step's name. */
+function stepNote(x: PlanStep, n: Names & { all: string; points: number; noReading: boolean }): string {
+  if ((x.kind === "worship" || x.kind === "closing") && n.noReading) return t("Needs a Reading step to choose from");
+  switch (x.kind) {
+    case "prayer":
+      return n.points ? pn(n.points, "Pray through {n} point", "Pray through {n} points") : t("Your prayer list is empty");
+    case "worship":
+      return x.style
+        ? pn(x.songs, "{n} {style} song for today's reading", "{n} {style} songs for today's reading", {
+            style: x.style === "praise" ? t("praise") : t("worship"),
+          })
+        : pn(x.songs, "{n} song for today's reading", "{n} songs for today's reading");
+    case "reading":
+      return x.part === undefined ? n.all : t("Today's reading {n}", { n: x.part + 1 });
+    case "devotional":
+      return dayTitle(today());
+    case "closing":
+      return t("Chosen for today's reading");
+    case "passage":
+      return psalmLabel(partLabel(x.passage));
+    case "still":
+      return pn(x.minutes, "{n} minute of quiet", "{n} minutes of quiet");
+  }
+}
+
+/** About how long a step takes, in minutes. */
+function minutesOf(x: PlanStep, parts: number): number {
+  switch (x.kind) {
+    case "prayer":
+      return 6;
+    case "worship":
+      return x.songs * 4;
+    case "reading":
+      return x.part === undefined ? Math.max(1, parts) * 5 : 5;
+    case "devotional":
+      return 5;
+    case "closing":
+    case "passage":
+      return 1;
+    case "still":
+      return x.minutes;
+  }
+}
+
+/** The names the steps go by, from the library and today's reading. */
+function useNames(plan: Plan): Names & { parts: string[] } {
+  const app = useApp();
+  const online = onlineDevotionals(app.settings.webDevotionals);
+  const parts = todayFor(plan).parts.map((x) => psalmLabel(partLabel(x)));
+  return {
+    parts,
+    devotional: (id) => online.find((o) => o.id === id)?.title ?? app.mod("devotional", id)?.title ?? t("Devotional"),
+    part: (i) => parts[i] ?? t("Reading {n}", { n: i + 1 }),
+  };
+}
+
+/** A step's icon on its colour. */
+const StepIcon = ({ kind }: { kind: StepKind }) => (
+  <span className="qs-ico" style={{ background: HL_DOT[kinds()[kind].colour] }}>
+    <Icon name={kinds()[kind].icon} size={15} />
+  </span>
+);
+
+const Grip = () => (
+  <svg width="10" height="16" viewBox="0 0 10 16" fill="currentColor" aria-hidden="true">
+    {[3, 8, 13].flatMap((y) => [<circle key={`a${y}`} cx="2.5" cy={y} r="1.4" />, <circle key={`b${y}`} cx="7.5" cy={y} r="1.4" />])}
+  </svg>
+);
+
+export function StepsCard({ plan, update }: { plan: Plan; update: (p: Plan) => void }) {
+  const app = useApp();
+  const steps = planSteps(plan);
+  const names = useNames(plan);
+  const [sel, setSel] = useState<string | null>(steps[0]?.id ?? null);
+  const [adding, setAdding] = useState<DOMRect | null>(null);
+  const [dragging, setDragging] = useState<string | null>(null);
+  const list = useRef<HTMLOListElement>(null);
+  const points = prayingNow(app.prayer).length;
+  const noReading = !steps.some((x) => x.kind === "reading");
+  const ctx = { ...names, all: names.parts.join(" · ") || t("Today's chapters"), points, noReading };
+  const total = steps.reduce((n, x) => n + minutesOf(x, names.parts.length), 0);
+  const chosen = steps.find((x) => x.id === sel) ?? steps[0];
+  // The plan as it is now, for a drag that changes it many times before React has drawn it.
+  const latest = useRef(plan);
+  latest.current = plan;
+  const set = (xs: PlanStep[]) => update(withSteps(latest.current, xs));
+
+  const move = (id: string, to: number) => {
+    const xs = [...planSteps(latest.current)];
+    const from = xs.findIndex((x) => x.id === id);
+    if (from < 0 || to < 0 || to >= xs.length || to === from) return;
+    const [x] = xs.splice(from, 1);
+    xs.splice(to, 0, x);
+    set(xs);
+  };
+  const remove = (id: string) => {
+    const xs = steps.filter((x) => x.id !== id);
+    if (sel === id) setSel(xs[Math.max(0, steps.findIndex((x) => x.id === id) - 1)]?.id ?? null);
+    set(xs);
+  };
+  const add = (kind: StepKind) => {
+    const id = stepId();
+    const local = (app.lib?.modules ?? []).find((m) => m.kind === "devotional");
+    const fresh: PlanStep | null =
+      kind === "worship"
+        ? { id, kind, songs: 2 }
+        : kind === "devotional"
+          ? { id, kind, devotional: local?.id ?? onlineDevotionals(app.settings.webDevotionals)[0].id }
+          : kind === "passage"
+            ? { id, kind, passage: { b: 20, c: 3, v: 5, v2: 6 } }
+            : kind === "still"
+              ? { id, kind, minutes: 3 }
+              : kind === "reading"
+                ? { id, kind }
+                : { id, kind };
+    if (!fresh) return;
+    // After the step chosen, or at the end.
+    const at = chosen ? steps.findIndex((x) => x.id === chosen.id) + 1 : steps.length;
+    set([...steps.slice(0, at), fresh, ...steps.slice(at)]);
+    setSel(id);
+    setAdding(null);
+  };
+  const change = (x: PlanStep) => set(steps.map((y) => (y.id === x.id ? x : y)));
+
+  // Dragged by the handle: rows swap as the pointer passes their middles.
+  const startDrag = (e: React.PointerEvent, id: string) => {
+    if (e.button !== 0) return;
+    e.preventDefault();
+    setSel(id);
+    setDragging(id);
+    const onMove = (ev: PointerEvent) => {
+      const rows = [...(list.current?.querySelectorAll<HTMLElement>("[data-step]") ?? [])];
+      const from = rows.findIndex((r) => r.dataset.step === id);
+      let to = rows.findIndex((r) => {
+        const b = r.getBoundingClientRect();
+        return ev.clientY < b.top + b.height / 2;
+      });
+      if (to < 0) to = rows.length - 1;
+      else if (to > from) to -= 1;
+      if (to !== from) move(id, to);
+    };
+    const onUp = () => {
+      setDragging(null);
+      window.removeEventListener("pointermove", onMove);
+      window.removeEventListener("pointerup", onUp);
+      window.removeEventListener("pointercancel", onUp);
+    };
+    window.addEventListener("pointermove", onMove);
+    window.addEventListener("pointerup", onUp);
+    window.addEventListener("pointercancel", onUp);
+  };
+
+  return (
+    <div className="card qs">
+      <div className="qs-list">
+        <div className="qs-head">
+          <span className="label">{t("Quiet time")}</span>
+          <span className="n">{pn(steps.length, "{n} step", "{n} steps")}</span>
+          <select
+            className="btn small"
+            style={{ marginInlineStart: "auto" }}
+            aria-label={t("Start from a ready-made order")}
+            value=""
+            onChange={(e) => {
+              const p = presets()[+e.target.value];
+              if (!p) return;
+              const xs = p.steps();
+              set(xs);
+              setSel(xs[0].id);
+            }}
+          >
+            <option value="">{t("Start from…")}</option>
+            {presets().map((p, i) => (
+              <option key={p.name} value={i}>
+                {p.name}
+              </option>
+            ))}
+          </select>
+        </div>
+        <ol ref={list} className={`qs-steps ${dragging ? "dragging" : ""}`} aria-label={t("Quiet time's steps")}>
+          {steps.map((x, i) => {
+            const note = stepNote(x, ctx);
+            const warn = (x.kind === "worship" || x.kind === "closing") && noReading;
+            const name = stepName(x, names);
+            return (
+              <li
+                key={x.id}
+                data-step={x.id}
+                className={`qs-step ${x.id === chosen?.id ? "on" : ""} ${x.id === dragging ? "drag" : ""}`}
+                onClick={() => setSel(x.id)}
+              >
+                <button
+                  type="button"
+                  className="qs-grip"
+                  aria-label={t("Move {name}, step {n} of {total}: drag, or use the arrow keys", { name, n: i + 1, total: steps.length })}
+                  title={t("Drag to move")}
+                  onPointerDown={(e) => startDrag(e, x.id)}
+                  onKeyDown={(e) => {
+                    if (e.key !== "ArrowUp" && e.key !== "ArrowDown") return;
+                    e.preventDefault();
+                    move(x.id, i + (e.key === "ArrowUp" ? -1 : 1));
+                  }}
+                >
+                  <Grip />
+                </button>
+                <span className="qs-num">{i + 1}</span>
+                <StepIcon kind={x.kind} />
+                <span className="qs-text">
+                  <b>{name}</b>
+                  <span className={warn ? "warn" : ""}>{note}</span>
+                </span>
+                <span className="qs-min">
+                  {minutesOf(x, names.parts.length)} {t("min")}
+                </span>
+                <button
+                  type="button"
+                  className="ibtn qs-del"
+                  aria-label={t("Remove {name}", { name })}
+                  title={t("Remove this step")}
+                  disabled={steps.length === 1}
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    remove(x.id);
+                  }}
+                >
+                  <Icon name="trash" />
+                </button>
+              </li>
+            );
+          })}
+        </ol>
+        <div className="qs-foot">
+          <button className="btn small" type="button" onClick={(e) => setAdding(e.currentTarget.getBoundingClientRect())}>
+            <Icon name="plus" size={12} />
+            {t("Add a step")}
+          </button>
+          {/* Under the steps' minutes: about how long the whole of Quiet time takes. */}
+          <span className="qs-total">
+            {t("Total time")} <b>{t("about {n} min", { n: total })}</b>
+          </span>
+        </div>
+        {adding && (
+          <Popover anchor={adding} onClose={() => setAdding(null)} width={300}>
+            <div className="qs-kinds" role="menu">
+              {ORDER.map((k) => (
+                <button key={k} type="button" role="menuitem" onClick={() => add(k)}>
+                  <StepIcon kind={k} />
+                  <span>
+                    <b>{kinds()[k].name}</b>
+                    <small>{kinds()[k].blurb}</small>
+                  </span>
+                </button>
+              ))}
+            </div>
+          </Popover>
+        )}
+      </div>
+      <div className="qs-detail">
+        {chosen ? <StepSettings key={chosen.id} step={chosen} names={names} noReading={noReading} onChange={change} /> : null}
+      </div>
+    </div>
+  );
+}
+
+/** What there is to set for one step, beside the list. */
+function StepSettings({
+  step,
+  names,
+  noReading,
+  onChange,
+}: {
+  step: PlanStep;
+  names: Names & { parts: string[] };
+  noReading: boolean;
+  onChange: (x: PlanStep) => void;
+}) {
+  const app = useApp();
+  const about: Record<StepKind, string> = {
+    prayer: t("Opens Pray through, one point at a time."),
+    worship: t(
+      "The AI assistant picks songs from your Music library to suit the day's reading. Each Worship step gets different songs. They start by themselves after a countdown, which leaves time to read why each was chosen.",
+    ),
+    reading: t(
+      "Choose one part to put songs or prayer between the readings. Parts of the day no Reading step has are read after the last one.",
+    ),
+    devotional: t("The devotional's reading for the day."),
+    closing: t("A verse or short passage, chosen by the AI assistant to gather up what the day's reading taught."),
+    passage: t("Read every day, wherever you put it."),
+    still: t("A time to be quiet before God. A bell ends it, and Quiet time goes on."),
+  };
+  return (
+    <>
+      <div className="qs-dhead">
+        <StepIcon kind={step.kind} />
+        <h3>{stepName(step, names)}</h3>
+      </div>
+      <p className="hint" style={{ margin: 0 }}>
+        {about[step.kind]}
+      </p>
+      {noReading && (step.kind === "worship" || step.kind === "closing") && (
+        <div className="qs-warn">{t("Add a Reading step: this one chooses from the day's reading.")}</div>
+      )}
+      {step.kind === "worship" && (
+        <div className="qs-field">
+          <span>{t("Kind of songs")}</span>
+          <Seg
+            value={step.style ?? "either"}
+            options={[
+              ["praise", t("Praise")],
+              ["worship", t("Worship")],
+              ["either", t("Either")],
+            ]}
+            onChange={(v) => onChange(v === "either" ? { id: step.id, kind: "worship", songs: step.songs } : { ...step, style: v })}
+          />
+          <span className="hint">
+            {t(
+              "Praise songs are upbeat and celebrate God; worship songs are slower and quieter. The assistant tells them apart from what it knows of each song.",
+            )}
+          </span>
+        </div>
+      )}
+      {step.kind === "worship" && (
+        <div className="qs-field">
+          <span>{t("Songs")}</span>
+          <Seg
+            value={step.songs}
+            options={[1, 2, 3, 4, 5].map((n) => [n, String(n)] as [number, string])}
+            onChange={(n) => onChange({ ...step, songs: n })}
+          />
+        </div>
+      )}
+      {step.kind === "reading" && (
+        <div className="qs-field">
+          <span>{t("Read")}</span>
+          <Seg
+            value={step.part ?? -1}
+            options={[[-1, t("All of today's")] as [number, string], ...names.parts.map((p, i) => [i, p] as [number, string])]}
+            onChange={(n) => onChange(n < 0 ? { id: step.id, kind: "reading" } : { ...step, part: n })}
+          />
+          {names.parts.length > 1 && (
+            <span className="hint">{t("Each part is the plan's first, second or third reading of the day, whatever it is that day.")}</span>
+          )}
+        </div>
+      )}
+      {step.kind === "devotional" && <DevotionalChoice step={step} onChange={onChange} />}
+      {step.kind === "prayer" && <PrayerInfo />}
+      {step.kind === "passage" && <PassageChoice step={step} onChange={onChange} />}
+      {step.kind === "still" && (
+        <div className="qs-field">
+          <span>{t("Length")}</span>
+          <Seg
+            value={step.minutes}
+            options={[1, 2, 3, 5, 10].map((n) => [n, t("{n} min", { n })] as [number, string])}
+            onChange={(n) => onChange({ ...step, minutes: n })}
+          />
+        </div>
+      )}
+      {step.kind === "closing" && !app.settings.model && <span className="hint">{t("Needs the AI assistant, set up in Settings.")}</span>}
+    </>
+  );
+}
+
+function PrayerInfo() {
+  const app = useApp();
+  const n = prayingNow(app.prayer).length;
+  const cats = app.prayer.cats.length;
+  return (
+    <div className="qs-row">
+      <span style={{ color: n ? "var(--text)" : "var(--muted)" }}>
+        {n
+          ? `${pn(n, "{n} point", "{n} points")} ${t("in")} ${pn(cats, "{n} category", "{n} categories")}`
+          : t("Your prayer list is empty, so this step is left out")}
+      </span>
+      <button className="btn small" type="button" style={{ marginInlineStart: "auto" }} onClick={() => app.go("prayer")}>
+        {n ? t("Open Prayer") : t("Start a list")}
+      </button>
+    </div>
+  );
+}
+
+function PassageChoice({ step, onChange }: { step: Extract<PlanStep, { kind: "passage" }>; onChange: (x: PlanStep) => void }) {
+  const [text, setText] = useState("");
+  const ref = parseRef(text);
+  return (
+    <form
+      className="qs-field"
+      onSubmit={(e) => {
+        e.preventDefault();
+        if (!ref) return;
+        onChange({ ...step, passage: refPart(ref) });
+        setText("");
+      }}
+    >
+      <span>{t("Passage")}</span>
+      <div style={{ display: "flex", gap: 8 }}>
+        <label className="field" style={{ flex: 1 }}>
+          <input
+            value={text}
+            onChange={(e) => setText(e.target.value)}
+            placeholder={psalmLabel(partLabel(step.passage))}
+            aria-label={t("Passage")}
+          />
+        </label>
+        <button className="btn small" type="submit" disabled={!ref}>
+          {t("Change")}
+        </button>
+      </div>
+      {text && !ref && <span className="hint">{t("Not a passage: try Proverbs 3:5-6 or Psalm 23.")}</span>}
+    </form>
+  );
+}
+
+/** Which devotional a Devotional step reads: one from the library, or online (with the user's own sites). */
+function DevotionalChoice({ step, onChange }: { step: Extract<PlanStep, { kind: "devotional" }>; onChange: (x: PlanStep) => void }) {
+  const app = useApp();
+  const local = (app.lib?.modules ?? []).filter((m) => m.kind === "devotional");
+  const online = onlineDevotionals(app.settings.webDevotionals);
+  const day = today();
+  const pick = (id: string) => onChange({ ...step, devotional: id });
+  const open = () => {
+    const o = online.find((x) => x.id === step.devotional);
+    if (o?.window) api.openWeb(o.id, o.url(day), o.title, inverts(app.settings, o.id)).catch((e) => app.toast(String(e)));
+    else if (o) app.openWebDoc(o.id, o.url(day), o.title);
+    else app.openDoc(step.devotional, dayTitle(day), "devotional");
+  };
+  return (
+    <div className="qs-field">
+      {local.length > 0 && <span>{t("In your library")}</span>}
+      {local.map((m) => (
+        <label key={m.id} className="opt" title={m.title}>
+          <input type="radio" name={`dev-${step.id}`} checked={step.devotional === m.id} onChange={() => pick(m.id)} />
+          {m.title}
+        </label>
+      ))}
+      <span style={{ marginTop: 6 }}>{t("Online")}</span>
+      {online.map((o) => (
+        <div key={o.id} style={{ display: "flex", alignItems: "center" }}>
+          <label className="opt" style={{ flex: 1, minWidth: 0 }}>
+            <input type="radio" name={`dev-${step.id}`} checked={step.devotional === o.id} onChange={() => pick(o.id)} />
+            <span style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
+              {o.title}
+              {o.window && <span className="n"> {t("· own window")}</span>}
+            </span>
+          </label>
+          {o.own && (
+            <button
+              className="ibtn"
+              type="button"
+              aria-label={t("Remove {name}", { name: o.title })}
+              title={t("Remove this website")}
+              onClick={() => app.set({ webDevotionals: app.settings.webDevotionals.filter((w) => w.id !== o.id) })}
+            >
+              <Icon name="x" size={12} />
+            </button>
+          )}
+          <InvertButton id={o.id} />
+        </div>
+      ))}
+      <AddWebsite
+        onAdd={(w) => {
+          app.set({ webDevotionals: [...app.settings.webDevotionals, w] });
+          pick(w.id);
+        }}
+      />
+      <div className="qs-row">
+        <button className="btn small" type="button" onClick={open}>
+          <Icon name={online.some((o) => o.id === step.devotional) ? "link" : "read"} size={12} />
+          {t("Open today's")}
+        </button>
+      </div>
+    </div>
+  );
+}
+
+/** In the devotionals list: a website of the user's own, by name and address. Checked as it's
+ *  added: a site that won't be shown inside the app is marked to open in its own window. */
+export function AddWebsite({ onAdd }: { onAdd: (w: WebDevotional) => void }) {
+  const [open, setOpen] = useState(false);
+  const [title, setTitle] = useState("");
+  const [url, setUrl] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState<string | null>(null);
+  if (!open)
+    return (
+      <button
+        className="btn small"
+        type="button"
+        title={t("Add a devotional website of your own")}
+        style={{ alignSelf: "flex-start", marginTop: 6 }}
+        onClick={() => setOpen(true)}
+      >
+        <Icon name="plus" size={12} />
+        {t("Add a website…")}
+      </button>
+    );
+  const address = /^https?:\/\//i.test(url.trim()) ? url.trim() : `https://${url.trim()}`;
+  const add = async () => {
+    if (!title.trim() || !url.trim()) return;
+    if (address.startsWith("http://")) {
+      setErr(t("The address must start with https://"));
+      return;
+    }
+    setBusy(true);
+    setErr(null);
+    try {
+      // Checked with today's date in, as it will be opened.
+      const frameable = await api.webFrameable(fillDate(address, today()));
+      onAdd({ id: `web:${uid()}`, title: title.trim(), url: address, ...(frameable ? {} : { window: true }) });
+      setOpen(false);
+      setTitle("");
+      setUrl("");
+    } catch (e) {
+      setErr(String(e));
+    } finally {
+      setBusy(false);
+    }
+  };
+  return (
+    <form
+      style={{ display: "flex", flexDirection: "column", gap: 6, marginTop: 8 }}
+      onSubmit={(e) => {
+        e.preventDefault();
+        add();
+      }}
+    >
+      <label className="field">
+        <input placeholder={t("Name")} aria-label={t("Name")} value={title} autoFocus onChange={(e) => setTitle(e.target.value)} />
+      </label>
+      <label className="field">
+        <input placeholder="https://…" aria-label={t("Address")} value={url} onChange={(e) => setUrl(e.target.value)} />
+      </label>
+      <div className="hint" style={{ fontSize: 12 }}>
+        {t("For a page that changes address each day, put {yyyy}, {mm} and {dd} where today's date goes.")}
+      </div>
+      {err && (
+        <div className="err" style={{ fontSize: 12.5 }}>
+          {err}
+        </div>
+      )}
+      <div style={{ display: "flex", gap: 8, justifyContent: "flex-end" }}>
+        <button className="btn small" type="button" onClick={() => setOpen(false)}>
+          {t("Cancel")}
+        </button>
+        <button className="btn small primary" type="submit" disabled={busy || !title.trim() || !url.trim()}>
+          {busy ? t("Checking…") : t("Add")}
+        </button>
+      </div>
+    </form>
+  );
+}

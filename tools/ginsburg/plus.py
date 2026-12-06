@@ -6,7 +6,8 @@ Ginsburg's Hebrew word by word, each word with its English, Strong's number and 
     python3 tools/ginsburg/plus.py
 
 Reads ginsburg.bbli (tools/ginsburg/build.py) and wlc+.bbli (tools/wlc) from the library (tools/modules.py finds them)
-and writes ginsburg+.bbli beside them; the app finds it after Library → Rescan.
+and writes ginsburg+.bbli beside them; the app finds it after Library → Rescan. tools/core builds it
+into the app (src-tauri/modules) from the built-in ginsburg.bbli and wlc+.bbli.
 
 Sources and licences: the text is Ginsburg's 1894 Hebrew Bible (github.com/ahembd/Ginsburg_Hebrew_Bible,
 Apache-2.0; a few gaps from its GPL-3.0 sister repo, see build.py). The English, Strong's numbers
@@ -24,13 +25,19 @@ match. A word with no counterpart stays as it is, without English.
 The markup is INT+'s, as WLC+'s: <div><grk>word</grk><num>H…</num><tvm>grammar</tvm><gra>English</gra></div>;
 maqaf and sof pasuq stay on the word before them, as in WLC+.
 """
-import html, re, sqlite3, sys
+
+import html
+import re
+import sqlite3
+import sys
 from difflib import SequenceMatcher
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from modules import find, hebrew_consonants as consonants, module, similar  # noqa: E402
-DIV = re.compile(r"<div><grk>(.*?)</grk>((?:<num>.*?</num>)*)<tvm>(.*?)</tvm><gra>(.*?)</gra></div>")
+from modules import find, module, similar  # noqa: E402
+from modules import hebrew_consonants as consonants
+
+DIV = re.compile(r"<div><grk>(.*?)</grk>((?:<num>[^<]*</num>)*)<tvm>(.*?)</tvm><gra>(.*?)</gra></div>")
 
 
 def words_of(text):
@@ -86,8 +93,10 @@ def pair(g, w):
     return out, exact, joined
 
 
-def main():
-    for f in ("ginsburg.bbli", "wlc+.bbli"):
+def gloss(source):
+    """`source` (a Hebrew Bible in the KJV's numbering, "ginsburg.bbli") word by word from WLC+: its rows, and the share
+    of its words glossed. tools/mam/plus.py makes MAM+ with it too."""
+    for f in (source, "wlc+.bbli"):
         if not find(f).exists():
             sys.exit(f"no {f}; build it first")
     db = sqlite3.connect(f"file:{find('wlc+.bbli')}?mode=ro", uri=True)
@@ -95,7 +104,7 @@ def main():
     for b, c, v, t in db.execute("SELECT Book, Chapter, Verse, Scripture FROM Bible"):
         wlc[(b, c, v)] = [(m.group(1), m.group(2), m.group(3), m.group(4)) for m in DIV.finditer(t or "")]
     db.close()
-    db = sqlite3.connect(f"file:{find('ginsburg.bbli')}?mode=ro", uri=True)
+    db = sqlite3.connect(f"file:{find(source)}?mode=ro", uri=True)
     rows = db.execute("SELECT Book, Chapter, Verse, Scripture FROM Bible ORDER BY Book, Chapter, Verse").fetchall()
     db.close()
 
@@ -135,19 +144,39 @@ def main():
             worst.append((verse_hits / verse_words, (b, c, v), verse_words))
 
     total = n_exact + n_near + n_bare
-    print(f"{len(out)} verses, {total} words: {n_exact} ({n_exact / total:.1%}) matched exactly, {n_near} ({n_near / total:.1%}) "
-          f"near-matched, {n_bare} ({n_bare / total:.1%}) left bare")
+    print(
+        f"{len(out)} verses, {total} words: {n_exact} ({n_exact / total:.1%}) matched exactly, {n_near} ({n_near / total:.1%}) "
+        f"near-matched, {n_bare} ({n_bare / total:.1%}) left bare"
+    )
     low = sorted((h / max(n, 1), b) for b, (h, n) in per_book.items())[:5]
     print("  least glossed books: " + ", ".join(f"{b} {r:.1%}" for r, b in low))
     print("  worst verses: " + ", ".join(f"{b}:{c}:{v} {r:.0%}/{n}" for r, (b, c, v), n in sorted(worst)[:10]))
+    return out, (n_exact + n_near) / total
 
-    info = ("<p>Ginsburg's Hebrew Bible (1894), which follows Jacob ben Chayyim's text of Bomberg's second Rabbinic Bible "
-            "(1524–25), word by word: each word with its English, Strong's number and grammar, taken from WLC+ by lining the "
-            "two texts up by their consonants (the Open Scriptures Hebrew Bible's lemmas and morphology, CC BY 4.0; STEPBible's "
-            f"TBESH glosses, CC BY 4.0). {(n_exact + n_near) / total:.1%} of the words are glossed; a word where Ben Chayyim's "
-            "text differs from the Leningrad Codex's is left without. Text: github.com/ahembd/Ginsburg_Hebrew_Bible (Apache-2.0). "
-            "Verses are numbered as in the KJV. Built by Two-edged Sword's tools/ginsburg/plus.py.</p>")
-    with module("ginsburg+.bbli", "Hebrew Bible (Ginsburg 1894, Ben Chayyim) w/ glosses", "Ginsburg+", info, nt=False, strongs=True, rtl=True) as db:
+
+def main(into=None):
+    """Writes ginsburg+.bbli to the app's modules folder, or to `into`."""
+    out, share = gloss("ginsburg.bbli")
+
+    info = (
+        "<p>Ginsburg's Hebrew Bible (1894), which follows Jacob ben Chayyim's text of Bomberg's second Rabbinic Bible "
+        "(1524–25), word by word: each word with its English, Strong's number and grammar, taken from WLC+ by lining the "
+        "two texts up by their consonants (the Open Scriptures Hebrew Bible's lemmas and morphology, CC BY 4.0; STEPBible's "
+        f"TBESH glosses, CC BY 4.0). {share:.1%} of the words are glossed; a word where Ben Chayyim's "
+        "text differs from the Leningrad Codex's is left without. Text: github.com/ahembd/Ginsburg_Hebrew_Bible (Apache-2.0), "
+        "a few verses from github.com/ahembd/Ginsburg_Hebrew_Bible_w_rafe (GPL-3.0); the module is shared under the GNU GPL, version 3. "
+        "Verses are numbered as in the KJV. Built by Two-edged Sword's tools/ginsburg/plus.py.</p>"
+    )
+    with module(
+        "ginsburg+.bbli",
+        "Hebrew Bible (Ginsburg 1894, Ben Chayyim) w/ glosses",
+        "Ginsburg+",
+        info,
+        nt=False,
+        strongs=True,
+        rtl=True,
+        into=into,
+    ) as db:
         db.executemany("INSERT INTO Bible VALUES (?,?,?,?)", out)
     print(f"ginsburg+.bbli: {len(out)} verses")
 

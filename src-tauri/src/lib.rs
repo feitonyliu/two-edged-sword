@@ -1,31 +1,67 @@
 // Copyright © 2026 Wayne Davies. Free software under the GNU General Public License, version 3 or later.
 // SPDX-License-Identifier: GPL-3.0-or-later. See LICENSE in the project root.
 
-#[cfg(not(target_os = "macos"))]
-compile_error!("Two-edged Sword is a macOS app: it is built on AppKit throughout.");
+// Windows has the app without the AppKit parts, which other.rs stands in for.
+#![cfg_attr(not(target_os = "macos"), allow(dead_code, unused_imports, unused_variables))]
+#[cfg(not(any(target_os = "macos", windows, test)))]
+compile_error!("Two-edged Sword runs on macOS and Windows.");
 
 mod assistant;
 mod books;
 mod content;
+#[cfg(any(windows, target_os = "macos"))]
+mod grammar;
 mod help;
+mod i18n;
 mod index;
 mod journal;
+mod kjv_words;
 mod library;
+#[cfg(target_os = "macos")]
 mod login_item;
+#[cfg(windows)]
+#[path = "login_win.rs"]
+mod login_item;
+#[cfg(target_os = "macos")]
 mod login_launch;
+#[cfg(target_os = "macos")]
+mod media;
+#[cfg(windows)]
+#[path = "media_win.rs"]
 mod media;
 mod music;
+#[cfg(windows)]
+mod music_files;
+mod pdf;
+#[cfg(target_os = "macos")]
 mod platform;
 mod process;
+#[cfg(target_os = "macos")]
 mod screenshot;
 mod search;
+#[cfg(windows)]
+mod single_instance_win;
+#[cfg(windows)]
+mod snap_win;
+#[cfg(target_os = "macos")]
+mod spell;
+#[cfg(windows)]
+#[path = "spell_win.rs"]
 mod spell;
 mod store;
 mod study;
+mod sync;
+mod sync_crypto;
 mod tray;
+#[cfg(target_os = "macos")]
 mod tts;
 mod updates;
 mod website;
+
+#[cfg(not(target_os = "macos"))]
+mod other;
+#[cfg(not(target_os = "macos"))]
+use other::{login_launch, platform, screenshot, tts};
 
 use library::{Kind, Library, ModuleInfo};
 use serde::Serialize;
@@ -35,8 +71,9 @@ use tauri::{AppHandle, Emitter, Manager, State};
 use tauri_plugin_window_state::{AppHandleExt, StateFlags};
 
 /// Everything except VISIBLE: the window is created hidden and shown once its background is
-/// painted, so restoring visibility would undo that.
-const STATE_FLAGS: StateFlags = StateFlags::all().difference(StateFlags::VISIBLE);
+/// painted, so restoring visibility would undo that. Nor DECORATIONS: the main window has none on
+/// Windows (`setup`), and a state saved while it still had them would put the native title bar back.
+const STATE_FLAGS: StateFlags = StateFlags::all().difference(StateFlags::VISIBLE.union(StateFlags::DECORATIONS));
 
 struct AppState {
     /// Replaced wholesale by `rescan_library` when modules are added.
@@ -84,17 +121,28 @@ fn read_esword(data: &std::path::Path) -> bool {
     store::read(data, "settings").ok().and_then(|v| v.get("readEsword").and_then(|b| b.as_bool())).unwrap_or(true)
 }
 
+/// Settings › eswordCopies: the modules ("commentary:wesley") to read from e-Sword's library where
+/// the app has its own copy too. None by default: the app's are read.
+fn esword_copies(data: &std::path::Path) -> std::collections::HashSet<String> {
+    let v = store::read(data, "settings").ok();
+    let list = v.as_ref().and_then(|v| v.get("eswordCopies")).and_then(|l| l.as_array());
+    list.map(|l| l.iter().filter_map(|x| x.as_str().map(String::from)).collect()).unwrap_or_default()
+}
+
 #[tauri::command]
 fn library_info(st: State<AppState>) -> LibraryInfo {
     LibraryInfo::of(&st.lib())
 }
 
 /// Looks for modules again (after new ones are added), reading e-Sword's folder or not as
-/// `esword` says, or as the saved setting says without it.
+/// `esword` says, and e-Sword's copies of the modules in `esword_copies`; or as the saved settings
+/// say without them.
 #[tauri::command]
-async fn rescan_library(st: State<'_, AppState>, esword: Option<bool>) -> Result<LibraryInfo, String> {
+async fn rescan_library(st: State<'_, AppState>, esword: Option<bool>, esword_copies: Option<Vec<String>>) -> Result<LibraryInfo, String> {
     let dirs = library::dirs(esword.unwrap_or_else(|| read_esword(&st.data)));
-    let fresh = Arc::new(tauri::async_runtime::spawn_blocking(move || Library::scan(dirs)).await.map_err(|e| e.to_string())?);
+    let copies = esword_copies.map(|l| l.into_iter().collect()).unwrap_or_else(|| self::esword_copies(&st.data));
+    let fresh =
+        Arc::new(tauri::async_runtime::spawn_blocking(move || Library::scan_choosing(dirs, &copies)).await.map_err(|e| e.to_string())?);
     *st.lib_cell.write().map_err(|e| e.to_string())? = fresh.clone();
     let (lib, index, ask_root) = (fresh.clone(), st.index.clone(), study::root(&st.data));
     std::thread::spawn(move || {
@@ -106,12 +154,17 @@ async fn rescan_library(st: State<'_, AppState>, esword: Option<bool>) -> Result
     Ok(LibraryInfo::of(&fresh))
 }
 
-#[tauri::command]
+#[tauri::command(async)]
 fn get_chapter(st: State<AppState>, bible: String, book: i64, chapter: i64) -> Result<Vec<content::Verse>, String> {
     content::chapter(&st.lib(), &bible, book, chapter)
 }
 
-#[tauri::command]
+#[tauri::command(async)]
+fn bible_notes(st: State<AppState>, bible: String, book: i64, chapter: i64) -> Result<Vec<content::BibleNote>, String> {
+    content::bible_notes(&st.lib(), &bible, book, chapter)
+}
+
+#[tauri::command(async)]
 fn get_passages(st: State<AppState>, bible: String, ranges: Vec<content::Range>) -> Result<Vec<content::Passage>, String> {
     content::passages(&st.lib(), &bible, &ranges)
 }
@@ -121,12 +174,12 @@ fn chapter_sizes(st: State<AppState>, bible: String) -> Result<Vec<(i64, i64, i6
     content::chapter_sizes(&st.lib(), &bible)
 }
 
-#[tauri::command]
+#[tauri::command(async)]
 fn commentary_ranges(st: State<AppState>, module: String) -> Result<Vec<content::VerseRange>, String> {
     content::commentary_ranges(&st.lib(), &module)
 }
 
-#[tauri::command]
+#[tauri::command(async)]
 fn get_commentary(st: State<AppState>, module: String, book: i64, chapter: i64, verse: i64) -> Result<content::Commentary, String> {
     content::commentary(&st.lib(), &module, book, chapter, verse)
 }
@@ -136,7 +189,7 @@ fn get_coverage(st: State<AppState>, book: i64, chapter: i64, verse: i64) -> Vec
     content::coverage(&st.lib(), book, chapter, verse)
 }
 
-#[tauri::command]
+#[tauri::command(async)]
 fn get_article(st: State<AppState>, kind: Kind, module: String, topic: String) -> Result<Option<content::Article>, String> {
     content::article(&st.lib(), kind, &module, &topic)
 }
@@ -146,12 +199,12 @@ fn find_topics(st: State<AppState>, word: String) -> Vec<content::TopicHit> {
     content::find_topics(&st.lib(), &word, 8)
 }
 
-#[tauri::command]
+#[tauri::command(async)]
 fn list_topics(st: State<AppState>, kind: Kind, module: String, prefix: String, limit: usize) -> Result<Vec<String>, String> {
     content::topics(&st.lib(), kind, &module, &prefix, limit)
 }
 
-#[tauri::command]
+#[tauri::command(async)]
 fn reference_titles(st: State<AppState>, module: String) -> Result<Vec<String>, String> {
     content::reference_titles(&st.lib(), &module)
 }
@@ -196,24 +249,72 @@ fn index_progress(st: State<AppState>) -> index::Progress {
 
 /// Hides the mouse pointer until it next moves, as video players do. macOS keeps it hidden through
 /// the page scrolling or changing under it, which a CSS cursor and the window's own setting don't.
+/// Remembers the interface language for the strings Rust shows itself (src-tauri/src/i18n.rs):
+/// the page sends it whenever the Language setting changes, as src/i18n.ts switches.
+#[tauri::command]
+fn set_language(lang: String) {
+    i18n::set_lang(&lang);
+}
+
 #[tauri::command]
 fn hide_pointer(app: AppHandle) {
+    #[cfg(target_os = "macos")]
     let _ = app.run_on_main_thread(|| objc2_app_kit::NSCursor::setHiddenUntilMouseMoves(true));
 }
 
-#[tauri::command]
+#[tauri::command(async)]
 fn store_read(st: State<AppState>, name: String) -> Result<serde_json::Value, String> {
+    // After the page's writes sent before it (store_write).
+    store::writes_done();
     store::read(&st.data, &name)
 }
 
-#[tauri::command]
+#[tauri::command(async)]
 fn variances_read(st: State<AppState>, name: String) -> Result<serde_json::Value, String> {
     store::variances(&st.data, &name)
 }
 
+/// Settings › Phones and tablets: a pairing code, the devices paired, and forgetting one.
+#[tauri::command]
+fn sync_pair_code(s: State<Arc<sync::Sync>>) -> Result<(String, String, u16, String), String> {
+    let code = s.inner().new_code()?;
+    Ok((code, sync::computer_name(), s.port(), sync::local_ip()))
+}
+
+/// The pairing code no longer shown (Settings closed): it stops working at once.
+#[tauri::command]
+fn sync_cancel_code(s: State<Arc<sync::Sync>>) {
+    s.inner().cancel_code();
+}
+
+#[tauri::command]
+fn sync_devices(s: State<Arc<sync::Sync>>) -> serde_json::Value {
+    serde_json::to_value(s.infos()).unwrap_or_default()
+}
+
+#[tauri::command]
+fn sync_forget(s: State<Arc<sync::Sync>>, id: String) {
+    s.inner().forget(&id);
+}
+
+/// The page takes up a device's sync before changing anything: false if it's too late (the device was
+/// told it failed, or has been forgotten), and then it changes nothing.
+#[tauri::command]
+fn sync_claim(s: State<Arc<sync::Sync>>, rid: u64) -> bool {
+    s.claim(rid)
+}
+
+/// The page's merge of a device's sync (src/syncHub.ts), sent back to it.
+#[tauri::command]
+fn sync_reply(s: State<Arc<sync::Sync>>, rid: u64, merged: serde_json::Value) {
+    s.reply(rid, merged);
+}
+
+/// Queued for the store's writer thread rather than written here, on the window's thread: in the
+/// order sent, which running each write on a thread of its own wouldn't keep.
 #[tauri::command]
 fn store_write(st: State<AppState>, name: String, value: serde_json::Value) -> Result<(), String> {
-    store::write(&st.data, &name, &value)
+    store::write_queued(&st.data, &name, &value)
 }
 
 /// The app's version and build number (the Makefile's, the same as CFBundleVersion and the Help
@@ -252,10 +353,10 @@ fn in_app_data(p: &std::path::Path) -> bool {
         }
         let mut r = std::fs::canonicalize(&base).unwrap_or(base);
         r.extend(rest.iter().rev());
-        r.to_string_lossy().to_lowercase()
+        PathBuf::from(r.to_string_lossy().to_lowercase())
     };
-    let (p, data) = (real(p), real(&store::data_dir()));
-    p == data || p.starts_with(&format!("{data}/"))
+    // Path's starts_with goes part by part, whatever the separator.
+    real(p).starts_with(real(&store::data_dir()))
 }
 
 // The journal and file commands run off the main thread: the folder may be on a cloud drive
@@ -267,7 +368,39 @@ fn journal_list(dir: String) -> Result<Vec<journal::Entry>, String> {
 
 #[tauri::command(async)]
 fn journal_save(dir: String, entry: journal::Entry) -> Result<(), String> {
+    let _saving = store::saving();
     journal::save(&chosen_dir(&dir)?, &entry)
+}
+
+// Songs on Windows (music_files.rs): the Music folder's files, played by the page.
+#[cfg(windows)]
+#[tauri::command(async)]
+fn music_files() -> Result<Vec<music_files::FileTrack>, String> {
+    music_files::tracks()
+}
+#[cfg(windows)]
+#[tauri::command(async)]
+fn music_file(path: String) -> Result<tauri::ipc::Response, String> {
+    music_files::bytes(&path).map(tauri::ipc::Response::new)
+}
+#[cfg(windows)]
+#[tauri::command(async)]
+fn music_file_extra(path: String) -> Result<music_files::Extra, String> {
+    music_files::extra(&path)
+}
+/// Where the page's maximise button is (x, y, width, height in physical pixels of the window's
+/// client area), so Windows 11 offers its snap layouts over it (snap_win.rs); `None` when it isn't
+/// shown (src/WindowControls.tsx).
+#[cfg(windows)]
+#[tauri::command]
+fn window_max_button(window: tauri::WebviewWindow, rect: Option<(i32, i32, i32, i32)>) {
+    snap_win::set_max_button(&window, rect);
+}
+
+#[cfg(windows)]
+#[tauri::command(async)]
+fn music_file_artwork(path: String) -> Result<tauri::ipc::Response, String> {
+    music_files::artwork(&path).map(tauri::ipc::Response::new)
 }
 
 // Music: each runs osascript, which can take a moment (and, the first time, waits on the
@@ -296,9 +429,23 @@ fn music_artwork() -> Result<tauri::ipc::Response, String> {
 
 /// While reading aloud, in Quiet time or on a reading screen (awake.ts), the display is kept from
 /// sleeping (so the screensaver and lock don't come on) by a `caffeinate`, which ends when they do,
-/// or with the app (-w) if it quits first.
+/// or with the app (-w) if it quits first. On Windows the main thread, which this runs on, asks
+/// Windows to keep the display on until it says otherwise.
 #[tauri::command]
 fn keep_awake(on: bool) -> Result<(), String> {
+    #[cfg(windows)]
+    {
+        use windows::Win32::System::Power::{SetThreadExecutionState, ES_CONTINUOUS, ES_DISPLAY_REQUIRED, ES_SYSTEM_REQUIRED};
+        let state = if on { ES_CONTINUOUS | ES_DISPLAY_REQUIRED | ES_SYSTEM_REQUIRED } else { ES_CONTINUOUS };
+        unsafe { SetThreadExecutionState(state) };
+        Ok(())
+    }
+    #[cfg(not(windows))]
+    caffeinate(on)
+}
+
+#[cfg(not(windows))]
+fn caffeinate(on: bool) -> Result<(), String> {
     use std::sync::Mutex;
     static CHILD: Mutex<Option<std::process::Child>> = Mutex::new(None);
     let mut c = CHILD.lock().unwrap_or_else(|e| e.into_inner());
@@ -326,12 +473,23 @@ fn keep_awake(on: bool) -> Result<(), String> {
 #[tauri::command(async)]
 fn spell_check(app: AppHandle, st: State<AppState>, text: String) -> Vec<(usize, usize)> {
     kjv_words(&st);
+    // Windows' checker and Harper work on any thread.
+    #[cfg(not(target_os = "macos"))]
+    return spell::check(&text);
+    #[cfg(target_os = "macos")]
     on_main(&app, move || spell::check(&text)).unwrap_or_default()
 }
 #[tauri::command(async)]
 fn spell_grammar(app: AppHandle, st: State<AppState>, text: String) -> Vec<spell::GrammarIssue> {
     kjv_words(&st);
-    on_main(&app, move || spell::grammar(&text)).unwrap_or_default()
+    #[cfg(not(target_os = "macos"))]
+    return spell::grammar(&text);
+    // Harper here, off the main thread; only asking macOS about a sentence's words goes there.
+    #[cfg(target_os = "macos")]
+    grammar::check(&text, |s| {
+        let s = s.to_string();
+        on_main(&app, move || spell::is_kjv_sentence(&s)).unwrap_or(false)
+    })
 }
 /// The KJV's words, read here if a check comes before the start-up read (or waiting for it).
 fn kjv_words(st: &AppState) {
@@ -375,20 +533,43 @@ fn journal_delete(dir: String, id: String) -> Result<(), String> {
     journal::delete(&chosen_dir(&dir)?, &id)
 }
 
+/// A copy of what sync changes besides the journal (bookmarks, highlights, plans, the place in each book,
+/// and the sync ledger) in the app's data folder (backups), at most once a day.
 #[tauri::command(async)]
-/// An export the user saved from a dialog: only a document of a known kind, in a folder that is
-/// already there (as the dialog's always is), never in a hidden folder or as a dotfile.
-fn write_text_file(path: String, text: String) -> Result<(), String> {
-    let p = chosen_dir(&path)?;
+fn data_backup(st: State<AppState>) -> Result<Option<String>, String> {
+    let files: Vec<PathBuf> =
+        ["bookmarks", "highlights", "plans", "place", "sync-ledger"].iter().map(|n| st.data.join(format!("{n}.json"))).collect();
+    Ok(store::backup(&files, &st.data.join("backups"), false)?.map(|p| p.to_string_lossy().to_string()))
+}
+
+/// A copy of the journal's files in the app's data folder (journal-backups), before a sync changes them:
+/// always when `force` (a device's first journal sync), otherwise at most once a day.
+#[tauri::command(async)]
+fn journal_backup(dir: String, force: bool) -> Result<Option<String>, String> {
+    Ok(journal::backup(&chosen_dir(&dir)?, &store::data_dir().join("journal-backups"), force)?.map(|p| p.to_string_lossy().to_string()))
+}
+
+/// A file the user named in a save dialog, for an export: only a document of one of the `kinds`
+/// (extensions), in a folder that is already there (as the dialog's always is), never in a hidden
+/// folder or as a dotfile, nor in the app's data folder.
+pub(crate) fn chosen_file(path: &str, kinds: &[&str]) -> Result<PathBuf, String> {
+    let p = chosen_dir(path)?;
     let name = p.file_name().and_then(|n| n.to_str()).unwrap_or("");
     let ext = p.extension().and_then(|e| e.to_str()).unwrap_or("").to_ascii_lowercase();
-    if !["md", "txt", "html", "json"].contains(&ext.as_str()) {
-        return Err(format!("won't write {name}: only .md, .txt, .html or .json files"));
+    if !kinds.contains(&ext.as_str()) {
+        let kinds: Vec<String> = kinds.iter().map(|k| format!(".{k}")).collect();
+        return Err(format!("won't write {name}: only {} files", kinds.join(", ")));
     }
     if p.components().any(|c| c.as_os_str().to_string_lossy().starts_with('.')) || !p.parent().is_some_and(|d| d.is_dir()) {
         return Err(format!("won't write {}: not a folder for documents", p.display()));
     }
-    store::write_text_atomic(&p, &text)
+    Ok(p)
+}
+
+/// An export the user saved from a dialog (JournalPrint.tsx).
+#[tauri::command(async)]
+fn write_text_file(path: String, text: String) -> Result<(), String> {
+    store::write_text_atomic(&chosen_file(&path, &["md", "txt", "html", "json"])?, &text)
 }
 
 #[tauri::command]
@@ -413,7 +594,7 @@ fn ask(
     let root = study::root(&st.data);
     // Canonical first, so `..` can't lead out of them.
     let inside = |d: Option<String>, top: PathBuf| {
-        let (d, top) = (std::fs::canonicalize(d?).ok()?, std::fs::canonicalize(top).ok()?);
+        let (d, top) = (plain_path(std::fs::canonicalize(d?).ok()?), plain_path(std::fs::canonicalize(top).ok()?));
         d.starts_with(&top).then_some(d)
     };
     let folder = match (
@@ -428,9 +609,18 @@ fn ask(
     };
     // A chat in use keeps its folder: study::prune goes by when it was last touched.
     if let assistant::Folder::Study(d) | assistant::Folder::Journal(d) = &folder {
-        let _ = std::fs::File::open(d).and_then(|f| f.set_modified(std::time::SystemTime::now()));
+        study::touch(d);
     }
     assistant::ask(app, st.running.clone(), &st.data, folder, chat_id, prompt, model, session)
+}
+
+/// A canonical path as Windows' own programs write it: canonicalize gives `\\?\C:\…` there, which
+/// a CLI run in that folder may not understand. Unchanged elsewhere, and for network paths.
+fn plain_path(p: PathBuf) -> PathBuf {
+    match p.to_str().and_then(|s| s.strip_prefix(r"\\?\")) {
+        Some(rest) if !rest.starts_with("UNC\\") => PathBuf::from(rest),
+        _ => p,
+    }
 }
 
 /// Writes out the library's material on a passage for a chat; returns the folder.
@@ -465,12 +655,12 @@ async fn doc_export(st: State<'_, AppState>, module: String, kind: Option<librar
     tauri::async_runtime::spawn_blocking(move || books::export(&lib, &root, &module, kind)).await.map_err(|e| e.to_string())?
 }
 
-#[tauri::command]
+#[tauri::command(async)]
 fn devotion_titles(st: State<AppState>, module: String) -> Result<Vec<String>, String> {
     content::devotion_titles(&st.lib(), &module)
 }
 
-#[tauri::command]
+#[tauri::command(async)]
 fn devotion(st: State<AppState>, module: String, title: String) -> Result<Option<String>, String> {
     content::devotion(&st.lib(), &module, &title)
 }
@@ -492,13 +682,15 @@ fn web_frameable(url: String) -> Result<bool, String> {
     }
     let mut tries = 0;
     loop {
-        let out = std::process::Command::new("/usr/bin/curl")
+        // Windows has its own curl too.
+        let (curl, null) = if cfg!(windows) { ("curl.exe", "NUL") } else { ("/usr/bin/curl", "/dev/null") };
+        let out = process::no_window(&mut std::process::Command::new(curl))
             .args([
                 "-sL",
                 "--max-time",
                 "15",
                 "-o",
-                "/dev/null",
+                null,
                 "-D",
                 "-",
                 "-A",
@@ -613,6 +805,7 @@ fn open_web(app: AppHandle, key: String, url: String, title: String, dark: bool,
 /// drew some sites' title bars white. A transparent title bar over the window's own dark
 /// background always comes out dark, with dark appearance for light title text.
 fn title_bar(w: &tauri::WebviewWindow, dark: bool) {
+    #[cfg(target_os = "macos")]
     unsafe {
         use objc2_app_kit::{NSAppearance, NSAppearanceCustomization, NSAppearanceNameAqua, NSAppearanceNameDarkAqua, NSColor, NSWindow};
         let Ok(ptr) = w.ns_window() else { return };
@@ -636,14 +829,16 @@ fn scene() -> Option<String> {
     screenshot::scene()
 }
 
+/// Check for Updates… at the foot of Settings (and, on Windows, which has no app menu, in the tray menu).
 #[tauri::command]
-fn print_page(window: tauri::WebviewWindow) -> Result<(), String> {
-    window.print().map_err(|e| e.to_string())
+fn check_for_updates(app: AppHandle) {
+    updates::check_now(&app);
 }
 
 /// In the Dock while the window is open, only in the menu bar while it is closed. Runs on the main
 /// thread, as every caller does: the tray's menu handler, the window's events and Reopen.
 fn set_in_dock(app: &AppHandle, shown: bool) {
+    #[cfg(target_os = "macos")]
     let _ = app.set_activation_policy(if shown { tauri::ActivationPolicy::Regular } else { tauri::ActivationPolicy::Accessory });
 }
 
@@ -652,13 +847,20 @@ fn set_in_dock(app: &AppHandle, shown: bool) {
 /// size, kept in pixels, can be read back as points, so it doubled on every quit and relaunch
 /// until the window was far wider than any screen and drew only in parts.
 fn fit_on_screen(w: &tauri::WebviewWindow) {
+    // Maximised, a window on Windows reaches past the screen by its invisible resizing border.
+    if w.is_maximized().unwrap_or(false) || w.is_fullscreen().unwrap_or(false) {
+        return;
+    }
     let Some(m) = w.current_monitor().ok().flatten().or_else(|| w.primary_monitor().ok().flatten()) else { return };
     let scale = m.scale_factor();
     // The whole screen, not its work area: a full-screen window is as big as the screen.
     let screen = m.size().to_logical::<f64>(scale);
     let Ok(size) = w.outer_size() else { return };
     let size = size.to_logical::<f64>(w.scale_factor().unwrap_or(scale));
-    if size.width <= screen.width + 1.0 && size.height <= screen.height + 1.0 {
+    // That border, about 8 points a side, is in the outer size too: a window dragged as wide as
+    // the screen is a little wider than it.
+    let slack = if cfg!(windows) { 32.0 } else { 1.0 };
+    if size.width <= screen.width + slack && size.height <= screen.height + slack {
         return;
     }
     // The window's first size (tauri.conf.json), or the screen's if that is smaller.
@@ -708,10 +910,33 @@ pub(crate) fn show_main(app: &AppHandle) {
 }
 
 pub fn run() {
+    let context = tauri::generate_context!();
+    // One copy per session on Windows, settled before the data folder and the search index are
+    // touched: a second copy hands its arguments over and exits here (single_instance_win.rs). The
+    // single-instance plugin below is the channel it hands over through. Release builds only, as
+    // the plugin is.
+    #[cfg(windows)]
+    {
+        if !cfg!(debug_assertions) {
+            single_instance_win::claim(&context.config().identifier);
+        }
+    }
     let data = store::data_dir();
+    // Windows' app has no console for a panic's message: it goes to crash.log instead.
+    #[cfg(windows)]
+    {
+        let log = data.join("crash.log");
+        std::panic::set_hook(Box::new(move |p| {
+            let bt = std::backtrace::Backtrace::force_capture();
+            let _ = std::fs::OpenOptions::new().create(true).append(true).open(&log).and_then(|mut f| {
+                use std::io::Write;
+                writeln!(f, "{}: {p}\n{bt}\n", chrono::Local::now().format("%Y-%m-%d %H:%M:%S"))
+            });
+        }));
+    }
     // Made up front, so Show in Finder has somewhere to go before anything is built into it.
     let _ = std::fs::create_dir_all(library::app_dir());
-    let lib = Arc::new(Library::scan(library::dirs(read_esword(&data))));
+    let lib = Arc::new(Library::scan_choosing(library::dirs(read_esword(&data)), &esword_copies(&data)));
     let index = Arc::new(index::Index::new(data.join("search-index.sqlite")));
     // The KJV's words, so the journal's spell checker takes its spellings as right.
     {
@@ -731,7 +956,17 @@ pub fn run() {
     }
     let state = AppState { lib_cell: std::sync::RwLock::new(lib), data, running: Arc::new(assistant::Running::default()), index };
 
-    tauri::Builder::default()
+    let mut builder = tauri::Builder::default();
+    // Started again (on Windows, or with open -n on macOS, which otherwise opens an app only once),
+    // the app brings the open copy's window to the front rather than running twice over the same
+    // data. First, as it must be. Not in a debug build: make dev and screenshot mode's copies run
+    // beside the installed app. On Windows the plugin's own check comes too late to be relied on
+    // (its mutex is taken before its window exists, and a copy started in between runs on), so
+    // `single_instance_win::claim` above has settled it by now and the plugin is the hand-over.
+    if !cfg!(debug_assertions) {
+        builder = builder.plugin(tauri_plugin_single_instance::init(|app, _args, _cwd| show_main(app)));
+    }
+    builder
         .plugin(
             tauri_plugin_window_state::Builder::default()
                 .with_state_flags(STATE_FLAGS)
@@ -744,10 +979,18 @@ pub fn run() {
         .plugin(tauri_plugin_updater::Builder::new().build())
         .manage(state)
         .manage(tray::Tray::default())
+        .manage(Arc::new(sync::Sync::default()))
         .invoke_handler(tauri::generate_handler![
+            sync_pair_code,
+            sync_devices,
+            sync_forget,
+            sync_cancel_code,
+            sync_claim,
+            sync_reply,
             library_info,
             rescan_library,
             get_chapter,
+            bible_notes,
             get_passages,
             get_commentary,
             chapter_sizes,
@@ -771,6 +1014,7 @@ pub fn run() {
             index_progress,
             store_read,
             hide_pointer,
+            set_language,
             variances_read,
             store_write,
             journal_default_dir,
@@ -778,6 +1022,8 @@ pub fn run() {
             journal_list,
             journal_save,
             journal_delete,
+            journal_backup,
+            data_backup,
             journal_stamp,
             journal_export,
             spell_check,
@@ -788,6 +1034,16 @@ pub fn run() {
             spell_ignore,
             keep_awake,
             music_tracks,
+            #[cfg(windows)]
+            music_files,
+            #[cfg(windows)]
+            music_file,
+            #[cfg(windows)]
+            music_file_extra,
+            #[cfg(windows)]
+            music_file_artwork,
+            #[cfg(windows)]
+            window_max_button,
             music_play,
             music_state,
             music_control,
@@ -796,7 +1052,9 @@ pub fn run() {
             assistant_status,
             ask,
             ask_cancel,
-            print_page,
+            pdf::export_pdf,
+            pdf::pdf_paper_size,
+            check_for_updates,
             scene,
             media::media_state,
             tts::tts_voices,
@@ -807,7 +1065,8 @@ pub fn run() {
             tray::tray_info,
             tray::tray_do,
             updates::update_answer,
-            updates::update_offered
+            updates::update_offered,
+            updates::flush_done
         ])
         .on_menu_event(|app, ev| {
             if ev.id() == help::MENU_ID {
@@ -824,9 +1083,18 @@ pub fn run() {
             // The main window is made here rather than from the config alone, so a script can run in
             // the frames inside it: an online devotional's page (frame.js).
             if let Some(cfg) = app.config().app.windows.iter().find(|w| w.label == "main").cloned() {
-                tauri::WebviewWindowBuilder::from_config(app.handle(), &cfg)?
-                    .initialization_script_for_all_frames(include_str!("frame.js"))
-                    .build()?;
+                let b = tauri::WebviewWindowBuilder::from_config(app.handle(), &cfg)?
+                    .initialization_script_for_all_frames(include_str!("frame.js"));
+                // No native title bar on Windows either: src/WindowControls.tsx draws the window's
+                // buttons, and the top bars drag it. Tao keeps the resize borders and snapping.
+                #[cfg(windows)]
+                let b = b.decorations(false).shadow(true);
+                // A scene can show the page as Windows draws it (screenshot.rs).
+                let b = match screenshot::platform_script() {
+                    Some(js) => b.initialization_script(js),
+                    None => b,
+                };
+                b.build()?;
             }
             // Did Login Items start this, rather than someone opening the app? Asked first: the
             // answer is in the launch AppleEvent AppKit is dispatching now, and it has to be known
@@ -842,6 +1110,9 @@ pub fn run() {
             updates::add_to_menu(app.handle())?;
             if scene().is_none() {
                 updates::start(app.handle(), update_busy);
+                // Sync with the phone app (sync.rs); not for a screenshot scene, which never saves.
+                let data = app.state::<AppState>().data.clone();
+                sync::start(app.handle(), data);
             }
             // The menu-bar icon and the window it opens; until the main window sends today's
             // reading, that window has its choices without the details.
@@ -874,6 +1145,7 @@ pub fn run() {
                 {
                     let w_show = w.clone();
                     let _ = w.with_webview(move |wv| {
+                        #[cfg(target_os = "macos")]
                         unsafe {
                             use objc2::runtime::AnyObject;
                             let webview: *mut AnyObject = wv.inner() as *mut AnyObject;
@@ -925,12 +1197,13 @@ pub fn run() {
             }
             Ok(())
         })
-        .build(tauri::generate_context!())
+        .build(context)
         .expect("error while building tauri application")
         .run(|app, ev| {
             if let tauri::RunEvent::Exit = ev {
                 app.state::<AppState>().running.kill_all();
             }
+            #[cfg(target_os = "macos")]
             if let tauri::RunEvent::Reopen { .. } = ev {
                 show_main(app);
             }

@@ -2,7 +2,11 @@
 // SPDX-License-Identifier: GPL-3.0-or-later. See LICENSE in the project root.
 
 import { invoke } from "@tauri-apps/api/core";
+import { listen, UnlistenFn } from "@tauri-apps/api/event";
 import { isDark } from "./dom";
+import { isMac } from "./keys";
+import { fileArtwork, fileControl, filePlay, fileState, fileTracks } from "./localMusic";
+import { webPause, webSpeak, webStop, webVoices } from "./webSpeech";
 import type { UpdateShown } from "./Update";
 
 /** Screenshot mode (scene.ts) sets this: nothing the page changes is saved. */
@@ -20,6 +24,9 @@ export const setSceneJournal = (es: JournalEntry[]) => {
 
 type Kind = "bible" | "commentary" | "dictionary" | "lexicon" | "reference" | "devotional";
 
+/** A reference book of maps or timelines (e-Sword's starred picture books, or "… Maps", "… Atlas"). */
+export const isMapBook = (m: ModuleInfo) => m.kind === "reference" && m.features.includes("Maps");
+
 export interface ModuleInfo {
   id: string;
   kind: Kind;
@@ -29,18 +36,29 @@ export interface ModuleInfo {
   strongs: boolean;
   /** Bibles only: the text reads right to left (Hebrew, Arabic, …). */
   rtl: boolean;
-  /** Bibles only: what it has beyond plain text ("Strong's numbers", "Glosses", "Notes", …). */
+  /** Bibles only: the language its script or its words give it ("Chinese", "Hebrew & Aramaic",
+   *  "Spanish", …), or null when neither says — which the app groups as English. */
+  lang: string | null;
+  /** Bibles: what it has beyond plain text ("Strong's numbers", "Glosses", "Notes", …). Reference books: "Maps" for maps or timelines. */
   features: string[];
   /** The file's size in bytes. */
   size: number;
   /** Which folder it was found in: the app's own, e-Sword X's, or the app bundle. */
   source: LibrarySource;
+  /** Every folder that has it, in reading order: two when e-Sword X has one of the app's modules. */
+  copies: LibrarySource[];
 }
+
+/** Built-in Bibles in Latin script that are not English: the script cannot tell Latin-script
+ *  languages apart, so these are named here. Everything else Latin script groups as English. */
+export const LATIN_LANGS: Record<string, string> = { clementine: "Latin", "clementine+": "Latin", mizo: "Mizo" };
+/** The language a Bible is written in: what its script shows, the exceptions above, else English. */
+export const langOf = (b: ModuleInfo) => LATIN_LANGS[b.id] ?? b.lang ?? "English";
 
 export type LibrarySource = "app" | "esword" | "bundled";
 
 export interface LibraryInfo {
-  /** The folders read, in order; the first to have a module wins. */
+  /** The folders read, in order; the first to have a module wins, unless e-Sword's copy is chosen (Settings › eswordCopies). */
   dirs: { source: LibrarySource; path: string; found: boolean }[];
   modules: ModuleInfo[];
 }
@@ -48,6 +66,13 @@ export interface LibraryInfo {
 export interface Verse {
   v: number;
   text: string;
+}
+
+/** A Bible's own note on a verse (the ESV+'s): `id` is its marker in the verse (<not>R8</not>), R a cross-reference, N a footnote. */
+export interface BibleNote {
+  v: number;
+  id: string;
+  html: string;
 }
 /** An AI CLI on this Mac; `path` is null when it isn't installed. `models` is filled for Codex, Antigravity (ids "agy:…") and Copilot ("copilot:auto"). */
 interface Cli {
@@ -152,7 +177,14 @@ export interface SearchResults {
   bible: ModuleMatches<VerseHit>;
   commentaries: ModuleMatches<CommentMatch>[];
   dictionaries: ModuleMatches<string>[];
+  /** Reference books and devotionals: each chapter (or day) with a match, and the text round it. */
+  books: ModuleMatches<BookMatch>[];
+  devotionals: ModuleMatches<BookMatch>[];
   strongs: boolean;
+}
+export interface BookMatch {
+  title: string;
+  snippet: string;
 }
 
 export interface MusicTrack {
@@ -214,8 +246,9 @@ export interface TrayInfo {
 
 export const api = {
   library: () => invoke<LibraryInfo>("library_info"),
-  rescan: (esword?: boolean) => invoke<LibraryInfo>("rescan_library", { esword }),
+  rescan: (esword?: boolean, eswordCopies?: string[]) => invoke<LibraryInfo>("rescan_library", { esword, eswordCopies }),
   chapter: (bible: string, book: number, chapter: number) => invoke<Verse[]>("get_chapter", { bible, book, chapter }),
+  bibleNotes: (bible: string, book: number, chapter: number) => invoke<BibleNote[]>("bible_notes", { bible, book, chapter }),
   passages: (bible: string, ranges: Range[]) => invoke<Passage[]>("get_passages", { bible, ranges }),
   chapterSizes: (bible: string) => invoke<[number, number, number][]>("chapter_sizes", { bible }),
   commentaryRanges: (module: string) => invoke<[number, number, number, number, number][]>("commentary_ranges", { module }),
@@ -238,6 +271,11 @@ export const api = {
   search: (query: SearchQuery) => invoke<SearchResults>("search", { query }),
   indexProgress: () => invoke<{ building: boolean; done: number; total: number }>("index_progress"),
   hidePointer: () => invoke<void>("hide_pointer"),
+  /** Where the window's maximise button is, in physical pixels, for Windows 11's snap layouts
+   *  (src-tauri/src/snap_win.rs); null when it isn't shown. Windows only. */
+  windowMaxButton: (rect: [number, number, number, number] | null) => invoke<void>("window_max_button", { rect }),
+  /** The pointer went over (true) or off the maximise button's snap-layout window. */
+  onMaxButtonHover: (f: (over: boolean) => void): Promise<UnlistenFn> => listen<boolean>("window-controls-hover", (e) => f(e.payload)),
   storeRead: <T>(name: string) => invoke<T | null>("store_read", { name }),
   /** A translation's differences from the KJV: the list built on this Mac, else the app's. */
   variancesRead: <T>(name: string) => invoke<T | null>("variances_read", { name }),
@@ -252,13 +290,14 @@ export const api = {
   journalList: (dir: string) => (sceneJournal ? Promise.resolve(sceneJournal) : invoke<JournalEntry[]>("journal_list", { dir })),
   // With a scene's entries the stamp changes every time, so the journal is sure to reload onto them.
   journalStamp: (dir: string) => (sceneJournal ? Promise.resolve(`scene:${Date.now()}`) : invoke<string>("journal_stamp", { dir })),
+  // Songs: the Music app on macOS (music.rs), the Music folder's files on Windows (localMusic.ts).
   /** The songs in the Music app's library (music.rs). */
-  musicTracks: () => invoke<MusicTrack[]>("music_tracks"),
+  musicTracks: () => (isMac ? invoke<MusicTrack[]>("music_tracks") : fileTracks()),
   /** Queues these songs as the app's playlist and plays it; returns how many were found. */
-  musicPlay: (ids: string[]) => (readOnly ? Promise.resolve(0) : invoke<number>("music_play", { ids })),
-  musicState: () => invoke<MusicState>("music_state"),
+  musicPlay: (ids: string[]) => (readOnly ? Promise.resolve(0) : isMac ? invoke<number>("music_play", { ids }) : filePlay(ids)),
+  musicState: async () => (isMac ? invoke<MusicState>("music_state") : fileState()),
   /** The playing song's artwork as image bytes; empty when it has none. */
-  musicArtwork: () => invoke<ArrayBuffer>("music_artwork"),
+  musicArtwork: () => (isMac ? invoke<ArrayBuffer>("music_artwork") : fileArtwork()),
   /** macOS's spell checker (spell.rs): misspelled words as [start, length] in UTF-16, as JS strings count. */
   spellCheck: (text: string) => invoke<[number, number][]>("spell_check", { text }),
   /** Grammar problems, with macOS's explanation and fixes; offsets as for spellCheck. */
@@ -273,7 +312,12 @@ export const api = {
   keepAwake: (on: boolean) => invoke<void>("keep_awake", { on }),
   /** Pauses, resumes or skips, but only while the app's playlist is what's playing; "show" brings Music to the front. */
   musicControl: (cmd: "pause" | "play" | "next" | "stop" | "show") =>
-    readOnly ? Promise.resolve() : invoke<void>("music_control", { cmd }),
+    readOnly ? Promise.resolve() : isMac ? invoke<void>("music_control", { cmd }) : fileControl(cmd),
+  /** A copy of the bookmarks, highlights and plans files before a sync changes them (at most daily). */
+  dataBackup: () => (readOnly ? Promise.resolve(null) : invoke<string | null>("data_backup")),
+  /** A copy of the journal's files before a sync changes them (at most daily unless forced); its folder, if made. */
+  journalBackup: (dir: string, force: boolean) =>
+    readOnly ? Promise.resolve(null) : invoke<string | null>("journal_backup", { dir, force }),
   journalSave: (dir: string, entry: JournalEntry) => (readOnly ? Promise.resolve() : invoke<void>("journal_save", { dir, entry })),
   journalDelete: (dir: string, id: string) => (readOnly ? Promise.resolve() : invoke<void>("journal_delete", { dir, id })),
   writeTextFile: (path: string, text: string) => invoke<void>("write_text_file", { path, text }),
@@ -319,19 +363,26 @@ export const api = {
   /** Whether a web page lets itself be shown inside the app, rather than in a window of its own. */
   webFrameable: (url: string) => invoke<boolean>("web_frameable", { url }),
   askCancel: (chatId: string) => invoke<void>("ask_cancel", { chatId }),
-  print: () => invoke<void>("print_page"),
+  /** Prints the window's page (its @media print styles) straight to a PDF at `dest`, with no
+   *  margins (the page lays out its own), waits for it, and opens it in the PDF viewer. */
+  exportPdf: (dest: string) => invoke<void>("export_pdf", { dest }),
+  /** The paper exportPdf prints on, in points: width and height. */
+  pdfPaperSize: () => invoke<[number, number]>("pdf_paper_size"),
   /** The screenshot scene the app was launched with (TES_SCENE), as JSON, or null. */
   scene: () => invoke<string | null>("scene"),
-  ttsVoices: () => invoke<Voice[]>("tts_voices"),
-  ttsSpeak: (id: number, text: string, voice: string | undefined, rate: number) =>
-    invoke<void>("tts_speak", { id, text, voice: voice ?? null, rate }),
-  ttsStop: () => invoke<void>("tts_stop"),
+  // Reading aloud: macOS's synthesiser (tts.rs), or the web view's speech on Windows (webSpeech.ts).
+  ttsVoices: () => (isMac ? invoke<Voice[]>("tts_voices") : webVoices()),
+  ttsSpeak: async (id: number, text: string, voice: string | undefined, rate: number) =>
+    isMac ? invoke<void>("tts_speak", { id, text, voice: voice ?? null, rate }) : webSpeak(id, text, voice, rate),
+  ttsStop: async () => (isMac ? invoke<void>("tts_stop") : webStop()),
   /** Pauses (true) the utterance being spoken, or carries on with it (false). */
-  ttsPause: (on: boolean) => invoke<void>("tts_pause", { on }),
+  ttsPause: async (on: boolean) => (isMac ? invoke<void>("tts_pause", { on }) : webPause(on)),
   mediaState: (title: string | null, playing: boolean) => invoke<void>("media_state", { title, playing }),
   /** What the menu-bar menu shows and when the daily reminder fires; the menu's clicks come back as "tray" events. */
   setTray: (state: TrayState) => invoke<void>("set_tray", { state }),
   trayInfo: () => invoke<TrayInfo>("tray_info"),
   /** A choice in the menu-bar window, carried out by Rust or the main window (tray.rs). */
   trayDo: (id: string) => invoke<void>("tray_do", { id }),
+  /** Check for Updates… (updates.rs), at the foot of Settings. */
+  checkForUpdates: () => invoke<void>("check_for_updates"),
 };

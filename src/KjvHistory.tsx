@@ -2,327 +2,75 @@
 // SPDX-License-Identifier: GPL-3.0-or-later. See LICENSE in the project root.
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { ModuleInfo } from "./api";
 import { AskPanel } from "./Ask";
+import { useAssistant } from "./assistant";
+import { t } from "./i18n";
 import { Icon } from "./icons";
 import { Topbar } from "./Shell";
 import { useApp } from "./state";
-import { APOCRYPHA, BookSizes } from "./bible";
-import { bibleSizes } from "./ui";
+import { bibleSizes, Popover } from "./ui";
+import {
+  ALL,
+  apocryphaIn,
+  Bib,
+  comparable,
+  compareTargets,
+  Coverage,
+  coverageOf,
+  coverageText,
+  EDGES,
+  era,
+  ERAS,
+  FAMILIES,
+  historySummary,
+  KJV,
+  LATER,
+  matches,
+  NT_TEXT,
+  pairs,
+  Source,
+  the,
+  TIERS,
+  View,
+} from "./kjvSources";
 
-/** Where the King James Version came from: the manuscript traditions, the printed editions the
- * translators worked from (1604–1611), the English Bibles before it, and which of them, or what
- * comes closest, is in the user's library. */
+/** Where the King James Version came from: the screen (kjvSources.ts has its content). */
 
-interface Source {
-  id: string;
-  name: string;
-  date: string;
-  note: string;
-  /** What it drew on (ids of other sources). */
-  from?: string[];
-  /** Library Bibles that are this text, and ones that come closest, by title or abbreviation. */
-  have?: RegExp;
-  near?: RegExp;
-  nearNote?: string;
-}
-
-const TIERS: { name: string; hint: string; items: Source[] }[] = [
-  {
-    name: "Manuscript traditions",
-    hint: "The handwritten copies behind the printed texts",
-    items: [
-      {
-        id: "mt",
-        name: "Masoretic Hebrew",
-        date: "copies c. 900–1500",
-        note: "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.",
-        have: /Westminster Leningrad|Hebrew Old Testament \(Tanach\)/i,
-      },
-      {
-        id: "byz",
-        name: "Byzantine Greek",
-        date: "copies c. 400–1500",
-        note: "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.",
-        have: /Byzantine/i,
-      },
-      {
-        id: "vul",
-        name: "Latin Vulgate",
-        date: "Jerome, c. 382–405",
-        note: "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.",
-        have: /Clementine/i,
-        near: /Latin Vulgate/i,
-        nearNote:
-          "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).",
-      },
-      {
-        id: "lxx",
-        name: "Septuagint",
-        date: "Greek, c. 250–100 BC",
-        note: "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.",
-        have: /Greek Old Testament \(Septuagint\)|Septuagint LXX Greek/i,
-        near: /Brenton/i,
-        nearNote: "Brenton's English translation (1844).",
-      },
-      {
-        id: "tg",
-        name: "Aramaic Targums",
-        date: "c. 100–700",
-        note: "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.",
-        have: /^Targum/i,
-      },
-      {
-        id: "syr",
-        name: "Syriac Peshitta",
-        date: "c. 150–450",
-        note: "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).",
-        have: /Peshitta|Syriac/i,
-      },
-    ],
-  },
-  {
-    name: "Printed editions the translators used",
-    hint: "On the desks of the six companies at Westminster, Oxford and Cambridge",
-    items: [
-      {
-        id: "bomberg",
-        name: "Rabbinic Bible",
-        date: "Bomberg, 1524–25",
-        note: "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.",
-        from: ["mt", "tg"],
-        have: /^Hebrew Bible \(Ginsburg/i,
-        near: /Westminster Leningrad|Hebrew Old Testament \(Tanach\)/i,
-        nearNote: "The same Masoretic text from the Leningrad Codex.",
-      },
-      {
-        id: "compl",
-        name: "Complutensian Polyglot",
-        date: "Alcalá, 1514–17",
-        note: "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.",
-        from: ["mt", "lxx", "vul", "tg", "byz"],
-      },
-      {
-        id: "antwerp",
-        name: "Antwerp Polyglot",
-        date: "Plantin, 1569–72",
-        note: "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.",
-        from: ["mt", "lxx", "vul", "tg", "syr"],
-      },
-      {
-        id: "erasmus",
-        name: "Erasmus' Greek NT",
-        date: "1516–1535",
-        note: "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.",
-        from: ["byz", "vul"],
-        near: /Textus Receptus/i,
-        nearNote: "Stephanus' 1550 text, built on Erasmus'.",
-      },
-      {
-        id: "stephanus",
-        name: "Stephanus' Greek NT",
-        date: "1550",
-        note: "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.",
-        from: ["byz"],
-        have: /Textus Receptus/i,
-      },
-      {
-        id: "beza",
-        name: "Beza's Greek NT",
-        date: "1588–89, 1598",
-        note: "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.",
-        from: ["byz"],
-        have: /^Greek NT: Beza \(1598\)( w\/ glosses)?$/i,
-        near: /Textus Receptus|\(Interlinear\)/i,
-        nearNote:
-          "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.",
-      },
-      {
-        id: "tremellius",
-        name: "Tremellius–Junius Latin",
-        date: "1575–79",
-        note: "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.",
-        from: ["mt", "syr"],
-      },
-      {
-        id: "sixtine",
-        name: "Sixtine Septuagint",
-        date: "Rome, 1587",
-        note: "The Septuagint printed from Codex Vaticanus.",
-        from: ["lxx"],
-        have: /^Septuagint \(Greek, Brenton/i,
-        near: /Brenton|Greek Old Testament \(Septuagint\)/i,
-        nearNote:
-          "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.",
-      },
-      {
-        id: "clementine",
-        name: "Clementine Vulgate",
-        date: "1592",
-        note: "The Vulgate as revised under Pope Clement VIII.",
-        from: ["vul"],
-        have: /Clementine/i,
-        near: /Latin Vulgate/i,
-        nearNote: "A modern critical edition of the Vulgate, not the Clementine.",
-      },
-    ],
-  },
-  {
-    name: "English Bibles before it",
-    hint: "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”",
-    items: [
-      {
-        id: "tyndale",
-        name: "Tyndale",
-        date: "NT 1526, Pentateuch 1530",
-        note: "The first English New Testament from the Greek; much of the KJV's wording is his.",
-        from: ["erasmus", "mt"],
-        have: /Tyndale/i,
-      },
-      {
-        id: "coverdale",
-        name: "Coverdale",
-        date: "1535",
-        note: "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.",
-        from: ["tyndale", "vul"],
-        have: /Coverdale/i,
-      },
-      {
-        id: "matthew",
-        name: "Matthew's Bible",
-        date: "1537",
-        note: "Tyndale's work completed with Coverdale's, by John Rogers.",
-        from: ["tyndale", "coverdale"],
-        have: /Matthew'?s Bible/i,
-      },
-      {
-        id: "great",
-        name: "Great Bible",
-        date: "1539",
-        note: "The first English Bible authorised for the churches.",
-        from: ["matthew"],
-        have: /Great Bible/i,
-      },
-      {
-        id: "geneva",
-        name: "Geneva Bible",
-        date: "1560",
-        note: "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.",
-        from: ["great", "beza", "bomberg"],
-        have: /Geneva/i,
-      },
-      {
-        id: "bishops",
-        name: "Bishops' Bible",
-        date: "1568; 1602 edition",
-        note: "The official English Bible; the 1602 printing was the base text the translators revised.",
-        from: ["great", "geneva"],
-        have: /Bishops/i,
-      },
-      {
-        id: "rheims",
-        name: "Rheims New Testament",
-        date: "1582",
-        note: "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.",
-        from: ["vul"],
-        have: /^Rheims New Testament \(1582\)$/i,
-        near: /Douay|Rheims/i,
-        nearNote: "Challoner's 1750 revision of the Douay-Rheims.",
-      },
-    ],
-  },
-];
-
-const ALL = TIERS.flatMap((t) => t.items);
-const KJV: Source = {
-  id: "kjv",
-  name: "King James Version",
-  date: "1611 (text of 1769)",
-  note: "Made by about 47 scholars in six companies, 1604–1611, from the editions above.",
-  have: /^King James Version$/i,
-};
-
-/** The library's Bibles that are this text, and the others that come closest or are related. */
-function matches(s: Source, bibles: ModuleInfo[]) {
-  const test = (re: RegExp | undefined) => (b: ModuleInfo) => !!re && (re.test(b.title) || re.test(b.abbrev));
-  const have = bibles.filter(test(s.have));
-  return { have, near: bibles.filter((b) => test(s.near)(b) && !have.includes(b)) };
-}
-
-/** Chips grouped into lines: a Bible with its + edition ("wlc" and "wlc+"), each other alone, in order. */
-function pairs<T extends { m: ModuleInfo }>(xs: T[]): T[][] {
-  const rows = new Map<string, T[]>();
-  for (const x of xs) {
-    const base = x.m.id.replace(/\+$/, "");
-    rows.set(base, [...(rows.get(base) ?? []), x]);
-  }
-  return [...rows.values()].map((r) => r.sort((a, b) => Number(a.m.id.endsWith("+")) - Number(b.m.id.endsWith("+"))));
-}
-
-/** Whether a module has books of the Old Testament, of the New, or of both. */
-interface Coverage {
-  ot: boolean;
-  nt: boolean;
-}
-const coverageOf = (books: Set<number>): Coverage => ({
-  ot: [...books].some((b) => b <= 39),
-  nt: [...books].some((b) => b >= 40 && b <= 66),
-});
-
-/** The apocryphal books and chapters a Bible has: "Tobit", …, "Additions to Esther (11–16)", "Susanna". */
-function apocryphaIn(sz: BookSizes): string[] {
-  const out = APOCRYPHA.filter((b) => sz.has(b.n)).map((b) => b.name);
-  const est = sz.get(17) ?? 0,
-    dan = sz.get(27) ?? 0;
-  if (est > 10) out.push(`Additions to Esther (${est > 11 ? `11–${est}` : "11"})`);
-  if (dan >= 13) out.push("Susanna (Daniel 13)");
-  if (dan >= 14) out.push("Bel and the Dragon (Daniel 14)");
-  if ((sz.get(19) ?? 0) > 150) out.push("Psalm 151");
-  return out;
-}
-
-/** "OT", "NT" or "OT & NT", for a chip's tooltip. */
-function coverageText(c: Coverage): string {
-  return c.ot && c.nt ? "OT & NT" : c.ot ? "OT" : c.nt ? "NT" : "";
-}
-
-const names = (ms: ModuleInfo[]) => ms.map((m) => `${m.title} (${m.abbrev})`).join(", ");
-const status = (s: Source, bibles: ModuleInfo[]) => {
-  const { have, near } = matches(s, bibles);
-  return have.length
-    ? `in the library as ${names(have)}${near.length ? `; related there: ${names(near)}` : ""}`
-    : near.length
-      ? `not in the library; closest there: ${names(near)}`
-      : "not in the library";
-};
-
-/** The history, summarised for Ask: every source, what it drew on, and whether the user has it. */
-function historySummary(bibles: ModuleInfo[]): string {
-  const name = (id: string) => ALL.find((s) => s.id === id)?.name ?? id;
-  const line = (s: Source) =>
-    `- ${s.name} (${s.date}): ${s.note}${s.from ? ` Drew on: ${s.from.map(name).join(", ")}.` : ""} ${status(s, bibles)[0].toUpperCase()}${status(s, bibles).slice(1)}.`;
-  return (
-    "The user is looking at a diagram of where the King James Version came from, and which of its sources are in their library. " +
-    "The translators (about 47 scholars in six companies, 1604–1611) worked from printed editions, each resting on manuscript traditions, and revised the English Bibles before them.\n\n" +
-    TIERS.map((t) => `${t.name} (${t.hint}):\n${t.items.map(line).join("\n")}`).join("\n\n") +
-    `\n\n${line(KJV)}\n\nWhen answering, the user's own library modules can be named as ones to read.`
+/** "Compare with the RSV": the Bible beside each it came from, and the KJV, in Compare; or what's missing for it. */
+function CompareButtons(p: { s: Source; bibles: Bib[]; onCompare: (ids: string[]) => void }) {
+  const targets = compareTargets(p.s);
+  if (!targets.length) return null;
+  const can = comparable(p.s, p.bibles);
+  return can.length ? (
+    <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginTop: 4 }}>
+      {can.map(({ x, m, mine }) => (
+        <button key={x.id} className="btn primary ks-compare" type="button" onClick={() => p.onCompare([m.id, mine.id])}>
+          <Icon name="compare" size={13} />
+          {t("Compare with {name}", { name: the(x.name) })}
+        </button>
+      ))}
+    </div>
+  ) : (
+    <p style={{ margin: "4px 0 0", fontSize: 12.5, lineHeight: 1.5, color: "var(--muted)" }}>
+      {t("With it and {names} in your library, compare them here.", { names: targets.map((x) => the(x.name)).join(" or ") })}
+    </p>
   );
 }
-
-/** The diagram's lines: each source to what drew on it, and the printed editions and English Bibles to the KJV. */
-const EDGES: [string, string][] = [
-  ...ALL.flatMap((s) => (s.from ?? []).map((f) => [f, s.id] as [string, string])),
-  ...TIERS.slice(1).flatMap((t) => t.items.map((s) => [s.id, "kjv"] as [string, string])),
-];
 
 export function KjvHistoryScreen() {
   const app = useApp();
   const bibles = app.bibles;
   const [asking, setAsking] = useState(false);
+  // Ask only with an AI tool installed (its button and panel go otherwise).
+  const canAsk = useAssistant().available;
   const box = useRef<HTMLDivElement>(null);
   const cards = useRef(new Map<string, HTMLElement>());
   const [lines, setLines] = useState<{ a: string; b: string; d: string }[]>([]);
   const [hover, setHover] = useState<string | null>(null);
+  const [about, setAbout] = useState<{ s: Source; near: boolean; rect: DOMRect } | null>(null);
+  // Before the KJV (where it came from) or after it (the Bibles since, as a family tree).
+  const view = app.settings.historyView;
+  const edges = EDGES[view];
 
   useLayoutEffect(() => {
     const el = box.current;
@@ -330,12 +78,21 @@ export function KjvHistoryScreen() {
     const draw = () => {
       const o = el.getBoundingClientRect();
       setLines(
-        EDGES.flatMap(([a, b]) => {
+        edges.flatMap(([a, b]) => {
           const ea = cards.current.get(a),
             eb = cards.current.get(b);
           if (!ea || !eb) return [];
           const ra = ea.getBoundingClientRect(),
             rb = eb.getBoundingClientRect();
+          // The tree runs left to right in time: from a card's right side to the next one's left.
+          if (view === "after") {
+            const x1 = ra.right - o.left,
+              y1 = ra.top + 22 - o.top,
+              x2 = rb.left - o.left,
+              y2 = rb.top + 22 - o.top,
+              dx = Math.max(18, (x2 - x1) / 2);
+            return [{ a, b, d: `M${x1},${y1} C${x1 + dx},${y1} ${x2 - dx},${y2} ${x2},${y2}` }];
+          }
           const x1 = ra.left + ra.width / 2 - o.left,
             y1 = ra.bottom - o.top,
             x2 = rb.left + rb.width / 2 - o.left,
@@ -357,7 +114,7 @@ export function KjvHistoryScreen() {
     ro.observe(el);
     cards.current.forEach((c) => ro.observe(c));
     return () => ro.disconnect();
-  }, []);
+  }, [view, edges]);
 
   // The hovered card's ancestors and descendants.
   const lit = new Set<string>();
@@ -366,22 +123,23 @@ export function KjvHistoryScreen() {
       if (lit.has(id + "^")) return;
       lit.add(id + "^");
       lit.add(id);
-      EDGES.filter(([, b]) => b === id).forEach(([a]) => up(a));
+      edges.filter(([, b]) => b === id).forEach(([a]) => up(a));
     };
     const down = (id: string) => {
       if (lit.has(id + "v")) return;
       lit.add(id + "v");
       lit.add(id);
-      EDGES.filter(([a]) => a === id).forEach(([, b]) => down(b));
+      edges.filter(([a]) => a === id).forEach(([, b]) => down(b));
     };
     up(hover);
     down(hover);
   }
   const on = (id: string) => !hover || lit.has(id);
 
-  const open = (m: ModuleInfo) => {
+  // Closes a book open in Read, which would otherwise stay in front of the Bible (back returns to it).
+  const open = (m: Bib) => {
     app.set({ bible: m.id });
-    app.go("read");
+    app.open(app.loc, "read");
   };
   // Which parts of the Bible each module covers, for the bars on the chips.
   const [cov, setCov] = useState<Record<string, Coverage>>({});
@@ -402,17 +160,19 @@ export function KjvHistoryScreen() {
     };
   }, [bibles]);
   // Not when the name already says: "Westminster Leningrad Codex (Hebrew OT)", "Rheims New Testament (1582)".
-  const covTip = (m: ModuleInfo) =>
+  const covTip = (m: Bib) =>
     cov[m.id] && coverageText(cov[m.id]) && !/\b(OT|NT|Old Testament|New Testament|Tanach)\b/i.test(m.title)
       ? ` (${coverageText(cov[m.id])})`
       : "";
   const haveCount = ALL.filter((s) => matches(s, bibles).have.length).length;
+  const laterCount = LATER.filter((s) => matches(s, bibles).have.length).length;
   const nearCount = ALL.filter((s) => {
     const m = matches(s, bibles);
     return !m.have.length && m.near.length;
   }).length;
 
-  const card = (s: Source, wide = false) => {
+  // `narrow` for the tree after the KJV, whose columns must fit the window.
+  const card = (s: Source, wide = false, narrow = false) => {
     const { have, near } = matches(s, bibles);
     const status = have.length ? "have" : near.length ? "near" : "none";
     return (
@@ -422,15 +182,37 @@ export function KjvHistoryScreen() {
           if (e) cards.current.set(s.id, e);
           else cards.current.delete(s.id);
         }}
-        className={`ks-card ks-${status}`}
-        style={{ minWidth: wide ? 300 : 168, width: "max-content", maxWidth: 340, opacity: on(s.id) ? 1 : 0.35 }}
+        className={`ks-card ks-${status} ${wide ? "ks-main" : ""}`}
+        style={{
+          ...(narrow ? { width: 146 } : { minWidth: wide ? 300 : 168, width: "max-content", maxWidth: 340 }),
+          opacity: on(s.id) ? 1 : 0.35,
+        }}
         onMouseEnter={() => setHover(s.id)}
         onMouseLeave={() => setHover(null)}
-        title={[s.note, near.length ? s.nearNote : ""].filter(Boolean).join("\n\n")}
       >
-        <b style={{ font: "600 13px/1.25 var(--ui)" }}>{s.name}</b>
-        <span className="n" style={{ fontSize: 11.5 }}>
+        <div style={{ display: "flex", alignItems: "flex-start", gap: 4 }}>
+          <b style={{ font: wide && !narrow ? "500 19px/1.2 var(--display)" : "600 13px/1.25 var(--ui)", flexGrow: 1 }}>{s.name}</b>
+          <button
+            className="ibtn"
+            type="button"
+            aria-label={t("About {name}", { name: s.name })}
+            title={t("About")}
+            style={{ width: 20, height: 20, flexShrink: 0, margin: "-2px -6px 0 0" }}
+            onClick={(e) => {
+              e.stopPropagation();
+              setAbout({ s, near: near.length > 0, rect: e.currentTarget.getBoundingClientRect() });
+            }}
+          >
+            <Icon name="info" size={13} />
+          </button>
+        </div>
+        <span className="n" style={{ fontSize: 11.5, display: "flex", alignItems: "center", gap: 6 }}>
           {s.date}
+          {s.nt && (
+            <span className="ks-nt" title={t("New Testament: {text}", { text: NT_TEXT[s.nt] })}>
+              {s.nt}
+            </span>
+          )}
         </span>
         {/* One resource to a line, but a Bible and its + edition (WLC, WLC+) side by side. */}
         <div style={{ display: "flex", flexDirection: "column", gap: 2 }}>
@@ -447,7 +229,7 @@ export function KjvHistoryScreen() {
                     key={m.id}
                     type="button"
                     className="ks-chip ks-chip-have"
-                    title={`Read ${m.title}${covTip(m)}`}
+                    title={t("Read {title}", { title: `${m.title}${covTip(m)}` })}
                     onClick={() => open(m)}
                   >
                     {i === 0 && <Icon name="check" size={11} />}
@@ -459,72 +241,175 @@ export function KjvHistoryScreen() {
                     key={m.id}
                     type="button"
                     className={`ks-chip ${kind === "closest" ? "ks-chip-near" : "ks-chip-rel"}`}
-                    title={`${kind === "closest" ? "Closest" : "Related"}: ${m.title}${covTip(m)}`}
+                    title={
+                      kind === "closest"
+                        ? t("Closest: {title}", { title: `${m.title}${covTip(m)}` })
+                        : t("Related: {title}", { title: `${m.title}${covTip(m)}` })
+                    }
                     onClick={() => open(m)}
                   >
-                    {i === 0 ? (kind === "closest" ? "Closest: " : "Related: ") : ""}
+                    {i === 0 ? (kind === "closest" ? `${t("Closest")}: ` : `${t("Related")}: `) : ""}
                     {label}
                   </button>
                 );
               })}
               {apo[row[0].m.id] && (
-                <span className="ks-apo" title={`Apocrypha in ${row[0].m.abbrev}: ${apo[row[0].m.id].join(", ")}`}>
+                <span
+                  className="ks-apo"
+                  title={t("Apocrypha in {bible}: {books}", { bible: row[0].m.abbrev, books: apo[row[0].m.id].join(", ") })}
+                >
                   A
                 </span>
               )}
             </div>
           ))}
-          {!have.length && !near.length && <span className="ks-chip">Not in library</span>}
+          {!have.length && !near.length && <span className="ks-chip">{t("Not in library")}</span>}
+          {/* Side by side in Compare with what it came from, and with the KJV. */}
+          {comparable(s, bibles).length > 0 && (
+            // As wide as the card the rest makes, wrapping, so the chips don't widen it.
+            <div style={{ display: "flex", flexWrap: "wrap", gap: 3, width: 0, minWidth: "100%" }}>
+              {comparable(s, bibles).map(({ x, m, mine }) => (
+                <button
+                  key={x.id}
+                  type="button"
+                  className="ks-chip ks-chip-cmp"
+                  title={t("Compare {a} with {name} ({b}), side by side", { a: mine.abbrev, name: the(x.name), b: m.abbrev })}
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    app.compareWith([m.id, mine.id]);
+                  }}
+                >
+                  <Icon name="compare" size={11} />
+                  {t("vs {name}", { name: m.abbrev })}
+                </button>
+              ))}
+            </div>
+          )}
         </div>
       </div>
     );
   };
 
+  const tier = (t: { name: string; hint: string; items: Source[] }) => (
+    <section key={t.name} style={{ position: "relative", display: "flex", flexDirection: "column", gap: 10 }}>
+      <div style={{ display: "flex", alignItems: "baseline", gap: 10, justifyContent: "center", flexWrap: "wrap" }}>
+        <span className="label">{t.name}</span>
+        <span className="n" style={{ fontSize: 11.5 }}>
+          {t.hint}
+        </span>
+      </div>
+      <div style={{ display: "flex", flexWrap: "wrap", gap: 14, justifyContent: "center" }}>{t.items.map((s) => card(s))}</div>
+    </section>
+  );
+
   return (
     <div className="main">
       <Topbar
         right={
-          <button
-            className={`btn ${asking ? "on" : ""}`}
-            type="button"
-            title="Ask about the KJV's history and sources"
-            onClick={() => setAsking(!asking)}
-          >
-            <Icon name="chat" />
-            Ask
-          </button>
+          canAsk && (
+            <button
+              className={`btn ${asking ? "on" : ""}`}
+              type="button"
+              title={t("Ask about the KJV's history and sources")}
+              onClick={() => setAsking(!asking)}
+            >
+              <Icon name="chat" />
+              {t("Ask")}
+            </button>
+          )
         }
       />
-      <div style={{ flexGrow: 1, minHeight: 0, display: "grid", gridTemplateColumns: asking ? "minmax(0,1fr) 440px" : "minmax(0,1fr)" }}>
+      <div
+        style={{
+          flexGrow: 1,
+          minHeight: 0,
+          display: "grid",
+          gridTemplateColumns: asking && canAsk ? "minmax(0,1fr) 440px" : "minmax(0,1fr)",
+        }}
+      >
         <div className="scroll" style={{ overflow: "auto" }}>
           <div style={{ display: "flex", alignItems: "flex-end", gap: 12, padding: "20px 28px 0", flexWrap: "wrap" }}>
             <div style={{ flexGrow: 1, minWidth: 320 }}>
-              <h1 style={{ margin: 0, font: "500 30px/1.1 var(--display)" }}>Where the King James Version came from</h1>
+              <div className="seg" role="tablist" aria-label={t("View")} style={{ marginBottom: 12 }}>
+                {(
+                  [
+                    ["before", t("Before the KJV")],
+                    ["after", t("After the KJV")],
+                  ] as [View, string][]
+                ).map(([v, label]) => (
+                  <button
+                    key={v}
+                    type="button"
+                    role="tab"
+                    aria-selected={view === v}
+                    className={view === v ? "on" : ""}
+                    onClick={() => {
+                      setHover(null);
+                      setAbout(null);
+                      app.set({ historyView: v });
+                    }}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
+              <h1 style={{ margin: 0, font: "500 30px/1.1 var(--display)" }}>
+                {view === "before" ? t("Where the King James Version came from") : t("The English Bibles since the King James")}
+              </h1>
               <div className="hint" style={{ fontSize: 12.5, marginTop: 6 }}>
-                The translators worked from printed editions, each resting on manuscript traditions. {haveCount} of {ALL.length} are in your
-                library, and the closest equivalent of {nearCount} more. Hover a card for its line of descent; click a chip to read it.
+                {view === "before"
+                  ? t(
+                      "The translators worked from printed editions, each resting on manuscript traditions. {have} of {total} are in your library, and the closest equivalent of {near} more. Hover a card for its line of descent; click a chip to read it, or a “vs” chip to compare two side by side.",
+                      { have: haveCount, total: ALL.length, near: nearCount },
+                    )
+                  : t(
+                      "By family, oldest on the left; each line runs from a Bible to one revised from it. {have} of {total} are in your library. Hover a card for its line of descent; click a chip to read it, or a “vs” chip to compare two side by side.",
+                      { have: laterCount, total: LATER.length },
+                    )}
               </div>
             </div>
             <span className="ks-chip ks-chip-have" style={{ cursor: "default" }}>
-              In library
+              {t("In library")}
             </span>
-            <span className="ks-chip ks-chip-near" style={{ cursor: "default" }}>
-              Closest
-            </span>
-            <span className="ks-chip ks-chip-rel" style={{ cursor: "default" }}>
-              Related
-            </span>
+            {view === "before" && (
+              <>
+                <span className="ks-chip ks-chip-near" style={{ cursor: "default" }}>
+                  {t("Closest")}
+                </span>
+                <span className="ks-chip ks-chip-rel" style={{ cursor: "default" }}>
+                  {t("Related")}
+                </span>
+              </>
+            )}
             <span className="ks-chip" style={{ cursor: "default" }}>
-              Not in library
+              {t("Not in library")}
             </span>
-            <span style={{ display: "inline-flex", alignItems: "center", gap: 5 }}>
-              <span className="ks-apo" style={{ cursor: "default" }}>
-                A
+            {view === "before" ? (
+              <span style={{ display: "inline-flex", alignItems: "center", gap: 5 }}>
+                <span className="ks-apo" style={{ cursor: "default" }}>
+                  A
+                </span>
+                <span className="n">{t("Has the Apocrypha (hover for which)")}</span>
               </span>
-              <span className="n">Has the Apocrypha (hover for which)</span>
-            </span>
+            ) : (
+              (["TR", "MT", "CT"] as const).map((k) => (
+                <span key={k} style={{ display: "inline-flex", alignItems: "center", gap: 5 }} title={NT_TEXT[k]}>
+                  <span className="ks-nt">{k}</span>
+                  <span className="n">{{ TR: t("Textus Receptus"), MT: t("Majority Text"), CT: t("Critical text") }[k]}</span>
+                </span>
+              ))
+            )}
           </div>
-          <div ref={box} style={{ position: "relative", padding: "22px 24px 40px", display: "flex", flexDirection: "column", gap: 44 }}>
+          <div
+            ref={box}
+            style={{
+              position: "relative",
+              padding: view === "after" ? "22px 16px 40px" : "22px 24px 40px",
+              display: "flex",
+              flexDirection: "column",
+              gap: 44,
+            }}
+          >
             <svg style={{ position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none", overflow: "visible" }}>
               {lines.map((l, i) => {
                 const hi = hover && lit.has(l.a) && lit.has(l.b);
@@ -540,25 +425,62 @@ export function KjvHistoryScreen() {
                 );
               })}
             </svg>
-            {TIERS.map((t) => (
-              <section key={t.name} style={{ position: "relative", display: "flex", flexDirection: "column", gap: 10 }}>
-                <div style={{ display: "flex", alignItems: "baseline", gap: 10, justifyContent: "center", flexWrap: "wrap" }}>
-                  <span className="label">{t.name}</span>
-                  <span className="n" style={{ fontSize: 11.5 }}>
-                    {t.hint}
+            {view === "before" ? (
+              <>
+                {TIERS.map(tier)}
+                <div style={{ display: "flex", justifyContent: "center" }}>{card(KJV, true)}</div>
+              </>
+            ) : (
+              // The KJV first, at the head of the families it began; a lane for each family, a column for each era.
+              <div
+                style={{
+                  display: "grid",
+                  gridTemplateColumns: `repeat(${ERAS.length + 1}, 146px)`,
+                  columnGap: 18,
+                  rowGap: 8,
+                  alignItems: "start",
+                  width: "max-content",
+                  margin: "0 auto",
+                }}
+              >
+                {[["1611"], ...ERAS].map(([name]) => (
+                  <span
+                    key={name}
+                    className="label"
+                    style={{ textAlign: "center", paddingBottom: 6, borderBottom: "1px solid var(--border)" }}
+                  >
+                    {name}
                   </span>
-                </div>
-                <div style={{ display: "flex", flexWrap: "wrap", gap: 14, justifyContent: "center" }}>{t.items.map((s) => card(s))}</div>
-              </section>
-            ))}
-            <div style={{ display: "flex", justifyContent: "center" }}>{card(KJV, true)}</div>
+                ))}
+                <div style={{ gridColumn: 1, gridRow: 3 }}>{card(KJV, true, true)}</div>
+                {FAMILIES.flatMap((f, i) => [
+                  <div
+                    key={f.name}
+                    style={{ gridColumn: "2 / -1", gridRow: 2 + i * 2, display: "flex", gap: 10, alignItems: "baseline", marginTop: 14 }}
+                  >
+                    <span className="label">{f.name}</span>
+                    <span className="n" style={{ fontSize: 11.5 }}>
+                      {f.hint}
+                    </span>
+                  </div>,
+                  ...ERAS.map((_, k) => (
+                    <div
+                      key={`${f.name}${k}`}
+                      style={{ gridColumn: 2 + k, gridRow: 3 + i * 2, display: "flex", flexDirection: "column", gap: 10 }}
+                    >
+                      {f.items.filter((s) => era(s) === k).map((s) => card(s, false, true))}
+                    </div>
+                  )),
+                ])}
+              </div>
+            )}
           </div>
         </div>
-        {asking && (
+        {asking && canAsk && (
           <aside
-            aria-label="Ask"
+            aria-label={t("Ask")}
             style={{
-              borderLeft: "1px solid var(--border)",
+              borderInlineStart: "1px solid var(--border)",
               background: "var(--panel)",
               display: "flex",
               flexDirection: "column",
@@ -567,10 +489,10 @@ export function KjvHistoryScreen() {
           >
             <AskPanel
               full
-              source="KJV history"
+              source={t("KJV history")}
               about="Where the KJV came from"
               context={() => historySummary(bibles)}
-              hint="The diagram's history and your library's sources go with the question."
+              hint={t("The diagram's history and your library's sources go with the question.")}
               suggestions={[
                 "Summarise how the KJV came to be",
                 "Why did the translators follow the Bishops' Bible?",
@@ -581,6 +503,34 @@ export function KjvHistoryScreen() {
           </aside>
         )}
       </div>
+      {about && (
+        <Popover anchor={about.rect} onClose={() => setAbout(null)} width={360}>
+          <div style={{ padding: "12px 14px", display: "flex", flexDirection: "column", gap: 6 }}>
+            <div>
+              <b style={{ font: "500 18px/1.2 var(--display)" }}>{about.s.name}</b>
+              <div className="n" style={{ fontSize: 12 }}>
+                {about.s.date}
+              </div>
+            </div>
+            <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.5 }}>{about.s.note}</p>
+            <span className="label" style={{ marginTop: 4 }}>
+              {about.s.id === "kjv" ? t("The text") : t("For the KJV")}
+            </span>
+            <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.5 }}>{about.s.kjv}</p>
+            {about.near && about.s.nearNote && (
+              <p style={{ margin: 0, fontSize: 12.5, lineHeight: 1.5, color: "var(--muted)" }}>{about.s.nearNote}</p>
+            )}
+            <CompareButtons
+              s={about.s}
+              bibles={bibles}
+              onCompare={(ids) => {
+                setAbout(null);
+                app.compareWith(ids);
+              }}
+            />
+          </div>
+        </Popover>
+      )}
     </div>
   );
 }

@@ -1,0 +1,3248 @@
+/* Copyright © 2026 Wayne Davies. Free software under the GNU General Public License, version 3 or later.
+   SPDX-License-Identifier: GPL-3.0-or-later. See LICENSE in the project root. */
+
+/* The desktop app's colours (src/styles.css), light and dark. */
+:root {
+  --bg: #f6f8fa;
+  --panel: #ffffff;
+  --border: #d0d7de;
+  --line: #e4e8ec;
+  --text: #1f2328;
+  --muted: #59636e;
+  --accent: #0969da;
+  --onaccent: #ffffff;
+  --accentsoft: #ddf4ff;
+  --ring: #80ccff;
+  /* Solid fills under white text or a white knob: --ring is too pale for that in light. */
+  --fill: #0969da;
+  --dangerfill: #cf222e;
+  --bar: #eef1f4;
+  --scrim: rgba(31, 35, 40, 0.34);
+  --red: #cf222e;
+  --amber: #bf8700;
+  --green: #1a7f37;
+  --disabled: #b7bcc2;
+  --pdbg: #dafbe1;
+  --pdfg: #1a7f37;
+  --pubg: #fff8c5;
+  --pufg: #7d4e00;
+  --read: "Atkinson Hyperlegible Next Variable", -apple-system, sans-serif;
+  --orig: "EB Garamond", Garamond, Georgia, serif;
+  --read-size: 19px;
+  --top: env(safe-area-inset-top);
+  --bottom: env(safe-area-inset-bottom);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0d1117;
+    --panel: #161b22;
+    --border: #30363d;
+    --line: #21262d;
+    --text: #e6edf3;
+    --muted: #8b949e;
+    --accent: #58a6ff;
+    --onaccent: #0d1117;
+    --accentsoft: #132339;
+    --ring: #1f6feb;
+    --fill: #1f6feb;
+    --dangerfill: #da3633;
+    --bar: #010409;
+    --scrim: rgba(1, 4, 9, 0.6);
+    --red: #ff7b72;
+    --amber: #d29922;
+    --green: #3fb950;
+    --disabled: #5f666f;
+    --pdbg: #12261e;
+    --pdfg: #7ee787;
+    --pubg: #2b2111;
+    --pufg: #e3b341;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0d1117;
+  --panel: #161b22;
+  --border: #30363d;
+  --line: #21262d;
+  --text: #e6edf3;
+  --muted: #8b949e;
+  --accent: #58a6ff;
+  --onaccent: #0d1117;
+  --accentsoft: #132339;
+  --ring: #1f6feb;
+  --fill: #1f6feb;
+  --dangerfill: #da3633;
+  --bar: #010409;
+  --scrim: rgba(1, 4, 9, 0.6);
+  --red: #ff7b72;
+  --amber: #d29922;
+  --green: #3fb950;
+  --disabled: #5f666f;
+  --pdbg: #12261e;
+  --pdfg: #7ee787;
+  --pubg: #2b2111;
+  --pufg: #e3b341;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* From the pager app: -apple-system-body follows the person's text size; a quick second tap mustn't zoom. */
+html {
+  font: -apple-system-body;
+  -webkit-text-size-adjust: 100%;
+  touch-action: manipulation;
+  height: 100%;
+  overscroll-behavior: none;
+}
+
+body {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, "Roboto", system-ui, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-user-select: none;
+  user-select: none;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+#root {
+  height: 100%;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+/* Only for a keyboard (an iPad's, say): a tap shows nothing. */
+button:focus-visible,
+a:focus-visible,
+[role="tab"]:focus-visible,
+[role="button"]:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+.app {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  /* No tab bar now: the screens stop short of the home indicator. */
+  padding-bottom: var(--bottom);
+}
+
+/* ---------- top bar ---------- */
+.topbar {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: calc(var(--top) + 6px) 12px 8px 8px;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+}
+.pill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  font-size: 15px;
+  white-space: nowrap;
+}
+.pill.strong {
+  font-weight: 600;
+}
+.pill svg {
+  color: var(--muted);
+}
+.nav {
+  width: 32px;
+  height: 44px;
+  margin: 0 -2px;
+  border: none;
+  background: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+}
+.nav:disabled {
+  /* A solid dim colour, not opacity: Android's web view drew a disabled button with opacity as nothing. */
+  color: var(--disabled);
+}
+.spacer {
+  flex: 1;
+}
+.ibtn {
+  width: 40px;
+  height: 44px;
+  border: none;
+  background: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text);
+  opacity: 0.85;
+}
+.ibtn:active {
+  opacity: 0.5;
+}
+
+/* ---------- reading ---------- */
+.pager {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+  overflow: hidden;
+}
+.page {
+  position: absolute;
+  inset: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+  padding: 20px 22px 24px;
+  will-change: transform;
+}
+.page.anim {
+  transition: transform 0.22s ease-out;
+}
+.title {
+  margin: 0;
+  font-family: var(--read);
+  font-weight: 600;
+  font-size: 30px;
+  line-height: 1.15;
+}
+.sub {
+  margin: 4px 0 18px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.text {
+  font-family: var(--read);
+  font-size: var(--read-size);
+  line-height: 1.62;
+}
+.verses {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.v {
+  padding: 2px 8px;
+  margin: 0 -8px;
+  border-radius: 6px;
+}
+.vnum {
+  font-family: -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent);
+  margin-right: 5px;
+  vertical-align: 0.45em;
+}
+.para {
+  margin: 0;
+}
+.pv {
+  border-radius: 4px;
+}
+.sel {
+  background: var(--accentsoft);
+  box-shadow: 0 0 0 1px var(--ring);
+}
+.pv.sel {
+  box-shadow: none;
+}
+/* Strong's numbers, as the desktop shows them. */
+.sn {
+  font:
+    500 10px -apple-system,
+    sans-serif;
+  color: var(--accent);
+  vertical-align: super;
+  margin-left: 1px;
+}
+.red {
+  color: var(--red);
+}
+.loading {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.next {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  margin: 28px 0 10px;
+  padding: 16px;
+  border-radius: 14px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  text-align: left;
+}
+.next .lab {
+  font-size: 12px;
+  color: var(--muted);
+}
+.next .ref {
+  font-family: var(--read);
+  font-size: 20px;
+  font-weight: 600;
+}
+.next .peek {
+  font-family: var(--read);
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.next .go {
+  font-size: 26px;
+  color: var(--accent);
+}
+.hint {
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* ---------- study bar and sheet ---------- */
+.studyrow {
+  flex: none;
+  display: flex;
+  gap: 8px;
+  margin: 0 12px 10px;
+  align-items: stretch;
+}
+.studyrow .studybar {
+  flex: 1;
+  margin: 0;
+  min-width: 0;
+}
+.round.listen {
+  /* The bookmark and play buttons the same width, leaving the rest to Study. */
+  width: 48px;
+  height: auto;
+  border-radius: 14px;
+  color: var(--accent);
+  background: var(--panel);
+  box-shadow: 0 -6px 24px var(--scrim);
+}
+.studybar {
+  flex: none;
+  margin: 0 12px 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  box-shadow: 0 -6px 24px var(--scrim);
+  text-align: left;
+}
+.studybar .t {
+  font-size: 15px;
+  font-weight: 600;
+}
+.studybar .s {
+  font-size: 12px;
+  color: var(--muted);
+}
+.scrim {
+  position: fixed;
+  inset: 0;
+  background: var(--scrim);
+  z-index: 10;
+  animation: fade 0.2s;
+}
+.sheet {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 11;
+  display: flex;
+  flex-direction: column;
+  background: var(--panel);
+  border-top: 1px solid var(--border);
+  border-radius: 16px 16px 0 0;
+  padding-bottom: var(--bottom);
+  animation: rise 0.24s ease-out;
+}
+.sheet.tall {
+  top: calc(var(--top) + 96px);
+}
+.sheet.picker {
+  top: calc(var(--top) + 150px);
+}
+@keyframes rise {
+  from {
+    transform: translateY(40%);
+    opacity: 0.4;
+  }
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+.grab {
+  flex: none;
+  display: flex;
+  justify-content: center;
+  padding: 8px 0 4px;
+  touch-action: none;
+}
+.grab span {
+  width: 36px;
+  height: 5px;
+  border-radius: 3px;
+  background: var(--border);
+}
+.shead {
+  flex: none;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 2px 16px 10px;
+  touch-action: pan-y;
+}
+.shead h2 {
+  margin: 0;
+  font-family: var(--read);
+  font-size: 18px;
+  font-weight: 600;
+}
+.shead .m {
+  font-size: 13px;
+  color: var(--muted);
+}
+.done {
+  border: none;
+  background: none;
+  color: var(--accent);
+  font-size: 15px;
+  min-height: 44px;
+  padding: 0 4px;
+}
+.seg {
+  flex: none;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  margin: 0 16px;
+  padding: 3px;
+  border-radius: 9px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+}
+.seg button {
+  height: 32px;
+  border: none;
+  border-radius: 7px;
+  background: none;
+  color: var(--muted);
+  font-size: 13px;
+  white-space: nowrap;
+}
+.seg button[aria-selected="true"] {
+  background: var(--line);
+  color: var(--text);
+  font-weight: 600;
+}
+.chooser {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px 4px;
+}
+.chooser .pill {
+  border-color: var(--ring);
+  background: var(--accentsoft);
+  color: var(--accent);
+  font-weight: 600;
+}
+.chooser .pill svg {
+  color: var(--accent);
+}
+.chooser .m {
+  font-size: 13px;
+  color: var(--muted);
+}
+.sbody {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  padding: 10px 16px 24px;
+  -webkit-user-select: text;
+  user-select: text;
+}
+.label {
+  margin: 0 0 8px;
+  font-family: var(--read);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+.prose {
+  font-family: var(--read);
+  font-size: 16px;
+  line-height: 1.6;
+}
+.prose p {
+  margin: 0 0 10px;
+}
+.prose a,
+.prose .ref {
+  color: var(--accent);
+  text-decoration: none;
+}
+.entry + .entry {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.empty {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.list {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--bg);
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 50px;
+  padding: 0 14px;
+  border: none;
+  background: none;
+  text-align: left;
+  font-size: 16px;
+}
+.row + .row {
+  border-top: 1px solid var(--line);
+}
+.row.on {
+  background: var(--accentsoft);
+}
+.row .grow {
+  flex: 1;
+}
+.row .m {
+  font-size: 12px;
+  color: var(--muted);
+}
+.star {
+  width: 32px;
+  height: 44px;
+  margin-left: -8px;
+  border: none;
+  background: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.filter {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 38px;
+  margin: 0 16px 6px;
+  padding: 0 12px;
+  border-radius: 10px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+.filter input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  background: none;
+  color: var(--text);
+  font-size: 16px; /* 16px or more: iOS doesn't zoom into the field */
+  outline: none;
+}
+.fold {
+  min-height: 44px;
+  margin-top: 8px;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* ---------- tab bar ---------- */
+.adding {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 25;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  min-width: 200px;
+  padding: 22px 26px;
+  border-radius: 14px;
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--line);
+  /* The second shadow dims the whole screen behind it. */
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.45),
+    0 0 0 100vmax var(--scrim);
+  font-size: 16px;
+}
+.adding {
+  text-align: center;
+  max-width: calc(100vw - 64px);
+}
+/* The message when the phone has no voice for a language: what to do, and its buttons. */
+.adding .m {
+  font-size: 14px;
+  color: var(--muted);
+}
+.adding .btns {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+.adding .tick {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--accent);
+  color: var(--onaccent);
+  font-size: 18px;
+  font-weight: 700;
+}
+.adding .tick.bad {
+  background: var(--red);
+}
+.adding .spin {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 3px solid var(--line);
+  border-top-color: var(--accent);
+  animation: spin 0.9s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.soon {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: calc(var(--top) + 20px) 32px 20px;
+  color: var(--muted);
+  text-align: center;
+}
+.soon h1 {
+  margin: 0;
+  font-family: var(--read);
+  color: var(--text);
+  font-size: 26px;
+}
+
+/* ---------- go to: books, chapters, verses ---------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 6px;
+}
+.grid.books {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.grid button {
+  height: 44px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  font-size: 15px;
+}
+.grid button.on {
+  border-color: var(--ring);
+  background: var(--accentsoft);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* ---------- a tapped word ---------- */
+.w.on {
+  background: var(--fill);
+  color: #ffffff;
+  border-radius: 4px;
+  padding: 0 2px;
+  margin: 0 -2px;
+}
+.sn {
+  padding: 6px 1px;
+}
+.scrim.clear {
+  background: transparent;
+}
+.sheet.word {
+  max-height: 58%;
+  box-shadow: 0 -8px 28px var(--scrim);
+}
+.wordnav {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 16px 8px;
+}
+.wordnav .m {
+  flex: 1;
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.wordnav button {
+  height: 36px;
+  max-width: 30%;
+  padding: 0 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--muted);
+  font-size: 13px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.wordnav button:disabled {
+  color: var(--disabled);
+}
+.nums {
+  flex: none;
+  display: flex;
+  gap: 6px;
+  padding: 0 16px 6px;
+}
+.nums button {
+  height: 30px;
+  padding: 0 10px;
+  border-radius: 15px;
+  border: 1px solid var(--border);
+  background: none;
+  font-size: 13px;
+}
+.nums button.on {
+  border-color: var(--ring);
+  background: var(--accentsoft);
+  color: var(--accent);
+}
+.head {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.orig {
+  font-family: var(--orig);
+  font-size: 44px;
+  line-height: 1;
+}
+.translit {
+  font-family: var(--read);
+  font-size: 16px;
+}
+.m {
+  font-size: 12px;
+  color: var(--muted);
+}
+.tag {
+  margin-bottom: 6px;
+  padding: 3px 10px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  font-size: 12px;
+}
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+}
+.primary {
+  flex: 1;
+  height: 44px;
+  border: none;
+  border-radius: 10px;
+  background: var(--fill);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+}
+.say {
+  width: 44px;
+  height: 44px;
+  margin-bottom: -4px;
+  border-radius: 22px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text);
+  flex: none;
+}
+
+/* ---------- tabs' screens ---------- */
+.screen {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.screen[hidden] {
+  display: none;
+}
+
+/* ---------- search ---------- */
+.filter.search {
+  margin: 0;
+  height: 42px;
+}
+.filter .clear {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: none;
+  color: var(--muted);
+}
+input[type="search"]::-webkit-search-cancel-button {
+  display: none;
+}
+.chips {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.chips::-webkit-scrollbar {
+  display: none;
+}
+.chip {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: none;
+  color: var(--text);
+  font-size: 13px;
+  white-space: nowrap;
+}
+.chip.on {
+  border-color: var(--ring);
+  background: var(--accentsoft);
+  color: var(--accent);
+}
+.results {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  padding: 12px 16px 20px;
+}
+.hits {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--line);
+}
+.hit {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 12px 0;
+  border: none;
+  border-bottom: 1px solid var(--line);
+  background: none;
+  text-align: left;
+}
+.hit .ref {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+}
+.hit .txt {
+  font-family: var(--read);
+  font-size: 16px;
+  line-height: 1.5;
+}
+.hit .txt.small {
+  font-size: 15px;
+  color: var(--muted);
+}
+mark {
+  background: #f4ebb8;
+  color: inherit;
+  border-radius: 3px;
+  padding: 0 1px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) mark {
+    background: #3d3012;
+  }
+}
+:root[data-theme="dark"] mark {
+  background: #3d3012;
+}
+
+/* ---------- compare ---------- */
+.ibtn.on {
+  color: var(--accent);
+  background: var(--accentsoft);
+  border-radius: 10px;
+  opacity: 1;
+}
+.cmpbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: -6px 0 12px;
+}
+.link {
+  position: relative;
+  border: none;
+  background: none;
+  padding: 0;
+  color: var(--accent);
+  font-size: 12px;
+}
+/* A small word to tap: the finger gets more than the word without moving anything. */
+.link::after {
+  content: "";
+  position: absolute;
+  inset: -12px -8px;
+}
+.switch {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text);
+}
+.switch input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.switch .knob {
+  position: relative;
+  width: 40px;
+  height: 24px;
+  border-radius: 12px;
+  background: var(--border);
+  transition: background 0.15s;
+  flex: none;
+}
+.switch .knob::after {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 2px;
+  width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  background: #ffffff;
+  transition: left 0.15s;
+}
+.switch input:checked + .knob {
+  background: var(--fill);
+}
+.switch input:checked + .knob::after {
+  left: 18px;
+}
+.cmp {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+.card .abbr {
+  margin: 0 0 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+}
+.card .abbr.base {
+  color: var(--accent);
+}
+.ctext {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.55;
+}
+.diff {
+  background: #f4ebb8;
+  border-radius: 3px;
+  padding: 0 1px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .diff {
+    background: #3f3914;
+  }
+}
+:root[data-theme="dark"] .diff {
+  background: #3f3914;
+}
+
+/* ---------- iPad in landscape: the study pane beside the text ---------- */
+.readbody {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+.readbody .pager {
+  flex: 1;
+  min-width: 0;
+}
+.dock {
+  flex: none;
+  width: 38%;
+  max-width: 460px;
+  display: flex;
+  flex-direction: column;
+  background: var(--panel);
+  border-left: 1px solid var(--border);
+  padding-top: 12px;
+}
+
+/* ---------- word study ---------- */
+.study .card {
+  margin-bottom: 12px;
+}
+.card.flush {
+  padding: 0;
+  overflow: hidden;
+}
+.card.flush .row {
+  border-top: 1px solid var(--line);
+}
+.orig.big {
+  font-size: 58px;
+}
+.orig.small {
+  font-size: 22px;
+  min-width: 64px;
+}
+.counts {
+  display: flex;
+  gap: 18px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--muted);
+}
+.counts b {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--text);
+  margin-right: 3px;
+}
+.bars {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.bars button {
+  display: grid;
+  grid-template-columns: 44px 1fr 32px;
+  gap: 8px;
+  align-items: center;
+  min-height: 30px;
+  padding: 0 4px;
+  border: none;
+  border-radius: 6px;
+  background: none;
+  font-size: 12px;
+}
+.bars button.on {
+  background: var(--accentsoft);
+}
+.bars .bk {
+  color: var(--muted);
+  text-align: left;
+}
+.bars .bar {
+  height: 10px;
+  border-radius: 3px;
+  background: var(--line);
+  overflow: hidden;
+}
+.bars .bar span {
+  display: block;
+  height: 100%;
+  background: var(--fill);
+}
+.bars .n {
+  text-align: right;
+}
+.prose.fade {
+  max-height: 180px;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(#000 70%, transparent);
+  mask-image: linear-gradient(#000 70%, transparent);
+}
+.secondary {
+  flex: 1;
+  height: 44px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 15px;
+}
+
+/* ---------- library ---------- */
+.bartitle {
+  margin: 0 0 0 4px;
+  font-family: var(--read);
+  font-size: 22px;
+  font-weight: 600;
+}
+.mini {
+  flex: none;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: none;
+  color: var(--muted);
+  font-size: 13px;
+}
+.danger {
+  color: var(--red);
+}
+.primary.danger {
+  background: var(--dangerfill);
+  color: #ffffff;
+}
+.round {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 22px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.progress {
+  display: block;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--line);
+  overflow: hidden;
+}
+.progress span {
+  display: block;
+  height: 100%;
+  background: var(--fill);
+  transition: width 0.2s;
+}
+/* Tabs whose names differ in length: each as wide as its name needs. */
+.seg.fit {
+  display: flex;
+  gap: 2px;
+}
+.seg.fit button {
+  flex: 1 1 auto;
+  padding: 0 6px;
+}
+
+/* ---------- books and pictures ---------- */
+.prose.doc {
+  font-size: var(--read-size);
+  line-height: 1.6;
+  -webkit-user-select: text;
+  user-select: text;
+}
+.prose.doc img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 12px auto;
+  border-radius: 6px;
+}
+.prose.doc table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+.prose.doc td {
+  border: 1px solid var(--line);
+  padding: 4px 6px;
+  vertical-align: top;
+}
+.viewer {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  background: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  touch-action: none;
+  animation: fade 0.15s;
+}
+.viewer .vpic {
+  position: relative;
+  display: flex;
+  max-width: 100%;
+  max-height: 100%;
+  will-change: transform;
+  transform-origin: center;
+}
+.viewer .vpic img {
+  max-width: 100vw;
+  max-height: 100vh;
+  object-fit: contain;
+}
+.viewer .vpic.anim {
+  transition: transform 0.22s ease-out;
+}
+.viewer .close,
+.viewer .turn {
+  z-index: 1;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+.viewer .close {
+  position: absolute;
+  /* Clear of the camera cutout and corners, which sit at the side in landscape. */
+  top: calc(var(--top) + 8px);
+  right: calc(env(safe-area-inset-right) + 12px);
+  width: 44px;
+  height: 44px;
+  border-radius: 22px;
+  border: none;
+  /* Dark with a light edge: seen over a white chart as well as a dark one. */
+  background: rgba(0, 0, 0, 0.62);
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+  color: #ffffff;
+  font-size: 18px;
+}
+.viewer.drag {
+  transition: background 0.1s;
+}
+.vhint {
+  position: absolute;
+  bottom: calc(var(--bottom) + 16px);
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 13px;
+  margin: 0;
+  pointer-events: none;
+}
+.viewer .vpic.turned img {
+  max-width: 100vh;
+  max-height: 100vw;
+}
+.vpic svg,
+.ringed svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.vpic circle,
+.ringed circle {
+  fill: rgba(255, 196, 0, 0.18);
+  stroke: #e3a008;
+  stroke-width: 0.6%;
+}
+/* The full-screen map's places: a small dot each, to tap for its verses. */
+.vpic svg.dots circle {
+  /* Blue with a white edge: unlike any of the maps' own colours (parchment, greens, browns, reds). */
+  fill: #1f6feb;
+  stroke: #ffffff;
+  stroke-width: 0.3%;
+}
+.vpic svg.dots circle.on {
+  fill: #d1242f;
+  stroke: #ffffff;
+}
+.viewer .place-card {
+  position: absolute;
+  z-index: 2;
+  left: calc(env(safe-area-inset-left) + 10px);
+  right: calc(env(safe-area-inset-right) + 10px);
+  bottom: calc(var(--bottom) + 10px);
+  max-height: 40vh;
+  overflow-y: auto;
+  padding: 12px 44px 14px 14px;
+  border-radius: 14px;
+  background: var(--panel);
+  color: var(--text);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.5);
+  font-size: 15px;
+}
+.viewer .place-card .label {
+  margin-top: 0;
+}
+.viewer .place-card .x {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: none;
+  color: var(--muted);
+  font-size: 16px;
+}
+.ringed {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.ringed img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.chips.wrap {
+  flex-wrap: wrap;
+  overflow: visible;
+  margin-bottom: 10px;
+}
+.viewer .turn {
+  position: absolute;
+  top: calc(var(--top) + 8px);
+  left: calc(env(safe-area-inset-left) + 12px);
+  width: 44px;
+  height: 44px;
+  border-radius: 22px;
+  border: none;
+  /* Dark with a light edge: seen over a white chart as well as a dark one. */
+  background: rgba(0, 0, 0, 0.62);
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mini.accent {
+  color: var(--accent);
+  border-color: var(--ring);
+}
+.round.danger {
+  color: var(--red);
+}
+
+/* ---------- more: today's reading, plans, settings ---------- */
+.no-red .red {
+  color: inherit;
+}
+.tick {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  margin-left: -10px;
+  border: none;
+  background: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tick::before {
+  content: "";
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  border-radius: 11px;
+  border: 1.5px solid var(--muted);
+}
+.tick {
+  position: relative;
+}
+.tick.on::before {
+  background: #3fb950;
+  border-color: #3fb950;
+}
+.tick svg {
+  position: relative;
+  color: #0d1117;
+}
+.card.current {
+  border-color: var(--ring);
+}
+.tag.on {
+  border-color: var(--ring);
+  background: var(--accentsoft);
+  color: var(--accent);
+}
+.secondary.danger {
+  color: var(--red);
+}
+.seg.inline {
+  display: inline-flex;
+  margin: 0;
+}
+.seg.inline button {
+  height: 30px;
+  padding: 0 10px;
+}
+.time {
+  font: inherit;
+  font-size: 16px;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+input[type="range"] {
+  accent-color: var(--ring);
+}
+.row.switch {
+  color: var(--text);
+  font-size: 16px;
+}
+
+/* ---------- listen ---------- */
+.miniplayer {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 12px 10px;
+  padding: 8px 10px;
+  border-radius: 14px;
+  background: var(--panel);
+  border: 1px solid var(--ring);
+  box-shadow: 0 -6px 24px var(--scrim);
+}
+.miniplayer .t {
+  font-size: 15px;
+  font-weight: 600;
+}
+.miniplayer .s {
+  font-size: 12px;
+  color: var(--muted);
+}
+.miniplayer .round {
+  color: var(--accent);
+}
+.speaking {
+  background: var(--accentsoft);
+  border-radius: 6px;
+}
+.said {
+  background: var(--fill);
+  color: #ffffff;
+  border-radius: 3px;
+}
+
+/* ---------- bookmarks ---------- */
+.bmk {
+  flex: none;
+  width: 40px;
+  height: 36px;
+  margin: -6px 0 -6px 2px;
+  border: none;
+  background: none;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+}
+.bmk.on {
+  color: var(--accent);
+}
+.ribbon {
+  color: var(--accent);
+  margin-right: 2px;
+  vertical-align: -1px;
+}
+.round.listen.bmkbar {
+  color: var(--muted);
+}
+.round.listen.bmkbar.on {
+  color: var(--accent);
+}
+.studybar .t,
+.studybar .s {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ---------- dictionaries ---------- */
+.entry-title {
+  margin: 0 0 10px;
+  font-family: var(--read);
+  font-size: 22px;
+  font-weight: 600;
+}
+.miniplayer .t,
+.miniplayer .s {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.round.listen.cmpbtn {
+  color: var(--muted);
+}
+.round.listen.cmpbtn.on {
+  color: var(--accent);
+  background: var(--accentsoft);
+  border-color: var(--ring);
+}
+/* The speaker: plain until it's reading, then blue (and a tap stops it). */
+.ibtn.speak.on {
+  color: var(--accent);
+  background: none;
+  opacity: 1;
+}
+/* The word being read aloud in a book: a copy laid over it, styled as the Bible's .said (DocView). */
+.prose.doc {
+  position: relative;
+}
+.saidbox {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.secondary.listenplan {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+/* ---------- iPad and other wide screens ---------- */
+/* The Bible's text keeps the full width; everything else keeps a comfortable one, centred, and sheets
+   come up as panels in the middle rather than edge to edge. */
+@media (min-width: 700px) {
+  .results {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  /* Prayer's cards take the whole width: two columns upright, three sideways. */
+  .results.wide {
+    max-width: none;
+    padding: 16px 20px 24px;
+  }
+  .sheet {
+    left: calc(50% - min(340px, 50%));
+    right: calc(50% - min(340px, 50%));
+  }
+  .sheet.word {
+    max-height: 50%;
+  }
+}
+/* A speaker that was tapped: pulsing until the voice starts, lit while it speaks. */
+.say.waiting,
+.say.speaking {
+  color: var(--accent);
+  border-color: var(--ring);
+  background: var(--accentsoft);
+}
+.say.waiting {
+  animation: saypulse 0.8s ease-in-out infinite;
+}
+@keyframes saypulse {
+  50% {
+    transform: scale(0.9);
+    opacity: 0.6;
+  }
+}
+
+/* ---------- narrow phones (360 points: many Androids, the iPhone SE) ---------- */
+/* The top bar is tightened to fit, and the passage's button shortens its text rather than pushing the
+   buttons past the edge. */
+@media (max-width: 380px) {
+  .round.listen {
+    width: 42px;
+  }
+  .studyrow {
+    gap: 6px;
+  }
+}
+/* Phones: ☰ clear of the edge, and the rest tightened so the buttons at the right stay on the screen
+   (the passage's name shortens instead). */
+@media (max-width: 500px) {
+  .topbar {
+    gap: 4px;
+    padding-right: 6px;
+    padding-left: 12px;
+  }
+  .topbar .menubtn {
+    width: 40px;
+    margin: 0 2px 0 0;
+  }
+  .topbar .pill {
+    padding: 0 9px;
+    gap: 4px;
+    min-width: 0;
+  }
+  .topbar .pill.strong {
+    flex: 0 1 auto;
+    overflow: hidden;
+  }
+  .topbar .ibtn {
+    flex: none;
+    width: 36px;
+  }
+  /* Wide enough apart to tap without catching the next. */
+  .topbar .nav {
+    flex: none;
+    width: 36px;
+    margin: 0;
+  }
+}
+/* The narrowest phones (360 points): a little less room between them, so the right-hand buttons stay on. */
+@media (max-width: 380px) {
+  .topbar .menubtn {
+    width: 38px;
+  }
+  .topbar .nav {
+    width: 32px;
+  }
+}
+
+/* ---------- a module's About ---------- */
+.infobtn {
+  flex: none;
+  width: 36px;
+  height: 44px;
+  border: none;
+  background: none;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.prose.about img {
+  display: block;
+  max-width: 160px;
+  height: auto;
+  margin: 0 0 12px;
+  border-radius: 6px;
+}
+/* As on the desktop: justified, and where there's room the cover sits at the top right with the text
+   running round it, a third of the width. */
+.prose.about {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  /* A long web address breaks, rather than stretching the gaps in its line. */
+  overflow-wrap: anywhere;
+}
+@media (min-width: 340px) {
+  .prose.about > p:first-child img {
+    float: right;
+    width: 33%;
+    max-width: none;
+    margin: 4px 0 10px 16px;
+    border-radius: 4px;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.35);
+  }
+}
+
+/* More › Help (Help.tsx): the guide, a folding section per topic. */
+.help > .prose {
+  margin: 0 2px 14px;
+}
+.help details summary {
+  list-style: none;
+  cursor: pointer;
+}
+.help details summary::-webkit-details-marker {
+  display: none;
+}
+.help details summary::after {
+  content: "›";
+  color: var(--muted);
+  font-size: 20px;
+  transition: transform 0.15s;
+}
+.help details[open] summary::after {
+  transform: rotate(90deg);
+}
+.help details .prose {
+  padding: 0 14px 12px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.help details + details {
+  border-top: 1px solid var(--line);
+}
+.help .prose ul {
+  padding-left: 20px;
+  margin: 6px 0;
+}
+.help .prose li {
+  margin: 4px 0;
+}
+.help .prose table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 14px;
+}
+.help .prose th,
+.help .prose td {
+  text-align: left;
+  vertical-align: top;
+  padding: 6px 6px 6px 0;
+  border-bottom: 1px solid var(--line);
+}
+.help .prose code {
+  font-size: 0.92em;
+  padding: 1px 4px;
+  border-radius: 4px;
+  background: var(--bar);
+}
+
+/* Verse highlights (highlights.ts), the desktop's colours, synced with it. */
+:root {
+  --hl-red: #f6d6d2;
+  --hl-orange: #f8e2c8;
+  --hl-yellow: #f4ebb8;
+  --hl-green: #dcead9;
+  --hl-blue: #d8e6f5;
+  --hl-purple: #e6dcf4;
+  --hl-teal: #d4ece8;
+  --hl-grey: #d9dee6;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --hl-red: #49211f;
+    --hl-orange: #47301a;
+    --hl-yellow: #3f3914;
+    --hl-green: #1b3524;
+    --hl-blue: #172f4a;
+    --hl-purple: #2f2548;
+    --hl-teal: #133834;
+    --hl-grey: #323a45;
+  }
+}
+:root[data-theme="dark"] {
+  --hl-red: #49211f;
+  --hl-orange: #47301a;
+  --hl-yellow: #3f3914;
+  --hl-green: #1b3524;
+  --hl-blue: #172f4a;
+  --hl-purple: #2f2548;
+  --hl-teal: #133834;
+  --hl-grey: #323a45;
+}
+/* A highlighted verse, drawn like a highlighter pen in its dot's colour (HL_DOT), as the desktop's: a
+   band over the lower part of each line, slanted chisel ends, the ink heavier where the stroke starts.
+   A verse per line has it on its words (.vt), so each wrapped line is its own stroke. */
+:root {
+  --hl-mix: 25%;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --hl-mix: 22%;
+  }
+}
+:root[data-theme="dark"] {
+  --hl-mix: 22%;
+}
+.v.hl > .vt,
+.pv.hl {
+  --hlx: color-mix(in srgb, var(--hl) calc(var(--hl-mix) * 1.6), transparent);
+  --hly: color-mix(in srgb, var(--hl) var(--hl-mix), transparent);
+  background: linear-gradient(
+      100deg,
+      transparent 0.05em,
+      var(--hlx) 0.3em,
+      var(--hly) 30%,
+      var(--hlx) 85%,
+      var(--hly) calc(100% - 0.3em),
+      transparent calc(100% - 0.05em)
+    )
+    0 62% / 100% 78% no-repeat;
+  margin: 0 -0.3em;
+  padding: 0.05em 0.3em;
+  border-radius: 0.7em 0.25em 0.8em 0.3em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+/* A verse's number stays clear of a stroke that starts at its first word. */
+.v.hl > .vt {
+  margin-inline-start: -0.15em;
+}
+/* The highlighter's colours, above the study bar (Read.tsx). */
+.hlstrip {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 12px 8px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  box-shadow: 0 -6px 24px var(--scrim);
+  flex-wrap: wrap;
+}
+.round.listen.hlbtn {
+  color: var(--muted);
+}
+.round.listen.hlbtn.open {
+  background: var(--accentsoft);
+}
+.hldot {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  padding: 0;
+}
+.hldot.on {
+  border-color: var(--text);
+}
+.hlclear {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  padding: 0;
+  font-size: 13px;
+  color: var(--muted);
+  background: var(--bar);
+  border: 1px solid var(--line);
+}
+
+/* A text box on its own (Sync's code and address), looking like the filter boxes. */
+input.field {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 16px; /* 16px or more: iOS doesn't zoom into the field */
+  outline: none;
+}
+
+/* iPad, docked: the highlighter and Compare beside the study pane's bookmark (Read.tsx). */
+.dockacts {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  flex: none;
+}
+.dockacts .round.listen {
+  /* Plain, as the bookmark beside them. */
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  box-shadow: none;
+  border: none;
+  background: none;
+}
+.dockacts .round.listen.on,
+.dockacts .round.listen.open {
+  background: var(--accentsoft);
+}
+
+/* Paragraphs set justified, as the desktop's focus mode. */
+.text.para {
+  text-align: justify;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+}
+.text[dir="rtl"] .vnum {
+  margin-right: 0;
+  margin-left: 5px;
+}
+
+/* Study: a button in the row under the text, lit while Study is shown in place of the text. */
+.round.listen.studybtn {
+  color: var(--muted);
+}
+.round.listen.studybtn.on {
+  color: var(--accent);
+  background: var(--accentsoft);
+}
+.studyrow {
+  justify-content: center;
+}
+.studyrow .round.listen {
+  height: 48px;
+  flex: 1;
+  max-width: 88px;
+  width: auto;
+}
+.readbody {
+  position: relative;
+}
+.dock.screen {
+  position: absolute;
+  inset: 0;
+  width: auto;
+  max-width: none;
+  border-left: none;
+  z-index: 3;
+  padding-top: 4px;
+}
+/* Cross-references' sources (Study.tsx): the chosen one lit, as the commentary's pill. */
+.chooser .pill[role="radio"]:not(.on) {
+  border-color: var(--border);
+  background: var(--panel);
+  color: var(--text);
+  font-weight: 400;
+}
+
+/* Interlinear Bibles: each original word over its English and Strong's number, as the desktop's. */
+.il {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: top;
+  margin: 0 0 8px 0;
+  margin-inline-end: 6px;
+  line-height: 1.35;
+}
+.il > .w {
+  font-family: var(--orig);
+  font-size: 1.15em;
+}
+.il-g {
+  font:
+    500 12px/1.3 -apple-system,
+    sans-serif;
+  color: var(--muted);
+  text-transform: lowercase;
+  font-variant: small-caps;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+.il-n {
+  font:
+    500 10px/1.2 -apple-system,
+    sans-serif;
+  color: var(--accent);
+}
+.il-n .sn {
+  vertical-align: baseline;
+  padding: 4px 1px;
+}
+.il-p {
+  vertical-align: top;
+}
+.text.para:has(.il) {
+  text-align: start;
+}
+
+/* Red letters in a highlighted verse: a deeper red (a lighter one on dark), so they stand out from the
+   highlighter's ink, the warm colours especially. */
+:root {
+  --red-on-hl: #9a0b1f;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --red-on-hl: #ffb0a9;
+  }
+}
+:root[data-theme="dark"] {
+  --red-on-hl: #ffb0a9;
+}
+.v.hl .red,
+.pv.hl .red {
+  color: var(--red-on-hl);
+}
+
+/* ---------- the journal (JournalEdit.tsx) ---------- */
+.round.listen.notebtn {
+  color: var(--muted);
+}
+.round.listen.notebtn.has {
+  color: var(--accent);
+}
+.round.listen.notebtn.open {
+  background: var(--accentsoft);
+}
+/* What the header's buttons open, docked on an iPad: under them, in the study pane. */
+.docktray {
+  flex: none;
+  padding: 0 4px;
+}
+.docktray .hlstrip,
+.docktray .notestrip {
+  margin: 0 8px 8px;
+  box-shadow: none;
+}
+.notestrip {
+  flex: none;
+  margin: 0 12px 8px;
+  border-radius: 14px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  box-shadow: 0 -6px 24px var(--scrim);
+  overflow: hidden;
+}
+.notestrip .list {
+  max-height: 40vh;
+  overflow-y: auto;
+}
+.notestrip .row + .row,
+.notestrip .jnew {
+  border-top: 1px solid var(--line);
+}
+.jnew {
+  color: var(--accent);
+}
+.jrow {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.jrow .t {
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.jrow .p {
+  font-size: 13px;
+  color: var(--muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.jlist .row + .row {
+  border-top: 1px solid var(--line);
+}
+.jedit {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 15;
+  display: flex;
+  flex-direction: column;
+  background: var(--panel);
+  padding-top: var(--top);
+  animation: rise 0.2s ease-out;
+}
+@media (min-width: 700px) {
+  .jedit {
+    left: calc(50% - 340px);
+    right: calc(50% - 340px);
+    top: 40px;
+    max-height: calc(100% - 80px);
+    border-radius: 16px;
+    padding-top: 6px;
+    box-shadow: 0 10px 40px var(--scrim);
+  }
+}
+.jbody {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 4px 16px calc(var(--bottom) + 16px);
+}
+.jbody > * {
+  flex: none;
+}
+h2.jtitle {
+  margin: 0;
+  line-height: 1.25;
+}
+.jtitle {
+  flex: none;
+  border: none;
+  background: none;
+  color: var(--text);
+  font: 600 22px var(--read);
+  padding: 4px 0;
+  outline: none;
+}
+.jverses {
+  flex: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.jverse {
+  display: inline-flex;
+  align-items: center;
+  height: 32px;
+  border-radius: 16px;
+  border: 1px solid var(--ring);
+  background: var(--accentsoft);
+  color: var(--accent);
+  overflow: hidden;
+}
+.jverse button {
+  border: none;
+  background: none;
+  color: inherit;
+  height: 32px;
+  font-size: 14px;
+}
+.jverse .go {
+  padding: 0 4px 0 12px;
+  font-weight: 600;
+}
+.jverse .x {
+  padding: 0 10px 0 6px;
+  font-size: 12px;
+  opacity: 0.7;
+}
+.jtag {
+  font-size: 13px;
+  color: var(--muted);
+}
+.jadd {
+  display: inline-flex;
+  align-items: center;
+  height: 32px;
+  border-radius: 16px;
+  border: 1px dashed var(--border);
+  padding: 0 4px 0 12px;
+}
+.jadd.bad {
+  border-color: var(--red);
+}
+.jadd input {
+  width: 110px;
+  border: none;
+  background: none;
+  color: var(--text);
+  font-size: 14px;
+  outline: none;
+}
+.jadd button {
+  border: none;
+  background: none;
+  color: var(--accent);
+  font-size: 20px;
+  padding: 0 8px;
+}
+.jtext {
+  min-height: 160px;
+  overflow: hidden;
+  resize: none;
+  border: none;
+  background: none;
+  color: var(--text);
+  font: 17px/1.55 var(--read);
+  outline: none;
+  padding: 4px 0;
+}
+.jdel {
+  flex: none;
+  color: var(--red);
+}
+
+/* The view: the chapter, Study or Compare (Read.tsx viewSeg). Joined, the current one filled. */
+.viewseg {
+  flex: none;
+  display: flex;
+  height: 48px;
+  padding: 3px;
+  gap: 2px;
+  border-radius: 14px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  box-shadow: 0 -6px 24px var(--scrim);
+}
+.viewseg button {
+  width: 44px;
+  border: none;
+  border-radius: 11px;
+  background: none;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.viewseg button.on {
+  background: var(--accent);
+  color: var(--onaccent);
+}
+.dockacts .viewseg {
+  height: 36px;
+  padding: 2px;
+  border-radius: 10px;
+  box-shadow: none;
+  margin-right: 4px;
+}
+.dockacts .viewseg button {
+  width: 36px;
+  border-radius: 8px;
+}
+@media (max-width: 380px) {
+  .viewseg button {
+    width: 38px;
+  }
+}
+/* The highlighter: the pen over a bar of the colour it highlights in. */
+.hlpen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+.hlbar {
+  width: 20px;
+  height: 4px;
+  border-radius: 2px;
+}
+
+/* An entry read as the desktop shows it (md.ts): the reading font, and highlights drawn like a
+   highlighter pen in their colours, as the verses' (.pv.hl). */
+.jprose {
+  font: 17px/1.6 var(--read);
+}
+.jprose h3 {
+  font-size: 18px;
+  margin: 18px 0 6px;
+}
+.jprose blockquote {
+  margin: 10px 0;
+  padding-left: 12px;
+  border-left: 3px solid var(--line);
+  color: var(--muted);
+}
+.jprose a.ref {
+  color: var(--accent);
+  text-decoration: none;
+}
+/* :root to outrank Search's plain mark (and its dark version). */
+:root .jprose mark {
+  color: inherit;
+  --hlx: color-mix(in srgb, var(--hl) calc(var(--hl-mix) * 1.6), transparent);
+  --hly: color-mix(in srgb, var(--hl) var(--hl-mix), transparent);
+  background: linear-gradient(
+      100deg,
+      transparent 0.05em,
+      var(--hlx) 0.3em,
+      var(--hly) 30%,
+      var(--hlx) 85%,
+      var(--hly) calc(100% - 0.3em),
+      transparent calc(100% - 0.05em)
+    )
+    0 62% / 100% 78% no-repeat;
+  margin: 0 -0.3em;
+  padding: 0.05em 0.3em;
+  border-radius: 0.7em 0.25em 0.8em 0.3em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.jprose mark.hl-red {
+  --hl: #e59a92;
+}
+.jprose mark.hl-orange {
+  --hl: #efb97e;
+}
+.jprose mark.hl-yellow,
+.jprose mark:not([class]) {
+  --hl: #e9d271;
+}
+.jprose mark.hl-green {
+  --hl: #a9cf9f;
+}
+.jprose mark.hl-teal {
+  --hl: #8fcfc6;
+}
+.jprose mark.hl-blue {
+  --hl: #9fc0e6;
+}
+.jprose mark.hl-purple {
+  --hl: #c1a9e3;
+}
+.jprose mark.hl-grey {
+  --hl: #aab3bf;
+}
+
+/* Sync with the computer isn't right (phoneSync.ts phoneLevel): a dot on the More tab's icon, amber when
+   syncs have been failing for over a day, red when it needs the user; and the same dot on More's line. */
+.syncdot {
+  position: absolute;
+  top: -1px;
+  right: -3px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--bg);
+}
+.syncdot.sync-amber,
+.syncnote.sync-amber::before {
+  background: var(--amber);
+}
+.syncdot.sync-red,
+.syncnote.sync-red::before {
+  background: var(--red);
+}
+.syncnote::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 7px;
+  border-radius: 50%;
+  vertical-align: 1px;
+}
+
+/* ---------- the menu (Menu.tsx): ☰ in every top bar, the screens in the desktop sidebar's order ---------- */
+.menubtn {
+  position: relative;
+  width: 40px;
+  color: var(--text);
+}
+.menubtn .syncdot {
+  top: 7px;
+  right: 2px;
+}
+.menuscrim {
+  z-index: 20;
+}
+.menu {
+  position: fixed;
+  z-index: 21;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: min(300px, 82vw);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  overflow-y: auto;
+  padding: calc(var(--top) + 14px) 12px calc(var(--bottom) + 16px) calc(env(safe-area-inset-left) + 12px);
+  background: var(--panel);
+  border-right: 1px solid var(--border);
+  box-shadow: 8px 0 28px var(--scrim);
+  animation: slidein 0.22s ease-out;
+}
+@keyframes slidein {
+  from {
+    transform: translateX(-100%);
+  }
+}
+.menu .brand {
+  padding: 0 4px 14px;
+}
+.menu .item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 48px;
+  padding: 0 12px;
+  border: none;
+  border-radius: 10px;
+  background: none;
+  color: var(--text);
+  font-size: 17px;
+  text-align: left;
+}
+.menu .item.on {
+  background: var(--accentsoft);
+  color: var(--accent);
+  font-weight: 600;
+}
+.menu svg.i {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+.menu .item:not(.on) svg.i {
+  color: var(--muted);
+}
+.menu .grow {
+  flex: 1;
+  min-height: 16px;
+}
+.menusync {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 4px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+.menusync .dot {
+  flex: none;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+.menusync .dot.sync-ok {
+  background: var(--green);
+}
+.menusync .dot.sync-amber {
+  background: var(--amber);
+}
+.menusync .dot.sync-red {
+  background: var(--red);
+}
+.menusync .what {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  overflow-wrap: anywhere;
+}
+.menusync .t {
+  font-size: 14px;
+  font-weight: 600;
+}
+.menusync .s {
+  font-size: 13px;
+  color: var(--muted);
+}
+.menusync button {
+  flex: none;
+  width: auto;
+  height: 34px;
+  padding: 0 12px;
+  font-size: 14px;
+}
+
+/* The desktop's logo (src/styles.css .wordmark): the sword on its navy plate, gold in dark, silver in light. */
+.wordmark {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+  --wm-bg: #0b1f3a;
+  --wm-disc: #26354a;
+  --wm-1: #ffffff;
+  --wm-2: #d4dbe3;
+  --wm-3: #6b7784;
+  --wm-4: #eef1f5;
+  --wm-5: #9aa5b1;
+  --wm-edge: #3a434e;
+  --wm-shadow: rgba(0, 0, 0, 0.7);
+}
+.wordmark .medal {
+  --sw-light: #f3f6f9;
+  --sw-dark: #a9b4c0;
+  --sw-fuller: #66727f;
+  --sw-gold: #c9d1da;
+  --sw-grip: #4a5563;
+  --sw-wrap: #6d7987;
+  --sw-pin: #8b96a2;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .wordmark {
+    --wm-1: #fff6d8;
+    --wm-2: #efcb76;
+    --wm-3: #8f631c;
+    --wm-4: #f7dc95;
+    --wm-5: #b5832b;
+    --wm-edge: #6b4a17;
+  }
+  :root:not([data-theme="light"]) .wordmark .medal {
+    --sw-light: #efd9a4;
+    --sw-dark: #c6974a;
+    --sw-fuller: #8a6630;
+    --sw-gold: #d8b160;
+    --sw-grip: #6e4526;
+    --sw-wrap: #8e5d35;
+    --sw-pin: #b48a3e;
+  }
+}
+:root[data-theme="dark"] .wordmark {
+  --wm-1: #fff6d8;
+  --wm-2: #efcb76;
+  --wm-3: #8f631c;
+  --wm-4: #f7dc95;
+  --wm-5: #b5832b;
+  --wm-edge: #6b4a17;
+}
+:root[data-theme="dark"] .wordmark .medal {
+  --sw-light: #efd9a4;
+  --sw-dark: #c6974a;
+  --sw-fuller: #8a6630;
+  --sw-gold: #d8b160;
+  --sw-grip: #6e4526;
+  --sw-wrap: #8e5d35;
+  --sw-pin: #b48a3e;
+}
+
+/* ---------- KJV History (KjvHistory.tsx): the desktop's cards and chips (src/styles.css .ks-*), as a list ---------- */
+.ks .seg {
+  margin-bottom: 14px;
+}
+.ks-title {
+  margin: 0 0 6px;
+  font: 600 22px/1.2 var(--read);
+}
+.ks-intro {
+  margin: 0 0 10px;
+  font-size: 14px;
+  line-height: 1.45;
+}
+.ks-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin-bottom: 6px;
+}
+.ks-key {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.ks-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+.ks-group > .label {
+  margin: 0;
+}
+.ks-hint {
+  margin: -6px 0 2px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.ks-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 4px 12px 12px;
+  border-radius: 12px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  scroll-margin-top: 12px;
+}
+.ks-card.ks-have {
+  border-color: var(--green);
+}
+.ks-card.ks-near {
+  border-color: var(--pufg);
+  border-style: dashed;
+}
+.ks-card.ks-main {
+  border: 2px solid var(--accent);
+  background: var(--accentsoft);
+}
+.ks-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 6px 0 0;
+  border: none;
+  background: none;
+  color: var(--text);
+  text-align: left;
+}
+.ks-head .grow {
+  flex: 1;
+  min-width: 0;
+}
+.ks-head b {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+}
+.ks-date {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+  font-size: 13px;
+}
+.ks-more {
+  flex: none;
+  color: var(--muted);
+  transition: transform 0.15s;
+}
+.ks-more.on {
+  transform: rotate(180deg);
+}
+.ks-chips {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.ks-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.ks-row.wrap {
+  flex-wrap: wrap;
+}
+.ks-chip {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 30px;
+  padding: 0 11px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--bar);
+  color: var(--muted);
+  font-size: 13.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.ks-legend .ks-chip {
+  min-height: 24px;
+  font-size: 12.5px;
+}
+.ks-chip-have {
+  background: var(--pdbg);
+  color: var(--pdfg);
+}
+.ks-chip-near {
+  background: var(--pubg);
+  color: var(--pufg);
+}
+.ks-chip-rel {
+  background: var(--accentsoft);
+  color: var(--accent);
+}
+.ks-chip-cmp {
+  background: transparent;
+  color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+.ks-apo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 5px;
+  background: var(--pubg);
+  color: var(--pufg);
+  font-size: 12px;
+  font-weight: 700;
+}
+.ks-nt {
+  display: inline-flex;
+  align-items: center;
+  height: 17px;
+  padding: 0 5px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 600;
+}
+.ks-about {
+  border-top: 1px solid var(--line);
+  padding-top: 8px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.ks-about p {
+  margin: 0 0 8px;
+}
+.ks-about p.label {
+  margin: 10px 0 2px;
+}
+.ks-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  margin-top: 8px;
+}
+.ks-links .label {
+  margin: 0;
+  flex-basis: 100%;
+}
+.ks-links .link {
+  min-height: 36px;
+  font-size: 15px;
+}
+
+/* A tablet in landscape: the desktop's tree, filling the screen and scrolling either way. */
+.results.ks.wide {
+  max-width: none;
+  overflow: auto;
+  padding: 16px 24px 32px;
+}
+.ks.wide .ks-intro {
+  max-width: 820px;
+}
+.ks-box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+  padding: 26px 8px 24px;
+}
+.ks-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: visible;
+}
+.ks-tier {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.ks-tierhead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 4px 10px;
+  font-size: 12.5px;
+}
+.ks-tierhead .label {
+  margin: 0;
+}
+.ks-tierhead.lane {
+  justify-content: flex-start;
+  margin-top: 14px;
+}
+.ks-tierrow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+.ks-grid {
+  display: grid;
+  column-gap: 18px;
+  row-gap: 8px;
+  align-items: start;
+  width: max-content;
+  margin: 0 auto;
+}
+.ks-era {
+  margin: 0;
+  padding-bottom: 6px;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+.ks-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.ks-box .ks-card {
+  position: relative;
+  gap: 4px;
+  width: max-content;
+  min-width: 170px;
+  max-width: 320px;
+  padding: 8px 10px 10px;
+  scroll-margin: 24px;
+  transition: opacity 0.15s;
+}
+.ks-box .ks-card.narrow {
+  width: 150px;
+  min-width: 0;
+}
+.ks-box .ks-card.sel {
+  box-shadow: 0 0 0 2px var(--accent);
+}
+.ks-nodehead {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+}
+.ks-nodehead b {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+.ks-info {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  margin: -8px -8px -6px 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+}
+.ks-box .ks-date {
+  margin: 0;
+  font-size: 12px;
+}
+.ks-box .ks-chips {
+  gap: 4px;
+}
+.ks-box .ks-chip {
+  min-height: 26px;
+  padding: 0 9px;
+  font-size: 12.5px;
+}
+.ks-box .ks-apo {
+  width: 18px;
+  height: 18px;
+  font-size: 11px;
+}
+.ks-sheet {
+  max-height: 70%;
+}
+.ks-sheet .ks-about {
+  border-top: none;
+  padding-top: 4px;
+}
+
+/* An online devotional's page (WebPage.tsx): over everything, the app's bar above the site's page. */
+.webpage {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+}
+.webpage .bartitle {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.webpage-hint {
+  padding: 8px 16px;
+  text-align: center;
+  font-size: 14px;
+  background: var(--accentsoft);
+  color: var(--accent);
+}
+.webpage-size {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 8px 16px;
+  border-bottom: 1px solid var(--line);
+  font-variant-numeric: tabular-nums;
+}
+.webpage-size button {
+  min-width: 56px;
+}
+.webpage-frame {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  padding-bottom: var(--bottom);
+  background: #fff;
+}
+.webpage-frame iframe {
+  flex: 1;
+  width: 100%;
+  border: 0;
+  background: #fff;
+}
+.webpage-loading {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: var(--muted);
+}
+.webpage-loading .spin {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 3px solid var(--line);
+  border-top-color: var(--accent);
+  animation: spin 0.9s linear infinite;
+}
+
+/* ---------- Quiet time's steps (QuietSteps.tsx) and going through them (QuietSession.tsx) ---------- */
+.linkbtn {
+  border: none;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+  padding: 4px 0;
+}
+.qsteps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.qstep {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-left: 4px;
+  background: var(--panel);
+  border-top: 1px solid var(--line);
+}
+.qstep:first-child {
+  border-top: 0;
+}
+.qstep.drag {
+  position: relative;
+  z-index: 1;
+  border-radius: 12px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+}
+.qsteps.dragging,
+.qsteps.dragging * {
+  user-select: none;
+  -webkit-user-select: none;
+}
+.qstep-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 60px;
+  padding: 8px 12px 8px 8px;
+  border: none;
+  background: none;
+  color: var(--text);
+  text-align: left;
+}
+.qstep-main:disabled {
+  opacity: 1;
+}
+.qstep.mac .qstep-text span {
+  font-style: italic;
+}
+.qs-ico {
+  width: 34px;
+  height: 34px;
+  flex: none;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  /* Dark on the highlight colours, which are the same in both themes. */
+  color: #1f2328;
+}
+.qstep-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.qstep-text b {
+  font-weight: 600;
+  font-size: 16px;
+}
+.qstep-text span {
+  color: var(--muted);
+  font-size: 13px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.qstep-del {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: none;
+  color: var(--red);
+  display: grid;
+  place-items: center;
+}
+.qstep-del:disabled {
+  color: var(--disabled);
+}
+.qstep-grip {
+  flex: none;
+  width: 48px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  touch-action: none;
+}
+.qsteps-add {
+  margin-top: 10px;
+  width: 100%;
+  min-height: 48px;
+  border: 1px dashed var(--border);
+  border-radius: 14px;
+  background: none;
+  color: var(--accent);
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.qsheet {
+  max-height: calc(100% - var(--top) - 60px);
+  overflow-y: auto;
+  padding: 14px 16px calc(var(--bottom) + 16px);
+  gap: 12px;
+}
+.qsheet-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.qsheet-head h2 {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  font-size: 18px;
+}
+.qsheet-kind {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 6px 4px;
+  border: none;
+  border-bottom: 1px solid var(--line);
+  background: none;
+  color: var(--text);
+  text-align: left;
+}
+.qsheet-note {
+  margin: 0;
+  line-height: 1.5;
+}
+.qsheet-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.qsheet-field > span {
+  font-size: 13px;
+  font-weight: 600;
+}
+.qsheet-field .m {
+  margin: 0;
+}
+.qsheet-opt {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+}
+.qsheet-opt label {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+}
+.qsheet-opt input {
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+.seg.wrapseg {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+.seg.wrapseg button {
+  flex: 1 0 auto;
+  padding: 0 10px;
+}
+.qbar {
+  flex: none;
+  position: relative;
+  z-index: 70;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px 10px;
+  border-top: 1px solid var(--line);
+  background: var(--panel);
+}
+.qbar-dots {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+}
+.qbar-dots span {
+  width: 6px;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--border);
+  transition: width 0.2s;
+}
+.qbar-dots span.past {
+  background: var(--ring);
+}
+.qbar-dots span.on {
+  width: 16px;
+  background: var(--accent);
+}
+.qbar-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.qbar-now {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 15px;
+}
+.qbar-next {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: auto;
+  padding: 0 14px;
+}
+/* With the bar showing, a devotional's page and the pause stop above it. */
+.app:has(.qbar) .webpage {
+  bottom: calc(var(--bottom) + 86px);
+}
+.app:has(.qbar) .webpage-frame {
+  padding-bottom: 0;
+}
+.still {
+  position: fixed;
+  inset: 0;
+  z-index: 55;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: var(--top) 32px 0;
+  background: var(--bg);
+  text-align: center;
+}
+.app:has(.qbar) .still {
+  bottom: calc(var(--bottom) + 86px);
+}
+.still-time {
+  font: 500 64px/1 var(--orig);
+  font-variant-numeric: tabular-nums;
+}
+.still-verse {
+  margin: 0;
+  max-width: 28ch;
+  color: var(--muted);
+  font: italic 19px/1.45 var(--orig);
+}
+.still .secondary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: auto;
+  padding: 0 18px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .qbar-dots span {
+    transition: none;
+  }
+}
+/* Buttons stacked in a step's sheet keep their height: .primary and .secondary grow to fill a row, and in
+   a column that scrolls that would squash them. */
+.qsheet > .secondary,
+.qsheet-field > .secondary,
+.still .secondary {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+}

@@ -8,9 +8,17 @@ use std::io::Read;
 use std::process::{Command, Output, Stdio};
 use std::time::{Duration, Instant};
 
+/// On Windows, runs a console program without opening a console window for it (the app has none
+/// of its own to share); elsewhere, nothing.
+pub fn no_window(cmd: &mut Command) -> &mut Command {
+    #[cfg(windows)]
+    std::os::windows::process::CommandExt::creation_flags(cmd, 0x0800_0000); // CREATE_NO_WINDOW
+    cmd
+}
+
 /// Like `Command::output`, but kills the command if it hasn't finished within `limit`.
 pub fn output_within(cmd: &mut Command, limit: Duration) -> Result<Output, String> {
-    let mut child = cmd.stdin(Stdio::null()).stdout(Stdio::piped()).stderr(Stdio::piped()).spawn().map_err(|e| e.to_string())?;
+    let mut child = no_window(cmd).stdin(Stdio::null()).stdout(Stdio::piped()).stderr(Stdio::piped()).spawn().map_err(|e| e.to_string())?;
     // Read as it runs, so a full pipe never stalls it.
     let drain = |p: Option<Box<dyn Read + Send>>| {
         std::thread::spawn(move || {
@@ -44,10 +52,20 @@ mod tests {
 
     #[test]
     fn returns_output_or_kills_when_too_slow() {
-        let out = output_within(Command::new("/bin/echo").arg("hi"), Duration::from_secs(5)).unwrap();
+        let (echo, sleep): (&[&str], &[&str]) = if cfg!(windows) {
+            (&["cmd", "/C", "echo hi"], &["ping", "-n", "10", "127.0.0.1"])
+        } else {
+            (&["/bin/echo", "hi"], &["/bin/sleep", "10"])
+        };
+        let cmd = |argv: &[&str]| {
+            let mut c = Command::new(argv[0]);
+            c.args(&argv[1..]);
+            c
+        };
+        let out = output_within(&mut cmd(echo), Duration::from_secs(5)).unwrap();
         assert_eq!(String::from_utf8_lossy(&out.stdout).trim(), "hi");
         let t = Instant::now();
-        assert!(output_within(Command::new("/bin/sleep").arg("10"), Duration::from_millis(200)).is_err());
+        assert!(output_within(&mut cmd(sleep), Duration::from_millis(200)).is_err());
         assert!(t.elapsed() < Duration::from_secs(5));
     }
 }

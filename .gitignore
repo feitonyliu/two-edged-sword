@@ -25,9 +25,21 @@ src-tauri/gen/schemas
 *.refx
 *.topx
 
+# Your own files that never go in the repo, such as the tools for your modules' installers
+/local/
+
 # sift: derived state and private notes
 _sift/.cache/
 _sift/local/
 
 # Python bytecode (tools/)
 __pycache__/
+
+# The website tutorials' demo home (tools/screenshots/demo_home.py)
+tools/screenshots/out/
+
+# The phone app (mobile/)
+mobile/src-tauri/target
+mobile/src-tauri/gen/schemas
+mobile/src-tauri/gen/apple/assets
+mobile/target

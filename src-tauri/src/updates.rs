@@ -18,13 +18,15 @@
 //! picks it up with update_offered. Native dialogs are left for when there is no main window.
 //!
 //! Before restarting it does what quitting does (crate::before_quit) and has the main window write
-//! its waiting saves, since AppHandle::restart doesn't go through Quit.
+//! its waiting saves, since AppHandle::restart doesn't go through Quit: it emits "flush" and waits
+//! (5 seconds at most) for the page's flush_done and for the saves to be written.
 
 use std::path::PathBuf;
-use std::sync::atomic::{AtomicBool, Ordering};
+use std::sync::atomic::{AtomicBool, AtomicUsize, Ordering};
 use std::sync::Mutex;
 use std::time::{Duration, Instant, SystemTime, UNIX_EPOCH};
 
+use crate::i18n::tr;
 use serde::{Deserialize, Serialize};
 use tauri::menu::{MenuItem, MenuItemKind};
 use tauri::{AppHandle, Emitter, Manager};
@@ -118,11 +120,34 @@ fn load() -> Saved {
 
 fn save(s: &Saved) {
     let Some(p) = saved_path() else { return };
-    if let Some(dir) = p.parent() {
-        let _ = std::fs::create_dir_all(dir);
+    if let Ok(text) = serde_json::to_string_pretty(s) {
+        let _ = crate::store::write_text_atomic(&p, &text);
     }
-    if let Ok(b) = serde_json::to_vec_pretty(s) {
-        let _ = std::fs::write(p, b);
+}
+
+/// How long a restart into an update waits for the main window's saves.
+const FLUSH_WAIT: Duration = Duration::from_secs(5);
+
+/// How many times the main window has answered "flush" (flush_done).
+static FLUSHED: AtomicUsize = AtomicUsize::new(0);
+
+/// The main window has sent the saves it was holding back, after a "flush" (src/state.tsx).
+#[tauri::command]
+pub fn flush_done() {
+    FLUSHED.fetch_add(1, Ordering::SeqCst);
+}
+
+/// Has the main window send the saves it is holding back, and waits for it to say they're sent
+/// and for them to be written (store.rs's queue, journal saves), for FLUSH_WAIT at most.
+fn flush_and_wait(app: &AppHandle) {
+    let before = FLUSHED.load(Ordering::SeqCst);
+    let start = Instant::now();
+    let asked = app.get_webview_window("main").is_some() && app.emit_to("main", "flush", ()).is_ok();
+    while asked && FLUSHED.load(Ordering::SeqCst) == before && start.elapsed() < FLUSH_WAIT {
+        std::thread::sleep(Duration::from_millis(25));
+    }
+    while crate::store::saves_under_way() > 0 && start.elapsed() < FLUSH_WAIT {
+        std::thread::sleep(Duration::from_millis(25));
     }
 }
 
@@ -155,6 +180,8 @@ pub fn start(app: &AppHandle, busy: Busy) {
         asking: AtomicBool::new(false),
         busy,
     });
+    #[cfg(windows)]
+    remove_old_installers(&app_name(app));
     if cfg!(debug_assertions) {
         return;
     }
@@ -170,6 +197,21 @@ pub fn start(app: &AppHandle, busy: Busy) {
     });
 }
 
+/// On Windows the updater downloads each update's installer to a folder in Temp
+/// ("Two-edged Sword-1.1.0-updater-Zu7DmM") and leaves it there after installing. By the time the
+/// app starts again that installer has done its work, so the folders go.
+#[cfg(windows)]
+fn remove_old_installers(name: &str) {
+    let Ok(dir) = std::fs::read_dir(std::env::temp_dir()) else { return };
+    let prefix = format!("{name}-");
+    for e in dir.flatten() {
+        let n = e.file_name().to_string_lossy().into_owned();
+        if n.starts_with(&prefix) && n.contains("-updater-") && e.path().is_dir() {
+            let _ = std::fs::remove_dir_all(e.path());
+        }
+    }
+}
+
 /// Check for Updates…: says what it found, even when there's nothing new.
 pub fn check_now(app: &AppHandle) {
     let app = app.clone();
@@ -179,7 +221,7 @@ pub fn check_now(app: &AppHandle) {
 /// The main window gained focus: offer an update a background check found.
 pub fn focused(app: &AppHandle) {
     let Some(state) = app.try_state::<Updates>() else { return };
-    let Some(update) = state.pending.lock().unwrap().take() else { return };
+    let Some(update) = state.pending.lock().unwrap_or_else(|e| e.into_inner()).take() else { return };
     let app = app.clone();
     tauri::async_runtime::spawn(async move { offer(&app, update).await });
 }
@@ -201,7 +243,7 @@ async fn check(app: &AppHandle, asked: bool) {
                 if focused {
                     offer(app, update).await;
                 } else if let Some(state) = app.try_state::<Updates>() {
-                    *state.pending.lock().unwrap() = Some(update);
+                    *state.pending.lock().unwrap_or_else(|e| e.into_inner()) = Some(update);
                 }
             }
         }
@@ -217,7 +259,13 @@ async fn check(app: &AppHandle, asked: bool) {
             // A failed background check is tried again within the hour.
             eprintln!("update check failed: {e}");
             if asked {
-                tell(app, "Couldn't check for updates", &e.to_string()).await;
+                // The release has no package for this system (Windows, until one is published).
+                let why = if e.to_string().contains("platform") {
+                    tr("Updates for this system aren't published yet.", &[])
+                } else {
+                    e.to_string()
+                };
+                tell(app, &tr("Couldn't check for updates", &[]), &why).await;
             }
         }
     }
@@ -247,37 +295,42 @@ async fn offer(app: &AppHandle, update: Update) {
         notes: update.body.as_deref().map(str::trim).filter(|n| !n.is_empty()).map(String::from),
         date: update.raw_json["pub_date"].as_str().map(String::from),
     };
-    *state.offered.lock().unwrap() = Some(update);
+    *state.offered.lock().unwrap_or_else(|e| e.into_inner()) = Some(update);
     if main_window(app).is_some() {
-        *state.showing.lock().unwrap() = Some(Shown { offer: shown.clone(), progress: None });
+        *state.showing.lock().unwrap_or_else(|e| e.into_inner()) = Some(Shown { offer: shown.clone(), progress: None });
         if app.emit_to("main", "update-offer", &shown).is_ok() {
             return;
         }
-        *state.showing.lock().unwrap() = None;
+        *state.showing.lock().unwrap_or_else(|e| e.into_inner()) = None;
     }
     // No window to show it in: a native dialog instead.
-    let Some(update) = state.offered.lock().unwrap().take() else { return };
+    let Some(update) = state.offered.lock().unwrap_or_else(|e| e.into_inner()).take() else { return };
     let answer = ask_natively(app, &shown).await;
     answered(app, update, answer).await
 }
 
 async fn ask_natively(app: &AppHandle, shown: &Offer) -> Answer {
-    let mut text = format!("{} {} is available. You have {}.", shown.name, shown.version, shown.current);
+    let mut text = tr(
+        "{name} {version} is available. You have {current}.",
+        &[("name", shown.name.as_str()), ("version", shown.version.as_str()), ("current", shown.current.as_str())],
+    );
     if let Some(notes) = &shown.notes {
         text.push_str("\n\n");
         text.push_str(notes);
     }
+    // The buttons come back as their labels, so the answers are matched against the same words.
+    let (install, later, skip) = (tr(INSTALL, &[]), tr(LATER, &[]), tr(SKIP, &[]));
     let dialog = app
         .dialog()
         .message(text)
-        .title(format!("A new version of {} is available", shown.name))
-        .buttons(MessageDialogButtons::YesNoCancelCustom(INSTALL.into(), LATER.into(), SKIP.into()));
+        .title(tr("A new version of {name} is available", &[("name", shown.name.as_str())]))
+        .buttons(MessageDialogButtons::YesNoCancelCustom(install.clone(), later, skip.clone()));
     let choice =
         tauri::async_runtime::spawn_blocking(move || dialog.blocking_show_with_result()).await.unwrap_or(MessageDialogResult::Cancel);
     // Custom buttons come back as their labels; anything else (Esc, closed) is Later.
     match choice {
-        MessageDialogResult::Custom(c) if c == INSTALL => Answer::Install,
-        MessageDialogResult::Custom(c) if c == SKIP => Answer::Skip,
+        MessageDialogResult::Custom(c) if c == install => Answer::Install,
+        MessageDialogResult::Custom(c) if c == skip => Answer::Skip,
         _ => Answer::Later,
     }
 }
@@ -286,14 +339,14 @@ async fn ask_natively(app: &AppHandle, shown: &Offer) -> Answer {
 /// just loaded: one sent before it loaded is still waiting for an answer.
 #[tauri::command]
 pub fn update_offered(app: AppHandle) -> Option<Shown> {
-    app.try_state::<Updates>()?.showing.lock().unwrap().clone()
+    app.try_state::<Updates>()?.showing.lock().unwrap_or_else(|e| e.into_inner()).clone()
 }
 
 /// The main window's answer to update-offer; Esc or closing the dialog is Later.
 #[tauri::command]
 pub async fn update_answer(app: AppHandle, answer: Answer) {
     let Some(state) = app.try_state::<Updates>() else { return };
-    let Some(update) = state.offered.lock().unwrap().take() else { return };
+    let Some(update) = state.offered.lock().unwrap_or_else(|e| e.into_inner()).take() else { return };
     answered(&app, update, answer).await;
 }
 
@@ -309,14 +362,20 @@ async fn answered(app: &AppHandle, update: Update, answer: Answer) {
     }
     // Here unless it restarted.
     let state = app.state::<Updates>();
-    *state.showing.lock().unwrap() = None;
+    *state.showing.lock().unwrap_or_else(|e| e.into_inner()) = None;
     state.asking.store(false, Ordering::SeqCst);
 }
 
 async fn install(app: &AppHandle, update: Update) {
     let state = app.state::<Updates>();
     if let Some(why) = (state.busy)(app) {
-        tell(app, "The update will wait", &format!("{why} {} will offer it again later.", app_name(app))).await;
+        let name = app_name(app);
+        tell(
+            app,
+            &tr("The update will wait", &[]),
+            &tr("{why} {app} will offer it again later.", &[("why", why.as_str()), ("app", name.as_str())]),
+        )
+        .await;
         return;
     }
     // Saves the page is holding back are written now (src/state.tsx), and again once the update is
@@ -324,7 +383,7 @@ async fn install(app: &AppHandle, update: Update) {
     let _ = app.emit_to("main", "flush", ());
     let progress = |stage, got, total| {
         let p = Progress { stage, got, total };
-        if let Some(shown) = state.showing.lock().unwrap().as_mut() {
+        if let Some(shown) = state.showing.lock().unwrap_or_else(|e| e.into_inner()).as_mut() {
             shown.progress = Some(p.clone());
         }
         let _ = app.emit_to("main", "update-progress", p);
@@ -341,18 +400,27 @@ async fn install(app: &AppHandle, update: Update) {
                     progress("downloading", got, total);
                 }
             },
-            || progress("installing", 0, None),
+            || {
+                progress("installing", 0, None);
+                // Windows' installer closes the app as it starts, so this is the last word: what
+                // quitting does is done now, as the restart below won't be reached there.
+                #[cfg(windows)]
+                {
+                    flush_and_wait(app);
+                    crate::before_quit(app);
+                }
+            },
         )
         .await;
     match done {
         Ok(()) => {
             progress("restarting", 0, None);
-            let _ = app.emit_to("main", "flush", ());
+            let a = app.clone();
+            let _ = tauri::async_runtime::spawn_blocking(move || flush_and_wait(&a)).await;
             crate::before_quit(app);
-            std::thread::sleep(Duration::from_millis(500));
             app.restart()
         }
-        Err(e) => tell(app, "The update didn't install", &e.to_string()).await,
+        Err(e) => tell(app, &tr("The update didn't install", &[]), &e.to_string()).await,
     }
 }
 

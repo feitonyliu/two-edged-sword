@@ -1,14 +1,14 @@
 [package]
 name = "two-edged-sword"
-version = "1.0.32"
-description = "A Bible study app for macOS that reads modules in e-Sword X's formats"
+version = "1.2.13"
+description = "A Bible study app for macOS and Windows that reads modules in e-Sword X's formats"
 authors = ["Wayne Davies"]
 license = "GPL-3.0-or-later"
 edition = "2021"
 
 [lib]
 name = "two_edged_sword_lib"
-# rlib only: this app is macOS-only, and each extra crate type is another full LTO link.
+# rlib only: each extra crate type is another full LTO link.
 crate-type = ["rlib"]
 
 # The binary name is what the Dock and Activity Monitor show in `tauri dev`.
@@ -23,21 +23,58 @@ tauri-build = { version = "2", features = [] }
 tauri = { version = "2", features = ["tray-icon", "image-png", "macos-private-api"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-rusqlite = { version = "0.40.2", features = ["bundled"] }
+rusqlite = { version = "0.41.1", features = ["bundled"] }
 chrono = { version = "0.4.45", default-features = false, features = ["clock", "std"] }
 tauri-plugin-window-state = "2"
 tauri-plugin-dialog = "2"
 tauri-plugin-opener = "2"
 tauri-plugin-notification = "2"
 tauri-plugin-updater = "2"
+# Waiting in async commands without holding a thread (Tauri's runtime is tokio).
+tokio = { version = "1", features = ["time"] }
+# Sync with the phone app over the home network (sync.rs): a small HTTP server, its Bonjour
+# announcement, and the pairing codes and tokens.
+tiny_http = "0.12"
+mdns-sd = "0.13"
+getrandom = "0.3"
+# Sync's encryption (sync_crypto.rs, shared with the phone app): SPAKE2 pairing with the code, then
+# AES-GCM with a key derived by HKDF.
+spake2 = "0.4"
+aes-gcm = "0.10"
+hkdf = "0.12"
+hmac = "0.12"
+base64 = "0.22"
+sha2 = "0.10"
+# One copy of the app at a time (lib.rs).
+tauri-plugin-single-instance = "2"
 # Ask ends a CLI and everything it started by signalling its process group.
+[target.'cfg(unix)'.dependencies]
 libc = "0.2"
-# AppKit and the rest: the app is macOS only (lib.rs refuses to build anywhere else).
+
+# Windows: the music files' tags (music_files.rs); spelling from Windows' spell checker and
+# grammar from Harper (grammar.rs, below); the media controls (media_win.rs),
+# Open at Login (login_win.rs), keeping the display awake, and snap layouts over the window's own
+# maximise button (snap_win.rs).
+[target.'cfg(windows)'.dependencies]
+lofty = "0.25"
+windows = { version = "0.62", features = ["Foundation", "Media", "Win32_Foundation", "Win32_Globalization", "Win32_Graphics_Gdi", "Win32_System_Com", "Win32_System_LibraryLoader", "Win32_System_Power", "Win32_System_Registry", "Win32_System_WinRT", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_WindowsAndMessaging"] }
+# Export as PDF through WebView2's PrintToPdf (pdf.rs), at tauri's own versions; the paper size
+# from the user's locale. One copy per session, settled before the builder (single_instance_win.rs).
+webview2-com = "0.39"
+windows-core = "0.62"
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Globalization", "Win32_Security", "Win32_System_DataExchange", "Win32_System_Threading", "Win32_UI_WindowsAndMessaging"] }
+
+# Grammar for the journal, on both (grammar.rs): Harper, which runs on the computer.
+[target.'cfg(any(windows, target_os = "macos"))'.dependencies]
+harper-core = { version = "3", default-features = false, features = ["concurrent"] }
+
+# AppKit and the rest: the app is macOS only. Elsewhere only the tests are built (lib.rs).
+[target.'cfg(target_os = "macos")'.dependencies]
 objc2 = "0.6"
 block2 = "0.6"
 objc2-media-player = { version = "0.3", default-features = false, features = ["std", "block2", "MPRemoteCommandCenter", "MPRemoteCommand", "MPRemoteCommandEvent", "MPNowPlayingInfoCenter", "MPMediaItem"] }
-objc2-foundation = { version = "0.3", default-features = false, features = ["std", "NSProcessInfo", "NSString", "NSValue", "NSArray", "NSRange", "NSDictionary", "NSURL"] }
-objc2-app-kit = { version = "0.3", default-features = false, features = ["std", "NSColor", "NSSpellChecker", "NSWindow", "NSResponder", "NSAppearance", "NSCursor"] }
+objc2-foundation = { version = "0.3", default-features = false, features = ["std", "NSProcessInfo", "NSString", "NSValue", "NSArray", "NSRange", "NSDictionary", "NSURL", "NSGeometry", "NSLocale", "objc2-core-foundation"] }
+objc2-app-kit = { version = "0.3", default-features = false, features = ["std", "NSColor", "NSSpellChecker", "NSWindow", "NSResponder", "NSAppearance", "NSCursor", "NSPrintInfo", "NSPrintOperation", "NSView"] }
 objc2-avf-audio = { version = "0.3", default-features = false, features = ["std", "AVSpeechSynthesis"] }
 
 # Thin LTO with parallel codegen units: incremental release builds in ~20s instead of minutes.
@@ -45,7 +82,10 @@ objc2-avf-audio = { version = "0.3", default-features = false, features = ["std"
 codegen-units = 16
 lto = "thin"
 opt-level = 3
-panic = "abort"
+# Not "abort": wry catches WKWebView's exception when it answers a request the web view has already
+# dropped (after iOS stops the page in the background), and that catch only works if it can unwind
+# through Rust frames. With abort, the app closed as it came back to the front.
+panic = "unwind"
 strip = true
 
 # `make dev` and `make check` rebuild constantly; debug info for every dependency is most of

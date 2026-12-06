@@ -11,10 +11,12 @@ import { useEffect, useRef, useState } from "react";
 import { api } from "./api";
 import { isDark } from "./dom";
 import { Icon } from "./icons";
+import { t } from "./i18n";
 import { onlineDevotionals } from "./plans";
 import { ReadingColumnTopbar, useEscExitsFocus } from "./ReadingColumn";
 import { useListenKey, usePlayer } from "./speech";
 import { Settings, useApp } from "./state";
+import { shortcut } from "./keys";
 
 /** Quiet time with audio: the online devotional to read aloud by itself once its page is ready
  *  (where it starts is known: OnlineDevotional.start), and what to do when it's read. */
@@ -70,10 +72,12 @@ export function InvertButton({ id }: { id: string }) {
     <button
       className={`ibtn ${on ? "on" : ""}`}
       type="button"
-      aria-label="Dark page"
+      aria-label={t("Dark page")}
       aria-pressed={on}
       title={
-        on ? "Inverted to look dark: click to show the page as the site made it" : "As the site made it: click to invert it to look dark"
+        on
+          ? t("Inverted to look dark: click to show the page as the site made it")
+          : t("As the site made it: click to invert it to look dark")
       }
       onClick={() => app.set({ webInvert: { ...app.settings.webInvert, [id]: !on } })}
     >
@@ -98,6 +102,21 @@ function useDark(): boolean {
   }, []);
   return dark;
 }
+
+// What the page (another site's) may send. Its paragraphs to read: a list of text, within bounds.
+const pickedParas = (v: unknown): string[] | null =>
+  Array.isArray(v) && v.length <= 5000 && v.every((p) => typeof p === "string" && p.length <= 50000) ? (v as string[]) : null;
+// The keys passed on from it: Space, Esc, the arrows, and ⌘ (Ctrl) with one of the app's shortcut keys.
+const CMD_KEYS = new Set([..."123456789kK,.[]=+-0pP\\"]);
+const pageKey = (k: unknown) => {
+  if (!k || typeof k !== "object") return null;
+  const o = k as Record<string, unknown>;
+  const key = typeof o.key === "string" ? o.key : "";
+  const mods = { metaKey: !!o.metaKey, ctrlKey: !!o.ctrlKey, shiftKey: !!o.shiftKey, altKey: !!o.altKey };
+  const ok =
+    key === " " || key === "Escape" || key === "ArrowLeft" || key === "ArrowRight" || ((mods.metaKey || mods.ctrlKey) && CMD_KEYS.has(key));
+  return ok ? { key, ...mods } : null;
+};
 
 export function WebPage({ focus, setFocus }: { focus: boolean; setFocus: (f: boolean) => void }) {
   const app = useApp();
@@ -138,10 +157,27 @@ export function WebPage({ focus, setFocus }: { focus: boolean; setFocus: (f: boo
   const invert = dark && inverts(app.settings, doc.module);
   const listen = () => {
     if (reading) return player.toggle();
-    if (!picking) app.toast("Click where you want the reading to start");
+    if (!picking) app.toast(t("Click where you want the reading to start"));
     setPicking(!picking);
   };
   useListenKey(listen);
+  // Space plays and pauses, as in the other readers (the page sends it here when it has the keyboard).
+  useEffect(() => {
+    const k = (e: KeyboardEvent) => {
+      if (
+        e.key !== " " ||
+        e.metaKey ||
+        e.ctrlKey ||
+        e.altKey ||
+        (e.target as HTMLElement)?.closest?.("input, textarea, select, [contenteditable]")
+      )
+        return;
+      e.preventDefault();
+      listen();
+    };
+    window.addEventListener("keydown", k);
+    return () => window.removeEventListener("keydown", k);
+  });
   useEffect(() => post({ pick: picking }), [picking]);
   useEffect(() => post({ zoom }), [zoom]);
   useEffect(() => post({ colors: readingColors(invert, dark), invert }), [invert, dark]);
@@ -158,15 +194,17 @@ export function WebPage({ focus, setFocus }: { focus: boolean; setFocus: (f: boo
         const auto = m.auto && autoRead?.id === doc.module ? autoRead : null;
         if (m.auto && !auto) return;
         autoRead = null;
-        if (Array.isArray(m.picked) && m.picked.length)
-          player.playDoc(doc.module, doc.title, m.picked.map(String), 0, "devotional", { url, onEnd: auto?.onEnd });
+        const paras = pickedParas(m.picked);
+        if (paras?.length) player.playDoc(doc.module, doc.title, paras, 0, "devotional", { url, onEnd: auto?.onEnd });
       } else if (m.cancel) {
         setPicking(false);
         if (m.auto) autoRead = null;
       } else if (m.key) {
-        // A key pressed in the page: the app's shortcuts work there too.
-        if (m.key.key === "Escape" && picking) setPicking(false);
-        else window.dispatchEvent(new KeyboardEvent("keydown", { ...m.key, bubbles: true, cancelable: true }));
+        // A key pressed in the page: the app's shortcuts work there too (only those: the page is another site's).
+        const key = pageKey(m.key);
+        if (!key) return;
+        if (key.key === "Escape" && picking) setPicking(false);
+        else window.dispatchEvent(new KeyboardEvent("keydown", { ...key, bubbles: true, cancelable: true }));
       }
     };
     window.addEventListener("message", onMsg);
@@ -186,28 +224,34 @@ export function WebPage({ focus, setFocus }: { focus: boolean; setFocus: (f: boo
       <button
         className={`ibtn ${picking || reading ? "on" : ""}`}
         type="button"
-        aria-label="Listen"
+        aria-label={t("Listen")}
         aria-pressed={picking || reading}
-        title={
+        title={shortcut(
           reading
-            ? "Pause or carry on reading (Space · ⌘P)"
+            ? t("Pause or carry on reading (Space · ⌘P)")
             : picking
-              ? "Click the page where reading should start · esc to cancel"
-              : "Listen: then click the page where reading should start (⌘P)"
-        }
+              ? t("Click the page where reading should start · esc to cancel")
+              : t("Listen: then click the page where reading should start (⌘P)"),
+        )}
         onClick={listen}
       >
         <Icon name="speaker" />
       </button>
       <InvertButton id={doc.module} />
-      <button className="ibtn" type="button" aria-label="Reload" title="Reload the page" onClick={() => setReload((n) => n + 1)}>
+      <button className="ibtn" type="button" aria-label={t("Reload")} title={t("Reload the page")} onClick={() => setReload((n) => n + 1)}>
         <Icon name="refresh" />
       </button>
-      <button className="ibtn" type="button" aria-label="Open in window" title="Open in a window of its own" onClick={openWindow}>
+      <button className="ibtn" type="button" aria-label={t("Open in window")} title={t("Open in a window of its own")} onClick={openWindow}>
         <Icon name="export" />
       </button>
       {!focus && (
-        <button className="ibtn" type="button" aria-label="Focus mode" title="Focus mode (⌘.)" onClick={() => setFocus(true)}>
+        <button
+          className="ibtn"
+          type="button"
+          aria-label={t("Focus mode")}
+          title={shortcut(t("Focus mode (⌘.)"))}
+          onClick={() => setFocus(true)}
+        >
           <Icon name="focus" />
         </button>
       )}
@@ -221,7 +265,7 @@ export function WebPage({ focus, setFocus }: { focus: boolean; setFocus: (f: boo
         style={{ display: "flex", flexDirection: "column", flex: "1 1 auto", minHeight: 0, padding: focus ? "0 10% 0" : "0 40px 0 36px" }}
       >
         <div style={{ padding: "18px 0 14px" }}>
-          <div className="label">Online devotional</div>
+          <div className="label">{t("Online devotional")}</div>
           <h1 data-quiet-anchor style={{ margin: "6px 0 0", font: "500 30px/1.15 var(--display)" }}>
             {doc.title}
           </h1>
@@ -234,6 +278,8 @@ export function WebPage({ focus, setFocus }: { focus: boolean; setFocus: (f: boo
             key={`${url}#${reload}`}
             src={url}
             title={doc.title}
+            // Scripts (and frame.js) run and the site keeps its own origin, but it can't take the app's window elsewhere.
+            sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
             onLoad={() => {
               setLoaded(`${url}#${reload}`);
               post({ zoom, pick: picking, colors: readingColors(invert, dark), invert, follow, start: start(), still: !!site?.still });
@@ -250,7 +296,7 @@ export function WebPage({ focus, setFocus }: { focus: boolean; setFocus: (f: boo
           {loaded !== `${url}#${reload}` && (
             <div
               role="status"
-              aria-label={`Loading ${doc.title}`}
+              aria-label={t("Loading {title}", { title: doc.title })}
               style={{
                 position: "absolute",
                 inset: 0,
@@ -263,7 +309,7 @@ export function WebPage({ focus, setFocus }: { focus: boolean; setFocus: (f: boo
               }}
             >
               <span className="spinner" style={{ width: 28, height: 28, borderWidth: 3 }} />
-              <span className="n">Loading {doc.title}…</span>
+              <span className="n">{t("Loading {title}…", { title: doc.title })}</span>
             </div>
           )}
         </div>

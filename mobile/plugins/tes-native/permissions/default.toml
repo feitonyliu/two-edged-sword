@@ -1,0 +1,23 @@
+[default]
+description = "Everything the phone app uses"
+permissions = [
+  "allow-allow-rotation",
+  "allow-speak",
+  "allow-speech-pause",
+  "allow-speech-resume",
+  "allow-speech-stop",
+  "allow-speech-sleep",
+  "allow-voices",
+  "allow-bundled-dir",
+  "allow-inbox-dir",
+  "allow-pick-modules",
+  "allow-discover",
+  "allow-say",
+  "allow-voice-for",
+  "allow-speech-settings",
+  "allow-tap",
+  "allow-splash-drawn",
+  "allow-open-web",
+  "allow-register-listener",
+  "allow-remove-listener",
+]

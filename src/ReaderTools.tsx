@@ -5,6 +5,7 @@
 // toolbar, ⌘C for the selection, and the hints along the foot of focus mode.
 
 import { useEffect, useRef } from "react";
+import { t } from "./i18n";
 import { HL_COLOURS, HlColor } from "./state";
 
 export const HL_DOT: Record<HlColor, string> = {
@@ -17,9 +18,19 @@ export const HL_DOT: Record<HlColor, string> = {
   purple: "#c1a9e3",
   grey: "#aab3bf",
 };
+/** Built while rendering: a module-level table calling t() would freeze English. */
+const hlNames = (): Record<HlColor, string> => ({
+  red: t("Red"),
+  orange: t("Orange"),
+  yellow: t("Yellow"),
+  green: t("Green"),
+  teal: t("Teal"),
+  blue: t("Blue"),
+  purple: t("Purple"),
+  grey: t("Grey"),
+});
 /** A highlight colour's name in the pickers: the user's name for it (Settings › Highlights), or the colour. */
-export const hlLabel = (c: HlColor, names: Partial<Record<HlColor, string>> | undefined) =>
-  names?.[c]?.trim() || c[0].toUpperCase() + c.slice(1);
+export const hlLabel = (c: HlColor, names: Partial<Record<HlColor, string>> | undefined) => names?.[c]?.trim() || hlNames()[c];
 
 /** The colour dots at the start of a selection's toolbar, and the name of the one it has, when the user named it. */
 export function HighlightDots({
@@ -38,7 +49,7 @@ export function HighlightDots({
           key={c}
           type="button"
           className="dot"
-          aria-label={`Highlight: ${hlLabel(c, names)}`}
+          aria-label={t("Highlight: {name}", { name: hlLabel(c, names) })}
           title={hlLabel(c, names)}
           aria-pressed={current === c}
           style={{ background: HL_DOT[c], outline: current === c ? "2px solid var(--vt-ring)" : undefined }}
@@ -100,11 +111,11 @@ export function FocusHints({ click }: { click: string }) {
       <span>{click}</span>
       <span>·</span>
       <span>
-        <span className="kbd">space</span> listen
+        <span className="kbd">space</span> {t("listen")}
       </span>
       <span>·</span>
       <span>
-        <span className="kbd">←</span> <span className="kbd">→</span> chapters
+        <span className="kbd">←</span> <span className="kbd">→</span> {t("chapters")}
       </span>
     </div>
   );

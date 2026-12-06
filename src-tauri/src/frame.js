@@ -1,11 +1,12 @@
 // Run in every frame of the main window, it does something only in an online devotional's page,
-// framed in the reading column (src/WebPage.tsx), and only when the app asks: the app can't reach
+// framed in the reading column (src/WebPage.tsx; on the phone, mobile/src/WebPage.tsx), and only when the app asks: the app can't reach
 // into a page from another site, but it can post it messages. It sets the page's text size, lets
 // a click on the page say where to start reading it aloud, and marks the paragraph and word being
 // read. ⌘ keys and Escape pressed in the page go to the app, so its shortcuts work there too.
 (() => {
   if (window.top === window || window.parent !== window.top) return;
-  const APP = ["tauri://localhost", "http://tauri.localhost", "http://localhost:1430"];
+  // The desktop app and the phone app (mobile/), built and in development.
+  const APP = ["tauri://localhost", "http://tauri.localhost", "http://localhost:1430", "http://localhost:1432"];
   let app = null; // the app's origin, once it has written
   const tell = (m) => app && window.parent.postMessage({ tes: true, ...m }, app);
   const SKIP =
@@ -191,13 +192,14 @@
     document.documentElement.classList.toggle("tes-dark", on);
     if (on) pictures();
   };
-  // Pictures that arrive later (a page that loads them as it's read).
+  // Pictures that arrive later (a page that loads them as it's read). The document is watched, not
+  // its root: WebView2 (Windows) runs this before the root element exists.
   new MutationObserver((ms) => {
     if (dark && ms.some((m) => m.target !== layer)) {
       clearTimeout(darken.t);
       darken.t = setTimeout(pictures, 300);
     }
-  }).observe(document.documentElement, { childList: true, subtree: true });
+  }).observe(document, { childList: true, subtree: true });
   // A site whose address can't say the day: on the page the app opened (not the one it leads to),
   // the first link to a day's reading is followed, once the page has made its links.
   const go = ({ from, href }) => {
@@ -331,7 +333,10 @@
   addEventListener(
     "keydown",
     (e) => {
-      if (!app || !(e.metaKey || e.key === "Escape")) return;
+      // Space too, as in the app's readers it plays and pauses the reading (not while typing in the page).
+      const space = e.key === " " && !e.ctrlKey && !e.altKey && !e.target.closest?.("input, textarea, select, [contenteditable]");
+      if (!app || !(e.metaKey || e.key === "Escape" || space)) return;
+      if (space) e.preventDefault();
       if (e.key === "Escape" && picking) pick(false);
       if (e.metaKey && ["=", "+", "-", "0"].includes(e.key)) e.preventDefault();
       tell({ key: { key: e.key, metaKey: e.metaKey, shiftKey: e.shiftKey, altKey: e.altKey, ctrlKey: e.ctrlKey } });

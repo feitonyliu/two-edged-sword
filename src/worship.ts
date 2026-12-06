@@ -11,7 +11,9 @@
 import { api, MusicTrack } from "./api";
 import { askOnce } from "./Ask";
 import { assistantModels, assistantReady, pickModel } from "./assistant";
+import { t } from "./i18n";
 import { today, ymd } from "./plans";
+import { isMac } from "./keys";
 
 /** Genres that hold worship music, as the Music app and the stores name them. */
 const WORSHIP = /christian|gospel|worship|praise|religious|inspirational|ccm|messianic/i;
@@ -132,13 +134,34 @@ function kept(key: string, pick: () => Promise<Picked>, fresh = false): Promise<
 
 const nSongs = (n: number) => `${n} worship song${n === 1 ? "" : "s"}`;
 
+/** Praise (upbeat, celebrating God) or worship (slower, quieter, close to Him); none for either. The
+ *  library doesn't say which a song is, so the assistant tells them apart from what it knows of them. */
+export type SongStyle = "praise" | "worship";
+
+/** What kind of song to choose, as the prompt asks for it. */
+const SUITS: Record<SongStyle | "either", string> = {
+  either: "that suit worship (not upbeat rock or songs about something else)",
+  praise:
+    "that are praise songs: upbeat and joyful, celebrating who God is and what He has done, with a lively tempo (not slow, quiet worship songs, and not songs about something else)",
+  worship:
+    "that are worship songs: slower and reflective, quiet and close to God, surrendering and adoring (not upbeat, fast praise songs, and not songs about something else)",
+};
+
 /** `n` songs for a Quiet time reading `about` (its parts, "John 3", "My Utmost for His Highest"),
  *  leaving out the songs in `avoid` (by id). */
-export function pickSongs(n: number, about: string[], when: "before" | "after", model: string, avoid: string[] = []): Promise<Picked> {
-  const key = JSON.stringify([n, about, when, avoid, today().toDateString()]);
-  const ask = `Choose ${nSongs(n)} for someone's quiet time with God, to play ${when === "before" ? "before their reading, preparing their heart for it" : "after their reading, as a response to it"}.
+export function pickSongs(
+  n: number,
+  about: string[],
+  when: "before" | "after",
+  model: string,
+  avoid: string[] = [],
+  style?: SongStyle,
+): Promise<Picked> {
+  const key = JSON.stringify([n, about, when, avoid, style ?? "", today().toDateString()]);
+  const kind = `${style ?? "worship"} song${n === 1 ? "" : "s"}`;
+  const ask = `Choose ${n} ${kind} for someone's quiet time with God, to play ${when === "before" ? "before their reading, preparing their heart for it" : "after their reading, as a response to it"}.
 Today they are reading: ${about.join("; ")}.`;
-  return kept(key, () => choose(n, ask, ["these passages", "today's reading"], model, new Set(avoid), true));
+  return kept(key, () => choose(n, ask, ["these passages", "today's reading"], model, new Set(avoid), true, SUITS[style ?? "either"]));
 }
 
 /** `n` songs to play while reading a chapter: `about` names it ("Romans 8", or a book's chapter),
@@ -150,10 +173,18 @@ export function pickChapterSongs(n: number, about: string, text: string, model: 
   const ask = `Choose ${nSongs(n)} to play for someone reading ${about}.${opening ? `\nIt begins:\n"""\n${opening}\n"""` : ""}`;
   return kept(
     JSON.stringify(["chapter", n, about]),
-    () => choose(n, ask, ["this chapter", "this chapter"], model, new Set(), false),
+    () =>
+      choose(n, ask, ["this chapter", "this chapter"], model, new Set(), false).then((p) => {
+        if (!p.note) for (const t of p.songs) chapterPicked.add(t.id);
+        return p;
+      }),
     fresh,
   );
 }
+
+/** The songs the assistant chose for chapters this session: left out of the next chapter's
+ *  choice (while enough remain), so one song that fits most chapters isn't chosen for them all. */
+const chapterPicked = new Set<string>();
 
 /** Screenshot mode: the songs a scene gives, instead of asking the assistant. */
 let sceneChapterSongs: Picked | null = null;
@@ -165,21 +196,37 @@ export const setChapterPlaying = (s: Song[]) => (chapterPlaying = s);
 
 /** Asks the assistant to choose: `ask` says what for, `it` names the reading as the songs should
  *  fit it and as the intro describes it. With `rest`, songs played lately are left out. */
-async function choose(n: number, ask: string, it: [string, string], model: string, avoid: Set<string>, rest: boolean): Promise<Picked> {
+async function choose(
+  n: number,
+  ask: string,
+  it: [string, string],
+  model: string,
+  avoid: Set<string>,
+  rest: boolean,
+  suit = SUITS.either,
+): Promise<Picked> {
   const library = (await worshipSongs()).filter((t) => !avoid.has(t.id));
-  if (!library.length) throw new Error("No worship songs in your Music library (Christian, gospel or worship genres).");
+  if (!library.length)
+    throw new Error(
+      isMac
+        ? t("No worship songs in your Music library (Christian, gospel or worship genres).")
+        : t("No worship songs in your Music folder (Christian, gospel or worship genres)."),
+    );
   // Leaving out what was played lately, unless that leaves too few.
-  const recent = rest ? await recentlyPlayed() : new Set<string>();
+  const recent = rest ? await recentlyPlayed() : chapterPicked;
   const rested = library.filter((t) => !recent.has(t.id) && !recent.has(songKey(t)));
   const all = rested.length >= n ? rested : library;
   const take = (xs: MusicTrack[]) => xs.slice(0, n).map(({ id, name, artist }) => ({ id, name, artist }));
   const random = (note: string): Picked => ({ songs: take(shuffled(all)), note });
   await assistantReady();
   const models = assistantModels();
-  if (!models.length) return random("Chosen at random: no AI assistant is set up.");
-  const list = all.map((t, i) => `${i + 1}. ${t.name} — ${t.artist}`).join("\n");
+  if (!models.length) return random(t("Chosen at random: no AI assistant is set up."));
+  // In a new order each time: an assistant favours what comes first in a list, so a library in a
+  // fixed order would have it choosing the same songs again and again.
+  const order = shuffled(all);
+  const list = order.map((t, i) => `${i + 1}. ${t.name} — ${t.artist}`).join("\n");
   const prompt = `${ask}
-Choose songs whose words and themes fit what ${it[0]} ${it[0] === "this chapter" ? "is" : "are"} about, and that suit worship (not upbeat rock or songs about something else). Choose only from the numbered list below, which is their own music library.
+Choose songs whose words and themes fit what ${it[0]} ${it[0] === "this chapter" ? "is" : "are"} about, and ${suit}. Choose only from the numbered list below, which is their own music library. Many of them fit most readings, so choose the ones that fit this one best rather than the most familiar.
 Reply with only JSON, and nothing else, in this form:
 {"intro": "one or two sentences on what ${it[1]} is about and how the songs answer it", "songs": [{"n": 12, "why": "one sentence on how this song relates to the reading"}]}
 with the songs in the order to play them. Speak to the reader as "you", warmly and plainly; name passages, not verse numbers alone.
@@ -190,16 +237,16 @@ ${list}`;
     const r = readAnswer(answer);
     const seen = new Set<number>();
     const songs = r.songs
-      .filter((x) => all[x.n - 1] && !seen.has(x.n) && seen.add(x.n))
+      .filter((x) => order[x.n - 1] && !seen.has(x.n) && seen.add(x.n))
       .slice(0, n)
       .map(({ n: k, why }) => {
-        const { id, name, artist } = all[k - 1];
+        const { id, name, artist } = order[k - 1];
         return { id, name, artist, why };
       });
-    if (!songs.length) return random("Chosen at random: the assistant's answer couldn't be read.");
+    if (!songs.length) return random(t("Chosen at random: the assistant's answer couldn't be read."));
     return { songs, intro: r.intro };
   } catch (e) {
-    return random(`Chosen at random: ${e instanceof Error ? e.message : e}`);
+    return random(t("Chosen at random: {reason}", { reason: e instanceof Error ? e.message : String(e) }));
   }
 }
 

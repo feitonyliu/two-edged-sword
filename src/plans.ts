@@ -6,6 +6,8 @@
 // follows the date, while the Psalm and the other chapter move on each time a day is read.
 
 import { book, BOOKS, isApocrypha, psalmLabel, Ref } from "./bible";
+import { intlLocale, t } from "./i18n";
+import { bookName } from "./booknames";
 
 /** One passage: whole chapters (c..c2), or a verse range when v is set. */
 export interface Part {
@@ -39,10 +41,14 @@ export interface SequencePlan {
   worship?: Worship;
   /** A closing verse, chosen by the assistant to wrap up the day's Quiet time (closing.ts). */
   closing?: boolean;
+  /** Pray through the prayer list at the start of Quiet time. */
+  prayer?: boolean;
   /** Parts of the current day ticked off so far (see progressKey). */
   progress?: Progress;
   /** A favourite passage read every day, at the very end of Quiet time (after the closing verse). */
   finale?: Part;
+  /** Quiet time's steps, in order (planSteps); absent for the order made from the settings above. */
+  steps?: PlanStep[];
   active: boolean;
 }
 
@@ -86,12 +92,76 @@ export interface PpoPlan {
   /** Songs from the Music library, chosen for the day's reading; absent for none. */
   worship?: Worship;
   closing?: boolean;
+  prayer?: boolean;
   finale?: Part;
+  steps?: PlanStep[];
   progress?: Progress;
   active: boolean;
 }
 
 export type Plan = SequencePlan | PpoPlan;
+
+/** One step of Quiet time, as the user lays them out: any of them, as many as wanted, in any order. */
+export type PlanStep = { id: string } &
+  /** Pray through the prayer list. */
+  (
+    | { kind: "prayer" }
+    /** Songs from the Music library chosen for the day's reading, different in each Worship step: praise
+     *  songs, worship songs, or (with no style) either. */
+    | { kind: "worship"; songs: number; style?: "praise" | "worship" }
+    /** The day's reading from the plan: one of its parts (0 for the first), or with none all those no
+     *  other Reading step has. Parts no step has are read after the last Reading step. */
+    | { kind: "reading"; part?: number }
+    /** A devotional's reading for the day: an e-Sword module's id, or an online one's. */
+    | { kind: "devotional"; devotional: string }
+    /** A verse chosen by the assistant to gather up the day (closing.ts). */
+    | { kind: "closing" }
+    /** A favourite passage, read every day. */
+    | { kind: "passage"; passage: Part }
+    /** A quiet pause, timed. */
+    | { kind: "still"; minutes: number }
+  );
+export type StepKind = PlanStep["kind"];
+
+/** A new step's id. */
+export const stepId = () => `st${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
+
+/** Quiet time's steps: the plan's own, or for a plan from before they could be laid out, the order its
+ *  settings made: prayer, songs, the reading, devotionals, songs, closing verse, favourite passage. */
+export function planSteps(p: Plan): PlanStep[] {
+  if (p.steps) return p.steps;
+  const w = worshipCounts(p.worship);
+  const out: PlanStep[] = [];
+  if (p.prayer) out.push({ id: "prayer", kind: "prayer" });
+  if (w.before) out.push({ id: "worship", kind: "worship", songs: w.before });
+  out.push({ id: "reading", kind: "reading" });
+  for (const d of p.devotionals ?? []) out.push({ id: `dev-${d}`, kind: "devotional", devotional: d });
+  if (w.after) out.push({ id: "worship-after", kind: "worship", songs: w.after });
+  if (p.closing) out.push({ id: "closing", kind: "closing" });
+  if (p.finale) out.push({ id: "finale", kind: "passage", passage: p.finale });
+  return out;
+}
+
+/** The plan with these steps. The settings they replace are kept to match, for an older app reading
+ *  the plan (synced from this one): its devotionals, prayer, songs before and after the first reading,
+ *  closing verse and favourite passage. */
+export function withSteps(p: Plan, steps: PlanStep[]): Plan {
+  const first = steps.findIndex((x) => x.kind === "reading");
+  const songs = (before: boolean) =>
+    steps.reduce((n, x, i) => n + (x.kind === "worship" && (first < 0 || i < first) === before ? x.songs : 0), 0);
+  const before = songs(true),
+    after = songs(false);
+  const passage = steps.find((x) => x.kind === "passage");
+  return {
+    ...p,
+    steps,
+    devotionals: steps.flatMap((x) => (x.kind === "devotional" ? [x.devotional] : [])),
+    prayer: steps.some((x) => x.kind === "prayer") || undefined,
+    closing: steps.some((x) => x.kind === "closing") || undefined,
+    worship: before || after ? { before, after } : undefined,
+    finale: passage?.kind === "passage" ? passage.passage : undefined,
+  };
+}
 
 // ---------- dates ----------
 
@@ -115,8 +185,8 @@ export const today = (at = Date.now()) => {
   return d;
 };
 export const fmtDay = (d: Date, opts: Intl.DateTimeFormatOptions = { weekday: "short", day: "numeric", month: "short" }) =>
-  d.toLocaleDateString("en-GB", opts);
-export const fmtLong = (d: Date) => d.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+  d.toLocaleDateString(intlLocale(), opts);
+export const fmtLong = (d: Date) => d.toLocaleDateString(intlLocale(), { weekday: "long", day: "numeric", month: "long", year: "numeric" });
 
 /** The calendar date of plan day i. */
 export function dateOf(p: SequencePlan, i: number): Date {
@@ -172,7 +242,7 @@ export function partRef(x: Part): Ref {
 }
 
 export function partLabel(x: Part): string {
-  const b = book(x.b).name;
+  const b = bookName(x.b);
   if (x.v) {
     if (x.c2 && x.c2 !== x.c) return `${b} ${x.c}:${x.v}–${x.c2}:${x.v2}`;
     return `${b} ${x.c}:${x.v}${x.v2 && x.v2 !== x.v ? "–" + x.v2 : ""}`;
@@ -536,7 +606,7 @@ export function todayFor(p: Plan): Today {
     }
     return {
       label: parts.map((x) => psalmLabel(partLabel(x))).join(" · "),
-      progress: done ? "read today" : `day ${p.doneDates.length + 1}`,
+      progress: done ? t("read today") : t("day {n}", { n: p.doneDates.length + 1 }),
       pct: Math.round((pos / total) * 100),
       parts,
     };
@@ -545,8 +615,8 @@ export function todayFor(p: Plan): Today {
   const idx = i < 0 ? p.days.length - 1 : i;
   const parts = p.days[idx] ?? [];
   return {
-    label: i < 0 ? "Finished" : dayLabel(parts),
-    progress: `day ${idx + 1} of ${p.days.length}`,
+    label: i < 0 ? t("Finished") : dayLabel(parts),
+    progress: t("day {n} of {total}", { n: idx + 1, total: p.days.length }),
     pct: Math.round((p.done.length / p.days.length) * 100),
     parts,
   };
