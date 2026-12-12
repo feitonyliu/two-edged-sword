@@ -21,6 +21,18 @@ updates:
     ignore:
       - dependency-name: windows-core
       - dependency-name: webview2-com
+      - dependency-name: windows
+      - dependency-name: windows-sys
+      # Sync's encryption (sync_crypto.rs, and the phone's): a new major version changes its calls, and
+      # is taken by hand, with both apps tested against each other.
+      - dependency-name: aes-gcm
+        update-types: ["version-update:semver-major"]
+      - dependency-name: hkdf
+        update-types: ["version-update:semver-major"]
+      - dependency-name: hmac
+        update-types: ["version-update:semver-major"]
+      - dependency-name: sha2
+        update-types: ["version-update:semver-major"]
     groups:
       cargo:
         patterns: ["*"]

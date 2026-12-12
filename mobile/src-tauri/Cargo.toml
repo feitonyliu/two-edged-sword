@@ -19,7 +19,7 @@ tauri = { version = "2", features = [] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 # The same SQLite as the desktop app: the module readers are shared with it (src/lib.rs).
-rusqlite = { version = "0.41.1", features = ["bundled"] }
+rusqlite = { version = "0.43.0", features = ["bundled"] }
 chrono = { version = "0.4.45", default-features = false, features = ["clock", "std"] }
 # Downloading modules (lib.rs): plain blocking HTTPS with rustls (the pager app's lesson: Android has no
 # OpenSSL for native-tls), gunzipped and checked as they arrive.
@@ -37,7 +37,7 @@ spake2 = "0.4"
 aes-gcm = "0.10"
 hkdf = "0.12"
 hmac = "0.12"
-base64 = "0.22"
+base64 = "0.23"
 
 [profile.release]
 codegen-units = 16

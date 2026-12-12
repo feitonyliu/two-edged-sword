@@ -55,8 +55,7 @@ pub fn build(app: &AppHandle) -> tauri::Result<()> {
     #[cfg(not(target_os = "macos"))]
     let icon = tauri::image::Image::from_bytes(include_bytes!("../icons/64x64.png"))?;
     TrayIconBuilder::with_id(ID)
-        .icon(icon)
-        .icon_as_template(cfg!(target_os = "macos"))
+        .icon_templated(icon)
         .tooltip("Two-edged Sword")
         .on_tray_icon_event(|tray, ev| {
             if let TrayIconEvent::Click { button_state: MouseButtonState::Up, rect, .. } = ev {
