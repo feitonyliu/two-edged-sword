@@ -25,7 +25,6 @@ import {
   STEP_KINDS,
   StepKind,
   stepMinutes as minutesOf,
-  stepName,
   type StepNames,
   stepNote as sharedNote,
   today,
@@ -38,7 +37,7 @@ import {
   withSteps,
 } from "./plans";
 import { prayingNow } from "./prayer";
-import { pn, t } from "./i18n";
+import { intlLocale, pn, t } from "./i18n";
 import { useApp } from "./state";
 import { InvertButton, inverts } from "./WebPage";
 import { HL_DOT } from "./ReaderTools";
@@ -62,16 +61,30 @@ const ORDER: StepKind[] = ["prayer", "worship", "reading", "devotional", "closin
 
 type Names = StepNames;
 
+/** A step's name in the list: plans.ts's, in the interface's language. */
+function stepName(x: PlanStep, n: Names): string {
+  if (x.kind === "reading") return x.part === undefined ? t("Today's reading") : (n.parts[x.part] ?? t("Reading {n}", { n: x.part + 1 }));
+  if (x.kind === "devotional") return n.devotional(x.devotional);
+  if (x.kind === "worship" && x.style === "praise") return t("Praise");
+  return t(STEP_KINDS[x.kind].name);
+}
+
 /** The line under a step's name. */
 function stepNote(x: PlanStep, n: Names & { points: number; noReading: boolean }): string {
-  // The same on the phone (plans.ts), but for where the songs and the verse come from.
+  // The same on the phone (plans.ts), but for where the songs and the verse come from, and in the
+  // interface's language.
   if ((x.kind === "worship" || x.kind === "closing") && n.noReading) return t("Needs a Reading step to choose from");
+  if (x.kind === "prayer")
+    return n.points ? pn(n.points, "Pray through {n} point", "Pray through {n} points") : t("Your prayer list is empty");
+  if (x.kind === "reading")
+    return x.part === undefined ? n.parts.join(" · ") || t("Today's chapters") : t("Today's reading {n}", { n: x.part + 1 });
+  if (x.kind === "still") return pn(x.minutes, "{n} minute of quiet", "{n} minutes of quiet");
   const shared = sharedNote(x, n);
   if (shared) return shared;
   if (x.kind === "worship")
     return t("{n} {style}{songs} for today's reading", {
       n: x.songs,
-      style: x.style ? `${x.style} ` : "",
+      style: x.style ? `${(x.style === "praise" ? t("Praise") : t("Worship")).toLocaleLowerCase(intlLocale())} ` : "",
       songs: x.songs === 1 ? t("song") : t("songs"),
     });
   return x.kind === "closing" ? t("Chosen for today's reading") : "";
