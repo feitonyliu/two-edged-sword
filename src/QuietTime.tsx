@@ -1083,7 +1083,11 @@ function ClosingCard({
           <Icon name="x" />
         </button>
       </div>
-      {picked.why && <p style={{ margin: 0, font: "400 15px/1.55 var(--serif)" }}>{picked.why}</p>}
+      {picked.why && (
+        <p dir="auto" style={{ margin: 0, font: "400 15px/1.55 var(--serif)" }}>
+          {picked.why}
+        </p>
+      )}
       {picked.note && (
         <div className="hint" style={{ fontSize: 12.5 }}>
           {picked.note}

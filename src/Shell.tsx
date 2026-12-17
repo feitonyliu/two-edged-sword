@@ -180,7 +180,9 @@ export function Sidebar() {
                 }}
               >
                 <Icon name="library" size={13} style={{ color: "var(--muted)", flexShrink: 0 }} />
-                <span className="t">{r.doc.title}</span>
+                <span className="t" dir="auto">
+                  {r.doc.title}
+                </span>
                 <span className="r">{ago(r.at)}</span>
                 {remove(t("Remove from Recent"), () => app.removeRecent(r))}
               </button>
@@ -332,7 +334,8 @@ export function Topbar({ children, right }: { children?: ReactNode; right?: Reac
   );
 }
 
-export function RefButton({ onClick }: { onClick: () => void }) {
+/** The passage button in the top bar; `onClick` gets where it is, for the picker to open under it. */
+export function RefButton({ onClick }: { onClick: (at: DOMRect) => void }) {
   const { loc } = useApp();
   const r = { book: loc.book, chapter: loc.chapter, verse: loc.verse, to: loc.to };
   const apo = isApocrypha(loc.book, loc.chapter);
@@ -342,7 +345,7 @@ export function RefButton({ onClick }: { onClick: () => void }) {
       type="button"
       style={{ fontWeight: 600 }}
       title={apo ? t("Apocrypha · Go to a book, chapter or verse") : t("Go to a book, chapter or verse")}
-      onClick={onClick}
+      onClick={(e) => onClick(e.currentTarget.getBoundingClientRect())}
     >
       {fmtRefUI(r)}
       <Icon name="down" className="sm" style={{ color: "var(--muted)" }} />

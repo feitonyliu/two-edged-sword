@@ -8,7 +8,7 @@ import { apocryphaName, BookSizes, fmtRef, isApocrypha, Ref, sectionOf, stepChap
 import { alignStrongs, EDITIONS, isOriginal, kjvGloss, plainText, Token, tokenize, variantSource } from "./esword";
 import { SongsButton } from "./ChapterSongs";
 import { Icon, Pause, Play } from "./icons";
-import { intlLocale, pn, t } from "./i18n";
+import { bidiIsolate, intlLocale, pn, t } from "./i18n";
 import { BibleSelect, RefButton, SearchField, Topbar } from "./Shell";
 import { useListenKey, usePlayer, voiceOnline, voicesFor } from "./speech";
 import { DictAt, HL_COLOURS, HlColor, hlName, READ_SIZE, useApp, vkey } from "./state";
@@ -667,7 +667,7 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
     </div>
   );
 
-  const dir = bmod?.rtl ? "rtl" : undefined;
+  const dir = bmod?.rtl ? "rtl" : "ltr";
   // A chapter, or the verse asked for, that this Bible doesn't have: say so, and why if it can be told.
   const loaded = loadedAt === `${bible}/${loc.book}/${loc.chapter}`;
   const place = `${bookName(loc.book)} ${loc.chapter}`;
@@ -889,7 +889,7 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
             </div>
           }
         >
-          <RefButton onClick={() => setPicker(document.activeElement?.getBoundingClientRect() ?? new DOMRect(300, 40, 100, 20))} />
+          <RefButton onClick={setPicker} />
           <BibleSelect value={bible} onChange={(id) => app.set({ bible: id })} />
           {(() => {
             // Back to the default translation from Settings; there all along, greyed out when it's the one showing.
@@ -1527,12 +1527,12 @@ export function VoiceSelect({ lang }: { lang?: "he" | "el" | "la" } = {}) {
     off = rest.filter((v) => !voiceOnline(v));
   const opt = (v: Voice) => (
     <option key={v.id} value={v.id}>
-      {label(v)}
+      {bidiIsolate(label(v))}
     </option>
   );
   return (
     <label className="btn" style={{ position: "relative", justifyContent: "space-between", width: "100%" }}>
-      <span style={{ overflow: "hidden", textOverflow: "ellipsis" }}>{shown}</span>
+      <bdi style={{ overflow: "hidden", textOverflow: "ellipsis" }}>{shown}</bdi>
       <Icon name="down" className="sm" style={{ color: "var(--muted)" }} />
       <select
         aria-label={lang === "he" ? t("Hebrew voice") : lang === "el" ? t("Greek voice") : lang === "la" ? t("Latin voice") : t("Voice")}

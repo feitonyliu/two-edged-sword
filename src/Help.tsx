@@ -112,6 +112,8 @@ function HelpText({ md, topic }: { md: string; topic: string }) {
   return (
     <div
       className="help-text"
+      // The guides are written in English only, so they read left to right in every language.
+      dir="ltr"
       onClick={(e) => {
         const a = (e.target as HTMLElement).closest("[data-href]") as HTMLElement | null;
         if (!a) return;

@@ -716,10 +716,12 @@ export function SearchList({
               onMouseMove={() => setAt(i)}
               onClick={() => onPick(it.key)}
             >
-              {it.label}
+              {/* Each part isolated, so right to left the row is laid out right to left (the name at
+                  the right, the gap between) while each part keeps its own direction. */}
+              <bdi>{it.label}</bdi>
               {it.sub && (
                 <span className="n" style={{ marginInlineStart: 8 }}>
-                  {it.sub}
+                  <bdi>{it.sub}</bdi>
                 </span>
               )}
             </button>
@@ -727,7 +729,7 @@ export function SearchList({
         ))}
         {!shown.length && (
           <div className="hint" style={{ padding: "8px 10px" }}>
-            Nothing matches “{q}”.
+            {t("Nothing matches.")}
           </div>
         )}
       </div>

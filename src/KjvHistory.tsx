@@ -153,7 +153,7 @@ export function KjvHistoryScreen() {
           </button>
         </div>
         <span className="n" style={{ fontSize: 11.5, display: "flex", alignItems: "center", gap: 6 }}>
-          {s.date}
+          <bdi dir="ltr">{s.date}</bdi>
           {s.nt && (
             <span className="ks-nt" title={t("New Testament: {text}", { text: NT_TEXT[s.nt] })}>
               {s.nt}
@@ -241,7 +241,7 @@ export function KjvHistoryScreen() {
       <div style={{ display: "flex", alignItems: "baseline", gap: 10, justifyContent: "center", flexWrap: "wrap" }}>
         <span className="label">{t.name}</span>
         <span className="n" style={{ fontSize: 11.5 }}>
-          {t.hint}
+          <bdi>{t.hint}</bdi>
         </span>
       </div>
       <div style={{ display: "flex", flexWrap: "wrap", gap: 14, justifyContent: "center" }}>{t.items.map((s) => card(s))}</div>
@@ -447,7 +447,7 @@ export function KjvHistoryScreen() {
             <div>
               <b style={{ font: "500 18px/1.2 var(--display)" }}>{about.s.name}</b>
               <div className="n" style={{ fontSize: 12 }}>
-                {about.s.date}
+                <bdi dir="ltr">{about.s.date}</bdi>
               </div>
             </div>
             <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.5 }}>{about.s.note}</p>

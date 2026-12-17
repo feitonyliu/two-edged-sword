@@ -9,7 +9,7 @@ import { Fragment, useEffect, useRef, useState } from "react";
 import { api, MusicState } from "./api";
 import { parseRef } from "./bible";
 import { plainText } from "./esword";
-import { t } from "./i18n";
+import { t, textDir } from "./i18n";
 import { Icon, Pause, Play } from "./icons";
 import { artworkFor, lineOpacity, lineScale, LIT, LrclibBusy, Lyrics, lyricsFor, restDots, sceneSong, sungLine } from "./lyrics";
 import { useMusicState } from "./music";
@@ -286,6 +286,7 @@ export function LyricsPage({ focus, setFocus }: { focus: boolean; setFocus: (f: 
         <main
           ref={scroller}
           className="scroll lyrics-words"
+          dir={lyrics ? textDir(lyrics.lines.map((l) => l.text).join(" ")) : undefined}
           style={{ flex: "1 1 auto", padding: focus ? "0 10% 66vh" : "0 40px 66vh 36px" }}
         >
           {error ? (

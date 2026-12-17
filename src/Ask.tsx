@@ -9,7 +9,7 @@ import { plainText } from "./esword";
 import { Icon } from "./icons";
 import { mdToHtml } from "./md";
 import { modelGroups, modelName, pickModel, providerOf, PROVIDER_NAME, useAssistant } from "./assistant";
-import { intlLocale, t } from "./i18n";
+import { intlLocale, t, textDir } from "./i18n";
 import { Chat, Model, nowLocal, Opened, Place, HlTheme, themesOf, uid, useApp } from "./state";
 import { useRefPreview } from "./StudyPane";
 import { ClearButton, confirmDelete, copyText, Popover } from "./ui";
@@ -201,6 +201,7 @@ function Answer({
   return (
     <div
       className="prose md selectable"
+      dir={textDir(text)}
       onClick={(e) => {
         const a = refAt(e.target);
         if (a?.dataset.ref) {

@@ -6,7 +6,7 @@ import { api, TopicHit, VerseHit } from "./api";
 import { AskPanel } from "./Ask";
 import { BOOKS, fmtRef, Ref, SHORT } from "./bible";
 import { plainText, renderHtml, tokenize } from "./esword";
-import { t } from "./i18n";
+import { modDir, t } from "./i18n";
 import { openUrl } from "@tauri-apps/plugin-opener";
 import { blbUrl, Lex, lexEntry, loadLex, OtherEntry, otherEntries, relatedEntries, relatedGloss, renderingTopics } from "./lexicon";
 import { Icon } from "./icons";
@@ -283,7 +283,11 @@ export function WordStudyScreen() {
               </div>
             </div>
             <div className="card" style={{ padding: "16px 20px", display: "grid", gridTemplateColumns: "minmax(0,1fr) 200px", gap: 24 }}>
-              <div className="es selectable" style={{ font: "400 17px/1.6 var(--serif)" }}>
+              <div
+                className="es selectable"
+                dir={modDir(app.mod("lexicon", app.lexicon ?? ""))}
+                style={{ font: "400 17px/1.6 var(--serif)" }}
+              >
                 {renderHtml(e.rest, { onStrongs: app.studyWord, inlineNums: true })}
               </div>
               <div
@@ -465,6 +469,7 @@ function OtherLexicon({
   onRefHover: (r: Ref | null, el: HTMLElement | null) => void;
   onStrongs: (num: string) => void;
 }) {
+  const app = useApp();
   const [open, setOpen] = useState(false);
   const { long, preview } = useMemo(() => lexiconPreview(l.html), [l.html]);
   const shut = long && !open;
@@ -475,6 +480,7 @@ function OtherLexicon({
       </div>
       <div
         className="es selectable"
+        dir={modDir(app.mod("lexicon", l.id))}
         style={{
           font: "400 16px/1.6 var(--serif)",
           ...(shut && { maxHeight: 180, overflow: "hidden", maskImage: "linear-gradient(#000 70%, transparent)" }),

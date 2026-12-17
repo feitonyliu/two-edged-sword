@@ -107,7 +107,11 @@ function Ordered({
           <span className="n" style={{ width: 22, flexShrink: 0 }}>
             {i + 1}
           </span>
-          <span style={{ flexGrow: 1, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }} title={blurb(m)}>
+          <span
+            dir="auto"
+            style={{ flexGrow: 1, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", textAlign: "start" }}
+            title={blurb(m)}
+          >
             {m.title}
           </span>
           <InfoButton m={m} onInfo={onInfo} />
@@ -299,7 +303,15 @@ export function LibraryScreen() {
               {both.map((m) => (
                 <div key={copyKey(m)} style={{ display: "flex", alignItems: "center", gap: 10, fontSize: 12.5, minHeight: 30 }}>
                   <span
-                    style={{ flex: "1 1 auto", minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}
+                    dir="auto"
+                    style={{
+                      flex: "1 1 auto",
+                      minWidth: 0,
+                      overflow: "hidden",
+                      textOverflow: "ellipsis",
+                      whiteSpace: "nowrap",
+                      textAlign: "start",
+                    }}
                     title={blurb(m)}
                   >
                     {m.title}
@@ -480,7 +492,11 @@ export function LibraryScreen() {
                   .filter((m) => g.of(m) && (!q || matches(m, q)))
                   .map((m) => (
                     <div key={m.id} style={{ fontSize: 12.5, minHeight: 24, display: "flex", alignItems: "center", gap: 4 }}>
-                      <span style={{ flexGrow: 1, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }} title={blurb(m)}>
+                      <span
+                        dir="auto"
+                        style={{ flexGrow: 1, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", textAlign: "start" }}
+                        title={blurb(m)}
+                      >
                         {m.title}
                       </span>
                       <InfoButton m={m} onInfo={showInfo} />

@@ -211,6 +211,22 @@ export function tIn(l: Lang, src: string): string {
   return typeof e === "string" ? e : (e?.other ?? src);
 }
 
+/** A name that isn't the interface's own (a voice, a model, a plan someone named), isolated so it keeps
+ *  its own direction where only plain text can go, such as a native menu's <option>: right to left,
+ *  "Samantha (Enhanced)" still ends with its bracket. Left to right it is returned as it is. */
+export const bidiIsolate = (s: string) => (isRtl(current) ? `\u2068${s}\u2069` : s);
+
+/** The direction a piece of writing reads in, by its first letter that has one (as `dir="auto"` decides):
+ *  for laying out a whole card in its text's direction, its labels included. */
+export const textDir = (s: string) => {
+  const m = /[A-Za-z\u00C0-\u024F\u0370-\u03FF\u0400-\u04FF]|[\u0590-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF]/.exec(s);
+  return m && /[\u0590-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF]/.test(m[0]) ? "rtl" : "ltr";
+};
+
+/** The direction a module's text is laid out in: its own, whatever the interface's (an English lexicon
+ *  in a Hebrew interface reads left to right even where a paragraph opens with a Hebrew word). */
+export const modDir = (m: { rtl?: boolean } | undefined) => (m?.rtl ? "rtl" : "ltr");
+
 /** Translate a count. `one`/`other` are English ("{n} day behind", "{n} days behind"); the
  *  dictionary is keyed by `one`, and {n} is substituted from `params` plus the count itself. */
 export function pn(n: number, one: string, other: string, params?: Record<string, string | number>) {

@@ -8,7 +8,7 @@ import { ImageViewer } from "./ImageViewer";
 import { imagePlaces, Place, PlacePopover } from "./MapPlaces";
 import { SongsButton } from "./ChapterSongs";
 import { Icon } from "./icons";
-import { pn, t } from "./i18n";
+import { modDir, pn, t, textDir } from "./i18n";
 import { useListenKey, usePlayer } from "./speech";
 import { AskPanel, withheld } from "./Ask";
 import { HighlightsButton, TextSizeButton, textToken, WordPick } from "./Read";
@@ -515,7 +515,9 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
             title={mod?.title}
             onClick={(e) => setBookMenu(e.currentTarget.getBoundingClientRect())}
           >
-            <span style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{mod?.title ?? doc.module}</span>
+            <span dir="auto" style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
+              {mod?.title ?? doc.module}
+            </span>
             <Icon name="down" className="sm" style={{ color: "var(--muted)" }} />
           </button>
           {bookMenu && (
@@ -576,6 +578,7 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
                   aria-current={t === doc.title}
                   className={t === doc.title ? "on" : ""}
                   title={t}
+                  dir="auto"
                   onClick={() => go(t)}
                 >
                   {t}
@@ -593,7 +596,7 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
           <main
             ref={scroller}
             className="scroll"
-            dir={mod?.rtl ? "rtl" : undefined}
+            dir={mod?.rtl ? "rtl" : "ltr"}
             style={{ padding: focus ? "0 10% 120px" : "0 40px 120px 36px" }}
             onClick={(e) => {
               // A click in the margin beside a paragraph selects it, as beside a verse; elsewhere clears.
@@ -623,7 +626,7 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
                   }}
                 >
                   <div className="label">
-                    {mod?.title}
+                    <bdi>{mod?.title}</bdi>
                     {titles.length ? ` · ${t("{n} of {total}", { n: i + 1, total: titles.length })}` : ""}
                   </div>
                   <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
@@ -636,7 +639,7 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
               ) : (
                 <div style={{ padding: "18px 0 14px" }}>
                   <div className="label">
-                    {mod?.title}
+                    <bdi>{mod?.title}</bdi>
                     {titles.length ? ` · ${t("{n} of {total}", { n: i + 1, total: titles.length })}` : ""}
                   </div>
                   <div style={{ display: "flex", alignItems: "center", gap: 6, marginTop: 6 }}>
@@ -650,6 +653,7 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
               {art ? (
                 <div
                   className={`es prose selectable docbody clickwords ${focus ? "focusjust" : ""}`}
+                  dir={modDir(mod)}
                   {...wordHover}
                   onClick={(e) => {
                     e.stopPropagation();
@@ -973,16 +977,14 @@ function DocNotes({
               gap: 4,
             }}
             title={t("Open in the journal")}
+            dir={textDir(`${e.title} ${entryPreview(e)}`)}
             onClick={() => app.startEntry({ openId: e.id })}
           >
-            <b dir="auto" style={{ fontSize: 13 }}>
-              {e.title || t("Untitled")}
-            </b>
+            <b style={{ fontSize: 13 }}>{e.title || t("Untitled")}</b>
             <span className="n">
-              {where} · {e.updated.slice(0, 10)}
+              <bdi>{where}</bdi> · {e.updated.slice(0, 10)}
             </span>
             <span
-              dir="auto"
               style={{
                 fontSize: 12.5,
                 color: "var(--muted)",

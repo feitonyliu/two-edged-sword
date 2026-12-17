@@ -5,7 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import { api } from "./api";
 import { book, BOOKS, fmtRef, parseRef, psalmLabel, SECTIONS, SHORT } from "./bible";
 import { Icon, Play } from "./icons";
-import { intlLocale, pn, t } from "./i18n";
+import { bidiIsolate, intlLocale, pn, t } from "./i18n";
 import {
   buildPlan,
   PLAN_CHOICES,
@@ -148,7 +148,7 @@ export function PlansScreen({ openPalette }: { openPalette: () => void }) {
             >
               {app.plans.map((p) => (
                 <option key={p.id} value={p.id}>
-                  {p.name}
+                  {bidiIsolate(p.name)}
                 </option>
               ))}
             </select>

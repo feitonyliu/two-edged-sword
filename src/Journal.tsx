@@ -9,7 +9,7 @@ import { fmtRef, parseRef, Ref } from "./bible";
 import { plainText, wordRangeAt } from "./esword";
 import { escHtml, followWord } from "./dom";
 import { Icon } from "./icons";
-import { intlLocale, pn, t } from "./i18n";
+import { intlLocale, pn, t, textDir } from "./i18n";
 import { HL_PAINT, htmlToMd, mdPlain, mdToHtml } from "./md";
 import { HighlightsButton, HL_DOT, hlLabel } from "./Read";
 import { SearchField, Topbar } from "./Shell";
@@ -80,8 +80,10 @@ const EntryRow = memo(function EntryRow({ e, selected, onSelect }: { e: JournalE
     <button
       type="button"
       className="bm"
+      dir={textDir(`${e.title} ${entryPreview(e, plain(e))}`)}
       onClick={() => onSelect(e.id)}
       style={{
+        textAlign: "start",
         flexDirection: "column",
         alignItems: "flex-start",
         gap: 3,
@@ -90,15 +92,17 @@ const EntryRow = memo(function EntryRow({ e, selected, onSelect }: { e: JournalE
         boxShadow: selected ? "inset 0 0 0 1px var(--ring)" : undefined,
       }}
     >
-      <b dir="auto" style={{ fontSize: 13.5, alignSelf: "stretch" }}>
-        {e.title || t(JOURNAL_TEXT.untitled)}
-      </b>
+      <b style={{ fontSize: 13.5, alignSelf: "stretch" }}>{e.title || t(JOURNAL_TEXT.untitled)}</b>
       <span className="n">
-        {entryListDate(e.created, intlLocale())}
-        {e.verses.length ? ` · ${e.verses.join(", ")}` : ""}
+        <bdi>{entryListDate(e.created, intlLocale())}</bdi>
+        {e.verses.length ? (
+          <>
+            {" · "}
+            <bdi>{e.verses.join(", ")}</bdi>
+          </>
+        ) : null}
       </span>
       <span
-        dir="auto"
         style={{
           font: "400 13.5px/1.45 var(--serif)",
           color: "var(--muted)",
@@ -785,6 +789,7 @@ function Editor({
             <div
               ref={ed}
               className={`md editor selectable ${entry.body.trim() ? "" : "blank"}`}
+              dir={textDir(`${entry.title} ${entry.body}`)}
               contentEditable={!reading}
               suppressContentEditableWarning
               spellCheck={false}

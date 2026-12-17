@@ -9,7 +9,7 @@ import { api, Article, Commentary, Coverage, isMapBook, ModuleInfo, Verse } from
 import { book, BOOKS, fmtRef, mentionsPassage, Ref } from "./bible";
 import { AskPanel } from "./Ask";
 import { plainText, renderHtml, docSegments } from "./esword";
-import { intlLocale, t } from "./i18n";
+import { intlLocale, t, textDir } from "./i18n";
 import { Icon } from "./icons";
 import { ImageViewer } from "./ImageViewer";
 import { Place, PlacePopover } from "./MapPlaces";
@@ -527,7 +527,7 @@ function CommentaryTab(p: Props & { vref: Ref }) {
             )}
             <div
               className="es prose selectable clickwords"
-              dir={app.mod("commentary", current.id)?.rtl ? "rtl" : undefined}
+              dir={app.mod("commentary", current.id)?.rtl ? "rtl" : "ltr"}
               {...wordHover}
               onClick={(e) => {
                 const w = p.onWord && wordAt(e);
@@ -650,7 +650,7 @@ function CrossRefs({
       </div>
       {open &&
         (html ? (
-          <div className="scroll es tsk" dir={cur?.rtl ? "rtl" : undefined} style={{ fontSize: 13, lineHeight: 1.9 }}>
+          <div className="scroll es tsk" dir={cur?.rtl ? "rtl" : "ltr"} style={{ fontSize: 13, lineHeight: 1.9 }}>
             {renderHtml(html, { onRef: onOpen, onRefHover })}
           </div>
         ) : (
@@ -863,7 +863,7 @@ export function DictionaryTab({
             <h2 style={{ margin: "0 0 10px", font: "500 26px/1.2 var(--display)" }}>{art.topic}</h2>
             <div
               className="es prose selectable clickwords"
-              dir={app.mod("dictionary", module)?.rtl ? "rtl" : undefined}
+              dir={app.mod("dictionary", module)?.rtl ? "rtl" : "ltr"}
               {...wordHover}
               onClick={(e) => {
                 const w = onWord && wordAt(e);
@@ -906,18 +906,18 @@ function NotesTab({ vref, selRef }: { vref: Ref; selRef: Ref | null }) {
       key={e.id}
       type="button"
       className="bm"
-      style={{ flexDirection: "column", alignItems: "flex-start", gap: 2, padding: "10px 12px" }}
+      dir={textDir(`${e.title} ${entryPreview(e)}`)}
+      style={{ flexDirection: "column", alignItems: "flex-start", gap: 2, padding: "10px 12px", textAlign: "start" }}
       onClick={() => app.startEntry({ openId: e.id })}
     >
-      <b dir="auto" style={{ fontSize: 13.5, alignSelf: "stretch" }}>
-        {e.title || t("Untitled")}
-      </b>
+      <b style={{ fontSize: 13.5, alignSelf: "stretch" }}>{e.title || t("Untitled")}</b>
       <span className="n">
-        {new Date(e.created).toLocaleDateString(intlLocale(), { weekday: "short", day: "numeric", month: "short", year: "numeric" })} ·{" "}
-        {e.verses.join(", ")}
+        <bdi>
+          {new Date(e.created).toLocaleDateString(intlLocale(), { weekday: "short", day: "numeric", month: "short", year: "numeric" })}
+        </bdi>{" "}
+        · <bdi>{e.verses.join(", ")}</bdi>
       </span>
       <span
-        dir="auto"
         style={{
           font: "400 13.5px/1.45 var(--serif)",
           color: "var(--muted)",

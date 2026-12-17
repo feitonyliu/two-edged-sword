@@ -6,7 +6,7 @@ import { api, Article, Commentary, SearchMode, SearchResults, Verse } from "./ap
 import { AskPanel, withheld, Working } from "./Ask";
 import { fmtRef, isApocrypha, Ref } from "./bible";
 import { docSegments, plainText, renderHtml } from "./esword";
-import { intlLocale, pn, t } from "./i18n";
+import { intlLocale, modDir, pn, t } from "./i18n";
 import { Icon } from "./icons";
 import { mdPlain } from "./md";
 import { BibleSelect, Topbar } from "./Shell";
@@ -208,6 +208,7 @@ export function SearchScreen() {
             <Icon name="search" />
             <input
               autoFocus
+              dir={q ? "auto" : undefined}
               value={q}
               onChange={(e) => setQ(e.target.value)}
               onKeyDown={(e) => {
@@ -759,12 +760,12 @@ function Preview({ pick, bible, terms, whole }: { pick: Pick | null; bible: stri
             </p>
           ))}
         {comm && (
-          <div className="es prose selectable">
+          <div className="es prose selectable" dir={modDir(pick.kind === "comment" ? app.mod("commentary", pick.module) : undefined)}>
             {renderHtml(comm.verse.map((e) => e.html).join(""), { onRef: openRef, onRefHover, onStrongs: app.studyWord })}
           </div>
         )}
         {art && pick.kind === "dict" && (
-          <div className="es prose selectable">
+          <div className="es prose selectable" dir={modDir(app.mod("dictionary", pick.module))}>
             {renderHtml(art.html, { onRef: openRef, onRefHover, onStrongs: app.studyWord, topic, onTopic: (t) => openTopic(t) })}
           </div>
         )}

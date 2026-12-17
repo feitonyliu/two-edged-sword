@@ -308,7 +308,12 @@ export function drawVerse(f: Frame, s: Spot, show = 1) {
   ctx.shadowBlur = 0;
   ctx.font = `italic 400 ${Math.round(size)}px ${verseFont}`;
   ctx.fillStyle = f.ink(a);
+  // The verse in its own direction (an English Bible's reads left to right in a Hebrew interface),
+  // by its first letter that has one; its reference in the interface's.
+  const first = /[A-Za-z\u00C0-\u04FF]|[\u0590-\u08FF\uFB1D-\uFEFF]/.exec(f.verse[0])?.[0] ?? "a";
+  ctx.direction = /[\u0590-\u08FF\uFB1D-\uFEFF]/.test(first) ? "rtl" : "ltr";
   s.lines.forEach((l, i) => ctx.fillText(l, s.x, s.top + i * line));
+  ctx.direction = "inherit";
   ctx.font = `400 ${Math.round(size * 0.78)}px ${verseFont}`;
   ctx.fillStyle = f.ink(a * 0.8);
   ctx.fillText(ref, s.x, refTop);

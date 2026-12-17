@@ -253,7 +253,7 @@ export function CompareScreen({ openPalette }: { openPalette: () => void }) {
   return (
     <div className="main">
       <Topbar>
-        <RefButton onClick={() => setPicker(new DOMRect(300, 40, 100, 20))} />
+        <RefButton onClick={setPicker} />
         <SearchField onOpen={openPalette} />
       </Topbar>
       <div style={{ display: "flex", alignItems: "center", gap: 18, padding: "14px 28px 12px" }}>
@@ -325,7 +325,10 @@ export function CompareScreen({ openPalette }: { openPalette: () => void }) {
                 onChange={(id) => setCols(cols.map((x) => (x === c ? id : x)))}
                 style={{ border: 0, background: "transparent", fontWeight: 700, padding: "0 6px" }}
               />
-              <span style={{ color: "var(--muted)", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", fontSize: 12 }}>
+              <span
+                dir="auto"
+                style={{ color: "var(--muted)", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", fontSize: 12 }}
+              >
                 {m.title}
               </span>
               {i > 0 && diff && (
@@ -413,7 +416,7 @@ export function CompareScreen({ openPalette }: { openPalette: () => void }) {
                     <div
                       key={c}
                       className="selectable"
-                      dir={app.mod("bible", c)?.rtl ? "rtl" : undefined}
+                      dir={app.mod("bible", c)?.rtl ? "rtl" : "ltr"}
                       style={{ font: "400 16px/1.65 var(--serif)", textWrap: "pretty" }}
                     >
                       <Marked

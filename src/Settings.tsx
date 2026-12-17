@@ -11,7 +11,7 @@ import { openUrl } from "@tauri-apps/plugin-opener";
 import { HL, HL_DOT, hlLabel, VoiceSelect } from "./Read";
 import { BibleSelect, Topbar } from "./Shell";
 import { modelGroups, PROVIDER_NAME, pickModel, refreshAssistant, useAssistant } from "./assistant";
-import { LANGS, Lang, pn, t, tIn, unchecked } from "./i18n";
+import { bidiIsolate, LANGS, Lang, pn, t, tIn, unchecked } from "./i18n";
 import { READ_FONTS, READ_SIZE, ReadFont, useApp } from "./state";
 import { confirmDelete, Popover, SearchList, Seg, Switch } from "./ui";
 import { WEBSITE } from "./website";
@@ -201,7 +201,9 @@ export function SettingsScreen() {
                 <span className="n">{s.readSize} px</span>
               </div>
               <div style={{ font: `400 ${s.readSize}px/1.6 var(--serif)`, marginTop: 6 }}>
-                <span className={s.redLetters ? "red" : undefined}>{READ_SAMPLE}</span>
+                <span dir="ltr" className={s.redLetters ? "red" : undefined}>
+                  {READ_SAMPLE}
+                </span>
               </div>
             </Row>
             <Row label={t("Words of Jesus in red")}>
@@ -459,7 +461,7 @@ export function SettingsScreen() {
                     <optgroup key={g.provider} label={g.name}>
                       {g.models.map((m) => (
                         <option key={m.id} value={m.id}>
-                          {m.name}
+                          {bidiIsolate(m.name)}
                         </option>
                       ))}
                     </optgroup>

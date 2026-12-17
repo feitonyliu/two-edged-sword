@@ -6,7 +6,7 @@ import { openUrl } from "@tauri-apps/plugin-opener";
 import { api, Coverage, langOf, TopicHit } from "./api";
 import { fmtRef, Ref } from "./bible";
 import { plainText, renderHtml, tokenize } from "./esword";
-import { t } from "./i18n";
+import { modDir, t } from "./i18n";
 import { blbUrl, Guess, guessWord, Lex, loadLex, wordTopics } from "./lexicon";
 import { Icon } from "./icons";
 import { WordPick } from "./Read";
@@ -220,7 +220,7 @@ export function WordLookup({
               </span>
             </div>
             {l.pron && <div className="n">{l.pron}</div>}
-            <div className="es" style={{ font: "400 14.5px/1.5 var(--serif)" }}>
+            <div className="es" dir={modDir(app.mod("lexicon", app.lexicon ?? ""))} style={{ font: "400 14.5px/1.5 var(--serif)" }}>
               {renderHtml(l.rest, {
                 onStrongs: (n) => {
                   app.studyWord(n);
