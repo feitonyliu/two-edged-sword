@@ -9,7 +9,7 @@ import { plainText } from "./esword";
 import { Icon } from "./icons";
 import { mdToHtml } from "./md";
 import { modelGroups, modelName, pickModel, providerOf, PROVIDER_NAME, useAssistant } from "./assistant";
-import { intlLocale, t, textDir } from "./i18n";
+import { bidiIsolate, intlLocale, t, textDir } from "./i18n";
 import { Chat, Model, nowLocal, Opened, Place, HlTheme, themesOf, uid, useApp } from "./state";
 import { useRefPreview } from "./StudyPane";
 import { ClearButton, confirmDelete, copyText, Popover } from "./ui";
@@ -518,7 +518,7 @@ export function AskPanel(p: AskProps) {
           </span>
           <b style={{ whiteSpace: "nowrap" }}>{t("Ask")}</b>
           <span className="n" style={{ whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis", minWidth: 0 }}>
-            {t("about {about}", { about })}
+            {t("about {about}", { about: bidiIsolate(about) })}
           </span>
         </>
       )}
@@ -575,7 +575,7 @@ export function AskPanel(p: AskProps) {
           onClick={() => reopenChat(app, chat)}
         >
           <Icon name="link" size={12} />
-          {t("Started in {source}: {about}", { source: chat.source, about: chat.about })}
+          {t("Started in {source}: {about}", { source: chat.source, about: bidiIsolate(chat.about) })}
         </button>
       )}
       {messages.map((m, i) =>
@@ -699,7 +699,7 @@ export function AskPanel(p: AskProps) {
             ? t("{hint}   → to use it", { hint: `\u2068${hint}\u2069` })
             : messages.length
               ? t("Ask a follow-up…")
-              : t("Ask about {about}…", { about }))
+              : t("Ask about {about}…", { about: bidiIsolate(about) }))
         }\u2069`}
         aria-label={t("Question")}
         onChange={(e) => setQ(e.target.value)}

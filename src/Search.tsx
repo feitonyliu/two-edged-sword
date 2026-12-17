@@ -438,7 +438,9 @@ export function SearchScreen() {
                         }}
                       >
                         <b style={{ fontSize: 12.5 }}>{fmtRef(r, "short")}</b>
-                        <span style={{ font: "400 14.5px/1.55 var(--serif)" }}>{mark(h.snippet, terms, whole)}</span>
+                        <span dir="auto" style={{ font: "400 14.5px/1.55 var(--serif)" }}>
+                          {mark(h.snippet, terms, whole)}
+                        </span>
                       </button>
                     );
                   })}
@@ -526,7 +528,9 @@ export function SearchScreen() {
                         }}
                       >
                         <b style={{ fontSize: 12.5 }}>{h.title}</b>
-                        <span style={{ font: "400 14.5px/1.55 var(--serif)" }}>{mark(h.snippet, terms, whole)}</span>
+                        <span dir="auto" style={{ font: "400 14.5px/1.55 var(--serif)" }}>
+                          {mark(h.snippet, terms, whole)}
+                        </span>
                       </button>
                     );
                   })}
@@ -561,7 +565,7 @@ export function SearchScreen() {
                       <b style={{ fontSize: 12.5 }}>
                         {new Date(e.created).toLocaleDateString(intlLocale(), { day: "numeric", month: "short", year: "numeric" })}
                       </b>
-                      <span style={{ font: "400 14.5px/1.55 var(--serif)" }}>
+                      <span dir="auto" style={{ font: "400 14.5px/1.55 var(--serif)" }}>
                         <b>{e.title}.</b> {mark(journalSnippet(e.body), terms, whole)}
                       </span>
                     </button>
@@ -695,8 +699,12 @@ function Preview({ pick, bible, terms, whole }: { pick: Pick | null; bible: stri
     return (
       <div className="scroll" style={{ flexGrow: 1, padding: "16px 22px" }}>
         <div className="label">{t("Journal")}</div>
-        <h2 style={{ margin: "4px 0 10px", font: "500 24px var(--display)" }}>{e?.title}</h2>
-        <div style={{ font: "400 15.5px/1.6 var(--serif)" }}>{mark(mdPlain(e?.body ?? ""), terms, whole)}</div>
+        <h2 dir="auto" style={{ margin: "4px 0 10px", font: "500 24px var(--display)" }}>
+          {e?.title}
+        </h2>
+        <div dir="auto" style={{ font: "400 15.5px/1.6 var(--serif)" }}>
+          {mark(mdPlain(e?.body ?? ""), terms, whole)}
+        </div>
         <button className="btn primary" type="button" style={{ marginTop: 14 }} onClick={() => app.startEntry({ openId: pick.id })}>
           {t("Open entry")}
         </button>
@@ -824,7 +832,12 @@ function BookPreview({ pick, terms, whole }: { pick: Extract<Pick, { kind: "book
           segs.slice(Math.max(0, at - 1), at + 2).map((s, k) => {
             const i = Math.max(0, at - 1) + k;
             return (
-              <div key={i} className="es prose selectable" style={{ marginBottom: 12, color: i === at ? "var(--text)" : "var(--muted)" }}>
+              <div
+                key={i}
+                dir="auto"
+                className="es prose selectable"
+                style={{ marginBottom: 12, color: i === at ? "var(--text)" : "var(--muted)" }}
+              >
                 {i === at
                   ? mark(plainText(s), terms, whole)
                   : renderHtml(s, {
