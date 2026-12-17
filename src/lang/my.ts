@@ -102,8 +102,7 @@ const my: Record<keyof typeof en, Entry> = {
   "Ask again": "ပြန်မေးရန်",
   "Ask anything about {about}. The passage goes with the question, and it can search your commentaries, lexicons and dictionaries when the question needs them.":
     "{about} အကြောင်း မည်သည့်အရာမဆို မေးနိုင်သည်။ စာပိုဒ်ကို မေးခွန်းနှင့်အတူ ပို့ပြီး၊ မေးခွန်းလိုအပ်ပါက သင့် commentaries, lexicons နှင့် dictionaries များကို ရှာဖွေနိုင်သည်။",
-  "Ask anything about {about}. The passage goes with the question.":
-    "{about} အကြောင်း မည်သည့်အရာမဆို မေးနိုင်သည်။ စာပိုဒ်ကို မေးခွန်းနှင့်အတူ ပို့သည်။",
+  "Ask anything about {about}. The passage goes with the question.": "{about} အကြောင်း မည်သည့်အရာမဆို မေးနိုင်သည်။ စာပိုဒ်ကို မေးခွန်းနှင့်အတူ ပို့သည်။",
   "Ask anything about {what}. The {unit} goes with the question, and the model can search the rest of {book}{charts} when it needs to.":
     "{what} အကြောင်း မည်သည့်အရာမဆို မေးနိုင်သည်။ {unit} ကို မေးခွန်းနှင့်အတူ ပို့ပြီး၊ လိုအပ်ပါက model သည် {book}{charts} ၏ ကျန်ရှိသည်များကို ရှာဖွေနိုင်သည်။",
   "Ask me each time": "အချိန်တိုင်း မေးမြန်းပါ",
@@ -120,8 +119,7 @@ const my: Record<keyof typeof en, Entry> = {
   "Back to the Bible": "ဘုရားစာသို့ ပြန်သွားရန်",
   "Back to the help page you were on": "သင်ရှိခဲ့သော အကူအညီစာမျက်နှာသို့ ပြန်သွားရန်",
   "Back to your default translation (set in Settings)": "သင့်ပုံသေ ဘာသာပြန်သို့ ပြန်သွားရန် (Settings တွင် သတ်မှတ်ထားသည်)",
-  "Back to your default translation, {abbrev} (set in Settings)":
-    "သင့်ပုံသေ ဘာသာပြန် {abbrev} သို့ ပြန်သွားရန် (Settings တွင် သတ်မှတ်ထားသည်)",
+  "Back to your default translation, {abbrev} (set in Settings)": "သင့်ပုံသေ ဘာသာပြန် {abbrev} သို့ ပြန်သွားရန် (Settings တွင် သတ်မှတ်ထားသည်)",
   "Back to {chapter}:{verse}": "{chapter}:{verse} သို့ ပြန်သွားရန်",
   "Be still": "ငြိမ်သက်ပါ",
   "Be still, and know that I am God. Psalm 46:10": "ငြိမ်သက်၍ ငါသည် ဘုရားဖြစ်သည်ဟု သိပါ။ သီဟိုဠ် ၄၆:၁၀",
@@ -189,11 +187,9 @@ const my: Record<keyof typeof en, Entry> = {
   "Choose one in Plans to read a little every day": "နေ့စဉ်အနည်းငယ်စီ ဖတ်ရှုရန် အစီအစဉ်များတွင် တစ်ခုကို ရွေးချယ်ပါ",
   "Choose one part to put songs or prayer between the readings. Parts of the day no Reading step has are read after the last one.":
     "ဖတ်ရှုမှုများကြားတွင် သီချင်းများ သို့မဟုတ် ဆုတောင်းခြင်းများ ထည့်သွင်းရန် အပိုင်းတစ်ပိုင်းကို ရွေးချယ်ပါ။ ဖတ်ရှုမှုအဆင့် မရှိသော နေ့၏အပိုင်းများကို နောက်ဆုံးအပိုင်းပြီးနောက် ဖတ်ရှုသည်။",
-  "Choose one to make it your current plan. The others stay paused.":
-    "လက်ရှိအစီအစဉ်ဖြစ်စေရန် တစ်ခုကို ရွေးချယ်ပါ။ ကျန်အစီအစဉ်များသည် ခေတ္တရပ်နားထားမည်။",
+  "Choose one to make it your current plan. The others stay paused.": "လက်ရှိအစီအစဉ်ဖြစ်စေရန် တစ်ခုကို ရွေးချယ်ပါ။ ကျန်အစီအစဉ်များသည် ခေတ္တရပ်နားထားမည်။",
   "Choose songs": "သီချင်းများကို ရွေးချယ်ပါ",
-  "Choose what to read and how fast. The app splits it into days.":
-    "ဘာကို ဘယ်လောက်မြန်မြန် ဖတ်မလဲဆိုတာ ရွေးချယ်ပါ။ အက်ပ်က ၎င်းကို နေ့ရက်များအဖြစ် ခွဲခြားသည်။",
+  "Choose what to read and how fast. The app splits it into days.": "ဘာကို ဘယ်လောက်မြန်မြန် ဖတ်မလဲဆိုတာ ရွေးချယ်ပါ။ အက်ပ်က ၎င်းကို နေ့ရက်များအဖြစ် ခွဲခြားသည်။",
   "Choose your current plan": "သင့်လက်ရှိအစီအစဉ်ကို ရွေးချယ်ပါ",
   "Choosing a verse": "အခန်းကို ရွေးချယ်နေသည်",
   "Choosing songs": "သီချင်းများကို ရွေးချယ်နေသည်",
@@ -212,10 +208,8 @@ const my: Record<keyof typeof en, Entry> = {
   "Click an image to see it full screen": "အပြည့်အဝကြည့်ရှုရန် ပုံကို နှိပ်ပါ",
   "Click any word to look it up": "ရှာဖွေကြည့်ရှုရန် စကားလုံးတစ်လုံးကို နှိပ်ပါ",
   "Click the page where reading should start · esc to cancel": "ဖတ်ရှုမှု စတင်ရမည့် စာမျက်နှာကို နှိပ်ပါ · ပယ်ဖျက်ရန် esc",
-  "Click the paragraph (not a word) to select it · ⇧-click for a range":
-    "ရွေးချယ်ရန် စာပိုဒ်ကို (စကားလုံးမဟုတ်) နှိပ်ပါ · အပိုင်းအခြားအတွက် ⇧-နှိပ်ပါ",
-  "Click the verse (not a word) to select it · ⇧-click for a range":
-    "ရွေးချယ်ရန် အခန်းကို (စကားလုံးမဟုတ်) နှိပ်ပါ · အပိုင်းအခြားအတွက် ⇧-နှိပ်ပါ",
+  "Click the paragraph (not a word) to select it · ⇧-click for a range": "ရွေးချယ်ရန် စာပိုဒ်ကို (စကားလုံးမဟုတ်) နှိပ်ပါ · အပိုင်းအခြားအတွက် ⇧-နှိပ်ပါ",
+  "Click the verse (not a word) to select it · ⇧-click for a range": "ရွေးချယ်ရန် အခန်းကို (စကားလုံးမဟုတ်) နှိပ်ပါ · အပိုင်းအခြားအတွက် ⇧-နှိပ်ပါ",
   "Click to enlarge": "ချဲ့ကြည့်ရန် နှိပ်ပါ",
   "Click where you want the reading to start": "ဖတ်ရှုမှု စတင်လိုသောနေရာကို နှိပ်ပါ",
   Close: "ပိတ်ပါ",
@@ -514,14 +508,12 @@ const my: Record<keyof typeof en, Entry> = {
     "Claude Code၊ Codex၊ Antigravity သို့မဟုတ် GitHub Copilot ကို တပ်ဆင်ပြီး လက်မှတ်ရေးထိုးပါက Ask သည် အက်ပ်တစ်ခုလုံးတွင် ပေါ်လာမည်။ ထိုအချိန်အထိ ၎င်းသည် ဖျောက်ထားမည်ဖြစ်သည်။",
   "Install and Restart": "တပ်ဆင်ပြီး ပြန်စတင်ရန်",
   "Installing…": "တပ်ဆင်နေသည်…",
-  "Inverted to look dark: click to show the page as the site made it":
-    "အမှောင်ရောင်အဖြစ် ပြောင်းလဲထားသည်- ဝက်ဘ်ဆိုက်မူလအတိုင်း ပြသရန် နှိပ်ပါ",
+  "Inverted to look dark: click to show the page as the site made it": "အမှောင်ရောင်အဖြစ် ပြောင်းလဲထားသည်- ဝက်ဘ်ဆိုက်မူလအတိုင်း ပြသရန် နှိပ်ပါ",
   Italian: "အီတလီ",
   Italic: "စောင်းစာလုံး",
   "Italic ⌘I": "စောင်းစာလုံး ⌘I",
   "Its progress is lost too. This can't be undone.": "၎င်း၏တိုးတက်မှုသည်လည်း ပျောက်ဆုံးသွားသည်။ ဤအရာကို ပြန်လည်ပြင်ဆင်၍ မရနိုင်ပါ။",
-  "It’s the app’s own edition, kept up to date with the app.":
-    "၎င်းသည် အက်ပ်၏ကိုယ်ပိုင်ထုတ်ဝေမှုဖြစ်ပြီး အက်ပ်နှင့်အတူ နောက်ဆုံးပေါ်အဖြစ် ထိန်းသိမ်းထားသည်။",
+  "It’s the app’s own edition, kept up to date with the app.": "၎င်းသည် အက်ပ်၏ကိုယ်ပိုင်ထုတ်ဝေမှုဖြစ်ပြီး အက်ပ်နှင့်အတူ နောက်ဆုံးပေါ်အဖြစ် ထိန်းသိမ်းထားသည်။",
   Jan: "ဇန်နဝါရီ",
   Japanese: "ဂျပန်",
   Journal: "နေ့စဉ်မှတ်တမ်း",
@@ -571,8 +563,7 @@ const my: Record<keyof typeof en, Entry> = {
   "Loading {title}": "{title} ကို တင်နေသည်",
   "Loading {title}…": "{title} ကို တင်နေသည်…",
   "Loading…": "တင်နေသည်…",
-  "Look for modules added to the folders since the app started":
-    "အက်ပ်စတင်ပြီးနောက် ဖိုလ်ဒါများထဲသို့ ထည့်သွင်းထားသော မော်ဂျူးများကို ရှာဖွေပါ",
+  "Look for modules added to the folders since the app started": "အက်ပ်စတင်ပြီးနောက် ဖိုလ်ဒါများထဲသို့ ထည့်သွင်းထားသော မော်ဂျူးများကို ရှာဖွေပါ",
   "Look in": "ရှာဖွေရန်",
   "Look up": "ရှာဖွေပါ",
   "Look up a word or name": "စကားလုံး သို့မဟုတ် အမည်ကို ရှာဖွေပါ",
@@ -599,8 +590,7 @@ const my: Record<keyof typeof en, Entry> = {
   "Mark as unread": "မဖတ်ရသေးသောအဖြစ် အမှတ်တံဆိပ်တပ်ပါ",
   "Mark {n} missed reading as skipped. They stay in the calendar so you can read them any time.": {
     one: "မဖတ်ရသေးသော {n} ခုကို ကျော်ဖြတ်ပြီးသားအဖြစ် အမှတ်တံဆိပ်တပ်ပါ။ ၎င်းတို့သည် ကြိုတင်ပြင်ဆင်ထားသော ပြက္ခဒိန်တွင် ဆက်လက်ရှိနေမည်ဖြစ်သဖြင့် အချိန်မရွေး ဖတ်ရှုနိုင်ပါသည်။",
-    other:
-      "မဖတ်ရသေးသော {n} ခုကို ကျော်ဖြတ်ပြီးသားအဖြစ် အမှတ်တံဆိပ်တပ်ပါ။ ၎င်းတို့သည် ကြိုတင်ပြင်ဆင်ထားသော ပြက္ခဒိန်တွင် ဆက်လက်ရှိနေမည်ဖြစ်သဖြင့် အချိန်မရွေး ဖတ်ရှုနိုင်ပါသည်။",
+    other: "မဖတ်ရသေးသော {n} ခုကို ကျော်ဖြတ်ပြီးသားအဖြစ် အမှတ်တံဆိပ်တပ်ပါ။ ၎င်းတို့သည် ကြိုတင်ပြင်ဆင်ထားသော ပြက္ခဒိန်တွင် ဆက်လက်ရှိနေမည်ဖြစ်သဖြင့် အချိန်မရွေး ဖတ်ရှုနိုင်ပါသည်။",
   },
   "Mark “{title}” answered": "“{title}” ကို ဖြေကြားပြီးသားအဖြစ် အမှတ်တံဆိပ်တပ်ပါ",
   "Marked answered.": "ဖြေကြားပြီးသားအဖြစ် အမှတ်တံဆိပ်တပ်ပြီးပါပြီ။",
@@ -620,8 +610,7 @@ const my: Record<keyof typeof en, Entry> = {
     "အသံအများအပြား: Windows Settings › Time & language › Speech › Add voices။",
   "Move the rest later": "ကျန်ရှိသည်များကို နောက်မှ ရွှေ့ပါ",
   "Move the rest later…": "ကျန်ရှိသည်များကို နောက်မှ ရွှေ့ပါ…",
-  "Move {name}, step {n} of {total}: drag, or use the arrow keys":
-    "{name}, {total} ၏ {n} ခုမြေကို ရွှေ့ပါ: ဆွဲယူပါ၊ သို့မဟုတ် မြားခလုတ်များကို အသုံးပြုပါ",
+  "Move {name}, step {n} of {total}: drag, or use the arrow keys": "{name}, {total} ၏ {n} ခုမြေကို ရွှေ့ပါ: ဆွဲယူပါ၊ သို့မဟုတ် မြားခလုတ်များကို အသုံးပြုပါ",
   "Move {name}: arrow keys": "{name} ကို ရွှေ့ပါ: မြားခလုတ်များ",
   "Move {title} down": "{title} ကို အောက်သို့ ရွှေ့ပါ",
   "Move {title} up": "{title} ကို အပေါ်သို့ ရွှေ့ပါ",
@@ -863,8 +852,7 @@ const my: Record<keyof typeof en, Entry> = {
     "ဘုရားစာကို နေ့စဉ် ဖတ်ရှုပါ၊ အပိုင်းအခြားတစ်ခု၊ ဆုတောင်းစာ၊ ပြဿနာနှင့် တစ်အခန်းထပ် ဖတ်ရှုပါ။",
   "Read today": "ယနေ့ ဖတ်ရှုပါ",
   "Read today to keep it going": "ဆက်လက်လုပ်ဆောင်ရန် ယနေ့ ဖတ်ရှုပါ",
-  "Read today's readings and devotionals aloud, one after another":
-    "ယနေ့ဖတ်ရှုရမည့်အရာများနှင့် နှလုံးသားထိုးစာများကို တစ်ခုပြီးတစ်ခု အသံထွက်ဖတ်ရှုပါ",
+  "Read today's readings and devotionals aloud, one after another": "ယနေ့ဖတ်ရှုရမည့်အရာများနှင့် နှလုံးသားထိုးစာများကို တစ်ခုပြီးတစ်ခု အသံထွက်ဖတ်ရှုပါ",
   "Read verse numbers": "စာကြောင်းအမှတ်များကို ဖတ်ရှုပါ",
   "Read verse numbers aloud": "စာကြောင်းအမှတ်များကို အသံထွက်ဖတ်ရှုပါ",
   "Read with audio": "အသံနှင့်အတူ ဖတ်ရှုပါ",
@@ -934,16 +922,14 @@ const my: Record<keyof typeof en, Entry> = {
   "Saved as PDF": "PDF အဖြစ် သိမ်းဆည်းပြီးပါပြီ",
   "Saved to {file} · {time}": "{file} သို့ သိမ်းဆည်းပြီး · {time}",
   Screens: "မျက်နှာပြင်များ",
-  "Scroll to zoom · drag to pan · double-click to fit · Esc to close":
-    "ချဲ့ရန် လှိမ့်ပါ · ရွှေ့ရန် ဆွဲပါ · ကိုက်ညီရန် နှစ်ချက်နှိပ်ပါ · ပိတ်ရန် Esc နှိပ်ပါ",
+  "Scroll to zoom · drag to pan · double-click to fit · Esc to close": "ချဲ့ရန် လှိမ့်ပါ · ရွှေ့ရန် ဆွဲပါ · ကိုက်ညီရန် နှစ်ချက်နှိပ်ပါ · ပိတ်ရန် Esc နှိပ်ပါ",
   Search: "ရှာဖွေရန်",
   "Search chats": "စကားဝိုင်းများကို ရှာဖွေရန်",
   "Search everything for “{q}”": "“{q}” အတွက် အားလုံးကို ရှာဖွေရန်",
   "Search my library": "ကျွန်ုပ်၏ စာကြည့်တိုက်ကို ရှာဖွေရန်",
   "Search songs": "သီချင်းရှာရန်",
   "Search the Bible": "ဘိုင်ဘယ်ကို ရှာဖွေရန်",
-  "Search the Bible, commentaries, dictionaries and journal":
-    "ဘိုင်ဘယ်၊ အဓိပ္ပာယ်ဖွင့်ဆိုချက်များ၊ အဘိဓာန်များနှင့် နေ့စဉ်မှတ်တမ်းကို ရှာဖွေရန်",
+  "Search the Bible, commentaries, dictionaries and journal": "ဘိုင်ဘယ်၊ အဓိပ္ပာယ်ဖွင့်ဆိုချက်များ၊ အဘိဓာန်များနှင့် နေ့စဉ်မှတ်တမ်းကို ရှာဖွေရန်",
   "Search the Bible, every commentary and dictionary in your library, and your journal.":
     "ဘိုင်ဘယ်၊ သင့်စာကြည့်တိုက်ရှိ အဓိပ္ပာယ်ဖွင့်ဆိုချက်နှင့် အဘိဓာန်အားလုံး၊ သင့်နေ့စဉ်မှတ်တမ်းကို ရှာဖွေပါ။",
   "Search the help": "အကူအညီကို ရှာဖွေရန်",
@@ -993,8 +979,7 @@ const my: Record<keyof typeof en, Entry> = {
   Songs: "သီချင်းများ",
   "Songs chosen for today's reading": "ယနေ့ဖတ်ရှုရေးအတွက် ရွေးချယ်ထားသော သီချင်းများ",
   "Songs for this chapter": "ဤအခန်းအတွက် သီချင်းများ",
-  "Songs for this chapter: worship songs from Music that relate to it":
-    "ဤအခန်းအတွက် သီချင်းများ: ၎င်းနှင့် ဆက်စပ်နေသော Music မှ ချီးမွမ်းခြင်းသီချင်းများ",
+  "Songs for this chapter: worship songs from Music that relate to it": "ဤအခန်းအတွက် သီချင်းများ: ၎င်းနှင့် ဆက်စပ်နေသော Music မှ ချီးမွမ်းခြင်းသီချင်းများ",
   "Songs for {what}": "{what} အတွက် သီချင်းများ",
   "Songs, reading, songs": "သီချင်း၊ ဖတ်ရှုခြင်း၊ သီချင်း",
   "Sort by {what}": "{what} ဖြင့် စီရန်",
@@ -1064,18 +1049,15 @@ const my: Record<keyof typeof en, Entry> = {
   "That code was entered wrongly too many times, so it no longer works. Show a new one to try again.":
     "ထိုကုဒ်ကို မှားယွင်းစွာ အကြိမ်ကြိမ် ထည့်သွင်းခဲ့သဖြင့် အလုပ်မလုပ်တော့ပါ။ ပြန်လည်ကြိုးစားရန် အသစ်တစ်ခု ပြပါ။",
   "That isn't a reference I recognise.": "ထိုကို ကျွန်ုပ် မသိပါ။",
-  "That isn't a verse the app knows. Try “Phil 4:6” or “Psalm 23”.":
-    "ထိုဗျာကို အက်ပ် မသိပါ။ “Phil 4:6” သို့မဟုတ် “Psalm 23” ကို စမ်းကြည့်ပါ။",
+  "That isn't a verse the app knows. Try “Phil 4:6” or “Psalm 23”.": "ထိုဗျာကို အက်ပ် မသိပါ။ “Phil 4:6” သို့မဟုတ် “Psalm 23” ကို စမ်းကြည့်ပါ။",
   "That's {n} entries. Print up to {max} at a time: narrow it by tag, filter or dates.":
     "ထိုအရာသည် {n} ခု ရှိသည်။ တစ်ကြိမ်လျှင် {max} ခုအထိသာ ပုံနှိပ်နိုင်သည် - အညွှန်း၊ စစ်ထုတ်ခြင်း သို့မဟုတ် ရက်စွဲများဖြင့် ကျဉ်းမြောင်းအောင် လုပ်ပါ။",
   "The AI assistant picks songs from your Music library to suit the day's reading. Each Worship step gets different songs. They start by themselves after a countdown, which leaves time to read why each was chosen.":
     "AI အကူသည် ယနေ့ ဖတ်ရှုမှုနှင့် ကိုက်ညီသော သီချင်းများကို သင့် Music စာကြည့်တိုက်မှ ရွေးချယ်သည်။ Worship အဆင့်တိုင်းတွင် သီချင်းအသစ်များ ရရှိသည်။ ရွေးချယ်ရသည့် အကြောင်းရင်းကို ဖတ်ရှုရန် အချိန်ပေးသည့် ကြိုတင်ရေတွက်မှုပြီးလျှင် သီချင်းများ စတင်သည်။",
-  "The AI assistant picks them from the worship songs in your Music library.":
-    "AI အကူသည် သင့် Music စာကြည့်တိုက်ရှိ ကိုးကွယ်မှု သီချင်းများမှ ရွေးချယ်သည်။",
+  "The AI assistant picks them from the worship songs in your Music library.": "AI အကူသည် သင့် Music စာကြည့်တိုက်ရှိ ကိုးကွယ်မှု သီချင်းများမှ ရွေးချယ်သည်။",
   "The English Bibles since the King James": "King James ဘုရားစကားတော် မှစ၍ အင်္ဂလိပ် ဘုရားစကားတော်များ",
   "The Gospels, a chapter a day": "ခရစ်တော်၏ ဝိညာဉ်တော်များ၊ တစ်နေ့လျှင် တစ်ခေါင်းပိုင်း",
-  "The Greek and Hebrew words the KJV most often translates “{word}”:":
-    "KJV တွင် “{word}” ဟု အများဆုံး ဘာသာပြန်ဆိုထားသော ဂရိနှင့် ဟေဗြဲ စကားလုံးများ -",
+  "The Greek and Hebrew words the KJV most often translates “{word}”:": "KJV တွင် “{word}” ဟု အများဆုံး ဘာသာပြန်ဆိုထားသော ဂရိနှင့် ဟေဗြဲ စကားလုံးများ -",
   "The address must start with https://": "လိပ်စာသည် https:// ဖြင့် စတင်ရမည်",
   "The assistant is writing the overview…": "အကူသည် အကျဉ်းချုပ်ကို ရေးနေသည်…",
   "The blessing closes: no AI assistant is set up to choose a verse.": "အနုမောဒနာ ပြီးဆုံးသည် - ဗျာရွေးချယ်ရန် AI အကူ မသတ်မှတ်ထားပါ။",
@@ -1083,28 +1065,27 @@ const my: Record<keyof typeof en, Entry> = {
   "The blessing closes: {error}": "အနုမောဒနာ ပြီးဆုံးသည် - {error}",
   "The blessing closes: {ref} isn't in this Bible.": "အနုမောဒနာ ပြီးဆုံးသည် - {ref} သည် ဤဘုရားစကားတော်တွင် မပါဝင်ပါ။",
   "The computer couldn't read its journal, so nothing was synced.": "ကွန်ပျူတာသည် မှတ်တမ်းကို ဖတ်ရှု၍ မရသဖြင့် ချိတ်ဆက်မှု မရှိပါ။",
-  "The computer couldn't read its saved data, so nothing was synced.":
-    "ကွန်ပျူတာသည် သိမ်းဆည်းထားသော အချက်အလက်များကို ဖတ်ရှု၍ မရသဖြင့် ချိတ်ဆက်မှု မရှိပါ။",
-  "The computer couldn't read its sync records, so nothing was synced.":
-    "ကွန်ပျူတာသည် ချိတ်ဆက်မှု မှတ်တမ်းများကို ဖတ်ရှု၍ မရသဖြင့် ချိတ်ဆက်မှု မရှိပါ။",
+  "The computer couldn't read its saved data, so nothing was synced.": "ကွန်ပျူတာသည် သိမ်းဆည်းထားသော အချက်အလက်များကို ဖတ်ရှု၍ မရသဖြင့် ချိတ်ဆက်မှု မရှိပါ။",
+  "The computer couldn't read its sync records, so nothing was synced.": "ကွန်ပျူတာသည် ချိတ်ဆက်မှု မှတ်တမ်းများကို ဖတ်ရှု၍ မရသဖြင့် ချိတ်ဆက်မှု မရှိပါ။",
   "The computer couldn't read what the phone sent.": "ကွန်ပျူတာသည် ဖုန်းမှ ပို့လိုက်သော အရာကို ဖတ်ရှု၍ မရပါ။",
   "The computer couldn't save its journal, so the sync wasn't finished: {error}":
     "ကွန်ပျူတာသည် မှတ်တမ်းကို သိမ်းဆည်း၍ မရသဖြင့် ချိတ်ဆက်မှု မပြီးဆုံးပါ - {error}",
   "The computer couldn't sync.": "ကွန်ပျူတာ ချိတ်ဆက်၍ မရပါ။",
   "The cover of {title}": "{title} ၏ အခွံ",
   "The devotional's reading for the day.": "တရားတော်၏ ယနေ့ ဖတ်ရှုရန်။",
-  "The diagram's history and your library's sources go with the question.":
-    "ပုံကြမ်း၏ သမိုင်းနှင့် သင့်စာကြည့်တိုက်၏ အရင်းအမြစ်များသည် မေးခွန်းနှင့်အတူ ပါဝင်သည်။",
+  "The diagram's history and your library's sources go with the question.": "ပုံကြမ်း၏ သမိုင်းနှင့် သင့်စာကြည့်တိုက်၏ အရင်းအမြစ်များသည် မေးခွန်းနှင့်အတူ ပါဝင်သည်။",
   "The entries from {when}.": "{when} မှ မှတ်တမ်းများ။",
   "The interface language; Arabic and Hebrew read right to left.": "အင်တာဖေ့စ် ဘာသာစကား - အာရဗီနှင့် ဟေဗြဲတို့သည် ညာမှဘယ်သို့ ဖတ်သည်။",
+  "not yet checked": "မစစ်ဆေးရသေး",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "ဤဘာသာပြန်ကို ထိုဘာသာစကားပြောသူတစ်ဦးက မဖတ်ရှုစစ်ဆေးရသေးပါ။ GitHub တွင် ပြင်ဆင်ချက်များကို ကြိုဆိုပါသည်။",
   "The journal's folder isn't known yet.": "မှတ်တမ်း ဖိုလ်ဒါကို မသိရှိသေးပါ။",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "ဘာသာပြန်ဆိုသူများ အသုံးပြုခဲ့သော ပုံနှိပ်ထုတ်ဝေမှုများနှင့် လက်ရေးမူ အစဉ်အလာများ၊ ထိုအရာများထဲမှ သင့်စာကြည့်တိုက်တွင် ပါဝင်သည့်အရာများ။",
   "The order they appear in the study pane.": "လေ့လာရေး ပြတင်းပေါက်တွင် ပေါ်လာသည့် အစဉ်အတိုင်း။",
   "The pairing code has run out. Show a new one to pair.": "ချိတ်ဆက်မှု ကုဒ် ကုန်သွားပြီ။ ချိတ်ဆက်ရန် အသစ်တစ်ခု ပြပါ။",
   "The same passage every day": "တစ်နေ့လျှင် တစ်ခေါင်းပိုင်း",
-  "The same, with the readings read aloud and the songs starting by themselves":
-    "ဖတ်ရှုမှုများကို အသံထွက်ဖတ်ပြီး သီချင်းများကို အလိုအလျောက် စတင်သည့် အတူတူပင်",
+  "The same, with the readings read aloud and the songs starting by themselves": "ဖတ်ရှုမှုများကို အသံထွက်ဖတ်ပြီး သီချင်းများကို အလိုအလျောက် စတင်သည့် အတူတူပင်",
   "The text": "စာသား",
   "The text of each entry's verses": "မှတ်တမ်းတစ်ခုစီ၏ ဗျာများ စာသား",
   "The translators worked from printed editions, each resting on manuscript traditions. {have} of {total} are in your library, and the closest equivalent of {near} more. Hover a card for its line of descent; click a chip to read it, or a “vs” chip to compare two side by side.":
@@ -1226,8 +1207,7 @@ const my: Record<keyof typeof en, Entry> = {
   Window: "ဝင်းဒိုး",
   "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
     "ကျွန်ုပ်၏ စာကြည့်တိုက်ကို ရှာဖွေခြင်း ဖွင့်ထားပါက၊ စာပိုဒ်တစ်ခုနှင့် ပတ်သက်သော စကားဝိုင်းသည် ၎င်းနှင့် ချိတ်ဆက်ထားသော သင့်မှတ်တမ်းအကြောင်းအရာများကိုလည်း အသုံးပြုနိုင်သည်- သင့်ဆုတောင်းချက်များ၊ မှတ်စုများနှင့် ဟောပြောချက်များ။ ၎င်းတို့သည် သင့်မေးခွန်းများနှင့်အတူ AI (Anthropic, OpenAI သို့မဟုတ် Google) သို့ သွားသည်။",
-  "With it and {names} in your library, compare them here.":
-    "၎င်းနှင့် {names} သည် သင့်စာကြည့်တိုက်တွင် ရှိပါက၊ ဤနေရာတွင် နှိုင်းယှဉ်ကြည့်ပါ။",
+  "With it and {names} in your library, compare them here.": "၎င်းနှင့် {names} သည် သင့်စာကြည့်တိုက်တွင် ရှိပါက၊ ဤနေရာတွင် နှိုင်းယှဉ်ကြည့်ပါ။",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "ဤကွန်ပျူတာတွင် Harper ၏ အသုံးအနှုန်းစစ်ဆေးခြင်းနှင့်အတူ- အပြာရောင် မျဉ်းအောက်၊ နှိပ်လိုက်ပါက ရှင်းပြသည်။",
   "With spelling, by macOS: a blue underline, and a click explains it.":

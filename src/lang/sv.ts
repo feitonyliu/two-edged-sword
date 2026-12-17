@@ -1088,6 +1088,9 @@ const sv: Record<keyof typeof en, Entry> = {
   "The entries from {when}.": "Anteckningarna från {when}.",
   "The interface language; Arabic and Hebrew read right to left.":
     "Gränssnittsspråket; arabiska och hebreiska läses från höger till vänster.",
+  "not yet checked": "ännu inte granskad",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Den här översättningen har ännu inte lästs igenom av någon som talar språket. Rättelser välkomnas på GitHub.",
   "The journal's folder isn't known yet.": "Anteckningsmappen är inte känd än.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Manuskripttraditionerna och de tryckta utgåvorna som översättarna arbetade från, och vilka av dem som finns i ditt bibliotek.",

@@ -1094,6 +1094,9 @@ const hr: Record<keyof typeof en, Entry> = {
   "The diagram's history and your library's sources go with the question.": "Uz pitanje idu povijest prikaza i izvori iz tvoje knjižnice.",
   "The entries from {when}.": "Unosi iz {when}.",
   "The interface language; Arabic and Hebrew read right to left.": "Jezik sučelja; arapski i hebrejski čitaju se zdesna nalijevo.",
+  "not yet checked": "još nije provjereno",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Ovaj prijevod još nije pročitao netko tko govori taj jezik. Ispravci su dobrodošli na GitHubu.",
   "The journal's folder isn't known yet.": "Mapa dnevnika još nije poznata.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Rukopisne predaje i tiskana izdanja s kojima su prevoditelji radili te koji su od njih u tvojoj knjižnici.",

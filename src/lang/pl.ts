@@ -1110,6 +1110,9 @@ const pl: Record<keyof typeof en, Entry> = {
     "Historia diagramu i źródła z Twojej biblioteki są wysyłane razem z pytaniem.",
   "The entries from {when}.": "Wpisy z {when}.",
   "The interface language; Arabic and Hebrew read right to left.": "Język interfejsu; arabski i hebrajski czyta się od prawej do lewej.",
+  "not yet checked": "jeszcze niesprawdzone",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Tego tłumaczenia nie przeczytał jeszcze nikt, kto mówi w tym języku. Poprawki mile widziane na GitHubie.",
   "The journal's folder isn't known yet.": "Folder dziennika nie jest jeszcze znany.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Tradycje rękopiśmienne i wydania drukowane, na których pracowali tłumacze, oraz to, które z nich masz w bibliotece.",

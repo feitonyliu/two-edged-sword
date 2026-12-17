@@ -1103,6 +1103,9 @@ const sl: Record<keyof typeof en, Entry> = {
   "The entries from {when}.": "Vnosi od {when}.",
   "The interface language; Arabic and Hebrew read right to left.":
     "Jezik vmesnika; arabščina in hebrejščina se bereta od desne proti levi.",
+  "not yet checked": "še ni preverjeno",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Tega prevoda še ni prebral nekdo, ki govori ta jezik. Popravki so dobrodošli na GitHubu.",
   "The journal's folder isn't known yet.": "Mapa dnevnika še ni znana.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Rokopisne tradicije in natisnjene izdaje, iz katerih so prevajalci delali, in katere od njih so v vaši knjižnici.",

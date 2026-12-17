@@ -1092,6 +1092,9 @@ const sr: Record<keyof typeof en, Entry> = {
   "The diagram's history and your library's sources go with the question.": "Историја дијаграма и извори из ваше библиотеке иду уз питање.",
   "The entries from {when}.": "Уноси из {when}.",
   "The interface language; Arabic and Hebrew read right to left.": "Језик сучеља; арапски и јеврејски се читају здесна налево.",
+  "not yet checked": "још није проверено",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Овај превод још није прочитао неко ко говори тај језик. Исправке су добродошле на GitHub-у.",
   "The journal's folder isn't known yet.": "Фасцикла дневника још није позната.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Рукописне традиције и штампана издања од којих су преводиоци радили, и који од њих су у вашој библиотеци.",

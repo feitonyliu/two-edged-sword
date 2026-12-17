@@ -184,6 +184,21 @@ It reads the unpointed text Bibles show, and ranks ahead of the computer's own H
 
 The speaker beside a Hebrew or Greek word uses the voice chosen for that language in Settings › Listening.
 
+### Where the natural voices come from
+
+Each one downloads from its makers' own release, and the app checks every file before using it.
+
+| Voices | Made by | Licence |
+|---|---|---|
+| Kokoro | hexgrad (Kokoro-82M), packaged by sherpa-onnx | Apache-2.0; its eSpeak NG data GPL-3.0 |
+| Hebrew (BlueTTS) | Maxim Melichov (BlueV3) | MIT; the audio decoder BigScience OpenRAIL-M |
+| Hebrew vowel pointing | RenikudPlus (Melichov, Kolani, Alper) | Apache-2.0 |
+| Hebrew voices | built from LibriTTS-R speakers | CC BY 4.0 |
+| Greek (Pocket) | Myned AI, from Kyutai's Pocket TTS; ONNX by MaTsaou | CC BY 4.0 |
+| Greek voices | built from Mozilla Common Voice recordings | CC0 |
+
+The OpenRAIL-M and Pocket TTS terms forbid using these voices to impersonate a real person, or passing off what they say as a real recording.
+
 ### A word said your way
 
 If a voice says a name wrong, write it the way it should say it in Settings › Listening, under

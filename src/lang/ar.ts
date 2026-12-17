@@ -1101,6 +1101,9 @@ const ar: Record<keyof typeof en, Entry> = {
   "The diagram's history and your library's sources go with the question.": "تاريخ الرسم التخطيطي ومصادر مكتبتك تُرسَل مع السؤال.",
   "The entries from {when}.": "التدوينات من {when}.",
   "The interface language; Arabic and Hebrew read right to left.": "لغة الواجهة؛ والعربية والعبرية تُقرآن من اليمين إلى اليسار.",
+  "not yet checked": "لم تُراجَع بعد",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "لم يقرأ هذه الترجمة بعدُ أحدٌ من متحدثي اللغة. نرحّب بالتصحيحات على GitHub.",
   "The journal's folder isn't known yet.": "مجلد اليوميات غير معروف بعد.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "تقاليد المخطوطات والطبعات التي اعتمدها المترجمون، وأيٌّ منها موجود في مكتبتك.",

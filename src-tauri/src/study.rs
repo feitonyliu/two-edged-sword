@@ -400,8 +400,9 @@ fn write(path: &Path, s: &str) -> Result<(), String> {
 /// being turned into plain text. Modules that escape their markup (the Greek and Hebrew
 /// Strong's Bibles) are unmasked first, so the numbers are seen either way.
 fn text(html: &str) -> String {
-    let html = html.replace("&lt;", "<").replace("&gt;", ">");
-    crate::books::paragraphs(&crate::content::drop_note_marks(&html).replace("<num>", " [").replace("</num>", "]"))
+    let unmasked = crate::content::unmask_escaped(html);
+    let html = unmasked.as_deref().unwrap_or(html);
+    crate::books::paragraphs(&crate::content::drop_note_marks(html).replace("<num>", " [").replace("</num>", "]"))
 }
 
 fn verses(lib: &Library, bible: &str, book: i64, chapter: i64, from: i64, to: i64) -> Result<Vec<(i64, String)>, String> {
@@ -467,7 +468,7 @@ fn strongs(lib: &Library, bible: &str, book: i64, chapter: i64, from: i64, to: i
     let mut out = BTreeSet::new();
     for s in raw {
         // Escaped markup (the Greek and Hebrew Strong's Bibles) unmasked first.
-        let s = s.replace("&lt;", "<").replace("&gt;", ">");
+        let s = crate::content::unmask_escaped(&s).unwrap_or(s);
         for part in s.split("<num>").skip(1) {
             let n = part.split("</num>").next().unwrap_or("").trim();
             if crate::search::is_strongs(n) {

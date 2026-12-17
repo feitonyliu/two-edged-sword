@@ -1065,6 +1065,9 @@ const zhHans: Record<keyof typeof en, Entry> = {
   "The diagram's history and your library's sources go with the question.": "提问时会附上此图表的相关背景和您图书馆中的资料。",
   "The entries from {when}.": "{when}的日记条目。",
   "The interface language; Arabic and Hebrew read right to left.": "界面语言；阿拉伯语和希伯来语从右向左阅读。",
+  "not yet checked": "尚未校对",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "此翻译尚未经母语人士通读校对。欢迎在 GitHub 上提出修改。",
   "The journal's folder isn't known yet.": "尚不知晓日记所在的文件夹。",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "译者所依据的抄本传统与印刷版本，以及其中哪些在您的图书馆中。",

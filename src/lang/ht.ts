@@ -1081,6 +1081,9 @@ const ht: Record<keyof typeof en, Entry> = {
   "The diagram's history and your library's sources go with the question.": "Istwa dyagram nan ak sous bibliyotèk ou ale ak kesyon an.",
   "The entries from {when}.": "Antre ki soti {when}.",
   "The interface language; Arabic and Hebrew read right to left.": "Lang koòdone a; arab ak ebre li de dwat a gòch.",
+  "not yet checked": "poko verifye",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Pa gen moun ki pale lang nan ki li tradiksyon sa a toujou. Koreksyon yo byenvini sou GitHub.",
   "The journal's folder isn't known yet.": "Dosye jounal la pa konnen ankò.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Tradisyon maniskri ak edisyon enprime tradiktè yo te sèvi, ak kilès nan yo ki nan bibliyotèk ou.",

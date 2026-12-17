@@ -84,35 +84,10 @@ const MAX_VERSES: usize = 500;
 const MAX_COMMENT_HITS: usize = 50;
 const MAX_TOPICS: usize = 60;
 
-/// Some modules (the Greek and Hebrew Strong's Bibles among them) store their markup escaped:
-/// `&lt;num&gt;G1722&lt;/num&gt;`. Unmask escaped tags so `plain` can skip them, as the frontend's
-/// `unmaskTags` does — only where `&lt;` opens something tag-shaped, so a `&lt;` in prose stays text.
-fn unmask_escaped(html: &str) -> Option<String> {
-    if !html.contains("&lt;") && !html.contains("&gt;") {
-        return None;
-    }
-    let mut out = String::with_capacity(html.len());
-    let mut i = 0;
-    while i < html.len() {
-        if html[i..].starts_with("&lt;") && html[i + 4..].starts_with(|c: char| c.is_alphabetic() || c == '/') {
-            out.push('<');
-            i += 4;
-        } else if html[i..].starts_with("&gt;") {
-            out.push('>');
-            i += 4;
-        } else {
-            let c = html[i..].chars().next().unwrap();
-            out.push(c);
-            i += c.len_utf8();
-        }
-    }
-    Some(out)
-}
-
 /// Plain text: tags removed, Strong's numbers and note markers dropped, common entities decoded. Case is kept;
 /// matching lower-cases with `lower`.
 pub fn plain(html: &str) -> String {
-    let unmasked = unmask_escaped(html);
+    let unmasked = crate::content::unmask_escaped(html);
     let html = unmasked.as_deref().unwrap_or(html);
     let mut out = String::with_capacity(html.len());
     let mut chars = html.char_indices().peekable();

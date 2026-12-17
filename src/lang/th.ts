@@ -14,8 +14,7 @@ const th: Record<keyof typeof en, Entry> = {
   "(Premium)": "(พรีเมียม)",
   "(for “{name}”). It works for 2 minutes, while this is open.": "(สำหรับ “{name}”) ใช้ได้ 2 นาที ระห่วางที่เปิดหน้านี้",
   "+{n} more": "+อีก {n}",
-  "3 chapters a day · Proverbs by the date · the rest in order, round and round":
-    "3 บทตอวัน · สุภาษิตตามวันที่ · ที่เหลอื ตามลำดับ วนไปเรื่ อยๆ",
+  "3 chapters a day · Proverbs by the date · the rest in order, round and round": "3 บทตอวัน · สุภาษิตตามวันที่ · ที่เหลอื ตามลำดับ วนไปเรื่ อยๆ",
   "365 days of similar length": "365 วันยาวใกล้เคียงกัน",
   "89 days": "89 วัน",
   "90 days of similar length": "90 วันยาวใกล้เคียงกัน",
@@ -27,8 +26,7 @@ const th: Record<keyof typeof en, Entry> = {
     "การแจ้งเตือนที่เวลานี้ถาอ่านของวันนี้ยั งไมเสร็จ แอปยั งทำงานในพื้ นที่การแจ้งเตือนหลังกับปิดหน้าต่าง จะไมสามารถ์แจ้งเตือนคุณไดหลังกับออก",
   "A picture whose verse isn't in this Bible is shown without one.": "รูพภาพที่ข้อของมนีไมในพระคัมภีร์นี้จะแสดงโดยไม่มีข้ อพระคัมภีร์",
   "A quiet pause, with a bell at the end": "หยุดชั่วคราว นิ่งสั้ นๆ พรอมระฆังตอนท้ าย",
-  "A time to be quiet before God. A bell ends it, and Quiet time goes on.":
-    "เวลานิ่งตรงหน้ าพระจเ้า ระฆังเป็ นตัวจบ แลว้ เวลาสงบก็ ดำเนินตอ",
+  "A time to be quiet before God. A bell ends it, and Quiet time goes on.": "เวลานิ่งตรงหน้ าพระจเ้า ระฆังเป็ นตัวจบ แลว้ เวลาสงบก็ ดำเนินตอ",
   "A verse or short passage, chosen by the AI assistant to gather up what the day's reading taught.":
     "ข้อหรอื ท่อนสั้นๆ ที่ผู้ช่วยAI เลือกมาเพื่ อรวดรวมสิ่งที่การอ่านของวั นนี้ส่อน",
   "A verse that gathers up the day": "ข้อที่รวดรวมใจความของวั น",
@@ -189,8 +187,7 @@ const th: Record<keyof typeof en, Entry> = {
   "Choose one in Plans to read a little every day": "เลือกหนึ่งในแผนการอ่านเพื่ออ่านน้อยลงทุกวัน",
   "Choose one part to put songs or prayer between the readings. Parts of the day no Reading step has are read after the last one.":
     "เลือกหนึ่ งส่ วนเพื่ อวางเพลงหรอื อธิษฐานระหว่ างการอ่าน ส่ วนของวั นที่ไม่มีขั้นอ่านจะอ่านหลังขั้ นสุดท้ าย",
-  "Choose one to make it your current plan. The others stay paused.":
-    "เลือกหนึ่ งแผนเพื่ อให้เป็นแผนการอ่านปจัจุบนัของคุณ อื่ นยั งหยุดชั่วคราวตอ",
+  "Choose one to make it your current plan. The others stay paused.": "เลือกหนึ่ งแผนเพื่ อให้เป็นแผนการอ่านปจัจุบนัของคุณ อื่ นยั งหยุดชั่วคราวตอ",
   "Choose songs": "เลือกเพลง",
   "Choose what to read and how fast. The app splits it into days.": "เลือกหนังสือที่จะอ่านและความรเว แอปจะแบง่ เป็นวัน",
   "Choose your current plan": "เลือกแผนการอ่านปจัจุบนัของคุณ",
@@ -260,8 +257,7 @@ const th: Record<keyof typeof en, Entry> = {
     "มไได้อ่านการตั้งค่า จึ งไม่รู้โฟลเดอร์ของบันทึกไม่ จะไม่แสดงและไม่บันทึกจนกว่ าจะเปิดแอปใหม้",
   "Couldn't read the Bible's chapters: {reason}": "มไได้อ่านบทของพระคัมภีร์: {reason}",
   "Couldn't read the journal: {error}": "มไได้อ่านบันทึก: {error}",
-  "Couldn't read your saved data — changes this session won't be saved":
-    "มไได้อ่านข่อมมูลล์ที่เก็บไวไว้ของคุณ — การเผลีย่นในครั้งนี่นนี้จะไม่ถูกเก็บไวไว้",
+  "Couldn't read your saved data — changes this session won't be saved": "มไได้อ่านข่อมมูลล์ที่เก็บไวไว้ของคุณ — การเผลีย่นในครั้งนี่นนี้จะไม่ถูกเก็บไวไว้",
   "Couldn't rescan the library: {error}": "สแกนคลังใหม่มิได้: {error}",
   "Couldn't rescan: {error}": "สแกนใหม่ไม่ได้: {error}",
   "Couldn't save it: {error}": "บันทึกไม่ได้: {error}",
@@ -524,11 +520,9 @@ const th: Record<keyof typeof en, Entry> = {
   "KJV translates it": "KJV แปลคำนี้",
   Kannada: "กันนาดา",
   "Keep my current plan too": "เก็บไวแผนการอ่านปจัจุบนัของฉันไว้ดวย",
-  "Keep the dates and read the missed days alongside today's. Tick them off as you go.":
-    "เก็บไววันที่ไว้ แลว้อ่านวันที่พลาดควบคู่กับวันนี้ ทิกเมื่ ออ่านเสร็จ",
+  "Keep the dates and read the missed days alongside today's. Tick them off as you go.": "เก็บไววันที่ไว้ แลว้อ่านวันที่พลาดควบคู่กับวันนี้ ทิกเมื่ ออ่านเสร็จ",
   "Kept on this {machine}": "เก็บไว้บน {machine} นี้",
-  "Kept on this {machine}. Delete one from the Recent menu on any Ask card.":
-    "เก็บไวบน {machine} นี้ ลบอีกอันจากเมนู ล่าสุด บนบัตร ถาม ใดก็ได",
+  "Kept on this {machine}. Delete one from the Recent menu on any Ask card.": "เก็บไวบน {machine} นี้ ลบอีกอันจากเมนู ล่าสุด บนบัตร ถาม ใดก็ได",
   "Key themes": "ธีมหลัก",
   Khmer: "เขมร",
   "Kind of songs": "แบบเพลง",
@@ -661,8 +655,7 @@ const th: Record<keyof typeof en, Entry> = {
   "No entry for {num}.": "ไม่มีรายการของ {num}",
   "No journal entries on this {unit} yet. Select a paragraph and choose Note, or start one here.":
     "ยังไม่มีรายการบันทึกเกี่ยวกับ{unit}นี้ เลือกย่อหน้าแล้วเลือกบันทึกย่อ หรือเริ่มที่นี่",
-  "No lyrics found for this song (LRCLIB is busy; try again in a moment).":
-    "ไมหาเนื่อเพลงไว้กับเพลงนี้ (LRCLIB กำลังยุง; ลองอีกไนชั่วขรู่)",
+  "No lyrics found for this song (LRCLIB is busy; try again in a moment).": "ไมหาเนื่อเพลงไว้กับเพลงนี้ (LRCLIB กำลังยุง; ลองอีกไนชั่วขรู่)",
   "No lyrics found for this song (couldn't reach LRCLIB).": "ไมหาเนื่อเพลงไว้กับเพลงนี้ (มไได้ถึง LRCLIB)",
   "No lyrics found for this song.": "ไมหาเนื่อเพลงไว้กับเพลงนี้",
   "No map is suggested for this book. Choose from all maps.": "ไม่มีแผนที่แนะนำสำหรับหนังสือนี้ เลือกจากแผนที่ทังหมด",
@@ -919,8 +912,7 @@ const th: Record<keyof typeof en, Entry> = {
   "Saved as PDF": "บันทึกเป็น PDF แล้ว",
   "Saved to {file} · {time}": "บันทึกไปที่ {file} · {time}",
   Screens: "หน้าจอ",
-  "Scroll to zoom · drag to pan · double-click to fit · Esc to close":
-    "เลื่อนเพื่อซูม · ลากเพื่อเลื่อนภาพ · ดับเบิลคลิกเพื่อใหพอดีกับจอ · Esc เพื่อปิด",
+  "Scroll to zoom · drag to pan · double-click to fit · Esc to close": "เลื่อนเพื่อซูม · ลากเพื่อเลื่อนภาพ · ดับเบิลคลิกเพื่อใหพอดีกับจอ · Esc เพื่อปิด",
   Search: "ค้นหา",
   "Search chats": "ค้นหาแชท",
   "Search everything for “{q}”": "ค้นหาทังหมดด้วย “{q}”",
@@ -1073,6 +1065,9 @@ const th: Record<keyof typeof en, Entry> = {
   "The diagram's history and your library's sources go with the question.": "ประวัตของแผนภูมิและแหล่งที่มาในคลังของคุณจะส่งไปพรอมคำถาม",
   "The entries from {when}.": "รายการจาก {when}.",
   "The interface language; Arabic and Hebrew read right to left.": "ภาษาของอินเตอรเฟซ ภาษาอารบิกและฮีบรูอ่านจากขวาไปซ้าย",
+  "not yet checked": "ยังไม่ได้ตรวจทาน",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "คำแปลนี้ยังไม่ได้รับการตรวจทานจากผู้ที่พูดภาษานี้ ยินดีรับการแก้ไขบน GitHub",
   "The journal's folder isn't known yet.": "ยังไม่รู้โฟลเดอร์ของบันทึก",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "สายงานต้นฉบับและฉบับพิมพ์ที่ผู้แปลใช้ทำงาน และรายการที่อยู่ในคลังของคุณ",
@@ -1219,8 +1214,7 @@ const th: Record<keyof typeof en, Entry> = {
   "Write here…": "เขียนที่นี่…",
   Year: "ปี",
   Yellow: "เลหือง",
-  "You can pause or move a plan later without losing progress.":
-    "คุณสามารถหยุดชั่วคราวหรอื ย้ายแผนการอ่านภายหลังได โด ยไม่เสียความคื้บหน้า",
+  "You can pause or move a plan later without losing progress.": "คุณสามารถหยุดชั่วคราวหรอื ย้ายแผนการอ่านภายหลังได โด ยไม่เสียความคื้บหน้า",
   "You have prayed through your list.": "คุณอธิษฐานผ่านรายการของคุณหมดแลว้",
   "You have {current}{released}.": "คุณใช้ {current}{released}",
   "You're up to date": "ทันสมัย",

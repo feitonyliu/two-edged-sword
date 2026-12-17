@@ -131,6 +131,15 @@ export const LANGS: { id: Lang; label: string }[] = [
   { id: "ko", label: "한국어" },
 ];
 
+/** Languages whose dictionary someone who speaks the language has read through, and who: the
+ *  language menu marks every other translation as not yet checked. Add a language here once a
+ *  speaker has checked it, with their name or handle as they'd like it shown
+ *  (docs/development.md › Translations). */
+export const CHECKED: Partial<Record<Lang, string>> = {};
+
+/** True for a translation no speaker has checked yet (English is the source, so never). */
+export const unchecked = (l: Lang) => l !== "en" && !CHECKED[l];
+
 /** A translated plural, one form per Intl plural category the language has (ar has one/two/few/
  *  many/other, sl has four, he two, zh one). Every form that stands for a count must contain {n}. */
 export type PluralForms = { one: string; two?: string; few?: string; many?: string; other: string };

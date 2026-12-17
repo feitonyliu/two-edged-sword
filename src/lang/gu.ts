@@ -27,8 +27,7 @@ const gu: Record<keyof typeof en, Entry> = {
     "આજનું વાંચન બાકી હોય તો આ સમયે સૂચના મળે છે. વિન્ડો બંધ કર્યા પછી એપ સૂચના ક્ષેત્રમાં ચાલુ રહે છે; છોડી દો ત્યાર પછી તે રિમાઇન્ડર આપી શકતું નથી.",
   "A picture whose verse isn't in this Bible is shown without one.": "જે તસવીરનો છંદ આ બાઇબલમાં ન હોય તે વિના છંદ બતાવાય છે.",
   "A quiet pause, with a bell at the end": "એક શાંત વિરામ, છેલ્લે ઘંટ સાથે",
-  "A time to be quiet before God. A bell ends it, and Quiet time goes on.":
-    "દેવ સમક્ષ શાંત બેસવાનો સમય. ઘંટ પૂરો કરે છે, અને શાંત સમય ચાલુ રહે છે.",
+  "A time to be quiet before God. A bell ends it, and Quiet time goes on.": "દેવ સમક્ષ શાંત બેસવાનો સમય. ઘંટ પૂરો કરે છે, અને શાંત સમય ચાલુ રહે છે.",
   "A verse or short passage, chosen by the AI assistant to gather up what the day's reading taught.":
     "આજના વાંચન જે શીખવે છે તે એકઠું કરતો AI સહાયકે પસંદ કરેલો છંદ કે ટૂંકો પસાર્ગ.",
   "A verse that gathers up the day": "દિવસને એકઠો કરતો છંદ",
@@ -210,8 +209,7 @@ const gu: Record<keyof typeof en, Entry> = {
   "Click an image to see it full screen": "ફુલ સ્ક્રીન જોવા ચિત્ર પર ક્લિક કરો",
   "Click any word to look it up": "શબ્દાર્થ જોવો કોઈ પણ શબ્દ પર ક્લિક કરો",
   "Click the page where reading should start · esc to cancel": "જે પાનાં પર વાંચન શરૂ થવું હોય ત્યાં ક્લિક કરો · esc થી રદ કરો",
-  "Click the paragraph (not a word) to select it · ⇧-click for a range":
-    "પેરાગ્રાફ પર ક્લિક કરો (શબ્દ પર નહીં) પસંદ કરવા · ⇧-ક્લિક શ્રેણી માટે",
+  "Click the paragraph (not a word) to select it · ⇧-click for a range": "પેરાગ્રાફ પર ક્લિક કરો (શબ્દ પર નહીં) પસંદ કરવા · ⇧-ક્લિક શ્રેણી માટે",
   "Click the verse (not a word) to select it · ⇧-click for a range": "છંદ પર ક્લિક કરો (શબ્દ પર નહીં) પસંદ કરવું · ⇧-ક્લિક શ્રેણી મોટે",
   "Click to enlarge": "મોટું કરવા ક્લિક કરો",
   "Click where you want the reading to start": "જ્યાં વાંચન શરૂ કરવું હોય ત્યાં ક્લિક કરો",
@@ -260,8 +258,7 @@ const gu: Record<keyof typeof en, Entry> = {
     "સેટિંગ્સ વાંચી શકાયું નથી, એટલે દિનચરિત્રનું ફોલ્ડર જાણીતું નથી. એપ ફરી શરૂ થાય ત્યાં સુધી દિનચરિત્ર ન બતાવાય ને ન સેવ થાય.",
   "Couldn't read the Bible's chapters: {reason}": "બાઇબલનાં પ્રકરણો વાંચી શકાયાં નહીં: {reason}",
   "Couldn't read the journal: {error}": "દિનચરિત્ર વાંચી શકાયું નથી: {error}",
-  "Couldn't read your saved data — changes this session won't be saved":
-    "તમારું સેવ કરેલું ડેટા વાંચી શકાયું નથી — આ સત્રના ફેરફાર સેવ થશે નહીં",
+  "Couldn't read your saved data — changes this session won't be saved": "તમારું સેવ કરેલું ડેટા વાંચી શકાયું નથી — આ સત્રના ફેરફાર સેવ થશે નહીં",
   "Couldn't rescan the library: {error}": "પુસ્તકાલય ફરી સ્કૅન થઈ શક્યું નહીં: {error}",
   "Couldn't rescan: {error}": "ફરી સ્કૅન થઈ શક્યું નહીં: {error}",
   "Couldn't save it: {error}": "તે સેવ થઈ શક્યું નહીં: {error}",
@@ -402,8 +399,7 @@ const gu: Record<keyof typeof en, Entry> = {
   "Forward (⌘])": "આગળ (⌘])",
   "Forward to the help page you went back from": "તમે પાછા આવ્યા તે મદદ પાનાં પર આગળ",
   "Found · {version}": "મળ્યું · {version}",
-  "Free software under the GNU General Public License, version 3 or later":
-    "GNU General Public License, વર્ઝન 3 કે પછીના હેઠળ મફટ સૉફ્ટવેર",
+  "Free software under the GNU General Public License, version 3 or later": "GNU General Public License, વર્ઝન 3 કે પછીના હેઠળ મફટ સૉફ્ટવેર",
   French: "ફ્રેન્ચ",
   Fri: "શુક્ર",
   Friends: "મિત્રો",
@@ -508,8 +504,7 @@ const gu: Record<keyof typeof en, Entry> = {
     "Claude Code, Codex, Antigravity કે GitHub Copilot ઇનસ્ટોલ કરી સાઇન ઇન કરો, પછી પૂછો એપમાં દરેક જગ્યાએ દેખાશે. ત્યાં સુધી તે છુપાયેલું રહેશે.",
   "Install and Restart": "ઇન્સ્ટોલ કરી ફરી શરૂ કરો",
   "Installing…": "ઇન્સ્ટોલ થઈ રહ્યું છે…",
-  "Inverted to look dark: click to show the page as the site made it":
-    "ઘેરું દેખાડવા ઇન્વર્ટ કર્યું: સાઇટે જેવી બનાવી તેવી પાનાં બતાવવા ક્લિક કરો",
+  "Inverted to look dark: click to show the page as the site made it": "ઘેરું દેખાડવા ઇન્વર્ટ કર્યું: સાઇટે જેવી બનાવી તેવી પાનાં બતાવવા ક્લિક કરો",
   Italian: "ઇટાલિયન",
   Italic: "ત્રાંસુ",
   "Italic ⌘I": "ત્રાંસુ ⌘I",
@@ -607,8 +602,7 @@ const gu: Record<keyof typeof en, Entry> = {
   Mon: "સોમ",
   "More voices: System Settings › Accessibility › Spoken Content › System Voice › Manage Voices.":
     "વધુ અવાજો: સિસ્ટમ સેટિંગ્સ › એક્સેસિબિલિટી › સ્પોકન કન્ટેન્ટ › સિસ્ટમ અવાજ › અવાજોનું સંચાલન કરો.",
-  "More voices: Windows Settings › Time & language › Speech › Add voices.":
-    "વધુ અવાજો: વિન્ડોઝ સેટિંગ્સ › સમય અને ભાષા › સ્પીચ › અવાજો ઉમેરો.",
+  "More voices: Windows Settings › Time & language › Speech › Add voices.": "વધુ અવાજો: વિન્ડોઝ સેટિંગ્સ › સમય અને ભાષા › સ્પીચ › અવાજો ઉમેરો.",
   "Move the rest later": "બાકીનું પછી પર ખસેડો",
   "Move the rest later…": "બાકીનું પછી ખસેડો…",
   "Move {name}, step {n} of {total}: drag, or use the arrow keys": "{name}, {total}માંથી પગલું {n} ખસેડો: ડ્રૅગ કરો, કે એરો કી વાપરો",
@@ -1055,12 +1049,10 @@ const gu: Record<keyof typeof en, Entry> = {
     "એ {n} પ્રવેશો છે. એક વખતમાં {max} સુધી છાપો: ટૅગ, ફિલ્ટર કે તારીખોથી ટૂંકી કરો.",
   "The AI assistant picks songs from your Music library to suit the day's reading. Each Worship step gets different songs. They start by themselves after a countdown, which leaves time to read why each was chosen.":
     "AI સહાયક તમારા Music પુસ્તકાલયમાંથી આજના વાંચનને અનુરૂપ ગીતો પસંદ કરે છે. દરેક ઉપાસના પગલાં માટે જુદાં ગીતો હોય છે. એક કાઉન્ટડાઉન પછી તે જાતે જ શરૂ થાય છે, જે દરમિયાન દરેક કેમ પસંદ થયું તે વાંચી શકાય.",
-  "The AI assistant picks them from the worship songs in your Music library.":
-    "AI સહાયક તમારા Music પુસ્તકાલયનાં ઉપાસના ગીતોમાંથી તે પસંદ કરે છે.",
+  "The AI assistant picks them from the worship songs in your Music library.": "AI સહાયક તમારા Music પુસ્તકાલયનાં ઉપાસના ગીતોમાંથી તે પસંદ કરે છે.",
   "The English Bibles since the King James": "કિંગ જેમ્સ પછીની અંગ્રેજી બાઇબલો",
   "The Gospels, a chapter a day": "સુવાર્તાઓ, દરરોજ એક પ્રકરણ",
-  "The Greek and Hebrew words the KJV most often translates “{word}”:":
-    "ગ્રીક અને હિબ્રુ શબ્દો જેનો KJV સૌથી વારંવાર “{word}” એવો અનુવાદ કરે છે:",
+  "The Greek and Hebrew words the KJV most often translates “{word}”:": "ગ્રીક અને હિબ્રુ શબ્દો જેનો KJV સૌથી વારંવાર “{word}” એવો અનુવાદ કરે છે:",
   "The address must start with https://": "સરનામું https:// થી શરૂ થવું જોઈએ",
   "The assistant is writing the overview…": "સહાયક ઝલક લખી રહ્યું છે…",
   "The blessing closes: no AI assistant is set up to choose a verse.": "આશીર્વાદ પૂરો થાય છે: છંદ પસંદ કરવા કોઈ AI સહાયક સેટ અપ નથી.",
@@ -1068,20 +1060,20 @@ const gu: Record<keyof typeof en, Entry> = {
   "The blessing closes: {error}": "આશીર્વાદ પૂરો થાય છે: {error}",
   "The blessing closes: {ref} isn't in this Bible.": "આશીર્વાદ પૂરો થાય છે: {ref} આ બાઇબલમાં નથી.",
   "The computer couldn't read its journal, so nothing was synced.": "કમ્પ્યુટર તેનું દિનચરિત્ર વાંચી શક્યું નહીં, એટલે કંઈ સિંક થયું નહીં.",
-  "The computer couldn't read its saved data, so nothing was synced.":
-    "કમ્પ્યુટર તેનું સેવ કરેલું ડેટા વાંચી શક્યું નહીં, એટલે કંઈ સિંક થયું નહીં.",
-  "The computer couldn't read its sync records, so nothing was synced.":
-    "કમ્પ્યુટર તેના સિંક રેકૉર્ડ વાંચી શક્યું નહીં, એટલે કંઈ સિંક થયું નહીં.",
+  "The computer couldn't read its saved data, so nothing was synced.": "કમ્પ્યુટર તેનું સેવ કરેલું ડેટા વાંચી શક્યું નહીં, એટલે કંઈ સિંક થયું નહીં.",
+  "The computer couldn't read its sync records, so nothing was synced.": "કમ્પ્યુટર તેના સિંક રેકૉર્ડ વાંચી શક્યું નહીં, એટલે કંઈ સિંક થયું નહીં.",
   "The computer couldn't read what the phone sent.": "કમ્પ્યુટર ફોને મોકલેલું વાંચી શક્યું નહીં.",
   "The computer couldn't save its journal, so the sync wasn't finished: {error}":
     "કમ્પ્યુટર તેનું દિનચરિત્ર સેવ થઈ શક્યું નહીં, એટલે સિંક પૂરું થયું નહીં: {error}",
   "The computer couldn't sync.": "કમ્પ્યુટર સિંક થઈ શક્યું નહીં.",
   "The cover of {title}": "{title}નું આવરણ",
   "The devotional's reading for the day.": "ભક્તિ-લખાણનું આજનું વાંચન.",
-  "The diagram's history and your library's sources go with the question.":
-    "આ આકૃતિનો ઇતિહાસ અને તમારા પુસ્તાકલયના સ્રોતો પ્રશ્ન સાથે જાય છે.",
+  "The diagram's history and your library's sources go with the question.": "આ આકૃતિનો ઇતિહાસ અને તમારા પુસ્તાકલયના સ્રોતો પ્રશ્ન સાથે જાય છે.",
   "The entries from {when}.": "{when}ના પ્રવેશો.",
   "The interface language; Arabic and Hebrew read right to left.": "ઇન્ટરફેસની ભાષા; અરબી અને હિબ્રુ જમણેથી ડાબે વંચાય છે.",
+  "not yet checked": "હજી ચકાસાયેલ નથી",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "આ અનુવાદ હજી આ ભાષા બોલનાર કોઈએ વાંચ્યો નથી. GitHub પર સુધારાઓનું સ્વાગત છે.",
   "The journal's folder isn't known yet.": "દિનચરિત્રનું ફોલ્ડર હજી જાણીતું નથી.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "અનુવાદકોએ જે હસ્તપ્રત પરંપરાઓ અને છપાયેલા સંસ્કરણો પર કામ કર્યું, અને તેમાંથી કયા તમારા પુસ્તકાલયમાં છે તે.",
@@ -1197,8 +1189,7 @@ const gu: Record<keyof typeof en, Entry> = {
   "Where else does the book discuss this?": "પુસ્તક બીજે ક્યાંય આ વિશે વાત કરે છે?",
   "Where else does this devotional touch on this?": "આ ભક્તિ-લખાણ બીજે ક્યાંય આનો ઉલ્લેખ કરે છે?",
   "Where the King James Version came from": "કિંગ જેમ્સ વર્ઝન ક્યાંથી આવ્યું",
-  "Where the King James Version came from, and which of its sources you have":
-    "કિંગ જેમ્સ વર્ઝન ક્યાંથી આવ્યું, અને તેના કયા સ્રોતો તમારી પાસે છે",
+  "Where the King James Version came from, and which of its sources you have": "કિંગ જેમ્સ વર્ઝન ક્યાંથી આવ્યું, અને તેના કયા સ્રોતો તમારી પાસે છે",
   "Which Scriptures does this chapter lean on most?": "આ પ્રકરણ સૌથી વધુ કઈ શાસ્ત્રો પર આધારિત છે?",
   "While a song plays": "જ્યારે ગીત વાગતું હોય",
   "While reading aloud": "જ્યારે વાંચન સંભળાતું હોય",

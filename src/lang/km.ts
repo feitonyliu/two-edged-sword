@@ -25,8 +25,7 @@ const km: Record<keyof typeof en, Entry> = {
     "ការជូនដំណឹងនៅម៉ោងនេះ ប្រសិនបើការអានថ្ងៃនេះមិនទាន់ចប់។ កម្មវិធីបន្តដំណើរការនៅក្នុងរបារម៉ឺនុយ បន្ទាប់ពីបង្អួចរបស់វាត្រូវបានបិទ; វាមិនអាចជូនដំណឹងអ្នកបានទេ បន្ទាប់ពីអ្នកបិទវា។",
   "A notification at this time if today's reading isn't done. The app keeps running in the notification area after its window is closed; it can't remind you once you quit it.":
     "ការជូនដំណឹងនៅម៉ោងនេះ ប្រសិនបើការអានថ្ងៃនេះមិនទាន់ចប់។ កម្មវិធីបន្តដំណើរការនៅក្នុងតំបន់ជូនដំណឹង បន្ទាប់ពីបង្អួចរបស់វាត្រូវបានបិទ; វាមិនអាចជូនដំណឹងអ្នកបានទេ បន្ទាប់ពីអ្នកបិទវា។",
-  "A picture whose verse isn't in this Bible is shown without one.":
-    "រូបភាពដែលមានអាយាត់មិនស្ថិតនៅក្នុងគម្ពីរនេះ ត្រូវបានបង្ហាញដោយគ្មានអាយាត់។",
+  "A picture whose verse isn't in this Bible is shown without one.": "រូបភាពដែលមានអាយាត់មិនស្ថិតនៅក្នុងគម្ពីរនេះ ត្រូវបានបង្ហាញដោយគ្មានអាយាត់។",
   "A quiet pause, with a bell at the end": "ការស្ងប់ស្ងាត់មួយភ្លែត ជាមួយនឹងសំឡេងកណ្តឹងនៅចុងបញ្ចប់",
   "A time to be quiet before God. A bell ends it, and Quiet time goes on.":
     "ពេលវេលាសម្រាប់ស្ងប់ស្ងាត់ចំពោះព្រះជាម្ចាស់។ សំឡេងកណ្តឹងបញ្ចប់វា ហើយពេលវេលាស្ងប់ស្ងាត់បន្តទៅ។",
@@ -188,8 +187,7 @@ const km: Record<keyof typeof en, Entry> = {
   "Choose one in Plans to read a little every day": "ជ្រើសរើសមួយនៅក្នុងផែនការ ដើម្បីអានបន្តិចបន្តួចរាល់ថ្ងៃ",
   "Choose one part to put songs or prayer between the readings. Parts of the day no Reading step has are read after the last one.":
     "ជ្រើសរើសផ្នែកមួយដើម្បីដាក់បទចម្រៀង ឬការអធិស្ឋាននៅចន្លោះការអាន។ ផ្នែកនៃថ្ងៃដែលគ្មានជំហានអាន ត្រូវបានអានបន្ទាប់ពីជំហានចុងក្រោយ។",
-  "Choose one to make it your current plan. The others stay paused.":
-    "ជ្រើសរើសមួយដើម្បីធ្វើឱ្យវាក្លាយជាផែនការបច្ចុប្បន្នរបស់អ្នក។ ផ្សេងទៀតនៅតែបញ្ឈប់។",
+  "Choose one to make it your current plan. The others stay paused.": "ជ្រើសរើសមួយដើម្បីធ្វើឱ្យវាក្លាយជាផែនការបច្ចុប្បន្នរបស់អ្នក។ ផ្សេងទៀតនៅតែបញ្ឈប់។",
   "Choose songs": "ជ្រើសរើសបទចម្រៀង",
   "Choose what to read and how fast. The app splits it into days.": "ជ្រើសរើសអ្វីដែលត្រូវអាន និងល្បឿន។ កម្មវិធីបំបែកវាទៅជាថ្ងៃ។",
   "Choose your current plan": "ជ្រើសរើសផែនការបច្ចុប្បន្នរបស់អ្នក",
@@ -375,8 +373,7 @@ const km: Record<keyof typeof en, Entry> = {
   "First psalm": "ទំនុកតម្កើងទីមួយ",
   "First week": "សប្តាហ៍ទីមួយ",
   "First {shown} of {total} shown.": "បានបង្ហាញ {shown} ដំបូង ក្នុងចំណោម {total}។",
-  "First {shown} of {total} shown. Narrow the range to see others.":
-    "បានបង្ហាញ {shown} ដំបូង ក្នុងចំណោម {total}។ សូមកំណត់ជួរដើម្បីមើលផ្សេងទៀត។",
+  "First {shown} of {total} shown. Narrow the range to see others.": "បានបង្ហាញ {shown} ដំបូង ក្នុងចំណោម {total}។ សូមកំណត់ជួរដើម្បីមើលផ្សេងទៀត។",
   "Focus mode": "របៀបផ្តោតអារម្មណ៍",
   "Focus mode (⌘.)": "របៀបផ្តោតអារម្មណ៍ (⌘.)",
   "Fold {name}": "បត់ {name}",
@@ -510,8 +507,7 @@ const km: Record<keyof typeof en, Entry> = {
     "ដំឡើង Claude Code, Codex, Antigravity ឬ GitHub Copilot ហើយចូលគណនី បន្ទាប់មក Ask នឹងលេចឡើងនៅគ្រប់ទីកន្លែងក្នុងកម្មវិធី។ មុននោះ វានៅតែត្រូវបានលាក់។",
   "Install and Restart": "ដំឡើង និងចាប់ផ្តើមឡើងវិញ",
   "Installing…": "កំពុងដំឡើង…",
-  "Inverted to look dark: click to show the page as the site made it":
-    "បានបញ្ច្រាសដើម្បីមើលទៅងងឹត៖ ចុចដើម្បីបង្ហាញទំព័រតាមដែលគេហទំព័របានបង្កើត",
+  "Inverted to look dark: click to show the page as the site made it": "បានបញ្ច្រាសដើម្បីមើលទៅងងឹត៖ ចុចដើម្បីបង្ហាញទំព័រតាមដែលគេហទំព័របានបង្កើត",
   Italian: "អ៊ីតាលី",
   Italic: "អក្សរទ្រេត",
   "Italic ⌘I": "អក្សរទ្រេត ⌘I",
@@ -613,8 +609,7 @@ const km: Record<keyof typeof en, Entry> = {
     "សំឡេងបន្ថែម៖ ការកំណត់ Windows › ពេលវេលា និងភាសា › ការនិយាយ › បន្ថែមសំឡេង។",
   "Move the rest later": "ផ្លាស់ទីផ្នែកដែលនៅសល់ទៅក្រោយ",
   "Move the rest later…": "ផ្លាស់ទីផ្នែកដែលនៅសល់ទៅក្រោយ…",
-  "Move {name}, step {n} of {total}: drag, or use the arrow keys":
-    "ផ្លាស់ទី {name}, ជំហានទី {n} ក្នុងចំណោម {total}: អូស ឬប្រើគ្រាប់ចុចព្រួញ",
+  "Move {name}, step {n} of {total}: drag, or use the arrow keys": "ផ្លាស់ទី {name}, ជំហានទី {n} ក្នុងចំណោម {total}: អូស ឬប្រើគ្រាប់ចុចព្រួញ",
   "Move {name}: arrow keys": "ផ្លាស់ទី {name}: គ្រាប់ចុចព្រួញ",
   "Move {title} down": "ផ្លាស់ទី {title} ចុះក្រោម",
   "Move {title} up": "ផ្លាស់ទី {title} ឡើងលើ",
@@ -925,8 +920,7 @@ const km: Record<keyof typeof en, Entry> = {
   "Saved as PDF": "បានរក្សាទុកជា PDF",
   "Saved to {file} · {time}": "បានរក្សាទុកទៅកាន់ {file} · {time}",
   Screens: "អេក្រង់",
-  "Scroll to zoom · drag to pan · double-click to fit · Esc to close":
-    "រំកិលដើម្បីពង្រីក · អូសដើម្បីផ្លាស់ទី · ចុចពីរដងដើម្បីសម្រប · Esc ដើម្បីបិទ",
+  "Scroll to zoom · drag to pan · double-click to fit · Esc to close": "រំកិលដើម្បីពង្រីក · អូសដើម្បីផ្លាស់ទី · ចុចពីរដងដើម្បីសម្រប · Esc ដើម្បីបិទ",
   Search: "ស្វែងរក",
   "Search chats": "ស្វែងរកការជជែក",
   "Search everything for “{q}”": "ស្វែងរកអ្វីៗទាំងអស់សម្រាប់ “{q}”",
@@ -983,8 +977,7 @@ const km: Record<keyof typeof en, Entry> = {
   Songs: "បទចម្រៀង",
   "Songs chosen for today's reading": "បទចម្រៀងដែលបានជ្រើសរើសសម្រាប់ការអានថ្ងៃនេះ",
   "Songs for this chapter": "បទចម្រៀងសម្រាប់ជំពូកនេះ",
-  "Songs for this chapter: worship songs from Music that relate to it":
-    "បទចម្រៀងសម្រាប់ជំពូកនេះ៖ បទចម្រៀងថ្វាយបង្គំពីតន្ត្រីដែលទាក់ទងនឹងវា",
+  "Songs for this chapter: worship songs from Music that relate to it": "បទចម្រៀងសម្រាប់ជំពូកនេះ៖ បទចម្រៀងថ្វាយបង្គំពីតន្ត្រីដែលទាក់ទងនឹងវា",
   "Songs for {what}": "បទចម្រៀងសម្រាប់ {what}",
   "Songs, reading, songs": "បទចម្រៀង ការអាន បទចម្រៀង",
   "Sort by {what}": "តម្រៀបតាម {what}",
@@ -1054,26 +1047,22 @@ const km: Record<keyof typeof en, Entry> = {
   "That code was entered wrongly too many times, so it no longer works. Show a new one to try again.":
     "កូដនោះត្រូវបានបញ្ចូលខុសច្រើនដងពេក ដូច្នេះវាមិនដំណើរការទៀតទេ។ បង្ហាញកូដថ្មីមួយដើម្បីព្យាយាមម្តងទៀត។",
   "That isn't a reference I recognise.": "នោះមិនមែនជាលេខយោងដែលខ្ញុំស្គាល់ទេ។",
-  "That isn't a verse the app knows. Try “Phil 4:6” or “Psalm 23”.":
-    "នោះមិនមែនជាឃ្លាដែលកម្មវិធីស្គាល់ទេ។ សូមសាកល្បង “Phil 4:6” ឬ “Psalm 23”។",
+  "That isn't a verse the app knows. Try “Phil 4:6” or “Psalm 23”.": "នោះមិនមែនជាឃ្លាដែលកម្មវិធីស្គាល់ទេ។ សូមសាកល្បង “Phil 4:6” ឬ “Psalm 23”។",
   "That's {n} entries. Print up to {max} at a time: narrow it by tag, filter or dates.":
     "នោះគឺជាចំណត់ហេតុចំនួន {n}។ បោះពុម្ពបានច្រើនបំផុត {max} ក្នុងពេលតែមួយ៖ សូមកំណត់វាតាមរយៈស្លាក តម្រង ឬកាលបរិច្ឆេទ។",
   "The AI assistant picks songs from your Music library to suit the day's reading. Each Worship step gets different songs. They start by themselves after a countdown, which leaves time to read why each was chosen.":
     "ជំនួយការ AI ជ្រើសរើសបទចម្រៀងពីបណ្ណាល័យតន្ត្រីរបស់អ្នក ដើម្បីសមស្របនឹងការអានរបស់ថ្ងៃនេះ។ ជំហាននីមួយៗនៃការគោរពបូជាទទួលបានបទចម្រៀងផ្សេងគ្នា។ ពួកវាចាប់ផ្តើមដោយខ្លួនឯងបន្ទាប់ពីការរាប់ថយក្រោយ ដែលផ្តល់ពេលវេលាដើម្បីអានមូលហេតុដែលបទនីមួយៗត្រូវបានជ្រើសរើស។",
-  "The AI assistant picks them from the worship songs in your Music library.":
-    "ជំនួយការ AI ជ្រើសរើសពួកវាពីបទចម្រៀងគោរពបូជានៅក្នុងបណ្ណាល័យតន្ត្រីរបស់អ្នក។",
+  "The AI assistant picks them from the worship songs in your Music library.": "ជំនួយការ AI ជ្រើសរើសពួកវាពីបទចម្រៀងគោរពបូជានៅក្នុងបណ្ណាល័យតន្ត្រីរបស់អ្នក។",
   "The English Bibles since the King James": "គម្ពីរភាសាអង់គ្លេសចាប់តាំងពី King James",
   "The Gospels, a chapter a day": "ព្រះវិញ្ញាណកថាទាំងបួន មួយជំពូកក្នុងមួយថ្ងៃ",
   "The Greek and Hebrew words the KJV most often translates “{word}”:": "ពាក្យភាសាក្រិច និងហេប្រឺដែល KJV បកប្រែជាញឹកញាប់បំផុតថា “{word}”៖",
   "The address must start with https://": "អាសយដ្ឋានត្រូវតែចាប់ផ្តើមដោយ https://",
   "The assistant is writing the overview…": "ជំនួយការកំពុងសរសេរបទសង្ខេប…",
-  "The blessing closes: no AI assistant is set up to choose a verse.":
-    "ពរជ័យត្រូវបានបិទ៖ គ្មានជំនួយការ AI ត្រូវបានរៀបចំដើម្បីជ្រើសរើសឃ្លាទេ។",
+  "The blessing closes: no AI assistant is set up to choose a verse.": "ពរជ័យត្រូវបានបិទ៖ គ្មានជំនួយការ AI ត្រូវបានរៀបចំដើម្បីជ្រើសរើសឃ្លាទេ។",
   "The blessing closes: the assistant's choice couldn't be read.": "ពរជ័យត្រូវបានបិទ៖ ការជ្រើសរើសរបស់ជំនួយការមិនអាចអានបានទេ។",
   "The blessing closes: {error}": "ពរជ័យត្រូវបានបិទ៖ {error}",
   "The blessing closes: {ref} isn't in this Bible.": "ពរជ័យត្រូវបានបិទ៖ {ref} មិនមាននៅក្នុងគម្ពីរវិញ្ញាណកថានេះទេ។",
-  "The computer couldn't read its journal, so nothing was synced.":
-    "កុំព្យូទ័រមិនអាចអានកំណត់ហេតុរបស់វាបានទេ ដូច្នេះគ្មានអ្វីត្រូវបានធ្វើសមកាលកម្មទេ។",
+  "The computer couldn't read its journal, so nothing was synced.": "កុំព្យូទ័រមិនអាចអានកំណត់ហេតុរបស់វាបានទេ ដូច្នេះគ្មានអ្វីត្រូវបានធ្វើសមកាលកម្មទេ។",
   "The computer couldn't read its saved data, so nothing was synced.":
     "កុំព្យូទ័រមិនអាចអានទិន្នន័យដែលបានរក្សាទុករបស់វាបានទេ ដូច្នេះគ្មានអ្វីត្រូវបានធ្វើសមកាលកម្មទេ។",
   "The computer couldn't read its sync records, so nothing was synced.":
@@ -1084,18 +1073,19 @@ const km: Record<keyof typeof en, Entry> = {
   "The computer couldn't sync.": "កុំព្យូទ័រមិនអាចធ្វើសមកាលកម្មបានទេ។",
   "The cover of {title}": "ក្របរុបនៃ {title}",
   "The devotional's reading for the day.": "ការអានសម្រាប់ថ្ងៃនេះរបស់ការគំរាមកំហែង។",
-  "The diagram's history and your library's sources go with the question.":
-    "ប្រវត្តិនៃគំនូសតាង និងប្រភពនៃបណ្ណាល័យរបស់អ្នកត្រូវបានភ្ជាប់ជាមួយសំណួរ។",
+  "The diagram's history and your library's sources go with the question.": "ប្រវត្តិនៃគំនូសតាង និងប្រភពនៃបណ្ណាល័យរបស់អ្នកត្រូវបានភ្ជាប់ជាមួយសំណួរ។",
   "The entries from {when}.": "ចំណត់ហេតុពី {when}។",
   "The interface language; Arabic and Hebrew read right to left.": "ភាសាចំណុចប្រទាក់; ភាសាអារ៉ាប់ និងហេប្រឺអានពីស្តាំទៅឆ្វេង។",
+  "not yet checked": "មិនទាន់ពិនិត្យ",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "ការបកប្រែនេះមិនទាន់មានអ្នកនិយាយភាសានេះអានពិនិត្យនៅឡើយទេ។ សូមស្វាគមន៍ការកែតម្រូវនៅលើ GitHub។",
   "The journal's folder isn't known yet.": "ថតកំណត់ហេតុមិនត្រូវបានស្គាល់នៅឡើយទេ។",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "ប្រពៃណីស្នាមអក្សរដៃ និងកំណែបោះពុម្ពដែលអ្នកបកប្រែបានធ្វើការពី ហើយតើកំណែណាខ្លះមាននៅក្នុងបណ្ណាល័យរបស់អ្នក។",
   "The order they appear in the study pane.": "លំដាប់ដែលពួកវាបង្ហាញនៅក្នុងផ្ទាំងសិក្សា។",
   "The pairing code has run out. Show a new one to pair.": "កូដភ្ជាប់បានអស់។ បង្ហាញកូដថ្មីមួយដើម្បីភ្ជាប់។",
   "The same passage every day": "អត្ថបទដូចគ្នារាល់ថ្ងៃ",
-  "The same, with the readings read aloud and the songs starting by themselves":
-    "ដូចគ្នា ជាមួយការអានតាមសំឡេង និងបទចម្រៀងចាប់ផ្តើមដោយខ្លួនឯង",
+  "The same, with the readings read aloud and the songs starting by themselves": "ដូចគ្នា ជាមួយការអានតាមសំឡេង និងបទចម្រៀងចាប់ផ្តើមដោយខ្លួនឯង",
   "The text": "អត្ថបទ",
   "The text of each entry's verses": "អត្ថបទនៃឃ្លានីមួយៗនៃចំណត់ហេតុ",
   "The translators worked from printed editions, each resting on manuscript traditions. {have} of {total} are in your library, and the closest equivalent of {near} more. Hover a card for its line of descent; click a chip to read it, or a “vs” chip to compare two side by side.":
@@ -1204,8 +1194,7 @@ const km: Record<keyof typeof en, Entry> = {
   "Where else does the book discuss this?": "តើនៅកន្លែងផ្សេងទៀតនៅក្នុងសៀវភៅនេះពិភាក្សាអំពីនេះ?",
   "Where else does this devotional touch on this?": "តើនៅកន្លែងផ្សេងទៀតនៅក្នុងការស្ងប់ស្ងាត់នេះប៉ះពាល់ដល់នេះ?",
   "Where the King James Version came from": "ប្រភពដើមរបស់ King James Version",
-  "Where the King James Version came from, and which of its sources you have":
-    "ប្រភពដើមរបស់ King James Version និងប្រភពណាខ្លះរបស់វាដែលអ្នកមាន",
+  "Where the King James Version came from, and which of its sources you have": "ប្រភពដើមរបស់ King James Version និងប្រភពណាខ្លះរបស់វាដែលអ្នកមាន",
   "Which Scriptures does this chapter lean on most?": "អត្ថបទព្រះគម្ពីរណាខ្លះដែលជំពូកនេះពឹងផ្អែកលើច្រើនជាងគេ?",
   "While a song plays": "ខណៈដែលបទចម្រៀងកំពុងលេង",
   "While reading aloud": "ខណៈដែលអានចេញជាសំឡេង",
@@ -1220,8 +1209,7 @@ const km: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "ជាមួយនឹងវា និង {names} នៅក្នុងបណ្ណាល័យរបស់អ្នក ប្រៀបធៀបពួកវានៅទីនេះ។",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "ជាមួយនឹងការត្រួតពិនិត្យអក្សរសព្ទ ដោយ Harper នៅលើកុំព្យូទ័រនេះ៖ បន្ទាត់ពណ៌ខៀវ និងការចុចមួយពន្យល់ពីវា។",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "មានការពិនិត្យអក្សរសព្ទ ដោយ macOS៖ បន្ទាត់ខៀវនៅខាងក្រោម ហើយចុចម្តងដើម្បីពន្យល់។",
+  "With spelling, by macOS: a blue underline, and a click explains it.": "មានការពិនិត្យអក្សរសព្ទ ដោយ macOS៖ បន្ទាត់ខៀវនៅខាងក្រោម ហើយចុចម្តងដើម្បីពន្យល់។",
   "Word Study": "ការសិក្សាពាក្យ",
   "Word or Strong's number": "ពាក្យ ឬលេខ Strong's",
   "Word study": "ការសិក្សាពាក្យ",

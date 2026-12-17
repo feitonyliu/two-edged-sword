@@ -92,8 +92,7 @@ const ml: Record<keyof typeof en, Entry> = {
   "Ask a follow-up…": "തുടർച്ചോദ്യം ചോദിക്കുക…",
   "Ask about Two-edged Sword": "Two-edged Sword-നെക്കുറിച്ച് ചോദിക്കുക",
   "Ask about the KJV's history and sources": "KJV-യുടെ ചരിത്രത്തെയും ഉറവിടങ്ങളെയും കുറിച്ച് ചോദിക്കുക",
-  "Ask about the verse or chapter, answered from your library":
-    "വചനത്തെയോ അധ്യായത്തെയോ കുറിച്ച് ചോദിക്കുക; നിങ്ങളുടെ ലൈബ്രറിയില് നിന്ന് ഉത്തരം ലഭിക്കും",
+  "Ask about the verse or chapter, answered from your library": "വചനത്തെയോ അധ്യായത്തെയോ കുറിച്ച് ചോദിക്കുക; നിങ്ങളുടെ ലൈബ്രറിയില് നിന്ന് ഉത്തരം ലഭിക്കും",
   "Ask about the whole entry": "മുഴുവൻ എൻട്രിയെക്കുറിച്ചും ചോദിക്കുക",
   "Ask about these verses": "ഈ വചനങ്ങളെക്കുറിച്ച് ചോദിക്കുക",
   "Ask about this": "ഇതിനെകുറിച്ച് ചോദിക്കുക",
@@ -103,13 +102,11 @@ const ml: Record<keyof typeof en, Entry> = {
   "Ask again": "വീണ്ടും ചോദിക്കുക",
   "Ask anything about {about}. The passage goes with the question, and it can search your commentaries, lexicons and dictionaries when the question needs them.":
     "{about} എന്നതിനെക്കുറിച്ച് എന്തും ചോദിക്കുക. ഭാഗം ചോദ്യത്തോടൊപ്പം പോകും, ചോദ്യത്തിന് ആവശ്യമുള്ളപ്പോൾ നിങ്ങളുടെ ഭാഷ്യങ്ങൾ, ശബ്ദകോശങ്ങൾ, നിഘണ്ടുക്കൾ ഇവ അതിന് തിരയാം.",
-  "Ask anything about {about}. The passage goes with the question.":
-    "{about} എന്നതിനെക്കുറിച്ച് എന്തും ചോദിക്കുക. ഭാഗം ചോദ്യത്തോടൊപ്പം പോകും.",
+  "Ask anything about {about}. The passage goes with the question.": "{about} എന്നതിനെക്കുറിച്ച് എന്തും ചോദിക്കുക. ഭാഗം ചോദ്യത്തോടൊപ്പം പോകും.",
   "Ask anything about {what}. The {unit} goes with the question, and the model can search the rest of {book}{charts} when it needs to.":
     "{what} എന്നതിനെകുറിച്ച് എന്തും ചോദിക്കുക. {unit} ചോദ്യത്തോടൊപ്പം പോകും, ആവശയമുള്ളപ്പോൾ മോഡലിനു {book}-ന്റെ ബാക്കി ഭാഗം{charts} തിരയാം.",
   "Ask me each time": "ഓരോ തവണയും എന്നോട് ചോദിക്കുക",
-  "Ask the assistant how something in Two-edged Sword works":
-    "Two-edged Sword-ലെ എന്തെങ്കിലും എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് അസിസ്റ്റന്റോട് ചോദിക്കുക",
+  "Ask the assistant how something in Two-edged Sword works": "Two-edged Sword-ലെ എന്തെങ്കിലും എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് അസിസ്റ്റന്റോട് ചോദിക്കുക",
   "Ask “{q}”": "“{q}” എന്ന് ചോദിക്കുക",
   "Asking about paragraph {n}": "അനുഛേദം {n} എന്നതിനെകുറിച്ച് ചോദിക്കുന്നു",
   "At the end of this chapter": "ഈ അധ്യായത്തിന്റെ അവസാനത്തില്",
@@ -121,8 +118,7 @@ const ml: Record<keyof typeof en, Entry> = {
   "Back to chapters": "അധ്യായങ്ങളിലേക്ക് തിരികെ",
   "Back to the Bible": "ബൈബിളിലേക്ക് മടങ്ങുക",
   "Back to the help page you were on": "നിങ്ങൾ ഇരുന്ന സഹായ പേജിലേക്ക് തിരികെ",
-  "Back to your default translation (set in Settings)":
-    "നിങ്ങളുടെ ഡിഫോള്ട്ട് വിവറ്ത്തനത്തിലേക്ക് മടങ്ങുക (ക്രമീകരണങ്ങളില് സജ്ജീകരിച്ചിരിക്കുന്നത്)",
+  "Back to your default translation (set in Settings)": "നിങ്ങളുടെ ഡിഫോള്ട്ട് വിവറ്ത്തനത്തിലേക്ക് മടങ്ങുക (ക്രമീകരണങ്ങളില് സജ്ജീകരിച്ചിരിക്കുന്നത്)",
   "Back to your default translation, {abbrev} (set in Settings)":
     "നിങ്ങളുടെ ഡിഫോള്ട്ട് വിവറ്ത്തനത്തിലേക്ക് മടങ്ങുക, {abbrev} (ക്രമീകരണങ്ങളില് സജ്ജീകരിച്ചിരിക്കുന്നത്)",
   "Back to {chapter}:{verse}": "{chapter}:{verse} ലേക്ക് മടങ്ങുക",
@@ -217,10 +213,8 @@ const ml: Record<keyof typeof en, Entry> = {
   "Click an image to see it full screen": "പൂർണ സക്രീനില കാണാൻ ചിത്രത്തിൽ ക്ലിക ചെയ്യുക",
   "Click any word to look it up": "അന്വേഷിക്കാന് ഏത് വാക്കിലും ക്ലിക്ക് ചെയ്യുക",
   "Click the page where reading should start · esc to cancel": "വായന തുടങ്ങേണ്ട പേജിൽ ക്ലിക്ക് ചെയ്യുക · esc കൊണ്ട് റദ്ദാക്കുക",
-  "Click the paragraph (not a word) to select it · ⇧-click for a range":
-    "തിരഞ്ഞെടുക്കാൻ അനുഛേദത്തിൽ ക്ലിക ചെയ്യുക (പദത്തിലല്ല) · ശ്രേണിക്കായി ⇧-ക്ലിക",
-  "Click the verse (not a word) to select it · ⇧-click for a range":
-    "തിരഞ്ഞെടുക്കാന് വചനത്തില് (വാക്കില് അല്ല) ക്ലിക്ക് ചെയ്യുക · ശ്രേണിക്ക് ⇧-ക്ലിക്ക്",
+  "Click the paragraph (not a word) to select it · ⇧-click for a range": "തിരഞ്ഞെടുക്കാൻ അനുഛേദത്തിൽ ക്ലിക ചെയ്യുക (പദത്തിലല്ല) · ശ്രേണിക്കായി ⇧-ക്ലിക",
+  "Click the verse (not a word) to select it · ⇧-click for a range": "തിരഞ്ഞെടുക്കാന് വചനത്തില് (വാക്കില് അല്ല) ക്ലിക്ക് ചെയ്യുക · ശ്രേണിക്ക് ⇧-ക്ലിക്ക്",
   "Click to enlarge": "വലുതാക്കാൻ ക്ലിക്ക് ചെയ്യുക",
   "Click where you want the reading to start": "വായന എവിടെ തുടങ്ങണമെങ്കിൽ അവിടെ ക്ലിക്ക് ചെയ്യുക",
   Close: "അടയ്ക്കുക",
@@ -382,8 +376,7 @@ const ml: Record<keyof typeof en, Entry> = {
   "First psalm": "ആദ്യ കീർത്തനം",
   "First week": "ആദ്യ ആഴ്ച",
   "First {shown} of {total} shown.": "{total}-ല് ആദ്യത്തെ {shown} എണ്ണം കാണിക്കുന്നു.",
-  "First {shown} of {total} shown. Narrow the range to see others.":
-    "{total}-ല് ആദ്യത്തെ {shown} എണ്ണം കാണിക്കുന്നു. മറ്റുള്ളവ കാണാന് പരിധി ചുരുക്കുക.",
+  "First {shown} of {total} shown. Narrow the range to see others.": "{total}-ല് ആദ്യത്തെ {shown} എണ്ണം കാണിക്കുന്നു. മറ്റുള്ളവ കാണാന് പരിധി ചുരുക്കുക.",
   "Focus mode": "ഫോക്കസ് മോഡ്",
   "Focus mode (⌘.)": "ഫോക്കസ് മോഡ് (⌘.)",
   "Fold {name}": "{name} മടക്കുക",
@@ -483,8 +476,7 @@ const ml: Record<keyof typeof en, Entry> = {
   "How many": "എത്ര",
   Hungarian: "ഹംഗേറിയൻ",
   Icelandic: "ഐസ്ലാൻഡിക്",
-  "If the phone doesn't find this computer, enter its address:":
-    "ഫോണിന് ഈ കമ്പ്യൂട്ടറിനെ കണ്ടെത്താൻ കഴിഞ്ഞില്ലെങ്കിൽ, അതിന്റെ വിലാസം നൽകുക:",
+  "If the phone doesn't find this computer, enter its address:": "ഫോണിന് ഈ കമ്പ്യൂട്ടറിനെ കണ്ടെത്താൻ കഴിഞ്ഞില്ലെങ്കിൽ, അതിന്റെ വിലാസം നൽകുക:",
   Ignore: "അവഗണിക്കുക",
   Image: "ചിതരം",
   "In 15 minutes": "15 മിനിറ്റിനുള്ളില്",
@@ -518,8 +510,7 @@ const ml: Record<keyof typeof en, Entry> = {
     "Claude Code, Codex, Antigravity അല്ലെങ്കില് GitHub Copilot ഇന്സ്ട്ടാൾ ചെയ്തു സൈന് ഇൻ ചെയ്താൽ, ആപ്പിനകത്തു എങുമ് Ask കാണിക്കുമ്. അതുവരെ അതു മരഞ്ഞിരിക്കുമ്.",
   "Install and Restart": "ഇൻസ്റ്റാൾ ചെയ്ത് പുനഃാരംഭിപ്പുക്കുക",
   "Installing…": "ഇൻസ്റ്റാൾ ചെയ്യുന്നു…",
-  "Inverted to look dark: click to show the page as the site made it":
-    "ഇരുട്ടാക്കി മാറ്റി: സൈറ്റ് ഉണ്ടാക്കിയതുപോലെ കാണിക്കാൻ ക്ലിക്ക് ചെയ്യുക",
+  "Inverted to look dark: click to show the page as the site made it": "ഇരുട്ടാക്കി മാറ്റി: സൈറ്റ് ഉണ്ടാക്കിയതുപോലെ കാണിക്കാൻ ക്ലിക്ക് ചെയ്യുക",
   Italian: "ഇറ്റാലിയൻ",
   Italic: "ഇറ്റാലിക്",
   "Italic ⌘I": "ഇറ്റാലിക് ⌘I",
@@ -680,8 +671,7 @@ const ml: Record<keyof typeof en, Entry> = {
     "ഈ പാടിന് വരികൾ കണടെതാനായീല (LRCLIB തിരക്കിലാ; അൽപസമയത്തിനക വീണ്ടും ശ്രമിച്ചുനോക്കുക).",
   "No lyrics found for this song (couldn't reach LRCLIB).": "ഈ പാടിന് വരികൾ കണടെതാനായീല (LRCLIB-ൽ എത്താനായീല).",
   "No lyrics found for this song.": "ഈ പാടിന് വരികൾ കണടെതാനായീല.",
-  "No map is suggested for this book. Choose from all maps.":
-    "ഈ പുസ്തകത്തിനു ഭൂപടം നിർദേശിച്ചിട്ടില്ല. എല്ലാ ഭൂപടങങളിൽ നിന്നും തിരഞ്ഞെടുക്കുക.",
+  "No map is suggested for this book. Choose from all maps.": "ഈ പുസ്തകത്തിനു ഭൂപടം നിർദേശിച്ചിട്ടില്ല. എല്ലാ ഭൂപടങങളിൽ നിന്നും തിരഞ്ഞെടുക്കുക.",
   "No maps in your library.": "നിങ്ങളുടേ ലൈബ്രറിയിൽ ഭൂപടങങളില്ല.",
   "No matches": "പൊരുത്തങങളില്ല",
   "No notes on this verse yet.": "ഈ വചനത്തെക്കുറിച്ച് ഇതുവരെ കുറിപ്പുകളൊന്നുമില്ല.",
@@ -935,8 +925,7 @@ const ml: Record<keyof typeof en, Entry> = {
   "Saved as PDF": "PDF ആയി സംരക്ഷിച്ചു",
   "Saved to {file} · {time}": "{file}-ൽ സംരക്ഷിച്ചു · {time}",
   Screens: "സ്ക്രീനുകൾ",
-  "Scroll to zoom · drag to pan · double-click to fit · Esc to close":
-    "സൂം ചെയ്യാൻ സക്രോൾ · നീയ്യാൻ വലിയ്കുക · ചേയ്യാൻ ഡബിൾ-ക്ലിക് · അടയ്യാൻ Esc",
+  "Scroll to zoom · drag to pan · double-click to fit · Esc to close": "സൂം ചെയ്യാൻ സക്രോൾ · നീയ്യാൻ വലിയ്കുക · ചേയ്യാൻ ഡബിൾ-ക്ലിക് · അടയ്യാൻ Esc",
   Search: "തിരയുക",
   "Search chats": "ചാറ്റുകളിൽ തിരയുക",
   "Search everything for “{q}”": "എല്ലാത്തിലും “{q}” എന്ന് തിരയുക",
@@ -1077,10 +1066,8 @@ const ml: Record<keyof typeof en, Entry> = {
     "“{word}” എന്നതിനെ KJV ഏറ്റവും കൂടുതൽ വിവർത്തനം ചെയ്യുന ഗ്രീക്കും ഹീബ്രു വാക്കുകൾ:",
   "The address must start with https://": "വിലാസം https:// കൊണ്ട് തുടങണം.",
   "The assistant is writing the overview…": "അസിസ്റ്റന്റ് അവലോകനം എഴുതുന്നു…",
-  "The blessing closes: no AI assistant is set up to choose a verse.":
-    "ആശീർവാദം അവസാനിക്കുന്നു: വചനം തിരഞ്ഞെടുക്കാൻ AI അസിസ്റ്റന്റ് ക്രമീകരിച്ചിട്ടില്ല.",
-  "The blessing closes: the assistant's choice couldn't be read.":
-    "ആശീർവാദം അവസാനിക്കുന്നു: അസിസ്റ്റന്റിന്റെ തിരഞ്ഞെടുപ്പ് വായിക്കാൻ കഴിഞ്ഞില്ല.",
+  "The blessing closes: no AI assistant is set up to choose a verse.": "ആശീർവാദം അവസാനിക്കുന്നു: വചനം തിരഞ്ഞെടുക്കാൻ AI അസിസ്റ്റന്റ് ക്രമീകരിച്ചിട്ടില്ല.",
+  "The blessing closes: the assistant's choice couldn't be read.": "ആശീർവാദം അവസാനിക്കുന്നു: അസിസ്റ്റന്റിന്റെ തിരഞ്ഞെടുപ്പ് വായിക്കാൻ കഴിഞ്ഞില്ല.",
   "The blessing closes: {error}": "ആശീർവാദം അവസാനിക്കുന്നു: {error}",
   "The blessing closes: {ref} isn't in this Bible.": "ആശീർവാദം അവസാനിക്കുന്നു: {ref} ഈ ബൈബിളിൽ ഇല്ല.",
   "The computer couldn't read its journal, so nothing was synced.":
@@ -1098,8 +1085,10 @@ const ml: Record<keyof typeof en, Entry> = {
   "The diagram's history and your library's sources go with the question.":
     "ചിത്രത്തിലേ ചരിത്രവും നിങങളുടേ ലൈബ്രറിലെ സ്രോതസ്സുകളും ചോദ്യത്തോടൊപ്പം പോകും.",
   "The entries from {when}.": "{when} മുതലുള്ള എൻട്രികൾ.",
-  "The interface language; Arabic and Hebrew read right to left.":
-    "ഇന്തര്ഫേസതിനറെ ഭാഷ; അറബിക്കുമ് ഹീബ്രുവുമ് വലതില് നിന്നുമ് ഇടതിലേക വായിക്കുന്നു.",
+  "The interface language; Arabic and Hebrew read right to left.": "ഇന്തര്ഫേസതിനറെ ഭാഷ; അറബിക്കുമ് ഹീബ്രുവുമ് വലതില് നിന്നുമ് ഇടതിലേക വായിക്കുന്നു.",
+  "not yet checked": "ഇതുവരെ പരിശോധിച്ചിട്ടില്ല",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "ഈ വിവർത്തനം ഭാഷ സംസാരിക്കുന്ന ആരും ഇതുവരെ വായിച്ചുനോക്കിയിട്ടില്ല. GitHub-ൽ തിരുത്തലുകൾ സ്വാഗതം ചെയ്യുന്നു.",
   "The journal's folder isn't known yet.": "ദിനകുറിപ്പിന്റെ ഫോൾഡർ ഇതുവരെ അറിയില്ല.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "വിവർത്തകർ ആശ്രയിച്ച ഹസ്തപ്രതി പാരമ്പരയങങളും അച്ചടിച്ച പതിപ്പുകളും, അവയിൽ ഏതൊക്കെ നിങങളുടെ ലൈബ്രറിയലുണ്ടെന്നും.",
@@ -1229,12 +1218,10 @@ const ml: Record<keyof typeof en, Entry> = {
   Window: "ജാലകം",
   "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
     "'എന്റെ ലൈബ്രിറി തിരയുക' പ്രവര്ത്ഥമാക്കുമ്പോൾ, ഒരു ഭാഗത്തിനെകുറിച്ചുള്ള സംഭാഷണത്തിനു, അതുമായി ബന്ധിച്ച് നിങ്ങളുടെ ദിനകുറപ്പ് എൻട്രികലുമ് ഉപയോഗിക്കാം: നിങ്ങളുടെ പ്രാര്ത്ഥനങ്ങളുമ് കുറപ്പുകലുമ് പ്രസങങളുമ്. നിങ്ങളുടെ ചോദണങ്ങളൊതുകൂടി അവ AI-യകു (Anthropic, OpenAI, Google) അയക്കുമ്.",
-  "With it and {names} in your library, compare them here.":
-    "നിങ്ങളുടെ ലൈബ്രിയില് ഇതുമ് {names}-ഉമ് ഉള്ലതുകൊണ്ടു ഇവ ഇവിട താരതമ്യം ചെയ്യുക.",
+  "With it and {names} in your library, compare them here.": "നിങ്ങളുടെ ലൈബ്രിയില് ഇതുമ് {names}-ഉമ് ഉള്ലതുകൊണ്ടു ഇവ ഇവിട താരതമ്യം ചെയ്യുക.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "സ്പെലിങുമ് കൂടി ഈ കമ്പ്യൂട്ടറിലെ Harper വഴി: നീല അണ്ഡര്ലൈന്; ക്ളിക്കിനാല് വിശദീകരണം.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "സ്പെലിങുമ് കൂടി macOS വഴി: നീല അണ്ഡര്ലൈന്; ക്ളിക്കിനാല് വിശദീകരണം.",
+  "With spelling, by macOS: a blue underline, and a click explains it.": "സ്പെലിങുമ് കൂടി macOS വഴി: നീല അണ്ഡര്ലൈന്; ക്ളിക്കിനാല് വിശദീകരണം.",
   "Word Study": "പദപഠനം",
   "Word or Strong's number": "പദമൊ Strong's നമ്പരൊ",
   "Word study": "പദപഠനം",
@@ -1250,8 +1237,7 @@ const ml: Record<keyof typeof en, Entry> = {
   "Write here…": "ഇവിടെ എഴുതുക…",
   Year: "വർഷം",
   Yellow: "മഞ്ഞ്",
-  "You can pause or move a plan later without losing progress.":
-    "പുരോഗതി നഷ്ടപ്പെടാതെ പിന്നീട് ഒരു പദ്ധതി നിർത്തിവയ്ക്കാനോ മാറ്റാനോ നിങ്ങൾക്ക് കഴിയും.",
+  "You can pause or move a plan later without losing progress.": "പുരോഗതി നഷ്ടപ്പെടാതെ പിന്നീട് ഒരു പദ്ധതി നിർത്തിവയ്ക്കാനോ മാറ്റാനോ നിങ്ങൾക്ക് കഴിയും.",
   "You have prayed through your list.": "നിങ്ങൾ നിങ്ങളുടെ ലിസ്റ്റ് മുഴുവൻ പ്രാർത്ഥിച്ചു കഴിഞ്ഞു.",
   "You have {current}{released}.": "നിങ്ങളുടെ പക്കലുള്ളത് {current}{released}.",
   "You're up to date": "നിങ്ങൾ ഒന്നും പിന്നിലല്ല",

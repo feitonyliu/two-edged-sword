@@ -1076,6 +1076,9 @@ const ko: Record<keyof typeof en, Entry> = {
   "The entries from {when}.": "{when}의 항목들입니다.",
   "The interface language; Arabic and Hebrew read right to left.":
     "인터페이스 언어입니다. 아랍어와 히브리어는 오른쪽에서 왼쪽으로 읽습니다.",
+  "not yet checked": "아직 검토되지 않음",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "이 번역은 아직 이 언어를 쓰는 사람이 검토하지 않았습니다. GitHub에서 수정 제안을 환영합니다.",
   "The journal's folder isn't known yet.": "일지 폴더를 아직 알 수 없습니다.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "역자들이 작업의 기초로 삼은 사본 전통과 인쇄 판본, 그리고 그중 내 서재에 있는 것들입니다.",

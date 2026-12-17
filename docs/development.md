@@ -254,6 +254,25 @@ The interface language is a setting (Settings › Appearance › Language, `sett
   the macOS native menu items, and speech voices other than English, Hebrew, Greek and Latin.
 - Rust-owned strings the app shows (tray reminders, update notices) go through
   `src-tauri/src/i18n.rs`'s `tr()`; JS tells Rust the language with the `set_language` command.
+- Every language but English is marked "not yet checked" in the language menu until someone who
+  speaks it has read the dictionary through. Then add it to `CHECKED` in `src/i18n.ts`, with the
+  name they'd like shown.
+
+## Natural offline voices
+
+`src-tauri/src/neural.rs` downloads each model as a list of `Part`s: a URL, a SHA-256, a size and
+where the file goes. Nothing is unpacked or used until its SHA-256 matches.
+
+- Files come from their original source at a fixed revision: sherpa-onnx's releases for Kokoro,
+  `notmax123/BlueV3-onnx` for Hebrew, `MaTsaou/pocket-tts-greek-onnx` for Greek. Hugging Face URLs
+  use `/resolve/<commit>/`, never a branch name, and a test enforces it.
+- Files no source publishes are on this repository's `voice-models-1` release: the int8
+  RenikudPlus model (Apache-2.0, quantised from `notmax123/RenikudPlus`) and the eight Greek voice
+  states. Their licence and source go in that release's notes.
+- To change a model, download the new files, take each one's `shasum -a 256` and size, and update
+  its `Part`s. Never point a `Part` at a personal fork.
+- Licences and credits for users are in `docs/reading.md` › Where the natural voices come from.
+  Keep that table in step with the `Part`s.
 
 ## Writing the docs
 

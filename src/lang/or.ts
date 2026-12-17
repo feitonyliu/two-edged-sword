@@ -14,8 +14,7 @@ const or: Record<keyof typeof en, Entry> = {
   "(Premium)": "(ପ୍ରିମିୟମ)",
   "(for “{name}”). It works for 2 minutes, while this is open.": "(“{name}” ପାଇଁ)। ଏହା 2 ମିନିଟ୍ ପାଇଁ କାମ କରେ, ଯେତେବେଳେ ଏହା ଖୋଲା ଥାଏ।",
   "+{n} more": "+{n} ଅଧିକ",
-  "3 chapters a day · Proverbs by the date · the rest in order, round and round":
-    "ଦିନକୁ 3 ଅଧ୍ୟାୟ · ତାରିଖ ଅନୁସାରେ ହିତୋପଦେଶ · ବାକିଥିବା କ୍ରମରେ, ଘୂରି ଘୂରି",
+  "3 chapters a day · Proverbs by the date · the rest in order, round and round": "ଦିନକୁ 3 ଅଧ୍ୟାୟ · ତାରିଖ ଅନୁସାରେ ହିତୋପଦେଶ · ବାକିଥିବା କ୍ରମରେ, ଘୂରି ଘୂରି",
   "365 days of similar length": "ସମାନ ଲମ୍ବର 365 ଦିନ",
   "89 days": "89 ଦିନ",
   "90 days of similar length": "ସମାନ ଲମ୍ବର 90 ଦିନ",
@@ -87,8 +86,7 @@ const or: Record<keyof typeof en, Entry> = {
   Arabic: "ଆରବୀ",
   Armenian: "ଆର୍ମେନୀୟ",
   Artist: "କଳାକାର",
-  "As the site made it: click to invert it to look dark":
-    "ଯେପରି ସାଇଟ୍ ଏହାକୁ ତିଆରି କରିଛି: ଅନ୍ଧାର ଦେଖାଯିବା ପାଇଁ ଏହାକୁ ଓଲଟାଇବାକୁ କ୍ଲିକ୍ କରନ୍ତୁ",
+  "As the site made it: click to invert it to look dark": "ଯେପରି ସାଇଟ୍ ଏହାକୁ ତିଆରି କରିଛି: ଅନ୍ଧାର ଦେଖାଯିବା ପାଇଁ ଏହାକୁ ଓଲଟାଇବାକୁ କ୍ଲିକ୍ କରନ୍ତୁ",
   Ask: "ପଚାରନ୍ତୁ",
   "Ask a follow-up…": "ଏକ ଅନୁସରଣ ପଚାରନ୍ତୁ…",
   "Ask about Two-edged Sword": "Two-edged Sword ବିଷୟରେ ପଚାରନ୍ତୁ",
@@ -188,8 +186,7 @@ const or: Record<keyof typeof en, Entry> = {
   "Choose one in Plans to read a little every day": "ପ୍ରତିଦିନ ଅଳ୍ପ ପଢ଼ିବାକୁ ଯୋଜନାରେ ଏକ ବାଛନ୍ତୁ",
   "Choose one part to put songs or prayer between the readings. Parts of the day no Reading step has are read after the last one.":
     "ପଠନଗୁଡ଼ିକ ମଧ୍ୟରେ ଗୀତ କିମ୍ବା ପ୍ରାର୍ଥନା ରଖିବାକୁ ଏକ ଅଂଶ ବାଛନ୍ତୁ। ଦିନର ଯେଉଁ ଅଂଶଗୁଡ଼ିକରେ ପଠନ ପଦକ୍ଷେପ ନାହିଁ ସେଗୁଡ଼ିକ ଶେଷ ପରେ ପଢ଼ାଯାଏ।",
-  "Choose one to make it your current plan. The others stay paused.":
-    "ଏହାକୁ ଆପଣଙ୍କ ବର୍ତ୍ତମାନର ଯୋଜନା କରିବାକୁ ଏକ ବାଛନ୍ତୁ। ଅନ୍ୟଗୁଡ଼ିକ ବିରତ ରହିବ।",
+  "Choose one to make it your current plan. The others stay paused.": "ଏହାକୁ ଆପଣଙ୍କ ବର୍ତ୍ତମାନର ଯୋଜନା କରିବାକୁ ଏକ ବାଛନ୍ତୁ। ଅନ୍ୟଗୁଡ଼ିକ ବିରତ ରହିବ।",
   "Choose songs": "ଗୀତ ବାଛନ୍ତୁ",
   "Choose what to read and how fast. The app splits it into days.": "କଣ ପଢ଼ିବେ ଏବଂ କେତେ ଶୀଘ୍ର ତାହା ବାଛନ୍ତୁ। ଆପ୍ ଏହାକୁ ଦିନରେ ବିଭକ୍ତ କରେ।",
   "Choose your current plan": "ଆପଣଙ୍କ ବର୍ତ୍ତମାନର ଯୋଜନା ବାଛନ୍ତୁ",
@@ -212,8 +209,7 @@ const or: Record<keyof typeof en, Entry> = {
   "Click the page where reading should start · esc to cancel": "ପଠନ ଆରମ୍ଭ ହେବା ଉଚିତ ସେଠାରେ ପୃଷ୍ଠା ଉପରେ କ୍ଲିକ୍ କରନ୍ତୁ · ବାତିଲ୍ କରିବାକୁ esc",
   "Click the paragraph (not a word) to select it · ⇧-click for a range":
     "ଏହାକୁ ଚୟନ କରିବାକୁ ଅନୁଚ୍ଛେଦ (ଶବ୍ଦ ନୁହେଁ) ଉପରେ କ୍ଲିକ୍ କରନ୍ତୁ · ଏକ ପରିସର ପାଇଁ ⇧-କ୍ଲିକ୍ କରନ୍ତୁ",
-  "Click the verse (not a word) to select it · ⇧-click for a range":
-    "ଏହାକୁ ଚୟନ କରିବାକୁ ପଦ (ଶବ୍ଦ ନୁହେଁ) ଉପରେ କ୍ଲିକ୍ କରନ୍ତୁ · ଏକ ପରିସର ପାଇଁ ⇧-କ୍ଲିକ୍ କରନ୍ତୁ",
+  "Click the verse (not a word) to select it · ⇧-click for a range": "ଏହାକୁ ଚୟନ କରିବାକୁ ପଦ (ଶବ୍ଦ ନୁହେଁ) ଉପରେ କ୍ଲିକ୍ କରନ୍ତୁ · ଏକ ପରିସର ପାଇଁ ⇧-କ୍ଲିକ୍ କରନ୍ତୁ",
   "Click to enlarge": "ବଡ଼ କରିବାକୁ କ୍ଲିକ୍ କରନ୍ତୁ",
   "Click where you want the reading to start": "ଆପଣ ପଠନ ଆରମ୍ଭ କରିବାକୁ ଚାହୁଁଥିବା ସ୍ଥାନରେ କ୍ଲିକ୍ କରନ୍ତୁ",
   Close: "ବନ୍ଦ",
@@ -615,8 +611,7 @@ const or: Record<keyof typeof en, Entry> = {
     "ଅଧିକ ସ୍ୱର: Windows Settings › Time & language › Speech › Add voices।",
   "Move the rest later": "ବାକି ସବୁ ପରେ ଘୁଞ୍ଚାନ୍ତୁ",
   "Move the rest later…": "ବାକି ସବୁ ପରେ ଘୁଞ୍ଚାନ୍ତୁ…",
-  "Move {name}, step {n} of {total}: drag, or use the arrow keys":
-    "{name} ଘୁଞ୍ଚାନ୍ତୁ, ପଦାଙ୍କ {n} / {total}: ଟାଣନ୍ତୁ, କିମ୍ବା ତୀର ଚିହ୍ନ ବ୍ୟବହାର କରନ୍ତୁ",
+  "Move {name}, step {n} of {total}: drag, or use the arrow keys": "{name} ଘୁଞ୍ଚାନ୍ତୁ, ପଦାଙ୍କ {n} / {total}: ଟାଣନ୍ତୁ, କିମ୍ବା ତୀର ଚିହ୍ନ ବ୍ୟବହାର କରନ୍ତୁ",
   "Move {name}: arrow keys": "{name} ଘୁଞ୍ଚାନ୍ତୁ: ତୀର ଚିହ୍ନ",
   "Move {title} down": "{title} ତଳକୁ ଘୁଞ୍ଚାନ୍ତୁ",
   "Move {title} up": "{title} ଉପରକୁ ଘୁଞ୍ଚାନ୍ତୁ",
@@ -1056,8 +1051,7 @@ const or: Record<keyof typeof en, Entry> = {
   "That code was entered wrongly too many times, so it no longer works. Show a new one to try again.":
     "ସେହି କୋଡ୍ ଅନେକ ଥର ଭୁଲ୍ ଭାବରେ ପ୍ରବେଶ କରାଯାଇଥିଲା, ତେଣୁ ଏହା ଆଉ କାମ କରୁନାହିଁ। ପୁନର୍ଚ୍ଚେଷ୍ଟା ପାଇଁ ଏକ ନୂତନ କୋଡ୍ ଦେଖାନ୍ତୁ।",
   "That isn't a reference I recognise.": "ଏହା ମୋର ପରିଚିତ ଏକ ରେଫରେନ୍ସ ନୁହେଁ।",
-  "That isn't a verse the app knows. Try “Phil 4:6” or “Psalm 23”.":
-    "ଏହା ଆପ୍ ଜାଣିଥିବା ଏକ ପଦ ନୁହେଁ। “Phil 4:6” କିମ୍ବା “Psalm 23” ଚେଷ୍ଟା କରନ୍ତୁ।",
+  "That isn't a verse the app knows. Try “Phil 4:6” or “Psalm 23”.": "ଏହା ଆପ୍ ଜାଣିଥିବା ଏକ ପଦ ନୁହେଁ। “Phil 4:6” କିମ୍ବା “Psalm 23” ଚେଷ୍ଟା କରନ୍ତୁ।",
   "That's {n} entries. Print up to {max} at a time: narrow it by tag, filter or dates.":
     "ଏହା {n} ଟି ପ୍ରବେଶ। ଥରେରେ {max} ପର୍ଯ୍ୟନ୍ତ ପ୍ରିଣ୍ଟ କରନ୍ତୁ: ଟ୍ୟାଗ୍, ଫିଲ୍ଟର କିମ୍ବା ତାରିଖ ଦ୍ୱାରା ଏହାକୁ ସୀମିତ କରନ୍ତୁ।",
   "The AI assistant picks songs from your Music library to suit the day's reading. Each Worship step gets different songs. They start by themselves after a countdown, which leaves time to read why each was chosen.":
@@ -1070,27 +1064,25 @@ const or: Record<keyof typeof en, Entry> = {
     "KJV ଯାହାକୁ ସର୍ବାଧିକ “{word}” ଭାବରେ ଅନୁବାଦ କରେ ସେହି ଗ୍ରୀକ୍ ଏବଂ ହିବ୍ରୀ ଶବ୍ଦଗୁଡ଼ିକ:",
   "The address must start with https://": "ଠିକଣା https:// ଦ୍ୱାରା ଆରମ୍ଭ ହେବା ଆବଶ୍ୟକ",
   "The assistant is writing the overview…": "ସହାୟକ ସାରାଂଶ ଲେଖୁଛି…",
-  "The blessing closes: no AI assistant is set up to choose a verse.":
-    "ଆଶୀର୍ବାଦ ବନ୍ଦ ହେଉଛି: ପଦ ବାଛିବା ପାଇଁ କୌଣସି AI ସହାୟକ ସେଟ୍ ଅପ୍ ହୋଇନାହିଁ।",
+  "The blessing closes: no AI assistant is set up to choose a verse.": "ଆଶୀର୍ବାଦ ବନ୍ଦ ହେଉଛି: ପଦ ବାଛିବା ପାଇଁ କୌଣସି AI ସହାୟକ ସେଟ୍ ଅପ୍ ହୋଇନାହିଁ।",
   "The blessing closes: the assistant's choice couldn't be read.": "ଆଶୀର୍ବାଦ ବନ୍ଦ ହେଉଛି: ସହାୟକର ଚୟନ ପଢ଼ାଯାଇପାରିଲା ନାହିଁ।",
   "The blessing closes: {error}": "ଆଶୀର୍ବାଦ ବନ୍ଦ ହେଉଛି: {error}",
   "The blessing closes: {ref} isn't in this Bible.": "ଆଶୀର୍ବାଦ ବନ୍ଦ ହେଉଛି: {ref} ଏହି ବାଇବଲରେ ନାହିଁ।",
-  "The computer couldn't read its journal, so nothing was synced.":
-    "କମ୍ପ୍ୟୁଟର ନିଜ ଜର୍ଣାଲ ପଢ଼ିପାରିଲା ନାହିଁ, ତେଣୁ କିଛି ମଧ୍ୟ ସିଙ୍କ୍ ହେଲା ନାହିଁ।",
-  "The computer couldn't read its saved data, so nothing was synced.":
-    "କମ୍ପ୍ୟୁଟର ନିଜ ସଞ୍ଚିତ ତଥ୍ୟ ପଢ଼ିପାରିଲା ନାହିଁ, ତେଣୁ କିଛି ମଧ୍ୟ ସିଙ୍କ୍ ହେଲା ନାହିଁ।",
-  "The computer couldn't read its sync records, so nothing was synced.":
-    "କମ୍ପ୍ୟୁଟର ନିଜ ସିଙ୍କ୍ ରେକର୍ଡ ପଢ଼ିପାରିଲା ନାହିଁ, ତେଣୁ କିଛି ମଧ୍ୟ ସିଙ୍କ୍ ହେଲା ନାହିଁ।",
+  "The computer couldn't read its journal, so nothing was synced.": "କମ୍ପ୍ୟୁଟର ନିଜ ଜର୍ଣାଲ ପଢ଼ିପାରିଲା ନାହିଁ, ତେଣୁ କିଛି ମଧ୍ୟ ସିଙ୍କ୍ ହେଲା ନାହିଁ।",
+  "The computer couldn't read its saved data, so nothing was synced.": "କମ୍ପ୍ୟୁଟର ନିଜ ସଞ୍ଚିତ ତଥ୍ୟ ପଢ଼ିପାରିଲା ନାହିଁ, ତେଣୁ କିଛି ମଧ୍ୟ ସିଙ୍କ୍ ହେଲା ନାହିଁ।",
+  "The computer couldn't read its sync records, so nothing was synced.": "କମ୍ପ୍ୟୁଟର ନିଜ ସିଙ୍କ୍ ରେକର୍ଡ ପଢ଼ିପାରିଲା ନାହିଁ, ତେଣୁ କିଛି ମଧ୍ୟ ସିଙ୍କ୍ ହେଲା ନାହିଁ।",
   "The computer couldn't read what the phone sent.": "କମ୍ପ୍ୟୁଟର ଫୋନ୍ ପଠାଇଥିବା ତଥ୍ୟ ପଢ଼ିପାରିଲା ନାହିଁ।",
   "The computer couldn't save its journal, so the sync wasn't finished: {error}":
     "କମ୍ପ୍ୟୁଟର ନିଜ ଜର୍ଣାଲ ସଞ୍ଚୟ କରିପାରିଲା ନାହିଁ, ତେଣୁ ସିଙ୍କ୍ ସମାପ୍ତ ହେଲା ନାହିଁ: {error}",
   "The computer couldn't sync.": "କମ୍ପ୍ୟୁଟର ସିଙ୍କ୍ କରିପାରିଲା ନାହିଁ।",
   "The cover of {title}": "{title} ର ମୁଖପତ୍ର",
   "The devotional's reading for the day.": "ଦିନର ଭକ୍ତିପୂର୍ଣ୍ଣ ପାଠ।",
-  "The diagram's history and your library's sources go with the question.":
-    "ଚିତ୍ରର ଇତିହାସ ଏବଂ ଆପଣଙ୍କ ପାଠାଗାରର ଉତ୍ସଗୁଡ଼ିକ ପ୍ରଶ୍ନ ସହିତ ଯାଆନ୍ତି।",
+  "The diagram's history and your library's sources go with the question.": "ଚିତ୍ରର ଇତିହାସ ଏବଂ ଆପଣଙ୍କ ପାଠାଗାରର ଉତ୍ସଗୁଡ଼ିକ ପ୍ରଶ୍ନ ସହିତ ଯାଆନ୍ତି।",
   "The entries from {when}.": "{when} ରୁ ପ୍ରବେଶଗୁଡ଼ିକ।",
   "The interface language; Arabic and Hebrew read right to left.": "ଇଣ୍ଟରଫେସ୍ ଭାଷା; ଆରବିକ୍ ଏବଂ ହିବ୍ରୀ ଡାହାଣରୁ ବାମକୁ ପଢ଼ାଯାଏ।",
+  "not yet checked": "ଏପର୍ଯ୍ୟନ୍ତ ଯାଞ୍ଚ ହୋଇନାହିଁ",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "ଏହି ଅନୁବାଦକୁ ଏପର୍ଯ୍ୟନ୍ତ ଭାଷା କହୁଥିବା କେହି ପଢ଼ି ଦେଖିନାହାନ୍ତି। GitHub ରେ ସଂଶୋଧନକୁ ସ୍ୱାଗତ।",
   "The journal's folder isn't known yet.": "ଜର୍ଣାଲର ଫୋଲଡର ଏପର୍ଯ୍ୟନ୍ତ ଜଣାଶୁଣା ନୁହେଁ।",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "ପାଣ୍ଡୁଲିପି ପରମ୍ପରା ଏବଂ ମୁଦ୍ରିତ ସଂସ୍କରଣ ଯାହା ଉପରେ ଅନୁବାଦକମାନେ କାମ କରିଥିଲେ, ଏବଂ ସେଗୁଡ଼ିକ ମଧ୍ୟରୁ କେଉଁଗୁଡ଼ିକ ଆପଣଙ୍କ ପାଠାଗାରରେ ଅଛି।",
@@ -1223,8 +1215,7 @@ const or: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "ଏହା ଏବଂ {names} ଆପଣଙ୍କ ପାଠାଗାରରେ ଥିଲେ, ଏଠାରେ ସେଗୁଡ଼ିକୁ ତୁଳନା କରନ୍ତୁ।",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "ବନାନୀ ଯାଞ୍ଚ, Harper ଦ୍ୱାରା, ଏହି PC ରେ: ଏକ ନୀଳ ରେଖା, ଏବଂ ଏକ କ୍ଲିକ୍ ଏହାକୁ ବୁଝାଏ।",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "ବନାନୀ ଯାଞ୍ଚ, macOS ଦ୍ୱାରା: ଏକ ନୀଳ ରେଖା, ଏବଂ ଏକ କ୍ଲିକ୍ ଏହାକୁ ବୁଝାଏ।",
+  "With spelling, by macOS: a blue underline, and a click explains it.": "ବନାନୀ ଯାଞ୍ଚ, macOS ଦ୍ୱାରା: ଏକ ନୀଳ ରେଖା, ଏବଂ ଏକ କ୍ଲିକ୍ ଏହାକୁ ବୁଝାଏ।",
   "Word Study": "ଶବ୍ଦ ଅଧ୍ୟୟନ",
   "Word or Strong's number": "ଶବ୍ଦ କିମ୍ବା Strong's ନମ୍ବର",
   "Word study": "ଶବ୍ଦ ଅଧ୍ୟୟନ",
@@ -1240,8 +1231,7 @@ const or: Record<keyof typeof en, Entry> = {
   "Write here…": "ଏଠାରେ ଲେଖନ୍ତୁ…",
   Year: "ବର୍ଷ",
   Yellow: "ହଳଦିଆ",
-  "You can pause or move a plan later without losing progress.":
-    "ପରେ ଆପଣ ଏକ ଯୋଜନାକୁ ବିରତ କରିପାରିବେ କିମ୍ବା ସ୍ଥାନାନ୍ତର କରିପାରିବେ, ଅଗ୍ରଗତି ହରାଇ ନାହିଁ।",
+  "You can pause or move a plan later without losing progress.": "ପରେ ଆପଣ ଏକ ଯୋଜନାକୁ ବିରତ କରିପାରିବେ କିମ୍ବା ସ୍ଥାନାନ୍ତର କରିପାରିବେ, ଅଗ୍ରଗତି ହରାଇ ନାହିଁ।",
   "You have prayed through your list.": "ଆପଣ ନିଜ ତାଲିକା ପାଇଁ ପ୍ରାର୍ଥନା କରିସାରିଛନ୍ତି।",
   "You have {current}{released}.": "ଆପଣଙ୍କ ପାଖରେ {current}{released} ଅଛି।",
   "You're up to date": "ଆପଣଙ୍କ ସମସ୍ତ କିଛି ଅଦ୍ୟତନ ଅଛି",

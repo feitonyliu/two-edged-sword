@@ -1090,6 +1090,9 @@ const da: Record<keyof typeof en, Entry> = {
     "Diagrammets historie og dine kilder i biblioteket følger med spørgsmålet.",
   "The entries from {when}.": "Indlæggene fra {when}.",
   "The interface language; Arabic and Hebrew read right to left.": "Grænsefladens sprog; arabisk og hebraisk læses fra højre mod venstre.",
+  "not yet checked": "endnu ikke gennemlæst",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Denne oversættelse er endnu ikke læst igennem af en, der taler sproget. Rettelser modtages gerne på GitHub.",
   "The journal's folder isn't known yet.": "Dagbogens mappe er ikke kendt endnu.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "De håndskriftstraditioner og trykte udgaver, oversætterne arbejdede ud fra, og hvilke af dem der er i dit bibliotek.",

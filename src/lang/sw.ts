@@ -1095,6 +1095,9 @@ const sw: Record<keyof typeof en, Entry> = {
   "The entries from {when}.": "Kumbukumbu kutoka {when}.",
   "The interface language; Arabic and Hebrew read right to left.":
     "Lugha ya kiolesura; Kiarabu na Kiebrania husomwa kutoka kulia kwenda kushoto.",
+  "not yet checked": "bado haijakaguliwa",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Tafsiri hii bado haijasomwa na mtu anayezungumza lugha hii. Masahihisho yanakaribishwa kwenye GitHub.",
   "The journal's folder isn't known yet.": "Folda ya kumbukumbu haijulikani bado.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Mila za hati-mwili na matoleo yaliyochapishwa waliyotumia waliofanya tafsiri, na ni yapii yanayopatikana katika maktaba yako.",

@@ -1104,6 +1104,9 @@ const ro: Record<keyof typeof en, Entry> = {
     "Istoricul diagramei și izvoarele din biblioteca dumneavoastră pleacă odată cu întrebarea.",
   "The entries from {when}.": "Intrările din {when}.",
   "The interface language; Arabic and Hebrew read right to left.": "Limba interfeței; araba și ebraica se citesc de la dreapta la stânga.",
+  "not yet checked": "încă neverificată",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Această traducere nu a fost încă citită de cineva care vorbește limba. Corecturile sunt binevenite pe GitHub.",
   "The journal's folder isn't known yet.": "Folderul jurnalului nu este încă cunoscut.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Tradițiile de manuscrise și edițiile tipărite după care au lucrat traducătorii, și care dintre ele se află în biblioteca dumneavoastră.",

@@ -1092,6 +1092,9 @@ const vi: Record<keyof typeof en, Entry> = {
   "The entries from {when}.": "Các mục từ {when}.",
   "The interface language; Arabic and Hebrew read right to left.":
     "Ngôn ngữ giao diện; tiếng Ả Rập và tiếng Hê-bơ-rơ đọc từ phải sang trái.",
+  "not yet checked": "chưa được kiểm tra",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Bản dịch này chưa được người nói ngôn ngữ này đọc lại. Rất hoan nghênh các chỉnh sửa trên GitHub.",
   "The journal's folder isn't known yet.": "Chưa xác định được thư mục của nhật ký.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Các truyền bản và ấn bản in mà các dịch giả đã dùng làm việc, và những bản nào có trong thư viện của bạn.",

@@ -1097,6 +1097,9 @@ const hy: Record<keyof typeof en, Entry> = {
     "Դիագրամի պատմությունը և ձեր գրադարանի աղբյուրները գնում են հարցի հետ։",
   "The entries from {when}.": "{when}-ից սկսած գրառումները։",
   "The interface language; Arabic and Hebrew read right to left.": "Միջերեսի լեզուն. արաբերենը և եբրայերենը կարդացվում են աջից ձախ։",
+  "not yet checked": "դեռ ստուգված չէ",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Այս թարգմանությունը դեռ չի կարդացել լեզուն իմացող որևէ մեկը։ Ուղղումները ողջունելի են GitHub-ում։",
   "The journal's folder isn't known yet.": "Օրագրի պանակը դեռ հայտնի չէ։",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Ձեռագրական ավանդույթները և տպագիր հրատարակությունները, որոնցից աշխատել են թարգմանիչները, և դրանցից որոնք են ձեր գրադարանում։",

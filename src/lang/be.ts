@@ -1107,6 +1107,9 @@ const be: Record<keyof typeof en, Entry> = {
     "Гісторыя схемы і крыніцы вашай бібліятэкі ідуць разам з пытаннем.",
   "The entries from {when}.": "Запісы з {when}.",
   "The interface language; Arabic and Hebrew read right to left.": "Мова інтэрфейсу; арабская і іўрыт чытаюцца справа налева.",
+  "not yet checked": "яшчэ не праверана",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Гэты пераклад яшчэ не прачытаў носьбіт мовы. Выпраўленні вітаюцца на GitHub.",
   "The journal's folder isn't known yet.": "Папка штодзённіка яшчэ не вызначана.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Рукапісныя традыцыі і друкаваныя выданні, з якімі працавалі перакладчыкі, і тое, якія з іх ёсць у вашай бібліятэцы.",

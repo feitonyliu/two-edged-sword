@@ -1094,6 +1094,9 @@ const sq: Record<keyof typeof en, Entry> = {
   "The entries from {when}.": "Shënimet nga {when}.",
   "The interface language; Arabic and Hebrew read right to left.":
     "Gjuha e ndërfaqes; arabishtja dhe hebraishtja lexohen nga e djathta në të majtë.",
+  "not yet checked": "ende e pakontrolluar",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Ky përkthim ende nuk është lexuar nga dikush që e flet gjuhën. Korrigjimet janë të mirëpritura në GitHub.",
   "The journal's folder isn't known yet.": "Dosja e ditarit nuk dihet ende.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Traditat e dorëshkrimeve dhe botimet e shtypura mbi të cilat punuan përkthyesit, dhe cilat prej tyre ndodhen në librarinë tuaj.",

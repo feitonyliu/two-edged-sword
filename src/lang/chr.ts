@@ -1049,6 +1049,9 @@ const chr: Record<keyof typeof en, Entry> = {
   "The diagram's history and your library's sources go with the question.": "ᎠᏓᏅᏘ ᎠᏓᏅᏘ ᎠᏓᏅᏘ.",
   "The entries from {when}.": "ᎠᏓᏅᏘ {when}.",
   "The interface language; Arabic and Hebrew read right to left.": "ᎠᏓᏅᏘ ᎠᏓᏅᏘ; ᎠᏓᏅᏘ ᎠᎴ ᎠᏓᏅᏘ ᎠᏓᏅᏘ.",
+  "not yet checked": "ᎾᏞᏍᎪ ᎠᏎᏍᏗ",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "ᎯᎠ ᎠᏁᏢᏔᏅᎯ ᎾᏞᏍᎪ ᏳᎪᎵᏰ ᎩᎶ ᎾᏍᎩ ᎦᏬᏂᎯᏍᏗ ᏗᎦᏬᏂᎯᏍᏗ. GitHub ᏕᏣᏁᏟᏴᏍᏗ.",
   "The journal's folder isn't known yet.": "ᎠᏓᏅᏘ ᎠᏓᏅᏘ ᎠᏓᏅᏘ.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.": "ᎠᏓᏅᏘ ᎠᏓᏅᏘ ᎠᏓᏅᏘ.",
   "The order they appear in the study pane.": "ᎠᏓᏅᏘ ᎠᏓᏅᏘ ᎠᏓᏅᏘ.",

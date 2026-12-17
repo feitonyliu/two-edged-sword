@@ -1096,6 +1096,9 @@ const nl: Record<keyof typeof en, Entry> = {
   "The entries from {when}.": "De items van {when}.",
   "The interface language; Arabic and Hebrew read right to left.":
     "De taal van het programma; Arabisch en Hebreeuws lezen van rechts naar links.",
+  "not yet checked": "nog niet nagekeken",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Deze vertaling is nog niet doorgelezen door iemand die de taal spreekt. Correcties zijn welkom op GitHub.",
   "The journal's folder isn't known yet.": "De map van het dagboek is nog niet bekend.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "De handschrifttradities en drukken waarop de vertalers teruggingen, en welke daarvan in uw bibliotheek staan.",

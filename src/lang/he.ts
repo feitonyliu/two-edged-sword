@@ -1075,6 +1075,9 @@ const he: Record<keyof typeof en, Entry> = {
   "The diagram's history and your library's sources go with the question.": "תולדות התרשים והמקורות שבספרייה שלך נשלחים יחד עם השאלה.",
   "The entries from {when}.": "הרשומות מ־{when}.",
   "The interface language; Arabic and Hebrew read right to left.": "שפת הממשק; ערבית ועברית נקראות מימין לשמאל.",
+  "not yet checked": "טרם נבדק",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "תרגום זה טרם נקרא על ידי דובר השפה. תיקונים יתקבלו בברכה ב־GitHub.",
   "The journal's folder isn't known yet.": "תיקיית היומן עדיין אינה ידועה.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "מסורות כתבי היד ומהדורות הדפוס שעמדו לפני המתרגמים, ואלה מהן שכבר בספרייה שלך.",

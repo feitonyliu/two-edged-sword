@@ -1084,6 +1084,9 @@ const bn: Record<keyof typeof en, Entry> = {
     "চিত্রটর ইতিহাস ও আপনার লাইব্রেরির উৎসগুলো প্রশ্নের সঙ্গে যাবে।",
   "The entries from {when}.": "{when} থেকে লেখা লেখাগুলো।",
   "The interface language; Arabic and Hebrew read right to left.": "ইন্টারফেসের ভাষা; আরব ও হিব্রু ডান থেকে বাম পড়ায়।",
+  "not yet checked": "এখনও যাচাই করা হয়নি",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "এই অনুবাদটি এখনও এই ভাষায় কথা বলেন এমন কেউ পড়ে দেখেননি। GitHub-এ সংশোধন স্বাগত।",
   "The journal's folder isn't known yet.": "দৈননদিন লেখার ফোল্ডার এখনও জানা যায ় নাই।",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "যে পান্ডুলিপি-ঐতিহ্য ও মুদ্রিত সংস্করণ অনুবাদকেরা ব্যবহার করেছিলেন, এবং সেগুলোর কোনগুলো আপনার লাইব্রেরিতে আছে।",

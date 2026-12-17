@@ -1078,6 +1078,9 @@ const ja: Record<keyof typeof en, Entry> = {
   "The diagram's history and your library's sources go with the question.": "図の歴史とお手元のライブラリの資料が質問とともに送られます。",
   "The entries from {when}.": "{when}の項目。",
   "The interface language; Arabic and Hebrew read right to left.": "インターフェースの言語。アラビア語とヘブライ語は右から左へ読みます。",
+  "not yet checked": "未確認",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "この翻訳は、まだこの言語を話す人によって確認されていません。修正は GitHub で歓迎します。",
   "The journal's folder isn't known yet.": "ジャーナルのフォルダーがまだ不明です。",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "訳者が用いた写本伝統と印刷版、そしてそのうちお手元のライブラリにあるもの。",

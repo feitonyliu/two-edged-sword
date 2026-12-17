@@ -1104,6 +1104,9 @@ const el: Record<keyof typeof en, Entry> = {
   "The entries from {when}.": "Οι καταχωρήσεις από {when}.",
   "The interface language; Arabic and Hebrew read right to left.":
     "Η γλώσσα της διεπαφής; τα αραβικά και τα εβραϊκά διαβάζονται από δεξιά προς τα αριστερά.",
+  "not yet checked": "δεν έχει ελεγχθεί ακόμη",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Αυτή η μετάφραση δεν έχει διαβαστεί ακόμη από κάποιον που μιλά τη γλώσσα. Οι διορθώσεις είναι ευπρόσδεκτες στο GitHub.",
   "The journal's folder isn't known yet.": "Ο φάκελος του ημερολογίου δεν είναι ακόμη γνωστός.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Οι χειρόγραφες παραδόσεις και οι έντυπες εκδόσεις από τις οποίες δούλεψαν οι μεταφραστές, και ποιες από αυτές βρίσκονται στη βιβλιοθήκη σας.",

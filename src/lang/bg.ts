@@ -1097,6 +1097,9 @@ const bg: Record<keyof typeof en, Entry> = {
     "Историята на диаграмата и източниците от библиотеката ви вървят заедно с въпроса.",
   "The entries from {when}.": "Записите от {when}.",
   "The interface language; Arabic and Hebrew read right to left.": "Езикът на интерфейса; арабският и иврит се четат от дясно на ляво.",
+  "not yet checked": "още не е проверено",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Този превод още не е прочетен от човек, който говори езика. Поправките са добре дошли в GitHub.",
   "The journal's folder isn't known yet.": "Папката на дневника все още не е известна.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Ръкописните традиции и печатните издания, от които са работили преводачите, и кои от тях са във вашата библиотека.",

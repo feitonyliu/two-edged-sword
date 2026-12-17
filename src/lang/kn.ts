@@ -119,8 +119,7 @@ const kn: Record<keyof typeof en, Entry> = {
   "Back to the Bible": "ಬೈಬಲ್‌ಗೆ ಹಿಂದೆ",
   "Back to the help page you were on": "ನೀವು ಇದ್ದ ಸಹಾಯ ಪುಟಕ್ಕೆ ಹಿಂದೆ",
   "Back to your default translation (set in Settings)": "ನಿಮ್ಮ ಡೀಫಾಲ್ಟ್ ಅನುವಾದಕ್ಕೆ ಹಿಂದೆ (ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಹೊಂದಿಸಲಾಗಿದೆ)",
-  "Back to your default translation, {abbrev} (set in Settings)":
-    "ನಿಮ್ಮ ಡೀಫಾಲ್ಟ್ ಅನುವಾದಕ್ಕೆ ಹಿಂದೆ, {abbrev} (ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಹೊಂದಿಸಲಾಗಿದೆ)",
+  "Back to your default translation, {abbrev} (set in Settings)": "ನಿಮ್ಮ ಡೀಫಾಲ್ಟ್ ಅನುವಾದಕ್ಕೆ ಹಿಂದೆ, {abbrev} (ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಹೊಂದಿಸಲಾಗಿದೆ)",
   "Back to {chapter}:{verse}": "{chapter}:{verse} ಗೆ ಹಿಂದೆ",
   "Be still": "ಶಾಂತವಾಗಿರಿ",
   "Be still, and know that I am God. Psalm 46:10": "ಶಾಂತವಾಗಿರಿ, ನಾನೇ ದೇವರಂದು ತಿಳಿಯಿರಿ. ಕೀರ್ತನೆ 46:10",
@@ -188,8 +187,7 @@ const kn: Record<keyof typeof en, Entry> = {
   "Choose one in Plans to read a little every day": "ಪ್ರತಿದಿನ ಸ್ವಲ್ಪ ಓದಲು ಯೋಜನೆಗಳಲ್ಲಿ ಒಂದನ್ನು ಆಯ್ಕೆಮಾಡಿ",
   "Choose one part to put songs or prayer between the readings. Parts of the day no Reading step has are read after the last one.":
     "ಓದುಗಳ ನಡುವೆ ಹಾಡುಗಳು ಅಥವಾ ಪ್ರಾರ್ಥನೆ ಇಡಲು ಒಂದು ಭಾಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ. ಓದುವ ಹಂತವಿಲ್ಲದ ದಿನದ ಭಾಗಗಳನ್ನು ಕೊನೆಯದರ ನಂತರ ಓದಲಾಗುತ್ತದೆ.",
-  "Choose one to make it your current plan. The others stay paused.":
-    "ನಿಮ್ಮ ಪ್ರಸ್ತುತ ಯೋಜನೆಯಾಗಿಸಲು ಒಂದನ್ನು ಆಯ್ಕೆಮಾಡಿ. ಇತರವು ವಿರಾಮದಲ್ಲಿರುತ್ತವೆ.",
+  "Choose one to make it your current plan. The others stay paused.": "ನಿಮ್ಮ ಪ್ರಸ್ತುತ ಯೋಜನೆಯಾಗಿಸಲು ಒಂದನ್ನು ಆಯ್ಕೆಮಾಡಿ. ಇತರವು ವಿರಾಮದಲ್ಲಿರುತ್ತವೆ.",
   "Choose songs": "ಹಾಡುಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ",
   "Choose what to read and how fast. The app splits it into days.":
     "ಏನು ಓದಬೇಕು ಮತ್ತು ಎಷ್ಟು ವೇಗವಾಗಿ ಎಂಬುದನ್ನು ಆಯ್ಕೆಮಾಡಿ. ಆ್ಯಪ್ ಅನ್ನು ದಿನಗಳಾಗಿ ವಿಭಜಿಸುತ್ತದೆ.",
@@ -211,8 +209,7 @@ const kn: Record<keyof typeof en, Entry> = {
   "Click an image to see it full screen": "ಪೂರ್ಣ ಪರದೆಯಲ್ಲಿ ನೋಡಲು ಚಿತ್ರವನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ",
   "Click any word to look it up": "ಹುಡುಕಲು ಯಾವುದೇ ಪದವನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ",
   "Click the page where reading should start · esc to cancel": "ಓದು ಪ್ರಾರಂಭವಾಗಬೇಕಾದ ಪುಟವನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ · ರದ್ದುಮಾಡಲು esc",
-  "Click the paragraph (not a word) to select it · ⇧-click for a range":
-    "ಆಯ್ಕೆಮಾಡಲು ಅನುಚ್ಛೇದವನ್ನು (ಪದವಲ್ಲ) ಕ್ಲಿಕ್ ಮಾಡಿ · ಶ್ರೇಣಿಗಾಗಿ ⇧-ಕ್ಲಿಕ್",
+  "Click the paragraph (not a word) to select it · ⇧-click for a range": "ಆಯ್ಕೆಮಾಡಲು ಅನುಚ್ಛೇದವನ್ನು (ಪದವಲ್ಲ) ಕ್ಲಿಕ್ ಮಾಡಿ · ಶ್ರೇಣಿಗಾಗಿ ⇧-ಕ್ಲಿಕ್",
   "Click the verse (not a word) to select it · ⇧-click for a range": "ಆಯ್ಕೆಮಾಡಲು ಪದ್ಯವನ್ನು (ಪದವಲ್ಲ) ಕ್ಲಿಕ್ ಮಾಡಿ · ಶ್ರೇಣಿಗಾಗಿ ⇧-ಕ್ಲಿಕ್",
   "Click to enlarge": "ದೊಡ್ಡದಾಗಿಸಲು ಕ್ಲಿಕ್ ಮಾಡಿ",
   "Click where you want the reading to start": "ಓದು ಪ್ರಾರಂಭವಾಗಬೇಕಾದ ಸ್ಥಳವನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ",
@@ -261,8 +258,7 @@ const kn: Record<keyof typeof en, Entry> = {
     "ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಓದಲಾಗಲಿಲ್ಲ, ಆದ್ದರಿಂದ ದಿನಚರಿಯ ಫೋಲ್ಡರ್ ತಿಳಿದಿಲ್ಲ. ಆ್ಯಪ್ ಪುನಃ ಪ್ರಾರಂಭವಾಗುವವರೆಗೆ ದಿನಚರಿ ತೋರಿಸುವುದಿಲ್ಲ ಅಥವಾ ಉಳಿಸುವುದಿಲ್ಲ.",
   "Couldn't read the Bible's chapters: {reason}": "ಬೈಬಲ್‌ನ ಅಧ್ಯಾಯಗಳನ್ನು ಓದಲಾಗಲಿಲ್ಲ: {reason}",
   "Couldn't read the journal: {error}": "ದಿನಚರಿಯನ್ನು ಓದಲಾಗಲಿಲ್ಲ: {error}",
-  "Couldn't read your saved data — changes this session won't be saved":
-    "ನಿಮ್ಮ ಉಳಿಸಿದ ದತ್ತಾಂಶವನ್ನು ಓದಲಾಗಲಿಲ್ಲ — ಈ ಸೆಷನ್‌ನಲ್ಲಿನ ಬದಲಾವಣೆಗಳು ಉಳಿಸಲ್ಪಡುವುದಿಲ್ಲ",
+  "Couldn't read your saved data — changes this session won't be saved": "ನಿಮ್ಮ ಉಳಿಸಿದ ದತ್ತಾಂಶವನ್ನು ಓದಲಾಗಲಿಲ್ಲ — ಈ ಸೆಷನ್‌ನಲ್ಲಿನ ಬದಲಾವಣೆಗಳು ಉಳಿಸಲ್ಪಡುವುದಿಲ್ಲ",
   "Couldn't rescan the library: {error}": "ಪುಸ್ತಕಾಲಯವನ್ನು ಪುನಃ ಸ್ಕ್ಯಾನ್ ಮಾಡಲಾಗಲಿಲ್ಲ: {error}",
   "Couldn't rescan: {error}": "ಪುನಃ ಸ್ಕ್ಯಾನ್ ಮಾಡಲಾಗಲಿಲ್ಲ: {error}",
   "Couldn't save it: {error}": "ಅದನ್ನು ಉಳಿಸಲಾಗಲಿಲ್ಲ: {error}",
@@ -512,8 +508,7 @@ const kn: Record<keyof typeof en, Entry> = {
     "Claude Code, Codex, Antigravity ಅಥವಾ GitHub Copilot ಅನ್ನು ಸ್ಥಾಪಿಸಿ ಮತ್ತು ಸೈನ್ ಇನ್ ಮಾಡಿ, ಆಗ Ask ಆ್ಯಪ್‌ನಾದ್ಯಂತ ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತದೆ. ಅದರವರೆಗೆ ಅದು ಮರೆಮಾಡಲ್ಪಟ್ಟಿರುತ್ತದೆ.",
   "Install and Restart": "ಸ್ಥಾಪಿಸಿ ಮತ್ತು ಪುನರಾರಂಭಿಸಿ",
   "Installing…": "ಸ್ಥಾಪಿಸಲಾಗುತ್ತಿದೆ…",
-  "Inverted to look dark: click to show the page as the site made it":
-    "ಕಪ್ಪಾಗಿ ಕಾಣುವಂತೆ ತಿರುಗಿಸಲಾಗಿದೆ: ಸೈಟ್ ಅದನ್ನು ತಯಾರಿಸಿದಂತೆ ಪುಟವನ್ನು ತೋರಿಸಲು ಕ್ಲಿಕ್ ಮಾಡಿ",
+  "Inverted to look dark: click to show the page as the site made it": "ಕಪ್ಪಾಗಿ ಕಾಣುವಂತೆ ತಿರುಗಿಸಲಾಗಿದೆ: ಸೈಟ್ ಅದನ್ನು ತಯಾರಿಸಿದಂತೆ ಪುಟವನ್ನು ತೋರಿಸಲು ಕ್ಲಿಕ್ ಮಾಡಿ",
   Italian: "ಇಟಾಲಿಯನ್",
   Italic: "ಇಟಾಲಿಕ್",
   "Italic ⌘I": "ಇಟಾಲಿಕ್ ⌘I",
@@ -568,8 +563,7 @@ const kn: Record<keyof typeof en, Entry> = {
   "Loading {title}": "{title} ಲೋಡ್ ಆಗುತ್ತಿದೆ",
   "Loading {title}…": "{title} ಲೋಡ್ ಆಗುತ್ತಿದೆ…",
   "Loading…": "ಲೋಡ್ ಆಗುತ್ತಿದೆ…",
-  "Look for modules added to the folders since the app started":
-    "ಅಪ್ಲಿಕೇಶನ್ ಪ್ರಾರಂಭವಾದಾಗಿನಿಂದ ಫೋಲ್ಡರ್‌ಗಳಿಗೆ ಸೇರಿಸಲಾದ ಮಾಡ್ಯೂಲ್‌ಗಳನ್ನು ಹುಡುಕಿ",
+  "Look for modules added to the folders since the app started": "ಅಪ್ಲಿಕೇಶನ್ ಪ್ರಾರಂಭವಾದಾಗಿನಿಂದ ಫೋಲ್ಡರ್‌ಗಳಿಗೆ ಸೇರಿಸಲಾದ ಮಾಡ್ಯೂಲ್‌ಗಳನ್ನು ಹುಡುಕಿ",
   "Look in": "ಇದರಲ್ಲಿ ಹುಡುಕಿ",
   "Look up": "ಹುಡುಕಿ",
   "Look up a word or name": "ಪದ ಅಥವಾ ಹೆಸರನ್ನು ಹುಡುಕಿ",
@@ -596,8 +590,7 @@ const kn: Record<keyof typeof en, Entry> = {
   "Mark as unread": "ಓದಲಿಲ್ಲ ಎಂದು ಗುರುತಿಸಿ",
   "Mark {n} missed reading as skipped. They stay in the calendar so you can read them any time.": {
     one: "{n} ತಪ್ಪಿಸಿಕೊಂಡ ಓದುವಿಕೆಯನ್ನು ಬಿಟ್ಟುಬಿಡಲಾಗಿದೆ ಎಂದು ಗುರುತಿಸಿ. ನೀವು ಯಾವಾಗ ಬೇಕಾದರೂ ಓದಬಹುದಾದ್ದರಿಂದ ಅವು ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿಯೇ ಇರುತ್ತವೆ.",
-    other:
-      "{n} ತಪ್ಪಿಸಿಕೊಂಡ ಓದುವಿಕೆಗಳನ್ನು ಬಿಟ್ಟುಬಿಡಲಾಗಿದೆ ಎಂದು ಗುರುತಿಸಿ. ನೀವು ಯಾವಾಗ ಬೇಕಾದರೂ ಓದಬಹುದಾದ್ದರಿಂದ ಅವು ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿಯೇ ಇರುತ್ತವೆ.",
+    other: "{n} ತಪ್ಪಿಸಿಕೊಂಡ ಓದುವಿಕೆಗಳನ್ನು ಬಿಟ್ಟುಬಿಡಲಾಗಿದೆ ಎಂದು ಗುರುತಿಸಿ. ನೀವು ಯಾವಾಗ ಬೇಕಾದರೂ ಓದಬಹುದಾದ್ದರಿಂದ ಅವು ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿಯೇ ಇರುತ್ತವೆ.",
   },
   "Mark “{title}” answered": "“{title}” ಗೆ ಉತ್ತರಿಸಲಾಗಿದೆ ಎಂದು ಗುರುತಿಸಿ",
   "Marked answered.": "ಉತ್ತರಿಸಲಾಗಿದೆ ಎಂದು ಗುರುತಿಸಲಾಗಿದೆ.",
@@ -666,8 +659,7 @@ const kn: Record<keyof typeof en, Entry> = {
   "No Greek or Hebrew word found for “{word}”.": "“{word}” ಗೆ ಗ್ರೀಕ್ ಅಥವಾ ಹೀಬ್ರೂ ಪದ ಕಂಡುಬಂದಿಲ್ಲ.",
   "No chats yet.": "ಇನ್ನೂ ಚಾಟ್‌ಗಳಿಲ್ಲ.",
   "No commentary in your library covers {ref}.": "ನಿಮ್ಮ ಪುಸ್ತಕಾಲಯದಲ್ಲಿರುವ ವ್ಯಾಖ್ಯಾನಗಳು {ref} ಅನ್ನು ಒಳಗೊಂಡಿಲ್ಲ.",
-  "No entries yet. Start one with New entry, or press N on a verse.":
-    "ಇನ್ನೂ ಪ್ರವೇಶಗಳಿಲ್ಲ. ಹೊಸ ಪ್ರವೇಶದೊಂದಿಗೆ ಪ್ರಾರಂಭಿಸಿ, ಅಥವಾ ಪದ್ಯದ ಮೇಲೆ N ಒತ್ತಿ.",
+  "No entries yet. Start one with New entry, or press N on a verse.": "ಇನ್ನೂ ಪ್ರವೇಶಗಳಿಲ್ಲ. ಹೊಸ ಪ್ರವೇಶದೊಂದಿಗೆ ಪ್ರಾರಂಭಿಸಿ, ಅಥವಾ ಪದ್ಯದ ಮೇಲೆ N ಒತ್ತಿ.",
   "No entry for {num}.": "{num} ಗೆ ಪ್ರವೇಶವಿಲ್ಲ.",
   "No journal entries on this {unit} yet. Select a paragraph and choose Note, or start one here.":
     "ಈ {unit} ಮೇಲೆ ಇನ್ನೂ ದಿನಚರಿ ಪ್ರವೇಶಗಳಿಲ್ಲ. ಪ್ಯಾರಾಗ್ರಾಫ್ ಆಯ್ಕೆಮಾಡಿ ಟಿಪ್ಪಣಿ ಆಯ್ಕೆಮಾಡಿ, ಅಥವಾ ಇಲ್ಲಿ ಪ್ರಾರಂಭಿಸಿ.",
@@ -987,8 +979,7 @@ const kn: Record<keyof typeof en, Entry> = {
   Songs: "ಹಾಡುಗಳು",
   "Songs chosen for today's reading": "ಇಂದಿನ ಓದುವಿಕೆಗಾಗಿ ಆಯ್ಕೆಮಾಡಿದ ಹಾಡುಗಳು",
   "Songs for this chapter": "ಈ ಅಧ್ಯಾಯಕ್ಕಾಗಿ ಹಾಡುಗಳು",
-  "Songs for this chapter: worship songs from Music that relate to it":
-    "ಈ ಅಧ್ಯಾಯಕ್ಕಾಗಿ ಹಾಡುಗಳು: ಇದಕ್ಕೆ ಸಂಬಂಧಿಸಿದ Music ನಿಂದ ಆರಾಧನಾ ಹಾಡುಗಳು",
+  "Songs for this chapter: worship songs from Music that relate to it": "ಈ ಅಧ್ಯಾಯಕ್ಕಾಗಿ ಹಾಡುಗಳು: ಇದಕ್ಕೆ ಸಂಬಂಧಿಸಿದ Music ನಿಂದ ಆರಾಧನಾ ಹಾಡುಗಳು",
   "Songs for {what}": "{what} ಗಾಗಿ ಹಾಡುಗಳು",
   "Songs, reading, songs": "ಹಾಡುಗಳು, ಓದು, ಹಾಡುಗಳು",
   "Sort by {what}": "{what} ಪ್ರಕಾರ ವಿಂಗಡಿಸಿ",
@@ -1058,8 +1049,7 @@ const kn: Record<keyof typeof en, Entry> = {
   "That code was entered wrongly too many times, so it no longer works. Show a new one to try again.":
     "ಆ ಕೋಡ್ ಅನ್ನು ತಪ್ಪಾಗಿ ಹಲವು ಬಾರಿ ನಮೂದಿಸಲಾಗಿದೆ, ಆದ್ದರಿಂದ ಇದು ಇನ್ನು ಮುಂದೆ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಲು ಹೊಸದನ್ನು ತೋರಿಸಿ.",
   "That isn't a reference I recognise.": "ಇದು ನಾನು ಗುರುತಿಸುವ ಉಲ್ಲೇಖವಲ್ಲ.",
-  "That isn't a verse the app knows. Try “Phil 4:6” or “Psalm 23”.":
-    "ಇದು ಆ್ಯಪ್ ತಿಳಿದಿರುವ ಪದ್ಯವಲ್ಲ. “Phil 4:6” ಅಥವಾ “Psalm 23” ಎಂದು ಪ್ರಯತ್ನಿಸಿ.",
+  "That isn't a verse the app knows. Try “Phil 4:6” or “Psalm 23”.": "ಇದು ಆ್ಯಪ್ ತಿಳಿದಿರುವ ಪದ್ಯವಲ್ಲ. “Phil 4:6” ಅಥವಾ “Psalm 23” ಎಂದು ಪ್ರಯತ್ನಿಸಿ.",
   "That's {n} entries. Print up to {max} at a time: narrow it by tag, filter or dates.":
     "ಅವು {n} ಪ್ರವೇಶಗಳು. ಒಂದೇ ಸಮಯದಲ್ಲಿ ಗರಿಷ್ಠ {max} ವರೆಗೆ ಮುದ್ರಿಸಿ: ಟ್ಯಾಗ್, ಫಿಲ್ಟರ್ ಅಥವಾ ದಿನಾಂಕಗಳ ಮೂಲಕ ಅದನ್ನು ಕುಗ್ಗಿಸಿ.",
   "The AI assistant picks songs from your Music library to suit the day's reading. Each Worship step gets different songs. They start by themselves after a countdown, which leaves time to read why each was chosen.":
@@ -1071,26 +1061,25 @@ const kn: Record<keyof typeof en, Entry> = {
   "The Greek and Hebrew words the KJV most often translates “{word}”:": "KJV ಯು “{word}” ಎಂದು ಅನುವಾದಿಸುವ ಗ್ರೀಕ್ ಮತ್ತು ಹೀಬ್ರೂ ಪದಗಳು:",
   "The address must start with https://": "ವಿಳಾಸವು https:// ನೊಂದಿಗೆ ಪ್ರಾರಂಭವಾಗಬೇಕು",
   "The assistant is writing the overview…": "ಸಹಾಯಕರು ಅವಲೋಕನವನ್ನು ಬರೆಯುತ್ತಿದ್ದಾರೆ…",
-  "The blessing closes: no AI assistant is set up to choose a verse.":
-    "ಆಶೀರ್ವಾದ ಮುಗಿಯುತ್ತಿದೆ: ಪದ್ಯವನ್ನು ಆಯ್ಕೆ ಮಾಡಲು AI ಸಹಾಯಕರನ್ನು ಹೊಂದಿಸಲಾಗಿಲ್ಲ.",
+  "The blessing closes: no AI assistant is set up to choose a verse.": "ಆಶೀರ್ವಾದ ಮುಗಿಯುತ್ತಿದೆ: ಪದ್ಯವನ್ನು ಆಯ್ಕೆ ಮಾಡಲು AI ಸಹಾಯಕರನ್ನು ಹೊಂದಿಸಲಾಗಿಲ್ಲ.",
   "The blessing closes: the assistant's choice couldn't be read.": "ಆಶೀರ್ವಾದ ಮುಗಿಯುತ್ತಿದೆ: ಸಹಾಯಕರ ಆಯ್ಕೆಯನ್ನು ಓದಲಾಗಲಿಲ್ಲ.",
   "The blessing closes: {error}": "ಆಶೀರ್ವಾದ ಮುಗಿಯುತ್ತಿದೆ: {error}",
   "The blessing closes: {ref} isn't in this Bible.": "ಆಶೀರ್ವಾದ ಮುಗಿಯುತ್ತಿದೆ: {ref} ಈ ಬೈಬಲ್‌ನಲ್ಲಿ ಇಲ್ಲ.",
   "The computer couldn't read its journal, so nothing was synced.": "ಕಂಪ್ಯೂಟರ್ ತನ್ನ ದಿನಚರಿಯನ್ನು ಓದಲಾಗಲಿಲ್ಲ, ಆದ್ದರಿಂದ ಯಾವುದೂ ಸಿಂಕ್ ಆಗಲಿಲ್ಲ.",
-  "The computer couldn't read its saved data, so nothing was synced.":
-    "ಕಂಪ್ಯೂಟರ್ ತನ್ನ ಉಳಿಸಿದ ದತ್ತಾಂಶವನ್ನು ಓದಲಾಗಲಿಲ್ಲ, ಆದ್ದರಿಂದ ಯಾವುದೂ ಸಿಂಕ್ ಆಗಲಿಲ್ಲ.",
-  "The computer couldn't read its sync records, so nothing was synced.":
-    "ಕಂಪ್ಯೂಟರ್ ತನ್ನ ಸಿಂಕ್ ದಾಖಲೆಗಳನ್ನು ಓದಲಾಗಲಿಲ್ಲ, ಆದ್ದರಿಂದ ಯಾವುದೂ ಸಿಂಕ್ ಆಗಲಿಲ್ಲ.",
+  "The computer couldn't read its saved data, so nothing was synced.": "ಕಂಪ್ಯೂಟರ್ ತನ್ನ ಉಳಿಸಿದ ದತ್ತಾಂಶವನ್ನು ಓದಲಾಗಲಿಲ್ಲ, ಆದ್ದರಿಂದ ಯಾವುದೂ ಸಿಂಕ್ ಆಗಲಿಲ್ಲ.",
+  "The computer couldn't read its sync records, so nothing was synced.": "ಕಂಪ್ಯೂಟರ್ ತನ್ನ ಸಿಂಕ್ ದಾಖಲೆಗಳನ್ನು ಓದಲಾಗಲಿಲ್ಲ, ಆದ್ದರಿಂದ ಯಾವುದೂ ಸಿಂಕ್ ಆಗಲಿಲ್ಲ.",
   "The computer couldn't read what the phone sent.": "ಕಂಪ್ಯೂಟರ್ ಫೋನ್ ಕಳುಹಿಸಿದ್ದನ್ನು ಓದಲಾಗಲಿಲ್ಲ.",
   "The computer couldn't save its journal, so the sync wasn't finished: {error}":
     "ಕಂಪ್ಯೂಟರ್ ತನ್ನ ದಿನಚರಿಯನ್ನು ಉಳಿಸಲಾಗಲಿಲ್ಲ, ಆದ್ದರಿಂದ ಸಿಂಕ್ ಪೂರ್ಣಗೊಳ್ಳಲಿಲ್ಲ: {error}",
   "The computer couldn't sync.": "ಕಂಪ್ಯೂಟರ್ ಸಿಂಕ್ ಮಾಡಲಾಗಲಿಲ್ಲ.",
   "The cover of {title}": "{title} ನ ಮುಖಪುಟ",
   "The devotional's reading for the day.": "ಧ್ಯಾನಕ್ಕಾಗಿ ಇಂದಿನ ಓದು.",
-  "The diagram's history and your library's sources go with the question.":
-    "ಆಕೃತಿಯ ಇತಿಹಾಸ ಮತ್ತು ನಿಮ್ಮ ಪುಸ್ತಕಾಲಯದ ಮೂಲಗಳು ಪ್ರಶ್ನೆಯೊಂದಿಗೆ ಹೋಗುತ್ತವೆ.",
+  "The diagram's history and your library's sources go with the question.": "ಆಕೃತಿಯ ಇತಿಹಾಸ ಮತ್ತು ನಿಮ್ಮ ಪುಸ್ತಕಾಲಯದ ಮೂಲಗಳು ಪ್ರಶ್ನೆಯೊಂದಿಗೆ ಹೋಗುತ್ತವೆ.",
   "The entries from {when}.": "{when} ರಿಂದ ಪ್ರವೇಶಗಳು.",
   "The interface language; Arabic and Hebrew read right to left.": "ಇಂಟರ್‌ಫೇಸ್ ಭಾಷೆ; ಅರೇಬಿಕ್ ಮತ್ತು ಹೀಬ್ರೂ ಬಲದಿಂದ ಎಡಕ್ಕೆ ಓದಲಾಗುತ್ತದೆ.",
+  "not yet checked": "ಇನ್ನೂ ಪರಿಶೀಲಿಸಿಲ್ಲ",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "ಈ ಅನುವಾದವನ್ನು ಭಾಷೆ ಮಾತನಾಡುವ ಯಾರೂ ಇನ್ನೂ ಓದಿ ನೋಡಿಲ್ಲ. GitHub ನಲ್ಲಿ ತಿದ್ದುಪಡಿಗಳಿಗೆ ಸ್ವಾಗತ.",
   "The journal's folder isn't known yet.": "ದಿನಚರಿಯ ಫೋಲ್ಡರ್ ಇನ್ನೂ ತಿಳಿದಿಲ್ಲ.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "ಅನುವಾದಕರು ಕೆಲಸ ಮಾಡಿದ ಹಸ್ತಪ್ರತಿ ಸಂಪ್ರದಾಯಗಳು ಮತ್ತು ಮುದ್ರಿತ ಆವೃತ್ತಿಗಳು, ಮತ್ತು ಅವುಗಳಲ್ಲಿ ಯಾವುವು ನಿಮ್ಮ ಪುಸ್ತಕಾಲಯದಲ್ಲಿವೆ.",
@@ -1207,8 +1196,7 @@ const kn: Record<keyof typeof en, Entry> = {
   "Where else does the book discuss this?": "ಪುಸ್ತಕದಲ್ಲಿ ಇನ್ನೆಲ್ಲಿ ಇದನ್ನು ಚರ್ಚಿಸಲಾಗಿದೆ?",
   "Where else does this devotional touch on this?": "ಈ ಧ್ಯಾನದಲ್ಲಿ ಇನ್ನೆಲ್ಲಿ ಇದನ್ನು ಸ್ಪರ್ಶಿಸಲಾಗಿದೆ?",
   "Where the King James Version came from": "ಕಿಂಗ್ ಜೇಮ್ಸ್ ಆವೃತ್ತಿ ಎಲ್ಲಿಂದ ಬಂತು",
-  "Where the King James Version came from, and which of its sources you have":
-    "ಕಿಂಗ್ ಜೇಮ್ಸ್ ಆವೃತ್ತಿ ಎಲ್ಲಿಂದ ಬಂತು, ಮತ್ತು ಅದರ ಯಾವ ಮೂಲಗಳು ನಿಮ್ಮ ಬಳಿ ಇವೆ",
+  "Where the King James Version came from, and which of its sources you have": "ಕಿಂಗ್ ಜೇಮ್ಸ್ ಆವೃತ್ತಿ ಎಲ್ಲಿಂದ ಬಂತು, ಮತ್ತು ಅದರ ಯಾವ ಮೂಲಗಳು ನಿಮ್ಮ ಬಳಿ ಇವೆ",
   "Which Scriptures does this chapter lean on most?": "ಈ ಅಧ್ಯಾಯವು ಹೆಚ್ಚಾಗಿ ಯಾವ ಶಾಸ್ತ್ರಗಳ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿದೆ?",
   "While a song plays": "ಹಾಡು ನುಡಿಸುತ್ತಿರುವಾಗ",
   "While reading aloud": "ಜೋರಾಗಿ ಓದುತ್ತಿರುವಾಗ",
@@ -1223,8 +1211,7 @@ const kn: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "ಅದು ಮತ್ತು ನಿಮ್ಮ ಪುಸ್ತಕಾಲಯದಲ್ಲಿ {names} ಇದ್ದರೆ, ಇಲ್ಲಿ ಅವುಗಳನ್ನು ಹೋಲಿಸಿ.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "ಈ PC ಯಲ್ಲಿ Harper ನಿಂದ ಸ್ಪೆಲ್ಲಿಂಗ್‌ನೊಂದಿಗೆ: ನೀಲಿ ಅಂಡರ್‌ಲೈನ್, ಮತ್ತು ಕ್ಲಿಕ್ ಮಾಡಿದರೆ ಅದು ವಿವರಿಸುತ್ತದೆ.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "macOS ನಲ್ಲಿ ಸ್ಪೆಲ್ಲಿಂಗ್: ನೀಲಿ ರೇಖೆ, ಮತ್ತು ಕ್ಲಿಕ್ ಮಾಡಿದರೆ ವಿವರಣೆ ಸಿಗುತ್ತದೆ.",
+  "With spelling, by macOS: a blue underline, and a click explains it.": "macOS ನಲ್ಲಿ ಸ್ಪೆಲ್ಲಿಂಗ್: ನೀಲಿ ರೇಖೆ, ಮತ್ತು ಕ್ಲಿಕ್ ಮಾಡಿದರೆ ವಿವರಣೆ ಸಿಗುತ್ತದೆ.",
   "Word Study": "ಪದ ಅಧ್ಯಯನ",
   "Word or Strong's number": "ಪದ ಅಥವಾ Strong's ಸಂಖ್ಯೆ",
   "Word study": "ಪದ ಅಧ್ಯಯನ",

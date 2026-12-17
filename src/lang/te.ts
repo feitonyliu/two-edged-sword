@@ -87,8 +87,7 @@ const te: Record<keyof typeof en, Entry> = {
   Arabic: "అరబిక్",
   Armenian: "ఆర్మేనియన్",
   Artist: "కళాకారుడు",
-  "As the site made it: click to invert it to look dark":
-    "సైటు దాన్ని తయారు చేసినట్లే: డార్క్‌గా కనబడటానికి ఇన్వర్ట్ చేయడానికి క్లిక్ చేయండి",
+  "As the site made it: click to invert it to look dark": "సైటు దాన్ని తయారు చేసినట్లే: డార్క్‌గా కనబడటానికి ఇన్వర్ట్ చేయడానికి క్లిక్ చేయండి",
   Ask: "అడగండి",
   "Ask a follow-up…": "అనుసరిత ప్రశ్న అడగండి…",
   "Ask about Two-edged Sword": "Two-edged Sword గురించి అడగండి",
@@ -190,11 +189,9 @@ const te: Record<keyof typeof en, Entry> = {
   "Choose one in Plans to read a little every day": "ప్రణాళికల్లో ఒకటి ఎంచుకుని ప్రతిరోజూ కొంచెం చదవండి",
   "Choose one part to put songs or prayer between the readings. Parts of the day no Reading step has are read after the last one.":
     "చదవడాల మధ్య పాటలకో ప్రార్థనకో పెట్టడానికి ఒక భాగాన్ని ఎంచుకోం డి. చదవడం దశ లేని భాగాలు చివరి దశ తరవాత చదవబడ తాయి.",
-  "Choose one to make it your current plan. The others stay paused.":
-    "మీ ప్రస్తుత ప్రణాళికగా చేయడానికి ఒకదానిని ఎంచుకోండి. మిగిలినవి విరామంలోనే ఉంటాయి.",
+  "Choose one to make it your current plan. The others stay paused.": "మీ ప్రస్తుత ప్రణాళికగా చేయడానికి ఒకదానిని ఎంచుకోండి. మిగిలినవి విరామంలోనే ఉంటాయి.",
   "Choose songs": "పాటలు ఎంచుకోండి",
-  "Choose what to read and how fast. The app splits it into days.":
-    "ఏమి చదవాలి, ఎంత వేగంగా చదవాలి అని ఎంచుకోండి. యాప్ దానిని రోజులుగా విభజిస్తుంది.",
+  "Choose what to read and how fast. The app splits it into days.": "ఏమి చదవాలి, ఎంత వేగంగా చదవాలి అని ఎంచుకోండి. యాప్ దానిని రోజులుగా విభజిస్తుంది.",
   "Choose your current plan": "మీ ప్రస్తుత ప్రణాళికను ఎంచుకోండి",
   "Choosing a verse": "వచనం ఎంచుకుంటోంది",
   "Choosing songs": "పాటలు ఎంచుకుంటోంది",
@@ -213,10 +210,8 @@ const te: Record<keyof typeof en, Entry> = {
   "Click an image to see it full screen": "పూర్తి స్క్రీన్‌లో చూడటానికి చిత్రాన్ని క్లిక్ చేయండి",
   "Click any word to look it up": "దాని అర్థం చూడటానికి ఏ పదాన్నైనా క్లిక్ చేయండి",
   "Click the page where reading should start · esc to cancel": "చదవడం ఎక్కడ ప్రారంభమవాలో ఆ పేజీని క్లిక్ చేయండి · రద్దుకు esc",
-  "Click the paragraph (not a word) to select it · ⇧-click for a range":
-    "పేరాను (పదం కాదు) ఎంచుకోవడానికి క్లిక్ చేయండి · పరిధి కోసం ⇧-క్లిక్",
-  "Click the verse (not a word) to select it · ⇧-click for a range":
-    "వచనాన్ని (పదాన్ని కాదు) ఎంచుకోవడానికి క్లిక్ చేయండి · పరిధికి ⇧-క్లిక్",
+  "Click the paragraph (not a word) to select it · ⇧-click for a range": "పేరాను (పదం కాదు) ఎంచుకోవడానికి క్లిక్ చేయండి · పరిధి కోసం ⇧-క్లిక్",
+  "Click the verse (not a word) to select it · ⇧-click for a range": "వచనాన్ని (పదాన్ని కాదు) ఎంచుకోవడానికి క్లిక్ చేయండి · పరిధికి ⇧-క్లిక్",
   "Click to enlarge": "పెద్దగా చూడటానికి క్లిక్ చేయండి",
   "Click where you want the reading to start": "చదవడం ఎక్కడ ప్రారంభమవాలో మీరు కోరుకున్న చోట క్లిక్ చేయండి",
   Close: "మూసివేయండి",
@@ -264,8 +259,7 @@ const te: Record<keyof typeof en, Entry> = {
     "సెట్టింగ్‌లను చదవలేకపోయాం, అందువలన దినచర్య ఫోల్డరు తెలియదు. యాప్‌ను పునఃప్రారంభించేవరకు దినచర్య చూపబడదు, భద్రపరచబడదు.",
   "Couldn't read the Bible's chapters: {reason}": "బైబిలు అధ్యాయాలను చదవలేకపోయాం: {reason}",
   "Couldn't read the journal: {error}": "దినచర్య చదవలేకపోయాం: {error}",
-  "Couldn't read your saved data — changes this session won't be saved":
-    "మీ భద్రపరచడడిన దత్తాంశం చదవలేకపోయాం — ఈ సెషను మార్పులు భద్రపరచబడవు",
+  "Couldn't read your saved data — changes this session won't be saved": "మీ భద్రపరచడడిన దత్తాంశం చదవలేకపోయాం — ఈ సెషను మార్పులు భద్రపరచబడవు",
   "Couldn't rescan the library: {error}": "లైబ్రరీని మళ్లీ స్కాన్ చేయలేదు: {error}",
   "Couldn't rescan: {error}": "మళ్లీ స్కాన్ చేయలేదు: {error}",
   "Couldn't save it: {error}": "దాన్ని భద్రపరచలేదు: {error}",
@@ -378,8 +372,7 @@ const te: Record<keyof typeof en, Entry> = {
   "First psalm": "మొదటి కీర్తన",
   "First week": "మొదటి వారం",
   "First {shown} of {total} shown.": "{total}లో మొదటి {shown} చూపబడ్డాయి.",
-  "First {shown} of {total} shown. Narrow the range to see others.":
-    "{total}లో మొదటి {shown} చూపబడ్డాయి. ఇతరులను చూడటానికి పరిధిని తగ్గించండి.",
+  "First {shown} of {total} shown. Narrow the range to see others.": "{total}లో మొదటి {shown} చూపబడ్డాయి. ఇతరులను చూడటానికి పరిధిని తగ్గించండి.",
   "Focus mode": "ఏకాగ్రత మోడ్",
   "Focus mode (⌘.)": "ఏకాగ్రత మోడ్ (⌘.)",
   "Fold {name}": "{name} ముడవండి",
@@ -407,8 +400,7 @@ const te: Record<keyof typeof en, Entry> = {
   "Forward (⌘])": "ముందుకు (⌘])",
   "Forward to the help page you went back from": "మీరు వెనుకకు వచ్చిన సహాయ పేజీకి ముందుకు",
   "Found · {version}": "దొరికింది · {version}",
-  "Free software under the GNU General Public License, version 3 or later":
-    "GNU జనరల్ పబ్లిక్ లైసెన్స్, వెర్షన్ 3 లేదా దాని తర్వాతి ప్రకారం స్వేచ్ఛా సాఫ్ట్‌వేర్",
+  "Free software under the GNU General Public License, version 3 or later": "GNU జనరల్ పబ్లిక్ లైసెన్స్, వెర్షన్ 3 లేదా దాని తర్వాతి ప్రకారం స్వేచ్ఛా సాఫ్ట్‌వేర్",
   French: "ఫ్రెంచ్",
   Fri: "శుక్ర",
   Friends: "మిత్రులు",
@@ -497,8 +489,7 @@ const te: Record<keyof typeof en, Entry> = {
     "కీర్తన, సుభాషితం, మరో అధ్యాయం ప్రణాళికలో సుభాషితాలు ఎల్లప్పుడూ తేదీని అనుసరిస్తాయి; కీర్తన, మిగిలిన అధ్యాయం మీ కోసం వేచి ఉంటాయి, అందువలన అది ఎప్పటికీ వెనుకబడదు.",
   "In the phone app, go to More › Settings › Sync and enter": "ఫోన్ యాప్‌లో, మరిన్ని › సెట్టింగ్స్ › సమకాలీకరణ కు వెళ్ళి ఇది నమోదు చేయండి",
   "In your library": "మీ లైబ్రరీలో",
-  "In your words: the names, words and phrases you use, and when you write":
-    "మీ మాటల్లోనే: మీరు వాడే పేర్లు, పదాలు, ప్రయోగాలు, మీరు వ్రాసే సమయాలు",
+  "In your words: the names, words and phrases you use, and when you write": "మీ మాటల్లోనే: మీరు వాడే పేర్లు, పదాలు, ప్రయోగాలు, మీరు వ్రాసే సమయాలు",
   Include: "చేర్చండి",
   "Include my journal": "నా దినచర్యను చేర్చు",
   "Include verse numbers": "వచన సంఖ్యలు చేర్చండి",
@@ -513,8 +504,7 @@ const te: Record<keyof typeof en, Entry> = {
     "Claude Code, Codex, Antigravity లేదా GitHub Copilot ఇన్‌స్టాల్ చేసి సైన్ ఇన్ చేయండి, అప్పుడు అడగిక యాప్ అంతటా కనిపిస్తుంది. అప్పటివరకు అది దాచబడి ఉంటుంది.",
   "Install and Restart": "ఇన్‌స్టాల్ చేసి మళ్లీ ప్రారంభించండి",
   "Installing…": "ఇన్‌స్టాల్ అవుతోంది…",
-  "Inverted to look dark: click to show the page as the site made it":
-    "డార్క్‌గా ఇన్వర్ట్ చేయబడింది: సైటు తయారు చేసినట్లు పేజీ చూపించడానికి క్లిక్ చేయండి",
+  "Inverted to look dark: click to show the page as the site made it": "డార్క్‌గా ఇన్వర్ట్ చేయబడింది: సైటు తయారు చేసినట్లు పేజీ చూపించడానికి క్లిక్ చేయండి",
   Italian: "ఇటాలియన్",
   Italic: "వాలు అక్షరాలు",
   "Italic ⌘I": "వాలు అక్షరాలు ⌘I",
@@ -612,8 +602,7 @@ const te: Record<keyof typeof en, Entry> = {
   Mon: "సోమ",
   "More voices: System Settings › Accessibility › Spoken Content › System Voice › Manage Voices.":
     "మరిన్ని స్వరాలు: సిస్టమ్ సెట్టింగ్స్ › యాక్సెసిబిలిటీ › మాట్లాడే కంటెంట్ › సిస్టమ్ స్వరం › స్వరాల నిర్వహణ.",
-  "More voices: Windows Settings › Time & language › Speech › Add voices.":
-    "మరిన్ని స్వరాలు: విండోస్ సెట్టింగ్స్ › సమయం & భాష › భాషణ › స్వరాలు జోడించండి.",
+  "More voices: Windows Settings › Time & language › Speech › Add voices.": "మరిన్ని స్వరాలు: విండోస్ సెట్టింగ్స్ › సమయం & భాష › భాషణ › స్వరాలు జోడించండి.",
   "Move the rest later": "మిగిలినవాటిని తర్వాతకు వేయండి",
   "Move the rest later…": "మిగిలినవాటిని తరువాతకు జరపండి…",
   "Move {name}, step {n} of {total}: drag, or use the arrow keys": "{name}, దశ {total}లో {n} జరపండి: లాగండి, లేదా బాణీ కీలు వాడండి",
@@ -665,13 +654,11 @@ const te: Record<keyof typeof en, Entry> = {
   "No Greek or Hebrew word found for “{word}”.": "“{word}”కు గ్రీకు లేదా హీబ్రూ పదం దొరకలేదు.",
   "No chats yet.": "ఇంకా చాట్‌లు లేవు.",
   "No commentary in your library covers {ref}.": "మీ లైబ్రరీలోని ఏ వ్యాఖ్యానం {ref}ను కవర్ చేయడం లేదు.",
-  "No entries yet. Start one with New entry, or press N on a verse.":
-    "ఇంకా ప్రవేశాలు లేవు. కొత్త ప్రవేశం ద్వారా ఒకటి ప్రారంభించండి, లేదా వచనంపై N నొక్కండి.",
+  "No entries yet. Start one with New entry, or press N on a verse.": "ఇంకా ప్రవేశాలు లేవు. కొత్త ప్రవేశం ద్వారా ఒకటి ప్రారంభించండి, లేదా వచనంపై N నొక్కండి.",
   "No entry for {num}.": "{num}కు ప్రవేశం లేదు.",
   "No journal entries on this {unit} yet. Select a paragraph and choose Note, or start one here.":
     "ఈ {unit}పై ఇంకా దినచర్య ప్రవేశాలు లేవు. పేరాను ఎంచుకుని గమనిక ఎంచుకోండి, లేదా ఇక్కడ ఒకటి ప్రారంభించండి.",
-  "No lyrics found for this song (LRCLIB is busy; try again in a moment).":
-    "ఈ పాటకు పద్యలు దొరకలేదు (LRCLIB బిజీగా ఉంది; కొంతసేపటికి మళ్ళీ ప్రయత్నించండి).",
+  "No lyrics found for this song (LRCLIB is busy; try again in a moment).": "ఈ పాటకు పద్యలు దొరకలేదు (LRCLIB బిజీగా ఉంది; కొంతసేపటికి మళ్ళీ ప్రయత్నించండి).",
   "No lyrics found for this song (couldn't reach LRCLIB).": "ఈ పాటకు పద్యలు దొరకలేదు (LRCLIB కు చేరలేకపోయాం).",
   "No lyrics found for this song.": "ఈ పాటకు పద్యలు దొరకలేదు.",
   "No map is suggested for this book. Choose from all maps.": "ఈ పుస్తకానికి పటం సూచించబడలేదు. అన్ని పటాల్లోంచి ఎంచుకోండి.",
@@ -928,8 +915,7 @@ const te: Record<keyof typeof en, Entry> = {
   "Saved as PDF": "PDFగా భద్రపరచబడింది",
   "Saved to {file} · {time}": "{file}లో భద్రపరచబడింది · {time}",
   Screens: "స్క్రీన్లు",
-  "Scroll to zoom · drag to pan · double-click to fit · Esc to close":
-    "జూమ్‌కు స్క్రోల్ · పాన్‌కు డ్రాగ్ · సరిపెట్టడానికి డబుల్-క్లిక్ · మూసివేయడానికి Esc",
+  "Scroll to zoom · drag to pan · double-click to fit · Esc to close": "జూమ్‌కు స్క్రోల్ · పాన్‌కు డ్రాగ్ · సరిపెట్టడానికి డబుల్-క్లిక్ · మూసివేయడానికి Esc",
   Search: "శోధించండి",
   "Search chats": "చాట్‌ల్లో శోధించండి",
   "Search everything for “{q}”": "“{q}” కోసం అన్నింటిలోనూ శోధించండి",
@@ -1061,22 +1047,18 @@ const te: Record<keyof typeof en, Entry> = {
     "అవి {n} ప్రవేశాలు. ఒకసారికి {max} వరకే ముద్రించాలి: ట్యాగ్, వడకట్టు లేదా తేదీలతో పరిమితం చేయండి.",
   "The AI assistant picks songs from your Music library to suit the day's reading. Each Worship step gets different songs. They start by themselves after a countdown, which leaves time to read why each was chosen.":
     "ఆ రోజు చదవడానికి తగ్గట్టు AI సహాయకుడు మీ Music లైబ్రరీ నుండి పాటలు ఎంచుకుంటుంది. ప్రతి ఆరాధన దశకూ వేర్వేరు పాటలు వస్తాయి. కౌంట్‌డౌన్ తర్వాత అవి వాటంతట అవే ప్రారంభమవుతాయి; ఆ సమయంలో ప్రతి పాట ఎందుకు ఎంచుకోబడిందో చదవవచ్చు.",
-  "The AI assistant picks them from the worship songs in your Music library.":
-    "మీ Music లైబ్రరీ లోని ఆరాధన పాటల నుండి AI సహాయకుడు వాటిని ఎంచుకుంటుంది.",
+  "The AI assistant picks them from the worship songs in your Music library.": "మీ Music లైబ్రరీ లోని ఆరాధన పాటల నుండి AI సహాయకుడు వాటిని ఎంచుకుంటుంది.",
   "The English Bibles since the King James": "కాంగ్ జేమ్స్ర తర్వాత వచ్చిన ఇంగ్లీషు బైబిళ్లు",
   "The Gospels, a chapter a day": "సువార్తలు, రోజుకు ఒక అధ్యాయం",
   "The Greek and Hebrew words the KJV most often translates “{word}”:": "“{word}”ను KJV తరచుగా అనువదించే గ్రీకు, హీబ్రూ పదాలు:",
   "The address must start with https://": "చిరునామా https:// తో మొదలవ్వాలి",
   "The assistant is writing the overview…": "సహాయకుడు అవలోకనం వ్రాస్తుంది…",
-  "The blessing closes: no AI assistant is set up to choose a verse.":
-    "ఆశీర్వచనం ముగుస్తుంది: వచనాన్ని ఎంచుకోవడానికీ AI సహాయకుడిని అమర్చలేదు.",
+  "The blessing closes: no AI assistant is set up to choose a verse.": "ఆశీర్వచనం ముగుస్తుంది: వచనాన్ని ఎంచుకోవడానికీ AI సహాయకుడిని అమర్చలేదు.",
   "The blessing closes: the assistant's choice couldn't be read.": "ఆశీర్వచనం ముగుస్తుంది: సహాయకుడు ఎంచునది చదవలేదు.",
   "The blessing closes: {error}": "ఆశీర్వచనం ముగుస్తుంది: {error}",
   "The blessing closes: {ref} isn't in this Bible.": "ఆశీర్వచనం ముగుస్తుంది: {ref} ఈ బైబిలులో లేదు.",
-  "The computer couldn't read its journal, so nothing was synced.":
-    "కంప్యూటరు దాని దినచర్యను చదవలేకపోయింది, అందువలన ఏమీ సమకాలీకరించబడలేదు.",
-  "The computer couldn't read its saved data, so nothing was synced.":
-    "కంప్యూటరు దాని భద్రపరచడడిన దత్తాంశాన్ని చదవలేకపోయింది, అందువలన ఏమీ సమకాలీకరించబడలేదు.",
+  "The computer couldn't read its journal, so nothing was synced.": "కంప్యూటరు దాని దినచర్యను చదవలేకపోయింది, అందువలన ఏమీ సమకాలీకరించబడలేదు.",
+  "The computer couldn't read its saved data, so nothing was synced.": "కంప్యూటరు దాని భద్రపరచడడిన దత్తాంశాన్ని చదవలేకపోయింది, అందువలన ఏమీ సమకాలీకరించబడలేదు.",
   "The computer couldn't read its sync records, so nothing was synced.":
     "కంప్యూటరు దాని సమకాలీకరణ రికార్డులను చదవలేకపోయింది, అందువలన ఏమీ సమకాలీకరించబడలేదు.",
   "The computer couldn't read what the phone sent.": "ఫోను పంపడని దానిని కంప్యూటరు చదవలేకపోయింది.",
@@ -1085,18 +1067,19 @@ const te: Record<keyof typeof en, Entry> = {
   "The computer couldn't sync.": "కంప్యూటరు సమకాలీకరించలేకపోయింది.",
   "The cover of {title}": "{title} ముఖచిత్రం",
   "The devotional's reading for the day.": "ఆ రోజుకు భక్తి వాంగ్మయం ఇచ్చే చదవడం.",
-  "The diagram's history and your library's sources go with the question.":
-    "ప్రశ్నతో పాటు ఆ చిత్రం చరిత్ర, మీ లైబ్రరీ మూలాలు కూడా వెళ్తూంటాయి.",
+  "The diagram's history and your library's sources go with the question.": "ప్రశ్నతో పాటు ఆ చిత్రం చరిత్ర, మీ లైబ్రరీ మూలాలు కూడా వెళ్తూంటాయి.",
   "The entries from {when}.": "{when} నుండి ప్రవేశాలు.",
   "The interface language; Arabic and Hebrew read right to left.": "ఇంటర్‌ఫేస్ భాష; అరబిక్, హీబ్రూ కుడి నుండి ఎడమకు చదువుతారు.",
+  "not yet checked": "ఇంకా తనిఖీ చేయలేదు",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "ఈ అనువాదాన్ని ఆ భాష మాట్లాడేవారు ఎవరూ ఇంకా చదివి చూడలేదు. GitHub లో సవరణలకు స్వాగతం.",
   "The journal's folder isn't known yet.": "దినచర్య ఫోల్డరు ఇంకా తెలియదు.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "అనువాదకులు ఉపయోగించిన హస్తప్రతుల సంప్రదాయాలు, ముద్రిత సంస్కరణలు, అందులో ఏవి మీ లైబ్రరీలో ఉన్నాయో.",
   "The order they appear in the study pane.": "అధ్యయన ఫలకంలో అవి కనిపించే క్రమం.",
   "The pairing code has run out. Show a new one to pair.": "జతచేసే కోడ్ ముగిసింది. జతచేయడానికి కొత్తదాన్ని చూపించండి.",
   "The same passage every day": "ప్రతిరోజూ అదే భాగం",
-  "The same, with the readings read aloud and the songs starting by themselves":
-    "అదే, చదవడాలు బిగ్గన చదవబడతాయి, పాటలు వాటంతట అవే ప్రారంభమవుతాయి",
+  "The same, with the readings read aloud and the songs starting by themselves": "అదే, చదవడాలు బిగ్గన చదవబడతాయి, పాటలు వాటంతట అవే ప్రారంభమవుతాయి",
   "The text": "పాఠం",
   "The text of each entry's verses": "ప్రతి ప్రవేశంలోని వచనాల పాఠం",
   "The translators worked from printed editions, each resting on manuscript traditions. {have} of {total} are in your library, and the closest equivalent of {near} more. Hover a card for its line of descent; click a chip to read it, or a “vs” chip to compare two side by side.":
@@ -1205,8 +1188,7 @@ const te: Record<keyof typeof en, Entry> = {
   "Where else does the book discuss this?": "ఈ పుస్తకం దీనిని మరెకడ చర్చించిందీ?",
   "Where else does this devotional touch on this?": "ఈ భక్తి పాఠం దీనిని మరెకడ తాకుతుంద్డీ?",
   "Where the King James Version came from": "కాంగ్ జేమ్స్ అనువాదం ఎక్కడినుండి వచ్చిందో",
-  "Where the King James Version came from, and which of its sources you have":
-    "కింగ్ జేమ్స్ అనువాదం ఎక్కడినుంచి వచ్చిందీ, అందులో మీ దగ్గర ఏ మూలాలున్నాయీ",
+  "Where the King James Version came from, and which of its sources you have": "కింగ్ జేమ్స్ అనువాదం ఎక్కడినుంచి వచ్చిందీ, అందులో మీ దగ్గర ఏ మూలాలున్నాయీ",
   "Which Scriptures does this chapter lean on most?": "ఈ అధ్యాయం ఏకాధికంగా ఏ శాస్త్రాలపై ఆధారపడుతుంద్డీ?",
   "While a song plays": "పాట పడుతున్నప్పుడు",
   "While reading aloud": "బిగ్గన చదువుతున్నప్పుడు",
@@ -1219,8 +1201,7 @@ const te: Record<keyof typeof en, Entry> = {
   "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
     "నా లైబ్రరీలో శోధించు ఆన్ ఉంటే, భాగం గురించిన చాట్ దానికి ముడిపెట్టిన మీ దినచర్య ప్రవేశాలను కూడా ఉపయోగించగలదు: మీ ప్రార్థనలు, గమనికలు, ప్రసంగాలు. మీ ప్రశ్నలతో పాటు అవి AI (Anthropic, OpenAI లేదా Google) కి వెళ్తాయి.",
   "With it and {names} in your library, compare them here.": "మీ లైబ్రరీలో అది, {names} ఉన్నందున వాటిని ఇక్కడ పోల్చండి.",
-  "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
-    "సపెలింగ్‌తో కలిపి, ఈ PCలో Harper ద్వారా: నీలి రేఖ, క్లిక్ చేస్తే వివరణ.",
+  "With spelling, by Harper, on this PC: a blue underline, and a click explains it.": "సపెలింగ్‌తో కలిపి, ఈ PCలో Harper ద్వారా: నీలి రేఖ, క్లిక్ చేస్తే వివరణ.",
   "With spelling, by macOS: a blue underline, and a click explains it.": "సపెలింగ్‌తో కలిపి, macOS ద్వారా: నీలి రేఖ, క్లిక్ చేస్తే వివరణ.",
   "Word Study": "పద అధ్యయనం",
   "Word or Strong's number": "పదం లేదా Strong's సంఖ్య",

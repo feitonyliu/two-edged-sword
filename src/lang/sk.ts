@@ -1099,6 +1099,9 @@ const sk: Record<keyof typeof en, Entry> = {
     "História schémy a zdroje z tvojej knižnice sa posielajú spolu s otázkou.",
   "The entries from {when}.": "Záznamy z obdobia {when}.",
   "The interface language; Arabic and Hebrew read right to left.": "Jazyk rozhrania; arabčina a hebrejčina sa čítajú sprava doľava.",
+  "not yet checked": "zatiaľ neskontrolované",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Tento preklad zatiaľ neprečítal nikto, kto hovorí týmto jazykom. Opravy uvítame na GitHube.",
   "The journal's folder isn't known yet.": "Priečinok denníka ešte nie je známy.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Manukriptové tradície a tlačené vydania, z ktorých prekladatelia vychádzali, a to, ktoré z nich máš v knižnici.",

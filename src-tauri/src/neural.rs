@@ -20,7 +20,7 @@ use serde::Serialize;
 use std::collections::HashSet;
 use std::fs;
 use std::io::Read;
-use std::path::PathBuf;
+use std::path::{Path, PathBuf};
 use std::sync::atomic::{AtomicBool, AtomicU64, Ordering};
 use std::sync::{Arc, Mutex, OnceLock};
 use std::time::{Duration, Instant};
@@ -32,10 +32,8 @@ struct Model {
     id: &'static str,
     /// Shown in Settings.
     name: &'static str,
-    url: &'static str,
-    /// The folder the archive holds, named after the model file it ships.
-    archive_dir: &'static str,
-    size_mb: u32,
+    /// The files it is made of, each from its own source at a pinned revision.
+    parts: &'static [Part],
     /// (name, language) for each speaker id, in the model's own order.
     voices: &'static [(&'static str, &'static str)],
     /// The model file inside that folder.
@@ -48,6 +46,20 @@ struct Model {
     pocket: bool,
     /// The espeak-ng voice a non-Kokoro model phonemizes with.
     lang: &'static str,
+}
+
+/// One file a model is made of: where it comes from, at a pinned revision, and its SHA-256, which
+/// is checked before the file is unpacked or put in place. Each comes from its original source
+/// where that publishes it (sherpa-onnx's releases, the model's own Hugging Face repository at a
+/// fixed commit); files no source publishes are on this repository's `voice-models-1` release.
+/// Sources and licences: docs/reading.md › Natural offline voices, and docs/development.md.
+struct Part {
+    url: &'static str,
+    sha256: &'static str,
+    size: u64,
+    /// Where the file goes in the model's folder; "" for a .tar.bz2 whose one top folder is
+    /// unpacked into it.
+    dest: &'static str,
 }
 
 /// The Kokoro speaker names, as the model's own metadata lists them.
@@ -139,13 +151,131 @@ const POCKET_VOICES: &[(&str, &str)] = &[
     ("spyros", "el-GR"),
 ];
 
+const KOKORO_PARTS: &[Part] = &[Part {
+    url: "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-int8-multi-lang-v1_0.tar.bz2",
+    sha256: "72c347230107ef8a31098ec4d468a605244beef5f1ed00db97efa13518800653",
+    size: 132353410,
+    dest: "",
+}];
+
+const HEBREW_PARTS: &[Part] = &[
+    Part { url: "https://huggingface.co/notmax123/BlueV3-onnx/resolve/e9fbcd90b01e0f265c176ce00533bb14fc329944/onnx/text_encoder.onnx", sha256: "9dd84651a48048dce980d9d54c11fd3c04170602fb4f9e66957c08eeee2e55ba", size: 27951369, dest: "onnx/text_encoder.onnx" },
+    Part { url: "https://huggingface.co/notmax123/BlueV3-onnx/resolve/e9fbcd90b01e0f265c176ce00533bb14fc329944/onnx/duration_predictor_style.onnx", sha256: "46197a2c10f06e151adc6dd109082889e6aaf903c46ce25d798eebaa7b07e313", size: 1524267, dest: "onnx/duration_predictor_style.onnx" },
+    Part { url: "https://huggingface.co/notmax123/BlueV3-onnx/resolve/e9fbcd90b01e0f265c176ce00533bb14fc329944/onnx/vector_estimator.int8.onnx", sha256: "0f9ac63e1e501a1b4996d508b2c3b1aeb5d4ff4b4e91aa5e46fdbe9dc967f61e", size: 66080072, dest: "onnx/vector_estimator.int8.onnx" },
+    Part { url: "https://huggingface.co/notmax123/BlueV3-onnx/resolve/e9fbcd90b01e0f265c176ce00533bb14fc329944/onnx/vocoder.onnx", sha256: "054a700e9ef17d43de203212dca335fa2cd000cd9ca7701df49fcc544b49ccbe", size: 101428551, dest: "onnx/vocoder.onnx" },
+    Part { url: "https://huggingface.co/notmax123/BlueV3-onnx/resolve/e9fbcd90b01e0f265c176ce00533bb14fc329944/onnx/tts.json", sha256: "38c65e35451577954dd94eaf7fc619b8231cc37b3328ffb95556fa821983ef48", size: 8654, dest: "onnx/tts.json" },
+    Part { url: "https://huggingface.co/notmax123/BlueV3-onnx/resolve/e9fbcd90b01e0f265c176ce00533bb14fc329944/onnx/vocab.json", sha256: "9cf96e595f62ea8a36d3be6724b06fb821614c2938d0724852d1a25feff5bad5", size: 3382, dest: "onnx/vocab.json" },
+    Part { url: "https://huggingface.co/notmax123/BlueV3-onnx/resolve/e9fbcd90b01e0f265c176ce00533bb14fc329944/voices/adam.json", sha256: "6b296fe8cb515aca19c5e6accdfc755fe9450867cdd2c4a223414b8e7a734d03", size: 288306, dest: "voices/adam.json" },
+    Part { url: "https://huggingface.co/notmax123/BlueV3-onnx/resolve/e9fbcd90b01e0f265c176ce00533bb14fc329944/voices/ariel.json", sha256: "ac793ec51a7c4cf9fe4980fe254cbdb04f42ac2fbf37007b6e714a9348b9d6f2", size: 288782, dest: "voices/ariel.json" },
+    Part { url: "https://huggingface.co/notmax123/BlueV3-onnx/resolve/e9fbcd90b01e0f265c176ce00533bb14fc329944/voices/daniel.json", sha256: "4114b4183caa2f6336f575d380b877ea23015adc92f8d5184c9fef1b031c143a", size: 288934, dest: "voices/daniel.json" },
+    Part { url: "https://huggingface.co/notmax123/BlueV3-onnx/resolve/e9fbcd90b01e0f265c176ce00533bb14fc329944/voices/david.json", sha256: "07a2f81ac84142602c1c90dcea254af5c8497c4f116f71b2aaa403764c795945", size: 288731, dest: "voices/david.json" },
+    Part { url: "https://huggingface.co/notmax123/BlueV3-onnx/resolve/e9fbcd90b01e0f265c176ce00533bb14fc329944/voices/emma.json", sha256: "e547c10547a306d3b81448c56e49a6ab03fababce23f15dc121eee19f4a1e9c4", size: 288500, dest: "voices/emma.json" },
+    Part { url: "https://huggingface.co/notmax123/BlueV3-onnx/resolve/e9fbcd90b01e0f265c176ce00533bb14fc329944/voices/ethan.json", sha256: "441e9ed43f163784d435353fe8baca5fb90a978450542eb993d6e656ceef3ab0", size: 288722, dest: "voices/ethan.json" },
+    Part { url: "https://huggingface.co/notmax123/BlueV3-onnx/resolve/e9fbcd90b01e0f265c176ce00533bb14fc329944/voices/jonathan.json", sha256: "90f38ae4f18f585419c2705ed5ce0099a4e591258f75d5e872536318ff16bcd9", size: 288527, dest: "voices/jonathan.json" },
+    Part { url: "https://huggingface.co/notmax123/BlueV3-onnx/resolve/e9fbcd90b01e0f265c176ce00533bb14fc329944/voices/lily.json", sha256: "8e3d320955ff8faf9ee5363111f9883ad476dd60d9919137d2851dd8c1ecefc1", size: 288400, dest: "voices/lily.json" },
+    Part { url: "https://huggingface.co/notmax123/BlueV3-onnx/resolve/e9fbcd90b01e0f265c176ce00533bb14fc329944/voices/maya.json", sha256: "e0e1ab7de876c6097b2c3e378ed4add4aef2744d98a7755c38e684f2d3760c41", size: 288319, dest: "voices/maya.json" },
+    Part { url: "https://huggingface.co/notmax123/BlueV3-onnx/resolve/e9fbcd90b01e0f265c176ce00533bb14fc329944/voices/michael.json", sha256: "6ddf319b702b438cc500bee7b85be47cc42d1259282b91428679636e37b2cd91", size: 288321, dest: "voices/michael.json" },
+    Part { url: "https://huggingface.co/notmax123/BlueV3-onnx/resolve/e9fbcd90b01e0f265c176ce00533bb14fc329944/voices/noa.json", sha256: "34fea6e7746dc16399640604c8de87564bd759659ee91c536c1d30a3e9bab49d", size: 287992, dest: "voices/noa.json" },
+    Part { url: "https://huggingface.co/notmax123/BlueV3-onnx/resolve/e9fbcd90b01e0f265c176ce00533bb14fc329944/voices/sara.json", sha256: "373ff9b480cc74961c0df98f9c7cfad9feff000b5ab08237d0e22844546c97a4", size: 288412, dest: "voices/sara.json" },
+    Part { url: "https://huggingface.co/notmax123/BlueV3-onnx/resolve/e9fbcd90b01e0f265c176ce00533bb14fc329944/voices/shira.json", sha256: "b42d26f1cb8d6ae58b0df074eba753442b56291aaf8d6e5ad2ac45ab66efcd53", size: 288188, dest: "voices/shira.json" },
+    Part { url: "https://huggingface.co/notmax123/BlueV3-onnx/resolve/e9fbcd90b01e0f265c176ce00533bb14fc329944/voices/tamar.json", sha256: "2ee2bcce78444da3f29417812695ae54d075b95fafaaa05eab40bb1e7ed19766", size: 288221, dest: "voices/tamar.json" },
+    Part { url: "https://huggingface.co/notmax123/BlueV3-onnx/resolve/e9fbcd90b01e0f265c176ce00533bb14fc329944/voices/yael.json", sha256: "d8019210bc57798ae03448ecf71e58538d23a69c0c120f7989fa851fc99d1d5a", size: 288284, dest: "voices/yael.json" },
+    Part { url: "https://github.com/waynetd777/two-edged-sword/releases/download/voice-models-1/renikud-plus.int8.onnx", sha256: "f34271ad11e177bf92a7c9e2bfd4ffbacd252e89c0e73ee85a7b006a09038be0", size: 319647016, dest: "frontend/renikud/model.int8.onnx" },
+];
+
+const GREEK_PARTS: &[Part] = &[
+    Part {
+        url: "https://huggingface.co/MaTsaou/pocket-tts-greek-onnx/resolve/57b5be221c9b5ecf498ceac722522526ced82619/flow_lm_main.onnx",
+        sha256: "4ce2e2f501d19adae8a2760287bf04f61ecb6fcb3b3a8fb39c362e13ab5bf127",
+        size: 302229830,
+        dest: "flow_lm_main.onnx",
+    },
+    Part {
+        url: "https://huggingface.co/MaTsaou/pocket-tts-greek-onnx/resolve/57b5be221c9b5ecf498ceac722522526ced82619/flow_net.onnx",
+        sha256: "779de8503d1f1cde48811e1c89bf2a33aac3a080828c47200b77edf6ff96f964",
+        size: 39090738,
+        dest: "flow_net.onnx",
+    },
+    Part {
+        url: "https://huggingface.co/MaTsaou/pocket-tts-greek-onnx/resolve/57b5be221c9b5ecf498ceac722522526ced82619/mimi_decoder.onnx",
+        sha256: "c42e84ae52eb2e1614c5c9c53b35ac61160ee1e5abbff556699c77c25052ebdd",
+        size: 41286822,
+        dest: "mimi_decoder.onnx",
+    },
+    Part {
+        url: "https://huggingface.co/MaTsaou/pocket-tts-greek-onnx/resolve/57b5be221c9b5ecf498ceac722522526ced82619/text_conditioner.onnx",
+        sha256: "f2f2db403a9bf4dd89359aed243b8b9e5eb8789b02dc727277adfbe4d9db73a9",
+        size: 16388305,
+        dest: "text_conditioner.onnx",
+    },
+    Part {
+        url: "https://huggingface.co/MaTsaou/pocket-tts-greek-onnx/resolve/57b5be221c9b5ecf498ceac722522526ced82619/latent_input.onnx",
+        sha256: "bc76e544854c1fc25169b2c5161f2c087c8f66da3396c7845a248b3a7f4681ce",
+        size: 131537,
+        dest: "latent_input.onnx",
+    },
+    Part {
+        url: "https://huggingface.co/MaTsaou/pocket-tts-greek-onnx/resolve/57b5be221c9b5ecf498ceac722522526ced82619/tokenizer.model",
+        sha256: "33f5bc407cab4d5277fee30cd880bb637f5d59a2e699938864e166caca95a361",
+        size: 73639,
+        dest: "tokenizer.model",
+    },
+    Part {
+        url: "https://github.com/waynetd777/two-edged-sword/releases/download/voice-models-1/greek-athina.state.safetensors",
+        sha256: "02daf126d7302627c9bbe1dbaf2e67598d7859959d3272f847eeca632ad27943",
+        size: 6932280,
+        dest: "athina.state.safetensors",
+    },
+    Part {
+        url: "https://github.com/waynetd777/two-edged-sword/releases/download/voice-models-1/greek-eleni.state.safetensors",
+        sha256: "f4c286fb55275c35a932c1ab08bb47242b205f469c4abeb13e6c1d41d8902e45",
+        size: 9094968,
+        dest: "eleni.state.safetensors",
+    },
+    Part {
+        url: "https://github.com/waynetd777/two-edged-sword/releases/download/voice-models-1/greek-giorgos.state.safetensors",
+        sha256: "e0aa6216ebb7b50ba7bbd217df0f41e3334451593a0050f917de32dee17faefa",
+        size: 9094968,
+        dest: "giorgos.state.safetensors",
+    },
+    Part {
+        url: "https://github.com/waynetd777/two-edged-sword/releases/download/voice-models-1/greek-katerina.state.safetensors",
+        sha256: "40c582f375cf0a6d7deffa804356defa3eb87d8199dd9e79d4e6c0ac892ebbed",
+        size: 6244152,
+        dest: "katerina.state.safetensors",
+    },
+    Part {
+        url: "https://github.com/waynetd777/two-edged-sword/releases/download/voice-models-1/greek-kostas.state.safetensors",
+        sha256: "e51040f102bc07f7ca96dc9a349b4434a197876f16e0f1f2c754e85f28beedac",
+        size: 7964472,
+        dest: "kostas.state.safetensors",
+    },
+    Part {
+        url: "https://github.com/waynetd777/two-edged-sword/releases/download/voice-models-1/greek-nikos.state.safetensors",
+        sha256: "27711e099122c08e3e117aca8ebd9592a1564befcdf8de0af919d34de8abd5fa",
+        size: 8750904,
+        dest: "nikos.state.safetensors",
+    },
+    Part {
+        url: "https://github.com/waynetd777/two-edged-sword/releases/download/voice-models-1/greek-sophia.state.safetensors",
+        sha256: "e02a2c207ad6a90bb2789c4fe1500c8df2b89dbcd0bd60ff5104c04ee0e20e0c",
+        size: 9144120,
+        dest: "sophia.state.safetensors",
+    },
+    Part {
+        url: "https://github.com/waynetd777/two-edged-sword/releases/download/voice-models-1/greek-spyros.state.safetensors",
+        sha256: "c825c2143ab6743859758c0bfc676a9243688375258442b99840a7426270f528",
+        size: 8406840,
+        dest: "spyros.state.safetensors",
+    },
+];
+
 const MODELS: &[Model] = &[
     Model {
         id: "kokoro",
         name: "Kokoro",
-        url: "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-int8-multi-lang-v1_0.tar.bz2",
-        archive_dir: "kokoro-int8-multi-lang-v1_0",
-        size_mb: 126,
+        parts: KOKORO_PARTS,
+
         voices: KOKORO,
         model_file: "model.int8.onnx",
         kokoro: true,
@@ -157,9 +287,7 @@ const MODELS: &[Model] = &[
         // BlueTTS: fifteen Hebrew voices that read unpointed text (blue.rs runs the graphs).
         id: "hebrew",
         name: "Hebrew (BlueTTS)",
-        url: "https://github.com/feitonyliu/two-edged-sword/releases/download/models/hebrew-bluev3.tar.bz2",
-        archive_dir: "hebrew",
-        size_mb: 446,
+        parts: HEBREW_PARTS,
         voices: HEBREW,
         model_file: "onnx/text_encoder.onnx",
         kokoro: false,
@@ -172,9 +300,7 @@ const MODELS: &[Model] = &[
         // (pocket.rs runs the graphs; the voice states ship in the bundle).
         id: "greekpocket",
         name: "Greek (Pocket)",
-        url: "https://github.com/feitonyliu/two-edged-sword/releases/download/models/greek-pocket.tar.bz2",
-        archive_dir: "greekpocket",
-        size_mb: 399,
+        parts: GREEK_PARTS,
         voices: POCKET_VOICES,
         model_file: "flow_lm_main.onnx",
         kokoro: false,
@@ -583,7 +709,7 @@ pub fn neural_models(app: AppHandle) -> Vec<ModelInfo> {
         .map(|m| ModelInfo {
             id: m.id,
             name: m.name,
-            size_mb: m.size_mb,
+            size_mb: (m.parts.iter().map(|p| p.size).sum::<u64>() / 1_000_000) as u32,
             installed: model_dir(&app, m.id).join(m.model_file).is_file(),
             downloading: downloading().contains(&m.id),
         })
@@ -626,63 +752,137 @@ pub fn neural_download(app: AppHandle, id: String) {
     });
 }
 
-/// Downloads the model's archive, unpacks it, and moves it to the short id the rest of this file
-/// looks in. A 450 MB download left running overnight — on a laptop that falls asleep, on a
-/// connection that drops — has to survive being interrupted: the half file stays on disk, each
-/// attempt resumes it where it stopped, and a connection that stalls is dropped after 30 seconds
-/// and retried rather than waited on until morning.
+/// Downloads the model's files into a folder beside its own, checks each against its pinned
+/// SHA-256, and only when all are there and sound puts the folder where the rest of this file looks.
+/// A 450 MB download left running overnight — on a laptop that falls asleep, on a connection that
+/// drops — has to survive being interrupted: a half file stays on disk and each attempt resumes it
+/// where it stopped, a connection that stalls is dropped after 30 seconds and retried rather than
+/// waited on until morning, and files already in place and sound aren't fetched again.
 fn fetch(app: &AppHandle, model: &'static Model, tell: &dyn Fn(u64, u64, Option<String>)) -> Result<(), String> {
     let dir = model_dir(app, model.id);
-    let _ = fs::remove_dir_all(&dir);
     let root = dir.parent().ok_or("no neural folder")?;
-    fs::create_dir_all(root).map_err(|e| e.to_string())?;
-    let tmp = root.join(format!("{}.tar.bz2.part", model.id));
+    let stage = root.join(format!("{}.new", model.id));
+    fs::create_dir_all(&stage).map_err(|e| e.to_string())?;
     let agent = ureq::AgentBuilder::new().timeout_read(Duration::from_secs(30)).build();
-    let hint = model.size_mb as u64 * 1048576;
-    let mut have = fs::metadata(&tmp).map(|m| m.len()).unwrap_or(0);
-    let mut err = String::from("the download kept stopping; try again on a steadier connection");
-    for attempt in 1..=12 {
-        if attempt > 1 {
-            std::thread::sleep(Duration::from_secs(5 * attempt));
+    let total: u64 = model.parts.iter().map(|p| p.size).sum();
+    let mut before = 0;
+    for (i, part) in model.parts.iter().enumerate() {
+        if !part.dest.is_empty() && sha256_file(&stage.join(part.dest)).is_ok_and(|h| h == part.sha256) {
+            before += part.size; // in place from an earlier, interrupted download
+            continue;
         }
-        match pull(&agent, model.url, &tmp, &mut have, hint, tell) {
+        let tmp = root.join(format!("{}.{i}.part", model.id));
+        let offset = |done: u64, _: u64, e: Option<String>| tell(before + done, total, e);
+        download(&agent, part, &tmp, &offset)?;
+        let placed = install(part, &tmp, &stage);
+        let _ = fs::remove_file(&tmp);
+        placed?;
+        before += part.size;
+    }
+    if !stage.join(model.model_file).is_file() {
+        return Err("the download did not contain the model".into());
+    }
+    let _ = fs::remove_dir_all(&dir);
+    fs::rename(&stage, &dir).map_err(|e| e.to_string())?;
+    tell(0, 0, None); // done
+    Ok(())
+}
+
+/// Seconds to wait before download attempt `n` (1-based): none before the first, then longer each
+/// time; no wait in tests.
+fn backoff(attempt: u64) -> Duration {
+    if cfg!(test) || attempt < 2 {
+        Duration::ZERO
+    } else {
+        Duration::from_secs(5 * attempt)
+    }
+}
+
+/// Downloads one part to `tmp`, resuming a half file, and checks it against the part's SHA-256.
+/// A file that doesn't match is deleted, never unpacked or used.
+fn download(agent: &ureq::Agent, part: &Part, tmp: &Path, tell: &dyn Fn(u64, u64, Option<String>)) -> Result<(), String> {
+    let mut have = fs::metadata(tmp).map(|m| m.len()).unwrap_or(0);
+    let mut done = false;
+    for attempt in 1..=12 {
+        std::thread::sleep(backoff(attempt));
+        match pull(agent, part.url, tmp, &mut have, part.size, tell) {
             Ok(true) => {
-                err.clear();
+                done = true;
                 break;
             }
             Ok(false) => {} // dropped or stalled: the half file waits for the next attempt
             Err(e) => {
-                let _ = fs::remove_file(&tmp);
+                let _ = fs::remove_file(tmp);
                 return Err(e);
             }
         }
     }
-    if !err.is_empty() {
-        let _ = fs::remove_file(&tmp);
-        return Err(err);
+    if !done {
+        let _ = fs::remove_file(tmp);
+        return Err("the download kept stopping; try again on a steadier connection".into());
     }
-    // The archive holds one folder named after the model release; unpack it and move it to the
-    // short id the rest of this file looks in.
-    let tar = bzip2::bufread::BzDecoder::new(std::io::BufReader::new(fs::File::open(&tmp).map_err(|e| e.to_string())?));
-    let mut ar = tar::Archive::new(tar);
-    if ar.unpack(root).is_err() {
-        // A truncated or corrupt archive won't unpack; the next attempt starts clean.
-        let _ = fs::remove_file(&tmp);
-        return Err("the download came through damaged; try again".into());
+    if sha256_file(tmp)? != part.sha256 {
+        let _ = fs::remove_file(tmp);
+        return Err("the download came through damaged or changed; try again".into());
     }
-    let _ = fs::remove_file(&tmp);
-    // The archive's folder is usually not the short id the rest of this file looks in, so move it.
-    // When it already is (greekpocket, hebrew), the unpack put the model exactly where it belongs:
-    // moving it would first delete what was just unpacked, and then fail to find it.
-    let from = root.join(model.archive_dir);
-    if from != dir {
-        let _ = fs::remove_dir_all(&dir);
-        fs::rename(&from, &dir).map_err(|e| e.to_string())?;
+    Ok(())
+}
+
+/// The SHA-256 of a file, in lowercase hex.
+fn sha256_file(path: &Path) -> Result<String, String> {
+    use sha2::{Digest, Sha256};
+    let mut f = fs::File::open(path).map_err(|e| e.to_string())?;
+    let mut h = Sha256::new();
+    std::io::copy(&mut f, &mut h).map_err(|e| e.to_string())?;
+    Ok(h.finalize().iter().map(|b| format!("{b:02x}")).collect())
+}
+
+/// Puts a downloaded, checked part in the model's folder: a file moved to its place, or an archive's
+/// one top folder unpacked into it.
+fn install(part: &Part, tmp: &Path, stage: &Path) -> Result<(), String> {
+    if part.dest.is_empty() {
+        let bz = bzip2::bufread::BzDecoder::new(std::io::BufReader::new(fs::File::open(tmp).map_err(|e| e.to_string())?));
+        return unpack(bz, stage);
     }
-    if !dir.join(model.model_file).is_file() {
-        return Err("the download did not contain the model".into());
+    let to = stage.join(part.dest);
+    if let Some(parent) = to.parent() {
+        fs::create_dir_all(parent).map_err(|e| e.to_string())?;
     }
-    tell(0, 0, None); // done
+    fs::rename(tmp, &to).or_else(|_| fs::copy(tmp, &to).map(|_| ())).map_err(|e| e.to_string())
+}
+
+/// Unpacks a tar stream into `into`, without its top folder ("kokoro-…/model.int8.onnx" becomes
+/// "model.int8.onnx"). An entry that would land outside `into` (an absolute path, "..") or that is a
+/// link fails the whole unpack.
+fn unpack(stream: impl Read, into: &Path) -> Result<(), String> {
+    use std::path::Component;
+    let damaged = |_| String::from("the download came through damaged; try again");
+    let mut ar = tar::Archive::new(stream);
+    for entry in ar.entries().map_err(damaged)? {
+        let mut entry = entry.map_err(damaged)?;
+        let path = entry.path().map_err(damaged)?.into_owned();
+        let mut parts = path.components();
+        parts.next(); // the archive's top folder
+        let rel: PathBuf = parts.as_path().to_path_buf();
+        if rel.as_os_str().is_empty() {
+            continue;
+        }
+        if !rel.components().all(|c| matches!(c, Component::Normal(_))) {
+            return Err(format!("the download holds a file outside its folder ({})", path.display()));
+        }
+        let kind = entry.header().entry_type();
+        if kind.is_dir() {
+            fs::create_dir_all(into.join(&rel)).map_err(|e| e.to_string())?;
+        } else if kind.is_file() {
+            let to = into.join(&rel);
+            if let Some(parent) = to.parent() {
+                fs::create_dir_all(parent).map_err(|e| e.to_string())?;
+            }
+            entry.unpack(&to).map_err(damaged)?;
+        } else {
+            return Err(format!("the download holds a link or device ({})", path.display()));
+        }
+    }
     Ok(())
 }
 
@@ -692,7 +892,7 @@ fn fetch(app: &AppHandle, model: &'static Model, tell: &dyn Fn(u64, u64, Option<
 fn pull(
     agent: &ureq::Agent,
     url: &str,
-    tmp: &std::path::Path,
+    tmp: &Path,
     have: &mut u64,
     hint: u64,
     tell: &dyn Fn(u64, u64, Option<String>),
@@ -753,7 +953,15 @@ fn pull(
 
 #[tauri::command]
 pub fn neural_remove(app: AppHandle, id: String) {
-    let _ = fs::remove_dir_all(model_dir(&app, &id));
+    let dir = model_dir(&app, &id);
+    let _ = fs::remove_dir_all(&dir);
+    // and a download left half done
+    let _ = fs::remove_dir_all(dir.with_file_name(format!("{id}.new")));
+    if let Some(model) = find(&id) {
+        for i in 0..model.parts.len() {
+            let _ = fs::remove_file(dir.with_file_name(format!("{id}.{i}.part")));
+        }
+    }
     *PRE.lock().unwrap_or_else(|e| e.into_inner()) = None;
     *TTS.lock().unwrap_or_else(|e| e.into_inner()) = None;
     *BLUE.lock().unwrap_or_else(|e| e.into_inner()) = None;
@@ -900,4 +1108,173 @@ pub async fn neural_export(app: AppHandle, text: String, voice: String, rate: f6
         .flatten()
         .ok_or_else(|| "the voice could not speak this".to_string())?;
     fs::write(&file, wav(&audio.0, audio.1)).map_err(|e| e.to_string())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::io::{BufRead, BufReader, Write};
+    use std::net::TcpListener;
+
+    fn scratch(name: &str) -> PathBuf {
+        let d = std::env::temp_dir().join(format!("tes-neural-{name}-{}", std::process::id()));
+        let _ = fs::remove_dir_all(&d);
+        fs::create_dir_all(&d).unwrap();
+        d
+    }
+
+    fn sha(bytes: &[u8]) -> String {
+        use sha2::{Digest, Sha256};
+        Sha256::digest(bytes).iter().map(|b| format!("{b:02x}")).collect()
+    }
+
+    fn leak(s: String) -> &'static str {
+        Box::leak(s.into_boxed_str())
+    }
+
+    #[test]
+    fn every_part_is_pinned_to_a_known_source() {
+        for m in MODELS {
+            assert!(!m.parts.is_empty(), "{} has no files", m.id);
+            for p in m.parts {
+                assert!(
+                    p.sha256.len() == 64 && p.sha256.bytes().all(|b| b.is_ascii_hexdigit() && !b.is_ascii_uppercase()),
+                    "{}: bad sha256",
+                    p.url
+                );
+                assert!(p.size > 0, "{}: no size", p.url);
+                let known = p.url.starts_with("https://github.com/k2-fsa/sherpa-onnx/releases/download/")
+                    || p.url.starts_with("https://github.com/waynetd777/two-edged-sword/releases/download/")
+                    || p.url.starts_with("https://huggingface.co/");
+                assert!(known, "{}: not a known source", p.url);
+                if let Some(rest) = p.url.strip_prefix("https://huggingface.co/") {
+                    // owner/repo/resolve/<40-hex commit>/path: a fixed revision, never a branch
+                    let rev = rest.split('/').nth(3).unwrap_or("");
+                    assert!(
+                        rest.split('/').nth(2) == Some("resolve") && rev.len() == 40 && rev.bytes().all(|b| b.is_ascii_hexdigit()),
+                        "{}: not pinned to a commit",
+                        p.url
+                    );
+                }
+                assert!(!p.dest.starts_with('/') && !p.dest.split('/').any(|c| c == ".." || c == "."), "{}: dest {}", p.url, p.dest);
+            }
+            let archive = m.parts.iter().any(|p| p.dest.is_empty());
+            assert!(archive || m.parts.iter().any(|p| p.dest == m.model_file), "{}: no part provides {}", m.id, m.model_file);
+        }
+    }
+
+    #[test]
+    fn sha256_of_a_file() {
+        let d = scratch("sha");
+        let f = d.join("x");
+        fs::write(&f, b"abc").unwrap();
+        assert_eq!(sha256_file(&f).unwrap(), "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad");
+        let _ = fs::remove_dir_all(&d);
+    }
+
+    fn tar_bz2(entries: &[(&str, &[u8])]) -> Vec<u8> {
+        let mut b = tar::Builder::new(Vec::new());
+        for (name, data) in entries {
+            let mut h = tar::Header::new_gnu();
+            // Written raw, so a test can make the "../" entries tar::Builder itself refuses.
+            let field = &mut h.as_old_mut().name;
+            field[..name.len()].copy_from_slice(name.as_bytes());
+            h.set_size(data.len() as u64);
+            h.set_mode(0o644);
+            h.set_entry_type(tar::EntryType::Regular);
+            h.set_cksum();
+            b.append(&h, *data).unwrap();
+        }
+        let tar = b.into_inner().unwrap();
+        let mut bz = bzip2::write::BzEncoder::new(Vec::new(), bzip2::Compression::fast());
+        bz.write_all(&tar).unwrap();
+        bz.finish().unwrap()
+    }
+
+    #[test]
+    fn an_archive_unpacks_without_its_top_folder() {
+        let d = scratch("unpack");
+        let data = tar_bz2(&[("model-v1/model.onnx", b"m"), ("model-v1/espeak/en", b"e")]);
+        unpack(bzip2::read::BzDecoder::new(&data[..]), &d).unwrap();
+        assert_eq!(fs::read(d.join("model.onnx")).unwrap(), b"m");
+        assert_eq!(fs::read(d.join("espeak/en")).unwrap(), b"e");
+        let _ = fs::remove_dir_all(&d);
+    }
+
+    #[test]
+    fn an_archive_reaching_outside_its_folder_is_refused() {
+        let d = scratch("escape");
+        let inside = d.join("in");
+        fs::create_dir_all(&inside).unwrap();
+        let data = tar_bz2(&[("top/../../evil", b"x")]);
+        assert!(unpack(bzip2::read::BzDecoder::new(&data[..]), &inside).is_err());
+        assert!(!d.join("evil").exists());
+        let _ = fs::remove_dir_all(&d);
+    }
+
+    /// A one-file HTTP server: serves `body`, honours Range, and drops the first connection
+    /// halfway through, as a flaky network would. Returns its URL.
+    fn serve(body: Vec<u8>, drop_first: bool) -> String {
+        let l = TcpListener::bind("127.0.0.1:0").unwrap();
+        let url = format!("http://{}/f", l.local_addr().unwrap());
+        std::thread::spawn(move || {
+            for (n, conn) in l.incoming().enumerate() {
+                let mut s = conn.unwrap();
+                let mut from = 0usize;
+                let mut r = BufReader::new(s.try_clone().unwrap());
+                loop {
+                    let mut line = String::new();
+                    if r.read_line(&mut line).unwrap_or(0) == 0 || line == "\r\n" {
+                        break;
+                    }
+                    if let Some(v) = line.to_ascii_lowercase().strip_prefix("range: bytes=") {
+                        from = v.trim().trim_end_matches('-').parse().unwrap_or(0);
+                    }
+                }
+                let rest = &body[from..];
+                let head = if from > 0 {
+                    format!(
+                        "HTTP/1.1 206 Partial Content\r\nContent-Length: {}\r\nContent-Range: bytes {}-{}/{}\r\nConnection: close\r\n\r\n",
+                        rest.len(),
+                        from,
+                        body.len() - 1,
+                        body.len()
+                    )
+                } else {
+                    format!("HTTP/1.1 200 OK\r\nContent-Length: {}\r\nConnection: close\r\n\r\n", rest.len())
+                };
+                let _ = s.write_all(head.as_bytes());
+                let send = if drop_first && n == 0 { &rest[..rest.len() / 2] } else { rest };
+                let _ = s.write_all(send);
+            }
+        });
+        url
+    }
+
+    #[test]
+    fn a_dropped_download_resumes_and_is_checked() {
+        let d = scratch("resume");
+        let body: Vec<u8> = (0..300_000u32).map(|i| (i % 251) as u8).collect();
+        let part = Part { url: leak(serve(body.clone(), true)), sha256: leak(sha(&body)), size: body.len() as u64, dest: "a/b.onnx" };
+        let tmp = d.join("b.part");
+        let agent = ureq::AgentBuilder::new().timeout_read(Duration::from_secs(5)).build();
+        download(&agent, &part, &tmp, &|_, _, _| {}).unwrap();
+        assert_eq!(fs::read(&tmp).unwrap(), body);
+        let stage = d.join("stage");
+        install(&part, &tmp, &stage).unwrap();
+        assert_eq!(fs::read(stage.join("a/b.onnx")).unwrap(), body);
+        let _ = fs::remove_dir_all(&d);
+    }
+
+    #[test]
+    fn a_download_that_does_not_match_its_checksum_is_deleted() {
+        let d = scratch("mismatch");
+        let body = b"not the model".to_vec();
+        let part = Part { url: leak(serve(body.clone(), false)), sha256: leak(sha(b"the model")), size: body.len() as u64, dest: "m.onnx" };
+        let tmp = d.join("m.part");
+        let agent = ureq::AgentBuilder::new().timeout_read(Duration::from_secs(5)).build();
+        assert!(download(&agent, &part, &tmp, &|_, _, _| {}).is_err());
+        assert!(!tmp.exists(), "a file that failed its check must not stay on disk");
+        let _ = fs::remove_dir_all(&d);
+    }
 }

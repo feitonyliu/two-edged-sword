@@ -1107,6 +1107,9 @@ const cs: Record<keyof typeof en, Entry> = {
     "Historie diagramu a zdroje vaší knihovny se posílají s otázkou.",
   "The entries from {when}.": "Zápisy z {when}.",
   "The interface language; Arabic and Hebrew read right to left.": "Jazyk rozhraní; arabština a hebrejština se čtou zprava doleva.",
+  "not yet checked": "zatím nezkontrolováno",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Tento překlad zatím nepřečetl nikdo, kdo jazykem mluví. Opravy uvítáme na GitHubu.",
   "The journal's folder isn't known yet.": "Složka deníku zatím není známa.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Textové tradice rukopisů a tištěná vydání, z nichž překladatelé vycházeli, a které z nich máte ve knihovně.",

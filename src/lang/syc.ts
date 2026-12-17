@@ -1067,6 +1067,9 @@ const syc: Record<keyof typeof en, Entry> = {
   "The diagram's history and your library's sources go with the question.": "ܬܫܡܫܝܬܐ ܕܡܟܬܒܐ ܘܡܕܥ̈ܐ ܕܣܦܪܘܬܟ ܡܬܥܒܕܝܢ ܥܡ ܫܐܠܐ.",
   "The entries from {when}.": "ܡܕܟܠ̈ܐ ܡܢ {when}.",
   "The interface language; Arabic and Hebrew read right to left.": "ܠܫܢܐ ܕܡܫܡܫܘܬܐ; ܥܪܒܝܐ ܘܥܒܪܝܐ ܡܬܩܪܝܢ ܡܢ ܝܡܝܢܐ ܠܣܡܠܐ.",
+  "not yet checked": "ܠܐ ܥܕܟܝܠ ܒܚܝܪܐ",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "ܬܘܪܓܡܐ ܗܢܐ ܠܐ ܥܕܟܝܠ ܩܪܐ ܐܢܫ ܕܡܡܠܠ ܠܫܢܐ. ܬܘܪܨܐ ܡܩܒܠܝܢ ܒ GitHub.",
   "The journal's folder isn't known yet.": "ܡܟܘܢܬܐ ܕܡܕܟܠܐ ܠܐ ܐܬܝܕܥܐ ܬܘܒ.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "ܡܫܠܡ̈ܐ ܕܟܬܒ̈ܐ ܘܡܛܒܥ̈ܐ ܕܡܬܬܪܓܡܝܢ ܡܢܗܘܢ, ܘܡܢ ܡܢܗܘܢ ܐܝܬ ܒܣܦܪܘܬܟ.",

@@ -1106,6 +1106,9 @@ const ru: Record<keyof typeof en, Entry> = {
     "История схемы и источники из твоей библиотеки отправятся вместе с вопросом.",
   "The entries from {when}.": "Записи за {when}.",
   "The interface language; Arabic and Hebrew read right to left.": "Язык интерфейса; арабский и иврит читаются справа налево.",
+  "not yet checked": "ещё не проверено",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Этот перевод ещё не прочитал носитель языка. Исправления приветствуются на GitHub.",
   "The journal's folder isn't known yet.": "Папка дневника пока неизвестна.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Рукописные традиции и печатные издания, с которыми работали переводчики, и то, какие из них есть в твоей библиотеке.",

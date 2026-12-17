@@ -1094,6 +1094,9 @@ const id: Record<keyof typeof en, Entry> = {
     "Sejarah diagram dan sumber-sumber pustaka Anda ikut terkirim bersama pertanyaan.",
   "The entries from {when}.": "Entri dari {when}.",
   "The interface language; Arabic and Hebrew read right to left.": "Bahasa antarmuka; bahasa Arab dan Ibrani dibaca dari kanan ke kiri.",
+  "not yet checked": "belum diperiksa",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Terjemahan ini belum dibaca oleh penutur bahasa tersebut. Koreksi dipersilakan di GitHub.",
   "The journal's folder isn't known yet.": "Folder jurnal belum diketahui.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Tradisi naskah dan edisi cetak yang dipakai para penerjemah, dan mana saja yang ada di pustaka Anda.",

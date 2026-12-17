@@ -1090,6 +1090,9 @@ const et: Record<keyof typeof en, Entry> = {
   "The entries from {when}.": "Kirjed alates {when}.",
   "The interface language; Arabic and Hebrew read right to left.":
     "Kasutajaliidese keel; araabia ja heebrea keeles loetakse paremalt vasakule.",
+  "not yet checked": "veel kontrollimata",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Seda tõlget pole veel lugenud keegi, kes seda keelt räägib. Parandused on GitHubis teretulnud.",
   "The journal's folder isn't known yet.": "Päeviku kaust pole veel teada.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Käsikirjade traditsioonid ja trükitud väljaanded, millest tõlkijad lähtusid, ning millised neist on sinu kogus.",

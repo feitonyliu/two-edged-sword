@@ -1063,6 +1063,9 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "The diagram's history and your library's sources go with the question.": "此圖表的歷史與您書庫中的來源會隨問題一併送出。",
   "The entries from {when}.": "來自 {when} 的條目。",
   "The interface language; Arabic and Hebrew read right to left.": "介面語言；阿拉伯語與希伯來文由右至左閱讀。",
+  "not yet checked": "尚未校對",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "此翻譯尚未經母語人士通讀校對。歡迎在 GitHub 上提出修改。",
   "The journal's folder isn't known yet.": "尚不知日記的資料夾位置。",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "譯者所依據的抄本傳統與印刷版本，以及其中哪些在您的書庫中。",

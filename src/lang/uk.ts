@@ -1106,6 +1106,9 @@ const uk: Record<keyof typeof en, Entry> = {
     "Історія діаграми та джерела з вашої бібліотеки надсилаються разом із запитанням.",
   "The entries from {when}.": "Записи з {when}.",
   "The interface language; Arabic and Hebrew read right to left.": "Мова інтерфейсу; арабська та іврит читаються справа наліво.",
+  "not yet checked": "ще не перевірено",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Цей переклад ще не прочитав носій мови. Виправлення вітаються на GitHub.",
   "The journal's folder isn't known yet.": "Тека щоденника ще невідома.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Рукописні традиції та друковані видання, з якими працювали перекладачі, і те, які з них є у вашій бібліотеці.",

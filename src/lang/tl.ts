@@ -1103,6 +1103,9 @@ const tl: Record<keyof typeof en, Entry> = {
   "The entries from {when}.": "Ang mga entry mula {when}.",
   "The interface language; Arabic and Hebrew read right to left.":
     "Ang wika ng interface; ang Arabic at Hebreo ay binabasa mula kanan pakaliwa.",
+  "not yet checked": "hindi pa nasusuri",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Hindi pa nababasa ng isang nagsasalita ng wikang ito ang salinwikang ito. Malugod na tinatanggap ang mga pagwawasto sa GitHub.",
   "The journal's folder isn't known yet.": "Hindi pa alam ang folder ng journal.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Ang mga tradisyon ng manuskrito at mga inilimbag na edisyon na pinagkunan ng mga tagasalin, at kung alin sa mga ito ang nasa inyong aklatan.",

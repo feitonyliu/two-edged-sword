@@ -1087,6 +1087,9 @@ const la: Record<keyof typeof en, Entry> = {
     "Historia delineationis et fontes bibliothecae tuae cum quaestione pergunt.",
   "The entries from {when}.": "Annotationes ex {when}.",
   "The interface language; Arabic and Hebrew read right to left.": "Lingua interfaciei; arabica et hebraica a dextra ad levam leguntur.",
+  "not yet checked": "nondum recognita",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Haec translatio nondum ab aliquo qui linguam loquitur perlecta est. Emendationes in GitHub gratae sunt.",
   "The journal's folder isn't known yet.": "Fasciculus ephemeridis nondum notus est.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Traditiones manuscriptae et impressiones quibus interpretes usi sunt, et quae earum in bibliotheca tua sint.",

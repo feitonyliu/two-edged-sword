@@ -1106,6 +1106,9 @@ const de: Record<keyof typeof en, Entry> = {
   "The entries from {when}.": "Die Einträge ab {when}.",
   "The interface language; Arabic and Hebrew read right to left.":
     "Die Sprache der Oberfläche; Arabisch und Hebräisch werden von rechts nach links gelesen.",
+  "not yet checked": "noch nicht geprüft",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Diese Übersetzung wurde noch nicht von jemandem durchgesehen, der die Sprache spricht. Korrekturen sind auf GitHub willkommen.",
   "The journal's folder isn't known yet.": "Der Ordner des Tagebuchs ist noch nicht bekannt.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Die handschriftlichen Überlieferungen und Druckausgaben, die den Übersetzern zugrunde lagen, und welche davon in Ihrer Bibliothek sind.",

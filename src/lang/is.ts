@@ -1088,6 +1088,9 @@ const is: Record<keyof typeof en, Entry> = {
   "The entries from {when}.": "Færslurnar frá {when}.",
   "The interface language; Arabic and Hebrew read right to left.":
     "Tungumál viðmótsins; arabíska og íbrúa eru lesin frá hægri til vinstri.",
+  "not yet checked": "ekki enn yfirfarið",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Enginn sem talar málið hefur enn lesið þessa þýðingu yfir. Leiðréttingar eru vel þegnar á GitHub.",
   "The journal's folder isn't known yet.": "Mappa dagbókarinnar er ekki þekkt ennþá.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Handritihefðir og prentaðar útgáfur sem þýðendurnir unnu út frá, og hvaðar þeirra eru í safninu þínu.",

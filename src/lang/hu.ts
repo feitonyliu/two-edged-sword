@@ -1098,6 +1098,9 @@ const hu: Record<keyof typeof en, Entry> = {
     "Az ábra története és a könyvtára forrásai elkísérik a kérdést.",
   "The entries from {when}.": "{when} bejegyzései.",
   "The interface language; Arabic and Hebrew read right to left.": "A felület nyelve; az arab és a héber jobbról balra olvasható.",
+  "not yet checked": "még nincs ellenőrizve",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Ezt a fordítást még nem olvasta át olyan valaki, aki beszéli a nyelvet. A javításokat szívesen fogadjuk a GitHubon.",
   "The journal's folder isn't known yet.": "A napló mappája még ismeretlen.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "A kézirat-hagyományok és nyomtatott kiadások, amelyeket a fordítók használtak, és hogy ezek közül melyek vannak meg a könyvtárában.",

@@ -1089,6 +1089,9 @@ const nb: Record<keyof typeof en, Entry> = {
   "The entries from {when}.": "Notatene fra {when}.",
   "The interface language; Arabic and Hebrew read right to left.":
     "Språket i grensesnittet; arabisk og hebraisk leses fra høyre til venstre.",
+  "not yet checked": "ikke gjennomlest ennå",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Denne oversettelsen er ennå ikke lest gjennom av noen som snakker språket. Rettelser tas gjerne imot på GitHub.",
   "The journal's folder isn't known yet.": "Mappen til dagboken er ikke kjent ennå.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Manuskripttradisjonene og de trykte utgavene oversetterne arbeidet fra, og hvilke av dem du har i biblioteket.",

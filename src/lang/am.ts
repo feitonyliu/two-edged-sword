@@ -1065,6 +1065,9 @@ const am: Record<keyof typeof en, Entry> = {
   "The diagram's history and your library's sources go with the question.": "የንድፉ ታሪክና የቤተ መጻሕፍትዎ ምንጮች ከጥያቄው ጋር ይሄዳሉ።",
   "The entries from {when}.": "ከ{when} የሆኑ መዝገቦች።",
   "The interface language; Arabic and Hebrew read right to left.": "የመስተዳደጫው ቋንቋ፤ ዐረብኛና ዕብራይስጥ ከቀኝ ወደ ግራ ይነበባሉ።",
+  "not yet checked": "ገና አልተረጋገጠም",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "ይህ ትርጉም ቋንቋውን በሚናገር ሰው ገና አልተነበበም። እርማቶች በGitHub ላይ እንኳን ደህና መጡ።",
   "The journal's folder isn't known yet.": "የዕለት መዝገቡ አቃቂ እስካሁን አይታወቅም።",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "ተርጓሚዎቹ የሠሩባቸው የብራና ጽሑፎች ወግና የተትረፈረፉ ዕትሞች፣ ከእነሱም በቤተ መጻሕፍትዎ ውስጥ ያሉት የትኞቹ እንደሆኑ።",

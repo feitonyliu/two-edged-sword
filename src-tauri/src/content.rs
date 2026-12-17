@@ -441,7 +441,7 @@ fn count_numbers(rows: Vec<String>, hit: &dyn Fn(&str) -> bool) -> Vec<WordNumbe
     for s in rows {
         // Some modules (the Greek and Hebrew Strong's ones among them) store their markup
         // escaped: &lt;num&gt;G650&lt;/num&gt;. Unmask it so the tags below can be found.
-        let s = s.replace("&lt;", "<").replace("&gt;", ">");
+        let s = unmask_escaped(&s).unwrap_or(s);
         let mut words: Vec<String> = vec![];
         let mut nums: Vec<String> = vec![];
         let mut flush = |words: &mut Vec<String>, nums: &mut Vec<String>| {
@@ -555,6 +555,31 @@ pub fn translit_search(lib: &Library, lexicon: &str, query: &str, limit: usize) 
     exact.extend(starts);
     exact.truncate(limit.min(MAX_LIMIT));
     Ok(exact)
+}
+
+/// Some modules (the Greek and Hebrew Strong's Bibles among them) store their markup escaped:
+/// `&lt;num&gt;G1722&lt;/num&gt;`. Unmask escaped tags so they can be found or skipped, as the
+/// frontend's `unmaskTags` does — only where `&lt;` opens something tag-shaped, so a `&lt;` in prose stays text.
+pub(crate) fn unmask_escaped(html: &str) -> Option<String> {
+    if !html.contains("&lt;") && !html.contains("&gt;") {
+        return None;
+    }
+    let mut out = String::with_capacity(html.len());
+    let mut i = 0;
+    while i < html.len() {
+        if html[i..].starts_with("&lt;") && html[i + 4..].starts_with(|c: char| c.is_alphabetic() || c == '/') {
+            out.push('<');
+            i += 4;
+        } else if html[i..].starts_with("&gt;") {
+            out.push('>');
+            i += 4;
+        } else {
+            let c = html[i..].chars().next().unwrap();
+            out.push(c);
+            i += c.len_utf8();
+        }
+    }
+    Some(out)
 }
 
 /// These run against the modules on this Mac and skip themselves where they are absent.

@@ -210,8 +210,7 @@ const hi: Record<keyof typeof en, Entry> = {
   "Click an image to see it full screen": "पूरी स्क्रीन पर देखने के लिए चित्र पर क्लिक करें",
   "Click any word to look it up": "किसी भी शब्द पर क्लिक करके उसे खोजें",
   "Click the page where reading should start · esc to cancel": "वह पृष्ठ क्लिक करें जहाँ से पाठ शुरू हो · रद्द करने केलिए esc",
-  "Click the paragraph (not a word) to select it · ⇧-click for a range":
-    "अनुच्छेद (शब्द नहीं) पर क्लिक करके चुनें · सीमा के लिए ⇧-क्लिक करें",
+  "Click the paragraph (not a word) to select it · ⇧-click for a range": "अनुच्छेद (शब्द नहीं) पर क्लिक करके चुनें · सीमा के लिए ⇧-क्लिक करें",
   "Click the verse (not a word) to select it · ⇧-click for a range": "पद (शब्द नहीं) पर क्लिक करके चुनें · सीमा केलिए ⇧-क्लिक करें",
   "Click to enlarge": "बड़ा करने के लिए क्लिक करें",
   "Click where you want the reading to start": "जहाँ पाठ शुरू करना है वहाँ क्लिक करें",
@@ -260,8 +259,7 @@ const hi: Record<keyof typeof en, Entry> = {
     "सेटिंग नहीं पढ़ी जा सकी, इसलिए दैनिकी का फ़ोल्डर पता नहीं है। ऐप के पुनः आरंभ होने तक दैनिकी न दिखेगी और न सहेंजेगी।",
   "Couldn't read the Bible's chapters: {reason}": "बाइबल के अध्याय नहीं पढ़े जा सके: {reason}",
   "Couldn't read the journal: {error}": "दैनिकी नहीं पढ़ी जा सकी: {error}",
-  "Couldn't read your saved data — changes this session won't be saved":
-    "आपका सहेंजा डेटा नहीं पढ़ा जा सका — इस सत्र के बदलाव नहीं सहेंजेंगे",
+  "Couldn't read your saved data — changes this session won't be saved": "आपका सहेंजा डेटा नहीं पढ़ा जा सका — इस सत्र के बदलाव नहीं सहेंजेंगे",
   "Couldn't rescan the library: {error}": "पुस्तकालय का रीस्कैन नहीं हो सका: {error}",
   "Couldn't rescan: {error}": "रीस्कैन नहीं हो सका: {error}",
   "Couldn't save it: {error}": "यह सहेजा नहीं जा सका: {error}",
@@ -374,8 +372,7 @@ const hi: Record<keyof typeof en, Entry> = {
   "First psalm": "पहला भजन",
   "First week": "पहला सप्ताह",
   "First {shown} of {total} shown.": "कुल {total} में से पहले {shown} दिखाए गए हैं।",
-  "First {shown} of {total} shown. Narrow the range to see others.":
-    "कुल {total} में से पहले {shown} दिखाए गए हैं। बाकी देखने केलिए दायरा सीमित करें।",
+  "First {shown} of {total} shown. Narrow the range to see others.": "कुल {total} में से पहले {shown} दिखाए गए हैं। बाकी देखने केलिए दायरा सीमित करें।",
   "Focus mode": "फ़ोकस मोड",
   "Focus mode (⌘.)": "फ़ोकस मोड (⌘.)",
   "Fold {name}": "{name} समेटें",
@@ -403,8 +400,7 @@ const hi: Record<keyof typeof en, Entry> = {
   "Forward (⌘])": "आगे (⌘])",
   "Forward to the help page you went back from": "आगे उस सहायता पृष्ठ पर, जिससे आप वापस आए थे",
   "Found · {version}": "मिला · {version}",
-  "Free software under the GNU General Public License, version 3 or later":
-    "GNU जनरल पब्लिक लाइसेंस, संस्करण 3 या उसके बाद के तहत मुफ़्त सॉफ़्टवेयर",
+  "Free software under the GNU General Public License, version 3 or later": "GNU जनरल पब्लिक लाइसेंस, संस्करण 3 या उसके बाद के तहत मुफ़्त सॉफ़्टवेयर",
   French: "फ़्रेंच",
   Fri: "शुक्र",
   Friends: "मित्र",
@@ -493,8 +489,7 @@ const hi: Record<keyof typeof en, Entry> = {
     "'भजन, नीतिवचन और एक और' योजना में नीतिवचन हमेशा तारीख़ के साथ चलता है, और भजन व दूसरा अध्याय आपका इंतज़ार करते हैं, इसलिए यह कभी पीछे नहीं रहता।",
   "In the phone app, go to More › Settings › Sync and enter": "फ़ोन ऐप में More › Settings › Sync पर जाएँ और यह दर्ज करें",
   "In your library": "आपके पुस्तकालय में",
-  "In your words: the names, words and phrases you use, and when you write":
-    "आपके अपने शब्दों में: आपके नाम, शब्द और मुहावरे, और आप कब लिखते हैं",
+  "In your words: the names, words and phrases you use, and when you write": "आपके अपने शब्दों में: आपके नाम, शब्द और मुहावरे, और आप कब लिखते हैं",
   Include: "शामिल करें",
   "Include my journal": "मेरी दैनिकी भी शामिल करें",
   "Include verse numbers": "पद-संख्याएँ शामिल करें",
@@ -612,8 +607,7 @@ const hi: Record<keyof typeof en, Entry> = {
     "और आवाज़ें: Windows Settings › Time & language › Speech › Add voices।",
   "Move the rest later": "बाकी आगे खिसकाएँ",
   "Move the rest later…": "बाक़ी आगे खिसकाएँ…",
-  "Move {name}, step {n} of {total}: drag, or use the arrow keys":
-    "{name}, {total} में से चरण {n} खिसकाएँ: खींचें, या ऐरो कीज इस्तमाल करें",
+  "Move {name}, step {n} of {total}: drag, or use the arrow keys": "{name}, {total} में से चरण {n} खिसकाएँ: खींचें, या ऐरो कीज इस्तमाल करें",
   "Move {name}: arrow keys": "{name} खिसकाएँ: ऐरो कीज",
   "Move {title} down": "{title} को नीचे ले जाएँ",
   "Move {title} up": "{title} को ऊपर ले जाएँ",
@@ -662,8 +656,7 @@ const hi: Record<keyof typeof en, Entry> = {
   "No Greek or Hebrew word found for “{word}”.": "“{word}” केलिए यूनानी या हिब्रू शब्द नहीं मिला।",
   "No chats yet.": "अभी कोई चैट नहीं।",
   "No commentary in your library covers {ref}.": "आपके पुस्तकालय की कोई टिप्पणी {ref} पर नहीं है।",
-  "No entries yet. Start one with New entry, or press N on a verse.":
-    "अभी कोई प्रविष्टि नहीं। 'नई प्रविष्टि' से शुरू करें, या किसी पद पर N दबाएँ।",
+  "No entries yet. Start one with New entry, or press N on a verse.": "अभी कोई प्रविष्टि नहीं। 'नई प्रविष्टि' से शुरू करें, या किसी पद पर N दबाएँ।",
   "No entry for {num}.": "{num} केलिए कोई प्रविष्टि नहीं।",
   "No journal entries on this {unit} yet. Select a paragraph and choose Note, or start one here.":
     "इस {unit} पर अभी कोई दैनिकी प्रविष्टि नहीं। एक अनुच्छेद चुनें और 'टिप्पणी' चुनें, या यहाँ से शुरू करें।",
@@ -1058,33 +1051,31 @@ const hi: Record<keyof typeof en, Entry> = {
     "ये {n} प्रविष्टियाँ हैं। एक बार में अधिकतम {max} प्रिंट होंगी: टैग, फ़िल्टर या तिथियों से सीमित करें।",
   "The AI assistant picks songs from your Music library to suit the day's reading. Each Worship step gets different songs. They start by themselves after a countdown, which leaves time to read why each was chosen.":
     "AI असिस्टेंट आपके Music संग्रह से आज के पठन के अनुरूप गीत चुनत है. हर उपासना चरण के अलग गीत मिलते हैं. वे एक कउंटडाउन के बाद अपने आप शुरू होते हैं, जिसमें यह पढने का समय मिलत है कि हर गीत क्यों चुन गया।",
-  "The AI assistant picks them from the worship songs in your Music library.":
-    "AI असिस्टेंट इन्हें आपके Music संग्रह के उपासना गीतों में से चुनत है।",
+  "The AI assistant picks them from the worship songs in your Music library.": "AI असिस्टेंट इन्हें आपके Music संग्रह के उपासना गीतों में से चुनत है।",
   "The English Bibles since the King James": "King James के बाद की अंग्रेज़ी बाइबलें",
   "The Gospels, a chapter a day": "सुसमाचार, रोज़ एक अध्याय",
-  "The Greek and Hebrew words the KJV most often translates “{word}”:":
-    "यूनानी और हिब्रू शब्द जिन्हें KJV सबसे अक्सर “{word}” अनुवाद करती है:",
+  "The Greek and Hebrew words the KJV most often translates “{word}”:": "यूनानी और हिब्रू शब्द जिन्हें KJV सबसे अक्सर “{word}” अनुवाद करती है:",
   "The address must start with https://": "पता https:// से शुरू होना चाहिए",
   "The assistant is writing the overview…": "असिस्टेंट अवलोकन लिख रहा है…",
-  "The blessing closes: no AI assistant is set up to choose a verse.":
-    "आशीष बंद होती है: पद चुनने के लिए कोई AI असिस्टेंट सैट नहीं किया गया।",
+  "The blessing closes: no AI assistant is set up to choose a verse.": "आशीष बंद होती है: पद चुनने के लिए कोई AI असिस्टेंट सैट नहीं किया गया।",
   "The blessing closes: the assistant's choice couldn't be read.": "आशीष बंद होती है: असिस्टेंट की पसंद पढ़ी नहीं जा सकी।",
   "The blessing closes: {error}": "आशीष बंद होती है: {error}",
   "The blessing closes: {ref} isn't in this Bible.": "आशीष बंद होती है: {ref} इस बाइबल में नहीं है।",
   "The computer couldn't read its journal, so nothing was synced.": "कम्प्यूटर अपनी दैनिकी नहीं पढ़ सका, इसलिए कुछ सिंक नहीं हुआ।",
   "The computer couldn't read its saved data, so nothing was synced.": "कम्प्यूटर अपना सहेंजा डेटा नहीं पढ़ सका, इसलिए कुछ सिंक नहीं हुआ।",
-  "The computer couldn't read its sync records, so nothing was synced.":
-    "कम्प्यूटर अपनी सिंक रिकॉर्ड नहीं पढ़ सका, इसलिए कुछ सिंक नहीं हुआ।",
+  "The computer couldn't read its sync records, so nothing was synced.": "कम्प्यूटर अपनी सिंक रिकॉर्ड नहीं पढ़ सका, इसलिए कुछ सिंक नहीं हुआ।",
   "The computer couldn't read what the phone sent.": "कम्प्यूटर फ़ोन के भेजे हुए को नहीं पढ़ सका।",
   "The computer couldn't save its journal, so the sync wasn't finished: {error}":
     "कम्प्यूटर अपनी दैनिकी नहीं सहेंज सका, इसलिए सिंक अधूरा रह गया: {error}",
   "The computer couldn't sync.": "कम्प्यूटर सिंक नहीं कर सका।",
   "The cover of {title}": "{title} का कवर",
   "The devotional's reading for the day.": "भक्ति-पाठ का आज का पाठ।",
-  "The diagram's history and your library's sources go with the question.":
-    "चित्र का इतिहास और आपके पुस्तकालय के स्रोत प्रश्न के साथ जाते हैं।",
+  "The diagram's history and your library's sources go with the question.": "चित्र का इतिहास और आपके पुस्तकालय के स्रोत प्रश्न के साथ जाते हैं।",
   "The entries from {when}.": "{when} की प्रविष्टियाँ।",
   "The interface language; Arabic and Hebrew read right to left.": "इंटरफ़ेस की भाषा; अरबी और हिब्रू दाएँ से बाएँ पढ़ी जाती हैं।",
+  "not yet checked": "अभी जाँचा नहीं गया",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "इस अनुवाद को अभी तक इस भाषा के किसी जानकार ने पढ़कर नहीं देखा है। GitHub पर सुधारों का स्वागत है।",
   "The journal's folder isn't known yet.": "दैनिकी का फ़ोल्डर अभी पता नहीं है।",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "वे पान्डुलिपि परम्पराएँ और मुद्रित संस्करण जिनसे अनुवादकों ने काम लिया, और उनमें से कौन-कौन आपके पुस्तकालय में हैं।",

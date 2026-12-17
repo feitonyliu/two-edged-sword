@@ -1092,6 +1092,9 @@ const af: Record<keyof typeof en, Entry> = {
     "Die grafiek se geskiedenis en jou biblioteek se bronne gaan saam met die vraag.",
   "The entries from {when}.": "Die inskrywings van {when}.",
   "The interface language; Arabic and Hebrew read right to left.": "Die koppelvlaktaal; Arabies en Hebreeus word van regs na links gelees.",
+  "not yet checked": "nog nie nagegaan nie",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Hierdie vertaling is nog nie deur iemand wat die taal praat, deurgelees nie. Regstellings is welkom op GitHub.",
   "The journal's folder isn't known yet.": "Die joernaal se vouer is nog nie bekend nie.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Die manuskriptradisies en gedrukte weergawes waarop die vertalers gesteun het, en watter davon in jou biblioteek is.",

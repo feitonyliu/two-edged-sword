@@ -13,6 +13,9 @@ const settings: Dict = {
   Dark: "Dark",
   Language: "Language",
   "The interface language; Arabic and Hebrew read right to left.": "The interface language; Arabic and Hebrew read right to left.",
+  "not yet checked": "not yet checked",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.",
   "Reading font": "Reading font",
   "Reading text size": "Reading text size",
   "Words of Jesus in red": "Words of Jesus in red",

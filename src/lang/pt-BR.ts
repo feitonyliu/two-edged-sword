@@ -1094,6 +1094,9 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "The entries from {when}.": "As entradas de {when}.",
   "The interface language; Arabic and Hebrew read right to left.":
     "O idioma da interface; o árabe e o hebraico são lidos da direita para a esquerda.",
+  "not yet checked": "ainda não revisado",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Esta tradução ainda não foi revisada por alguém que fale o idioma. Correções são bem-vindas no GitHub.",
   "The journal's folder isn't known yet.": "A pasta do diário ainda não é conhecida.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "As tradições manuscritas e as edições impressas em que os tradutores se basearam, e quais delas estão na sua biblioteca.",

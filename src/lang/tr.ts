@@ -1093,6 +1093,9 @@ const tr: Record<keyof typeof en, Entry> = {
     "Şemanın tarihi ve kütüphanenizin kaynakları soruyla birlikte gider.",
   "The entries from {when}.": "{when} maddeleri.",
   "The interface language; Arabic and Hebrew read right to left.": "Arayüz dili; Arapça ve İbranice sağdan sola okunur.",
+  "not yet checked": "henüz denetlenmedi",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "Bu çeviri henüz dili konuşan biri tarafından okunmadı. Düzeltmelerinizi GitHub'da bekliyoruz.",
   "The journal's folder isn't known yet.": "Günlüğün klasörü henüz bilinmiyor.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "Çevirmenlerin kaynak olarak çalıştığı el yazması gelenekleri ve basılmış sürümler, ayrıca bunlardan hangilerinin kütüphanenizde olduğu.",

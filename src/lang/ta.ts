@@ -44,8 +44,7 @@ const ta: Record<keyof typeof en, Entry> = {
   "About {name}": "{name} பற்றி",
   "About {title}": "{title} பற்றி",
   Add: "சேர்",
-  "Add a Reading step: this one chooses from the day's reading.":
-    "ஒரு வாசிப்புப் படியைச் சேர்: இது அன்றைய வாசிப்பிலிருந்து தேர்ந்தெடுக்கும்.",
+  "Add a Reading step: this one chooses from the day's reading.": "ஒரு வாசிப்புப் படியைச் சேர்: இது அன்றைய வாசிப்பிலிருந்து தேர்ந்தெடுக்கும்.",
   "Add a devotional website of your own": "உங்கள் சொந்த ஆனமீக சிந்தனை இணையதளத்தைச் சேர்",
   "Add a point": "ஒரு ஜெபப் பொருளைச் சேர்",
   "Add a step": "ஒரு படியைச் சேர்",
@@ -93,8 +92,7 @@ const ta: Record<keyof typeof en, Entry> = {
   "Ask a follow-up…": "தொடர்ச்சியாகக் கேளுங்கள்…",
   "Ask about Two-edged Sword": "Two-edged Sword பற்றிக் கேள்",
   "Ask about the KJV's history and sources": "KJV இன் வரலாறும் ஆதாரங்களும் பற்றிக் கேளுங்கள்",
-  "Ask about the verse or chapter, answered from your library":
-    "உங்கள் நூலகத்திலிருந்து விடையளிக்கப்படும்படி வசனம் அல்லது அதிகாரம் பற்றிக் கேளுங்கள்",
+  "Ask about the verse or chapter, answered from your library": "உங்கள் நூலகத்திலிருந்து விடையளிக்கப்படும்படி வசனம் அல்லது அதிகாரம் பற்றிக் கேளுங்கள்",
   "Ask about the whole entry": "முழு நுழைவு பற்றியும் கேள்",
   "Ask about these verses": "இந்த வசனங்கள் பற்றிக் கேளுங்கள்",
   "Ask about this": "இது பற்றிக் கேளுங்கள்",
@@ -104,8 +102,7 @@ const ta: Record<keyof typeof en, Entry> = {
   "Ask again": "மீண்டும் கேளுங்கள்",
   "Ask anything about {about}. The passage goes with the question, and it can search your commentaries, lexicons and dictionaries when the question needs them.":
     "{about} பற்றி எதையாவது கேளுங்கள். கேள்வியுடன் அந்தப் பகுதியும் செல்லும்; கேள்விக்குத் தேவைப்பட்டால் உங்கள் உரைகள், சொல்லகராதிகள், அகராதிகளில் தேடும்.",
-  "Ask anything about {about}. The passage goes with the question.":
-    "{about} பற்றி எதையாவது கேளுங்கள். கேள்வியுடன் அந்தப் பகுதியும் செல்லும்.",
+  "Ask anything about {about}. The passage goes with the question.": "{about} பற்றி எதையாவது கேளுங்கள். கேள்வியுடன் அந்தப் பகுதியும் செல்லும்.",
   "Ask anything about {what}. The {unit} goes with the question, and the model can search the rest of {book}{charts} when it needs to.":
     "{what} பற்றி எதையாவது கேளுங்கள். கேள்வியுடன் அந்த {unit}ம் செல்லும்; தேவைப்படும்போது மாதிரி {book} இன் மீதமுள்ள பகுதியை{charts} தேடும்.",
   "Ask me each time": "ஒவ்வொரு முறையும் கேள்",
@@ -202,8 +199,7 @@ const ta: Record<keyof typeof en, Entry> = {
   "Choosing a verse": "வசனம் தேர்ந்தெடுக்கப்படுகிறது",
   "Choosing songs": "பாடல்கள் தேர்ந்தெடுக்கப்படுகின்றன",
   "Chosen at random: no AI assistant is set up.": "சீரற்ற முறையில் தேர்ந்தெடுக்கப்பட்டது: AI உதவியாளர் அமைக்கப்படவில்லை.",
-  "Chosen at random: the assistant's answer couldn't be read.":
-    "சீரற்ற முறையில் தேர்ந்தெடுக்கப்பட்டது: உதவியாளரின் பதிலைப் படிக்க முடியவில்லை.",
+  "Chosen at random: the assistant's answer couldn't be read.": "சீரற்ற முறையில் தேர்ந்தெடுக்கப்பட்டது: உதவியாளரின் பதிலைப் படிக்க முடியவில்லை.",
   "Chosen at random: {reason}": "சீரற்ற முறையில் தேர்ந்தெடுக்கப்பட்டது: {reason}",
   "Chosen for today's reading": "இன்றைய வாசிப்பிற்காகத் தேர்ந்தெடுக்கப்பட்டது",
   Church: "சபை",
@@ -217,10 +213,8 @@ const ta: Record<keyof typeof en, Entry> = {
   "Click an image to see it full screen": "முழுத் திரையில் பார்க்க படத்தைச் சொடுக்கவும்",
   "Click any word to look it up": "ஒரு சொல்லைப் பார்க்க எந்தச் சொல்லையும் அழுத்துங்கள்",
   "Click the page where reading should start · esc to cancel": "வாசிப்பு தொடங்க வேண்டிய பக்கத்தைச் சொடுக்கவும் · esc ரத்து செய்ய",
-  "Click the paragraph (not a word) to select it · ⇧-click for a range":
-    "பத்தியை (சொல் அல்ல) தேர்ந்தெடுக்கச் சொடுக்கவும் · தொடர்ச்சிக்காக ⇧-சொடுக்கு",
-  "Click the verse (not a word) to select it · ⇧-click for a range":
-    "வசனத்தை (சொல் அல்ல) தேர்ந்தெடுக்க அழுத்துங்கள் · தொடர்க்காக ⇧-அழுக்கு",
+  "Click the paragraph (not a word) to select it · ⇧-click for a range": "பத்தியை (சொல் அல்ல) தேர்ந்தெடுக்கச் சொடுக்கவும் · தொடர்ச்சிக்காக ⇧-சொடுக்கு",
+  "Click the verse (not a word) to select it · ⇧-click for a range": "வசனத்தை (சொல் அல்ல) தேர்ந்தெடுக்க அழுத்துங்கள் · தொடர்க்காக ⇧-அழுக்கு",
   "Click to enlarge": "பெரிதாக்க சொடுக்கவும்",
   "Click where you want the reading to start": "வாசிப்பு தொடங்க வேண்டிய இடத்தைச் சொடுக்கவும்",
   Close: "மூடு",
@@ -382,8 +376,7 @@ const ta: Record<keyof typeof en, Entry> = {
   "First psalm": "முதல் சங்கீதம்",
   "First week": "முதல் வாரம்",
   "First {shown} of {total} shown.": "{total} இல் முதல் {shown} காட்டப்பட்டது.",
-  "First {shown} of {total} shown. Narrow the range to see others.":
-    "{total} இல் முதல் {shown} காட்டப்பட்டது. மற்றவற்றைப் பார்க்க வரம்பைக் குறைக்கவும்.",
+  "First {shown} of {total} shown. Narrow the range to see others.": "{total} இல் முதல் {shown} காட்டப்பட்டது. மற்றவற்றைப் பார்க்க வரம்பைக் குறைக்கவும்.",
   "Focus mode": "கவன முறை",
   "Focus mode (⌘.)": "கவன முறை (⌘.)",
   "Fold {name}": "{name} மடக்கு",
@@ -483,8 +476,7 @@ const ta: Record<keyof typeof en, Entry> = {
   "How many": "எத்தனை",
   Hungarian: "ஹங்கேரியன்",
   Icelandic: "ஐஸ்லாந்திக்",
-  "If the phone doesn't find this computer, enter its address:":
-    "ஃபோன் இந்தக் கணினியைக் கண்டறியவில்லை என்றால், அதன் முகவரியை உள்ளிடுங்கள்:",
+  "If the phone doesn't find this computer, enter its address:": "ஃபோன் இந்தக் கணினியைக் கண்டறியவில்லை என்றால், அதன் முகவரியை உள்ளிடுங்கள்:",
   Ignore: "புறக்கணி",
   Image: "படம்",
   "In 15 minutes": "15 நிமிடங்களில்",
@@ -518,14 +510,12 @@ const ta: Record<keyof typeof en, Entry> = {
     "Claude Code, Codex, Antigravity அல்லது GitHub Copilot-ஐ நிறுவி உள்நுழைந்தால், முழுச் செயலியிலும் கேள் தோன்றும். அதுவரை அது மறைந்திருக்கும்.",
   "Install and Restart": "நிறுவி மீள்தொடங்கு",
   "Installing…": "நிறுவுகிறது…",
-  "Inverted to look dark: click to show the page as the site made it":
-    "இருண்டதாகத் தலைகீழாக்கப்பட்டுள்ளது: தளம் செய்தபடி பக்கத்தைக் காட்டச் சொடுக்கவும்",
+  "Inverted to look dark: click to show the page as the site made it": "இருண்டதாகத் தலைகீழாக்கப்பட்டுள்ளது: தளம் செய்தபடி பக்கத்தைக் காட்டச் சொடுக்கவும்",
   Italian: "இத்தாலியன்",
   Italic: "சாய்வு",
   "Italic ⌘I": "சாய்வு ⌘I",
   "Its progress is lost too. This can't be undone.": "அதன் முன்னேற்றமும் இழக்கப்படும். இதைச் செயல்தவிர்க்க முடியாது.",
-  "It’s the app’s own edition, kept up to date with the app.":
-    "இது செயலியின் சொந்தப் பதிப்பு; செயலியுடன் புதுப்பித்த நிலையில் வைக்கப்படும்.",
+  "It’s the app’s own edition, kept up to date with the app.": "இது செயலியின் சொந்தப் பதிப்பு; செயலியுடன் புதுப்பித்த நிலையில் வைக்கப்படும்.",
   Jan: "ஜன",
   Japanese: "ஜப்பானியம்",
   Journal: "நாட்குறிப்பு",
@@ -715,8 +705,7 @@ const ta: Record<keyof typeof en, Entry> = {
   "Nothing answered yet": "இன்னும் எதுவும் பதில் பெறவில்லை",
   "Nothing here.": "இங்கே ஒன்றுமில்லை.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "KJV இலோ சொல்லகராதியிலோ “{q}” க்குப் பொருந்தியது எதுவும் இல்லை.",
-  "Nothing in the help matches “{q}”. Ask can look further.":
-    "உதவியில் “{q}” க்குப் பொருந்தியது எதுவும் இல்லை. கேள் மூலம் இன்னும் தேடலாம்.",
+  "Nothing in the help matches “{q}”. Ask can look further.": "உதவியில் “{q}” க்குப் பொருந்தியது எதுவும் இல்லை. கேள் மூலம் இன்னும் தேடலாம்.",
   "Nothing in the library matches “{q}”.": "நூலகத்தில் “{q}” க்குப் பொருந்தியது எதுவும் இல்லை.",
   "Nothing is copied or changed either way.": "எந்தத் திசையிலும் நகலெடுப்பதோ மாற்றுவதோ இல்லை.",
   "Nothing is known about this {what}.": "இந்ந் {what} பற்றி ஒன்றுமே தெரியவில்லை.",
@@ -867,8 +856,7 @@ const ta: Record<keyof typeof en, Entry> = {
     "வேதம் முழுவதையும், அதன் ஒரு பகுதியையும், அல்லது நாள்தோறும் ஒரு சங்கீதம், ஒரு நீதிநூல் அதிகாரம், மற்றொரு அதிகாரமும் வாசியுங்கள்.",
   "Read today": "இன்று வாசி",
   "Read today to keep it going": "தொடர்வதற்காக இன்று வாசி",
-  "Read today's readings and devotionals aloud, one after another":
-    "இன்றைய வாசிப்புகளையும் ஆன்மீகச் சிந்தனைகளையும் ஒன்றன்பின் ஒன்றாக ஒலியாக வாசி",
+  "Read today's readings and devotionals aloud, one after another": "இன்றைய வாசிப்புகளையும் ஆன்மீகச் சிந்தனைகளையும் ஒன்றன்பின் ஒன்றாக ஒலியாக வாசி",
   "Read verse numbers": "வசன எண்களை வாசி",
   "Read verse numbers aloud": "வசன எண்களை ஒலியாக வாசி",
   "Read with audio": "ஒலியுடன் வாசி",
@@ -996,8 +984,7 @@ const ta: Record<keyof typeof en, Entry> = {
   Songs: "பாடல்கள்",
   "Songs chosen for today's reading": "இன்றைய வாசிப்புக்குத் தேர்ந்தெடுக்கப்பட்ட பாடல்கள்",
   "Songs for this chapter": "இந்த அதிகாரத்திற்கான பாடல்கள்",
-  "Songs for this chapter: worship songs from Music that relate to it":
-    "இந்த அதிகாரத்திற்கான பாடல்கள்: இசையில் இதோடு தொடர்புள்ள ஆராதனைப் பாடல்கள்",
+  "Songs for this chapter: worship songs from Music that relate to it": "இந்த அதிகாரத்திற்கான பாடல்கள்: இசையில் இதோடு தொடர்புள்ள ஆராதனைப் பாடல்கள்",
   "Songs for {what}": "{what}க்கான பாடல்கள்",
   "Songs, reading, songs": "பாடல், வாசிப்பு, பாடல்",
   "Sort by {what}": "{what} வாரியாக வரிசைப்படுத்து",
@@ -1067,8 +1054,7 @@ const ta: Record<keyof typeof en, Entry> = {
   "That code was entered wrongly too many times, so it no longer works. Show a new one to try again.":
     "அக்குறியீடு அதிகமுறை தவறாக உள்ளிடப்பட்டதால் அது இனி வேலை செய்யாது. மீண்டும் முயலப் புதியதைக் காட்டுங்கள்.",
   "That isn't a reference I recognise.": "அது எனக்குத் தெரிந்த மேற்கோள் இல்லை.",
-  "That isn't a verse the app knows. Try “Phil 4:6” or “Psalm 23”.":
-    "அது செயலி அறியும் வசனம் இல்லை. “Phil 4:6” அல்லது “Psalm 23” என முயற்சி.",
+  "That isn't a verse the app knows. Try “Phil 4:6” or “Psalm 23”.": "அது செயலி அறியும் வசனம் இல்லை. “Phil 4:6” அல்லது “Psalm 23” என முயற்சி.",
   "That's {n} entries. Print up to {max} at a time: narrow it by tag, filter or dates.":
     "அது {n} நுழைவுகள். ஒரு நேரத்தில் {max} வரை அச்சிடு: குறிச்சொல், வடிகட்டி அல்லது தேதிகளால் குக்கு.",
   "The AI assistant picks songs from your Music library to suit the day's reading. Each Worship step gets different songs. They start by themselves after a countdown, which leaves time to read why each was chosen.":
@@ -1077,12 +1063,10 @@ const ta: Record<keyof typeof en, Entry> = {
     "உங்கள் இசை நூலகத்தில் உள்ள ஆராதனைப் பாடல்களிலிருந்து AI உதவியாளர் அவற்றைத் தேர்ந்தெடுக்கிறது.",
   "The English Bibles since the King James": "கிங் ஜேம்ஸுக்குப் பிறகு வந்த ஆங்கில வேதங்கள்",
   "The Gospels, a chapter a day": "நால்வருரி, ஒரு நாளைக்கு ஒரு அதிகாரம்",
-  "The Greek and Hebrew words the KJV most often translates “{word}”:":
-    "KJV “{word}” என அடிக்கடி மொழிபெயர்க்கும் கிரேக்க மற்றும் எபிரேய சொற்கள்:",
+  "The Greek and Hebrew words the KJV most often translates “{word}”:": "KJV “{word}” என அடிக்கடி மொழிபெயர்க்கும் கிரேக்க மற்றும் எபிரேய சொற்கள்:",
   "The address must start with https://": "முகவரி https:// எனத் தொடங்க வேண்டும்",
   "The assistant is writing the overview…": "உதவியாளர் மேலோட்டம் எழுதுகிறார்…",
-  "The blessing closes: no AI assistant is set up to choose a verse.":
-    "ஆசீர்வாதம் முடிகிறது: வசனம் தேர்ந்தெடுக்க AI உதவியாளர் அமைக்கப்படவில்லை.",
+  "The blessing closes: no AI assistant is set up to choose a verse.": "ஆசீர்வாதம் முடிகிறது: வசனம் தேர்ந்தெடுக்க AI உதவியாளர் அமைக்கப்படவில்லை.",
   "The blessing closes: the assistant's choice couldn't be read.": "ஆசீர்வாதம் முடிகிறது: உதவியாளரின் தேர்வைப் படிக்க முடியவில்லை.",
   "The blessing closes: {error}": "ஆசீர்வாதம் முடிகிறது: {error}",
   "The blessing closes: {ref} isn't in this Bible.": "ஆசீர்வாதம் முடிகிறது: {ref} இந்த வேதத்தில் இல்லை.",
@@ -1098,18 +1082,19 @@ const ta: Record<keyof typeof en, Entry> = {
   "The computer couldn't sync.": "கணினியால் ஒத்திசைக்க முடியவில்லை.",
   "The cover of {title}": "{title}-ன் அட்டை",
   "The devotional's reading for the day.": "அன்றைய ஆன்மீக சிந்தனையின் வாசிப்பு.",
-  "The diagram's history and your library's sources go with the question.":
-    "அந்தப் படத்தின் வரலாறும் உங்கள் நூலகத்தின் ஆதாரங்களும் கேள்வியுடன் செல்லும்.",
+  "The diagram's history and your library's sources go with the question.": "அந்தப் படத்தின் வரலாறும் உங்கள் நூலகத்தின் ஆதாரங்களும் கேள்வியுடன் செல்லும்.",
   "The entries from {when}.": "{when} இருந்து நுழைவுகள்.",
   "The interface language; Arabic and Hebrew read right to left.": "இடைமுக மொழி; அரபிக் மற்றும் எபிரேயம் வலமிருந்து இடமாக வாசிக்கப்படும்.",
+  "not yet checked": "இன்னும் சரிபார்க்கப்படவில்லை",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "இந்த மொழிபெயர்ப்பை இம்மொழி பேசும் யாரும் இன்னும் படித்துப் பார்க்கவில்லை. GitHub-இல் திருத்தங்கள் வரவேற்கப்படுகின்றன.",
   "The journal's folder isn't known yet.": "நாட்குறிப்பு கோப்புறை இன்னும் தெரியவில்லை.",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "மொழிபெயர்ப்பாளர்கள் சார்ந்திருந்த கையெழுத்துப் பிரதி மரபுகள், அச்சுப் பதிப்புகள், அவற்றில் உங்கள் நூலகத்தில் உள்ளவை.",
   "The order they appear in the study pane.": "ஆய்வுப் பலகையில் அவை தோன்றும் வரிசை.",
   "The pairing code has run out. Show a new one to pair.": "இணைப்புக் குறியீட்டின் நேரம் முடிந்தது. இணையப் புதியதைக் காட்டுங்கள்.",
   "The same passage every day": "ஒவ்வொரு நாளும் அதே பகுதி",
-  "The same, with the readings read aloud and the songs starting by themselves":
-    "அதே; வாசிப்புகள் ஒலியாகவும் பாடல்கள் தானாகத் தொடங்குவதும்",
+  "The same, with the readings read aloud and the songs starting by themselves": "அதே; வாசிப்புகள் ஒலியாகவும் பாடல்கள் தானாகத் தொடங்குவதும்",
   "The text": "உரை",
   "The text of each entry's verses": "ஒவ்வொரு நுழைவின் வசனங்களின் உரை",
   "The translators worked from printed editions, each resting on manuscript traditions. {have} of {total} are in your library, and the closest equivalent of {near} more. Hover a card for its line of descent; click a chip to read it, or a “vs” chip to compare two side by side.":

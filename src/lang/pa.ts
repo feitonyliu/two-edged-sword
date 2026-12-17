@@ -14,8 +14,7 @@ const pa: Record<keyof typeof en, Entry> = {
   "(Premium)": "(ਪ੍ਰੀਮੀਅਮ)",
   "(for “{name}”). It works for 2 minutes, while this is open.": "(“{name}” ਲਈ)। ਇਹ 2 ਮਿੰਟਾਂ ਲਈ ਕੰਮ ਕਰਦਾ ਹੈ, ਜਿੰਨਾ ਚਿਰ ਇਹ ਖੁੱਲ੍ਹਾ ਹੈ।",
   "+{n} more": "+{n} ਹੋਰ",
-  "3 chapters a day · Proverbs by the date · the rest in order, round and round":
-    "ਰੋਜ਼ 3 ਅਧਿਆਇ · ਮਿਤੀ ਅਨੁਸਾਰ ਕਹਾਉਤਾਂ · ਬਾਕੀ ਕ੍ਰਮ ਵਿੱਚ, ਗੋਲ-ਗੋਲ",
+  "3 chapters a day · Proverbs by the date · the rest in order, round and round": "ਰੋਜ਼ 3 ਅਧਿਆਇ · ਮਿਤੀ ਅਨੁਸਾਰ ਕਹਾਉਤਾਂ · ਬਾਕੀ ਕ੍ਰਮ ਵਿੱਚ, ਗੋਲ-ਗੋਲ",
   "365 days of similar length": "ਸਮਾਨ ਲੰਬਾਈ ਦੇ 365 ਦਿਨ",
   "89 days": "89 ਦਿਨ",
   "90 days of similar length": "ਸਮਾਨ ਲੰਬਾਈ ਦੇ 90 ਦਿਨ",
@@ -25,8 +24,7 @@ const pa: Record<keyof typeof en, Entry> = {
     "ਜੇਕਰ ਅੱਜ ਦਾ ਪੜ੍ਹਨਾ ਪੂਰਾ ਨਹੀਂ ਹੋਇਆ ਤਾਂ ਇਸ ਸਮੇਂ ਇੱਕ ਨੋਟੀਫਿਕੇਸ਼ਨ। ਐਪ ਦੀ ਵਿੰਡੋ ਬੰਦ ਹੋਣ ਤੋਂ ਬਾਅਦ ਵੀ ਇਹ ਮੀਨੂ ਬਾਰ ਵਿੱਚ ਚੱਲਦੀ ਰਹਿੰਦੀ ਹੈ; ਇਸਨੂੰ ਬੰਦ ਕਰਨ ਤੋਂ ਬਾਅਦ ਇਹ ਤੁਹਾਨੂੰ ਯਾਦ ਨਹੀਂ ਦਿਲਾ ਸਕਦੀ।",
   "A notification at this time if today's reading isn't done. The app keeps running in the notification area after its window is closed; it can't remind you once you quit it.":
     "ਜੇਕਰ ਅੱਜ ਦਾ ਪੜ੍ਹਨਾ ਪੂਰਾ ਨਹੀਂ ਹੋਇਆ ਤਾਂ ਇਸ ਸਮੇਂ ਇੱਕ ਨੋਟੀਫਿਕੇਸ਼ਨ। ਐਪ ਦੀ ਵਿੰਡੋ ਬੰਦ ਹੋਣ ਤੋਂ ਬਾਅਦ ਵੀ ਇਹ ਨੋਟੀਫਿਕੇਸ਼ਨ ਖੇਤਰ ਵਿੱਚ ਚੱਲਦੀ ਰਹਿੰਦੀ ਹੈ; ਇਸਨੂੰ ਬੰਦ ਕਰਨ ਤੋਂ ਬਾਅਦ ਇਹ ਤੁਹਾਨੂੰ ਯਾਦ ਨਹੀਂ ਦਿਲਾ ਸਕਦੀ।",
-  "A picture whose verse isn't in this Bible is shown without one.":
-    "ਇੱਕ ਤਸਵੀਰ ਜਿਸ ਦੀ ਆਇਤ ਇਸ ਬਾਈਬਲ ਵਿੱਚ ਨਹੀਂ ਹੈ, ਬਿਨਾਂ ਆਇਤ ਦੇ ਦਿਖਾਈ ਜਾਂਦੀ ਹੈ।",
+  "A picture whose verse isn't in this Bible is shown without one.": "ਇੱਕ ਤਸਵੀਰ ਜਿਸ ਦੀ ਆਇਤ ਇਸ ਬਾਈਬਲ ਵਿੱਚ ਨਹੀਂ ਹੈ, ਬਿਨਾਂ ਆਇਤ ਦੇ ਦਿਖਾਈ ਜਾਂਦੀ ਹੈ।",
   "A quiet pause, with a bell at the end": "ਇੱਕ ਸ਼ਾਂਤ ਵਿਰਾਮ, ਅੰਤ ਵਿੱਚ ਘੰਟੀ ਨਾਲ",
   "A time to be quiet before God. A bell ends it, and Quiet time goes on.":
     "ਪਰਮੇਸ਼ੁਰ ਅੱਗੇ ਚੁੱਪ ਰਹਿਣ ਦਾ ਸਮਾਂ। ਇੱਕ ਘੰਟੀ ਨਾਲ ਇਹ ਖਤਮ ਹੁੰਦਾ ਹੈ, ਅਤੇ ਚੁੱਪ ਸਮਾਂ ਜਾਰੀ ਰਹਿੰਦਾ ਹੈ।",
@@ -211,8 +209,7 @@ const pa: Record<keyof typeof en, Entry> = {
   "Click an image to see it full screen": "ਇਸਨੂੰ ਪੂਰੀ ਸਕ੍ਰੀਨ ‘ਤੇ ਦੇਖਣ ਲਈ ਇੱਕ ਚਿੱਤਰ ‘ਤੇ ਕਲਿੱਕ ਕਰੋ",
   "Click any word to look it up": "ਇਸਨੂੰ ਲੱਭਣ ਲਈ ਕਿਸੇ ਵੀ ਸ਼ਬਦ ‘ਤੇ ਕਲਿੱਕ ਕਰੋ",
   "Click the page where reading should start · esc to cancel": "ਪੰਨੇ ‘ਤੇ ਕਲਿੱਕ ਕਰੋ ਜਿੱਥੋਂ ਪੜ੍ਹਨਾ ਸ਼ੁਰੂ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ · ਰੱਦ ਕਰਨ ਲਈ esc",
-  "Click the paragraph (not a word) to select it · ⇧-click for a range":
-    "ਇਸਨੂੰ ਚੁਣਨ ਲਈ ਪੈਰੇ (ਸ਼ਬਦ ਨਹੀਂ) ‘ਤੇ ਕਲਿੱਕ ਕਰੋ · ਰੇਂਜ ਲਈ ⇧-ਕਲਿੱਕ ਕਰੋ",
+  "Click the paragraph (not a word) to select it · ⇧-click for a range": "ਇਸਨੂੰ ਚੁਣਨ ਲਈ ਪੈਰੇ (ਸ਼ਬਦ ਨਹੀਂ) ‘ਤੇ ਕਲਿੱਕ ਕਰੋ · ਰੇਂਜ ਲਈ ⇧-ਕਲਿੱਕ ਕਰੋ",
   "Click the verse (not a word) to select it · ⇧-click for a range": "ਇਸਨੂੰ ਚੁਣਨ ਲਈ ਆਇਤ (ਸ਼ਬਦ ਨਹੀਂ) ‘ਤੇ ਕਲਿੱਕ ਕਰੋ · ਰੇਂਜ ਲਈ ⇧-ਕਲਿੱਕ ਕਰੋ",
   "Click to enlarge": "ਵੱਡਾ ਕਰਨ ਲਈ ਕਲਿੱਕ ਕਰੋ",
   "Click where you want the reading to start": "ਕਲਿੱਕ ਕਰੋ ਜਿੱਥੇ ਤੁਸੀਂ ਪੜ੍ਹਨਾ ਸ਼ੁਰੂ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ",
@@ -403,8 +400,7 @@ const pa: Record<keyof typeof en, Entry> = {
   "Forward (⌘])": "ਅੱਗੇ (⌘])",
   "Forward to the help page you went back from": "ਉਸ ਮਦਦ ਪੇਜ 'ਤੇ ਅੱਗੇ ਜਾਓ ਜਿੱਥੋਂ ਤੁਸੀਂ ਵਾਪਸ ਆਏ ਸੀ",
   "Found · {version}": "ਲੱਭਿਆ · {version}",
-  "Free software under the GNU General Public License, version 3 or later":
-    "GNU General Public License, ਸੰਸਕਰਣ 3 ਜਾਂ ਬਾਅਦ ਦੇ ਅਧੀਨ ਮੁਫ਼ਤ ਸੌਫ਼ਟਵੇਅਰ",
+  "Free software under the GNU General Public License, version 3 or later": "GNU General Public License, ਸੰਸਕਰਣ 3 ਜਾਂ ਬਾਅਦ ਦੇ ਅਧੀਨ ਮੁਫ਼ਤ ਸੌਫ਼ਟਵੇਅਰ",
   French: "ਫ਼ਰਾਂਸੀਸੀ",
   Fri: "ਸ਼ੁੱਕਰਵਾਰ",
   Friends: "ਦੋਸਤ",
@@ -493,8 +489,7 @@ const pa: Record<keyof typeof en, Entry> = {
     "ਜ਼ਬੂਰ, ਕਹਾਉਤਾਂ ਅਤੇ ਇੱਕ ਹੋਰ ਯੋਜਨਾ ਵਿੱਚ, ਕਹਾਉਤਾਂ ਹਮੇਸ਼ਾ ਤਾਰੀਖ਼ ਤੋਂ ਬਾਅਦ ਆਉਂਦੀਆਂ ਹਨ ਅਤੇ ਜ਼ਬੂਰ ਤੇ ਹੋਰ ਅਧਿਆਇ ਬਸ ਤੁਹਾਡੀ ਉਡੀਕ ਕਰਦੇ ਹਨ, ਇਸ ਲਈ ਇਹ ਕਦੇ ਪਿੱਛੇ ਨਹੀਂ ਰਹਿੰਦੀ।",
   "In the phone app, go to More › Settings › Sync and enter": "ਫ਼ੋਨ ਐਪ ਵਿੱਚ, ਹੋਰ › ਸੈਟਿੰਗਾਂ › ਸਿੰਕ 'ਤੇ ਜਾਓ ਅਤੇ ਦਰਜ ਕਰੋ",
   "In your library": "ਤੁਹਾਡੀ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ",
-  "In your words: the names, words and phrases you use, and when you write":
-    "ਤੁਹਾਡੇ ਸ਼ਬਦਾਂ ਵਿੱਚ: ਤੁਸੀਂ ਵਰਤੇ ਨਾਮ, ਸ਼ਬਦ ਅਤੇ ਵਾਕਾਂਸ਼, ਅਤੇ ਜਦੋਂ ਤੁਸੀਂ ਲਿਖਦੇ ਹੋ",
+  "In your words: the names, words and phrases you use, and when you write": "ਤੁਹਾਡੇ ਸ਼ਬਦਾਂ ਵਿੱਚ: ਤੁਸੀਂ ਵਰਤੇ ਨਾਮ, ਸ਼ਬਦ ਅਤੇ ਵਾਕਾਂਸ਼, ਅਤੇ ਜਦੋਂ ਤੁਸੀਂ ਲਿਖਦੇ ਹੋ",
   Include: "ਸ਼ਾਮਲ ਕਰੋ",
   "Include my journal": "ਮੇਰੀ ਡਾਇਰੀ ਸ਼ਾਮਲ ਕਰੋ",
   "Include verse numbers": "ਆਇਤ ਨੰਬਰ ਸ਼ਾਮਲ ਕਰੋ",
@@ -1059,8 +1054,7 @@ const pa: Record<keyof typeof en, Entry> = {
     "AI ਸਹਾਇਕ ਉਹਨਾਂ ਨੂੰ ਤੁਹਾਡੀ Music ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚੋਂ ਉਪਾਸਨਾ ਦੇ ਗੀਤਾਂ ਵਿੱਚੋਂ ਚੁਣਦਾ ਹੈ।",
   "The English Bibles since the King James": "King James ਤੋਂ ਬਾਅਦ ਦੀਆਂ ਅੰਗਰੇਜ਼ੀ ਬਾਈਬਲਾਂ",
   "The Gospels, a chapter a day": "ਖੁਸ਼ਖਬਰੀਆਂ, ਇੱਕ ਰੋਜ਼ ਇੱਕ ਅਧਿਆਇ",
-  "The Greek and Hebrew words the KJV most often translates “{word}”:":
-    "ਉਹ ਯੂਨਾਨੀ ਅਤੇ ਇਬਰਾਨੀ ਸ਼ਬਦ ਜਿਨ੍ਹਾਂ ਦਾ KJV ਅਕਸਰ “{word}” ਅਨੁਵਾਦ ਕਰਦਾ ਹੈ:",
+  "The Greek and Hebrew words the KJV most often translates “{word}”:": "ਉਹ ਯੂਨਾਨੀ ਅਤੇ ਇਬਰਾਨੀ ਸ਼ਬਦ ਜਿਨ੍ਹਾਂ ਦਾ KJV ਅਕਸਰ “{word}” ਅਨੁਵਾਦ ਕਰਦਾ ਹੈ:",
   "The address must start with https://": "ਪਤਾ https:// ਨਾਲ ਸ਼ੁਰੂ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ",
   "The assistant is writing the overview…": "ਸਹਾਇਕ ਸੰਖੇਪ ਲਿਖ ਰਿਹਾ ਹੈ…",
   "The blessing closes: no AI assistant is set up to choose a verse.": "ਆਸ਼ੀਸ਼ ਬੰਦ ਹੁੰਦੀ ਹੈ: ਕੋਈ ਵੀ AI ਸਹਾਇਕ ਆਇਤ ਚੁਣਨ ਲਈ ਸੈੱਟ ਨਹੀਂ ਹੈ।",
@@ -1068,28 +1062,27 @@ const pa: Record<keyof typeof en, Entry> = {
   "The blessing closes: {error}": "ਆਸ਼ੀਸ਼ ਬੰਦ ਹੁੰਦੀ ਹੈ: {error}",
   "The blessing closes: {ref} isn't in this Bible.": "ਆਸ਼ੀਸ਼ ਬੰਦ ਹੁੰਦੀ ਹੈ: {ref} ਇਸ ਬਾਈਬਲ ਵਿੱਚ ਨਹੀਂ ਹੈ।",
   "The computer couldn't read its journal, so nothing was synced.": "ਕੰਪਿਊਟਰ ਆਪਣੀ ਡਾਇਰੀ ਪੜ੍ਹ ਨਹੀਂ ਸਕਿਆ, ਇਸ ਲਈ ਕੁਝ ਵੀ ਸਿੰਕ ਨਹੀਂ ਹੋਇਆ।",
-  "The computer couldn't read its saved data, so nothing was synced.":
-    "ਕੰਪਿਊਟਰ ਆਪਣਾ ਸੰਭਾਲਿਆ ਡੇਟਾ ਪੜ੍ਹ ਨਹੀਂ ਸਕਿਆ, ਇਸ ਲਈ ਕੁਝ ਵੀ ਸਿੰਕ ਨਹੀਂ ਹੋਇਆ।",
-  "The computer couldn't read its sync records, so nothing was synced.":
-    "ਕੰਪਿਊਟਰ ਆਪਣੇ ਸਿੰਕ ਰਿਕਾਰਡ ਪੜ੍ਹ ਨਹੀਂ ਸਕਿਆ, ਇਸ ਲਈ ਕੁਝ ਵੀ ਸਿੰਕ ਨਹੀਂ ਹੋਇਆ।",
+  "The computer couldn't read its saved data, so nothing was synced.": "ਕੰਪਿਊਟਰ ਆਪਣਾ ਸੰਭਾਲਿਆ ਡੇਟਾ ਪੜ੍ਹ ਨਹੀਂ ਸਕਿਆ, ਇਸ ਲਈ ਕੁਝ ਵੀ ਸਿੰਕ ਨਹੀਂ ਹੋਇਆ।",
+  "The computer couldn't read its sync records, so nothing was synced.": "ਕੰਪਿਊਟਰ ਆਪਣੇ ਸਿੰਕ ਰਿਕਾਰਡ ਪੜ੍ਹ ਨਹੀਂ ਸਕਿਆ, ਇਸ ਲਈ ਕੁਝ ਵੀ ਸਿੰਕ ਨਹੀਂ ਹੋਇਆ।",
   "The computer couldn't read what the phone sent.": "ਕੰਪਿਊਟਰ ਉਹ ਨਹੀਂ ਪੜ੍ਹ ਸਕਿਆ ਜੋ ਫੋਨ ਨੇ ਭੇਜਿਆ।",
   "The computer couldn't save its journal, so the sync wasn't finished: {error}":
     "ਕੰਪਿਊਟਰ ਆਪਣੀ ਡਾਇਰੀ ਸੰਭਾਲ ਨਹੀਂ ਸਕਿਆ, ਇਸ ਲਈ ਸਿੰਕ ਪੂਰਾ ਨਹੀਂ ਹੋਇਆ: {error}",
   "The computer couldn't sync.": "ਕੰਪਿਊਟਰ ਸਿੰਕ ਨਹੀਂ ਕਰ ਸਕਿਆ।",
   "The cover of {title}": "{title} ਦਾ ਕਵਰ",
   "The devotional's reading for the day.": "ਦਿਨ ਦੀ ਭਗਤੀ ਦੀ ਪੜ੍ਹਤ।",
-  "The diagram's history and your library's sources go with the question.":
-    "ਡਾਇਗ੍ਰਾਮ ਦਾ ਇਤਿਹਾਸ ਅਤੇ ਤੁਹਾਡੀ ਲਾਇਬ੍ਰੇਰੀ ਦੇ ਸਰੋਤ ਸਵਾਲ ਦੇ ਨਾਲ ਜਾਂਦੇ ਹਨ।",
+  "The diagram's history and your library's sources go with the question.": "ਡਾਇਗ੍ਰਾਮ ਦਾ ਇਤਿਹਾਸ ਅਤੇ ਤੁਹਾਡੀ ਲਾਇਬ੍ਰੇਰੀ ਦੇ ਸਰੋਤ ਸਵਾਲ ਦੇ ਨਾਲ ਜਾਂਦੇ ਹਨ।",
   "The entries from {when}.": "{when} ਤੋਂ ਐਂਟਰੀਆਂ।",
   "The interface language; Arabic and Hebrew read right to left.": "ਇੰਟਰਫੇਸ ਦੀ ਭਾਸ਼ਾ; ਅਰਬੀ ਅਤੇ ਇਬਰਾਨੀ ਸੱਜੇ ਤੋਂ ਖੱਬੇ ਪੜ੍ਹੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।",
+  "not yet checked": "ਹਾਲੇ ਜਾਂਚਿਆ ਨਹੀਂ",
+  "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
+    "ਇਹ ਅਨੁਵਾਦ ਹਾਲੇ ਤੱਕ ਇਹ ਭਾਸ਼ਾ ਬੋਲਣ ਵਾਲੇ ਕਿਸੇ ਨੇ ਪੜ੍ਹ ਕੇ ਨਹੀਂ ਵੇਖਿਆ। GitHub 'ਤੇ ਸੋਧਾਂ ਦਾ ਸਵਾਗਤ ਹੈ।",
   "The journal's folder isn't known yet.": "ਡਾਇਰੀ ਦਾ ਫੋਲਡਰ ਅਜੇ ਪਤਾ ਨਹੀਂ ਹੈ।",
   "The manuscript traditions and printed editions the translators worked from, and which of them are in your library.":
     "ਉਹ ਹੱਥ-ਲਿਖਤ ਪਰੰਪਰਾਵਾਂ ਅਤੇ ਛਪੀਆਂ ਐਡੀਸ਼ਨਾਂ ਜਿਨ੍ਹਾਂ ਤੋਂ ਅਨੁਵਾਦਕਾਂ ਨੇ ਕੰਮ ਲਿਆ, ਅਤੇ ਉਹਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀਆਂ ਤੁਹਾਡੀ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਹਨ।",
   "The order they appear in the study pane.": "ਉਹ ਕ੍ਰਮ ਜਿਸ ਵਿੱਚ ਉਹ ਅਧਿਐਨ ਪੈਨ ਵਿੱਚ ਦਿਖਾਈ ਦਿੰਦੇ ਹਨ।",
   "The pairing code has run out. Show a new one to pair.": "ਜੋੜੀ ਬਣਾਉਣ ਵਾਲਾ ਕੋਡ ਖਤਮ ਹੋ ਗਿਆ ਹੈ। ਜੋੜੀ ਬਣਾਉਣ ਲਈ ਨਵਾਂ ਦਿਖਾਓ।",
   "The same passage every day": "ਹਰ ਰੋਜ਼ ਉਹੀ ਪੈਸੇਜ",
-  "The same, with the readings read aloud and the songs starting by themselves":
-    "ਉਹੀ, ਪੜ੍ਹਤਾਂ ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਪੜ੍ਹੀਆਂ ਜਾਣ ਅਤੇ ਗੀਤ ਆਪਣੇ ਆਪ ਸ਼ੁਰੂ ਹੋਣ",
+  "The same, with the readings read aloud and the songs starting by themselves": "ਉਹੀ, ਪੜ੍ਹਤਾਂ ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਪੜ੍ਹੀਆਂ ਜਾਣ ਅਤੇ ਗੀਤ ਆਪਣੇ ਆਪ ਸ਼ੁਰੂ ਹੋਣ",
   "The text": "ਟੈਕਸਟ",
   "The text of each entry's verses": "ਹਰ ਐਂਟਰੀ ਦੀਆਂ ਆਇਤਾਂ ਦਾ ਟੈਕਸਟ",
   "The translators worked from printed editions, each resting on manuscript traditions. {have} of {total} are in your library, and the closest equivalent of {near} more. Hover a card for its line of descent; click a chip to read it, or a “vs” chip to compare two side by side.":
@@ -1198,8 +1191,7 @@ const pa: Record<keyof typeof en, Entry> = {
   "Where else does the book discuss this?": "ਪੁਸਤਕ ਹੋਰ ਕਿੱਥੇ ਇਸ ਬਾਰੇ ਚਰਚਾ ਕਰਦੀ ਹੈ?",
   "Where else does this devotional touch on this?": "ਇਹ ਭਗਤੀ ਹੋਰ ਕਿੱਥੇ ਇਸ ਨੂੰ ਛੂੰਹਦੀ ਹੈ?",
   "Where the King James Version came from": "ਕਿੰਗ ਜੇਮਜ਼ ਵਰਜ਼ਨ ਕਿੱਥੋਂ ਆਇਆ",
-  "Where the King James Version came from, and which of its sources you have":
-    "ਕਿੰਗ ਜੇਮਜ਼ ਵਰਜ਼ਨ ਕਿੱਥੋਂ ਆਇਆ, ਅਤੇ ਇਸ ਦੇ ਕਿਹੜੇ ਸਰੋਤ ਤੁਹਾਡੇ ਕੋਲ ਹਨ",
+  "Where the King James Version came from, and which of its sources you have": "ਕਿੰਗ ਜੇਮਜ਼ ਵਰਜ਼ਨ ਕਿੱਥੋਂ ਆਇਆ, ਅਤੇ ਇਸ ਦੇ ਕਿਹੜੇ ਸਰੋਤ ਤੁਹਾਡੇ ਕੋਲ ਹਨ",
   "Which Scriptures does this chapter lean on most?": "ਇਹ ਅਧਿਆਇ ਕਿਹੜੇ ਧਰਮ ਗ੍ਰੰਥਾਂ ’ਤੇ ਸਭ ਤੋਂ ਵੱਧ ਟੇਕਦਾ ਹੈ?",
   "While a song plays": "ਜਦੋਂ ਗੀਤ ਵੱਜਦਾ ਹੈ",
   "While reading aloud": "ਜਦੋਂ ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਪੜ੍ਹਦੇ ਹੋ",
@@ -1211,12 +1203,10 @@ const pa: Record<keyof typeof en, Entry> = {
   Window: "ਵਿੰਡੋ",
   "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
     "ਮੇਰੀ ਲਾਇਬ੍ਰੇਰੀ ਖੋਜੋ ਚਾਲੂ ਹੋਣ ਨਾਲ, ਕਿਸੇ ਪੈਰੇ ਬਾਰੇ ਚੈਟ ਇਸ ਨਾਲ ਜੁੜੀਆਂ ਤੁਹਾਡੀਆਂ ਡਾਇਰੀ ਐਂਟਰੀਆਂ ਵੀ ਵਰਤ ਸਕਦੀ ਹੈ: ਤੁਹਾਡੀਆਂ ਪ੍ਰਾਰਥਨਾਵਾਂ, ਨੋਟ ਅਤੇ ਉਪਦੇਸ਼। ਉਹ ਤੁਹਾਡੇ ਸਵਾਲਾਂ ਸਮੇਤ AI (Anthropic, OpenAI ਜਾਂ Google) ਨੂੰ ਜਾਂਦੇ ਹਨ।",
-  "With it and {names} in your library, compare them here.":
-    "ਇਸ ਦੇ ਨਾਲ ਅਤੇ ਤੁਹਾਡੀ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚਲੇ {names} ਦੇ ਨਾਲ, ਇਹਨਾਂ ਦੀ ਇੱਥੇ ਤੁਲਨਾ ਕਰੋ।",
+  "With it and {names} in your library, compare them here.": "ਇਸ ਦੇ ਨਾਲ ਅਤੇ ਤੁਹਾਡੀ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚਲੇ {names} ਦੇ ਨਾਲ, ਇਹਨਾਂ ਦੀ ਇੱਥੇ ਤੁਲਨਾ ਕਰੋ।",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "ਸਪੈਲਿੰਗ ਸਮੇਤ, Harper ਵੱਲੋਂ, ਇਸ PC ’ਤੇ: ਇੱਕ ਨੀਲੀ ਰੇਖਾ, ਅਤੇ ਕਲਿੱਕ ਇਸ ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ।",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "ਸਪੈਲਿੰਗ ਸਮੇਤ, macOS ਵੱਲੋਂ: ਇੱਕ ਨੀਲੀ ਰੇਖਾ, ਅਤੇ ਕਲਿੱਕ ਇਸ ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ।",
+  "With spelling, by macOS: a blue underline, and a click explains it.": "ਸਪੈਲਿੰਗ ਸਮੇਤ, macOS ਵੱਲੋਂ: ਇੱਕ ਨੀਲੀ ਰੇਖਾ, ਅਤੇ ਕਲਿੱਕ ਇਸ ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ।",
   "Word Study": "ਸ਼ਬਦ ਅਧਿਐਨ",
   "Word or Strong's number": "ਸ਼ਬਦ ਜਾਂ Strong's ਨੰਬਰ",
   "Word study": "ਸ਼ਬਦ ਅਧਿਐਨ",
