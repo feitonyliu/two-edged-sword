@@ -1613,6 +1613,7 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus，KJV 所依從的希臘文本",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text，大多數抄本所載的希臘文本",
   "the modern critical text, from the oldest manuscripts": "現代校勘文本，據最古老的抄本",
+  "2010 on": "2010 年起",
 };
 
 export default zhHant;

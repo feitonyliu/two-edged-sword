@@ -1668,6 +1668,7 @@ const hy: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, այն հունարենը, որին հետևում է KJV-ը",
   "Majority Text, the Greek as most manuscripts give it": "Մեծամասնական տեքստ, հունարենն այն տեսքով, որով այն տալիս են ձեռագրերի մեծ մասը",
   "the modern critical text, from the oldest manuscripts": "ժամանակակից քննական տեքստը՝ ամենահին ձեռագրերից",
+  "2010 on": "2010-ից",
 };
 
 export default hy;

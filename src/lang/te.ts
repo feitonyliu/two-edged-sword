@@ -1623,6 +1623,7 @@ const te: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, KJV అనుసరించే గ్రీకు",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, చాలా చేతిప్రతులు ఇచ్చే గ్రీకు",
   "the modern critical text, from the oldest manuscripts": "ఆధునిక విమర్శనాత్మక పాఠం, అత్యంత పురాతన చేతిప్రతుల నుండి",
+  "2010 on": "2010 నుండి",
 };
 
 export default te;

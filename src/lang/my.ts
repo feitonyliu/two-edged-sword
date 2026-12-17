@@ -1635,6 +1635,7 @@ const my: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus၊ KJV လိုက်နာသည့် ဂရိ",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text၊ လက်ရေးမူအများစုက ပေးထားသည့်အတိုင်း ဂရိ",
   "the modern critical text, from the oldest manuscripts": "အဟောင်းဆုံး လက်ရေးမူများမှ ခေတ်သစ် ဝေဖန်သုံးသပ်စာသား",
+  "2010 on": "2010 မှစ၍",
 };
 
 export default my;

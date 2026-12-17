@@ -1601,6 +1601,7 @@ const chr: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, Greek KJV ᏓᏍᏓᏩᏗᏙᎰᎢ",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, Greek ᎤᏂᏣᏘ ᏗᎪᏪᎵ ᏄᏍᏛ",
   "the modern critical text, from the oldest manuscripts": "ᎪᎯ ᎢᏳᏍᏗ ᎠᏍᏆᏂᎪᏗ ᏗᎧᏃᏗ, ᎢᎬᏱ ᏗᎪᏪᎵ ᏅᏓᏳᏓᎴᏅᎯ",
+  "2010 on": "2010 ᏅᏓᎴᏂᏍᎬ",
 };
 
 export default chr;

@@ -1618,6 +1618,7 @@ const th: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus ข้อความภาษากรีกที่ KJV ยึดตาม",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text ข้อความภาษากรีกตามที่ต้นฉบับส่วนใหญ่ให้ไว้",
   "the modern critical text, from the oldest manuscripts": "ข้อความวิพากษ์สมัยใหม่ จากต้นฉบับที่เก่าแก่ที่สุด",
+  "2010 on": "ตั้งแต่ 2010",
 };
 
 export default th;

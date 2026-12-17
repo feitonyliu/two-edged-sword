@@ -1630,6 +1630,7 @@ const pa: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, ਉਹ ਯੂਨਾਨੀ ਜਿਸ ਦੀ KJV ਪਾਲਣਾ ਕਰਦਾ ਹੈ",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, ਯੂਨਾਨੀ ਜਿਵੇਂ ਬਹੁਤੀਆਂ ਹੱਥ-ਲਿਖਤਾਂ ਇਸ ਨੂੰ ਦਿੰਦੀਆਂ ਹਨ",
   "the modern critical text, from the oldest manuscripts": "ਆਧੁਨਿਕ ਆਲੋਚਨਾਤਮਕ ਪਾਠ, ਸਭ ਤੋਂ ਪੁਰਾਣੀਆਂ ਹੱਥ-ਲਿਖਤਾਂ ਤੋਂ",
+  "2010 on": "2010 ਤੋਂ",
 };
 
 export default pa;

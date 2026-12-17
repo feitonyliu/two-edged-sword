@@ -387,7 +387,7 @@ export function KjvHistoryScreen() {
                     className="label"
                     style={{ textAlign: "center", paddingBottom: 6, borderBottom: "1px solid var(--border)" }}
                   >
-                    {name}
+                    {isolateRanges(t(String(name)))}
                   </span>
                 ))}
                 <div style={{ gridColumn: 1, gridRow: 3 }}>{card(KJV, true, true)}</div>

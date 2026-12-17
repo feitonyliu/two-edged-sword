@@ -1621,6 +1621,7 @@ const syc: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus، ܝܘܢܝܐ ܕKJV ܐܙܠ ܒܬܪܗ",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text، ܝܘܢܝܐ ܐܝܟܢܐ ܕܪܒܐ ܕܢܘܣܚܐ ܝܗܒܝܢ ܠܗ",
   "the modern critical text, from the oldest manuscripts": "ܟܬܒܐ ܕܒܘܚܪܢܐ ܚܕܬܐ، ܡܢ ܢܘܣܚܐ ܥܬܝܩܐ ܝܬܝܪ",
+  "2010 on": "ܡܢ 2010",
 };
 
 export default syc;

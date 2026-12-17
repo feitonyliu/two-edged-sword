@@ -1634,6 +1634,7 @@ const kn: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, KJV ಅನುಸರಿಸುವ ಗ್ರೀಕ್",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, ಹೆಚ್ಚಿನ ಹಸ್ತಪ್ರತಿಗಳು ನೀಡುವಂತೆ ಇರುವ ಗ್ರೀಕ್",
   "the modern critical text, from the oldest manuscripts": "ಅತ್ಯಂತ ಹಳೆಯ ಹಸ್ತಪ್ರತಿಗಳಿಂದ ಆಧುನಿಕ ವಿಮರ್ಶಾತ್ಮಕ ಪಾಠ",
+  "2010 on": "2010 ರಿಂದ",
 };
 
 export default kn;

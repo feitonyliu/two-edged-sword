@@ -1665,6 +1665,7 @@ const id: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, teks Yunani yang diikuti KJV",
   "Majority Text, the Greek as most manuscripts give it": "Teks Mayoritas, teks Yunani sebagaimana diberikan oleh sebagian besar naskah",
   "the modern critical text, from the oldest manuscripts": "teks kritis modern, dari naskah-naskah tertua",
+  "2010 on": "2010 dan seterusnya",
 };
 
 export default id;

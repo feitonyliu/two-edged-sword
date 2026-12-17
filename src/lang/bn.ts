@@ -1561,6 +1561,7 @@ const bn: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, KJV যে গ্রিক অনুসরণ করে",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, বেশিরভাগ পাণ্ডুলিপিতে যেমন আছে সেই গ্রিক",
   "the modern critical text, from the oldest manuscripts": "আধুনিক সমালোচনামূলক পাঠ, প্রাচীনতম পাণ্ডুলিপি থেকে",
+  "2010 on": "২০১০ থেকে",
 };
 
 export default bn;

@@ -1736,6 +1736,7 @@ const ar: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus، اليونانية التي تتبعها KJV",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text، اليونانية كما تقدّمها معظم المخطوطات",
   "the modern critical text, from the oldest manuscripts": "النص النقدي الحديث، عن أقدم المخطوطات",
+  "2010 on": "من 2010",
 };
 
 export default ar;

@@ -1636,6 +1636,7 @@ const or: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, KJV ଅନୁସରଣ କରୁଥିବା ଗ୍ରୀକ୍",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, ଅଧିକାଂଶ ପାଣ୍ଡୁଲିପି ଯେପରି ଦିଏ ସେହିପରି ଗ୍ରୀକ୍",
   "the modern critical text, from the oldest manuscripts": "ଆଧୁନିକ ସମାଲୋଚନାମୂଳକ ପାଠ, ସବୁଠାରୁ ପୁରୁଣା ପାଣ୍ଡୁଲିପିରୁ",
+  "2010 on": "2010 ରୁ",
 };
 
 export default or;

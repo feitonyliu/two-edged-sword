@@ -1642,6 +1642,7 @@ const ja: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus、KJVが従うギリシア語",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text、大多数の写本が伝えるギリシア語",
   "the modern critical text, from the oldest manuscripts": "最古の写本に基づく現代の校訂本文",
+  "2010 on": "2010年以降",
 };
 
 export default ja;

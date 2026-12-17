@@ -1627,6 +1627,7 @@ const gu: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, KJV જે ગ્રીકને અનુસરે છે",
   "Majority Text, the Greek as most manuscripts give it": "બહુમતી પાઠ, મોટાભાગની હસ્તપ્રતો જે ગ્રીક આપે છે",
   "the modern critical text, from the oldest manuscripts": "આધુનિક વિવેચનાત્મક પાઠ, સૌથી જૂની હસ્તપ્રતો પરથી",
+  "2010 on": "2010 થી",
 };
 
 export default gu;

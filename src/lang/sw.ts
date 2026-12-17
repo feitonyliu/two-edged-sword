@@ -1664,6 +1664,7 @@ const sw: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, Kigiriki ambacho KJV inakifuata",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, Kigiriki kama hati-mkono nyingi zinavyokitoa",
   "the modern critical text, from the oldest manuscripts": "maandishi ya kisasa ya uhakiki, kutoka hati-mkono za zamani zaidi",
+  "2010 on": "tangu 2010",
 };
 
 export default sw;

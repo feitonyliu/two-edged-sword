@@ -1715,6 +1715,7 @@ const sl: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, grščina, ki ji KJV sledi",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, grščina, kot jo podaja večina rokopisov",
   "the modern critical text, from the oldest manuscripts": "sodobno kritično besedilo, po najstarejših rokopisih",
+  "2010 on": "od 2010",
 };
 
 export default sl;

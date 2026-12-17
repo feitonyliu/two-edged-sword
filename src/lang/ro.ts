@@ -1689,6 +1689,7 @@ const ro: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, greaca pe care o urmează KJV",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, greaca așa cum o dau cele mai multe manuscrise",
   "the modern critical text, from the oldest manuscripts": "textul critic modern, după cele mai vechi manuscrise",
+  "2010 on": "din 2010",
 };
 
 export default ro;

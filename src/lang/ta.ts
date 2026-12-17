@@ -1653,6 +1653,7 @@ const ta: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, KJV பின்பற்றும் கிரேக்கம்",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, பெரும்பாலான கையெழுத்துப் பிரதிகள் தரும் கிரேக்கம்",
   "the modern critical text, from the oldest manuscripts": "நவீன திறனாய்வுப் பாடம், மிகப் பழைய கையெழுத்துப் பிரதிகளிலிருந்து",
+  "2010 on": "2010 முதல்",
 };
 
 export default ta;

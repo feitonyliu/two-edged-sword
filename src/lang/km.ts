@@ -1634,6 +1634,7 @@ const km: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus ភាសាក្រិកដែល KJV ធ្វើតាម",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text ភាសាក្រិកដូចដែលឯកសារសរសេរដៃភាគច្រើនផ្តល់ឲ្យ",
   "the modern critical text, from the oldest manuscripts": "អត្ថបទរិះគន់សម័យទំនើប ពីឯកសារសរសេរដៃចាស់បំផុត",
+  "2010 on": "ចាប់ពី 2010",
 };
 
 export default km;

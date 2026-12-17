@@ -1656,6 +1656,7 @@ const la: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, Graecum quod KJV sequitur",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, Graecum ut plurimi codices id praebent",
   "the modern critical text, from the oldest manuscripts": "textus criticus hodiernus, ex codicibus antiquissimis",
+  "2010 on": "ab anno 2010",
 };
 
 export default la;

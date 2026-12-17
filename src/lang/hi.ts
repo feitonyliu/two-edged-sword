@@ -1631,6 +1631,7 @@ const hi: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, वह यूनानी जिसका KJV अनुसरण करता है",
   "Majority Text, the Greek as most manuscripts give it": "बहुसंख्यक पाठ, जैसा अधिकांश पांडुलिपियाँ यूनानी देती हैं",
   "the modern critical text, from the oldest manuscripts": "आधुनिक आलोचनात्मक पाठ, सबसे पुरानी पांडुलिपियों से",
+  "2010 on": "2010 से",
 };
 
 export default hi;

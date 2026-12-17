@@ -1658,6 +1658,7 @@ const et: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, kreeka tekst, mida KJV järgib",
   "Majority Text, the Greek as most manuscripts give it": "Enamustekst, kreeka tekst, nagu enamik käsikirju seda annab",
   "the modern critical text, from the oldest manuscripts": "tänapäevane kriitiline tekst, vanimatest käsikirjadest",
+  "2010 on": "alates 2010",
 };
 
 export default et;

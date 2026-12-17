@@ -1666,6 +1666,7 @@ const es: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, el griego que sigue la KJV",
   "Majority Text, the Greek as most manuscripts give it": "Texto Mayoritario, el griego tal como lo ofrecen la mayoría de los manuscritos",
   "the modern critical text, from the oldest manuscripts": "el texto crítico moderno, a partir de los manuscritos más antiguos",
+  "2010 on": "desde 2010",
 };
 
 export default es;

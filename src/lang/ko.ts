@@ -1635,6 +1635,7 @@ const ko: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, KJV가 따르는 그리스어",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, 대부분의 사본이 전하는 그리스어",
   "the modern critical text, from the oldest manuscripts": "가장 오래된 사본에 기초한 현대 비평 본문",
+  "2010 on": "2010년 이후",
 };
 
 export default ko;

@@ -1672,6 +1672,7 @@ const hr: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, grčki koji KJV slijedi",
   "Majority Text, the Greek as most manuscripts give it": "Većinski tekst, grčki kako ga daje većina rukopisa",
   "the modern critical text, from the oldest manuscripts": "suvremeni kritički tekst, prema najstarijim rukopisima",
+  "2010 on": "od 2010.",
 };
 
 export default hr;

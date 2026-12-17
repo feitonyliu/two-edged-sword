@@ -1636,6 +1636,7 @@ const he: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, היוונית שה־KJV הולך אחריה",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, היוונית כפי שרוב כתבי היד מוסרים אותה",
   "the modern critical text, from the oldest manuscripts": "הנוסח הביקורתי המודרני, מכתבי היד העתיקים ביותר",
+  "2010 on": "מ־2010",
 };
 
 export default he;

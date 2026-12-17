@@ -238,6 +238,7 @@ const kjv: Dict = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, the Greek the KJV follows",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, the Greek as most manuscripts give it",
   "the modern critical text, from the oldest manuscripts": "the modern critical text, from the oldest manuscripts",
+  "2010 on": "2010 on",
 };
 
 export default kjv;

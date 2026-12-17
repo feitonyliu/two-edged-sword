@@ -1678,6 +1678,7 @@ const el: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, το ελληνικό κείμενο που ακολουθεί η KJV",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, το ελληνικό κείμενο όπως το δίνουν τα περισσότερα χειρόγραφα",
   "the modern critical text, from the oldest manuscripts": "το σύγχρονο κριτικό κείμενο, από τα αρχαιότερα χειρόγραφα",
+  "2010 on": "από το 2010",
 };
 
 export default el;

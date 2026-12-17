@@ -1615,6 +1615,7 @@ const zhHans: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus，KJV 所依从的希腊文本",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text，大多数抄本所载的希腊文本",
   "the modern critical text, from the oldest manuscripts": "现代校勘文本，据最古老的抄本",
+  "2010 on": "2010 年起",
 };
 
 export default zhHans;

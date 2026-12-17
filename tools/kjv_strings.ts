@@ -1,12 +1,12 @@
 // Copyright © 2026 Wayne Davies. Free software under the GNU General Public License, version 3 or later.
 // SPDX-License-Identifier: GPL-3.0-or-later. See LICENSE in the project root.
 
-// KJV History's words that are shown translated (kjvSources.ts): each section's name and line, and
-// each source's dates and notes. Its names stay as they are, like module names. lang_test.ts checks
+// KJV History's words that are shown translated (kjvSources.ts): each section's name and line, each
+// source's dates and notes, and the tree's columns. Its names stay as they are, like module names. lang_test.ts checks
 // src/lang/en/kjv.ts carries all of them; `node --experimental-strip-types tools/kjv_strings.ts`
 // prints the ones it doesn't.
 
-import { FAMILIES, KJV, NT_TEXT, TIERS } from "../src/kjvSources.ts";
+import { ERAS, FAMILIES, KJV, NT_TEXT, TIERS } from "../src/kjvSources.ts";
 
 export function kjvStrings(): string[] {
   const out = new Set<string>();
@@ -18,6 +18,7 @@ export function kjvStrings(): string[] {
   }
   [KJV.date, KJV.note, KJV.kjv, KJV.nearNote].forEach(add);
   Object.values(NT_TEXT).forEach(add);
+  ERAS.forEach(([name]) => add(name));
   return [...out];
 }
 

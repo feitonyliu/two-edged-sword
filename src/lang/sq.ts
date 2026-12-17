@@ -1663,6 +1663,7 @@ const sq: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, greqishtja që ndjek KJV",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, greqishtja ashtu siç e japin shumica e dorëshkrimeve",
   "the modern critical text, from the oldest manuscripts": "teksti kritik modern, nga dorëshkrimet më të vjetra",
+  "2010 on": "nga 2010",
 };
 
 export default sq;

@@ -1679,6 +1679,7 @@ const tl: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, ang Griyegong sinusunod ng KJV",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, ang Griyego ayon sa ibinibigay ng karamihan sa mga manuskrito",
   "the modern critical text, from the oldest manuscripts": "ang makabagong kritikal na teksto, mula sa pinakamatatandang manuskrito",
+  "2010 on": "mula 2010",
 };
 
 export default tl;

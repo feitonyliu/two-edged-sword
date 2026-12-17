@@ -1662,6 +1662,7 @@ const vi: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, bản Hy Lạp mà KJV theo",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, bản Hy Lạp như phần lớn các bản chép tay ghi",
   "the modern critical text, from the oldest manuscripts": "bản văn phê bình hiện đại, từ các bản chép tay cổ nhất",
+  "2010 on": "từ 2010",
 };
 
 export default vi;

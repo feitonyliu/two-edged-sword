@@ -1668,6 +1668,7 @@ const hu: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, a görög szöveg, amelyet a KJV követ",
   "Majority Text, the Greek as most manuscripts give it": "Többségi Szöveg, a görög szöveg úgy, ahogyan a legtöbb kézirat adja",
   "the modern critical text, from the oldest manuscripts": "a modern kritikai szöveg, a legrégebbi kéziratokból",
+  "2010 on": "2010-től",
 };
 
 export default hu;

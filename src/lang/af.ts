@@ -1662,6 +1662,7 @@ const af: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, die Grieks wat die KJV volg",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, die Grieks soos die meeste manuskripte dit gee",
   "the modern critical text, from the oldest manuscripts": "die moderne kritiese teks, uit die oudste manuskripte",
+  "2010 on": "2010 en later",
 };
 
 export default af;

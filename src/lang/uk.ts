@@ -1711,6 +1711,7 @@ const uk: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it":
     "Majority Text, грецький текст у тому вигляді, в якому його подає більшість рукописів",
   "the modern critical text, from the oldest manuscripts": "сучасний критичний текст, за найдавнішими рукописами",
+  "2010 on": "з 2010",
 };
 
 export default uk;

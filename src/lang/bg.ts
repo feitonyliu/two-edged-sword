@@ -1663,6 +1663,7 @@ const bg: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, гръцкият текст, който KJV следва",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, гръцкият текст, както го дават повечето ръкописи",
   "the modern critical text, from the oldest manuscripts": "съвременният критичен текст, по най-старите ръкописи",
+  "2010 on": "от 2010",
 };
 
 export default bg;

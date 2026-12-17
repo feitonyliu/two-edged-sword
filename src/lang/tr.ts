@@ -1663,6 +1663,7 @@ const tr: Record<keyof typeof en, Entry> = {
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, KJV'nin izlediği Yunanca metin",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, el yazmalarının çoğunun verdiği biçimiyle Yunanca metin",
   "the modern critical text, from the oldest manuscripts": "en eski el yazmalarından, modern eleştirel metin",
+  "2010 on": "2010'dan itibaren",
 };
 
 export default tr;
