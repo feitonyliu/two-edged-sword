@@ -56,7 +56,7 @@ import { fromItems, itemsOf, placesOf, Synced, toMark } from "./syncHub";
 import { EMPTY_PRAYER, isPrayerKey, PrayerList, readPrayer } from "./prayer";
 import { api, JournalEntry, LibraryInfo, ModuleInfo } from "./api";
 import { claudeAlias } from "./assistant";
-import { Lang, setLang, t } from "./i18n";
+import { getLang, Lang, setLang, t } from "./i18n";
 import { firstBibleFor } from "./biblepref";
 import { Ref } from "./bible";
 import { Plan, REMINDER, WebDevotional } from "./plans";
@@ -746,8 +746,11 @@ export function AppProvider({ children }: { children: ReactNode }) {
     document.documentElement.style.setProperty("--serif", stack);
     document.documentElement.style.setProperty("--display", stack);
   }, [settings.theme, settings.readSize, settings.readFont]);
+  // The language is switched while rendering, before the screens below call t(): switched in an
+  // effect, it took hold only after this render, and showed at the next re-render for some other
+  // reason (often the new language's Bible loading), so a change seemed slow to apply.
+  if (getLang() !== settings.language) setLang(settings.language);
   useEffect(() => {
-    setLang(settings.language);
     // Rust needs the tag too: tray reminders and update notices are worded there (src-tauri/src/i18n.rs).
     void invoke("set_language", { lang: settings.language }).catch(() => {});
   }, [settings.language]);
