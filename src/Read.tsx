@@ -1,7 +1,7 @@
 // Copyright © 2026 Wayne Davies. Free software under the GNU General Public License, version 3 or later.
 // SPDX-License-Identifier: GPL-3.0-or-later. See LICENSE in the project root.
 
-import { LISTEN_SPEEDS } from "./spoken";
+import { defaultVoice, LISTEN_SPEEDS } from "./spoken";
 import { Fragment, memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { api, Verse, Voice } from "./api";
 import { apocryphaName, BookSizes, fmtRef, isApocrypha, Ref, sectionOf, stepChapter, testament } from "./bible";
@@ -1517,7 +1517,7 @@ export function VoiceSelect({ lang }: { lang?: "he" | "el" | "la" } = {}) {
     }`;
   const cur = lang
     ? voices.find((v) => v.id === want)
-    : (voices.find((v) => v.id === want) ?? voices.find((v) => v.name === want) ?? voices.find((v) => v.default) ?? voices[0]);
+    : (voices.find((v) => v.id === want) ?? voices.find((v) => v.name === want) ?? defaultVoice(voices));
   const automatic = voices[0] ? t("Automatic ({name})", { name: voices[0].name }) : t("None installed: the reading voice");
   const shown = cur ? label(cur) : lang ? automatic : t("System voice");
   // Windows' natural voices stream from the internet; group them apart from the offline ones,

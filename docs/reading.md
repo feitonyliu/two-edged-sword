@@ -174,6 +174,7 @@ Spanish, French, Italian, Japanese, Portuguese and Hindi:
 
 1. Open Settings › Listening and download it under **Natural offline voices** (about 126 MB, once).
 2. Choose one in the player's voice menu or in Settings › Listening, under **Neural (offline)**.
+   Until you choose, English is read in Kokoro's **Fable ♂**.
 
 **Greek (Pocket)** is eight natural Greek voices under the same heading (about 400 MB, once). It
 reads polytonic and monotonic Greek and ranks ahead of the computer's own Greek voices. It reads

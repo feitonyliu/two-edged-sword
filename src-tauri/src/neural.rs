@@ -689,7 +689,8 @@ pub fn neural_voices(app: AppHandle) -> Vec<NeuralVoice> {
                 name: shown_name(name),
                 lang: (*lang).to_string(),
                 quality: if m.kokoro || m.blue || m.pocket { 3 } else { 2 },
-                default: false,
+                // Kokoro's Fable reads Scripture best: the English voice until another is chosen.
+                default: m.kokoro && *name == "bm_fable",
             })
         })
         .collect()

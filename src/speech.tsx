@@ -21,7 +21,7 @@ import { useApp } from "./state";
 import { Icon } from "./icons";
 import { Dialog } from "./ui";
 import { cmdKey, isMac } from "./keys";
-import { isLatin, pronPairs, scriptOf, speakable, speechText, spokenChapter, voicesFor } from "./spoken";
+import { defaultVoice, isLatin, pronPairs, scriptOf, speakable, speechText, spokenChapter, voicesFor } from "./spoken";
 import { bookName } from "./booknames";
 export { voiceOnline, voicesFor } from "./spoken";
 
@@ -278,8 +278,7 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
         all.find((v) => v.id === want) ??
         voicesRef.current.find((v) => v.id === want) ??
         all.find((v) => v.name === want) ??
-        all.find((v) => v.default) ??
-        all[0]
+        defaultVoice(all)
       )?.id;
     },
     [langVoice],

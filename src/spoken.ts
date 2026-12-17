@@ -62,6 +62,10 @@ export const NOVELTY =
  *  Everything else (built-in, Enhanced, Premium, macOS) speaks without internet. */
 export const voiceOnline = (v: Voice) => /natural|online/i.test(v.name);
 
+/** The voice used until one is chosen: an app voice marked default (Kokoro's Fable, once
+ *  downloaded), else the computer's default, else the first. */
+export const defaultVoice = (vs: Voice[]) => vs.find((v) => v.default && v.id.startsWith("neural:")) ?? vs.find((v) => v.default) ?? vs[0];
+
 /** Voices best first: the app's own neural voices (quality 3) and Windows' natural ones lead —
  *  a natural el-GR says Greek better than the one open Greek model does — then Enhanced, then
  *  the rest, character voices last. */
