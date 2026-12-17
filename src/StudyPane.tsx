@@ -19,6 +19,7 @@ import { DictAt, useApp } from "./state";
 import { ClearButton, Popover, TrailButtons, useTrail, wordAt, wordHover } from "./ui";
 import { useAssistant } from "./assistant";
 import { bookName, fmtRefUI } from "./booknames";
+import { entryPreview } from "./entries";
 
 export type StudyTab = "commentary" | "dictionary" | "notes" | "maps" | "ask" | "about";
 
@@ -295,12 +296,14 @@ export function AboutTab({ m, what }: { m: ModuleInfo | undefined; what: string 
     return [c, m ? linkPlainRefs(rest) : ""];
   }, [m]);
   if (!m) return <div className="empty">{t("Nothing is known about this {what}.", { what })}</div>;
+  // Laid out in the direction of the module's own words (its title first), not the interface's: an
+  // English description in a Hebrew interface reads, aligns and wraps round its cover as English.
   return (
-    <div className="scroll" style={{ flexGrow: 1, padding: "14px 22px 20px" }}>
+    <div className="scroll" dir="auto" style={{ flexGrow: 1, padding: "14px 22px 20px" }}>
       {cover && <Cover src={cover} title={m.title} />}
       <b style={{ display: "block", font: "500 20px var(--display)", marginBottom: 6 }}>{m.title}</b>
       <div className="hint" style={{ fontSize: 12, marginBottom: 10 }}>
-        {licenceOf(m)} · {m.source === "bundled" ? t("Built in") : t("From {source}", { source: SOURCE[m.source] })}
+        {licenceOf(m)} · {m.source === "bundled" ? t("Built in") : t("From {source}", { source: t(SOURCE[m.source]) })}
       </div>
       {m.info.trim() ? (
         <div className="es" style={{ fontSize: 13, lineHeight: 1.55, ...JUSTIFIED }}>
@@ -906,12 +909,15 @@ function NotesTab({ vref, selRef }: { vref: Ref; selRef: Ref | null }) {
       style={{ flexDirection: "column", alignItems: "flex-start", gap: 2, padding: "10px 12px" }}
       onClick={() => app.startEntry({ openId: e.id })}
     >
-      <b style={{ fontSize: 13.5 }}>{e.title || t("Untitled")}</b>
+      <b dir="auto" style={{ fontSize: 13.5, alignSelf: "stretch" }}>
+        {e.title || t("Untitled")}
+      </b>
       <span className="n">
         {new Date(e.created).toLocaleDateString(intlLocale(), { weekday: "short", day: "numeric", month: "short", year: "numeric" })} ·{" "}
         {e.verses.join(", ")}
       </span>
       <span
+        dir="auto"
         style={{
           font: "400 13.5px/1.45 var(--serif)",
           color: "var(--muted)",
@@ -919,9 +925,10 @@ function NotesTab({ vref, selRef }: { vref: Ref; selRef: Ref | null }) {
           WebkitLineClamp: 2,
           WebkitBoxOrient: "vertical",
           overflow: "hidden",
+          alignSelf: "stretch",
         }}
       >
-        {e.body.replace(/[#>*_\-[\]]/g, "").slice(0, 200)}
+        {entryPreview(e)}
       </span>
     </button>
   );

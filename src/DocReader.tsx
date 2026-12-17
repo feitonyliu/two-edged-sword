@@ -26,6 +26,7 @@ import { dayTitle, today as readingDay } from "./plans";
 import { useAssistant } from "./assistant";
 import { shortcut } from "./keys";
 import { fmtRefUI } from "./booknames";
+import { entryPreview } from "./entries";
 
 /** What a devotional's days and a book's chapters are called in a sentence; translated when shown. */
 const unitName = (u: string) => (u === "reading" ? t("reading") : t("chapter"));
@@ -974,11 +975,14 @@ function DocNotes({
             title={t("Open in the journal")}
             onClick={() => app.startEntry({ openId: e.id })}
           >
-            <b style={{ fontSize: 13 }}>{e.title || t("Untitled")}</b>
+            <b dir="auto" style={{ fontSize: 13 }}>
+              {e.title || t("Untitled")}
+            </b>
             <span className="n">
               {where} · {e.updated.slice(0, 10)}
             </span>
             <span
+              dir="auto"
               style={{
                 fontSize: 12.5,
                 color: "var(--muted)",
@@ -988,7 +992,7 @@ function DocNotes({
                 overflow: "hidden",
               }}
             >
-              {e.body.replace(/^>\s?/gm, "").replace(/[#*_]/g, "").trim()}
+              {entryPreview(e)}
             </span>
           </button>
         );

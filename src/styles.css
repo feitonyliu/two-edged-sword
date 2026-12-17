@@ -1698,6 +1698,16 @@ button.ks-chip {
 .md li {
   margin: 0.15em 0;
 }
+/* Writing takes its direction from its own words, paragraph by paragraph, whatever the
+   interface's language (your journal, Ask's answers, the help guides, the modules' text): English in a Hebrew interface reads left to right, its full stop at the
+   end, and a Hebrew paragraph in an English one reads right to left. */
+.md.editor > *,
+.md :is(p, li, h1, h2, h3, h4, blockquote),
+.es,
+.es :is(p, div, li, h1, h2, h3, h4, blockquote, td),
+.jdoc :is(p, li, h1, h2, h3, h4, blockquote) {
+  unicode-bidi: plaintext;
+}
 .md blockquote {
   margin: 0 0 0.9em;
   padding: 12px 16px;

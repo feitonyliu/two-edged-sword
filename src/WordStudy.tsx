@@ -355,7 +355,9 @@ export function WordStudyScreen() {
                       }}
                     >
                       <b style={{ fontSize: 12.5 }}>{fmtRef(r, "short")}</b>
-                      <span style={{ font: "400 15.5px/1.55 var(--serif)" }}>{marked(v)}</span>
+                      <span dir="auto" style={{ font: "400 15.5px/1.55 var(--serif)" }}>
+                        {marked(v)}
+                      </span>
                     </button>
                   );
                 })}
@@ -389,6 +391,7 @@ export function WordStudyScreen() {
                     <span className="n">{r.num}</span>
                     {/* Two lines of the definition, ending in an ellipsis where it goes on. */}
                     <span
+                      dir="auto"
                       style={{
                         gridColumn: "1 / -1",
                         fontSize: 12.5,

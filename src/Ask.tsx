@@ -591,6 +591,7 @@ export function AskPanel(p: AskProps) {
               lineHeight: 1.5,
             }}
             className="selectable"
+            dir="auto"
           >
             {m.text}
           </div>
@@ -688,10 +689,17 @@ export function AskPanel(p: AskProps) {
       <textarea
         rows={2}
         value={q}
-        placeholder={
+        dir={q ? "auto" : undefined}
+        // The suggested question keeps its own direction in a box laid out for the interface's
+        // (first-strong isolate): English in a Hebrew interface ends with its question mark.
+        placeholder={`\u2068${
           defaultQ ??
-          (hint ? t("{hint}   → to use it", { hint }) : messages.length ? t("Ask a follow-up…") : t("Ask about {about}…", { about }))
-        }
+          (hint
+            ? t("{hint}   → to use it", { hint: `\u2068${hint}\u2069` })
+            : messages.length
+              ? t("Ask a follow-up…")
+              : t("Ask about {about}…", { about }))
+        }\u2069`}
         aria-label={t("Question")}
         onChange={(e) => setQ(e.target.value)}
         onKeyDown={(e) => {
@@ -805,7 +813,7 @@ export function AskPanel(p: AskProps) {
         <div className="scroll" style={{ flexGrow: 1, padding: "16px 18px", display: "flex", flexDirection: "column", gap: 14 }}>
           {messages.length === 0 && (
             <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
-              <div className="hint">
+              <div className="hint" dir="auto">
                 {p.hint ??
                   (withLibrary
                     ? t(
@@ -816,7 +824,7 @@ export function AskPanel(p: AskProps) {
               </div>
               <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
                 {offered.map((s) => (
-                  <button key={s} type="button" className="chip wrap" onClick={() => send(s)}>
+                  <button key={s} type="button" className="chip wrap" dir="auto" onClick={() => send(s)}>
                     {s}
                   </button>
                 ))}
@@ -856,7 +864,11 @@ export function AskPanel(p: AskProps) {
       style={{ padding: "14px 16px", display: "flex", flexDirection: "column", gap: 10, ...p.style }}
     >
       {header}
-      {messages.length === 0 && p.hint && <div className="hint">{p.hint}</div>}
+      {messages.length === 0 && p.hint && (
+        <div className="hint" dir="auto">
+          {p.hint}
+        </div>
+      )}
       {messages.length > 0 ? (
         <div className="scroll" style={{ display: "flex", flexDirection: "column", gap: 10, maxHeight: 360 }}>
           {convo}
@@ -865,7 +877,7 @@ export function AskPanel(p: AskProps) {
         suggestions.length > 0 && (
           <div style={{ display: "flex", flexWrap: "wrap", gap: 5 }}>
             {suggestions.map((s) => (
-              <button key={s} type="button" className="chip wrap" onClick={() => send(s)}>
+              <button key={s} type="button" className="chip wrap" dir="auto" onClick={() => send(s)}>
                 {s}
               </button>
             ))}

@@ -552,7 +552,7 @@ export function LibraryScreen() {
                 </button>
               )}
             </div>
-            <div className="es" style={{ fontSize: 12.5, lineHeight: 1.5, maxHeight: 300, overflowY: "auto", ...JUSTIFIED }}>
+            <div className="es" dir="auto" style={{ fontSize: 12.5, lineHeight: 1.5, maxHeight: 300, overflowY: "auto", ...JUSTIFIED }}>
               {(() => {
                 const [cover, rest] = splitCover(info.m.info);
                 return (

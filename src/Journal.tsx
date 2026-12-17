@@ -90,12 +90,15 @@ const EntryRow = memo(function EntryRow({ e, selected, onSelect }: { e: JournalE
         boxShadow: selected ? "inset 0 0 0 1px var(--ring)" : undefined,
       }}
     >
-      <b style={{ fontSize: 13.5 }}>{e.title || t(JOURNAL_TEXT.untitled)}</b>
+      <b dir="auto" style={{ fontSize: 13.5, alignSelf: "stretch" }}>
+        {e.title || t(JOURNAL_TEXT.untitled)}
+      </b>
       <span className="n">
         {entryListDate(e.created, intlLocale())}
         {e.verses.length ? ` · ${e.verses.join(", ")}` : ""}
       </span>
       <span
+        dir="auto"
         style={{
           font: "400 13.5px/1.45 var(--serif)",
           color: "var(--muted)",
@@ -376,7 +379,7 @@ export function JournalScreen({
               </button>
               {shownTags.map((t) => (
                 <button key={t} type="button" className={`chip ${tag === t ? "on" : ""}`} onClick={() => setTag(tag === t ? null : t)}>
-                  #{t}
+                  <bdi>#{t}</bdi>
                 </button>
               ))}
               {tags.length > 5 && (
@@ -714,13 +717,14 @@ function Editor({
                   disabled={reading}
                   onClick={() => onChange({ tags: entry.tags.filter((x) => x !== g) })}
                 >
-                  #{g}
+                  <bdi>#{g}</bdi>
                   <Icon name="x" size={11} />
                 </button>
               ))}
             </span>
           </div>
           <input
+            dir="auto"
             value={entry.title}
             readOnly={reading}
             autoFocus={!entry.title}

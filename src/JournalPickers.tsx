@@ -99,7 +99,10 @@ export function TagPicker({
             <span style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
               {o.add ? (
                 <>
-                  {t("Add")} <b>#{o.tag}</b>
+                  {t("Add")}{" "}
+                  <bdi>
+                    <b>#{o.tag}</b>
+                  </bdi>
                 </>
               ) : (
                 (o.name ?? o.tag)
