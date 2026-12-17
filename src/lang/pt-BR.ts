@@ -1666,6 +1666,9 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, o grego como a maioria dos manuscritos o apresenta",
   "the modern critical text, from the oldest manuscripts": "o texto crítico moderno, a partir dos manuscritos mais antigos",
   "2010 on": "a partir de 2010",
+  "{n} from {source}": "{n} de {source}",
+  "Background before I read {ref}": "Contexto antes de ler {ref}",
+  "What to look for in {ref}": "O que observar em {ref}",
 };
 
 export default ptBR;

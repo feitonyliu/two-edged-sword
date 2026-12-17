@@ -1602,6 +1602,9 @@ const chr: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, Greek ᎤᏂᏣᏘ ᏗᎪᏪᎵ ᏄᏍᏛ",
   "the modern critical text, from the oldest manuscripts": "ᎪᎯ ᎢᏳᏍᏗ ᎠᏍᏆᏂᎪᏗ ᏗᎧᏃᏗ, ᎢᎬᏱ ᏗᎪᏪᎵ ᏅᏓᏳᏓᎴᏅᎯ",
   "2010 on": "2010 ᏅᏓᎴᏂᏍᎬ",
+  "{n} from {source}": "{n} {source} ᏅᏓᏳᎶᏒ",
+  "Background before I read {ref}": "{ref} ᎠᏏ ᏂᎦᏴᎵᎨ ᏂᏥᎪᏩᏛᏗ",
+  "What to look for in {ref}": "{ref} ᎦᏙ ᎬᏩᎪᏩᏛᏗ",
 };
 
 export default chr;

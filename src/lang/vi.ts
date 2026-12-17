@@ -1663,6 +1663,9 @@ const vi: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, bản Hy Lạp như phần lớn các bản chép tay ghi",
   "the modern critical text, from the oldest manuscripts": "bản văn phê bình hiện đại, từ các bản chép tay cổ nhất",
   "2010 on": "từ 2010",
+  "{n} from {source}": "{n} từ {source}",
+  "Background before I read {ref}": "Bối cảnh trước khi đọc {ref}",
+  "What to look for in {ref}": "Cần chú ý điều gì trong {ref}",
 };
 
 export default vi;

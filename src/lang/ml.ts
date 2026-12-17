@@ -1654,6 +1654,9 @@ const ml: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, മിക്ക കൈയെഴുത്തുപ്രതികളും നൽകുന്ന ഗ്രീക്ക്",
   "the modern critical text, from the oldest manuscripts": "ഏറ്റവും പഴയ കൈയെഴുത്തുപ്രതികളിൽനിന്നുള്ള ആധുനിക വിമർശനാത്മക പാഠം",
   "2010 on": "2010 മുതൽ",
+  "{n} from {source}": "{source}-ൽ നിന്ന് {n}",
+  "Background before I read {ref}": "{ref} വായിക്കുന്നതിനുമുമ്പ് പശ്ചാത്തലം",
+  "What to look for in {ref}": "{ref}-ൽ എന്ത് ശ്രദ്ധിക്കണം",
 };
 
 export default ml;

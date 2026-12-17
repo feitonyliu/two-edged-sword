@@ -401,7 +401,7 @@ const syc: Record<keyof typeof en, Entry> = {
   "Found · {version}": "ܐܫܬܟܚ · {version}",
   "Free software under the GNU General Public License, version 3 or later": "ܡܕܡ ܕܚܪܬܐ ܬܚܬ ܩܢܘܢܐ ܥܡܘܡܝܐ ܕܓܢܘ، ܡܕܪܓܐ 3 ܐܘ ܒܬܪ",
   French: "ܦܪܢܣܝܐ",
-  Fri: "ܚܡ",
+  Fri: "ܥܪ",
   Friends: "ܪܥܝܐ",
   From: "ܡܢ",
   "From your library": "ܡܢ ܡܟܬܒܢܘܬܟ",
@@ -1016,7 +1016,7 @@ const syc: Record<keyof typeof en, Entry> = {
   "Suggest a next question": "ܚܘܝ ܫܐܠܐ ܕܒܬܪܗ",
   "Summarise this chapter": "ܟܢܫ ܗܕܐ ܦܪܩܐ",
   "Summarise today's reading": "ܟܢܫ ܩܪܝܢܐ ܕܝܘܡܐ",
-  Sun: "ܫܡܫܐ",
+  Sun: "ܚܕ",
   Swahili: "ܣܘܗܝܠܝ",
   Swedish: "ܣܘܝܕܝܐ",
   "Sync isn't working": "ܬܘܐܡܐ ܠܐ ܥܒܕ",
@@ -1622,6 +1622,9 @@ const syc: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text، ܝܘܢܝܐ ܐܝܟܢܐ ܕܪܒܐ ܕܢܘܣܚܐ ܝܗܒܝܢ ܠܗ",
   "the modern critical text, from the oldest manuscripts": "ܟܬܒܐ ܕܒܘܚܪܢܐ ܚܕܬܐ، ܡܢ ܢܘܣܚܐ ܥܬܝܩܐ ܝܬܝܪ",
   "2010 on": "ܡܢ 2010",
+  "{n} from {source}": "{n} ܡܢ {source}",
+  "Background before I read {ref}": "ܥܠܬܐ ܩܕܡ ܕܐܩܪܐ {ref}",
+  "What to look for in {ref}": "ܡܢܐ ܐܚܙܐ ܒ{ref}",
 };
 
 export default syc;

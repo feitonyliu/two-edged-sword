@@ -1671,6 +1671,9 @@ const nl: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, het Grieks zoals de meeste handschriften het geven",
   "the modern critical text, from the oldest manuscripts": "de moderne kritische tekst, naar de oudste handschriften",
   "2010 on": "vanaf 2010",
+  "{n} from {source}": "{n} uit {source}",
+  "Background before I read {ref}": "Achtergrond voordat ik {ref} lees",
+  "What to look for in {ref}": "Waar ik op moet letten in {ref}",
 };
 
 export default nl;

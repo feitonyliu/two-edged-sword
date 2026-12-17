@@ -1710,6 +1710,9 @@ const be: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, грэчаскі тэкст у выглядзе, у якім яго даюць большасць рукапісаў",
   "the modern critical text, from the oldest manuscripts": "сучасны крытычны тэкст, па найстарэйшых рукапісах",
   "2010 on": "з 2010",
+  "{n} from {source}": "{n} з {source}",
+  "Background before I read {ref}": "Кантэкст перад чытаннем {ref}",
+  "What to look for in {ref}": "На што звярнуць увагу ў {ref}",
 };
 
 export default be;

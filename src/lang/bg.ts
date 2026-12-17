@@ -1664,6 +1664,9 @@ const bg: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, гръцкият текст, както го дават повечето ръкописи",
   "the modern critical text, from the oldest manuscripts": "съвременният критичен текст, по най-старите ръкописи",
   "2010 on": "от 2010",
+  "{n} from {source}": "{n} от {source}",
+  "Background before I read {ref}": "Контекст, преди да прочета {ref}",
+  "What to look for in {ref}": "На какво да обърна внимание в {ref}",
 };
 
 export default bg;

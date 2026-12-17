@@ -1665,6 +1665,9 @@ const sw: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, Kigiriki kama hati-mkono nyingi zinavyokitoa",
   "the modern critical text, from the oldest manuscripts": "maandishi ya kisasa ya uhakiki, kutoka hati-mkono za zamani zaidi",
   "2010 on": "tangu 2010",
+  "{n} from {source}": "{n} kutoka {source}",
+  "Background before I read {ref}": "Historia kabla sijasoma {ref}",
+  "What to look for in {ref}": "Cha kutazama katika {ref}",
 };
 
 export default sw;

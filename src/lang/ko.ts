@@ -1636,6 +1636,9 @@ const ko: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, 대부분의 사본이 전하는 그리스어",
   "the modern critical text, from the oldest manuscripts": "가장 오래된 사본에 기초한 현대 비평 본문",
   "2010 on": "2010년 이후",
+  "{n} from {source}": "{source}에서 {n}개",
+  "Background before I read {ref}": "{ref}을 읽기 전 배경",
+  "What to look for in {ref}": "{ref}에서 눈여겨볼 점",
 };
 
 export default ko;

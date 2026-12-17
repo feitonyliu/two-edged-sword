@@ -1659,6 +1659,9 @@ const sv: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, den grekiska text som de flesta handskrifter ger",
   "the modern critical text, from the oldest manuscripts": "den moderna kritiska texten, efter de äldsta handskrifterna",
   "2010 on": "från 2010",
+  "{n} from {source}": "{n} från {source}",
+  "Background before I read {ref}": "Bakgrund innan jag läser {ref}",
+  "What to look for in {ref}": "Vad jag ska lägga märke till i {ref}",
 };
 
 export default sv;

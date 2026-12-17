@@ -1631,6 +1631,9 @@ const pa: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, ਯੂਨਾਨੀ ਜਿਵੇਂ ਬਹੁਤੀਆਂ ਹੱਥ-ਲਿਖਤਾਂ ਇਸ ਨੂੰ ਦਿੰਦੀਆਂ ਹਨ",
   "the modern critical text, from the oldest manuscripts": "ਆਧੁਨਿਕ ਆਲੋਚਨਾਤਮਕ ਪਾਠ, ਸਭ ਤੋਂ ਪੁਰਾਣੀਆਂ ਹੱਥ-ਲਿਖਤਾਂ ਤੋਂ",
   "2010 on": "2010 ਤੋਂ",
+  "{n} from {source}": "{source} ਤੋਂ {n}",
+  "Background before I read {ref}": "{ref} ਪੜ੍ਹਨ ਤੋਂ ਪਹਿਲਾਂ ਪਿਛੋਕੜ",
+  "What to look for in {ref}": "{ref} ਵਿੱਚ ਕਿਸ ਗੱਲ ਵੱਲ ਧਿਆਨ ਦੇਣਾ ਹੈ",
 };
 
 export default pa;

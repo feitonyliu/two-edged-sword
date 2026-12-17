@@ -1673,6 +1673,9 @@ const hr: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Većinski tekst, grčki kako ga daje većina rukopisa",
   "the modern critical text, from the oldest manuscripts": "suvremeni kritički tekst, prema najstarijim rukopisima",
   "2010 on": "od 2010.",
+  "{n} from {source}": "{n} iz: {source}",
+  "Background before I read {ref}": "Pozadina prije nego pročitam {ref}",
+  "What to look for in {ref}": "Na što obratiti pozornost u {ref}",
 };
 
 export default hr;

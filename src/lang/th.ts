@@ -1619,6 +1619,9 @@ const th: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text ข้อความภาษากรีกตามที่ต้นฉบับส่วนใหญ่ให้ไว้",
   "the modern critical text, from the oldest manuscripts": "ข้อความวิพากษ์สมัยใหม่ จากต้นฉบับที่เก่าแก่ที่สุด",
   "2010 on": "ตั้งแต่ 2010",
+  "{n} from {source}": "{n} จาก{source}",
+  "Background before I read {ref}": "ภูมิหลังก่อนอ่าน {ref}",
+  "What to look for in {ref}": "สิ่งที่ควรสังเกตใน {ref}",
 };
 
 export default th;

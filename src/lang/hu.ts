@@ -1669,6 +1669,9 @@ const hu: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Többségi Szöveg, a görög szöveg úgy, ahogyan a legtöbb kézirat adja",
   "the modern critical text, from the oldest manuscripts": "a modern kritikai szöveg, a legrégebbi kéziratokból",
   "2010 on": "2010-től",
+  "{n} from {source}": "{n} innen: {source}",
+  "Background before I read {ref}": "Háttér, mielőtt elolvasom: {ref}",
+  "What to look for in {ref}": "Mire figyeljek itt: {ref}",
 };
 
 export default hu;

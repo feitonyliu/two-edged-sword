@@ -1658,6 +1658,9 @@ const nb: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, den greske teksten slik de fleste håndskrifter gir den",
   "the modern critical text, from the oldest manuscripts": "den moderne kritiske teksten, etter de eldste håndskriftene",
   "2010 on": "fra 2010",
+  "{n} from {source}": "{n} fra {source}",
+  "Background before I read {ref}": "Bakgrunn før jeg leser {ref}",
+  "What to look for in {ref}": "Hva jeg bør se etter i {ref}",
 };
 
 export default nb;

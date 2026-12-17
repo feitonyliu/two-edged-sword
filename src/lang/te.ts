@@ -1624,6 +1624,9 @@ const te: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, చాలా చేతిప్రతులు ఇచ్చే గ్రీకు",
   "the modern critical text, from the oldest manuscripts": "ఆధునిక విమర్శనాత్మక పాఠం, అత్యంత పురాతన చేతిప్రతుల నుండి",
   "2010 on": "2010 నుండి",
+  "{n} from {source}": "{source} నుండి {n}",
+  "Background before I read {ref}": "{ref} చదివే ముందు నేపథ్యం",
+  "What to look for in {ref}": "{ref}లో దేనిని గమనించాలి",
 };
 
 export default te;

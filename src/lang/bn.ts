@@ -1562,6 +1562,9 @@ const bn: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, বেশিরভাগ পাণ্ডুলিপিতে যেমন আছে সেই গ্রিক",
   "the modern critical text, from the oldest manuscripts": "আধুনিক সমালোচনামূলক পাঠ, প্রাচীনতম পাণ্ডুলিপি থেকে",
   "2010 on": "২০১০ থেকে",
+  "{n} from {source}": "{source} থেকে {n}টি",
+  "Background before I read {ref}": "{ref} পড়ার আগে পটভূমি",
+  "What to look for in {ref}": "{ref}-এ কী খেয়াল করব",
 };
 
 export default bn;

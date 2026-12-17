@@ -1636,6 +1636,9 @@ const my: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text၊ လက်ရေးမူအများစုက ပေးထားသည့်အတိုင်း ဂရိ",
   "the modern critical text, from the oldest manuscripts": "အဟောင်းဆုံး လက်ရေးမူများမှ ခေတ်သစ် ဝေဖန်သုံးသပ်စာသား",
   "2010 on": "2010 မှစ၍",
+  "{n} from {source}": "{source} မှ {n}",
+  "Background before I read {ref}": "{ref} ကို မဖတ်မီ နောက်ခံ",
+  "What to look for in {ref}": "{ref} တွင် ဘာကို သတိထားရမည်",
 };
 
 export default my;

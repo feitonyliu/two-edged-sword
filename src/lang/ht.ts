@@ -1643,6 +1643,9 @@ const ht: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Tèks Majorite, grèk jan pifò manyiskri bay li",
   "the modern critical text, from the oldest manuscripts": "tèks kritik modèn nan, apati pi ansyen manyiskri yo",
   "2010 on": "depi 2010",
+  "{n} from {source}": "{n} soti nan {source}",
+  "Background before I read {ref}": "Kontèks anvan m li {ref}",
+  "What to look for in {ref}": "Sa pou m chèche nan {ref}",
 };
 
 export default ht;

@@ -1677,6 +1677,9 @@ const fr: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Texte majoritaire, le grec tel que le donnent la plupart des manuscrits",
   "the modern critical text, from the oldest manuscripts": "le texte critique moderne, d'après les plus anciens manuscrits",
   "2010 on": "depuis 2010",
+  "{n} from {source}": "{n} depuis {source}",
+  "Background before I read {ref}": "Le contexte avant de lire {ref}",
+  "What to look for in {ref}": "Ce qu'il faut remarquer dans {ref}",
 };
 
 export default fr;

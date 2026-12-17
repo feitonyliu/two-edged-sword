@@ -1139,7 +1139,7 @@ const he: Record<keyof typeof en, Entry> = {
   "Try it with audio": "לנסות עם שמע",
   "Try today's Quiet time in this order, without ticking anything off or marking the day read.":
     "נסה את עת השקט של היום בסדר הזה, בלי לסמן פריטים ובלי לסמן את היום כנקרא.",
-  Tue: "ב׳",
+  Tue: "ג׳",
   Turkish: "טורקית",
   "Two-edged Sword has its own copy of these, and e-Sword X has one. Choose which is read.":
     "ל־Two-edged Sword יש עותק משלו של אלה, ול־e-Sword X יש אחד. בחר איזה מהם ייקרא.",
@@ -1637,6 +1637,9 @@ const he: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, היוונית כפי שרוב כתבי היד מוסרים אותה",
   "the modern critical text, from the oldest manuscripts": "הנוסח הביקורתי המודרני, מכתבי היד העתיקים ביותר",
   "2010 on": "מ־2010",
+  "{n} from {source}": "{n} מתוך {source}",
+  "Background before I read {ref}": "רקע לפני שאקרא את {ref}",
+  "What to look for in {ref}": "למה לשים לב ב־{ref}",
 };
 
 export default he;

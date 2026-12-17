@@ -1680,6 +1680,9 @@ const tl: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, ang Griyego ayon sa ibinibigay ng karamihan sa mga manuskrito",
   "the modern critical text, from the oldest manuscripts": "ang makabagong kritikal na teksto, mula sa pinakamatatandang manuskrito",
   "2010 on": "mula 2010",
+  "{n} from {source}": "{n} mula sa {source}",
+  "Background before I read {ref}": "Konteksto bago ko basahin ang {ref}",
+  "What to look for in {ref}": "Ano ang dapat pansinin sa {ref}",
 };
 
 export default tl;

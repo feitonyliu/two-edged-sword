@@ -296,6 +296,8 @@ const misc: Dict = {
   "Public domain": "Public domain",
   "your modules folder": "your modules folder",
   "built in": "built in",
+  // Library.tsx
+  "{n} from {source}": "{n} from {source}",
 };
 
 export default misc;

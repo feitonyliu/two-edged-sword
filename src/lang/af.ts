@@ -1663,6 +1663,9 @@ const af: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, die Grieks soos die meeste manuskripte dit gee",
   "the modern critical text, from the oldest manuscripts": "die moderne kritiese teks, uit die oudste manuskripte",
   "2010 on": "2010 en later",
+  "{n} from {source}": "{n} uit {source}",
+  "Background before I read {ref}": "Agtergrond voordat ek {ref} lees",
+  "What to look for in {ref}": "Waarna om op te let in {ref}",
 };
 
 export default af;

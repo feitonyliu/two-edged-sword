@@ -1659,6 +1659,9 @@ const et: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Enamustekst, kreeka tekst, nagu enamik käsikirju seda annab",
   "the modern critical text, from the oldest manuscripts": "tänapäevane kriitiline tekst, vanimatest käsikirjadest",
   "2010 on": "alates 2010",
+  "{n} from {source}": "{n} kohast {source}",
+  "Background before I read {ref}": "Taust enne, kui loen {ref}",
+  "What to look for in {ref}": "Millele {ref} juures tähelepanu pöörata",
 };
 
 export default et;

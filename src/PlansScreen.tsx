@@ -3,7 +3,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { api } from "./api";
-import { book, BOOKS, fmtRef, parseRef, psalmLabel, SECTIONS, SHORT } from "./bible";
+import { book, BOOKS, parseRef, psalmLabel, SECTIONS, SHORT } from "./bible";
 import { Icon, Play } from "./icons";
 import { bidiIsolate, intlLocale, pn, t } from "./i18n";
 import {
@@ -1040,9 +1040,10 @@ function TodayCard({ plan, update }: { plan: Plan; update: (p: Plan) => void }) 
           <span style={{ color: "var(--accent)", display: "inline-flex" }}>
             <Icon name="chat" />
           </span>
+          {/* Asked in the interface's language, so the assistant answers in it. */}
           {[
-            `Background before I read ${fmtRef(partRef(tdy.parts[tdy.parts.length - 1]))}`,
-            `What to look for in ${fmtRef(partRef(tdy.parts[tdy.parts.length - 1]))}`,
+            t("Background before I read {ref}", { ref: psalmLabel(fmtRefUI(partRef(tdy.parts[tdy.parts.length - 1]))) }),
+            t("What to look for in {ref}", { ref: psalmLabel(fmtRefUI(partRef(tdy.parts[tdy.parts.length - 1]))) }),
           ].map((s) => (
             <button
               key={s}
@@ -1055,7 +1056,7 @@ function TodayCard({ plan, update }: { plan: Plan; update: (p: Plan) => void }) 
                 app.setPending({ ask: s });
               }}
             >
-              {s.replace(/ (Psalms?|Proverbs) .*$/, "")}
+              <bdi>{s}</bdi>
             </button>
           ))}
         </div>
@@ -1118,8 +1119,9 @@ function PlanCalendar({ plan }: { plan: Plan }) {
         </button>
       </div>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(7, minmax(0,1fr))", gap: 4 }}>
-        {[t("Mon"), t("Tue"), t("Wed"), t("Thu"), t("Fri"), t("Sat"), t("Sun")].map((d) => (
-          <span key={d} style={{ fontSize: 11, color: "var(--muted)", textAlign: "center" }}>
+        {[t("Mon"), t("Tue"), t("Wed"), t("Thu"), t("Fri"), t("Sat"), t("Sun")].map((d, i) => (
+          // By place, not name: a language may abbreviate two days alike.
+          <span key={i} style={{ fontSize: 11, color: "var(--muted)", textAlign: "center" }}>
             {d}
           </span>
         ))}

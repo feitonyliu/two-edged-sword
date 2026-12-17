@@ -314,16 +314,6 @@ impl Pocket {
         })
     }
 
-    pub fn voice_names(&self) -> Vec<String> {
-        let mut v: Vec<String> = self.voices.keys().cloned().collect();
-        v.sort();
-        v
-    }
-
-    pub fn tokens(&self, text: &str) -> Vec<i64> {
-        self.sp.encode(text)
-    }
-
     /// Speak `text` in `voice`: mono 24 kHz samples. temp 0 is deterministic.
     pub fn speak(&mut self, voice: &str, text: &str, temp: f32) -> Option<Vec<f32>> {
         let base = self.voices.get(voice)?;

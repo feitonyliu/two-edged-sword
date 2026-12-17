@@ -400,7 +400,7 @@ export function JournalScreen({
               </div>
             )}
             {entries.map((e) => {
-              const m = entryMonth(e.created);
+              const m = entryMonth(e.created, intlLocale());
               const head =
                 m !== lastMonth ? (
                   <div className="label" style={{ padding: "10px 12px 4px" }}>
@@ -710,7 +710,9 @@ function Editor({
           }}
         >
           <div style={{ display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
-            <span className="label">{entryLongDate(entry.created)}</span>
+            <span className="label">
+              <bdi>{entryLongDate(entry.created, intlLocale())}</bdi>
+            </span>
             <span style={{ marginInlineStart: "auto", display: "flex", gap: 5, flexWrap: "wrap" }}>
               {entry.tags.map((g) => (
                 <button

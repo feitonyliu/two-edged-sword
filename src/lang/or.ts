@@ -1637,6 +1637,9 @@ const or: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, ଅଧିକାଂଶ ପାଣ୍ଡୁଲିପି ଯେପରି ଦିଏ ସେହିପରି ଗ୍ରୀକ୍",
   "the modern critical text, from the oldest manuscripts": "ଆଧୁନିକ ସମାଲୋଚନାମୂଳକ ପାଠ, ସବୁଠାରୁ ପୁରୁଣା ପାଣ୍ଡୁଲିପିରୁ",
   "2010 on": "2010 ରୁ",
+  "{n} from {source}": "{source} ରୁ {n}",
+  "Background before I read {ref}": "{ref} ପଢ଼ିବା ପୂର୍ବରୁ ପୃଷ୍ଠଭୂମି",
+  "What to look for in {ref}": "{ref} ରେ କ'ଣ ଲକ୍ଷ୍ୟ କରିବି",
 };
 
 export default or;

@@ -1699,6 +1699,9 @@ const sk: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, gréčtina tak, ako ju podáva väčšina rukopisov",
   "the modern critical text, from the oldest manuscripts": "moderný kritický text z najstarších rukopisov",
   "2010 on": "od 2010",
+  "{n} from {source}": "{n} z: {source}",
+  "Background before I read {ref}": "Súvislosti predtým, než si prečítam {ref}",
+  "What to look for in {ref}": "Čoho si všímať v {ref}",
 };
 
 export default sk;

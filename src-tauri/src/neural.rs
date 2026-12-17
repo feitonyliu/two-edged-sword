@@ -560,7 +560,7 @@ fn generate(
     let english = matches!(voice, Some("en-us") | Some("en"));
     let (said, codepoints) = match voice {
         None => (text.to_string(), None),
-        Some(v) if english && !lex.is_empty() && known(lex, text) => (text.to_string(), None),
+        Some(_) if english && !lex.is_empty() && known(lex, text) => (text.to_string(), None),
         Some(v) => {
             let r = piper_phonemize::phonemize(text, v)?;
             let mut sentences = Vec::new();

@@ -1713,6 +1713,9 @@ const ru: Record<keyof typeof en, Entry> = {
     "Majority Text, греческий текст в том виде, в каком его дают большинство рукописей",
   "the modern critical text, from the oldest manuscripts": "современный критический текст по древнейшим рукописям",
   "2010 on": "с 2010",
+  "{n} from {source}": "{n} из: {source}",
+  "Background before I read {ref}": "Контекст перед чтением {ref}",
+  "What to look for in {ref}": "На что обратить внимание в {ref}",
 };
 
 export default ru;

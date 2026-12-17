@@ -8,7 +8,7 @@ import { Cover, JUSTIFIED, licenceOf, SOURCE, splitCover } from "./About";
 import { isTalmud, LIBRARY_GROUPS } from "./modules";
 import { htmlText, renderHtml } from "./esword";
 import { Icon } from "./icons";
-import { pn, t } from "./i18n";
+import { intlLocale, pn, t } from "./i18n";
 import { BibleSelect, Topbar } from "./Shell";
 import { useApp } from "./state";
 import { orderModules } from "./StudyPane";
@@ -44,8 +44,9 @@ const fromSources = (ms: ModuleInfo[]) => {
   const parts = (["app", "esword", "bundled"] as const)
     .map((s) => [s, ms.filter((m) => m.source === s).length] as const)
     .filter(([, k]) => k)
-    .map(([s, k]) => (s === "bundled" ? `${k} ${t(SOURCE[s])}` : `${k} from ${t(SOURCE[s])}`));
-  return parts.length ? `${parts.length > 1 ? parts.slice(0, -1).join(", ") + " and " + parts[parts.length - 1] : parts[0]}.` : "";
+    .map(([s, k]) => (s === "bundled" ? `${k} ${t(SOURCE[s])}` : t("{n} from {source}", { n: k, source: t(SOURCE[s]) })));
+  // "A, B and C", in the interface's language.
+  return parts.length ? `${new Intl.ListFormat(intlLocale(), { type: "conjunction" }).format(parts)}.` : "";
 };
 
 /** The ⓘ beside a module: its e-Sword description in a popover. */

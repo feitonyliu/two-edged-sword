@@ -1654,6 +1654,9 @@ const ta: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, பெரும்பாலான கையெழுத்துப் பிரதிகள் தரும் கிரேக்கம்",
   "the modern critical text, from the oldest manuscripts": "நவீன திறனாய்வுப் பாடம், மிகப் பழைய கையெழுத்துப் பிரதிகளிலிருந்து",
   "2010 on": "2010 முதல்",
+  "{n} from {source}": "{source} இலிருந்து {n}",
+  "Background before I read {ref}": "{ref} வாசிக்கும் முன் பின்னணி",
+  "What to look for in {ref}": "{ref} இல் எதைக் கவனிக்க வேண்டும்",
 };
 
 export default ta;

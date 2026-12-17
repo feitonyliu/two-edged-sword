@@ -1617,6 +1617,9 @@ const am: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text፣ አብዛኞቹ የብራና ጽሑፎች እንደሚሰጡት ግሪክ",
   "the modern critical text, from the oldest manuscripts": "ዘመናዊው ሒሳዊ ጽሑፍ፣ ከጥንታዊዎቹ የብራና ጽሑፎች",
   "2010 on": "ከ2010 ጀምሮ",
+  "{n} from {source}": "{n} ከ{source}",
+  "Background before I read {ref}": "{ref}ን ከማንበቤ በፊት ዳራ",
+  "What to look for in {ref}": "በ{ref} ውስጥ ምን መፈለግ እንዳለብኝ",
 };
 
 export default am;

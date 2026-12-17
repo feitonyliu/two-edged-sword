@@ -1666,6 +1666,9 @@ const id: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Teks Mayoritas, teks Yunani sebagaimana diberikan oleh sebagian besar naskah",
   "the modern critical text, from the oldest manuscripts": "teks kritis modern, dari naskah-naskah tertua",
   "2010 on": "2010 dan seterusnya",
+  "{n} from {source}": "{n} dari {source}",
+  "Background before I read {ref}": "Latar belakang sebelum saya membaca {ref}",
+  "What to look for in {ref}": "Apa yang perlu diperhatikan dalam {ref}",
 };
 
 export default id;

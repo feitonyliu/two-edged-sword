@@ -115,16 +115,20 @@ export const entryDate = (created: string) => {
   return isNaN(d.getTime()) ? created.slice(0, 10) : `${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`;
 };
 
-/** The month an entry is listed under: "December 2026". */
-export const entryMonth = (created: string) => {
+/** The month an entry is listed under: "December 2026" (in `locale`'s words, given one). */
+export const entryMonth = (created: string, locale?: string) => {
   const d = new Date(created);
-  return isNaN(d.getTime()) ? created.slice(0, 7) : `${MONTHS[d.getMonth()]} ${d.getFullYear()}`;
+  if (isNaN(d.getTime())) return created.slice(0, 7);
+  if (locale) return d.toLocaleDateString(locale, { month: "long", year: "numeric" });
+  return `${MONTHS[d.getMonth()]} ${d.getFullYear()}`;
 };
 
-/** An open entry's date: "Monday 6 October 2026 · 07:30". */
-export const entryLongDate = (created: string) => {
+/** An open entry's date: "Monday 6 October 2026 · 07:30" (in `locale`'s words, given one). */
+export const entryLongDate = (created: string, locale?: string) => {
   const d = new Date(created);
   if (isNaN(d.getTime())) return created;
+  if (locale)
+    return `${d.toLocaleDateString(locale, { weekday: "long", day: "numeric", month: "long", year: "numeric" })} · ${p2(d.getHours())}:${p2(d.getMinutes())}`;
   return `${DAYS[d.getDay()]} ${entryDate(created)} · ${p2(d.getHours())}:${p2(d.getMinutes())}`;
 };
 

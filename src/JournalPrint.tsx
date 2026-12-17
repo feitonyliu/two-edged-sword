@@ -14,7 +14,7 @@ import { assistantModels, assistantReady, pickModel, useAssistant } from "./assi
 import { parseRef, Ref, refOverlaps } from "./bible";
 import { entryLongDate } from "./entries";
 import { plainText } from "./esword";
-import { pn, t } from "./i18n";
+import { intlLocale, pn, t } from "./i18n";
 import { COVER_FROM, entryRefs, Group, Overview, overviewPrompt, paginate, PRINT_MAX, printHtml, Quote, readOverview } from "./journalDoc";
 import { nowLocal, useApp } from "./state";
 import { Dialog, Seg } from "./ui";
@@ -198,7 +198,7 @@ export function PrintDialog({
         );
       for (const e of list)
         out.push(
-          `${several ? "##" : "#"} ${e.title || t("Untitled")}\n*${entryLongDate(e.created)}*${e.tags.length ? " · " + e.tags.map((g) => "#" + g).join(" ") : ""}\n\n${e.verses
+          `${several ? "##" : "#"} ${e.title || t("Untitled")}\n*${entryLongDate(e.created, intlLocale())}*${e.tags.length ? " · " + e.tags.map((g) => "#" + g).join(" ") : ""}\n\n${e.verses
             .map((v) => shown.get(v))
             .filter((q): q is Quote => !!q)
             .map((q) => quoteMd(q) + "\n\n")

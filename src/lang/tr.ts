@@ -1664,6 +1664,9 @@ const tr: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, el yazmalarının çoğunun verdiği biçimiyle Yunanca metin",
   "the modern critical text, from the oldest manuscripts": "en eski el yazmalarından, modern eleştirel metin",
   "2010 on": "2010'dan itibaren",
+  "{n} from {source}": "{source} kaynağından {n}",
+  "Background before I read {ref}": "{ref} okumadan önce arka plan",
+  "What to look for in {ref}": "{ref} bölümünde nelere dikkat etmeli",
 };
 
 export default tr;

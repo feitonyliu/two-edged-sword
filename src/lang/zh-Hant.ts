@@ -1614,6 +1614,9 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text，大多數抄本所載的希臘文本",
   "the modern critical text, from the oldest manuscripts": "現代校勘文本，據最古老的抄本",
   "2010 on": "2010 年起",
+  "{n} from {source}": "來自{source}的 {n} 個",
+  "Background before I read {ref}": "閱讀{ref}之前的背景",
+  "What to look for in {ref}": "{ref}中值得留意的地方",
 };
 
 export default zhHant;

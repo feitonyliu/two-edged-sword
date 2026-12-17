@@ -420,6 +420,8 @@ const worship: Dict = {
   "No worship songs in your Music library (Christian, gospel or worship genres).":
     "No worship songs in your Music library (Christian, gospel or worship genres).",
   "{n} {style}{songs} for today's reading": "{n} {style}{songs} for today's reading",
+  "Background before I read {ref}": "Background before I read {ref}",
+  "What to look for in {ref}": "What to look for in {ref}",
 };
 
 export default worship;

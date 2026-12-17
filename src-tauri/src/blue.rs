@@ -632,24 +632,6 @@ impl Blue {
         }
         Some(wav)
     }
-
-    // ---- stage hooks for the A/B tests against the Python reference ----------------------
-
-    pub fn dbg_phonemize(&mut self, text: &str) -> String {
-        self.phonemize(text)
-    }
-
-    pub fn dbg_normalize(&self, ipa: &str) -> String {
-        self.normalize_ipa(ipa)
-    }
-
-    pub fn dbg_ids(&self, ipa: &str) -> Vec<i64> {
-        self.encode_tagged(ipa)
-    }
-
-    pub fn dbg_chunks(&self, body: &str) -> Vec<String> {
-        self.chunk_text(body)
-    }
 }
 
 fn threads() -> usize {

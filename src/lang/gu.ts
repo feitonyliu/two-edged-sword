@@ -1628,6 +1628,9 @@ const gu: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "બહુમતી પાઠ, મોટાભાગની હસ્તપ્રતો જે ગ્રીક આપે છે",
   "the modern critical text, from the oldest manuscripts": "આધુનિક વિવેચનાત્મક પાઠ, સૌથી જૂની હસ્તપ્રતો પરથી",
   "2010 on": "2010 થી",
+  "{n} from {source}": "{source} માંથી {n}",
+  "Background before I read {ref}": "{ref} વાંચતા પહેલાં પૃષ્ઠભૂમિ",
+  "What to look for in {ref}": "{ref} માં શું ધ્યાન આપવું",
 };
 
 export default gu;

@@ -1655,6 +1655,9 @@ const is: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, gríska eins og flest handrit gefa hana",
   "the modern critical text, from the oldest manuscripts": "gagnrýni nútímatextinn, eftir elstu handritunum",
   "2010 on": "frá 2010",
+  "{n} from {source}": "{n} úr {source}",
+  "Background before I read {ref}": "Bakgrunnur áður en ég les {ref}",
+  "What to look for in {ref}": "Hverju á að taka eftir í {ref}",
 };
 
 export default is;

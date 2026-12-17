@@ -1737,6 +1737,9 @@ const ar: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text، اليونانية كما تقدّمها معظم المخطوطات",
   "the modern critical text, from the oldest manuscripts": "النص النقدي الحديث، عن أقدم المخطوطات",
   "2010 on": "من 2010",
+  "{n} from {source}": "{n} من {source}",
+  "Background before I read {ref}": "خلفية قبل أن أقرأ {ref}",
+  "What to look for in {ref}": "ما الذي أبحث عنه في {ref}",
 };
 
 export default ar;

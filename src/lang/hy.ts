@@ -1669,6 +1669,9 @@ const hy: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Մեծամասնական տեքստ, հունարենն այն տեսքով, որով այն տալիս են ձեռագրերի մեծ մասը",
   "the modern critical text, from the oldest manuscripts": "ժամանակակից քննական տեքստը՝ ամենահին ձեռագրերից",
   "2010 on": "2010-ից",
+  "{n} from {source}": "{n}՝ {source}-ից",
+  "Background before I read {ref}": "Ֆոն՝ նախքան {ref}-ը կարդալը",
+  "What to look for in {ref}": "Ինչին ուշադրություն դարձնել {ref}-ում",
 };
 
 export default hy;

@@ -1635,6 +1635,9 @@ const kn: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, ಹೆಚ್ಚಿನ ಹಸ್ತಪ್ರತಿಗಳು ನೀಡುವಂತೆ ಇರುವ ಗ್ರೀಕ್",
   "the modern critical text, from the oldest manuscripts": "ಅತ್ಯಂತ ಹಳೆಯ ಹಸ್ತಪ್ರತಿಗಳಿಂದ ಆಧುನಿಕ ವಿಮರ್ಶಾತ್ಮಕ ಪಾಠ",
   "2010 on": "2010 ರಿಂದ",
+  "{n} from {source}": "{source} ನಿಂದ {n}",
+  "Background before I read {ref}": "{ref} ಓದುವ ಮೊದಲು ಹಿನ್ನೆಲೆ",
+  "What to look for in {ref}": "{ref} ನಲ್ಲಿ ಯಾವುದನ್ನು ಗಮನಿಸಬೇಕು",
 };
 
 export default kn;

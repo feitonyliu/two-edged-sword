@@ -1635,6 +1635,9 @@ const km: Record<keyof typeof en, Entry> = {
   "Majority Text, the Greek as most manuscripts give it": "Majority Text ភាសាក្រិកដូចដែលឯកសារសរសេរដៃភាគច្រើនផ្តល់ឲ្យ",
   "the modern critical text, from the oldest manuscripts": "អត្ថបទរិះគន់សម័យទំនើប ពីឯកសារសរសេរដៃចាស់បំផុត",
   "2010 on": "ចាប់ពី 2010",
+  "{n} from {source}": "{n} ពី {source}",
+  "Background before I read {ref}": "ផ្ទៃខាងក្រោយ មុនពេលខ្ញុំអាន {ref}",
+  "What to look for in {ref}": "អ្វីដែលត្រូវសម្គាល់ក្នុង {ref}",
 };
 
 export default km;
