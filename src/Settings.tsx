@@ -11,7 +11,7 @@ import { openUrl } from "@tauri-apps/plugin-opener";
 import { HL, HL_DOT, hlLabel, VoiceSelect } from "./Read";
 import { BibleSelect, Topbar } from "./Shell";
 import { modelGroups, PROVIDER_NAME, pickModel, refreshAssistant, useAssistant } from "./assistant";
-import { LANGS, Lang, pn, t, unchecked } from "./i18n";
+import { LANGS, Lang, pn, t, tIn, unchecked } from "./i18n";
 import { READ_FONTS, READ_SIZE, ReadFont, useApp } from "./state";
 import { confirmDelete, Popover, SearchList, Seg, Switch } from "./ui";
 import { WEBSITE } from "./website";
@@ -173,7 +173,7 @@ export function SettingsScreen() {
                     {/* the endonym first, so a lost user still finds their own language; the English
                         name after it, so everyone else can tell עברית from Ελληνικά */}
                     {l.id === "en" ? l.label : `${l.label} · ${new Intl.DisplayNames(["en"], { type: "language" }).of(l.id)}`}
-                    {unchecked(l.id) ? ` · ${t("not yet checked")}` : ""}
+                    {unchecked(l.id) ? ` · ${tIn(l.id, "not yet checked")}` : ""}
                   </option>
                 ))}
               </select>

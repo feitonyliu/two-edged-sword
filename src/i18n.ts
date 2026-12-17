@@ -204,6 +204,13 @@ export function t(src: string, params?: Record<string, string | number>): string
   return fill(src, params);
 }
 
+/** An English UI string in a given language rather than the current one: the language menu shows
+ *  each row's own words in that row's language, as it does the language's name. */
+export function tIn(l: Lang, src: string): string {
+  const e = l === "en" ? undefined : DICTS[l]?.[src];
+  return typeof e === "string" ? e : (e?.other ?? src);
+}
+
 /** Translate a count. `one`/`other` are English ("{n} day behind", "{n} days behind"); the
  *  dictionary is keyed by `one`, and {n} is substituted from `params` plus the count itself. */
 export function pn(n: number, one: string, other: string, params?: Record<string, string | number>) {
