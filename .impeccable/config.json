@@ -47,6 +47,15 @@
         ],
         "createdAt": "2026-12-08T22:31:43.530Z",
         "reason": "Wayne asked for the sung lyric line's animated blue sweep to match the desktop Lyrics page (.lyric.now), which uses this gradient"
+      },
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-17T21:32:29.040Z",
+        "reason": "Claude: index.html's #splash .bar is an indeterminate loading indicator shown only during start-up, not scrolling content; it stops under prefers-reduced-motion"
       }
     ]
   }
