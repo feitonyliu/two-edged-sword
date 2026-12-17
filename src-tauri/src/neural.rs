@@ -716,6 +716,26 @@ pub fn neural_models(app: AppHandle) -> Vec<ModelInfo> {
         .collect()
 }
 
+/// A voice's name as the picker shows it: capitalised, and for Kokoro's "af_heart" (American,
+/// female) "Heart ♀": the language is shown beside it already, and the signs need no translation.
+/// The models keep the raw name.
+fn shown_name(raw: &str) -> String {
+    let (sex, name) = match raw.split_once('_') {
+        Some((p, n)) if p.len() == 2 => (
+            match p.as_bytes()[1] {
+                b'f' => " ♀",
+                b'm' => " ♂",
+                _ => "",
+            },
+            n,
+        ),
+        _ => ("", raw),
+    };
+    let mut c = name.chars();
+    let cap = c.next().map(|f| f.to_uppercase().collect::<String>() + c.as_str()).unwrap_or_default();
+    format!("{cap}{sex}")
+}
+
 #[tauri::command]
 pub fn neural_voices(app: AppHandle) -> Vec<NeuralVoice> {
     MODELS
@@ -724,7 +744,7 @@ pub fn neural_voices(app: AppHandle) -> Vec<NeuralVoice> {
         .flat_map(|m| {
             m.voices.iter().enumerate().map(move |(sid, (name, lang))| NeuralVoice {
                 id: format!("neural:{}:{}", m.id, sid),
-                name: (*name).to_string(),
+                name: shown_name(name),
                 lang: (*lang).to_string(),
                 quality: if m.kokoro || m.blue || m.pocket { 3 } else { 2 },
                 default: false,
@@ -1242,6 +1262,14 @@ pub async fn neural_export(app: AppHandle, text: String, voice: String, rate: f6
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn shown_names() {
+        assert_eq!(shown_name("af_heart"), "Heart ♀");
+        assert_eq!(shown_name("bm_george"), "George ♂");
+        assert_eq!(shown_name("jf_gongitsune"), "Gongitsune ♀");
+        assert_eq!(shown_name("eleni"), "Eleni");
+    }
 
     #[test]
     fn pieces_cut_at_clauses() {
