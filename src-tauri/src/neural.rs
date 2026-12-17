@@ -353,26 +353,6 @@ static SINK: Mutex<Option<Arc<rodio::Sink>>> = Mutex::new(None);
 static GEN: AtomicU64 = AtomicU64::new(0);
 /// Paused mid-utterance: the word clock waits with the sound.
 static PAUSED: AtomicBool = AtomicBool::new(false);
-/// The next verse, generated while the current one plays, so the verse after needs no waiting.
-#[derive(Clone)]
-struct Prepared {
-    text: String,
-    sid: i32,
-    rate: f32,
-    samples: Vec<f32>,
-    sample_rate: u32,
-}
-static PRE: Mutex<Option<Prepared>> = Mutex::new(None);
-
-/// Take the prepared audio, if it is this exact verse in this exact voice.
-fn prepared(text: &str, sid: i32, rate: f64) -> Option<Prepared> {
-    let mut p = PRE.lock().unwrap_or_else(|e| e.into_inner());
-    if p.as_ref().is_some_and(|p| p.text == text && p.sid == sid && (p.rate - rate as f32).abs() < 1e-3) {
-        p.take()
-    } else {
-        None
-    }
-}
 /// The model in memory, with the folder it was loaded from (a removed model is reloaded) and the
 /// words Kokoro's English lexicon knows. Held across generation: one utterance at a time, like
 /// the system voices.
@@ -632,74 +612,36 @@ fn load_pocket(cache: &mut Option<(PathBuf, pocket::Pocket)>, app: &AppHandle, m
     true
 }
 
-/// Generate `text` in voice `sid` of `model`, loading its engine into its cache first: BlueTTS
-/// speaks its own models, sherpa speaks the rest. With `pre`, leave the audio in the prepared
-/// cache (for the verse after this one) instead of returning it; the engine lock is held while it
-/// is written, so a speak either finds it or makes the audio itself.
-fn synth(app: &AppHandle, model: &'static Model, text: &str, sid: i32, rate: f64, pre: bool) -> Option<(Vec<f32>, u32)> {
-    let mut cache = if model.pocket {
+/// Make the sound of `text` in a model's voice, loading the model first if it isn't in memory.
+/// The engine is held only while this runs.
+fn synth(app: &AppHandle, model: &'static Model, text: &str, sid: i32, rate: f64) -> Option<(Vec<f32>, u32)> {
+    if model.pocket {
         let mut cache = POCKET.lock().unwrap_or_else(|e| e.into_inner());
         if !load_pocket(&mut cache, app, model) {
             return None;
         }
-        // It may have been prepared while this waited for the engine's turn.
-        let audio = match prepared(text, sid, rate) {
-            Some(p) => (p.samples, p.sample_rate),
-            None => {
-                let p = &mut cache.as_mut().expect("just loaded").1;
-                let voice = model.voices.get(sid as usize)?.0;
-                // Pocket has no speed input; it reads at its own natural pace.
-                (trim(p.speak(voice, text, pocket::TEMP)?, pocket::SAMPLE_RATE), pocket::SAMPLE_RATE)
-            }
-        };
-        if pre {
-            *PRE.lock().unwrap_or_else(|e| e.into_inner()) =
-                Some(Prepared { text: text.into(), sid, rate: rate as f32, samples: audio.0.clone(), sample_rate: audio.1 });
-        }
-        drop(cache); // the next verse may be prepared while this one plays
-        return Some(audio);
+        let p = &mut cache.as_mut().expect("just loaded").1;
+        let voice = model.voices.get(sid as usize)?.0;
+        // Pocket has no speed input; it reads at its own natural pace.
+        Some((trim(p.speak(voice, text, pocket::TEMP)?, pocket::SAMPLE_RATE), pocket::SAMPLE_RATE))
     } else if model.blue {
         let mut cache = BLUE.lock().unwrap_or_else(|e| e.into_inner());
         if !load_blue(&mut cache, app, model) {
             return None;
         }
-        // It may have been prepared while this waited for the engine's turn.
-        let audio = match prepared(text, sid, rate) {
-            Some(p) => (p.samples, p.sample_rate),
-            None => {
-                let (samples, rate) = {
-                    let b = &mut cache.as_mut().expect("just loaded").1;
-                    let voice = model.voices.get(sid as usize)?.0;
-                    (b.speak(voice, text, rate as f32)?, b.sample_rate())
-                };
-                (trim(samples, rate), rate)
-            }
-        };
-        if pre {
-            *PRE.lock().unwrap_or_else(|e| e.into_inner()) =
-                Some(Prepared { text: text.into(), sid, rate: rate as f32, samples: audio.0.clone(), sample_rate: audio.1 });
-        }
-        drop(cache); // the next verse may be prepared while this one plays
-        return Some(audio);
+        let b = &mut cache.as_mut().expect("just loaded").1;
+        let voice = model.voices.get(sid as usize)?.0;
+        let samples = b.speak(voice, text, rate as f32)?;
+        let sr = b.sample_rate();
+        Some((trim(samples, sr), sr))
     } else {
-        TTS.lock().unwrap_or_else(|e| e.into_inner())
-    };
-    if !load(&mut cache, app, model) {
-        return None;
-    }
-    let audio = match prepared(text, sid, rate) {
-        Some(p) => (p.samples, p.sample_rate),
-        None => {
-            let (tts, lex) = (&cache.as_ref().expect("just loaded").1, &cache.as_ref().expect("just loaded").2);
-            generate(tts, model, lex, text, sid, rate)?
+        let mut cache = TTS.lock().unwrap_or_else(|e| e.into_inner());
+        if !load(&mut cache, app, model) {
+            return None;
         }
-    };
-    if pre {
-        *PRE.lock().unwrap_or_else(|e| e.into_inner()) =
-            Some(Prepared { text: text.into(), sid, rate: rate as f32, samples: audio.0.clone(), sample_rate: audio.1 });
+        let (_, tts, lex) = cache.as_ref().expect("just loaded");
+        generate(tts, model, lex, text, sid, rate)
     }
-    drop(cache); // the next verse may be prepared while this one plays
-    Some(audio)
 }
 
 #[tauri::command]
@@ -982,7 +924,7 @@ pub fn neural_remove(app: AppHandle, id: String) {
             let _ = fs::remove_file(dir.with_file_name(format!("{id}.{i}.part")));
         }
     }
-    *PRE.lock().unwrap_or_else(|e| e.into_inner()) = None;
+    cancel_all();
     *TTS.lock().unwrap_or_else(|e| e.into_inner()) = None;
     *BLUE.lock().unwrap_or_else(|e| e.into_inner()) = None;
     *POCKET.lock().unwrap_or_else(|e| e.into_inner()) = None;
@@ -1010,9 +952,119 @@ fn pieces(text: &str) -> Vec<(usize, usize, f32)> {
     out
 }
 
-/// True while a verse's later pieces are still being made: a coming verse's preparation waits, so
-/// it can't take the engine between them and leave a gap in the one being read.
-static PIECES: AtomicBool = AtomicBool::new(false);
+/// A verse to be read: its text cut into pieces (`pieces`), and the sound of each as the maker
+/// finishes it. Asked for ahead (`neural_prepare`) or when it's read (`neural_speak`); either way
+/// it's read from here, piece by piece, as soon as each is ready.
+struct Slot {
+    app: AppHandle,
+    model: &'static Model,
+    text: String,
+    sid: i32,
+    rate: f32,
+    cuts: Vec<(usize, usize, f32)>,
+    /// The pieces made so far, their sample rate, and whether making stopped (failed or cancelled).
+    made: Mutex<(Vec<Vec<f32>>, u32, bool)>,
+    ready: std::sync::Condvar,
+    cancelled: AtomicBool,
+}
+
+impl Slot {
+    fn new(app: AppHandle, model: &'static Model, text: String, sid: i32, rate: f64) -> Arc<Slot> {
+        let cuts = pieces(&text);
+        Arc::new(Slot {
+            app,
+            model,
+            text,
+            sid,
+            rate: rate as f32,
+            cuts,
+            made: Mutex::new((Vec::new(), 0, false)),
+            ready: std::sync::Condvar::new(),
+            cancelled: AtomicBool::new(false),
+        })
+    }
+    fn is(&self, text: &str, sid: i32, rate: f64) -> bool {
+        self.text == text && self.sid == sid && (self.rate - rate as f32).abs() < 1e-3
+    }
+    fn cancel(&self) {
+        self.cancelled.store(true, Ordering::SeqCst);
+        self.made.lock().unwrap_or_else(|e| e.into_inner()).2 = true;
+        self.ready.notify_all();
+    }
+}
+
+/// The verses waiting to be made, in order. One maker thread works through them, a whole verse
+/// at a time, so a verse being read never waits behind the next one's pieces.
+static QUEUE: Mutex<std::collections::VecDeque<Arc<Slot>>> = Mutex::new(std::collections::VecDeque::new());
+static QUEUED: std::sync::Condvar = std::sync::Condvar::new();
+/// The next verse, asked for ahead, and the verse being read.
+static NEXT: Mutex<Option<Arc<Slot>>> = Mutex::new(None);
+static READING: Mutex<Option<Arc<Slot>>> = Mutex::new(None);
+
+fn lock<T>(m: &Mutex<T>) -> std::sync::MutexGuard<'_, T> {
+    m.lock().unwrap_or_else(|e| e.into_inner())
+}
+
+/// Put a verse in the queue (at the front to be made first), starting the maker if need be.
+fn enqueue(slot: Arc<Slot>, front: bool) {
+    static MAKER: OnceLock<()> = OnceLock::new();
+    MAKER.get_or_init(|| {
+        std::thread::spawn(|| loop {
+            let slot = {
+                let mut q = lock(&QUEUE);
+                loop {
+                    if let Some(s) = q.pop_front() {
+                        break s;
+                    }
+                    q = QUEUED.wait(q).unwrap_or_else(|e| e.into_inner());
+                }
+            };
+            for &(a, b, _) in &slot.cuts {
+                if slot.cancelled.load(Ordering::SeqCst) {
+                    break;
+                }
+                let audio = synth(&slot.app, slot.model, &slot.text[a..b], slot.sid, slot.rate as f64);
+                let mut m = lock(&slot.made);
+                match audio {
+                    Some((samples, sr)) => {
+                        m.0.push(samples);
+                        m.1 = sr;
+                    }
+                    None => m.2 = true,
+                }
+                let stop = m.2;
+                drop(m);
+                slot.ready.notify_all();
+                if stop {
+                    break;
+                }
+            }
+            let mut m = lock(&slot.made);
+            m.2 = true; // nothing more will come
+            drop(m);
+            slot.ready.notify_all();
+        });
+    });
+    let mut q = lock(&QUEUE);
+    if front {
+        q.push_front(slot);
+    } else {
+        q.push_back(slot);
+    }
+    QUEUED.notify_one();
+}
+
+/// Stop making everything: queued, asked for ahead, and being read.
+fn cancel_all() {
+    for s in lock(&QUEUE).drain(..) {
+        s.cancel();
+    }
+    for m in [&NEXT, &READING] {
+        if let Some(s) = lock(m).take() {
+            s.cancel();
+        }
+    }
+}
 
 /// Speaks `text` in the neural voice `voice` ("neural:<model>:<sid>"), as utterance `id`.
 #[tauri::command]
@@ -1020,55 +1072,59 @@ pub fn neural_speak(app: AppHandle, id: u64, text: String, voice: String, rate: 
     let Some((model, sid)) = parse_voice(&voice) else { return };
     let gen = GEN.fetch_add(1, Ordering::SeqCst) + 1;
     PAUSED.store(false, Ordering::SeqCst);
-    // From now until this verse is made: the next verse's preparation, asked for at once, must not
-    // take the engine first.
-    PIECES.store(true, Ordering::SeqCst);
-    let app2 = app.clone();
+    // The verse asked for ahead, if this is it (usually made, or being made, by now); else make
+    // it first, before anything queued. Whatever else was asked for is no longer wanted.
+    let ahead = lock(&NEXT).take();
+    let slot = match ahead {
+        Some(s) if s.is(&text, sid, rate) => s,
+        other => {
+            if let Some(o) = other {
+                o.cancel();
+            }
+            let s = Slot::new(app.clone(), model, text.clone(), sid, rate);
+            enqueue(s.clone(), true);
+            s
+        }
+    };
+    if let Some(old) = lock(&READING).replace(slot.clone()) {
+        if !Arc::ptr_eq(&old, &slot) {
+            old.cancel();
+        }
+    }
     tauri::async_runtime::spawn_blocking(move || {
         let end = |app: &AppHandle| {
-            PIECES.store(false, Ordering::SeqCst);
             let _ = app.emit("tts", Event { id, kind: "end", char: 0, len: 0 });
         };
+        let current = || GEN.load(Ordering::SeqCst) == gen;
         let u16_at = |byte: usize| text[..byte].chars().map(|c| c.len_utf16()).sum::<usize>();
-        // The verse is usually already made (neural_prepare): play it without waiting. Otherwise
-        // (the first verse, or one jumped to) make its first piece, play it, and make the rest
-        // while it plays, each joined on as it's ready.
-        let mut cuts = pieces(&text);
-        let (first, sample_rate) = match prepared(&text, sid, rate) {
-            Some(p) => {
-                cuts = vec![(0, text.len(), 0.0)];
-                (p.samples, p.sample_rate)
-            }
-            None => match synth(&app2, model, &text[cuts[0].0..cuts[0].1], sid, rate, false) {
-                Some(a) => a,
-                None => return end(&app2),
-            },
-        };
-        let (tx, rx) = std::sync::mpsc::channel::<Option<Vec<f32>>>();
-        if cuts.len() > 1 {
-            let (app3, text3, rest) = (app2.clone(), text.clone(), cuts[1..].to_vec());
-            std::thread::spawn(move || {
-                for (a, b, _) in rest {
-                    if GEN.load(Ordering::SeqCst) != gen {
-                        break;
-                    }
-                    let audio = synth(&app3, model, &text3[a..b], sid, rate, false).map(|x| x.0);
-                    let failed = audio.is_none();
-                    if tx.send(audio).is_err() || failed {
-                        break;
-                    }
+        // Piece k's sound once made: Some(None) if it never will be, None while still waiting.
+        let piece = |k: usize, wait: bool| -> Option<Option<(Vec<f32>, u32)>> {
+            let mut m = lock(&slot.made);
+            loop {
+                if let Some(p) = m.0.get(k) {
+                    return Some(Some((p.clone(), m.1)));
                 }
-                PIECES.store(false, Ordering::SeqCst);
-            });
-        } else {
-            drop(tx);
-            PIECES.store(false, Ordering::SeqCst);
-        }
-        if GEN.load(Ordering::SeqCst) != gen {
+                if m.2 {
+                    return Some(None);
+                }
+                if !wait || !current() {
+                    return None;
+                }
+                m = slot.ready.wait_timeout(m, Duration::from_millis(20)).unwrap_or_else(|e| e.into_inner()).0;
+            }
+        };
+        let Some(Some((first, sample_rate))) = piece(0, true) else {
+            if current() {
+                end(&app);
+            }
+            return;
+        };
+        if !current() {
             return;
         }
-        let Some(handle) = speaker() else { return end(&app2) };
-        let Ok(sink) = rodio::Sink::try_new(handle) else { return end(&app2) };
+        let cuts = slot.cuts.clone();
+        let Some(handle) = speaker() else { return end(&app) };
+        let Ok(sink) = rodio::Sink::try_new(handle) else { return end(&app) };
         if std::env::var_os("TES_SCENE").is_some() {
             sink.set_volume(0.0); // screenshot mode reads in silence
         }
@@ -1091,19 +1147,19 @@ pub fn neural_speak(app: AppHandle, id: u64, text: String, voice: String, rate: 
             until.set(at + dur + gap);
         };
         queue(first, &mut timed, &sink);
-        *SINK.lock().unwrap_or_else(|e| e.into_inner()) = Some(Arc::new(sink));
-        let sink = SINK.lock().unwrap_or_else(|e| e.into_inner()).clone().expect("just set");
+        *lock(&SINK) = Some(Arc::new(sink));
+        let sink = lock(&SINK).clone().expect("just set");
         let more = std::cell::Cell::new(cuts.len() > 1); // pieces still to come
         // Join on whatever pieces are ready; false once there will be no more.
         let pump = |timed: &mut Vec<(usize, usize, f64, f64)>| {
             while more.get() {
-                match rx.try_recv() {
-                    Ok(Some(samples)) => {
+                match piece(timed.len(), false) {
+                    Some(Some((samples, _))) => {
                         queue(samples, timed, &sink);
                         more.set(timed.len() < cuts.len());
                     }
-                    Ok(None) | Err(std::sync::mpsc::TryRecvError::Disconnected) => more.set(false),
-                    Err(std::sync::mpsc::TryRecvError::Empty) => break,
+                    Some(None) => more.set(false),
+                    None => break,
                 }
             }
             more.get()
@@ -1111,7 +1167,7 @@ pub fn neural_speak(app: AppHandle, id: u64, text: String, voice: String, rate: 
         // The word clock: each word's moment, guessed from where its letters sit in its piece.
         for (at, len) in words(&text) {
             // Wait for the piece the word is in, if it isn't made yet.
-            let piece = loop {
+            let found = loop {
                 pump(&mut timed);
                 if let Some(p) = timed.iter().find(|p| at >= p.0 && at < p.1.max(p.0 + 1)) {
                     break Some(*p);
@@ -1119,15 +1175,15 @@ pub fn neural_speak(app: AppHandle, id: u64, text: String, voice: String, rate: 
                 if !more.get() {
                     break None;
                 }
-                if GEN.load(Ordering::SeqCst) != gen {
+                if !current() {
                     return;
                 }
                 std::thread::sleep(Duration::from_millis(10));
             };
-            let Some((from, to, start, dur)) = piece else { break };
+            let Some((from, to, start, dur)) = found else { break };
             let due = started + Duration::from_secs_f64(start + dur * (at - from) as f64 / (to - from).max(1) as f64);
             while Instant::now() < due {
-                if GEN.load(Ordering::SeqCst) != gen {
+                if !current() {
                     return;
                 }
                 while PAUSED.load(Ordering::SeqCst) {
@@ -1136,12 +1192,12 @@ pub fn neural_speak(app: AppHandle, id: u64, text: String, voice: String, rate: 
                 pump(&mut timed);
                 std::thread::sleep(Duration::from_millis(10));
             }
-            let _ = app2.emit("tts", Event { id, kind: "word", char: at, len });
+            let _ = app.emit("tts", Event { id, kind: "word", char: at, len });
         }
         // The end, once every piece has played (or the sink has gone).
         loop {
             let going = pump(&mut timed);
-            if GEN.load(Ordering::SeqCst) != gen || (!going && sink.empty()) {
+            if !current() || (!going && sink.empty()) {
                 break;
             }
             if !going && started.elapsed().as_secs_f64() > until.get() + 2.0 {
@@ -1149,8 +1205,8 @@ pub fn neural_speak(app: AppHandle, id: u64, text: String, voice: String, rate: 
             }
             std::thread::sleep(Duration::from_millis(30));
         }
-        if GEN.load(Ordering::SeqCst) == gen {
-            end(&app2);
+        if current() {
+            end(&app);
         }
     });
 }
@@ -1162,40 +1218,41 @@ pub fn neural_warm(app: AppHandle, voice: String) {
     let Some((model, _)) = parse_voice(&voice) else { return };
     tauri::async_runtime::spawn_blocking(move || {
         if model.pocket {
-            load_pocket(&mut POCKET.lock().unwrap_or_else(|e| e.into_inner()), &app, model);
+            load_pocket(&mut lock(&POCKET), &app, model);
         } else if model.blue {
-            load_blue(&mut BLUE.lock().unwrap_or_else(|e| e.into_inner()), &app, model);
+            load_blue(&mut lock(&BLUE), &app, model);
         } else {
-            load(&mut TTS.lock().unwrap_or_else(|e| e.into_inner()), &app, model);
+            load(&mut lock(&TTS), &app, model);
         }
     });
 }
 
-/// Generate the audio for a coming verse now, while the current one plays, so `neural_speak`
-/// finds it ready. The page asks for the next verse right after starting this one.
+/// Make a coming verse now, while the current one plays, so `neural_speak` finds it ready. The
+/// page asks for the next verse right after starting this one. It's queued behind the verse being
+/// read, so it never takes the engine from that one's pieces.
 #[tauri::command]
 pub fn neural_prepare(app: AppHandle, text: String, voice: String, rate: f64) {
     let Some((model, sid)) = parse_voice(&voice) else { return };
-    if PRE
-        .lock()
-        .unwrap_or_else(|e| e.into_inner())
-        .as_ref()
-        .is_some_and(|p| p.text == text && p.sid == sid && (p.rate - rate as f32).abs() < 1e-3)
-    {
-        return; // already waiting
+    let mut next = lock(&NEXT);
+    if next.as_ref().is_some_and(|s| s.is(&text, sid, rate)) {
+        return; // already asked for
     }
-    tauri::async_runtime::spawn_blocking(move || {
-        // Not while the verse being read still has pieces to make: they come first.
-        while PIECES.load(Ordering::SeqCst) {
-            std::thread::sleep(Duration::from_millis(20));
-        }
-        synth(&app, model, &text, sid, rate, true);
-    });
+    if let Some(old) = next.take() {
+        old.cancel();
+    }
+    let s = Slot::new(app, model, text, sid, rate);
+    *next = Some(s.clone());
+    drop(next);
+    enqueue(s, false);
 }
 
 #[tauri::command]
 pub fn neural_stop() {
     GEN.fetch_add(1, Ordering::SeqCst);
+    // Not the verse asked for ahead: the page stops before reading each verse, the next included.
+    if let Some(s) = lock(&READING).take() {
+        s.cancel();
+    }
     PAUSED.store(false, Ordering::SeqCst);
     if let Some(sink) = SINK.lock().unwrap_or_else(|e| e.into_inner()).as_ref() {
         sink.stop();
@@ -1251,7 +1308,7 @@ pub async fn neural_export(app: AppHandle, text: String, voice: String, rate: f6
     .and_then(|p| p.into_path().ok())
     .ok_or_else(|| "cancelled".to_string())?;
     // The same synth the player uses, so the file is exactly what listening hears.
-    let audio = tauri::async_runtime::spawn_blocking(move || synth(&app, model, &text, sid, rate, false))
+    let audio = tauri::async_runtime::spawn_blocking(move || synth(&app, model, &text, sid, rate))
         .await
         .ok()
         .flatten()
