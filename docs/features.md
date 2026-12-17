@@ -107,13 +107,24 @@ It works the same on Windows, except:
 
 - **Language**, in [Settings](app:settings#appearance), switches the interface between English and fifty-five other
   languages — every language a Bible in your library is written in. Each is listed in its own script — Español, 简体中文, العربية, עברית — so you always find yours.
-- All of them are fully translated.
+- All of them are fully translated, but most haven't yet been read through by someone who speaks the language, so
+  some wording may be odd or wrong. The menu marks those "not yet checked".
 - Book names in the sidebar, the reader and the pickers show in the interface language: 創世記 in Japanese, Бытие in Russian.
 - Changing language also switches the default translation to that language's most-used Bible, when your library has one.
 - العربية (Arabic), עברית (Hebrew) and ܣܘܪܝܝܐ (Syriac) read right to left: the whole layout mirrors, while each Bible keeps its own direction.
 - Beyond the default Bible the interface language changes nothing else. Bibles, commentaries and journals show in their own languages whatever
   the interface speaks, and your writing is never translated.
 - The help guides, the Mac's app menu and the phone app are English for now.
+
+## Help check a translation
+
+If you speak one of the languages, you can help others read the app in it.
+
+- Read through the app in your language and note anything wrong, unclear or unnatural.
+- Send the corrections in a [GitHub issue](https://github.com/waynetd777/two-edged-sword/issues/new): say the
+  language, where the text appears, what it says and what it should say. A list or a screenshot is fine.
+- If you know GitHub, you can change the dictionary yourself, `src/lang/<code>.ts` (`de.ts` for German), in a pull request.
+- Once someone has read a whole language through, its "not yet checked" mark comes off, with their name if they'd like.
 
 ## Settings
 

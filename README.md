@@ -110,6 +110,7 @@ app's Library afterwards.
 - **Quiet time** plans, with worship songs chosen for the day and a daily reminder. Songs can be chosen for any chapter too.
 - **Fifty-six interface languages**, from English to 简体中文, العربية and עברית (right to left); book names and
   section headings follow the language you choose, and changing language opens that language's most-used Bible.
+  Most haven't yet been checked by a speaker: if you speak one, [please help](docs/features.md#help-check-a-translation).
 - **Build more modules** from free sources, such as the Targums, the Talmud and Beza's Greek New Testament.
 - **KJV History**: the manuscripts and editions behind the KJV, and which of them you have.
 
