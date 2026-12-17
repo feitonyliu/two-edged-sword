@@ -448,7 +448,11 @@ function CommentaryTab(p: Props & { vref: Ref }) {
             }}
           >
             {short(c)}
-            {c.range && rangeLabel(c.range, at.chapter) && <span className="n">{rangeLabel(c.range, at.chapter)}</span>}
+            {c.range && rangeLabel(c.range, at.chapter) && (
+              <span className="n" dir="ltr">
+                {rangeLabel(c.range, at.chapter)}
+              </span>
+            )}
           </button>
         ))}
         {others.length > 0 && (

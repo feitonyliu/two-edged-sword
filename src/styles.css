@@ -158,8 +158,13 @@ textarea,
   grid-template-columns: minmax(0, 1fr);
 }
 /* Without the sidebar the window's traffic lights sit over the top bar: leave them room. */
-.mac .shell.nosidebar .topbar {
+html.mac:not([dir="rtl"]) .shell.nosidebar .topbar {
   padding-inline-start: 84px;
+}
+/* Right to left the sidebar moves to the right, but the traffic lights stay at the top left, over
+   the top bar's end, with the sidebar shown or not. */
+html.mac[dir="rtl"] .shell .topbar {
+  padding-inline-end: 84px;
 }
 .main {
   display: flex;
@@ -655,6 +660,13 @@ svg.i.sm {
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--muted);
+}
+/* Shortcut chips read left to right in every language: ⌘K, never K⌘. */
+.kbd,
+.kbd-plain,
+.nav .k {
+  direction: ltr;
+  unicode-bidi: isolate;
 }
 .kbd {
   font-size: 11px;

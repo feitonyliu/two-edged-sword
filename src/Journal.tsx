@@ -347,7 +347,9 @@ export function JournalScreen({
             <button className="btn primary" type="button" style={{ marginInlineStart: "auto" }} onClick={create}>
               <Icon name="plus" />
               {t("New entry")}
-              <span style={{ opacity: 0.75 }}>{shortcut("⌘N")}</span>
+              <span className="kbd-plain" style={{ opacity: 0.75 }}>
+                {shortcut("⌘N")}
+              </span>
             </button>
           </div>
           <label className="field" style={{ margin: "0 4px" }}>

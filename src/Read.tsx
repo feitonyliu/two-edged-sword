@@ -633,10 +633,10 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
             </h1>
             {pill && <span style={{ alignSelf: "center" }}>{pill}</span>}
             <span style={{ color: "var(--muted)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis", maxWidth: "100%" }}>
-              {bmod?.title ?? bible} · {pn(verses.length, "{n} verse", "{n} verses")}
+              <bdi>{bmod?.title ?? bible}</bdi> · {pn(verses.length, "{n} verse", "{n} verses")}
             </span>
           </div>
-          <div style={{ display: "flex", alignItems: "center", gap: 8, marginLeft: "auto" }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 8, marginInlineStart: "auto" }}>
             {/* The favourite translations from Settings, one click away (for this session, like the Bible picker). */}
             {favs.length > 0 && (
               <div className="seg" role="group" aria-label={t("Favourite translations")}>

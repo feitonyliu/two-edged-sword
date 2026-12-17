@@ -135,7 +135,7 @@ function SwordParts() {
 export function Wordmark() {
   const id = useId().replace(/:/g, "");
   return (
-    <svg className="wordmark" viewBox="0 0 172 58" role="img" aria-label="Two-edged Sword">
+    <svg className="wordmark" viewBox="0 0 172 58" role="img" aria-label="Two-edged Sword" direction="ltr">
       <defs>
         <linearGradient id={`g${id}`} x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" style={{ stopColor: "var(--wm-1)" }} />
