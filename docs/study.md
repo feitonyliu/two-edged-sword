@@ -16,6 +16,7 @@ Compare shows any number of translations side by side, verse by verse.
   words are marked where they differ from the second.
 - **Same as** under a verse means it reads exactly as the first column does.
 - **Strong's numbers** shows them for the Bibles that have them.
+- **Listen** (Space or ⌘P) reads the first column aloud, from the verse you selected.
 - Click a word to look it up.
 - ← and → turn the page.
 
@@ -52,3 +53,7 @@ In its search box, type a Strong's number, an English word ("love") or a transli
 - **In context** marks the word in each verse. Click a book's bar to list only that book's verses.
 - **Related words** are the words the entry points to.
 - **In your library** lists dictionary articles, in your dictionaries' order.
+
+The globe beside a Strong's number opens that word's page on Blue Letter Bible: native-speaker
+audio, etymology and every dictionary entry. The same link is on the word card that opens when you
+click a word while reading.

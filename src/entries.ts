@@ -100,10 +100,13 @@ const p2 = (n: number) => String(n).padStart(2, "0");
 // The dates are put together here rather than by the system, which words them a little differently
 // from one device to the next ("Tuesday, 6 October" on some): the same entry reads the same everywhere.
 
-/** An entry's date in a list, under its month's heading: "Sat 12 Dec". */
-export const entryListDate = (created: string) => {
+/** An entry's date in a list, under its month's heading: "Sat 12 Dec". `locale` words it in an interface
+ *  language (the desktop passes its own); without it, English, the same on every device. */
+export const entryListDate = (created: string, locale?: string) => {
   const d = new Date(created);
-  return isNaN(d.getTime()) ? created.slice(0, 10) : `${DAYS[d.getDay()].slice(0, 3)} ${d.getDate()} ${MONTHS[d.getMonth()].slice(0, 3)}`;
+  if (isNaN(d.getTime())) return created.slice(0, 10);
+  if (locale) return d.toLocaleDateString(locale, { weekday: "short", day: "numeric", month: "short" });
+  return `${DAYS[d.getDay()].slice(0, 3)} ${d.getDate()} ${MONTHS[d.getMonth()].slice(0, 3)}`;
 };
 
 /** An entry's date where there's no month over it (a search's results): "12 December 2026". */

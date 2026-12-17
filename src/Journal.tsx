@@ -9,6 +9,7 @@ import { fmtRef, parseRef, Ref } from "./bible";
 import { plainText, wordRangeAt } from "./esword";
 import { escHtml, followWord } from "./dom";
 import { Icon } from "./icons";
+import { intlLocale, pn, t } from "./i18n";
 import { HL_PAINT, htmlToMd, mdPlain, mdToHtml } from "./md";
 import { HighlightsButton, HL_DOT, hlLabel } from "./Read";
 import { SearchField, Topbar } from "./Shell";
@@ -89,9 +90,9 @@ const EntryRow = memo(function EntryRow({ e, selected, onSelect }: { e: JournalE
         boxShadow: selected ? "inset 0 0 0 1px var(--ring)" : undefined,
       }}
     >
-      <b style={{ fontSize: 13.5 }}>{e.title || JOURNAL_TEXT.untitled}</b>
+      <b style={{ fontSize: 13.5 }}>{e.title || t(JOURNAL_TEXT.untitled)}</b>
       <span className="n">
-        {entryListDate(e.created)}
+        {entryListDate(e.created, intlLocale())}
         {e.verses.length ? ` · ${e.verses.join(", ")}` : ""}
       </span>
       <span
@@ -195,7 +196,10 @@ export function JournalScreen({
       try {
         await p;
         setSaved(
-          `Saved to Me. Journal - ${e.created.slice(0, 7)}.md · ${new Date().toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" })}`,
+          t("Saved to {file} · {time}", {
+            file: `Me. Journal - ${e.created.slice(0, 7)}.md`,
+            time: new Date().toLocaleTimeString(intlLocale(), { hour: "2-digit", minute: "2-digit" }),
+          }),
         );
         setErr(null);
       } catch (x) {
@@ -220,7 +224,7 @@ export function JournalScreen({
   };
   const remove = async () => {
     if (!cur) return;
-    if (!(await confirmDelete(`“${cur.title || "Untitled"}”`))) return;
+    if (!(await confirmDelete(`“${cur.title || t("Untitled")}”`))) return;
     const cancelled = pendingSave.current?.id === cur.id ? pendingSave.current : null;
     if (cancelled) {
       window.clearTimeout(saveTimer.current);
@@ -287,8 +291,12 @@ export function JournalScreen({
             <button
               className={`ibtn ${listening && !player.state.paused ? "on" : ""}`}
               type="button"
-              aria-label="Listen"
-              title={shortcut(listening ? `${player.state.paused ? "Play" : "Pause"} (Space · ⌘P)` : "Listen to this entry (⌘P)")}
+              aria-label={t("Listen")}
+              title={shortcut(
+                listening
+                  ? t("{state} (Space · ⌘P)", { state: player.state.paused ? t("Play") : t("Pause") })
+                  : t("Listen to this entry (⌘P)"),
+              )}
               disabled={!cur?.body.trim()}
               onClick={listen}
             >
@@ -297,8 +305,8 @@ export function JournalScreen({
             <button
               className={`ibtn ${focus ? "on" : ""}`}
               type="button"
-              aria-label="Focus mode"
-              title={focus ? "Leave focus mode (Esc)" : shortcut("Focus mode (⌘.)")}
+              aria-label={t("Focus mode")}
+              title={focus ? t("Leave focus mode (Esc)") : shortcut(t("Focus mode (⌘.)"))}
               onClick={() => setFocus(!focus)}
             >
               <Icon name="focus" />
@@ -327,7 +335,7 @@ export function JournalScreen({
         <div
           style={{
             display: focus ? "none" : "flex",
-            borderRight: "1px solid var(--border)",
+            borderInlineEnd: "1px solid var(--border)",
             padding: "14px 12px 0",
             flexDirection: "column",
             gap: 10,
@@ -335,10 +343,11 @@ export function JournalScreen({
           }}
         >
           <div style={{ display: "flex", alignItems: "center", gap: 8, padding: "0 4px" }}>
-            <h1 style={{ margin: 0, font: "500 26px/1.2 var(--display)" }}>Journal</h1>
-            <button className="btn primary" type="button" style={{ marginLeft: "auto" }} onClick={create}>
+            <h1 style={{ margin: 0, font: "500 26px/1.2 var(--display)" }}>{t("Journal")}</h1>
+            <button className="btn primary" type="button" style={{ marginInlineStart: "auto" }} onClick={create}>
               <Icon name="plus" />
-              New entry<span style={{ opacity: 0.75 }}>{shortcut("⌘N")}</span>
+              {t("New entry")}
+              <span style={{ opacity: 0.75 }}>{shortcut("⌘N")}</span>
             </button>
           </div>
           <label className="field" style={{ margin: "0 4px" }}>
@@ -353,15 +362,15 @@ export function JournalScreen({
                   setFilter("");
                 }
               }}
-              placeholder={JOURNAL_TEXT.filter}
-              aria-label={JOURNAL_TEXT.filterLabel}
+              placeholder={t(JOURNAL_TEXT.filter)}
+              aria-label={t(JOURNAL_TEXT.filterLabel)}
             />
             <ClearButton show={!!filter} onClear={() => setFilter("")} />
           </label>
           {tags.length > 0 && (
             <div style={{ display: "flex", gap: 5, padding: "0 4px", flexWrap: "wrap" }}>
               <button type="button" className={`chip ${!tag ? "on" : ""}`} onClick={() => setTag(null)}>
-                {JOURNAL_TEXT.allTags}
+                {t(JOURNAL_TEXT.allTags)}
               </button>
               {shownTags.map((t) => (
                 <button key={t} type="button" className={`chip ${tag === t ? "on" : ""}`} onClick={() => setTag(tag === t ? null : t)}>
@@ -370,7 +379,7 @@ export function JournalScreen({
               ))}
               {tags.length > 5 && (
                 <button type="button" className="chip" onClick={() => setAllTags(!allTags)}>
-                  {allTags ? "Fewer" : `+${tags.length - 5} more`}
+                  {allTags ? t("Fewer") : t("+{n} more", { n: tags.length - 5 })}
                 </button>
               )}
             </div>
@@ -378,7 +387,7 @@ export function JournalScreen({
           <div className="scroll" style={{ flexGrow: 1, paddingBottom: 20 }}>
             {!entries.length && (
               <div className="empty">
-                {app.journal.length ? JOURNAL_TEXT.noMatch : "No entries yet. Start one with New entry, or press N on a verse."}
+                {app.journal.length ? t(JOURNAL_TEXT.noMatch) : t("No entries yet. Start one with New entry, or press N on a verse.")}
               </div>
             )}
             {entries.map((e) => {
@@ -413,7 +422,7 @@ export function JournalScreen({
             listedLabel={listedLabel}
           />
         ) : (
-          <div className="empty">Choose an entry, or start a new one.</div>
+          <div className="empty">{t("Choose an entry, or start a new one.")}</div>
         )}
       </div>
       {printing && <PrintDialog current={cur} listed={entries} listedLabel={listedLabel} onClose={() => setPrinting(false)} />}
@@ -539,7 +548,7 @@ function Editor({
       s.addRange(saved_range.current);
     }
     if (!s || s.isCollapsed || !ed.current?.contains(s.anchorNode)) {
-      if (!picking) app.toast("Select the text to highlight");
+      if (!picking) app.toast(t("Select the text to highlight"));
       return;
     }
     document.execCommand("hiliteColor", false, HL_PAINT[c ?? "none"]);
@@ -576,7 +585,7 @@ function Editor({
     const root = ed.current;
     if (!root) return;
     if (reading) {
-      app.toast("Stop the reading to add this to the entry");
+      app.toast(t("Stop the reading to add this to the entry"));
       return;
     }
     root.focus();
@@ -676,7 +685,9 @@ function Editor({
         ask={ask}
         setAsk={setAsk}
         onReveal={() =>
-          revealItemInDir(`${app.journalDir}/Me. Journal - ${entry.created.slice(0, 7)}.md`).catch(() => app.toast("Save the entry first"))
+          revealItemInDir(`${app.journalDir}/Me. Journal - ${entry.created.slice(0, 7)}.md`).catch(() =>
+            app.toast(t("Save the entry first")),
+          )
         }
         onPrint={onPrint}
         onDelete={onDelete}
@@ -691,17 +702,17 @@ function Editor({
         >
           <div style={{ display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
             <span className="label">{entryLongDate(entry.created)}</span>
-            <span style={{ marginLeft: "auto", display: "flex", gap: 5, flexWrap: "wrap" }}>
-              {entry.tags.map((t) => (
+            <span style={{ marginInlineStart: "auto", display: "flex", gap: 5, flexWrap: "wrap" }}>
+              {entry.tags.map((g) => (
                 <button
-                  key={t}
+                  key={g}
                   type="button"
                   className="chip"
-                  title={JOURNAL_TEXT.removeTag}
+                  title={t(JOURNAL_TEXT.removeTag)}
                   disabled={reading}
-                  onClick={() => onChange({ tags: entry.tags.filter((x) => x !== t) })}
+                  onClick={() => onChange({ tags: entry.tags.filter((x) => x !== g) })}
                 >
-                  #{t}
+                  #{g}
                   <Icon name="x" size={11} />
                 </button>
               ))}
@@ -718,8 +729,8 @@ function Editor({
                 ed.current?.focus();
               }
             }}
-            placeholder={JOURNAL_TEXT.title}
-            aria-label={JOURNAL_TEXT.title}
+            placeholder={t(JOURNAL_TEXT.title)}
+            aria-label={t(JOURNAL_TEXT.title)}
             style={{
               border: 0,
               outline: 0,
@@ -730,7 +741,7 @@ function Editor({
             }}
           />
           <div style={{ display: "flex", gap: 6, flexWrap: "wrap", alignItems: "center" }}>
-            <span className="n">{entry.verses.length ? JOURNAL_TEXT.linked : JOURNAL_TEXT.notLinked}</span>
+            <span className="n">{entry.verses.length ? t(JOURNAL_TEXT.linked) : t(JOURNAL_TEXT.notLinked)}</span>
             {entry.verses.map((v) => {
               const to = linkTarget(v, app.lib?.modules ?? []);
               return (
@@ -754,7 +765,7 @@ function Editor({
                     className="ibtn"
                     type="button"
                     disabled={reading}
-                    aria-label={JOURNAL_TEXT.unlink(v)}
+                    aria-label={t("Unlink {ref}", { ref: v })}
                     style={{ width: 16, height: 16 }}
                     onClick={() => onChange({ verses: entry.verses.filter((x) => x !== v) })}
                   >
@@ -808,7 +819,7 @@ function Editor({
                 e.preventDefault();
                 document.execCommand("insertText", false, e.clipboardData.getData("text/plain"));
               }}
-              data-placeholder={JOURNAL_TEXT.write}
+              data-placeholder={t(JOURNAL_TEXT.write)}
               style={{ font: "400 calc(var(--read-size) - 2px)/1.7 var(--serif)", outline: "none", minHeight: 300 }}
             />
             {/* After the editor: drawn over a quote's card, under the words (styles.css, .editor blockquote). */}
@@ -827,7 +838,7 @@ function Editor({
               }}
             >
               <Icon name="chat" />
-              Stuck? Ask for a prompt to start
+              {t("Stuck? Ask for a prompt to start")}
             </button>
           )}
         </article>
@@ -845,11 +856,11 @@ function Editor({
           fontSize: 12,
         }}
       >
-        <span>{JOURNAL_TEXT.words(words)}</span>
+        <span>{pn(words, "{n} word", "{n} words")}</span>
         {entry.verses.length > 0 && (
           <>
             <span>·</span>
-            <span>Shows beside {entry.verses.join(", ")} in Read</span>
+            <span>{t("Shows beside {refs} in Read", { refs: entry.verses.join(", ") })}</span>
           </>
         )}
       </div>
@@ -869,11 +880,11 @@ function Editor({
       {verseAt && (
         <RefPrompt
           anchor={verseAt}
-          label="Insert a verse"
+          label={t("Insert a verse")}
           onClose={() => setVerseAt(null)}
-          onSubmit={async (t) => {
-            const ok = await insertVerse(t).catch((e) => {
-              app.toast(`Couldn't insert the verse: ${e}`);
+          onSubmit={async (q) => {
+            const ok = await insertVerse(q).catch((e) => {
+              app.toast(t("Couldn't insert the verse: {error}", { error: String(e) }));
               return null;
             });
             if (ok) setVerseAt(null);
@@ -884,10 +895,10 @@ function Editor({
       {linkAt && (
         <RefPrompt
           anchor={linkAt}
-          label="Link a verse to this entry"
+          label={t("Link a verse to this entry")}
           onClose={() => setLinkAt(null)}
-          onSubmit={async (t) => {
-            const r = parseRef(t);
+          onSubmit={async (q) => {
+            const r = parseRef(q);
             if (!r) return false;
             const s = fmtRef(r);
             if (!entry.verses.includes(s)) onChange({ verses: withLink(entry.verses, s) });
@@ -981,9 +992,9 @@ function Toolbar({
   return (
     <div
       role="toolbar"
-      aria-label="Formatting"
+      aria-label={t("Formatting")}
       aria-disabled={reading}
-      title={reading ? "Being read aloud: stop or close the player to edit" : undefined}
+      title={reading ? t("Being read aloud: stop or close the player to edit") : undefined}
       style={{
         display: "flex",
         alignItems: "center",
@@ -999,8 +1010,8 @@ function Toolbar({
       <button
         className="ibtn"
         type="button"
-        aria-label="Heading"
-        title="Heading"
+        aria-label={t("Heading")}
+        title={t("Heading")}
         style={{ font: "600 14px var(--display)", color: "var(--text)" }}
         onClick={() => cmd("formatBlock", "h3")}
       >
@@ -1009,8 +1020,8 @@ function Toolbar({
       <button
         className="ibtn"
         type="button"
-        aria-label="Bold"
-        title={shortcut("Bold ⌘B")}
+        aria-label={t("Bold")}
+        title={shortcut(t("Bold ⌘B"))}
         style={{ fontWeight: 700, color: "var(--text)" }}
         onClick={() => cmd("bold")}
       >
@@ -1019,8 +1030,8 @@ function Toolbar({
       <button
         className="ibtn"
         type="button"
-        aria-label="Italic"
-        title={shortcut("Italic ⌘I")}
+        aria-label={t("Italic")}
+        title={shortcut(t("Italic ⌘I"))}
         style={{ fontStyle: "italic", fontFamily: "var(--serif)", color: "var(--text)" }}
         onClick={() => cmd("italic")}
       >
@@ -1029,8 +1040,8 @@ function Toolbar({
       <button
         className="ibtn"
         type="button"
-        aria-label={`Highlight: ${hlLabel(hlLast, names)}`}
-        title={`Highlight (${hlLabel(hlLast, names)})`}
+        aria-label={t("Highlight: {colour}", { colour: hlLabel(hlLast, names) })}
+        title={t("Highlight ({colour})", { colour: hlLabel(hlLast, names) })}
         style={{ flexDirection: "column", gap: 1, color: "var(--text)" }}
         onClick={() => highlight(hlLast)}
       >
@@ -1040,9 +1051,9 @@ function Toolbar({
       <button
         className="ibtn"
         type="button"
-        aria-label="Highlight colour"
-        title="Highlight colour"
-        style={{ width: 16, marginLeft: -2 }}
+        aria-label={t("Highlight colour")}
+        title={t("Highlight colour")}
+        style={{ width: 16, marginInlineStart: -2 }}
         onClick={(e) => {
           remember();
           setHlAt(e.currentTarget.getBoundingClientRect());
@@ -1052,20 +1063,20 @@ function Toolbar({
       </button>
       <HighlightsButton />
       <span style={{ width: 1, height: 18, background: "var(--border)", margin: "0 4px" }} />
-      <button className="ibtn" type="button" aria-label="Bulleted list" onClick={() => cmd("insertUnorderedList")}>
+      <button className="ibtn" type="button" aria-label={t("Bulleted list")} onClick={() => cmd("insertUnorderedList")}>
         <Icon name="list" />
       </button>
-      <button className="ibtn" type="button" aria-label="Numbered list" onClick={() => cmd("insertOrderedList")}>
+      <button className="ibtn" type="button" aria-label={t("Numbered list")} onClick={() => cmd("insertOrderedList")}>
         <Icon name="olist" />
       </button>
-      <button className="ibtn" type="button" aria-label="Quote" onClick={() => cmd("formatBlock", "blockquote")}>
+      <button className="ibtn" type="button" aria-label={t("Quote")} onClick={() => cmd("formatBlock", "blockquote")}>
         <Icon name="quote" />
       </button>
       <button
         className="ibtn"
         type="button"
-        aria-label="Plain paragraph"
-        title="Plain paragraph"
+        aria-label={t("Plain paragraph")}
+        title={t("Plain paragraph")}
         onClick={() => cmd("formatBlock", "p")}
         style={{ fontSize: 12, color: "var(--text)" }}
       >
@@ -1082,23 +1093,29 @@ function Toolbar({
         }}
       >
         <Icon name="read" />
-        Insert verse
+        {t("Insert verse")}
       </button>
       <button className="btn small" type="button" style={{ border: 0 }} onClick={(e) => setLinkAt(e.currentTarget.getBoundingClientRect())}>
         <Icon name="link" />
-        Link verse
+        {t("Link verse")}
       </button>
       <button className="btn small" type="button" style={{ border: 0 }} onClick={(e) => onTag(e.currentTarget.getBoundingClientRect())}>
         <Icon name="plus" />
-        Tag
+        {t("Tag")}
       </button>
       <span style={{ width: 1, height: 18, background: "var(--border)", margin: "0 4px" }} />
-      <button className="ibtn" type="button" aria-label="Find and replace" title={shortcut("Find ⌘F · Replace ⌥⌘F")} onClick={onFind}>
+      <button
+        className="ibtn"
+        type="button"
+        aria-label={t("Find and replace")}
+        title={shortcut(t("Find ⌘F · Replace ⌥⌘F"))}
+        onClick={onFind}
+      >
         <Icon name="search" />
       </button>
       <div
         style={{
-          marginLeft: "auto",
+          marginInlineStart: "auto",
           display: "flex",
           alignItems: "center",
           gap: 6,
@@ -1117,13 +1134,19 @@ function Toolbar({
             )}
       </div>
       <span style={{ width: 1, height: 18, background: "var(--border)", margin: "0 4px 0 10px" }} />
-      <button className="ibtn" type="button" aria-label={`Show in ${FILES_APP}`} title={`Show in ${FILES_APP}`} onClick={onReveal}>
+      <button
+        className="ibtn"
+        type="button"
+        aria-label={t("Show in {app}", { app: FILES_APP })}
+        title={t("Show in {app}", { app: FILES_APP })}
+        onClick={onReveal}
+      >
         <Icon name="finder" />
       </button>
-      <button className="ibtn" type="button" aria-label="Print" title="Print or save as PDF" onClick={onPrint}>
+      <button className="ibtn" type="button" aria-label={t("Print")} title={t("Print or save as PDF")} onClick={onPrint}>
         <Icon name="print" />
       </button>
-      <button className="ibtn" type="button" aria-label="Delete entry" title="Delete entry" onClick={onDelete}>
+      <button className="ibtn" type="button" aria-label={t("Delete entry")} title={t("Delete entry")} onClick={onDelete}>
         <Icon name="trash" />
       </button>
       {canAsk && (
@@ -1131,7 +1154,7 @@ function Toolbar({
           <span style={{ width: 1, height: 18, background: "var(--border)", margin: "0 4px" }} />
           <button className={`btn small ${ask ? "on" : ""}`} type="button" onClick={() => setAsk(!ask)}>
             <Icon name="chat" />
-            Ask
+            {t("Ask")}
           </button>
         </>
       )}

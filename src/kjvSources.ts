@@ -739,20 +739,31 @@ export function libraryCounts(bibles: Bib[]) {
   };
 }
 
-/** Under the heading: what the diagram shows and how much of it is in the library. `after` is how the
- *  Bibles since are laid out, which differs between a tree and a list. */
-export function historyIntro(view: View, bibles: Bib[], after: string): string {
+/** A translate function (src/i18n's t), so shared sentences can be put in the interface language at the call site. */
+export type Tr = (key: string, params?: Record<string, string | number>) => string;
+
+/** Under the heading: what the diagram shows and how much of it is in the library. `tr` puts the sentence in
+ *  the interface language (the desktop passes its t); without it, English. */
+export function historyIntro(view: View, bibles: Bib[], tr: Tr = (k) => k): string {
   const n = libraryCounts(bibles);
   return view === "before"
-    ? `The translators worked from printed editions, each resting on manuscript traditions. ${n.have} of ${ALL.length} are in your library, and the closest equivalent of ${n.near} more.`
-    : `${after} ${n.later} of ${LATER.length} are in your library.`;
+    ? tr(
+        "The translators worked from printed editions, each resting on manuscript traditions. {have} of {total} are in your library, and the closest equivalent of {near} more. Hover a card for its line of descent; click a chip to read it, or a “vs” chip to compare two side by side.",
+        { have: n.have, total: ALL.length, near: n.near },
+      )
+    : tr(
+        "By family, oldest on the left; each line runs from a Bible to one revised from it. {have} of {total} are in your library. Hover a card for its line of descent; click a chip to read it, or a “vs” chip to compare two side by side.",
+        { have: n.later, total: LATER.length },
+      );
 }
 
 /** Where a Bible can't be compared yet: "With it and the Geneva Bible or the King James Version in your library, compare them here." */
-export const compareHint = (s: Source) =>
-  `With it and ${compareTargets(s)
-    .map((x) => the(x.name))
-    .join(" or ")} in your library, compare them here.`;
+export const compareHint = (s: Source, tr: Tr = (k) => k) =>
+  tr("With it and {names} in your library, compare them here.", {
+    names: compareTargets(s)
+      .map((x) => the(x.name))
+      .join(" or "),
+  });
 
 /** A card and everything it came from and led to: its line of descent, lit in the tree. */
 export function lineOfDescent(edges: [string, string][], id: string): Set<string> {

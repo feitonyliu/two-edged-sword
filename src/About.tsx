@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later. See LICENSE in the project root.
 import { CSSProperties, useState } from "react";
 import { LibrarySource } from "./api";
+import { t } from "./i18n";
 import { ImageViewer } from "./ImageViewer";
 
 // A module's terms and its About's cover are found the same way on the phone (modules.ts).
@@ -17,8 +18,8 @@ export function Cover({ src, title, width = 84 }: { src: string; title: string; 
     <>
       <img
         src={src}
-        alt={`The cover of ${title}`}
-        title="Click to enlarge"
+        alt={t("The cover of {title}", { title })}
+        title={t("Click to enlarge")}
         className="zoomable"
         onClick={() => setBig(true)}
         style={{
