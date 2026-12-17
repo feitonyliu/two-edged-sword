@@ -1076,6 +1076,7 @@ pub fn run() {
             neural::neural_remove,
             neural::neural_speak,
             neural::neural_prepare,
+            neural::neural_warm,
             neural::neural_stop,
             neural::neural_pause,
             neural::neural_export,

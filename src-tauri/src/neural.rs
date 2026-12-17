@@ -968,42 +968,144 @@ pub fn neural_remove(app: AppHandle, id: String) {
     *POCKET.lock().unwrap_or_else(|e| e.into_inner()) = None;
 }
 
+/// Where a verse not yet made is cut, so its first words can play while the rest is made: after a
+/// clause's mark and the space that follows (a comma only once the piece is long enough not to
+/// sound clipped). As (start, end) byte ranges covering the whole text, each with the pause that
+/// follows it in seconds.
+fn pieces(text: &str) -> Vec<(usize, usize, f32)> {
+    let mut out = Vec::new();
+    let mut start = 0;
+    let mut chars = text.char_indices().peekable();
+    while let Some((i, c)) = chars.next() {
+        let end = i + c.len_utf8();
+        let next_space = chars.peek().is_some_and(|&(_, n)| n.is_whitespace());
+        let full = matches!(c, '.' | '!' | '?' | ';' | ':' | '·' | '׃' | '։' | '。' | '；' | '：' | '？' | '！');
+        let comma = matches!(c, ',' | '،' | '，') && text[start..end].chars().count() >= 24;
+        if (full || comma) && next_space && text[end..].trim().chars().count() >= 12 {
+            out.push((start, end, if full { 0.28 } else { 0.14 }));
+            start = end;
+        }
+    }
+    out.push((start, text.len(), 0.0));
+    out
+}
+
+/// True while a verse's later pieces are still being made: a coming verse's preparation waits, so
+/// it can't take the engine between them and leave a gap in the one being read.
+static PIECES: AtomicBool = AtomicBool::new(false);
+
 /// Speaks `text` in the neural voice `voice` ("neural:<model>:<sid>"), as utterance `id`.
 #[tauri::command]
 pub fn neural_speak(app: AppHandle, id: u64, text: String, voice: String, rate: f64) {
     let Some((model, sid)) = parse_voice(&voice) else { return };
     let gen = GEN.fetch_add(1, Ordering::SeqCst) + 1;
     PAUSED.store(false, Ordering::SeqCst);
+    // From now until this verse is made: the next verse's preparation, asked for at once, must not
+    // take the engine first.
+    PIECES.store(true, Ordering::SeqCst);
     let app2 = app.clone();
     tauri::async_runtime::spawn_blocking(move || {
         let end = |app: &AppHandle| {
+            PIECES.store(false, Ordering::SeqCst);
             let _ = app.emit("tts", Event { id, kind: "end", char: 0, len: 0 });
         };
-        // The verse is usually already made (neural_prepare): play it without waiting.
-        let (samples, rate) = match prepared(&text, sid, rate) {
-            Some(p) => (p.samples, p.sample_rate),
-            None => match synth(&app2, model, &text, sid, rate, false) {
+        let u16_at = |byte: usize| text[..byte].chars().map(|c| c.len_utf16()).sum::<usize>();
+        // The verse is usually already made (neural_prepare): play it without waiting. Otherwise
+        // (the first verse, or one jumped to) make its first piece, play it, and make the rest
+        // while it plays, each joined on as it's ready.
+        let mut cuts = pieces(&text);
+        let (first, sample_rate) = match prepared(&text, sid, rate) {
+            Some(p) => {
+                cuts = vec![(0, text.len(), 0.0)];
+                (p.samples, p.sample_rate)
+            }
+            None => match synth(&app2, model, &text[cuts[0].0..cuts[0].1], sid, rate, false) {
                 Some(a) => a,
                 None => return end(&app2),
             },
         };
+        let (tx, rx) = std::sync::mpsc::channel::<Option<Vec<f32>>>();
+        if cuts.len() > 1 {
+            let (app3, text3, rest) = (app2.clone(), text.clone(), cuts[1..].to_vec());
+            std::thread::spawn(move || {
+                for (a, b, _) in rest {
+                    if GEN.load(Ordering::SeqCst) != gen {
+                        break;
+                    }
+                    let audio = synth(&app3, model, &text3[a..b], sid, rate, false).map(|x| x.0);
+                    let failed = audio.is_none();
+                    if tx.send(audio).is_err() || failed {
+                        break;
+                    }
+                }
+                PIECES.store(false, Ordering::SeqCst);
+            });
+        } else {
+            drop(tx);
+            PIECES.store(false, Ordering::SeqCst);
+        }
         if GEN.load(Ordering::SeqCst) != gen {
             return;
         }
-        let duration = samples.len() as f64 / rate as f64;
         let Some(handle) = speaker() else { return end(&app2) };
         let Ok(sink) = rodio::Sink::try_new(handle) else { return end(&app2) };
         if std::env::var_os("TES_SCENE").is_some() {
             sink.set_volume(0.0); // screenshot mode reads in silence
         }
-        sink.append(rodio::buffer::SamplesBuffer::new(1, rate, samples));
+        let started = Instant::now();
+        // Each piece's span of the text (UTF-16) and its moment in the sound: (from, to, start s, length s).
+        let mut timed: Vec<(usize, usize, f64, f64)> = Vec::new();
+        let until = std::cell::Cell::new(0.0f64); // where the sound queued so far ends, in seconds from `started`
+        let queue = |samples: Vec<f32>, timed: &mut Vec<(usize, usize, f64, f64)>, sink: &rodio::Sink| {
+            let k = timed.len();
+            let (a, b, pause) = cuts[k];
+            let dur = samples.len() as f64 / sample_rate as f64;
+            // A piece that came late starts when it's queued, not where the last one ended.
+            let at = if sink.empty() { until.get().max(started.elapsed().as_secs_f64()) } else { until.get() };
+            sink.append(rodio::buffer::SamplesBuffer::new(1, sample_rate, samples));
+            let gap = if k + 1 < cuts.len() { pause as f64 } else { 0.0 };
+            if gap > 0.0 {
+                sink.append(rodio::buffer::SamplesBuffer::new(1, sample_rate, vec![0.0f32; (gap * sample_rate as f64) as usize]));
+            }
+            timed.push((u16_at(a), u16_at(b), at, dur));
+            until.set(at + dur + gap);
+        };
+        queue(first, &mut timed, &sink);
         *SINK.lock().unwrap_or_else(|e| e.into_inner()) = Some(Arc::new(sink));
         let sink = SINK.lock().unwrap_or_else(|e| e.into_inner()).clone().expect("just set");
-        let started = Instant::now();
-        let total = text.chars().map(|c| c.len_utf16()).sum::<usize>().max(1) as f64;
-        // The word clock: each word's moment, guessed from where its letters sit in the text.
+        let more = std::cell::Cell::new(cuts.len() > 1); // pieces still to come
+        // Join on whatever pieces are ready; false once there will be no more.
+        let pump = |timed: &mut Vec<(usize, usize, f64, f64)>| {
+            while more.get() {
+                match rx.try_recv() {
+                    Ok(Some(samples)) => {
+                        queue(samples, timed, &sink);
+                        more.set(timed.len() < cuts.len());
+                    }
+                    Ok(None) | Err(std::sync::mpsc::TryRecvError::Disconnected) => more.set(false),
+                    Err(std::sync::mpsc::TryRecvError::Empty) => break,
+                }
+            }
+            more.get()
+        };
+        // The word clock: each word's moment, guessed from where its letters sit in its piece.
         for (at, len) in words(&text) {
-            let due = started + Duration::from_secs_f64(duration * at as f64 / total);
+            // Wait for the piece the word is in, if it isn't made yet.
+            let piece = loop {
+                pump(&mut timed);
+                if let Some(p) = timed.iter().find(|p| at >= p.0 && at < p.1.max(p.0 + 1)) {
+                    break Some(*p);
+                }
+                if !more.get() {
+                    break None;
+                }
+                if GEN.load(Ordering::SeqCst) != gen {
+                    return;
+                }
+                std::thread::sleep(Duration::from_millis(10));
+            };
+            let Some((from, to, start, dur)) = piece else { break };
+            let due = started + Duration::from_secs_f64(start + dur * (at - from) as f64 / (to - from).max(1) as f64);
             while Instant::now() < due {
                 if GEN.load(Ordering::SeqCst) != gen {
                     return;
@@ -1011,17 +1113,40 @@ pub fn neural_speak(app: AppHandle, id: u64, text: String, voice: String, rate: 
                 while PAUSED.load(Ordering::SeqCst) {
                     std::thread::sleep(Duration::from_millis(40));
                 }
+                pump(&mut timed);
                 std::thread::sleep(Duration::from_millis(10));
             }
             let _ = app2.emit("tts", Event { id, kind: "word", char: at, len });
         }
-        // The end, once the sound has run out (or the sink has gone).
-        let until = started + Duration::from_secs_f64(duration + 2.0);
-        while GEN.load(Ordering::SeqCst) == gen && !sink.empty() && Instant::now() < until {
+        // The end, once every piece has played (or the sink has gone).
+        loop {
+            let going = pump(&mut timed);
+            if GEN.load(Ordering::SeqCst) != gen || (!going && sink.empty()) {
+                break;
+            }
+            if !going && started.elapsed().as_secs_f64() > until.get() + 2.0 {
+                break;
+            }
             std::thread::sleep(Duration::from_millis(30));
         }
         if GEN.load(Ordering::SeqCst) == gen {
             end(&app2);
+        }
+    });
+}
+
+/// Load the model a voice needs into memory, before anything is read, so the first verse waits
+/// only for its own sound. The page asks when it opens a reader in a natural voice.
+#[tauri::command]
+pub fn neural_warm(app: AppHandle, voice: String) {
+    let Some((model, _)) = parse_voice(&voice) else { return };
+    tauri::async_runtime::spawn_blocking(move || {
+        if model.pocket {
+            load_pocket(&mut POCKET.lock().unwrap_or_else(|e| e.into_inner()), &app, model);
+        } else if model.blue {
+            load_blue(&mut BLUE.lock().unwrap_or_else(|e| e.into_inner()), &app, model);
+        } else {
+            load(&mut TTS.lock().unwrap_or_else(|e| e.into_inner()), &app, model);
         }
     });
 }
@@ -1040,6 +1165,10 @@ pub fn neural_prepare(app: AppHandle, text: String, voice: String, rate: f64) {
         return; // already waiting
     }
     tauri::async_runtime::spawn_blocking(move || {
+        // Not while the verse being read still has pieces to make: they come first.
+        while PIECES.load(Ordering::SeqCst) {
+            std::thread::sleep(Duration::from_millis(20));
+        }
         synth(&app, model, &text, sid, rate, true);
     });
 }
@@ -1113,6 +1242,26 @@ pub async fn neural_export(app: AppHandle, text: String, voice: String, rate: f6
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn pieces_cut_at_clauses() {
+        let said = |t: &str| pieces(t).iter().map(|&(a, b, _)| t[a..b].to_string()).collect::<Vec<_>>();
+        // A sentence's end and a long enough clause's comma cut; a short one doesn't.
+        assert_eq!(
+            said("And God said, Let there be light: and there was light. And God saw the light, that it was good."),
+            ["And God said, Let there be light:", " and there was light.", " And God saw the light, that it was good."]
+        );
+        // Every byte is in exactly one piece, and the last has no pause after it.
+        let t = "Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν· καὶ θεὸς ἦν ὁ λόγος.";
+        let p = pieces(t);
+        assert_eq!(p.first().unwrap().0, 0);
+        assert_eq!(p.last().unwrap().1, t.len());
+        assert!(p.windows(2).all(|w| w[0].1 == w[1].0));
+        assert_eq!(p.last().unwrap().2, 0.0);
+        // A short verse is one piece, and so is a tail too short to stand alone.
+        assert_eq!(said("Jesus wept."), ["Jesus wept."]);
+        assert_eq!(said("He said: Go."), ["He said: Go."]);
+    }
     use std::io::{BufRead, BufReader, Write};
     use std::net::TcpListener;
 

@@ -388,6 +388,9 @@ export const api = {
    *  no pause between verses (neural.rs). Does nothing for the other voices. */
   ttsPrepare: (text: string, voice: string | undefined, rate: number) =>
     voice?.startsWith("neural:") ? invoke<void>("neural_prepare", { text, voice, rate }) : Promise.resolve(),
+  /** Load a neural voice's model now, so the first verse read in it waits only for its own sound.
+   *  Does nothing for the other voices. */
+  ttsWarm: (voice: string | undefined) => (voice?.startsWith("neural:") ? invoke<void>("neural_warm", { voice }) : Promise.resolve()),
   ttsStop: async () => {
     void invoke<void>("neural_stop").catch(() => {});
     return isMac ? invoke<void>("tts_stop") : webStop();

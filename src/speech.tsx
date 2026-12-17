@@ -678,6 +678,17 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [rate, voice, voiceHe, voiceEl, voiceLa]);
 
+  // On a reader, load the model of the voice it would read in (a natural voice's first verse would
+  // otherwise wait a second more for it). Only that one: each model holds hundreds of MB.
+  const bibleLang = app.mod("bible", app.settings.bible)?.lang ?? "";
+  const voiceCount = allVoices.length;
+  useEffect(() => {
+    if (app.screen !== "read" && app.screen !== "journal") return;
+    const lang = app.screen === "read" ? (/Hebrew/.test(bibleLang) ? "he" : /Greek/.test(bibleLang) ? "el" : null) : null;
+    void api.ttsWarm((lang && langVoice(lang)) || voiceFor()).catch(() => {});
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [app.screen, bibleLang, voice, voiceHe, voiceEl, voiceCount]);
+
   // Reading aloud belongs to the readers (Read, with its books and Quiet time) and the journal:
   // going anywhere else, or from one of those to the other, stops it and closes the player.
   const screen = app.screen;

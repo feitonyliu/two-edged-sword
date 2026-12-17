@@ -24,7 +24,7 @@ import { WordLookup } from "./WordLookup";
 import { BooksButton } from "./DocReader";
 import { useAssistant } from "./assistant";
 import { useVariances, Variance, VariancePopover } from "./variances";
-import { shortcut } from "./keys";
+import { isMac, shortcut } from "./keys";
 import { BibleNotePopover, noteLabels, useBibleNotes } from "./BibleNotes";
 import { bookName } from "./booknames";
 
@@ -1505,8 +1505,9 @@ export function VoiceSelect({ lang }: { lang?: "he" | "el" | "la" } = {}) {
   // English: Windows ships a dozen legacy desktop voices (Zira, David, George, Hazel, …) that
   // sound robotic — clutter in the picker. Show only the natural and neural ones; with none
   // installed the picker just reads "System voice" and the reading uses the computer's default.
-  // The voice already chosen is always kept, so this never silently changes it.
-  if (!lang) {
+  // The voice already chosen is always kept, so this never silently changes it. Not on the Mac,
+  // whose own voices (Ava, Daniel, …) are offline and good, and never named "Natural".
+  if (!lang && !isMac) {
     const good = (v: Voice) => v.id.startsWith("neural:") || voiceOnline(v);
     voices = voices.filter((v) => good(v) || v.id === want);
   }
