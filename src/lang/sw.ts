@@ -1430,6 +1430,240 @@ const sw: Record<keyof typeof en, Entry> = {
     "← → picha · space sitisha · t mandhari · w maneno (bila moto) · v aya · c rangi · b mpigo · r anza upya",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "⌘C au Nakili kwenye upau wa zana wa aya. Marejeo na tafsiri huwekwa daima kwenye mstari wa mwisho.",
+  // KJV History (src/lang/en/kjv.ts)
+  "Manuscript traditions": "Mapokeo ya hati za mkono",
+  "The handwritten copies behind the printed texts": "Nakala zilizoandikwa kwa mkono nyuma ya maandishi yaliyochapishwa",
+  "copies c. 900–1500": "nakala karibu 900–1500",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "Agano la Kale la Kiebrania kama Wamasorete walivyoweka herufi, irabu na alama zake za mkazo. Agano la Kale la KJV linalifuata.",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "Agano la Kale la KJV limetafsiriwa kutoka humo, kupitia Rabbinic Bible iliyochapishwa. Mahali Agano la Kale la KJV linapotofautiana na Septuagint au Vulgate, kwa kawaida linafuata maandishi ya Kimasoreti.",
+  "copies c. 400–1500": "nakala karibu 400–1500",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "Agano Jipya la Kigiriki kama hati nyingi zilizobaki zinavyolitoa. Matoleo ya Kigiriki yaliyochapishwa katika miaka ya 1500 yalitengenezwa kutoka nakala chache za Byzantine za baadaye.",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "Agano Jipya la KJV linalitegemea kwa hatua moja ya kati: Textus Receptus ilichapishwa kutoka nakala chache za Byzantine. Sehemu nyingi ambazo KJV inatofautiana na tafsiri za kisasa ni masomo ya Byzantine.",
+  "Jerome, c. 382–405": "Jerome, karibu 382–405",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "Biblia ya Kilatini ya kanisa la Magharibi kwa miaka elfu moja; watafsiri waliirejelea tangu mwanzo hadi mwisho.",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "Watafsiri waliisoma pamoja na Kiebrania na Kigiriki, na maneno yake mengi yalifika KJV kupitia Biblia za Kiingereza za awali. Erasmus aliitumia kujaza mapengo katika Kigiriki chake, kwa hiyo masomo machache ya Vulgate (aya za mwisho za Ufunuo) yamo katika KJV.",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "Toleo la kisasa la uhakiki la maandishi ya Jerome, si Clementine waliyoijua watafsiri (haina 1 Yohana 5:7 wala Matendo 8:37).",
+  "Greek, c. 250–100 BC": "Kigiriki, karibu 250–100 KK",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "Agano la Kale la Kigiriki, lililonukuliwa na mitume. Lilirejelewa kwa vifungu vigumu vya Kiebrania.",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "Shahidi wa pili wa Agano la Kale: watafsiri waliiangalia mahali ambapo Kiebrania hakikuwa wazi. Agano Jipya mara nyingi linanukuu Agano la Kale kwa maneno yake, kwa hiyo manukuu ya KJV wakati mwingine hutofautiana na Agano la Kale lake lenyewe.",
+  "Brenton's English translation (1844).": "Tafsiri ya Kiingereza ya Brenton (1844).",
+  "c. 100–700": "karibu 100–700",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "Maelezo ya Kiaramu ya maandishi ya Kiebrania yaliyosomwa sinagogini; yalichapishwa katika Rabbinic Bible na polyglot walizotumia watafsiri.",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "Iliwasaidia watafsiri kwa maneno adimu ya Kiebrania na kwa jinsi Wayahudi walivyosoma vifungu vigumu; waliipata katika Rabbinic Bible na polyglot.",
+  "c. 150–450": "karibu 150–450",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "Tafsiri ya awali ya Kisuryani; Agano Jipya lake lilichapishwa katika Antwerp Polyglot, na pia na Tremellius (1569).",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "Shahidi mdogo wa Agano Jipya, ambalo watafsiri waliweza kulisoma kwa Kilatini katika toleo la Tremellius.",
+  "Printed editions the translators used": "Matoleo yaliyochapishwa yaliyotumiwa na watafsiri",
+  "On the desks of the six companies at Westminster, Oxford and Cambridge": "Mezani pa makundi sita huko Westminster, Oxford na Cambridge",
+  "Bomberg, 1524–25": "Bomberg, 1524–25",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "Toleo la Jacob ben Chayyim la maandishi ya Kimasoreti pamoja na Targum: Biblia ya Kiebrania ya kawaida ya wakati huo.",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "Maandishi ya Kiebrania waliyofanyia kazi watafsiri: Agano la Kale la KJV ni tafsiri ya toleo hili au ya uchapishaji wake upya.",
+  "The same Masoretic text from the Leningrad and Aleppo Codices.":
+    "Maandishi yale yale ya Kimasoreti kutoka Leningrad Codex na Aleppo Codex.",
+  "Alcalá, 1514–17": "Alcalá, 1514–17",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "Kiebrania, Kigiriki, Kilatini na Kiaramu katika safu zinazolingana; Agano Jipya la Kigiriki la kwanza kuchapishwa.",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "Mojawapo ya matoleo ya marejeo mezani pa watafsiri: safu zake zinazolingana ziliwawezesha kulinganisha masomo ya Kiebrania, Kigiriki na Kilatini ya kifungu.",
+  "Plantin, 1569–72": "Plantin, 1569–72",
+  "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.": "Kiebrania, Kigiriki, Kilatini, Targum na Agano Jipya la Kisuryani.",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "Liliwapa watafsiri Agano Jipya la Kisuryani na Targum pamoja na Kiebrania na Kigiriki, pamoja na Kilatini cha neno kwa neno kilichosaidia kupata maana.",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "Agano Jipya la Kigiriki la kwanza kuchapishwa, kutoka hati-mkono saba hivi za Byzantine za baadaye; shina la Textus Receptus.",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "Mwanzo wa maandishi ya Kigiriki ambayo Agano Jipya la KJV linayafuata; masomo kama Matendo 8:37 na aya za mwisho za Ufunuo yalifika KJV kupitia yeye.",
+  "Stephanus' 1550 text, built on Erasmus'.": "Maandishi ya Stephanus ya 1550, yaliyojengwa juu ya yale ya Erasmus.",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "Toleo la Robert Estienne la maandishi ya Erasmus pamoja na masomo kutoka hati-mkono nyingine: Textus Receptus.",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "Toleo lake la 1550 ndilo umbo la Textus Receptus ambalo KJV hulinganishwa nalo mara nyingi zaidi, na toleo lake la 1551 liliupa Agano Jipya nambari za aya anazotumia KJV.",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "Marekebisho ya Theodore Beza ya Textus Receptus, maandishi makuu ya Kigiriki ya watafsiri.",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "Maandishi ya Kigiriki ambayo KJV inayafuata kwa ukaribu zaidi: Beza anapotofautiana na Stephanus, KJV kwa kawaida inaenda na Beza.",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "Ujenzi upya wa Scrivener wa 1894 wa Kigiriki cha KJV (unaoonyeshwa kama tofauti katika TR+, na σ katika INT+) unamfuata Beza mahali ambapo KJV inamfuata.",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "Tafsiri ya Kilatini ya Kiprotestanti kutoka Kiebrania, pamoja na Kilatini cha Tremellius cha Agano Jipya la Kisuryani.",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "Ilirejelewa kwa Agano la Kale, hasa Kilatini chake cha Kiebrania kigumu; baadhi ya maneno ya KJV yanafuata maana yake.",
+  "Rome, 1587": "Roma, 1587",
+  "The Septuagint printed from Codex Vaticanus.": "Septuagint iliyochapishwa kutoka Codex Vaticanus.",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "Septuagint ya kawaida iliyochapishwa ya wakati huo, iliyotumiwa kulinganisha Agano la Kale la Kigiriki na Kiebrania.",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "Kiingereza cha Brenton (1844) kinatafsiri maandishi yaliyotokana na Sixtine; Kigiriki cha Rahlfs (1935) nacho kinategemea zaidi Vaticanus.",
+  "The Vulgate as revised under Pope Clement VIII.": "Vulgate kama ilivyorekebishwa chini ya Papa Clement VIII.",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "Vulgate kama watafsiri walivyoijua (1592), na Kilatini nyuma ya Agano Jipya la Rheims ambalo pia walilirejelea.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Toleo la kisasa la uhakiki la Vulgate, si Clementine.",
+  "English Bibles before it": "Biblia za Kiingereza kabla yake",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    "Kanuni ya 1: fuata Bishops' Bible, “ikibadilishwa kwa kiasi kidogo kadiri ukweli wa asili unavyoruhusu”",
+  "NT 1526, Pentateuch 1530": "Agano Jipya 1526, Vitabu Vitano vya Musa 1530",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.":
+    "Agano Jipya la kwanza la Kiingereza kutoka Kigiriki; maneno mengi ya KJV ni yake.",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "Chanzo kikuu cha Kiingereza cha KJV: kwa makadirio ya kawaida, zaidi ya asilimia 80 ya maneno ya Agano Jipya lake ni ya Tyndale, na mengi ya Vitabu vyake Vitano vya Musa.",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "Biblia ya kwanza kamili ya Kiingereza iliyochapishwa, kwa kiasi kikubwa kutoka Tyndale, Kilatini na Luther.",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "Ilipa KJV misemo mingi, na ilikamilisha vitabu vya Agano la Kale ambavyo Tyndale hakuishi kuvitafsiri.",
+  "Tyndale's work completed with Coverdale's, by John Rogers.": "Kazi ya Tyndale ikikamilishwa na ya Coverdale, na John Rogers.",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "Ilibeba vitabu vya Agano la Kale vya Tyndale (Mwanzo hadi 2 Mambo ya Nyakati) hadi katika mlolongo wa Biblia za Kiingereza unaoongoza kwenye KJV.",
+  "The first English Bible authorised for the churches.": "Biblia ya kwanza ya Kiingereza iliyoidhinishwa kwa makanisa.",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "Inaanzisha mlolongo wa Biblia rasmi za kanisa ambao Bishops' Bible na baadaye KJV waliendeleza.",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "Biblia ya Wanamatengenezo, yenye maelezo; kutoka Kiebrania na Kigiriki cha Beza. Biblia ya Shakespeare na ya Mahujaji.",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "KJV ilikusudiwa kwa sehemu kuichukua nafasi yake. Watafsiri walitumia sana usomi na maneno yake, lakini waliacha maelezo yake.",
+  "1568; 1602 edition": "1568; toleo la 1602",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "Biblia rasmi ya Kiingereza; uchapishaji wa 1602 ulikuwa maandishi ya msingi ambayo watafsiri walirekebisha.",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "Kwa rasmi, KJV ni marekebisho yake: kanuni za watafsiri ziliwaambia waifuate na kuibadilisha tu pale asili ilipohitaji.",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "Agano Jipya la Kiingereza la Kikatoliki kutoka Vulgate; watafsiri walikopa baadhi ya maneno yake.",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "Mpinzani wa Kikatoliki, lakini watafsiri waliirejelea na kuchukua baadhi ya maneno yake yaliyotokana na Kilatini.",
+  "Challoner's 1750 revision of the Douay-Rheims.": "Marekebisho ya Challoner ya mwaka 1750 ya Douay-Rheims.",
+  "The KJV kept": "KJV iliyohifadhiwa",
+  "Its Hebrew and Greek kept, its English brought up to date":
+    "Kiebrania na Kigiriki chake kimehifadhiwa, Kiingereza chake kimeboreshwa kwa wakati wa sasa",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "Marekebisho mepesi ya Noah Webster ya KJV, yakiweka maneno yaliyobadilisha maana katika Kiingereza cha wakati wake.",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "Inahifadhi maandishi ya KJV, ikibadilisha tu maneno yaliyokuwa magumu au ya kupotosha.",
+  "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.":
+    "KJV ya Jay P. Green kwa Kiingereza cha kisasa, kutoka Kiebrania na Kigiriki vile vile.",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "Inahifadhi maandishi ya msingi ya KJV (Textus Receptus na Kimasoreti) huku ikiboresha Kiingereza chake kiwe cha kisasa.",
+  "The KJV in modern English, from the same Hebrew and Greek.": "KJV kwa Kiingereza cha kisasa, kutoka Kiebrania na Kigiriki vile vile.",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "Marekebisho ya KJV yenyewe: Kiebrania na Kigiriki vile vile, muundo ule ule, na masomo ya maandishi mengine yakiwekwa pembezoni.",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "KJV ambayo maneno yasiyoeleweka tena yamebadilishwa, na kukaguliwa dhidi ya kamusi ya Webster; maneno yake mengine yamehifadhiwa.",
+  "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.":
+    "Inahifadhi maandishi ya KJV na Textus Receptus yake, ikibadilisha tu maneno yaliyopitwa na wakati.",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "Imetafsiriwa na makasisi wa vikosi na wasomi katika mapokeo ya KJV, kutoka Textus Receptus na maandishi ya Kimasoreti.",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "Tafsiri mpya inayohifadhi Kiebrania na Kigiriki cha KJV na sehemu kubwa ya mtindo wake rasmi.",
+  "The revision line": "Mlolongo wa marekebisho",
+  "Each revising the one before it, from older Greek manuscripts":
+    "Kila moja ikirekebisha iliyotangulia, kutoka hati-mkono za Kigiriki za zamani zaidi",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "Marekebisho rasmi ya Uingereza ya KJV, kutoka hati-mkono za Kigiriki za zamani zaidi (maandishi ya Westcott na Hort).",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "Marekebisho rasmi ya kwanza ya KJV. Agano Jipya lake lilibadilisha masomo mengi ili kufuata hati-mkono za zamani zaidi, kwa hiyo linatofautiana na Textus Receptus.",
+  "The Revised Version's American edition, as literal as English allows.":
+    "Toleo la Kimarekani la Revised Version, la neno kwa neno kadiri Kiingereza kinavyoruhusu.",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "Inabeba marekebisho ya KJV hadi matumizi ya Kimarekani, na ni babu wa RSV, NASB, WEB na Living Bible.",
+  "The ASV revised into modern English.": "ASV iliyorekebishwa kuwa Kiingereza cha kisasa.",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.":
+    "Inaendeleza mlolongo wa marekebisho ya KJV kwa Kiingereza cha kisasa, kupitia ASV na RV.",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "RSV iliyorekebishwa na kamati ya makanisa mbalimbali, yenye masomo kutoka Hati za Bahari ya Chumvi na lugha jumuishi kwa watu.",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "Katika mlolongo wa marekebisho ya KJV kupitia RSV; Biblia inayotumika zaidi katika usomi wa Biblia.",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "RSV iliyorekebishwa, katika mapokeo ya tafsiri ya neno kwa neno yanayorudi nyuma kupitia ASV na RV hadi KJV.",
+  "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.":
+    "Hatua ya hivi karibuni zaidi katika mlolongo wa marekebisho ya KJV: KJV, RV, ASV, RSV, ESV.",
+  "From the American Standard": "Kutoka American Standard",
+  "Literal Bibles revised from the ASV": "Biblia za neno kwa neno zilizorekebishwa kutoka ASV",
+  "The ASV revised, keeping its word-for-word method.": "ASV iliyorekebishwa, ikihifadhi mbinu yake ya neno kwa neno.",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "Katika mlolongo wa KJV kupitia ASV, lakini imetafsiriwa kutoka maandishi ya kisasa ya uhakiki ya Kigiriki badala ya Textus Receptus.",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "ASV iliyorekebishwa kuwa Kiingereza cha kisasa na kuwekwa katika umma (public domain); Agano Jipya lake linafuata Majority Text.",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.":
+    "Kizazi cha kisasa cha KJV kupitia ASV, na huru kunakiliwa kama KJV.",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "NASB ya 1995 iliyorekebishwa katika The Master's Seminary, ikitoa jina la Mungu kama Yahweh na kutafsiri neno moja vivyo hivyo kila inapowezekana.",
+  "In the KJV's line through the ASV and the NASB.": "Katika mlolongo wa KJV kupitia ASV na NASB.",
+  "Literal, made afresh": "Za neno kwa neno, zilizotengenezwa upya",
+  "Word-for-word translations independent of the KJV": "Tafsiri za neno kwa neno zisizotegemea KJV",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.":
+    "Tafsiri ya neno kwa neno ya Robert Young, ikihifadhi nyakati za Kiebrania na Kigiriki.",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "Si marekebisho ya KJV bali tafsiri mpya ya neno kwa neno, hasa kutoka Textus Receptus; mara nyingi hutumika kukagua nyakati za KJV.",
+  "John Nelson Darby's literal translation from the best texts of his day.":
+    "Tafsiri ya neno kwa neno ya John Nelson Darby kutoka maandishi bora zaidi ya wakati wake.",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "Tafsiri mpya, isiyotegemea KJV, kutoka maandishi ya uhakiki ya Kigiriki ya miaka ya 1800.",
+  "New translations": "Tafsiri mpya",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "Zilizotengenezwa kutoka Kiebrania na Kigiriki na timu mpya, kati ya neno kwa neno na maana kwa maana",
+  "A translation balancing word and meaning, made by an international team.":
+    "Tafsiri inayosawazisha neno na maana, iliyotengenezwa na timu ya kimataifa.",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "Tafsiri mpya nje ya mlolongo wa KJV, kutoka maandishi ya kisasa ya uhakiki; mbadala wa KJV unaosomwa zaidi.",
+  "The NIV in simpler words, for young and new readers.": "NIV kwa maneno rahisi zaidi, kwa wasomaji vijana na wapya.",
+  "Simplified from the NIV, so outside the KJV's line.": "Imerahisishwa kutoka NIV, kwa hiyo iko nje ya mlolongo wa KJV.",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "Tafsiri mpya kwa Holman Bible Publishers, inayolenga usahihi na usomekaji pamoja.",
+  "A new translation outside the KJV's line, from the modern critical texts.":
+    "Tafsiri mpya nje ya mlolongo wa KJV, kutoka maandishi ya kisasa ya uhakiki.",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "New English Translation, iliyochapishwa mtandaoni kwanza, yenye maelezo ya watafsiri takriban 60,000 yanayoeleza maamuzi yao.",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "Tafsiri mpya nje ya mlolongo wa KJV; maelezo yake mara nyingi yanasema mahali na kwa nini inatofautiana na tafsiri za zamani.",
+  "A new translation using recent manuscript finds.": "Tafsiri mpya inayotumia uvumbuzi wa hivi karibuni wa hati-mkono.",
+  "A translation of the original languages, put into the public domain in 2023.":
+    "Tafsiri ya lugha za asili, iliyowekwa katika umma (public domain) mwaka 2023.",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "Tafsiri mpya nje ya mlolongo wa KJV; Kigiriki chake kiko karibu na maandishi ya kisasa ya uhakiki.",
+  "The HCSB revised and renamed.": "HCSB iliyorekebishwa na kubadilishwa jina.",
+  "A revision of the HCSB, outside the KJV's line.": "Marekebisho ya HCSB, nje ya mlolongo wa KJV.",
+  "Plain English": "Kiingereza rahisi",
+  "Translated for meaning, in everyday words": "Zilizotafsiriwa kwa maana, kwa maneno ya kila siku",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "Maelezo-fafanuzi ya Kenneth Taylor ya American Standard Version, yaliyoanzishwa kwa ajili ya watoto wake mwenyewe.",
+  "A paraphrase of the ASV, so a distant descendant of the KJV's line.":
+    "Maelezo-fafanuzi ya ASV, kwa hiyo ni kizazi cha mbali cha mlolongo wa KJV.",
+  "A meaning-for-meaning translation in plain, everyday English.": "Tafsiri ya maana kwa maana kwa Kiingereza rahisi cha kila siku.",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "Inaachana na mapokeo ya KJV, ikitafsiri maana ya kila kifungu badala ya neno kwa neno.",
+  "Plain English written to be read aloud and understood at a first hearing.":
+    "Kiingereza rahisi kilichoandikwa ili kisomwe kwa sauti na kueleweka mtu anaposikia mara ya kwanza.",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "Nje ya mlolongo wa KJV; imeandikwa ili isikilizwe na kueleweka badala ya kwa utafiti wa neno kwa neno.",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "Living Bible iliyotafsiriwa upya kutoka Kiebrania na Kigiriki na wasomi takriban 90.",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "Ilikua kutokana na maelezo-fafanuzi ya Living Bible ya ASV, lakini ni tafsiri kutoka lugha za asili.",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "Uwasilishaji wa Eugene Peterson wa Biblia katika lugha ya kila siku ya Wamarekani.",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "Maelezo-fafanuzi kutoka Kiebrania na Kigiriki, yaliyo mbali na mbinu ya neno kwa neno ya KJV kadiri Biblia ya Kiingereza inavyoweza kuwa.",
+  "1611 (text of 1769)": "1611 (maandishi ya 1769)",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "Ilitengenezwa na wasomi takriban 47 katika makundi sita, 1604–1611, kutoka matoleo yaliyo hapo juu.",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "Authorised Version ya Kanisa la Uingereza. Maandishi yanayosomwa leo ni toleo la Oxford la Benjamin Blayney la 1769, lililoboresha tahajia ya 1611 na kusahihisha makosa yake ya uchapishaji.",
+  "Textus Receptus, the Greek the KJV follows": "Textus Receptus, Kigiriki ambacho KJV inakifuata",
+  "Majority Text, the Greek as most manuscripts give it": "Majority Text, Kigiriki kama hati-mkono nyingi zinavyokitoa",
+  "the modern critical text, from the oldest manuscripts": "maandishi ya kisasa ya uhakiki, kutoka hati-mkono za zamani zaidi",
 };
 
 export default sw;

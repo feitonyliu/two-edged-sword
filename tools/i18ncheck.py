@@ -106,9 +106,11 @@ def en_keys():
 
 def dynamic_keys():
     """Keys translated through a variable (t(langOf(b))), so no literal names them."""
+    # KJV History's content is translated where it's shown (t(s.note)): its fragment is all such keys.
+    kjv = {unescape(m[1] if m[1] is not None else m[2]) for m in EN_KEY.finditer((SRC / "lang" / "en" / "kjv.ts").read_text(encoding="utf-8"))}
     if not DYNAMIC.exists():
-        return set()
-    return {line.strip() for line in DYNAMIC.read_text(encoding="utf-8").splitlines() if line.strip() and not line.startswith("#")}
+        return kjv
+    return kjv | {line.strip() for line in DYNAMIC.read_text(encoding="utf-8").splitlines() if line.strip() and not line.startswith("#")}
 
 
 def dict_keys():

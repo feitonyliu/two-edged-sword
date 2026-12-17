@@ -1405,6 +1405,231 @@ const pa: Record<keyof typeof en, Entry> = {
     "← → ਤਸਵੀਰਾਂ · space ਰੋਕੋ · t ਥੀਮ · w ਸ਼ਬਦ (ਬਿਨਾਂ ਅੱਗ) · v ਆਇਤਾਂ · c ਰੰਗ · b ਬੀਟ · r ਮੁੜ ਸ਼ੁਰੂ",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "⌘C ਜਾਂ ਆਇਤ ਟੂਲਬਾਰ ’ਤੇ ਕਾਪੀ ਕਰੋ। ਹਵਾਲਾ ਅਤੇ ਅਨੁਵਾਦ ਹਮੇਸ਼ਾ ਆਖਰੀ ਲਾਈਨ ’ਤੇ ਜਾਂਦੇ ਹਨ।",
+  // KJV History (src/lang/en/kjv.ts)
+  "Manuscript traditions": "ਹੱਥ-ਲਿਖਤ ਪਰੰਪਰਾਵਾਂ",
+  "The handwritten copies behind the printed texts": "ਛਪੇ ਪਾਠਾਂ ਦੇ ਪਿੱਛੇ ਹੱਥ ਨਾਲ ਲਿਖੀਆਂ ਨਕਲਾਂ",
+  "copies c. 900–1500": "ਨਕਲਾਂ ਲਗਭਗ 900–1500",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "ਇਬਰਾਨੀ ਪੁਰਾਣਾ ਨੇਮ, ਜਿਵੇਂ ਮਾਸੋਰੇਤਾਂ ਨੇ ਇਸ ਦੇ ਅੱਖਰ, ਸਵਰ ਅਤੇ ਲਹਿਜ਼ੇ ਪੱਕੇ ਕੀਤੇ। KJV ਦਾ ਪੁਰਾਣਾ ਨੇਮ ਇਸ ਦੀ ਪਾਲਣਾ ਕਰਦਾ ਹੈ।",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "KJV ਦਾ ਪੁਰਾਣਾ ਨੇਮ ਛਪੀ ਰੱਬੀ ਬਾਈਬਲ ਰਾਹੀਂ ਇਸ ਤੋਂ ਅਨੁਵਾਦ ਕੀਤਾ ਗਿਆ ਹੈ। ਜਿੱਥੇ KJV ਦਾ ਪੁਰਾਣਾ ਨੇਮ Septuagint ਜਾਂ Vulgate ਤੋਂ ਵੱਖਰਾ ਹੈ, ਉੱਥੇ ਇਹ ਆਮ ਤੌਰ ਤੇ ਮਾਸੋਰੇਟਿਕ ਪਾਠ ਦੀ ਪਾਲਣਾ ਕਰ ਰਿਹਾ ਹੁੰਦਾ ਹੈ।",
+  "copies c. 400–1500": "ਨਕਲਾਂ ਲਗਭਗ 400–1500",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "ਯੂਨਾਨੀ ਨਵਾਂ ਨੇਮ, ਜਿਵੇਂ ਬਹੁਤੀਆਂ ਬਚੀਆਂ ਹੱਥ-ਲਿਖਤਾਂ ਇਸ ਨੂੰ ਦਿੰਦੀਆਂ ਹਨ। 1500 ਵਿਆਂ ਦੇ ਛਪੇ ਯੂਨਾਨੀ ਐਡੀਸ਼ਨ ਮੁੱਠੀ ਭਰ ਪਿਛੇਤੀਆਂ ਬਾਈਜ਼ੈਂਟਾਈਨ ਨਕਲਾਂ ਤੋਂ ਬਣਾਏ ਗਏ ਸਨ।",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "KJV ਦਾ ਨਵਾਂ ਨੇਮ ਅਸਿੱਧੇ ਤੌਰ ਤੇ ਇਸ ਉੱਤੇ ਟਿਕਿਆ ਹੈ: Textus Receptus ਕੁਝ ਬਾਈਜ਼ੈਂਟਾਈਨ ਨਕਲਾਂ ਤੋਂ ਛਾਪਿਆ ਗਿਆ ਸੀ। ਬਹੁਤੀਆਂ ਥਾਵਾਂ ਜਿੱਥੇ KJV ਆਧੁਨਿਕ ਸੰਸਕਰਣਾਂ ਤੋਂ ਵੱਖਰਾ ਹੈ, ਉਹ ਬਾਈਜ਼ੈਂਟਾਈਨ ਪਾਠ ਹਨ।",
+  "Jerome, c. 382–405": "Jerome, ਲਗਭਗ 382–405",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "ਇੱਕ ਹਜ਼ਾਰ ਸਾਲ ਤੱਕ ਪੱਛਮੀ ਕਲੀਸਿਯਾ ਦੀ ਲਾਤੀਨੀ ਬਾਈਬਲ; ਅਨੁਵਾਦਕਾਂ ਨੇ ਸ਼ੁਰੂ ਤੋਂ ਅੰਤ ਤੱਕ ਇਸ ਨੂੰ ਵੇਖਿਆ।",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "ਅਨੁਵਾਦਕ ਇਸ ਨੂੰ ਇਬਰਾਨੀ ਅਤੇ ਯੂਨਾਨੀ ਦੇ ਨਾਲ ਪੜ੍ਹਦੇ ਸਨ, ਅਤੇ ਇਸ ਦੇ ਬਹੁਤ ਸਾਰੇ ਸ਼ਬਦ ਪਹਿਲੀਆਂ ਅੰਗਰੇਜ਼ੀ ਬਾਈਬਲਾਂ ਰਾਹੀਂ KJV ਤੱਕ ਪਹੁੰਚੇ। Erasmus ਨੇ ਆਪਣੇ ਯੂਨਾਨੀ ਪਾਠ ਦੀਆਂ ਕਮੀਆਂ ਭਰਨ ਲਈ ਇਸ ਨੂੰ ਵਰਤਿਆ, ਇਸ ਲਈ Vulgate ਦੇ ਕੁਝ ਪਾਠ (ਪਰਕਾਸ਼ ਦੀ ਪੋਥੀ ਦੀਆਂ ਆਖ਼ਰੀ ਆਇਤਾਂ) KJV ਵਿੱਚ ਹਨ।",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "Jerome ਦੇ ਪਾਠ ਦਾ ਇੱਕ ਆਧੁਨਿਕ ਆਲੋਚਨਾਤਮਕ ਐਡੀਸ਼ਨ, ਨਾ ਕਿ Clementine ਜਿਸ ਨੂੰ ਅਨੁਵਾਦਕ ਜਾਣਦੇ ਸਨ (ਇਸ ਵਿੱਚ 1 ਯੂਹੰਨਾ 5:7 ਅਤੇ ਰਸੂਲਾਂ ਦੇ ਕਰਤੱਬ 8:37 ਨਹੀਂ ਹਨ)।",
+  "Greek, c. 250–100 BC": "ਯੂਨਾਨੀ, ਲਗਭਗ 250–100 ਈ.ਪੂ.",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "ਯੂਨਾਨੀ ਪੁਰਾਣਾ ਨੇਮ, ਜਿਸ ਦਾ ਹਵਾਲਾ ਰਸੂਲਾਂ ਨੇ ਦਿੱਤਾ। ਔਖੇ ਇਬਰਾਨੀ ਹਿੱਸਿਆਂ ਲਈ ਵੇਖਿਆ ਗਿਆ।",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "ਪੁਰਾਣੇ ਨੇਮ ਦਾ ਦੂਜਾ ਗਵਾਹ: ਜਿੱਥੇ ਇਬਰਾਨੀ ਅਸਪਸ਼ਟ ਸੀ, ਅਨੁਵਾਦਕਾਂ ਨੇ ਇਸ ਨਾਲ ਮਿਲਾ ਕੇ ਵੇਖਿਆ। ਨਵਾਂ ਨੇਮ ਅਕਸਰ ਪੁਰਾਣੇ ਨੂੰ ਇਸ ਦੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਹਵਾਲਾ ਦਿੰਦਾ ਹੈ, ਇਸ ਲਈ KJV ਦੇ ਹਵਾਲੇ ਕਦੇ-ਕਦੇ ਉਸ ਦੇ ਆਪਣੇ ਪੁਰਾਣੇ ਨੇਮ ਨਾਲੋਂ ਵੱਖਰੇ ਹੁੰਦੇ ਹਨ।",
+  "Brenton's English translation (1844).": "Brenton ਦਾ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ (1844)।",
+  "c. 100–700": "ਲਗਭਗ 100–700",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "ਇਬਰਾਨੀ ਪਾਠ ਦੇ ਅਰਾਮੀ ਭਾਵ-ਅਨੁਵਾਦ ਜੋ ਸਭਾ-ਘਰ ਵਿੱਚ ਪੜ੍ਹੇ ਜਾਂਦੇ ਸਨ; ਅਨੁਵਾਦਕਾਂ ਦੀਆਂ ਵਰਤੀਆਂ ਰੱਬੀ ਬਾਈਬਲਾਂ ਅਤੇ ਪੌਲੀਗਲੌਟਾਂ ਵਿੱਚ ਛਪੇ।",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "ਇਬਰਾਨੀ ਦੇ ਦੁਰਲੱਭ ਸ਼ਬਦਾਂ ਅਤੇ ਔਖੇ ਹਿੱਸਿਆਂ ਦੀ ਯਹੂਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਅਨੁਵਾਦਕਾਂ ਦੀ ਮਦਦ ਕੀਤੀ; ਉਨ੍ਹਾਂ ਕੋਲ ਇਹ ਰੱਬੀ ਬਾਈਬਲ ਅਤੇ ਪੌਲੀਗਲੌਟਾਂ ਵਿੱਚ ਸੀ।",
+  "c. 150–450": "ਲਗਭਗ 150–450",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "ਇੱਕ ਮੁਢਲਾ ਸੀਰੀਆਈ ਅਨੁਵਾਦ; ਇਸ ਦਾ ਨਵਾਂ ਨੇਮ Antwerp Polyglot ਵਿੱਚ ਅਤੇ Tremellius (1569) ਦੁਆਰਾ ਛਾਪਿਆ ਗਿਆ।",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "ਨਵੇਂ ਨੇਮ ਦਾ ਇੱਕ ਗੌਣ ਗਵਾਹ, ਜਿਸ ਨੂੰ ਅਨੁਵਾਦਕ Tremellius ਦੇ ਐਡੀਸ਼ਨ ਵਿੱਚ ਲਾਤੀਨੀ ਵਿੱਚ ਪੜ੍ਹ ਸਕਦੇ ਸਨ।",
+  "Printed editions the translators used": "ਅਨੁਵਾਦਕਾਂ ਦੇ ਵਰਤੇ ਛਪੇ ਐਡੀਸ਼ਨ",
+  "On the desks of the six companies at Westminster, Oxford and Cambridge": "ਵੈਸਟਮਿੰਸਟਰ, ਆਕਸਫ਼ੋਰਡ ਅਤੇ ਕੈਂਬਰਿਜ ਦੀਆਂ ਛੇ ਟੋਲੀਆਂ ਦੇ ਮੇਜ਼ਾਂ ਉੱਤੇ",
+  "Bomberg, 1524–25": "Bomberg, 1524–25",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "Jacob ben Chayyim ਦਾ ਮਾਸੋਰੇਟਿਕ ਪਾਠ ਦਾ ਐਡੀਸ਼ਨ, ਤਾਰਗੂਮਾਂ ਸਮੇਤ: ਉਸ ਸਮੇਂ ਦੀ ਮਿਆਰੀ ਇਬਰਾਨੀ ਬਾਈਬਲ।",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "ਉਹ ਇਬਰਾਨੀ ਪਾਠ ਜਿਸ ਤੋਂ ਅਨੁਵਾਦਕਾਂ ਨੇ ਕੰਮ ਕੀਤਾ: KJV ਦਾ ਪੁਰਾਣਾ ਨੇਮ ਇਸ ਐਡੀਸ਼ਨ ਦਾ ਜਾਂ ਇਸ ਦੇ ਮੁੜ-ਛਾਪੇ ਦਾ ਅਨੁਵਾਦ ਹੈ।",
+  "The same Masoretic text from the Leningrad and Aleppo Codices.": "ਲੈਨਿਨਗਰਾਦ ਅਤੇ ਅਲੈਪੋ ਕੋਡੈਕਸਾਂ ਤੋਂ ਉਹੀ ਮਾਸੋਰੇਟਿਕ ਪਾਠ।",
+  "Alcalá, 1514–17": "Alcalá, 1514–17",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "ਸਮਾਂਤਰ ਕਾਲਮਾਂ ਵਿੱਚ ਇਬਰਾਨੀ, ਯੂਨਾਨੀ, ਲਾਤੀਨੀ ਅਤੇ ਅਰਾਮੀ; ਪਹਿਲਾ ਛਪਿਆ ਯੂਨਾਨੀ ਨਵਾਂ ਨੇਮ।",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "ਅਨੁਵਾਦਕਾਂ ਦੇ ਮੇਜ਼ਾਂ ਉੱਤੇ ਹਵਾਲਾ-ਐਡੀਸ਼ਨਾਂ ਵਿੱਚੋਂ ਇੱਕ: ਇਸ ਦੇ ਸਮਾਂਤਰ ਕਾਲਮ ਉਨ੍ਹਾਂ ਨੂੰ ਕਿਸੇ ਹਿੱਸੇ ਦੇ ਇਬਰਾਨੀ, ਯੂਨਾਨੀ ਅਤੇ ਲਾਤੀਨੀ ਪਾਠਾਂ ਦੀ ਤੁਲਨਾ ਕਰਨ ਦਿੰਦੇ ਸਨ।",
+  "Plantin, 1569–72": "Plantin, 1569–72",
+  "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.": "ਇਬਰਾਨੀ, ਯੂਨਾਨੀ, ਲਾਤੀਨੀ, ਤਾਰਗੂਮ ਅਤੇ ਸੀਰੀਆਈ ਨਵਾਂ ਨੇਮ।",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "ਇਬਰਾਨੀ ਅਤੇ ਯੂਨਾਨੀ ਦੇ ਨਾਲ ਅਨੁਵਾਦਕਾਂ ਨੂੰ ਸੀਰੀਆਈ ਨਵਾਂ ਨੇਮ ਅਤੇ ਤਾਰਗੂਮ ਦਿੱਤੇ, ਸ਼ਬਦ-ਬ-ਸ਼ਬਦ ਲਾਤੀਨੀ ਸਮੇਤ ਜੋ ਅਰਥ ਸਮਝਣ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਸੀ।",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "ਪਹਿਲਾ ਪ੍ਰਕਾਸ਼ਿਤ ਯੂਨਾਨੀ ਨਵਾਂ ਨੇਮ, ਲਗਭਗ ਸੱਤ ਪਿਛੇਤੀਆਂ ਬਾਈਜ਼ੈਂਟਾਈਨ ਹੱਥ-ਲਿਖਤਾਂ ਤੋਂ; Textus Receptus ਦੀ ਜੜ੍ਹ।",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "ਉਸ ਯੂਨਾਨੀ ਪਾਠ ਦੀ ਸ਼ੁਰੂਆਤ ਜਿਸ ਦੀ KJV ਦਾ ਨਵਾਂ ਨੇਮ ਪਾਲਣਾ ਕਰਦਾ ਹੈ; ਰਸੂਲਾਂ ਦੇ ਕਰਤੱਬ 8:37 ਅਤੇ ਪਰਕਾਸ਼ ਦੀ ਪੋਥੀ ਦੀਆਂ ਆਖ਼ਰੀ ਆਇਤਾਂ ਵਰਗੇ ਪਾਠ ਉਸ ਰਾਹੀਂ KJV ਤੱਕ ਪਹੁੰਚੇ।",
+  "Stephanus' 1550 text, built on Erasmus'.": "Stephanus ਦਾ 1550 ਦਾ ਪਾਠ, Erasmus ਦੇ ਪਾਠ ਉੱਤੇ ਬਣਿਆ।",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "Erasmus ਦੇ ਪਾਠ ਦਾ Robert Estienne ਦਾ ਐਡੀਸ਼ਨ, ਹੋਰ ਹੱਥ-ਲਿਖਤਾਂ ਦੇ ਪਾਠਾਂ ਸਮੇਤ: Textus Receptus।",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "ਉਸ ਦਾ 1550 ਦਾ ਐਡੀਸ਼ਨ Textus Receptus ਦਾ ਉਹ ਰੂਪ ਹੈ ਜਿਸ ਨਾਲ KJV ਦੀ ਸਭ ਤੋਂ ਵੱਧ ਤੁਲਨਾ ਕੀਤੀ ਜਾਂਦੀ ਹੈ, ਅਤੇ ਉਸ ਦੇ 1551 ਦੇ ਐਡੀਸ਼ਨ ਨੇ ਨਵੇਂ ਨੇਮ ਨੂੰ ਉਹ ਆਇਤ-ਨੰਬਰ ਦਿੱਤੇ ਜੋ KJV ਵਰਤਦਾ ਹੈ।",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "Textus Receptus ਦੀਆਂ Theodore Beza ਦੀਆਂ ਸੋਧਾਂ, ਅਨੁਵਾਦਕਾਂ ਦਾ ਮੁੱਖ ਯੂਨਾਨੀ ਪਾਠ।",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "ਉਹ ਯੂਨਾਨੀ ਪਾਠ ਜਿਸ ਦੀ KJV ਸਭ ਤੋਂ ਨੇੜਿਓਂ ਪਾਲਣਾ ਕਰਦਾ ਹੈ: ਜਿੱਥੇ Beza, Stephanus ਤੋਂ ਵੱਖਰਾ ਹੈ, KJV ਆਮ ਤੌਰ ਤੇ Beza ਦੇ ਨਾਲ ਜਾਂਦਾ ਹੈ।",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "KJV ਦੇ ਯੂਨਾਨੀ ਪਾਠ ਦਾ Scrivener ਦਾ 1894 ਦਾ ਪੁਨਰ-ਨਿਰਮਾਣ (TR+ ਵਿੱਚ ਪਾਠ-ਭੇਦਾਂ ਵਜੋਂ ਅਤੇ INT+ ਵਿੱਚ σ ਵਜੋਂ ਦਿਖਾਇਆ ਗਿਆ) ਜਿੱਥੇ KJV Beza ਦੀ ਪਾਲਣਾ ਕਰਦਾ ਹੈ, ਉੱਥੇ ਉਸੇ ਦੀ ਪਾਲਣਾ ਕਰਦਾ ਹੈ।",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "ਇਬਰਾਨੀ ਤੋਂ ਇੱਕ ਪ੍ਰੋਟੈਸਟੈਂਟ ਲਾਤੀਨੀ ਅਨੁਵਾਦ, ਸੀਰੀਆਈ ਨਵੇਂ ਨੇਮ ਦੇ Tremellius ਦੇ ਲਾਤੀਨੀ ਅਨੁਵਾਦ ਸਮੇਤ।",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "ਪੁਰਾਣੇ ਨੇਮ ਲਈ ਵੇਖਿਆ ਗਿਆ, ਖ਼ਾਸ ਕਰਕੇ ਔਖੇ ਇਬਰਾਨੀ ਦੀ ਇਸ ਦੀ ਲਾਤੀਨੀ; KJV ਦੇ ਕੁਝ ਸ਼ਬਦ ਇਸ ਦੇ ਅਰਥ ਦੀ ਪਾਲਣਾ ਕਰਦੇ ਹਨ।",
+  "Rome, 1587": "ਰੋਮ, 1587",
+  "The Septuagint printed from Codex Vaticanus.": "Codex Vaticanus ਤੋਂ ਛਪੀ Septuagint।",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "ਉਸ ਸਮੇਂ ਦੀ ਮਿਆਰੀ ਛਪੀ Septuagint, ਯੂਨਾਨੀ ਪੁਰਾਣੇ ਨੇਮ ਦੀ ਇਬਰਾਨੀ ਨਾਲ ਤੁਲਨਾ ਕਰਨ ਲਈ ਵਰਤੀ ਗਈ।",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "Brenton ਦੀ ਅੰਗਰੇਜ਼ੀ (1844) Sixtine ਤੋਂ ਚੱਲੇ ਇੱਕ ਪਾਠ ਦਾ ਅਨੁਵਾਦ ਕਰਦੀ ਹੈ; Rahlfs ਦੀ ਯੂਨਾਨੀ (1935) ਵੀ ਮੁੱਖ ਤੌਰ ਤੇ Vaticanus ਉੱਤੇ ਟਿਕੀ ਹੈ।",
+  "The Vulgate as revised under Pope Clement VIII.": "ਪੋਪ Clement VIII ਦੇ ਅਧੀਨ ਸੋਧੀ ਗਈ Vulgate।",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "Vulgate ਜਿਵੇਂ ਅਨੁਵਾਦਕ ਇਸ ਨੂੰ ਜਾਣਦੇ ਸਨ (1592), ਅਤੇ Rheims ਨਵੇਂ ਨੇਮ ਪਿੱਛੇ ਦੀ ਲਾਤੀਨੀ ਜਿਸ ਨੂੰ ਉਨ੍ਹਾਂ ਨੇ ਵੀ ਵੇਖਿਆ।",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Vulgate ਦਾ ਇੱਕ ਆਧੁਨਿਕ ਆਲੋਚਨਾਤਮਕ ਐਡੀਸ਼ਨ, ਨਾ ਕਿ Clementine।",
+  "English Bibles before it": "ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਦੀਆਂ ਅੰਗਰੇਜ਼ੀ ਬਾਈਬਲਾਂ",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    "ਨਿਯਮ 1: Bishops' Bible ਦੀ ਪਾਲਣਾ ਕਰੋ, “ਜਿੰਨੀ ਘੱਟ ਬਦਲੀ ਹੋਈ ਮੂਲ ਦੀ ਸੱਚਾਈ ਆਗਿਆ ਦੇਵੇ”",
+  "NT 1526, Pentateuch 1530": "ਨਵਾਂ ਨੇਮ 1526, ਪੰਜ ਪੋਥੀਆਂ 1530",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.": "ਯੂਨਾਨੀ ਤੋਂ ਪਹਿਲਾ ਅੰਗਰੇਜ਼ੀ ਨਵਾਂ ਨੇਮ; KJV ਦੇ ਬਹੁਤੇ ਸ਼ਬਦ ਉਸ ਦੇ ਹਨ।",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "KJV ਦਾ ਮੁੱਖ ਅੰਗਰੇਜ਼ੀ ਸਰੋਤ: ਆਮ ਅੰਦਾਜ਼ਿਆਂ ਅਨੁਸਾਰ ਇਸ ਦੇ ਨਵੇਂ ਨੇਮ ਦੇ 80% ਤੋਂ ਵੱਧ ਸ਼ਬਦ Tyndale ਦੇ ਹਨ, ਅਤੇ ਪੰਜ ਪੋਥੀਆਂ ਦਾ ਵੀ ਬਹੁਤ ਹਿੱਸਾ।",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "ਪਹਿਲੀ ਪੂਰੀ ਛਪੀ ਅੰਗਰੇਜ਼ੀ ਬਾਈਬਲ, ਵੱਡੇ ਪੱਧਰ ਤੇ Tyndale, ਲਾਤੀਨੀ ਅਤੇ Luther ਤੋਂ।",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "KJV ਨੂੰ ਬਹੁਤ ਸਾਰੇ ਮੁਹਾਵਰੇ ਦਿੱਤੇ, ਅਤੇ ਪੁਰਾਣੇ ਨੇਮ ਦੀਆਂ ਉਹ ਪੋਥੀਆਂ ਪੂਰੀਆਂ ਕੀਤੀਆਂ ਜਿਨ੍ਹਾਂ ਦਾ ਅਨੁਵਾਦ ਕਰਨ ਲਈ Tyndale ਜੀਉਂਦਾ ਨਾ ਰਿਹਾ।",
+  "Tyndale's work completed with Coverdale's, by John Rogers.": "Tyndale ਦਾ ਕੰਮ Coverdale ਦੇ ਕੰਮ ਨਾਲ ਪੂਰਾ ਕੀਤਾ ਗਿਆ, John Rogers ਦੁਆਰਾ।",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "Tyndale ਦੀਆਂ ਪੁਰਾਣੇ ਨੇਮ ਦੀਆਂ ਪੋਥੀਆਂ (ਉਤਪਤ ਤੋਂ 2 ਇਤਹਾਸ) ਨੂੰ ਉਸ ਅੰਗਰੇਜ਼ੀ ਬਾਈਬਲਾਂ ਦੀ ਲੜੀ ਵਿੱਚ ਲੈ ਗਈ ਜੋ KJV ਤੱਕ ਜਾਂਦੀ ਹੈ।",
+  "The first English Bible authorised for the churches.": "ਕਲੀਸਿਯਾਵਾਂ ਲਈ ਮਨਜ਼ੂਰ ਪਹਿਲੀ ਅੰਗਰੇਜ਼ੀ ਬਾਈਬਲ।",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "ਸਰਕਾਰੀ ਕਲੀਸਿਯਾਈ ਬਾਈਬਲਾਂ ਦੀ ਲੜੀ ਸ਼ੁਰੂ ਕਰਦੀ ਹੈ, ਜਿਸ ਨੂੰ Bishops' Bible ਅਤੇ ਫਿਰ KJV ਨੇ ਜਾਰੀ ਰੱਖਿਆ।",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "ਸੁਧਾਰਕਾਂ ਦੀ ਬਾਈਬਲ, ਟਿੱਪਣੀਆਂ ਸਮੇਤ; ਇਬਰਾਨੀ ਅਤੇ Beza ਦੀ ਯੂਨਾਨੀ ਤੋਂ। Shakespeare ਅਤੇ ਯਾਤਰੀਆਂ ਦੀ ਬਾਈਬਲ।",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "KJV ਦਾ ਇਰਾਦਾ ਅੰਸ਼ਕ ਤੌਰ ਤੇ ਇਸ ਨੂੰ ਬਦਲਣ ਦਾ ਸੀ। ਅਨੁਵਾਦਕਾਂ ਨੇ ਇਸ ਦੀ ਵਿਦਵਤਾ ਅਤੇ ਸ਼ਬਦਾਂ ਤੋਂ ਬਹੁਤ ਲਿਆ, ਪਰ ਇਸ ਦੀਆਂ ਟਿੱਪਣੀਆਂ ਛੱਡ ਦਿੱਤੀਆਂ।",
+  "1568; 1602 edition": "1568; 1602 ਦਾ ਐਡੀਸ਼ਨ",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "ਸਰਕਾਰੀ ਅੰਗਰੇਜ਼ੀ ਬਾਈਬਲ; 1602 ਦੀ ਛਪਾਈ ਉਹ ਮੂਲ ਪਾਠ ਸੀ ਜਿਸ ਨੂੰ ਅਨੁਵਾਦਕਾਂ ਨੇ ਸੋਧਿਆ।",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "KJV ਰਸਮੀ ਤੌਰ ਤੇ ਇਸ ਦੀ ਇੱਕ ਸੋਧ ਹੈ: ਅਨੁਵਾਦਕਾਂ ਦੇ ਨਿਯਮ ਉਨ੍ਹਾਂ ਨੂੰ ਇਸ ਦੀ ਪਾਲਣਾ ਕਰਨ ਅਤੇ ਸਿਰਫ਼ ਉੱਥੇ ਬਦਲਣ ਲਈ ਕਹਿੰਦੇ ਸਨ ਜਿੱਥੇ ਮੂਲ ਦੀ ਲੋੜ ਹੋਵੇ।",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "Vulgate ਤੋਂ ਕੈਥੋਲਿਕ ਅੰਗਰੇਜ਼ੀ ਨਵਾਂ ਨੇਮ; ਅਨੁਵਾਦਕਾਂ ਨੇ ਇਸ ਦੇ ਕੁਝ ਸ਼ਬਦ ਉਧਾਰ ਲਏ।",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "ਇੱਕ ਕੈਥੋਲਿਕ ਵਿਰੋਧੀ, ਫਿਰ ਵੀ ਅਨੁਵਾਦਕਾਂ ਨੇ ਇਸ ਨੂੰ ਵੇਖਿਆ ਅਤੇ ਇਸ ਦੇ ਲਾਤੀਨੀ ਮੂਲ ਦੇ ਕੁਝ ਸ਼ਬਦ ਲਏ।",
+  "Challoner's 1750 revision of the Douay-Rheims.": "Douay-Rheims ਦੀ Challoner ਦੀ 1750 ਦੀ ਸੋਧ।",
+  "The KJV kept": "KJV ਕਾਇਮ ਰੱਖੀ",
+  "Its Hebrew and Greek kept, its English brought up to date": "ਇਸ ਦੀ ਇਬਰਾਨੀ ਅਤੇ ਯੂਨਾਨੀ ਕਾਇਮ, ਇਸ ਦੀ ਅੰਗਰੇਜ਼ੀ ਅੱਪਡੇਟ",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "Noah Webster ਦੀ KJV ਦੀ ਹਲਕੀ ਸੋਧ, ਜਿਸ ਨੇ ਅਰਥ ਬਦਲ ਚੁੱਕੇ ਸ਼ਬਦਾਂ ਨੂੰ ਉਸ ਦੇ ਸਮੇਂ ਦੀ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਰੱਖਿਆ।",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "KJV ਦਾ ਪਾਠ ਕਾਇਮ ਰੱਖਦੀ ਹੈ, ਸਿਰਫ਼ ਉਹ ਸ਼ਬਦ ਬਦਲਦੀ ਹੈ ਜੋ ਧੁੰਦਲੇ ਜਾਂ ਭੁਲੇਖਾ ਪਾਉਣ ਵਾਲੇ ਹੋ ਗਏ ਸਨ।",
+  "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.": "Jay P. Green ਦੀ ਆਧੁਨਿਕ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ KJV, ਉਸੇ ਇਬਰਾਨੀ ਅਤੇ ਯੂਨਾਨੀ ਤੋਂ।",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "ਇਸ ਦੀ ਅੰਗਰੇਜ਼ੀ ਨੂੰ ਆਧੁਨਿਕ ਬਣਾਉਂਦੇ ਹੋਏ KJV ਦੇ ਮੂਲ ਪਾਠ (Textus Receptus ਅਤੇ ਮਾਸੋਰੇਟਿਕ) ਕਾਇਮ ਰੱਖਦੀ ਹੈ।",
+  "The KJV in modern English, from the same Hebrew and Greek.": "ਆਧੁਨਿਕ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ KJV, ਉਸੇ ਇਬਰਾਨੀ ਅਤੇ ਯੂਨਾਨੀ ਤੋਂ।",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "KJV ਦੀ ਆਪਣੀ ਇੱਕ ਸੋਧ: ਉਹੀ ਇਬਰਾਨੀ ਅਤੇ ਯੂਨਾਨੀ, ਉਹੀ ਬਣਤਰ, ਹੋਰ ਪਾਠਾਂ ਦੇ ਪਾਠ-ਭੇਦ ਹਾਸ਼ੀਏ ਵਿੱਚ ਦਰਜ।",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "KJV, ਜਿਸ ਵਿੱਚ ਹੁਣ ਨਾ ਸਮਝੇ ਜਾਂਦੇ ਸ਼ਬਦ ਬਦਲੇ ਗਏ, Webster ਦੀ ਸ਼ਬਦਾਵਲੀ ਨਾਲ ਮਿਲਾਏ ਹੋਏ; ਬਾਕੀ ਇਸ ਦੇ ਸ਼ਬਦ ਕਾਇਮ।",
+  "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.":
+    "KJV ਦਾ ਪਾਠ ਅਤੇ ਇਸ ਦਾ Textus Receptus ਕਾਇਮ ਰੱਖਦੀ ਹੈ, ਸਿਰਫ਼ ਪੁਰਾਣੇ ਸ਼ਬਦ ਬਦਲਦੀ ਹੈ।",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "KJV ਦੀ ਪਰੰਪਰਾ ਵਿੱਚ ਪਾਦਰੀਆਂ ਅਤੇ ਵਿਦਵਾਨਾਂ ਦੁਆਰਾ Textus Receptus ਅਤੇ ਮਾਸੋਰੇਟਿਕ ਪਾਠ ਤੋਂ ਅਨੁਵਾਦਿਤ।",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "ਇੱਕ ਨਵਾਂ ਅਨੁਵਾਦ ਜੋ KJV ਦੀ ਇਬਰਾਨੀ ਅਤੇ ਯੂਨਾਨੀ ਅਤੇ ਇਸ ਦੀ ਬਹੁਤੀ ਰਸਮੀ ਸ਼ੈਲੀ ਕਾਇਮ ਰੱਖਦਾ ਹੈ।",
+  "The revision line": "ਸੋਧਾਂ ਦੀ ਲੜੀ",
+  "Each revising the one before it, from older Greek manuscripts": "ਹਰ ਇੱਕ ਪਿਛਲੀ ਨੂੰ ਸੋਧਦੀ ਹੈ, ਪੁਰਾਣੀਆਂ ਯੂਨਾਨੀ ਹੱਥ-ਲਿਖਤਾਂ ਤੋਂ",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "KJV ਦੀ ਸਰਕਾਰੀ ਬ੍ਰਿਟਿਸ਼ ਸੋਧ, ਪੁਰਾਣੀਆਂ ਯੂਨਾਨੀ ਹੱਥ-ਲਿਖਤਾਂ ਤੋਂ (Westcott ਅਤੇ Hort ਦਾ ਪਾਠ)।",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "KJV ਦੀ ਪਹਿਲੀ ਸਰਕਾਰੀ ਸੋਧ। ਇਸ ਦੇ ਨਵੇਂ ਨੇਮ ਨੇ ਪੁਰਾਣੀਆਂ ਹੱਥ-ਲਿਖਤਾਂ ਦੀ ਪਾਲਣਾ ਕਰਨ ਲਈ ਬਹੁਤ ਸਾਰੇ ਪਾਠ ਬਦਲੇ, ਇਸ ਲਈ ਇਹ Textus Receptus ਤੋਂ ਹਟਦਾ ਹੈ।",
+  "The Revised Version's American edition, as literal as English allows.":
+    "Revised Version ਦਾ ਅਮਰੀਕੀ ਐਡੀਸ਼ਨ, ਓਨਾ ਹੀ ਸ਼ਾਬਦਿਕ ਜਿੰਨੀ ਅੰਗਰੇਜ਼ੀ ਆਗਿਆ ਦਿੰਦੀ ਹੈ।",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "KJV ਦੀ ਸੋਧ ਨੂੰ ਅਮਰੀਕੀ ਵਰਤੋਂ ਵਿੱਚ ਲੈ ਜਾਂਦੀ ਹੈ, ਅਤੇ RSV, NASB, WEB ਅਤੇ Living Bible ਦੀ ਪੂਰਵਜ ਹੈ।",
+  "The ASV revised into modern English.": "ਆਧੁਨਿਕ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਸੋਧੀ ਗਈ ASV।",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.":
+    "ASV ਅਤੇ RV ਰਾਹੀਂ ਆਧੁਨਿਕ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ KJV ਦੀਆਂ ਸੋਧਾਂ ਦੀ ਲੜੀ ਜਾਰੀ ਰੱਖਦੀ ਹੈ।",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "ਇੱਕ ਸਾਂਝੀ ਕਲੀਸਿਯਾਈ ਕਮੇਟੀ ਦੁਆਰਾ ਸੋਧੀ ਗਈ RSV, ਮ੍ਰਿਤ ਸਾਗਰ ਖਰੜਿਆਂ ਦੇ ਪਾਠਾਂ ਅਤੇ ਲੋਕਾਂ ਲਈ ਸਮਾਵੇਸ਼ੀ ਭਾਸ਼ਾ ਸਮੇਤ।",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "RSV ਰਾਹੀਂ KJV ਦੀਆਂ ਸੋਧਾਂ ਦੀ ਲੜੀ ਵਿੱਚ; ਬਾਈਬਲ ਵਿਦਵਤਾ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਵਰਤੀ ਜਾਂਦੀ ਬਾਈਬਲ।",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "ਸੋਧੀ ਗਈ RSV, ਇੱਕ ਸ਼ਾਬਦਿਕ ਪਰੰਪਰਾ ਵਿੱਚ ਜੋ ASV ਅਤੇ RV ਰਾਹੀਂ KJV ਤੱਕ ਪਿੱਛੇ ਜਾਂਦੀ ਹੈ।",
+  "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.": "KJV ਦੀਆਂ ਸੋਧਾਂ ਦੀ ਲੜੀ ਦਾ ਸਭ ਤੋਂ ਨਵਾਂ ਕਦਮ: KJV, RV, ASV, RSV, ESV।",
+  "From the American Standard": "American Standard ਤੋਂ",
+  "Literal Bibles revised from the ASV": "ASV ਤੋਂ ਸੋਧੀਆਂ ਸ਼ਾਬਦਿਕ ਬਾਈਬਲਾਂ",
+  "The ASV revised, keeping its word-for-word method.": "ਸੋਧੀ ਗਈ ASV, ਇਸ ਦੀ ਸ਼ਬਦ-ਬ-ਸ਼ਬਦ ਵਿਧੀ ਕਾਇਮ ਰੱਖਦੇ ਹੋਏ।",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "ASV ਰਾਹੀਂ KJV ਦੀ ਲੜੀ ਵਿੱਚ, ਪਰ Textus Receptus ਦੀ ਥਾਂ ਆਧੁਨਿਕ ਆਲੋਚਨਾਤਮਕ ਯੂਨਾਨੀ ਪਾਠ ਤੋਂ ਅਨੁਵਾਦਿਤ।",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "ਆਧੁਨਿਕ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਸੋਧੀ ਅਤੇ ਜਨਤਕ ਮਲਕੀਅਤ ਵਿੱਚ ਰੱਖੀ ਗਈ ASV; ਇਸ ਦਾ ਨਵਾਂ ਨੇਮ Majority Text ਦੀ ਪਾਲਣਾ ਕਰਦਾ ਹੈ।",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.":
+    "ASV ਰਾਹੀਂ KJV ਦੀ ਇੱਕ ਆਧੁਨਿਕ ਸੰਤਾਨ, ਅਤੇ KJV ਵਾਂਗ ਨਕਲ ਕਰਨ ਲਈ ਆਜ਼ਾਦ।",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "1995 ਦੀ NASB, The Master's Seminary ਵਿੱਚ ਸੋਧੀ ਗਈ, ਜੋ ਰੱਬ ਦਾ ਨਾਮ Yahweh ਦਿੰਦੀ ਹੈ ਅਤੇ ਜਿੱਥੇ ਹੋ ਸਕੇ ਇੱਕ ਸ਼ਬਦ ਦਾ ਹਰ ਥਾਂ ਇੱਕੋ ਜਿਹਾ ਅਨੁਵਾਦ ਕਰਦੀ ਹੈ।",
+  "In the KJV's line through the ASV and the NASB.": "ASV ਅਤੇ NASB ਰਾਹੀਂ KJV ਦੀ ਲੜੀ ਵਿੱਚ।",
+  "Literal, made afresh": "ਸ਼ਾਬਦਿਕ, ਨਵੇਂ ਸਿਰੇ ਤੋਂ ਬਣੀਆਂ",
+  "Word-for-word translations independent of the KJV": "KJV ਤੋਂ ਸੁਤੰਤਰ ਸ਼ਬਦ-ਬ-ਸ਼ਬਦ ਅਨੁਵਾਦ",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.":
+    "Robert Young ਦਾ ਸ਼ਬਦ-ਬ-ਸ਼ਬਦ ਅਨੁਵਾਦ, ਜੋ ਇਬਰਾਨੀ ਅਤੇ ਯੂਨਾਨੀ ਕਾਲ ਕਾਇਮ ਰੱਖਦਾ ਹੈ।",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "KJV ਦੀ ਸੋਧ ਨਹੀਂ ਸਗੋਂ ਇੱਕ ਨਵਾਂ ਸ਼ਾਬਦਿਕ ਅਨੁਵਾਦ, ਜ਼ਿਆਦਾਤਰ Textus Receptus ਤੋਂ; ਅਕਸਰ KJV ਦੇ ਕਾਲਾਂ ਦੀ ਜਾਂਚ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।",
+  "John Nelson Darby's literal translation from the best texts of his day.":
+    "John Nelson Darby ਦਾ ਉਸ ਦੇ ਸਮੇਂ ਦੇ ਸਭ ਤੋਂ ਵਧੀਆ ਪਾਠਾਂ ਤੋਂ ਸ਼ਾਬਦਿਕ ਅਨੁਵਾਦ।",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "1800 ਵਿਆਂ ਦੇ ਆਲੋਚਨਾਤਮਕ ਯੂਨਾਨੀ ਪਾਠਾਂ ਤੋਂ, KJV ਤੋਂ ਸੁਤੰਤਰ ਇੱਕ ਨਵਾਂ ਅਨੁਵਾਦ।",
+  "New translations": "ਨਵੇਂ ਅਨੁਵਾਦ",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "ਨਵੀਆਂ ਟੀਮਾਂ ਦੁਆਰਾ ਇਬਰਾਨੀ ਅਤੇ ਯੂਨਾਨੀ ਤੋਂ ਬਣੇ, ਸ਼ਬਦ-ਬ-ਸ਼ਬਦ ਅਤੇ ਅਰਥ-ਬ-ਅਰਥ ਦੇ ਵਿਚਕਾਰ",
+  "A translation balancing word and meaning, made by an international team.":
+    "ਸ਼ਬਦ ਅਤੇ ਅਰਥ ਨੂੰ ਸੰਤੁਲਿਤ ਕਰਨ ਵਾਲਾ ਅਨੁਵਾਦ, ਇੱਕ ਅੰਤਰਰਾਸ਼ਟਰੀ ਟੀਮ ਦੁਆਰਾ ਬਣਾਇਆ ਗਿਆ।",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "ਆਧੁਨਿਕ ਆਲੋਚਨਾਤਮਕ ਪਾਠਾਂ ਤੋਂ, KJV ਦੀ ਲੜੀ ਤੋਂ ਬਾਹਰ ਇੱਕ ਨਵਾਂ ਅਨੁਵਾਦ; KJV ਦਾ ਸਭ ਤੋਂ ਵੱਧ ਪੜ੍ਹਿਆ ਜਾਣ ਵਾਲਾ ਬਦਲ।",
+  "The NIV in simpler words, for young and new readers.": "NIV ਸੌਖੇ ਸ਼ਬਦਾਂ ਵਿੱਚ, ਨੌਜਵਾਨ ਅਤੇ ਨਵੇਂ ਪਾਠਕਾਂ ਲਈ।",
+  "Simplified from the NIV, so outside the KJV's line.": "NIV ਤੋਂ ਸਰਲ ਕੀਤੀ ਗਈ, ਇਸ ਲਈ KJV ਦੀ ਲੜੀ ਤੋਂ ਬਾਹਰ।",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "Holman Bible Publishers ਲਈ ਇੱਕ ਨਵਾਂ ਅਨੁਵਾਦ, ਜੋ ਸ਼ੁੱਧਤਾ ਅਤੇ ਪੜ੍ਹਨਯੋਗਤਾ ਦੋਵਾਂ ਦਾ ਟੀਚਾ ਰੱਖਦਾ ਹੈ।",
+  "A new translation outside the KJV's line, from the modern critical texts.": "ਆਧੁਨਿਕ ਆਲੋਚਨਾਤਮਕ ਪਾਠਾਂ ਤੋਂ, KJV ਦੀ ਲੜੀ ਤੋਂ ਬਾਹਰ ਇੱਕ ਨਵਾਂ ਅਨੁਵਾਦ।",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "New English Translation, ਪਹਿਲਾਂ ਆਨਲਾਈਨ ਪ੍ਰਕਾਸ਼ਿਤ, ਅਨੁਵਾਦਕਾਂ ਦੀਆਂ ਲਗਭਗ 60,000 ਟਿੱਪਣੀਆਂ ਸਮੇਤ ਜੋ ਉਨ੍ਹਾਂ ਦੀਆਂ ਚੋਣਾਂ ਸਮਝਾਉਂਦੀਆਂ ਹਨ।",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "KJV ਦੀ ਲੜੀ ਤੋਂ ਬਾਹਰ ਇੱਕ ਨਵਾਂ ਅਨੁਵਾਦ; ਇਸ ਦੀਆਂ ਟਿੱਪਣੀਆਂ ਅਕਸਰ ਦੱਸਦੀਆਂ ਹਨ ਕਿ ਇਹ ਪੁਰਾਣੇ ਸੰਸਕਰਣਾਂ ਤੋਂ ਕਿੱਥੇ ਅਤੇ ਕਿਉਂ ਵੱਖਰਾ ਹੈ।",
+  "A new translation using recent manuscript finds.": "ਹਾਲੀਆ ਹੱਥ-ਲਿਖਤ ਖੋਜਾਂ ਵਰਤਣ ਵਾਲਾ ਇੱਕ ਨਵਾਂ ਅਨੁਵਾਦ।",
+  "A translation of the original languages, put into the public domain in 2023.":
+    "ਮੂਲ ਭਾਸ਼ਾਵਾਂ ਤੋਂ ਇੱਕ ਅਨੁਵਾਦ, ਜੋ 2023 ਵਿੱਚ ਜਨਤਕ ਮਲਕੀਅਤ ਵਿੱਚ ਰੱਖਿਆ ਗਿਆ।",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "KJV ਦੀ ਲੜੀ ਤੋਂ ਬਾਹਰ ਇੱਕ ਨਵਾਂ ਅਨੁਵਾਦ; ਇਸ ਦੀ ਯੂਨਾਨੀ ਆਧੁਨਿਕ ਆਲੋਚਨਾਤਮਕ ਪਾਠ ਦੇ ਨੇੜੇ ਹੈ।",
+  "The HCSB revised and renamed.": "HCSB ਸੋਧੀ ਅਤੇ ਨਵਾਂ ਨਾਮ ਦਿੱਤੀ ਗਈ।",
+  "A revision of the HCSB, outside the KJV's line.": "HCSB ਦੀ ਇੱਕ ਸੋਧ, KJV ਦੀ ਲੜੀ ਤੋਂ ਬਾਹਰ।",
+  "Plain English": "ਸਾਦੀ ਅੰਗਰੇਜ਼ੀ",
+  "Translated for meaning, in everyday words": "ਅਰਥ ਲਈ ਅਨੁਵਾਦ ਕੀਤੀਆਂ, ਰੋਜ਼ਮੱਰਾ ਦੇ ਸ਼ਬਦਾਂ ਵਿੱਚ",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "Kenneth Taylor ਦਾ American Standard Version ਦਾ ਭਾਵ-ਅਨੁਵਾਦ, ਜੋ ਉਸ ਨੇ ਆਪਣੇ ਬੱਚਿਆਂ ਲਈ ਸ਼ੁਰੂ ਕੀਤਾ।",
+  "A paraphrase of the ASV, so a distant descendant of the KJV's line.": "ASV ਦਾ ਇੱਕ ਭਾਵ-ਅਨੁਵਾਦ, ਇਸ ਲਈ KJV ਦੀ ਲੜੀ ਦੀ ਦੂਰ ਦੀ ਸੰਤਾਨ।",
+  "A meaning-for-meaning translation in plain, everyday English.": "ਸਾਦੀ, ਰੋਜ਼ਮੱਰਾ ਦੀ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਅਰਥ-ਬ-ਅਰਥ ਅਨੁਵਾਦ।",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "KJV ਦੀ ਪਰੰਪਰਾ ਤੋਂ ਟੁੱਟਦਾ ਹੈ, ਹਰ ਹਿੱਸੇ ਦਾ ਅਰਥ ਅਨੁਵਾਦ ਕਰਦਾ ਹੈ, ਸ਼ਬਦ-ਬ-ਸ਼ਬਦ ਨਹੀਂ।",
+  "Plain English written to be read aloud and understood at a first hearing.": "ਉੱਚੀ ਪੜ੍ਹਨ ਅਤੇ ਪਹਿਲੀ ਵਾਰ ਸੁਣਨ ਤੇ ਸਮਝ ਆਉਣ ਲਈ ਲਿਖੀ ਸਾਦੀ ਅੰਗਰੇਜ਼ੀ।",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "KJV ਦੀ ਲੜੀ ਤੋਂ ਬਾਹਰ; ਸ਼ਬਦ-ਬ-ਸ਼ਬਦ ਅਧਿਐਨ ਲਈ ਨਹੀਂ, ਸਗੋਂ ਸੁਣਨ ਅਤੇ ਸਮਝਣ ਲਈ ਲਿਖੀ ਗਈ।",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "ਲਗਭਗ 90 ਵਿਦਵਾਨਾਂ ਦੁਆਰਾ ਇਬਰਾਨੀ ਅਤੇ ਯੂਨਾਨੀ ਤੋਂ ਨਵੇਂ ਸਿਰੇ ਅਨੁਵਾਦ ਕੀਤੀ Living Bible।",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "Living Bible ਦੇ ASV ਦੇ ਭਾਵ-ਅਨੁਵਾਦ ਤੋਂ ਵਧੀ, ਪਰ ਮੂਲ ਭਾਸ਼ਾਵਾਂ ਤੋਂ ਇੱਕ ਅਨੁਵਾਦ ਹੈ।",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "Eugene Peterson ਦਾ ਬਾਈਬਲ ਨੂੰ ਰੋਜ਼ਮੱਰਾ ਦੀ ਅਮਰੀਕੀ ਬੋਲੀ ਦੇ ਮੁਹਾਵਰੇ ਵਿੱਚ ਪੇਸ਼ ਕਰਨਾ।",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "ਇਬਰਾਨੀ ਅਤੇ ਯੂਨਾਨੀ ਤੋਂ ਇੱਕ ਭਾਵ-ਅਨੁਵਾਦ, KJV ਦੀ ਸ਼ਬਦ-ਬ-ਸ਼ਬਦ ਵਿਧੀ ਤੋਂ ਓਨਾ ਹੀ ਦੂਰ ਜਿੰਨਾ ਕੋਈ ਅੰਗਰੇਜ਼ੀ ਬਾਈਬਲ ਜਾ ਸਕਦੀ ਹੈ।",
+  "1611 (text of 1769)": "1611 (1769 ਦਾ ਪਾਠ)",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "ਲਗਭਗ 47 ਵਿਦਵਾਨਾਂ ਦੁਆਰਾ ਛੇ ਟੋਲੀਆਂ ਵਿੱਚ, 1604–1611, ਉੱਪਰ ਦਿੱਤੇ ਐਡੀਸ਼ਨਾਂ ਤੋਂ ਬਣਾਈ ਗਈ।",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "ਇੰਗਲੈਂਡ ਦੇ ਚਰਚ ਦੀ Authorised Version। ਅੱਜ ਪੜ੍ਹਿਆ ਜਾਣ ਵਾਲਾ ਪਾਠ Benjamin Blayney ਦਾ 1769 ਦਾ ਆਕਸਫ਼ੋਰਡ ਐਡੀਸ਼ਨ ਹੈ, ਜਿਸ ਨੇ 1611 ਦੇ ਹਿੱਜੇ ਆਧੁਨਿਕ ਕੀਤੇ ਅਤੇ ਇਸ ਦੀਆਂ ਛਪਾਈ ਦੀਆਂ ਗ਼ਲਤੀਆਂ ਸੁਧਾਰੀਆਂ।",
+  "Textus Receptus, the Greek the KJV follows": "Textus Receptus, ਉਹ ਯੂਨਾਨੀ ਜਿਸ ਦੀ KJV ਪਾਲਣਾ ਕਰਦਾ ਹੈ",
+  "Majority Text, the Greek as most manuscripts give it": "Majority Text, ਯੂਨਾਨੀ ਜਿਵੇਂ ਬਹੁਤੀਆਂ ਹੱਥ-ਲਿਖਤਾਂ ਇਸ ਨੂੰ ਦਿੰਦੀਆਂ ਹਨ",
+  "the modern critical text, from the oldest manuscripts": "ਆਧੁਨਿਕ ਆਲੋਚਨਾਤਮਕ ਪਾਠ, ਸਭ ਤੋਂ ਪੁਰਾਣੀਆਂ ਹੱਥ-ਲਿਖਤਾਂ ਤੋਂ",
 };
 
 export default pa;

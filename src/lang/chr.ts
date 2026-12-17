@@ -1376,6 +1376,231 @@ const chr: Record<keyof typeof en, Entry> = {
     "← → ᎠᏓᏅᏖᏗ · space ᎤᏲᎱᏒ · t ᎠᏓᏅᏖᏗ · w ᎧᏃᎮᏗ (flames without) · v ᎠᏓᏅᏖᏗ · c ᎠᏓᏅᏖᏗ · b ᎠᏓᏅᏖᏗ · r ᎠᏓᏅᏖᏗ",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "⌘C ᎠᎴ Copy ᎾᏍᎩ ᎠᏓᏅᏖᏗ. ᎾᏍᎩ ᎠᏓᏅᏖᏗ ᎠᎴ ᎠᏓᏅᏖᏗ ᎤᏠᏱ ᎨᏒ.",
+  // KJV History (src/lang/en/kjv.ts)
+  "Manuscript traditions": "ᎪᏪᎵ ᎤᏤᎵ ᎠᏓᏁᏟᏴᏍᏗ ᎠᏂᎦᏔᎲᎢ",
+  "The handwritten copies behind the printed texts": "ᎠᏂᏯᎢ ᎠᎾᏙᎴᏆᏍᏗ ᎪᏪᎵ ᎾᏍᎩ ᏗᏎᏍᏗ ᎠᏂᎦᏘᏴ",
+  "copies c. 900–1500": "ᎪᏪᎵ c. 900–1500",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "ᎠᏂᏴᏫᏯᏍᎩ ᎤᏍᏗ ᎠᏓᏅᏖᏗ, ᎾᏍᎩ Masoretes ᎤᏂᏁᏨ ᎤᏂᏟᏍᏔᏅ ᏗᎪᏪᎵ, ᏗᎧᏃᏗ ᎠᎴ ᏗᏓᏅᏖᏗ. KJV ᎤᏤᎵ ᎤᏍᏗ ᎠᏓᏅᏖᏗ ᎾᏍᎩ ᏓᏍᏓᏩᏗᏙᎰᎢ.",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "KJV ᎤᏤᎵ ᎤᏍᏗ ᎠᏓᏅᏖᏗ ᎾᏍᎩ ᏅᏓᏳᏓᎴᏅᎯ ᎠᏁᏢᏔᏅ, ᎾᏍᎩ Rabbinic Bible ᎬᏗ ᎠᏰᏟ ᏗᎪᏪᎵ. ᎢᏳᏃ KJV ᎤᏤᎵ ᎤᏍᏗ ᎠᏓᏅᏖᏗ ᏓᏓᏁᎳᏗ Septuagint ᎠᎴ Vulgate, ᎠᏎᏃ ᏄᏍᏛ Masoretic ᎦᏅᎯᏓ ᏓᏍᏓᏩᏗᏙᎰᎢ.",
+  "copies c. 400–1500": "ᎪᏪᎵ c. 400–1500",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "ᎠᏂᏴᏫᏯᏍᎩ ᎠᏂᏍᏓᏩᏛᏍᏗ ᎾᏍᎩ ᎤᏂᎪᏩᏛᏗ ᎤᎪᏗᏗ ᎪᏪᎵ ᎠᏂᏰᎸᎢ. 1500s ᏗᎪᏪᎵ ᎠᏂᏴᏫᏯᏍᎩ ᏗᏣᏁᏟᏴᏔᏅ ᏚᎾᏙᏢᏒ ᎦᎸᏉᏗ Byzantine ᎪᏪᎵ ᎤᏂᏗᏔᏍᏗ ᏗᎪᏪᎵ.",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "KJV ᎤᏤᎵ ᎠᏂᏍᏓᏩᏛᏍᏗ ᎾᏍᎩ ᏌᏊ ᎢᏳᏓᎵ ᏫᏚᏍᏓᏩᏗᏙᎰᎢ: Textus Receptus ᎾᏍᎩ ᏌᏊ ᎢᏳᏓᎵ Byzantine ᎪᏪᎵ ᏧᏪᏥ ᏧᏁᏢᏔᏅ. KJV ᎠᎴ ᎪᎯ ᎠᏂᏁᏟᏴᏍᏗ ᏗᏓᏙᏪᏗ ᎾᏍᎩ Byzantine ᏗᎪᏪᎵ.",
+  "Jerome, c. 382–405": "Jerome, c. 382–405",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "ᎳᏘᏂ ᎪᏪᎵ ᏗᏜ ᏗᎧᎿᏩᏗᏙᎯ ᎤᎾᏓᏡᎬ ᎢᏯᏍᎩ ᎢᏯᎦᏴᎵ ᏧᏕᏘᏴᏓ; ᎠᏂᏴᏫᏯᏍᎩ ᏂᎪᎯᎸ ᎤᏂᎪᎵᏰᏗ.",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "ᎠᏂᏴᏫᏯᏍᎩ ᎾᏍᎩ ᏚᏂᎪᎵᏰᎥ Hebrew ᎠᎴ Greek ᎾᎥ, ᎠᎴ ᎤᏂᏣᏘ ᎤᏤᎵ ᏗᎧᏃᏗ KJV ᏭᏂᎷᏨ ᎢᎬᏱ English ᎪᏪᎵ ᎬᏗ. Erasmus ᎾᏍᎩ ᎤᎵᏍᏕᎸᏙᏔᏁ ᎤᏤᎵ Greek ᎤᏍᏆᏂᎪᏔᏅ, ᎾᎾᏛᏁᎲ ᎢᎦᏛ Vulgate ᏗᏎᏍᏗ (Revelation ᎤᎵᏍᏆᎸᏗ ᏗᏎᏍᏗ) KJV ᏂᎦᎵᏍᏙᏗᎭ.",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "ᎪᎯ ᎢᏳᏍᏗ ᎠᏍᏆᏂᎪᏗ ᎠᏓᏁᏟᏴᏍᏗ Jerome ᎤᏤᎵ ᏗᎪᏪᎵ, ᎥᏝ Clementine ᏱᎩ ᎾᏍᎩ ᎠᏂᏴᏫᏯᏍᎩ ᎤᏂᎦᏔᎲᎢ (1 John 5:7 ᎠᎴ Acts 8:37 ᎥᏝ ᏰᎭ).",
+  "Greek, c. 250–100 BC": "Greek, c. 250–100 BC",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "Greek ᎤᏍᏗ ᎠᏓᏅᏖᏗ, ᎾᏍᎩ ᏗᎧᎿᏩᏗᏙᎯ ᎤᏂᏁᏨ ᏧᏃᎮᎸ. ᏧᏂᏰᎸᎢ Hebrew ᏗᎧᏃᏗ ᏗᎬᏩᎶᏒ ᎠᎩᏍᏗ.",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "ᏔᎵᏁ ᎤᏃᎮᎸᎯ ᎤᏍᏗ ᎠᏓᏅᏖᏗ: ᎠᏂᏴᏫᏯᏍᎩ ᎤᏂᎪᎵᏰᏗ Hebrew ᎤᏍᏓᏩᏛᏍᏗ ᎥᏝ ᎠᎦᏙᎥᏍᎬᎾ ᏱᎩ. ᎠᏂᏍᏓᏩᏛᏍᏗ ᎤᏪᏥ ᎤᏂᏁᏨ ᎤᏍᏗ ᎠᏓᏅᏖᏗ ᏧᏤᎵ ᏗᎧᏃᏗ ᎬᏗ, ᎾᏍᎩᏃ KJV ᎤᏂᏁᏨ ᎢᎦᏛ ᏧᏓᎴᏅᏓ ᎤᏤᎵ ᎤᏍᏗ ᎠᏓᏅᏖᏗ.",
+  "Brenton's English translation (1844).": "Brenton ᎤᏤᎵ English ᎠᏓᏁᏟᏴᏍᏗ (1844).",
+  "c. 100–700": "c. 100–700",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "Aramaic ᎠᏁᎳᎩ ᏗᎪᏪᎵ Hebrew ᎤᏤᎵ, synagogue ᎠᏂᎪᏩᏘᏍᎬᎢ; Rabbinic Bibles ᎠᎴ polyglots ᎠᏂᏴᏫᏯᏍᎩ ᎤᏂᏰᎸᎯ ᎠᏂᎪᏪᎳᏅ.",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "ᎠᏂᏴᏫᏯᏍᎩ ᎤᏂᎵᏍᏕᎸᏔᏁ ᎤᏍᏗ ᎦᏙᎬ Hebrew ᏗᎧᏃᏗ ᎠᎴ ᎠᏂᏧᏏ ᎤᏂᎪᏩᏛᏗ ᎤᏂᎪᎵᏰᏗ; Rabbinic Bible ᎠᎴ polyglots ᎬᏗ ᎤᏂᎭ.",
+  "c. 150–450": "c. 150–450",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "ᎢᎬᏱ Syriac ᎠᏓᏁᏟᏴᏍᏗ; ᎤᏤᎵ ᎠᏂᏍᏓᏩᏛᏍᏗ Antwerp Polyglot ᎠᎴ Tremellius (1569) ᎤᏂᎪᏪᎳᏅ.",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "ᎤᏍᏗ ᎠᏃᎮᏍᎩ ᎠᏂᏍᏓᏩᏛᏍᏗ ᎤᏤᎵ, ᎾᏍᎩ ᎠᏂᏴᏫᏯᏍᎩ ᎳᏘᏂ ᎬᏗ ᎤᏂᎪᎵᏰᏗ Tremellius ᎤᏤᎵ ᎪᏪᎵ.",
+  "Printed editions the translators used": "ᎠᏂᏴᏫᏯᏍᎩ ᎤᏂᏍᏓᏩᏛᏒ ᎪᏪᎵ ᏗᏟᏍᏗ",
+  "On the desks of the six companies at Westminster, Oxford and Cambridge": "ᏑᏓᎵ ᏗᎾᏓᏡᎬ ᏗᎦᏃᏢ Westminster, Oxford ᎠᎴ Cambridge",
+  "Bomberg, 1524–25": "Bomberg, 1524–25",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "Jacob ben Chayyim ᎤᏤᎵ Masoretic ᏗᎧᏃᏗ ᎠᎴ Targums: ᎾᎯᏳ ᎢᏳᎢ Hebrew ᎪᏪᎵ ᎠᏍᏓᏅᏅ.",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "Hebrew ᏗᎧᏃᏗ ᎠᏂᏴᏫᏯᏍᎩ ᎤᏂᎸᏉᏔᏅ: KJV ᎤᏤᎵ ᎤᏍᏗ ᎠᏓᏅᏖᏗ ᎾᏍᎩ ᎯᎠ ᎠᏓᏁᏟᏴᏍᏗ ᏯᏓᏁᏟᏴᏍᏗ ᎠᎴᏉ ᏔᎵᏁ ᏗᎪᏪᎵ.",
+  "The same Masoretic text from the Leningrad and Aleppo Codices.": "ᎾᏍᏉ Masoretic ᏗᎧᏃᏗ Leningrad ᎠᎴ Aleppo Codices ᏅᏓᏳᏓᎴᏅᎯ.",
+  "Alcalá, 1514–17": "Alcalá, 1514–17",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "Hebrew, Greek, Latin ᎠᎴ Aramaic ᏗᏓᏍᏓᏩᏗᏙᏗ ᏗᎬᏂᏍᏗ; ᎢᎬᏱ ᏗᎪᏪᎵ Greek ᎠᏂᏍᏓᏩᏛᏍᏗ.",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "ᏌᏊ ᏗᎪᏪᎵ ᎠᏂᏴᏫᏯᏍᎩ ᏗᎦᏃᏢ ᎤᏂᏰᎸᎯ: ᏗᏓᏍᏓᏩᏗᏙᏗ ᏗᎬᏂᏍᏗ ᎤᏂᏰᎸᎯ Hebrew, Greek ᎠᎴ Latin ᏗᎧᏃᏗ ᏧᏓᏂᎸᏨ.",
+  "Plantin, 1569–72": "Plantin, 1569–72",
+  "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.": "Hebrew, Greek, Latin, Targums ᎠᎴ Syriac ᎠᏂᏍᏓᏩᏛᏍᏗ.",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "ᎠᏂᏴᏫᏯᏍᎩ ᎤᏂᏁᎸ Syriac ᎠᏂᏍᏓᏩᏛᏍᏗ ᎠᎴ Targums Hebrew ᎠᎴ Greek ᎾᎥ, ᎠᎴ ᏗᎧᏃᏗ ᏏᏴᏫᏉ ᏏᏴᏫᏉ Latin ᎤᏂᎵᏍᏕᎸᏔᏁ ᎤᏍᏆᏂᎪᏗ.",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "ᎢᎬᏱ ᏧᏂᏰᎸᎯ Greek ᎠᏂᏍᏓᏩᏛᏍᏗ, ᎤᏂᏍᏆᏗ ᎦᎸᏉᏗ Byzantine ᏗᎪᏪᎵ ᎦᎵᏉᎩ ᎢᏳᏓᎵ; ᏄᏍᏛ Textus Receptus ᎤᏓᏅᏙ.",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "Greek ᏗᎧᏃᏗ ᎠᏓᏅᏙ KJV ᎤᏤᎵ ᎠᏂᏍᏓᏩᏛᏍᏗ ᏓᏍᏓᏩᏗᏙᎰᎢ; Acts 8:37 ᎠᎴ Revelation ᎤᎵᏍᏆᎸᏗ ᏗᎧᏃᏗ KJV ᏭᏂᎷᏨ ᎾᏍᎩ ᎬᏗ.",
+  "Stephanus' 1550 text, built on Erasmus'.": "Stephanus' 1550 ᏗᎧᏃᏗ, Erasmus' ᏗᏓᏙᎵᏍᏗ.",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "Robert Estienne ᎤᏤᎵ Erasmus' ᏗᎧᏃᏗ ᏐᎢ ᏗᎪᏪᎵ ᏗᎧᏃᏗ ᎬᏗ: Textus Receptus.",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "ᎤᏤᎵ 1550 ᎪᏪᎵ ᎾᏍᎩ Textus Receptus ᎤᏪᏥ KJV ᎤᏂᎪᎵᏰᏗ ᏯᏃᎮᏍᎬ; ᎤᏤᎵ 1551 ᎪᏪᎵ ᎠᏂᏍᏓᏩᏛᏍᏗ ᏗᏎᏍᏗ ᏗᏎᏍᏗ ᎤᏁᎳᏅᎯ KJV ᎠᏂᏰᎸᎯ.",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "Theodore Beza ᎤᏤᎵ Textus Receptus ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ, ᎠᏂᏴᏫᏯᏍᎩ ᎤᏂᏰᎸᎢ ᎠᏍᏓᏅᏅ Greek ᏗᎧᏃᏗ.",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "Greek ᏗᎧᏃᏗ KJV ᎤᏟ ᎾᎥ ᏓᏍᏓᏩᏗᏙᎰᎢ: Beza ᎠᎴ Stephanus ᏧᏓᎴᏅᏛ ᎢᏳᏃ, KJV ᎤᏟ Beza ᏓᏍᏓᏩᏗᏙᎰᎢ.",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "Scrivener ᎤᏤᎵ 1894 KJV ᎤᏤᎵ Greek ᏔᎵᏁ ᎤᏓᏁᎸᎯ (TR+ ᏗᎧᏃᏗ ᏧᏓᎴᏅᏛ, ᎠᎴ σ INT+ ᎦᏙᎬ) Beza ᏓᏍᏓᏩᏗᏙᎰᎢ KJV ᏄᏍᏛ.",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "Protestant Latin ᎠᏓᏁᏟᏴᏍᏗ Hebrew ᏅᏓᏳᏓᎴᏅᎯ, Tremellius ᎤᏤᎵ Latin Syriac ᎠᏂᏍᏓᏩᏛᏍᏗ ᎬᏗ.",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "ᎤᏍᏗ ᎠᏓᏅᏖᏗ ᎤᏂᎪᎵᏰᏗ, ᎤᎬᏫᏳᎯ ᎾᏍᎩ Latin ᏗᏍᏓᎾᏍᏗ Hebrew ᏗᎧᏃᏗ; KJV ᎢᎦᏛ ᏗᎧᏃᏗ ᎾᏍᎩ ᎤᏍᏆᏂᎪᏗ ᏓᏍᏓᏩᏗᏙᎰᎢ.",
+  "Rome, 1587": "Rome, 1587",
+  "The Septuagint printed from Codex Vaticanus.": "Septuagint Codex Vaticanus ᏅᏓᏳᏓᎴᏅᎯ ᏗᎪᏪᎵ.",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "ᎾᎯᏳ ᎤᏍᏆᏂᎪᏗ ᏗᎪᏪᎵ Septuagint, Greek ᎤᏍᏗ ᎠᏓᏅᏖᏗ Hebrew ᎬᏗ ᎤᏂᏙᎪᎵᏰᏗ ᎠᏂᏴᏫᏯᏍᎩ ᎤᏂᏰᎸᎢ.",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "Brenton ᎤᏤᎵ English (1844) ᎠᏓᏁᏟᏴᏍᏗ Sixtine ᏅᏓᏳᏓᎴᏅᎯ ᏗᎧᏃᏗ; Rahlfs ᎤᏤᎵ Greek (1935) ᎾᏍᏉ Vaticanus ᏓᏍᏓᏩᏗᏙᎰᎢ.",
+  "The Vulgate as revised under Pope Clement VIII.": "Vulgate Pope Clement VIII ᎤᏁᏟᏴᏍᏔᏅ.",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "Vulgate ᎠᏂᏴᏫᏯᏍᎩ ᎤᏂᎦᏔᎲ (1592), ᎠᎴ Latin Rheims ᎤᏤᎵ ᎠᏂᏍᏓᏩᏛᏍᏗ ᎤᏪᏙᎸ ᎾᏍᏉ ᎤᏂᎪᎵᏰᏔᏅ.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "ᎪᎯ ᎢᏳᏍᏗ ᎠᏍᏆᏂᎪᏗ ᎠᏓᏁᏟᏴᏍᏗ Vulgate ᎤᏤᎵ, ᎥᏝ Clementine ᏱᎩ.",
+  "English Bibles before it": "English ᎪᏪᎵ ᎢᎬᏱ ᏅᏓᏳᏓᎴᏅᎯ",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    "Rule 1: Bishops' Bible ᏗᏍᏓᏩᏛᏍᏗ, “ᎢᎦᎢ ᏅᏯ ᎤᏍᏗ ᎠᏁᏟᏴᏍᏗ ᏄᏍᏛ ᎤᏙᎯᏳᎯ ᎤᏤᎵ ᎠᏓᏅᏙ ᎤᏁᎳᏗ”",
+  "NT 1526, Pentateuch 1530": "ᎠᏂᏍᏓᏩᏛᏍᏗ 1526, Pentateuch 1530",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.":
+    "ᎢᎬᏱ English ᎠᏂᏍᏓᏩᏛᏍᏗ Greek ᏅᏓᏳᏓᎴᏅᎯ; KJV ᎤᏤᎵ ᏗᎧᏃᏗ ᎤᏂᏣᏘ ᎾᏍᎩ ᎤᏤᎵ.",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "KJV ᎤᏤᎵ ᎬᏗ ᏄᏍᏛ English ᎦᏁᎳ: ᎤᏂᏣᏘ ᎢᏳᏍᏗ ᎠᏂᏏᏴᏫᎭ 80% ᎤᏤᎵ ᎠᏂᏍᏓᏩᏛᏍᏗ ᏗᎧᏃᏗ Tyndale ᎤᏤᎵ, ᎠᎴ ᎤᏂᏣᏘ ᎤᏤᎵ Pentateuch.",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "ᎢᎬᏱ ᏂᎦᎥ ᏗᎪᏪᎵ English ᎪᏪᎵ, ᎤᏂᏣᏘ Tyndale, Latin ᎠᎴ Luther ᏅᏓᏳᏓᎴᏅᎯ.",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "KJV ᎤᏂᏣᏘ ᏗᎧᏃᏗ ᎤᏁᎸ, ᎠᎴ ᎤᏍᏗ ᎠᏓᏅᏖᏗ ᏗᎪᏪᎵ Tyndale ᎥᏝ ᎤᏓᏅᏛ ᎠᏁᏟᏴᏍᏗ ᏄᏍᏛ ᎤᏍᏆᏛ.",
+  "Tyndale's work completed with Coverdale's, by John Rogers.": "Tyndale ᎤᏤᎵ ᎠᎾᎵᏍᏓᏁᏗ Coverdale ᎤᏤᎵ ᎬᏗ John Rogers ᎤᏍᏆᏛ.",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "Tyndale ᎤᏤᎵ ᎤᏍᏗ ᎠᏓᏅᏖᏗ ᏗᎪᏪᎵ (Genesis ᏅᏓᏳᏓᎴᏅᎯ 2 Chronicles) English ᏗᎪᏪᎵ KJV ᎢᏗᏢ ᎠᏂᏍᏓᏩᏗᏙᎯ ᏗᎦᏃᏢ ᏫᎬᏩᏘᏃᎴ.",
+  "The first English Bible authorised for the churches.": "ᎢᎬᏱ English ᎪᏪᎵ ᏗᎦᏁᎳᏅ ᏗᎦᎳᏫᎢᏍᏗ ᏗᎦᏓᏁᎸ.",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "ᎤᏪᏙᎸ ᎠᏂᏍᏓᏩᏗᏙᎯ ᏗᎪᏪᎵ ᏗᏟᏍᏗ ᎾᏍᎩ Bishops' Bible ᎠᎴ ᎣᏂ KJV ᎤᏂᏍᏓᏩᏛᏒ.",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "Reformers ᎤᏤᎵ Bible, ᏗᏎᏍᏗ ᎬᏗ; Hebrew ᎠᎴ Beza ᎤᏤᎵ Greek ᏅᏓᏳᏓᎴᏅᎯ. Shakespeare ᎠᎴ Pilgrims ᎤᏤᎵ Bible.",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "KJV ᎤᏍᏗ ᎤᏁᎳᏅᎯ ᎾᏍᎩ ᎤᏍᏆᏂᎪᏔᏁ. ᎠᏂᏴᏫᏯᏍᎩ ᎤᏂᏣᏘ ᎤᏤᎵ ᎠᏍᏓᏅᏅ ᎠᎴ ᏗᎧᏃᏗ ᎤᏂᏂᏴᏔᏁ, ᎠᏎᏃ ᏗᎪᏪᎵ ᏗᏎᏍᏗ ᎤᏂᏲᎢᏴᏁ.",
+  "1568; 1602 edition": "1568; 1602 edition",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "ᏗᎦᏁᎳᏅ English ᎪᏪᎵ; 1602 ᏗᎪᏪᎵ ᎾᏍᎩ ᎠᏂᏴᏫᏯᏍᎩ ᎤᏂᏁᏟᏴᏍᏔᏅ ᎢᎬᏱ ᏗᎧᏃᏗ.",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "KJV ᏄᏍᏛ ᎾᏍᎩ ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ: ᎠᏂᏴᏫᏯᏍᎩ ᎤᏤᎵ ᏗᎧᏃᏗ ᏓᏍᏓᏩᏗᏙᎰᎢ ᎠᎴ ᏗᎧᏃᏗ ᏣᏁᏟᏴᏍᏗ ᎤᏙᎯᏳᎯ ᎢᏳᏃ ᎤᏚᎸᏗ.",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "Catholic English ᎠᏂᏍᏓᏩᏛᏍᏗ Vulgate ᏅᏓᏳᏓᎴᏅᎯ; ᎠᏂᏴᏫᏯᏍᎩ ᎢᎦᏛ ᏗᎧᏃᏗ ᎤᏂᎩᏒ.",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "Catholic ᎤᏁᎳᏅᎯ ᎢᏳᎾᏛᏁᏗ, ᎠᏎᏃ ᎠᏂᏴᏫᏯᏍᎩ ᎤᏂᎪᎵᏰᏔᏁ ᎠᎴ Latin ᏗᎧᏃᏗ ᎢᎦᏛ ᎤᏂᎩᏒ.",
+  "Challoner's 1750 revision of the Douay-Rheims.": "Challoner ᎤᏤᎵ 1750 Douay-Rheims ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ.",
+  "The KJV kept": "KJV ᏄᏍᏛ ᎤᏂᏍᏆᏂᎪᏔᏅ",
+  "Its Hebrew and Greek kept, its English brought up to date": "ᎤᏤᎵ Hebrew ᎠᎴ Greek ᏄᏍᏛ, ᎤᏤᎵ English ᎪᎯ ᎢᏳᏍᏗ ᎠᏁᏟᏴᏍᏗ",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "Noah Webster ᎤᏤᎵ KJV ᏗᎪᏪᎵ ᎤᏍᏗ ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ, ᏗᎧᏃᏗ ᎤᏁᏟᏴᏍᏔᏅ ᎤᏤᎵ ᎢᏳᏍᏗ English ᎠᏁᎲ ᏄᏍᏛ.",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "KJV ᎤᏤᎵ ᏗᎧᏃᏗ ᏄᏍᏛ, ᎤᏍᏗ ᏗᏎᏍᏗ ᎤᏁᏟᏴᏍᏗ ᎾᏍᎩ ᏗᎧᏃᏗ ᎤᏍᏆᏂᎪᏗ ᎠᏎᏃ ᎥᏝ ᎠᏓᏅᏙ.",
+  "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.":
+    "Jay P. Green ᎤᏤᎵ KJV ᎪᎯ ᎢᏳᏍᏗ English, ᎾᏍᎩ Hebrew ᎠᎴ Greek ᏅᏓᏳᏓᎴᏅᎯ.",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "KJV ᎤᏤᎵ ᎢᎬᏱ ᏗᎪᏪᎵ (Textus Receptus ᎠᎴ Masoretic) ᏄᏍᏛ, English ᎪᎯ ᎢᏳᏍᏗ ᎠᏁᏟᏴᏍᏗ.",
+  "The KJV in modern English, from the same Hebrew and Greek.": "KJV ᎪᎯ ᎢᏳᏍᏗ English, ᎾᏍᎩ Hebrew ᎠᎴ Greek ᏅᏓᏳᏓᎴᏅᎯ.",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "KJV ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ: ᎾᏍᎩ Hebrew ᎠᎴ Greek, ᎾᏍᎩ ᏄᏍᏛ, ᏐᎢ ᏗᎪᏪᎵ ᏗᎧᏃᏗ ᏗᏆᏤᎵᎢ ᏗᎪᏪᎵ ᎠᏍᏓᏗᏍᎬ.",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "KJV ᎾᏍᎩ ᏗᎧᏃᏗ ᎥᏝ ᏱᏙᎩᎾᏓᏅᎦ ᏗᎬᏩᏓᏁᏟᏴᏍᏗ, Webster ᎤᏤᎵ dictionary ᏗᎪᎵᏰᏗ; ᎤᏩᏒ ᏗᎧᏃᏗ ᏄᏍᏛ.",
+  "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.":
+    "KJV ᎤᏤᎵ ᏗᎪᏪᎵ ᎠᎴ Textus Receptus ᏄᏍᏛ, ᎤᏍᏗ ᎤᏪᏘ ᏗᎧᏃᏗ ᏗᏓᏁᏟᏴᏍᏗ.",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "Chaplains ᎠᎴ ᏗᎪᏪᎵ ᎠᏂᎦᏔᎲ KJV ᎤᏤᎵ ᏗᎦᎳᏫᎢᏍᏗ ᎠᏁᏟᏴᏍᏔᏅ, Textus Receptus ᎠᎴ Masoretic ᏗᎧᏃᏗ ᏅᏓᏳᏓᎴᏅᎯ.",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "ᎢᏤ ᎠᏓᏁᏟᏴᏍᏗ KJV ᎤᏤᎵ Hebrew ᎠᎴ Greek ᏄᏍᏛ ᎠᎴ ᎤᏂᏣᏘ ᎤᏤᎵ ᏗᎧᏃᏗ ᏄᏍᏛ.",
+  "The revision line": "ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ ᏗᎦᏁᎳ",
+  "Each revising the one before it, from older Greek manuscripts": "ᏏᏴᏫᏉ ᏏᏴᏫᏉ ᎢᎬᏱ ᏗᏓᏁᏟᏴᏍᏗ, ᎢᎬᏱ Greek ᏗᎪᏪᎵ ᏅᏓᏳᏓᎴᏅᎯ",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "KJV ᎤᏤᎵ ᏗᎦᏁᎳ British ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ, ᎢᎬᏱ Greek ᏗᎪᏪᎵ ᏅᏓᏳᏓᎴᏅᎯ (Westcott ᎠᎴ Hort ᎤᏤᎵ ᏗᎧᏃᏗ).",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "ᎢᎬᏱ ᏗᎦᏁᎳ KJV ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ. ᎤᏤᎵ ᎠᏂᏍᏓᏩᏛᏍᏗ ᎤᏂᏣᏘ ᏗᎧᏃᏗ ᎤᏁᏟᏴᏍᏔᏅ ᎢᎬᏱ ᏗᎪᏪᎵ ᏓᏍᏓᏩᏗᏙᎰᎢ, ᎾᏍᎩᏃ Textus Receptus ᏧᏓᎴᏅᏛ.",
+  "The Revised Version's American edition, as literal as English allows.":
+    "Revised Version ᎤᏤᎵ American ᏗᎪᏪᎵ, ᎢᎦᎢ English ᎤᏁᎳᏗ ᎾᏍᎩ ᎢᏳᏍᏗ ᎤᏙᎯᏳᎯ.",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "KJV ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ American ᎠᏁᎲ ᎠᏂᏯᏫᏍᎬ, ᎠᎴ RSV, NASB, WEB ᎠᎴ Living Bible ᎤᏂᏙᏓ.",
+  "The ASV revised into modern English.": "ASV ᎪᎯ ᎢᏳᏍᏗ English ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ.",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.":
+    "KJV ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ ᎦᏁᎳ ᎪᎯ ᎢᏳᏍᏗ English ᎤᏩᏌ, ASV ᎠᎴ RV ᎬᏗ.",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "RSV ecumenical ᏗᎾᏓᏡᎬ ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ, Dead Sea Scrolls ᏗᎧᏃᏗ ᎠᎴ ᏴᏫ ᏗᎬᏩᎶᏒ ᏗᎧᏃᏗ ᎬᏗ.",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "KJV ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ ᎦᏁᎳ RSV ᎬᏗ; ᎪᏪᎵ ᏗᎪᏪᎵ ᎠᏂᎦᏔᎲ ᎤᏟ ᎠᏂᏁᎸ.",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "RSV ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ, ASV ᎠᎴ RV ᎬᏗ KJV ᏫᎬᏩᏘᏃᎴ ᏗᏟᏍᏗ ᏄᏍᏛ ᏗᎧᏃᏗ ᎬᏗ.",
+  "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.": "KJV ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ ᎦᏁᎳ ᎣᏂ ᎤᏍᏆᏛ: KJV, RV, ASV, RSV, ESV.",
+  "From the American Standard": "American Standard ᏅᏓᏳᏓᎴᏅᎯ",
+  "Literal Bibles revised from the ASV": "ASV ᏅᏓᏳᏓᎴᏅᎯ ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ ᏗᏎᏍᏗ ᏏᏴᏫᏉ ᏏᏴᏫᏉ ᏗᎧᏃᏗ",
+  "The ASV revised, keeping its word-for-word method.": "ASV ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ, ᏏᏴᏫᏉ ᏏᏴᏫᏉ ᏗᎧᏃᏗ ᎤᏤᎵ ᎠᏂᏍᏓᏩᏗᏙᎰᎢ.",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "KJV ᏗᏟᏍᏗ ASV ᎬᏗ, ᎠᏎᏃ ᎪᎯ ᎢᏳᏍᏗ ᎠᏍᏆᏂᎪᏗ Greek ᏗᎧᏃᏗ ᏅᏓᏳᏓᎴᏅᎯ ᎥᏝ Textus Receptus ᏱᎩ.",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "ASV ᎪᎯ ᎢᏳᏍᏗ English ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ ᎠᎴ public domain ᎤᏴᏍᏔᏅ; ᎤᏤᎵ ᎠᏂᏍᏓᏩᏛᏍᏗ Majority Text ᏓᏍᏓᏩᏗᏙᎰᎢ.",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.": "KJV ᎪᎯ ᎢᏳᏍᏗ ᎤᏪᏥ ASV ᎬᏗ, ᎠᎴ KJV ᏄᏍᏛ ᏗᎬᏩᏓᏁᏟᏴᏍᏗ ᎤᏁᎳᏗ.",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "NASB 1995 ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ The Master's Seminary ᎬᏗ, ᎤᏁᎳᏅᎯ ᏚᏙᎥ Yahweh ᎠᎴ ᏏᏴᏫᏉ ᏗᎧᏃᏗ ᏏᏴᏫᏉ ᏄᏍᏛ ᏗᏓᏁᏟᏴᏍᏗ.",
+  "In the KJV's line through the ASV and the NASB.": "KJV ᏗᏟᏍᏗ ASV ᎠᎴ NASB ᎬᏗ.",
+  "Literal, made afresh": "ᏏᏴᏫᏉ ᏏᏴᏫᏉ ᏗᎧᏃᏗ, ᎢᏤ ᏗᏓᏁᏟᏴᏍᏗ",
+  "Word-for-word translations independent of the KJV": "ᏏᏴᏫᏉ ᏏᏴᏫᏉ ᏗᎧᏃᏗ ᏗᏓᏁᏟᏴᏍᏗ KJV ᏅᏓᏳᏓᎴᏅᎯ ᏧᏓᎴᏅᏛ",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.":
+    "Robert Young ᎤᏤᎵ ᏏᏴᏫᏉ ᏏᏴᏫᏉ ᏗᎧᏃᏗ ᏗᏓᏁᏟᏴᏍᏗ, Hebrew ᎠᎴ Greek ᎾᎯᏳ ᏗᎧᏃᏗ ᏄᏍᏛ.",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "KJV ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ ᏱᎩ ᎠᏎᏃ ᎢᏤ ᏗᎧᏃᏗ ᏗᏓᏁᏟᏴᏍᏗ, ᎤᏂᏣᏘ Textus Receptus ᏅᏓᏳᏓᎴᏅᎯ; KJV ᎾᎯᏳ ᏗᎧᏃᏗ ᎤᏂᎪᎵᏰᏗ ᎠᏂᏯᏪᏍᎬᎢ.",
+  "John Nelson Darby's literal translation from the best texts of his day.": "John Nelson Darby ᎤᏤᎵ ᏗᎧᏃᏗ ᏗᏓᏁᏟᏴᏍᏗ ᎾᎯᏳ ᎤᏟ ᎣᏍᏓ ᏗᎪᏪᎵ ᏅᏓᏳᏓᎴᏅᎯ.",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "ᎢᏤ ᏗᏓᏁᏟᏴᏍᏗ, KJV ᏅᏓᏳᏓᎴᏅᎯ ᏧᏓᎴᏅᏛ, 1800s ᎠᏍᏆᏂᎪᏗ Greek ᏗᎪᏪᎵ ᏅᏓᏳᏓᎴᏅᎯ.",
+  "New translations": "ᎢᏤ ᏗᏓᏁᏟᏴᏍᏗ",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "Hebrew ᎠᎴ Greek ᏅᏓᏳᏓᎴᏅᎯ ᎢᏤ ᏗᎾᏓᏡᎬ ᏧᏂᏰᎸᎯ, ᏏᏴᏫᏉ ᏗᎧᏃᏗ ᎠᎴ ᎠᏓᏅᏙ ᏩᏍᏗ",
+  "A translation balancing word and meaning, made by an international team.": "ᏗᎧᏃᏗ ᎠᎴ ᎠᏓᏅᏙ ᏗᎪᏪᎵ ᏗᏓᏁᏟᏴᏍᏗ, ᏂᎬᎾᏛ ᏴᏫ ᏗᎾᏓᏡᎬ ᏧᏂᏰᎸᎯ.",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "ᎢᏤ ᏗᏓᏁᏟᏴᏍᏗ KJV ᏗᏟᏍᏗ ᏅᏓᏳᏓᎴᏅᎯ ᏧᏓᎴᏅᏛ, ᎪᎯ ᎢᏳᏍᏗ ᎠᏍᏆᏂᎪᏗ ᏗᎪᏪᎵ ᏅᏓᏳᏓᎴᏅᎯ; KJV ᏗᎧᏃᏗ ᏐᎢ ᎤᏟ ᎠᏂᎪᏩᏘᏍᎬ.",
+  "The NIV in simpler words, for young and new readers.": "NIV ᎤᏍᏗ ᏗᎧᏃᏗ ᎤᏁᎳᏗ, ᏗᏂᏲᏟ ᎠᎴ ᎢᏤ ᎠᏂᎪᏩᏘᏍᎩ.",
+  "Simplified from the NIV, so outside the KJV's line.": "NIV ᏅᏓᏳᏓᎴᏅᎯ ᎤᏍᏗ ᏄᏍᏛ, ᎾᏍᎩᏃ KJV ᏗᏟᏍᏗ ᏅᏓᏳᏓᎴᏅᎯ ᏧᏓᎴᏅᏛ.",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "ᎢᏤ ᏗᏓᏁᏟᏴᏍᏗ Holman Bible Publishers ᎤᏤᎵ, ᏄᏍᏛ ᎤᏙᎯᏳᎯ ᎠᎴ ᎠᏍᏆᏂᎪᏗ ᏏᏴᏫᏉ ᎬᏗ.",
+  "A new translation outside the KJV's line, from the modern critical texts.":
+    "ᎢᏤ ᏗᏓᏁᏟᏴᏍᏗ KJV ᏗᏟᏍᏗ ᏅᏓᏳᏓᎴᏅᎯ ᏧᏓᎴᏅᏛ, ᎪᎯ ᎢᏳᏍᏗ ᎠᏍᏆᏂᎪᏗ ᏗᎪᏪᎵ ᏅᏓᏳᏓᎴᏅᎯ.",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "New English Translation, ᎢᎬᏱ online ᏗᎪᏪᎵ, ᏑᏓᎵᏍᎪᎯ ᎢᏯᎦᏴᎵ translators' ᏗᎧᏃᏗ ᎾᏍᎩ ᎤᏂᏁᎢᏍᏔᏅ ᎦᏙ ᎤᎵᏍᏙᏗ.",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "ᎢᏤ ᏗᏓᏁᏟᏴᏍᏗ KJV ᏗᏟᏍᏗ ᏅᏓᏳᏓᎴᏅᎯ ᏧᏓᎴᏅᏛ; ᎤᏤᎵ ᏗᎧᏃᏗ ᎢᎦᏛ ᏓᎾᏓᏃᎮᎰᎢ ᏗᏓᏁᏟᏴᏍᏗ ᏩᎭᏯ ᎠᎴ ᎦᏙᏃ ᏧᏓᎴᏅᏛ.",
+  "A new translation using recent manuscript finds.": "ᎢᏤ ᏗᏓᏁᏟᏴᏍᏗ ᎪᎯ ᎢᏳᏍᏗ ᏗᎪᏪᎵ ᏗᏂᏲᎵ ᎬᏗ.",
+  "A translation of the original languages, put into the public domain in 2023.":
+    "ᏗᎪᏪᎵ ᏗᏓᏁᏟᏴᏍᏗ ᎢᎬᏱ ᏗᎧᏃᏗ ᏅᏓᏳᏓᎴᏅᎯ, 2023 public domain ᎤᏴᏍᏔᏅ.",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "ᎢᏤ ᏗᏓᏁᏟᏴᏍᏗ KJV ᏗᏟᏍᏗ ᏅᏓᏳᏓᎴᏅᎯ ᏧᏓᎴᏅᏛ; ᎤᏤᎵ Greek ᎪᎯ ᎢᏳᏍᏗ ᎠᏍᏆᏂᎪᏗ ᏗᎧᏃᏗ ᎾᎥ.",
+  "The HCSB revised and renamed.": "HCSB ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ ᎠᎴ ᎢᏤ ᏚᏙᎥ.",
+  "A revision of the HCSB, outside the KJV's line.": "HCSB ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ, KJV ᏗᏟᏍᏗ ᏅᏓᏳᏓᎴᏅᎯ ᏧᏓᎴᏅᏛ.",
+  "Plain English": "ᎤᏍᏗ ᏗᎧᏃᏗ English",
+  "Translated for meaning, in everyday words": "ᎠᏓᏅᏙ ᏗᏓᏁᏟᏴᏍᏗ, ᏂᎦᏓ ᏗᎧᏃᏗ ᎬᏗ",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "Kenneth Taylor ᎤᏤᎵ American Standard Version ᎠᏓᏁᏟᏴᏍᏗ ᎠᏓᏅᏙ, ᎤᏩᏒ ᏗᏂᏲᎵ ᎤᏤᎵ ᏚᎾᏙᏢᏒ.",
+  "A paraphrase of the ASV, so a distant descendant of the KJV's line.": "ASV ᎤᏤᎵ ᎠᏓᏅᏙ ᏗᏓᏁᏟᏴᏍᏗ, ᎾᏍᎩᏃ KJV ᏗᏟᏍᏗ ᎢᏅ ᎤᏪᏥ.",
+  "A meaning-for-meaning translation in plain, everyday English.": "ᎠᏓᏅᏙ ᏗᏓᏁᏟᏴᏍᏗ ᎤᏍᏗ ᏗᎧᏃᏗ English ᏂᎦᏓ ᎢᏳᏍᏗ.",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "KJV ᏗᏟᏍᏗ ᏧᏓᎴᏅᏛ, ᏏᏴᏫᏉ ᏏᏴᏫᏉ ᏗᎧᏃᏗ ᏗᏓᏁᏟᏴᏍᏗ ᏱᎩ ᎠᏏᏴᏫᏉ ᎠᏓᏅᏙ ᏗᏓᏁᏟᏴᏍᏗ.",
+  "Plain English written to be read aloud and understood at a first hearing.": "ᏗᎧᏃᏗ English ᎠᏂᎪᏩᏘᏍᎬᎢ ᎠᎴ ᎢᎬᏱ ᎠᏛᎯᏍᏗ ᎠᏍᏆᏂᎪᏗ.",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "KJV ᏗᏟᏍᏗ ᏅᏓᏳᏓᎴᏅᎯ; ᎠᏛᎯᏍᏗ ᎠᎴ ᎠᏍᏆᏂᎪᏗ ᏗᎪᏪᎵ ᏏᏴᏫᏉ ᏏᏴᏫᏉ ᏗᎧᏃᏗ ᎠᏓᏁᏟᏴᏍᏗ ᏱᎩ.",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "Living Bible Hebrew ᎠᎴ Greek ᏅᏓᏳᏓᎴᏅᎯ ᎢᏤ ᏗᏓᏁᏟᏴᏍᏗ ᏑᏓᎵᏍᎪᎯ ᎢᏯᎦᏴᎵ ᏗᏃᏪᎵᏍᎩ.",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "Living Bible ᎤᏤᎵ ASV ᎠᏓᏅᏙ ᏅᏓᏳᏓᎴᏅᎯ ᏧᎾᏕᎶᏆᏍᏗ, ᎠᏎᏃ ᎢᎬᏱ ᏗᎧᏃᏗ ᏅᏓᏳᏓᎴᏅᎯ ᏗᏓᏁᏟᏴᏍᏗ.",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "Eugene Peterson ᎤᏤᎵ ᎪᏪᎵ American ᏂᎦᏓ ᎢᏳᏍᏗ ᏗᎧᏃᏗ ᎬᏗ.",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "Hebrew ᎠᎴ Greek ᏅᏓᏳᏓᎴᏅᎯ ᎠᏓᏅᏙ ᏗᏓᏁᏟᏴᏍᏗ, KJV ᏏᏴᏫᏉ ᏏᏴᏫᏉ ᏗᎧᏃᏗ ᏅᏓᏳᏓᎴᏅᎯ ᎢᏅ ᏫᎬᏩᏘᏃᎴ English ᎪᏪᎵ.",
+  "1611 (text of 1769)": "1611 (ᏗᎧᏃᏗ 1769)",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "ᎢᏳᎢ 47 ᏗᎪᏪᎵ ᎠᏂᎦᏔᎲ ᏑᏓᎵ ᏗᎾᏓᏡᎬ, 1604–1611, ᎾᏍᎩ ᎪᏪᎵ ᎦᎸᎳᏗᏢ ᏅᏓᏳᏓᎴᏅᎯ.",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "Church of England ᎤᏤᎵ Authorised Version. ᎪᎯ ᎠᏂᎪᏩᏘᏍᎬ ᏗᎧᏃᏗ Benjamin Blayney ᎤᏤᎵ Oxford 1769 ᏗᎪᏪᎵ, ᎾᏍᎩ 1611 ᏗᎧᏃᏗ ᎪᎯ ᎢᏳᏍᏗ ᎤᏁᏟᏴᏍᏔᏅ ᎠᎴ ᏗᎪᏪᎳᏅ ᏗᎦᏓᏍᎦᎸᏗ ᏗᏓᏁᏟᏴᏍᏔᏅ.",
+  "Textus Receptus, the Greek the KJV follows": "Textus Receptus, Greek KJV ᏓᏍᏓᏩᏗᏙᎰᎢ",
+  "Majority Text, the Greek as most manuscripts give it": "Majority Text, Greek ᎤᏂᏣᏘ ᏗᎪᏪᎵ ᏄᏍᏛ",
+  "the modern critical text, from the oldest manuscripts": "ᎪᎯ ᎢᏳᏍᏗ ᎠᏍᏆᏂᎪᏗ ᏗᎧᏃᏗ, ᎢᎬᏱ ᏗᎪᏪᎵ ᏅᏓᏳᏓᎴᏅᎯ",
 };
 
 export default chr;

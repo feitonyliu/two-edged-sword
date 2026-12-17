@@ -1429,6 +1429,240 @@ const tr: Record<keyof typeof en, Entry> = {
     "← → resimler · boşluk duraklat · t tema · w sözler (alevsiz) · v ayetler · c renkler · b ritim · r yeniden başlat",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "⌘C veya ayet araç çubuğunda Kopyala. Referans ve çeviri her zaman son satıra gider.",
+  // KJV History (src/lang/en/kjv.ts)
+  "Manuscript traditions": "El yazması gelenekleri",
+  "The handwritten copies behind the printed texts": "Basılı metinlerin arkasındaki elle yazılmış nüshalar",
+  "copies c. 900–1500": "nüshalar yak. 900–1500",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "Masoretlerin harflerini, ünlülerini ve vurgu işaretlerini sabitlediği biçimiyle İbranice Eski Ahit. KJV'nin Eski Ahdi bunu izler.",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "KJV'nin Eski Ahdi, basılı Rabbinic Bible aracılığıyla bundan çevrilmiştir. KJV'nin Eski Ahdi Septuagint'ten veya Vulgate'ten ayrıldığında, genellikle Masoretik metni izlemektedir.",
+  "copies c. 400–1500": "nüshalar yak. 400–1500",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "Günümüze ulaşan el yazmalarının çoğunun verdiği biçimiyle Yunanca Yeni Ahit. 1500'lerin basılı Yunanca baskıları, geç Bizans dönemine ait az sayıda nüshadan hazırlanmıştı.",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "KJV'nin Yeni Ahdi buna bir halka uzaklıktan dayanır: Textus Receptus birkaç Bizans nüshasından basılmıştır. KJV'nin modern çevirilerden ayrıldığı yerlerin çoğu Bizans okuyuşlarıdır.",
+  "Jerome, c. 382–405": "Jerome, yak. 382–405",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "Bin yıl boyunca Batı kilisesinin Latince Kutsal Kitabı; çevirmenler baştan sona ona başvurdu.",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "Çevirmenler onu İbranice ve Yunanca metinlerin yanında okudu; sözcüklerinin çoğu da daha önceki İngilizce Kutsal Kitaplar aracılığıyla KJV'ye ulaştı. Erasmus Yunanca metnindeki boşlukları doldurmak için ondan yararlandı; bu yüzden birkaç Vulgate okuyuşu (Vahiy'in son ayetleri) KJV'de yer alır.",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "Jerome metninin modern bir eleştirel baskısıdır; çevirmenlerin bildiği Clementine baskısı değildir (1. Yuhanna 5:7 ve Elçilerin İşleri 8:37 onda yoktur).",
+  "Greek, c. 250–100 BC": "Yunanca, yak. MÖ 250–100",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "Elçilerin alıntı yaptığı Yunanca Eski Ahit. Zor İbranice bölümlerde ona başvuruldu.",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "Eski Ahit için ikinci bir tanık: çevirmenler İbranice metnin belirsiz olduğu yerlerde onu kontrol etti. Yeni Ahit Eski Ahit'ten sık sık onun ifadesiyle alıntı yapar; bu yüzden KJV'nin alıntıları bazen kendi Eski Ahdi'nden farklıdır.",
+  "Brenton's English translation (1844).": "Brenton'ın İngilizce çevirisi (1844).",
+  "c. 100–700": "yak. 100–700",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "Sinagogda okunan İbranice metnin Aramice açıklamalı çevirileri; çevirmenlerin kullandığı Rabbinic Bible'larda ve poliglotlarda basılmıştır.",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "Çevirmenlere nadir İbranice sözcüklerde ve zor bölümlerin Yahudi okuyuşunda yardımcı oldu; onu Rabbinic Bible'da ve poliglotlarda bulabiliyorlardı.",
+  "c. 150–450": "yak. 150–450",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "Erken bir Süryanice çeviri; Yeni Ahdi Antwerp Polyglot'ta ve Tremellius tarafından (1569) basılmıştır.",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "Yeni Ahit için küçük bir tanık; çevirmenler onu Tremellius'un baskısında Latince olarak okuyabiliyordu.",
+  "Printed editions the translators used": "Çevirmenlerin kullandığı basılı baskılar",
+  "On the desks of the six companies at Westminster, Oxford and Cambridge":
+    "Westminster, Oxford ve Cambridge'deki altı kurulun masalarında",
+  "Bomberg, 1524–25": "Bomberg, 1524–25",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "Jacob ben Chayyim'in Masoretik metni Targumlarla birlikte sunan baskısı: dönemin standart İbranice Kutsal Kitabı.",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "Çevirmenlerin üzerinde çalıştığı İbranice metin: KJV'nin Eski Ahdi bu baskının ya da onun bir yeniden basımının çevirisidir.",
+  "The same Masoretic text from the Leningrad and Aleppo Codices.": "Leningrad ve Aleppo Kodeksleri'nden aynı Masoretik metin.",
+  "Alcalá, 1514–17": "Alcalá, 1514–17",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "İbranice, Yunanca, Latince ve Aramice paralel sütunlarda; basılan ilk Yunanca Yeni Ahit.",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "Çevirmenlerin masasındaki başvuru baskılarından biri: paralel sütunları bir bölümün İbranice, Yunanca ve Latince okuyuşlarını karşılaştırmalarını sağladı.",
+  "Plantin, 1569–72": "Plantin, 1569–72",
+  "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.": "İbranice, Yunanca, Latince, Targumlar ve Süryanice Yeni Ahit.",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "Çevirmenlere İbranice ve Yunanca metinlerin yanında Süryanice Yeni Ahit'i ve Targumları verdi; kelimesi kelimesine Latince çevirisi anlamı kavramaya yardımcı oldu.",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "Yayımlanan ilk Yunanca Yeni Ahit; yaklaşık yedi geç Bizans el yazmasından hazırlandı; Textus Receptus'un kökü.",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "KJV'nin Yeni Ahdi'nin izlediği Yunanca metnin başlangıcı; Elçilerin İşleri 8:37 ve Vahiy'in son ayetleri gibi okuyuşlar KJV'ye onun aracılığıyla ulaştı.",
+  "Stephanus' 1550 text, built on Erasmus'.": "Stephanus'un Erasmus'unkine dayanan 1550 metni.",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "Robert Estienne'in Erasmus'un metnini başka el yazmalarındaki okuyuşlarla birlikte sunan baskısı: Textus Receptus.",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "1550 baskısı, KJV'nin en sık karşılaştırıldığı Textus Receptus biçimidir; 1551 baskısı ise Yeni Ahdi'ne KJV'nin kullandığı ayet numaralarını kazandırdı.",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "Theodore Beza'nın Textus Receptus'u gözden geçirmeleri; çevirmenlerin ana Yunanca metni.",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "KJV'nin en yakından izlediği Yunanca metin: Beza ile Stephanus ayrıldığında KJV genellikle Beza'dan yana olur.",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "Scrivener'in 1894'te KJV'nin Yunancasını yeniden kurduğu metin (TR+'da varyant olarak, INT+'da ise σ ile gösterilir), KJV'nin izlediği yerlerde Beza'yı izler.",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "İbranice metinden yapılmış Protestan bir Latince çeviri; Tremellius'un Süryanice Yeni Ahdi'nin Latince çevirisiyle birlikte.",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "Eski Ahit için, özellikle zor İbranice metinlerin Latincesi için başvuruldu; KJV'deki bazı ifadeler onun anlamını izler.",
+  "Rome, 1587": "Roma, 1587",
+  "The Septuagint printed from Codex Vaticanus.": "Codex Vaticanus'tan basılan Septuagint.",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "Dönemin standart basılı Septuagint'i; Yunanca Eski Ahit'i İbranice ile karşılaştırmak için kullanıldı.",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "Brenton'ın İngilizcesi (1844), Sixtine'den türeyen bir metni çevirir; Rahlfs'ın Yunanca metni (1935) de başlıca Vaticanus'a dayanır.",
+  "The Vulgate as revised under Pope Clement VIII.": "Papa VIII. Clement döneminde gözden geçirilen Vulgate.",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "Çevirmenlerin bildiği biçimiyle Vulgate (1592) ve ayrıca başvurdukları Rheims Yeni Ahdi'nin dayandığı Latince metin.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Vulgate'in modern bir eleştirel baskısı; Clementine değil.",
+  "English Bibles before it": "Ondan önceki İngilizce Kutsal Kitaplar",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    "1. Kural: Bishops' Bible'ı izleyin, “aslın gerçeğinin elverdiği ölçüde en az değiştirerek”",
+  "NT 1526, Pentateuch 1530": "Yeni Ahit 1526, Tevrat 1530",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.":
+    "Yunancadan yapılan ilk İngilizce Yeni Ahit; KJV'nin ifadelerinin büyük bölümü onundur.",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "KJV'nin başlıca İngilizce kaynağı: genel tahminlere göre Yeni Ahdi'nin ifadelerinin %80'inden fazlası ve Tevrat'ının büyük bölümü Tyndale'indir.",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "Basılan ilk tam İngilizce Kutsal Kitap; büyük ölçüde Tyndale'e, Latince metne ve Luther'e dayanır.",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "KJV'ye birçok deyim kazandırdı ve Tyndale'in çevirmeye ömrü yetmeyen Eski Ahit kitaplarını tamamladı.",
+  "Tyndale's work completed with Coverdale's, by John Rogers.":
+    "John Rogers tarafından Tyndale'in çalışmasının Coverdale'inkiyle tamamlanmış biçimi.",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "Tyndale'in Eski Ahit kitaplarını (Yaratılış'tan 2. Tarihler'e) KJV'ye varan İngilizce Kutsal Kitaplar çizgisine taşıdı.",
+  "The first English Bible authorised for the churches.": "Kiliseler için yetkilendirilen ilk İngilizce Kutsal Kitap.",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "Bishops' Bible'ın ve ardından KJV'nin sürdürdüğü resmî kilise Kutsal Kitapları çizgisini başlatır.",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "Reformcuların notlu Kutsal Kitabı; İbranice metinden ve Beza'nın Yunancasından. Shakespeare'in ve Pilgrim'lerin Kutsal Kitabı.",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "KJV kısmen onun yerini almak üzere hazırlandı. Çevirmenler onun bilgisinden ve ifadelerinden çokça yararlandı, ancak notlarını bıraktılar.",
+  "1568; 1602 edition": "1568; 1602 baskısı",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "Resmî İngilizce Kutsal Kitap; 1602 baskısı, çevirmenlerin gözden geçirdiği temel metindi.",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "KJV resmen onun bir gözden geçirmesidir: çevirmenlerin kuralları onu izlemelerini ve yalnızca asıl metin gerektirdiğinde değiştirmelerini söylüyordu.",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "Vulgate'ten yapılan Katolik İngilizce Yeni Ahit; çevirmenler bazı sözcüklerini ödünç aldı.",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "Katolik bir rakip; yine de çevirmenler ona başvurdu ve Latinceden türeyen bazı sözcüklerini aldı.",
+  "Challoner's 1750 revision of the Douay-Rheims.": "Challoner'ın Douay-Rheims'in 1750 tarihli gözden geçirmesi.",
+  "The KJV kept": "KJV'nin koruduğu",
+  "Its Hebrew and Greek kept, its English brought up to date": "İbranicesi ve Yunancası korunmuş, İngilizcesi güncellenmiş",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "Noah Webster'ın KJV'yi hafifçe gözden geçirmesi; anlamı değişmiş sözcükleri kendi dönemi İngilizcesine çevirir.",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "KJV'nin metnini korur, yalnızca anlaşılmaz ya da yanıltıcı hale gelmiş sözcükleri değiştirir.",
+  "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.":
+    "Jay P. Green'in aynı İbranice ve Yunanca metinlerden yapılmış modern İngilizce KJV'si.",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "KJV'nin dayandığı metinleri (Textus Receptus ve Masoretik metin) korurken İngilizcesini çağdaşlaştırır.",
+  "The KJV in modern English, from the same Hebrew and Greek.": "Aynı İbranice ve Yunanca metinlerden, modern İngilizceyle KJV.",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "KJV'nin kendisinin bir gözden geçirmesi: aynı İbranice ve Yunanca, aynı yapı; başka metinlerin okuyuşları kenar notunda belirtilir.",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "Artık anlaşılmayan sözcüklerin değiştirildiği, Webster sözlüğüne göre denetlenmiş KJV; ifadeleri bunun dışında korunmuştur.",
+  "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.":
+    "KJV'nin metnini ve Textus Receptus'unu korur, yalnızca eskimiş sözcükleri değiştirir.",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "KJV geleneğinde, Textus Receptus'tan ve Masoretik metinden, din görevlileri ve bilginler tarafından çevrildi.",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "KJV'nin İbranice ve Yunancasını ve biçemsel üslubunun çoğunu koruyan yeni bir çeviri.",
+  "The revision line": "Gözden geçirme çizgisi",
+  "Each revising the one before it, from older Greek manuscripts":
+    "Her biri bir öncekini daha eski Yunanca el yazmalarına göre gözden geçirir",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "KJV'nin daha eski Yunanca el yazmalarından yapılan resmî İngiliz gözden geçirmesi (Westcott ve Hort metni).",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "KJV'nin ilk resmî gözden geçirmesi. Yeni Ahdi birçok okuyuşu daha eski el yazmalarına uyacak biçimde değiştirdi; bu yüzden Textus Receptus'tan ayrılır.",
+  "The Revised Version's American edition, as literal as English allows.":
+    "Revised Version'ın Amerikan baskısı; İngilizcenin elverdiği ölçüde sözcüğü sözcüğüne.",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "KJV'nin gözden geçirilmesini Amerikan kullanımına taşır ve RSV, NASB, WEB ile Living Bible'ın atasıdır.",
+  "The ASV revised into modern English.": "ASV'nin modern İngilizceye çevrilmiş gözden geçirmesi.",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.":
+    "KJV'nin gözden geçirmeler çizgisini ASV ve RV üzerinden modern İngilizceyle sürdürür.",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "RSV'nin ekümenik bir kurul tarafından gözden geçirilmesi; Ölü Deniz Parşömenleri'nden okuyuşlar içerir ve insanlar için kapsayıcı dil kullanır.",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "KJV'nin gözden geçirmeler çizgisinde, RSV üzerinden; Kutsal Kitap araştırmalarında en çok kullanılan Kutsal Kitap.",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "RSV'nin gözden geçirilmiş hali; ASV ve RV üzerinden KJV'ye uzanan birebir çeviri geleneğinde.",
+  "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.":
+    "KJV'nin gözden geçirmeler çizgisindeki son adım: KJV, RV, ASV, RSV, ESV.",
+  "From the American Standard": "American Standard'dan",
+  "Literal Bibles revised from the ASV": "ASV'den gözden geçirilmiş birebir çeviriler",
+  "The ASV revised, keeping its word-for-word method.": "ASV'nin sözcüğü sözcüğüne yöntemini koruyan gözden geçirmesi.",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "KJV'nin çizgisinde, ASV üzerinden; ancak Textus Receptus'tan değil, modern eleştirel Yunanca metinden çevrilmiştir.",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "ASV'nin modern İngilizceye çevrilmiş ve kamu malı hâline getirilmiş gözden geçirmesi; Yeni Ahdi Majority Text'i izler.",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.":
+    "KJV'nin ASV üzerinden gelen modern bir torunu; KJV gibi serbestçe kopyalanabilir.",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "1995 tarihli NASB'nin The Master's Seminary'de gözden geçirilmiş hâli; ilahi adı Yahweh olarak verir ve elinden geldiğince bir sözcüğü hep aynı şekilde çevirir.",
+  "In the KJV's line through the ASV and the NASB.": "KJV'nin çizgisinde, ASV ve NASB üzerinden.",
+  "Literal, made afresh": "Birebir, yeniden yapılmış",
+  "Word-for-word translations independent of the KJV": "KJV'den bağımsız, sözcüğü sözcüğüne çeviriler",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.":
+    "Robert Young'ın İbranice ve Yunanca zamanları koruyan sözcüğü sözcüğüne çevirisi.",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "KJV'nin gözden geçirmesi değil, çoğunlukla Textus Receptus'tan yapılmış yeni bir birebir çeviri; KJV'nin zamanlarını denetlemek için sık kullanılır.",
+  "John Nelson Darby's literal translation from the best texts of his day.":
+    "John Nelson Darby'nin kendi döneminin en iyi metinlerinden yaptığı birebir çeviri.",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "KJV'den bağımsız, 1800'lerin eleştirel Yunanca metinlerinden yapılmış yeni bir çeviri.",
+  "New translations": "Yeni çeviriler",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "İbranice ve Yunancadan, yeni ekiplerce, sözcüğü sözcüğüne ile anlamı anlamına arasında yapılmış",
+  "A translation balancing word and meaning, made by an international team.":
+    "Uluslararası bir ekibin hazırladığı, sözcük ile anlamı dengeleyen bir çeviri.",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "KJV çizgisinin dışında, modern eleştirel metinlerden yapılmış yeni bir çeviri; KJV'ye en çok okunan alternatif.",
+  "The NIV in simpler words, for young and new readers.": "NIV'nin genç ve yeni okurlar için daha sade sözcüklerle yazılmış hâli.",
+  "Simplified from the NIV, so outside the KJV's line.": "NIV'den sadeleştirilmiştir; bu yüzden KJV'nin çizgisinin dışındadır.",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "Holman Bible Publishers için yapılmış, doğruluk ile okunabilirliği bir arada hedefleyen yeni bir çeviri.",
+  "A new translation outside the KJV's line, from the modern critical texts.":
+    "KJV çizgisinin dışında, modern eleştirel metinlerden yapılmış yeni bir çeviri.",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "İlk olarak çevrimiçi yayımlanan New English Translation; seçimlerini açıklayan yaklaşık 60.000 çevirmen notu içerir.",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "KJV çizgisinin dışında yeni bir çeviri; notları sık sık eski çevirilerden nerede ve neden ayrıldığını söyler.",
+  "A new translation using recent manuscript finds.": "Yakın zamandaki el yazması buluntularından yararlanan yeni bir çeviri.",
+  "A translation of the original languages, put into the public domain in 2023.":
+    "2023'te kamu malı hâline getirilen, özgün dillerden bir çeviri.",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "KJV çizgisinin dışında yeni bir çeviri; Yunancası modern eleştirel metne yakındır.",
+  "The HCSB revised and renamed.": "Gözden geçirilmiş ve yeniden adlandırılmış HCSB.",
+  "A revision of the HCSB, outside the KJV's line.": "HCSB'nin KJV çizgisinin dışında kalan bir gözden geçirmesi.",
+  "Plain English": "Sade İngilizce",
+  "Translated for meaning, in everyday words": "Anlam için, gündelik sözcüklerle çevrilmiş",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "Kenneth Taylor'ın kendi çocukları için başladığı, American Standard Version'ın açık yorumlu aktarımı.",
+  "A paraphrase of the ASV, so a distant descendant of the KJV's line.":
+    "ASV'nin açık yorumlu aktarımı; bu yüzden KJV çizgisinin uzak bir torunu.",
+  "A meaning-for-meaning translation in plain, everyday English.": "Sade, gündelik İngilizceyle anlamı anlamına bir çeviri.",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "KJV geleneğinden kopar; her bölümün anlamını sözcüğü sözcüğüne değil anlamıyla çevirir.",
+  "Plain English written to be read aloud and understood at a first hearing.":
+    "Sesli okunmak ve ilk dinlenişte anlaşılmak üzere yazılmış sade İngilizce.",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "KJV çizgisinin dışında; sözcüğü sözcüğüne inceleme için değil, işitilip anlaşılmak için yazılmıştır.",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "Yaklaşık 90 bilginin İbranice ve Yunancadan yeniden çevirdiği Living Bible.",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "Living Bible'ın ASV aktarımından doğdu, ancak özgün dillerden yapılmış bir çeviridir.",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "Eugene Peterson'ın Kutsal Kitap'ı gündelik Amerikan konuşma diline aktarışı.",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "İbranice ve Yunancadan yapılmış açık yorumlu bir aktarım; bir İngilizce Kutsal Kitap'ın KJV'nin sözcüğü sözcüğüne yönteminden varabileceği en uzak nokta.",
+  "1611 (text of 1769)": "1611 (1769 metni)",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "Yukarıdaki baskılardan, altı kurulda yaklaşık 47 bilgin tarafından, 1604–1611 arasında yapıldı.",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "İngiltere Kilisesi'nin Authorised Version'ı. Bugün okunan metin, 1611'in yazımını çağdaşlaştıran ve baskı yanlışlarını düzelten Benjamin Blayney'in 1769 tarihli Oxford baskısıdır.",
+  "Textus Receptus, the Greek the KJV follows": "Textus Receptus, KJV'nin izlediği Yunanca metin",
+  "Majority Text, the Greek as most manuscripts give it": "Majority Text, el yazmalarının çoğunun verdiği biçimiyle Yunanca metin",
+  "the modern critical text, from the oldest manuscripts": "en eski el yazmalarından, modern eleştirel metin",
 };
 
 export default tr;

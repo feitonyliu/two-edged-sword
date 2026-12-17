@@ -1443,6 +1443,239 @@ const fr: Record<keyof typeof en, Entry> = {
     "← → images · espace pause · t thème · w mots (sans les flammes) · v versets · c couleurs · b rythme · r recommencer",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "⌘C ou Copier dans la barre d'outils du verset. La référence et la traduction vont toujours sur la dernière ligne.",
+  // KJV History (src/lang/en/kjv.ts)
+  "Manuscript traditions": "Traditions manuscrites",
+  "The handwritten copies behind the printed texts": "Les copies manuscrites à l'origine des textes imprimés",
+  "copies c. 900–1500": "copies v. 900–1500",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "L'Ancien Testament hébreu tel que les massorètes en ont fixé les lettres, les voyelles et les accents. L'Ancien Testament de la KJV le suit.",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "L'Ancien Testament de la KJV en est traduit, par l'intermédiaire de la Bible rabbinique imprimée. Là où l'Ancien Testament de la KJV diffère de la Septante ou de la Vulgate, il suit en général le texte massorétique.",
+  "copies c. 400–1500": "copies v. 400–1500",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "Le Nouveau Testament grec tel que le donnent la plupart des manuscrits conservés. Les éditions grecques imprimées du XVIe siècle ont été faites à partir d'une poignée de copies byzantines tardives.",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "Le Nouveau Testament de la KJV s'appuie sur lui indirectement : le Textus Receptus a été imprimé à partir de quelques copies byzantines. La plupart des endroits où la KJV diffère des versions modernes sont des leçons byzantines.",
+  "Jerome, c. 382–405": "Jerome, v. 382–405",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "La Bible latine de l'Église d'Occident pendant mille ans ; les traducteurs l'ont consultée constamment.",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "Les traducteurs l'ont lue à côté de l'hébreu et du grec, et beaucoup de ses mots sont parvenus à la KJV par les Bibles anglaises antérieures. Erasmus s'en est servi pour combler des lacunes de son grec, si bien que quelques leçons de la Vulgate (les derniers versets de l'Apocalypse) se trouvent dans la KJV.",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "Une édition critique moderne du texte de Jerome, et non la Clémentine que connaissaient les traducteurs (elle n'a ni 1 Jean 5:7 ni Actes 8:37).",
+  "Greek, c. 250–100 BC": "Grec, v. 250–100 av. J.-C.",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "L'Ancien Testament grec, cité par les apôtres. Consulté pour les passages hébreux difficiles.",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "Un second témoin de l'Ancien Testament : les traducteurs l'ont vérifié là où l'hébreu était obscur. Le Nouveau Testament cite souvent l'Ancien dans ses propres termes, de sorte que les citations de la KJV diffèrent parfois de son propre Ancien Testament.",
+  "Brenton's English translation (1844).": "Traduction anglaise de Brenton (1844).",
+  "c. 100–700": "v. 100–700",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "Paraphrases araméennes de l'hébreu lues à la synagogue ; imprimées dans les Bibles rabbiniques et les polyglottes qu'utilisaient les traducteurs.",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "Elles ont aidé les traducteurs pour les mots hébreux rares et pour la lecture juive des passages difficiles ; ils les avaient dans la Bible rabbinique et les polyglottes.",
+  "c. 150–450": "v. 150–450",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "Une ancienne traduction syriaque ; son Nouveau Testament a été imprimé dans la Polyglotte d'Anvers et par Tremellius (1569).",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "Un témoin secondaire du Nouveau Testament, que les traducteurs pouvaient lire en latin dans l'édition de Tremellius.",
+  "Printed editions the translators used": "Éditions imprimées utilisées par les traducteurs",
+  "On the desks of the six companies at Westminster, Oxford and Cambridge":
+    "Sur les bureaux des six compagnies de Westminster, d'Oxford et de Cambridge",
+  "Bomberg, 1524–25": "Bomberg, 1524–25",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "L'édition de Jacob ben Chayyim du texte massorétique avec les Targums : la Bible hébraïque de référence de l'époque.",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "Le texte hébreu sur lequel travaillaient les traducteurs : l'Ancien Testament de la KJV est une traduction de cette édition ou d'une de ses réimpressions.",
+  "The same Masoretic text from the Leningrad and Aleppo Codices.": "Le même texte massorétique, d'après les codex de Léningrad et d'Alep.",
+  "Alcalá, 1514–17": "Alcalá, 1514–17",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "Hébreu, grec, latin et araméen en colonnes parallèles ; le premier Nouveau Testament grec imprimé.",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "Une des éditions de référence sur les bureaux des traducteurs : ses colonnes parallèles leur permettaient de comparer les leçons hébraïque, grecque et latine d'un passage.",
+  "Plantin, 1569–72": "Plantin, 1569–72",
+  "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.": "Hébreu, grec, latin, les Targums et le Nouveau Testament syriaque.",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "A donné aux traducteurs le Nouveau Testament syriaque et les Targums à côté de l'hébreu et du grec, avec un latin mot à mot qui aidait pour le sens.",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "Le premier Nouveau Testament grec publié, d'après environ sept manuscrits byzantins tardifs ; la racine du Textus Receptus.",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "Le point de départ du texte grec que suit le Nouveau Testament de la KJV ; des leçons comme Actes 8:37 et les derniers versets de l'Apocalypse sont parvenues à la KJV par lui.",
+  "Stephanus' 1550 text, built on Erasmus'.": "Le texte de 1550 de Stephanus, bâti sur celui d'Erasmus.",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "L'édition de Robert Estienne du texte d'Erasmus avec des leçons d'autres manuscrits : le Textus Receptus.",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "Son édition de 1550 est la forme du Textus Receptus à laquelle la KJV est le plus souvent comparée, et son édition de 1551 a donné au Nouveau Testament la numérotation des versets qu'utilise la KJV.",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "Les révisions du Textus Receptus par Theodore Beza, le principal texte grec des traducteurs.",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "Le texte grec que la KJV suit de plus près : là où Beza diffère de Stephanus, la KJV va en général avec Beza.",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "La reconstitution par Scrivener (1894) du grec de la KJV (indiquée comme variantes dans TR+, et σ dans INT+) suit Beza là où la KJV le fait.",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "Une traduction latine protestante de l'hébreu, avec le latin de Tremellius pour le Nouveau Testament syriaque.",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "Consultée pour l'Ancien Testament, surtout pour son latin des passages hébreux difficiles ; certaines formulations de la KJV suivent son sens.",
+  "Rome, 1587": "Rome, 1587",
+  "The Septuagint printed from Codex Vaticanus.": "La Septante imprimée d'après le Codex Vaticanus.",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "La Septante imprimée de référence de l'époque, utilisée pour comparer l'Ancien Testament grec à l'hébreu.",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "L'anglais de Brenton (1844) traduit un texte issu de la Sixtine ; le grec de Rahlfs (1935) repose lui aussi principalement sur le Vaticanus.",
+  "The Vulgate as revised under Pope Clement VIII.": "La Vulgate telle que révisée sous le pape Clement VIII.",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "La Vulgate telle que la connaissaient les traducteurs (1592), et le latin qui est derrière le Nouveau Testament de Rheims qu'ils ont aussi consulté.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Une édition critique moderne de la Vulgate, et non la Clémentine.",
+  "English Bibles before it": "Les Bibles anglaises antérieures",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    "Règle 1 : suivre la Bishops' Bible, « aussi peu modifiée que la vérité de l'original le permettra »",
+  "NT 1526, Pentateuch 1530": "NT 1526, Pentateuque 1530",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.":
+    "Le premier Nouveau Testament anglais traduit du grec ; une grande part des formulations de la KJV vient de lui.",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "La principale source anglaise de la KJV : selon les estimations courantes, plus de 80 % des formulations de son Nouveau Testament sont de Tyndale, ainsi qu'une bonne part de son Pentateuque.",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "La première Bible anglaise complète imprimée, venant en grande partie de Tyndale, de la Vulgate et de Luther.",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "A donné à la KJV de nombreuses expressions et a achevé les livres de l'Ancien Testament que Tyndale n'a pas vécu assez pour traduire.",
+  "Tyndale's work completed with Coverdale's, by John Rogers.": "L'œuvre de Tyndale complétée par celle de Coverdale, par John Rogers.",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "A fait entrer les livres de l'Ancien Testament de Tyndale (de la Genèse à 2 Chroniques) dans la lignée des Bibles anglaises qui mène à la KJV.",
+  "The first English Bible authorised for the churches.": "La première Bible anglaise autorisée pour les églises.",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "Ouvre la lignée des Bibles officielles de l'Église que la Bishops' Bible, puis la KJV, ont poursuivie.",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "La Bible des Réformateurs, avec notes ; d'après l'hébreu et le grec de Beza. La Bible de Shakespeare et des Pèlerins.",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "La KJV était destinée en partie à la remplacer. Les traducteurs ont largement puisé dans son érudition et ses formulations, mais ont supprimé ses notes.",
+  "1568; 1602 edition": "1568 ; édition de 1602",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "La Bible anglaise officielle ; l'impression de 1602 était le texte de base que les traducteurs ont révisé.",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "La KJV en est formellement une révision : les règles des traducteurs leur disaient de la suivre et de ne la modifier que là où l'original l'exigeait.",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "Le Nouveau Testament anglais catholique d'après la Vulgate ; les traducteurs lui ont emprunté certains mots.",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "Un rival catholique, et pourtant les traducteurs l'ont consulté et en ont repris certains mots d'origine latine.",
+  "Challoner's 1750 revision of the Douay-Rheims.": "La révision de la Douay-Rheims par Challoner en 1750.",
+  "The KJV kept": "La KJV conservée",
+  "Its Hebrew and Greek kept, its English brought up to date": "Son hébreu et son grec conservés, son anglais mis à jour",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "La révision légère de la KJV par Noah Webster, qui met dans l'anglais de son temps les mots dont le sens avait changé.",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "Conserve le texte de la KJV, en ne changeant que les mots devenus obscurs ou trompeurs.",
+  "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.":
+    "La KJV en anglais moderne de Jay P. Green, d'après les mêmes textes hébreu et grec.",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "Conserve les textes de base de la KJV (le Textus Receptus et le massorétique) tout en modernisant son anglais.",
+  "The KJV in modern English, from the same Hebrew and Greek.": "La KJV en anglais moderne, d'après les mêmes textes hébreu et grec.",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "Une révision de la KJV elle-même : mêmes textes hébreu et grec, même structure, avec les leçons d'autres textes notées en marge.",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "La KJV dont les mots qui ne sont plus compris sont remplacés, vérifiés d'après le dictionnaire de Webster ; sa formulation est pour le reste conservée.",
+  "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.":
+    "Conserve le texte de la KJV et son Textus Receptus, en ne changeant que les mots tombés en désuétude.",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "Traduite par des aumôniers et des érudits dans la tradition de la KJV, d'après le Textus Receptus et le texte massorétique.",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "Une nouvelle traduction qui conserve l'hébreu et le grec de la KJV et une grande part de son style formel.",
+  "The revision line": "La lignée des révisions",
+  "Each revising the one before it, from older Greek manuscripts":
+    "Chacune révisant la précédente, d'après des manuscrits grecs plus anciens",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "La révision britannique officielle de la KJV, d'après des manuscrits grecs plus anciens (le texte de Westcott et Hort).",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "La première révision officielle de la KJV. Son Nouveau Testament a changé de nombreuses leçons pour suivre des manuscrits plus anciens, et s'écarte donc du Textus Receptus.",
+  "The Revised Version's American edition, as literal as English allows.":
+    "L'édition américaine de la Revised Version, aussi littérale que l'anglais le permet.",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "Porte la révision de la KJV dans l'usage américain, et est l'ancêtre de la RSV, de la NASB, de la WEB et de la Living Bible.",
+  "The ASV revised into modern English.": "L'ASV révisée en anglais moderne.",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.":
+    "Poursuit la lignée des révisions de la KJV en anglais moderne, par l'ASV et la RV.",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "La RSV révisée par un comité œcuménique, avec des leçons des manuscrits de la mer Morte et un langage inclusif pour les personnes.",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "Dans la lignée des révisions de la KJV par la RSV ; la Bible la plus utilisée dans les études bibliques.",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "La RSV révisée, dans une tradition littérale qui remonte, par l'ASV et la RV, jusqu'à la KJV.",
+  "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.":
+    "La dernière étape de la lignée des révisions de la KJV : KJV, RV, ASV, RSV, ESV.",
+  "From the American Standard": "De l'American Standard",
+  "Literal Bibles revised from the ASV": "Bibles littérales révisées à partir de l'ASV",
+  "The ASV revised, keeping its word-for-word method.": "L'ASV révisée, en gardant sa méthode mot à mot.",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "Dans la lignée de la KJV par l'ASV, mais traduite du texte grec critique moderne plutôt que du Textus Receptus.",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "L'ASV révisée en anglais moderne et placée dans le domaine public ; son Nouveau Testament suit le Texte majoritaire.",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.":
+    "Un descendant moderne de la KJV par l'ASV, et libre de copie comme l'est la KJV.",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "La NASB de 1995 révisée au Master's Seminary, qui rend le nom divin par Yahweh et traduit un mot de la même façon partout où c'est possible.",
+  "In the KJV's line through the ASV and the NASB.": "Dans la lignée de la KJV par l'ASV et la NASB.",
+  "Literal, made afresh": "Littérales, refaites à neuf",
+  "Word-for-word translations independent of the KJV": "Traductions mot à mot indépendantes de la KJV",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.":
+    "La traduction mot à mot de Robert Young, qui garde les temps de l'hébreu et du grec.",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "Non une révision de la KJV mais une traduction littérale nouvelle, en majeure partie d'après le Textus Receptus ; souvent utilisée pour vérifier les temps de la KJV.",
+  "John Nelson Darby's literal translation from the best texts of his day.":
+    "La traduction littérale de John Nelson Darby d'après les meilleurs textes de son temps.",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "Une traduction nouvelle, indépendante de la KJV, d'après les textes grecs critiques du XIXe siècle.",
+  "New translations": "Nouvelles traductions",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "Faites d'après l'hébreu et le grec par de nouvelles équipes, entre le mot à mot et le sens à sens",
+  "A translation balancing word and meaning, made by an international team.":
+    "Une traduction qui équilibre le mot et le sens, faite par une équipe internationale.",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "Une nouvelle traduction hors de la lignée de la KJV, d'après les textes critiques modernes ; l'alternative à la KJV la plus lue.",
+  "The NIV in simpler words, for young and new readers.": "La NIV en mots plus simples, pour les jeunes lecteurs et les nouveaux lecteurs.",
+  "Simplified from the NIV, so outside the KJV's line.": "Simplifiée à partir de la NIV, donc hors de la lignée de la KJV.",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "Une nouvelle traduction pour Holman Bible Publishers, visant à la fois l'exactitude et la lisibilité.",
+  "A new translation outside the KJV's line, from the modern critical texts.":
+    "Une nouvelle traduction hors de la lignée de la KJV, d'après les textes critiques modernes.",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "La New English Translation, d'abord publiée en ligne, avec quelque 60 000 notes de traducteurs expliquant ses choix.",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "Une nouvelle traduction hors de la lignée de la KJV ; ses notes disent souvent où et pourquoi elle diffère des versions plus anciennes.",
+  "A new translation using recent manuscript finds.": "Une nouvelle traduction qui utilise des découvertes récentes de manuscrits.",
+  "A translation of the original languages, put into the public domain in 2023.":
+    "Une traduction d'après les langues originales, placée dans le domaine public en 2023.",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "Une nouvelle traduction hors de la lignée de la KJV ; son grec est proche du texte critique moderne.",
+  "The HCSB revised and renamed.": "La HCSB révisée et rebaptisée.",
+  "A revision of the HCSB, outside the KJV's line.": "Une révision de la HCSB, hors de la lignée de la KJV.",
+  "Plain English": "Anglais simple",
+  "Translated for meaning, in everyday words": "Traduites pour le sens, en mots de tous les jours",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "La paraphrase de l'American Standard Version par Kenneth Taylor, commencée pour ses propres enfants.",
+  "A paraphrase of the ASV, so a distant descendant of the KJV's line.":
+    "Une paraphrase de l'ASV, donc une lointaine descendante de la lignée de la KJV.",
+  "A meaning-for-meaning translation in plain, everyday English.": "Une traduction de sens à sens en anglais simple et courant.",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "Rompt avec la tradition de la KJV, en traduisant le sens de chaque passage plutôt que mot à mot.",
+  "Plain English written to be read aloud and understood at a first hearing.":
+    "Un anglais simple écrit pour être lu à haute voix et compris dès la première écoute.",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "Hors de la lignée de la KJV ; écrite pour être entendue et comprise plutôt que pour l'étude mot à mot.",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "La Living Bible retraduite de l'hébreu et du grec par quelque 90 érudits.",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "Issue de la paraphrase de l'ASV qu'est la Living Bible, mais c'est une traduction d'après les langues originales.",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "La transposition de la Bible par Eugene Peterson dans le parler de tous les jours de l'Amérique.",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "Une paraphrase d'après l'hébreu et le grec, aussi éloignée de la méthode mot à mot de la KJV qu'une Bible anglaise puisse l'être.",
+  "1611 (text of 1769)": "1611 (texte de 1769)",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "Faite par environ 47 érudits en six compagnies, 1604–1611, d'après les éditions ci-dessus.",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "L'Authorised Version de l'Église d'Angleterre. Le texte lu aujourd'hui est l'édition d'Oxford de 1769 de Benjamin Blayney, qui a modernisé l'orthographe de celle de 1611 et corrigé ses erreurs d'impression.",
+  "Textus Receptus, the Greek the KJV follows": "Textus Receptus, le grec que suit la KJV",
+  "Majority Text, the Greek as most manuscripts give it": "Texte majoritaire, le grec tel que le donnent la plupart des manuscrits",
+  "the modern critical text, from the oldest manuscripts": "le texte critique moderne, d'après les plus anciens manuscrits",
 };
 
 export default fr;

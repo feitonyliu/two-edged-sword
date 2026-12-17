@@ -1436,6 +1436,238 @@ const hy: Record<keyof typeof en, Entry> = {
     "← → նկարներ · space դադար · t թեմա · w բառեր (բոցեր առանց) · v համարներ · c գույներ · b հարված · r վերսկսել",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "⌘C կամ Պատճենել համարի գործիքագոտուց։ Հղումը և թարգմանությունը միշտ գրվում են վերջին տողում։",
+  // KJV History (src/lang/en/kjv.ts)
+  "Manuscript traditions": "Ձեռագիր ավանդույթներ",
+  "The handwritten copies behind the printed texts": "Տպագիր տեքստերի հետևում կանգնած ձեռագիր օրինակները",
+  "copies c. 900–1500": "օրինակներ մոտ. 900–1500",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "Եբրայերեն Հին Կտակարանն այն տեսքով, որով մասորեթները ամրագրեցին դրա տառերը, ձայնավորները և շեշտերը։ KJV-ի Հին Կտակարանը հետևում է դրան։",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "KJV-ի Հին Կտակարանը թարգմանված է դրանից՝ տպագիր ռաբբինական Աստվածաշնչի միջոցով։ Որտեղ KJV-ի Հին Կտակարանը տարբերվում է Septuagint-ից կամ Vulgate-ից, սովորաբար հետևում է մասորեթական տեքստին։",
+  "copies c. 400–1500": "օրինակներ մոտ. 400–1500",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "Հունարեն Նոր Կտակարանն այն տեսքով, որով այն տալիս են պահպանված ձեռագրերի մեծ մասը։ 1500-ականների տպագիր հունարեն հրատարակությունները պատրաստվել են ուշ բյուզանդական մի քանի օրինակներից։",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "KJV-ի Նոր Կտակարանը հենվում է դրա վրա մեկ օղակ հեռավորությամբ. Textus Receptus-ը տպագրվել է մի քանի բյուզանդական օրինակներից։ Այն տեղերի մեծ մասը, որտեղ KJV-ը տարբերվում է ժամանակակից թարգմանություններից, բյուզանդական ընթերցումներ են։",
+  "Jerome, c. 382–405": "Jerome, մոտ. 382–405",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "Արևմտյան եկեղեցու լատիներեն Աստվածաշունչը հազար տարի. թարգմանիչները դրան դիմել են սկզբից մինչև վերջ։",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "Թարգմանիչները կարդացել են այն եբրայերենի և հունարենի կողքին, և դրա շատ բառեր KJV են հասել ավելի վաղ անգլերեն Աստվածաշունչների միջոցով։ Erasmus-ն օգտագործել է այն իր հունարենի բացերը լրացնելու համար, ուստի Vulgate-ի մի քանի ընթերցումներ (Հայտնության վերջին համարները) կան KJV-ում։",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "Jerome-ի տեքստի ժամանակակից քննական հրատարակություն, ոչ թե այն Clementine-ը, որը թարգմանիչները ճանաչում էին (դրանում չկան 1 Հովհաննես 5:7-ը և Գործք 8:37-ը)։",
+  "Greek, c. 250–100 BC": "Հունարեն, մոտ. մ.թ.ա. 250–100",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "Հունարեն Հին Կտակարանը, որից մեջբերել են առաքյալները։ Դիմել են դրան դժվար եբրայերեն հատվածների համար։",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "Հին Կտակարանի երկրորդ վկան. թարգմանիչները ստուգել են այն այնտեղ, որտեղ եբրայերենը անհասկանալի էր։ Նոր Կտակարանը հաճախ մեջբերում է Հինը նրա ձևակերպմամբ, ուստի KJV-ի մեջբերումները երբեմն տարբերվում են նրա սեփական Հին Կտակարանից։",
+  "Brenton's English translation (1844).": "Brenton-ի անգլերեն թարգմանությունը (1844)։",
+  "c. 100–700": "մոտ. 100–700",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "Եբրայերեն տեքստի արամեերեն վերապատումներ, որոնք ընթերցվում էին սինագոգում. տպագրվել են ռաբբինական Աստվածաշնչերում և բազմալեզու Աստվածաշնչերում, որոնք օգտագործել են թարգմանիչները։",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "Օգնել են թարգմանիչներին հազվագյուտ եբրայերեն բառերի և դժվար հատվածների հրեական ընթերցման հարցում. նրանք դրանք ունեին ռաբբինական Աստվածաշնչում և բազմալեզու Աստվածաշնչերում։",
+  "c. 150–450": "մոտ. 150–450",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "Վաղ ասորերեն թարգմանություն. դրա Նոր Կտակարանը տպագրվել է Antwerp Polyglot-ում և Tremellius-ի կողմից (1569)։",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "Նոր Կտակարանի երկրորդական վկա, որը թարգմանիչները կարող էին կարդալ լատիներենով Tremellius-ի հրատարակության մեջ։",
+  "Printed editions the translators used": "Տպագիր հրատարակություններ, որոնք օգտագործել են թարգմանիչները",
+  "On the desks of the six companies at Westminster, Oxford and Cambridge":
+    "Westminster-ի, Oxford-ի և Cambridge-ի վեց խմբերի սեղանների վրա",
+  "Bomberg, 1524–25": "Bomberg, 1524–25",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "Jacob ben Chayyim-ի հրատարակությունը մասորեթական տեքստի՝ Targums-ի հետ. այն ժամանակվա ստանդարտ եբրայերեն Աստվածաշունչը։",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "Եբրայերեն տեքստը, որից աշխատել են թարգմանիչները. KJV-ի Հին Կտակարանը այս հրատարակության կամ դրա վերատպության թարգմանությունն է։",
+  "The same Masoretic text from the Leningrad and Aleppo Codices.": "Նույն մասորեթական տեքստը Leningrad-ի և Aleppo-ի ձեռագրերից։",
+  "Alcalá, 1514–17": "Alcalá, 1514–17",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "Եբրայերեն, հունարեն, լատիներեն և արամեերեն զուգահեռ սյունակներով. առաջին տպագիր հունարեն Նոր Կտակարանը։",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "Թարգմանիչների սեղանների վրա եղած տեղեկատու հրատարակություններից մեկը. դրա զուգահեռ սյունակները թույլ էին տալիս համեմատել հատվածի եբրայերեն, հունարեն և լատիներեն ընթերցումները։",
+  "Plantin, 1569–72": "Plantin, 1569–72",
+  "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.": "Եբրայերեն, հունարեն, լատիներեն, Targums և ասորերեն Նոր Կտակարան։",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "Թարգմանիչներին տվեց ասորերեն Նոր Կտակարանը և Targums-ը եբրայերենի և հունարենի կողքին՝ բառացի լատիներենով, որն օգնում էր հասկանալ իմաստը։",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "Առաջին հրատարակված հունարեն Նոր Կտակարանը, մոտ յոթ ուշ բյուզանդական ձեռագրից. Textus Receptus-ի արմատը։",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "Այն հունարեն տեքստի սկիզբը, որին հետևում է KJV-ի Նոր Կտակարանը. Գործք 8:37-ի և Հայտնության վերջին համարների նման ընթերցումները KJV են հասել նրա միջոցով։",
+  "Stephanus' 1550 text, built on Erasmus'.": "Stephanus-ի 1550 թվականի տեքստը, կառուցված Erasmus-ի տեքստի վրա։",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "Robert Estienne-ի հրատարակությունը Erasmus-ի տեքստի՝ այլ ձեռագրերի ընթերցումներով. Textus Receptus-ը։",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "Նրա 1550 թվականի հրատարակությունը Textus Receptus-ի այն ձևն է, որի հետ KJV-ը ամենից հաճախ համեմատվում է, իսկ 1551 թվականի հրատարակությունը Նոր Կտակարանին տվեց այն համարակալումը, որն օգտագործում է KJV-ը։",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "Theodore Beza-ի վերանայումները Textus Receptus-ի, թարգմանիչների հիմնական հունարեն տեքստը։",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "Հունարեն տեքստը, որին KJV-ը ամենամոտիկից հետևում է. որտեղ Beza-ն տարբերվում է Stephanus-ից, KJV-ը սովորաբար գնում է Beza-ի հետ։",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "Scrivener-ի 1894 թվականի վերակառուցումը KJV-ի հունարենի (ցույց է տրված որպես տարբերակներ TR+-ում և որպես σ INT+-ում) հետևում է Beza-ին այնտեղ, որտեղ KJV-ը։",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "Բողոքական լատիներեն թարգմանություն եբրայերենից՝ Tremellius-ի լատիներեն թարգմանությամբ ասորերեն Նոր Կտակարանի։",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "Դիմել են Հին Կտակարանի համար, հատկապես դժվար եբրայերենի լատիներեն թարգմանության պատճառով. KJV-ի որոշ ձևակերպումներ հետևում են դրա իմաստին։",
+  "Rome, 1587": "Հռոմ, 1587",
+  "The Septuagint printed from Codex Vaticanus.": "Septuagint-ը, տպագրված Codex Vaticanus-ից։",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "Այն ժամանակվա ստանդարտ տպագիր Septuagint-ը, որն օգտագործվում էր հունարեն Հին Կտակարանը եբրայերենի հետ համեմատելու համար։",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "Brenton-ի անգլերենը (1844) թարգմանում է Sixtine-ից սերած տեքստ. Rahlfs-ի հունարենը (1935) նույնպես հիմնականում հենվում է Vaticanus-ի վրա։",
+  "The Vulgate as revised under Pope Clement VIII.": "Vulgate-ը, ինչպես վերանայվել է Clement VIII պապի օրոք։",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "Vulgate-ը, ինչպես այն ճանաչում էին թարգմանիչները (1592), և Rheims Նոր Կտակարանի հետևում կանգնած լատիներենը, որին նրանք նույնպես դիմել են։",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Vulgate-ի ժամանակակից քննական հրատարակություն, ոչ թե Clementine-ը։",
+  "English Bibles before it": "Դրանից առաջ եղած անգլերեն Աստվածաշնչերը",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    "Կանոն 1. հետևել Bishops' Bible-ին՝ «որքան հնարավոր է քիչ փոփոխված, որքան թույլ է տալիս բնագրի ճշմարտությունը»",
+  "NT 1526, Pentateuch 1530": "NT 1526, Հնգամատյան 1530",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.":
+    "Առաջին անգլերեն Նոր Կտակարանը հունարենից. KJV-ի ձևակերպումների մեծ մասը նրանն է։",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "KJV-ի հիմնական անգլերեն աղբյուրը. ընդհանուր գնահատականներով նրա Նոր Կտակարանի ձևակերպումների ավելի քան 80%-ը Tyndale-ինն է, ինչպես և Հնգամատյանի մեծ մասը։",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "Առաջին ամբողջական տպագիր անգլերեն Աստվածաշունչը, հիմնականում Tyndale-ից, լատիներենից և Luther-ից։",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "KJV-ին տվեց բազմաթիվ դարձվածքներ և ավարտեց Հին Կտակարանի այն գրքերը, որոնք Tyndale-ը չապրեց թարգմանելու։",
+  "Tyndale's work completed with Coverdale's, by John Rogers.":
+    "Tyndale-ի աշխատանքը՝ լրացված Coverdale-ի աշխատանքով, John Rogers-ի կողմից։",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "Tyndale-ի Հին Կտակարանի գրքերը (Ծննդոցից մինչև 2 Մնացորդաց) մտցրեց անգլերեն Աստվածաշնչերի այն շարքի մեջ, որը տանում է դեպի KJV։",
+  "The first English Bible authorised for the churches.": "Առաջին անգլերեն Աստվածաշունչը, որը թույլատրվեց եկեղեցիների համար։",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "Սկսում է եկեղեցու պաշտոնական Աստվածաշնչերի այն շարքը, որը շարունակեցին Bishops' Bible-ը, ապա KJV-ը։",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "Բարեփոխիչների Աստվածաշունչը՝ ծանոթագրություններով. եբրայերենից և Beza-ի հունարենից։ Shakespeare-ի և Ուխտավորների Աստվածաշունչը։",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "KJV-ը մասամբ նախատեսված էր դրան փոխարինելու համար։ Թարգմանիչները մեծապես օգտվեցին դրա գիտելիքից և ձևակերպումներից, բայց բաց թողեցին ծանոթագրությունները։",
+  "1568; 1602 edition": "1568. 1602 թվականի հրատարակություն",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "Պաշտոնական անգլերեն Աստվածաշունչը. 1602 թվականի տպագրությունը այն հիմնական տեքստն էր, որը թարգմանիչները վերանայեցին։",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "KJV-ը ձևականորեն դրա վերանայումն է. թարգմանիչների կանոնները պահանջում էին հետևել դրան և փոխել միայն այնտեղ, որտեղ պահանջում էր բնագիրը։",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "Կաթոլիկ անգլերեն Նոր Կտակարանը Vulgate-ից. թարգմանիչները փոխառել են դրա որոշ բառեր։",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "Կաթոլիկ մրցակից, բայց թարգմանիչները դիմել են դրան և վերցրել դրա լատիներենից սերած որոշ բառեր։",
+  "Challoner's 1750 revision of the Douay-Rheims.": "Challoner-ի 1750 թվականի վերանայումը Douay-Rheims-ի։",
+  "The KJV kept": "KJV-ը պահպանված",
+  "Its Hebrew and Greek kept, its English brought up to date": "Դրա եբրայերենն ու հունարենը պահպանված, անգլերենը թարմացված",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "Noah Webster-ի թեթև վերանայումը KJV-ի, որը իմաստը փոխած բառերը դնում է իր ժամանակի անգլերենով։",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "Պահպանում է KJV-ի տեքստը՝ փոխելով միայն անհասկանալի կամ մոլորեցնող դարձած բառերը։",
+  "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.":
+    "Jay P. Green-ի KJV-ը ժամանակակից անգլերենով, նույն եբրայերենից և հունարենից։",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "Պահպանում է KJV-ի հիմքում ընկած տեքստերը (Textus Receptus և մասորեթական)՝ արդիականացնելով դրա անգլերենը։",
+  "The KJV in modern English, from the same Hebrew and Greek.": "KJV-ը ժամանակակից անգլերենով, նույն եբրայերենից և հունարենից։",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "Հենց KJV-ի վերանայում. նույն եբրայերենը և հունարենը, նույն կառուցվածքը, այլ տեքստերի ընթերցումները նշված լուսանցքում։",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "KJV-ը, որտեղ այլևս չհասկացվող բառերը փոխարինված են և ստուգված Webster-ի բառարանով. մնացյալում ձևակերպումը պահպանված է։",
+  "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.":
+    "Պահպանում է KJV-ի տեքստը և դրա Textus Receptus-ը՝ փոխելով միայն հնացած բառերը։",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "Թարգմանել են հոգևորականներ և գիտնականներ KJV-ի ավանդույթով՝ Textus Receptus-ից և մասորեթական տեքստից։",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "Նոր թարգմանություն, որը պահպանում է KJV-ի եբրայերենն ու հունարենը և նրա պաշտոնական ոճի մեծ մասը։",
+  "The revision line": "Վերանայումների շարքը",
+  "Each revising the one before it, from older Greek manuscripts": "Յուրաքանչյուրը վերանայում է նախորդը՝ ավելի հին հունարեն ձեռագրերից",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "KJV-ի պաշտոնական բրիտանական վերանայումը՝ ավելի հին հունարեն ձեռագրերից (Westcott-ի և Hort-ի տեքստը)։",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "KJV-ի առաջին պաշտոնական վերանայումը։ Նրա Նոր Կտակարանը փոխեց շատ ընթերցումներ՝ հետևելու ավելի հին ձեռագրերին, ուստի շեղվում է Textus Receptus-ից։",
+  "The Revised Version's American edition, as literal as English allows.":
+    "Revised Version-ի ամերիկյան հրատարակությունը՝ այնքան բառացի, որքան թույլ է տալիս անգլերենը։",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "KJV-ի վերանայումը բերում է ամերիկյան գործածության մեջ և RSV-ի, NASB-ի, WEB-ի ու Living Bible-ի նախահայրն է։",
+  "The ASV revised into modern English.": "ASV-ը վերանայված ժամանակակից անգլերենով։",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.":
+    "Շարունակում է KJV-ի վերանայումների շարքը ժամանակակից անգլերենով՝ ASV-ի և RV-ի միջոցով։",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "RSV-ը, վերանայված էկումենիկ հանձնաժողովի կողմից՝ Մեռյալ ծովի ձեռագրերի ընթերցումներով և մարդկանց վերաբերյալ ներառական լեզվով։",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "KJV-ի վերանայումների շարքում RSV-ի միջոցով. աստվածաշնչագիտության մեջ առավել օգտագործվող Աստվածաշունչը։",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "RSV-ը վերանայված, բառացի ավանդույթով, որը ASV-ի և RV-ի միջոցով հասնում է մինչև KJV։",
+  "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.":
+    "KJV-ի վերանայումների շարքի վերջին քայլը. KJV, RV, ASV, RSV, ESV։",
+  "From the American Standard": "American Standard-ից",
+  "Literal Bibles revised from the ASV": "ASV-ից վերանայված բառացի Աստվածաշնչեր",
+  "The ASV revised, keeping its word-for-word method.": "ASV-ը վերանայված՝ պահպանելով բառ առ բառ մեթոդը։",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "KJV-ի շարքում ASV-ի միջոցով, բայց թարգմանված ժամանակակից քննական հունարեն տեքստից, ոչ թե Textus Receptus-ից։",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "ASV-ը վերանայված ժամանակակից անգլերենով և հանրային սեփականություն դարձված. նրա Նոր Կտակարանը հետևում է Մեծամասնական տեքստին։",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.":
+    "KJV-ի ժամանակակից հետնորդը ASV-ի միջոցով և ազատ պատճենելու համար, ինչպես KJV-ը։",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "1995 թվականի NASB-ը՝ վերանայված The Master's Seminary-ում, աստվածային անունը տալիս է որպես Yahweh և մի բառը թարգմանում է նույն կերպ, որտեղ հնարավոր է։",
+  "In the KJV's line through the ASV and the NASB.": "KJV-ի շարքում ASV-ի և NASB-ի միջոցով։",
+  "Literal, made afresh": "Բառացի, նորից արված",
+  "Word-for-word translations independent of the KJV": "KJV-ից անկախ բառ առ բառ թարգմանություններ",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.":
+    "Robert Young-ի բառ առ բառ թարգմանությունը, որը պահպանում է եբրայերենի և հունարենի ժամանակները։",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "KJV-ի վերանայում չէ, այլ նոր բառացի թարգմանություն, հիմնականում Textus Receptus-ից. հաճախ օգտագործվում է KJV-ի ժամանակները ստուգելու համար։",
+  "John Nelson Darby's literal translation from the best texts of his day.":
+    "John Nelson Darby-ի բառացի թարգմանությունը իր ժամանակի լավագույն տեքստերից։",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "Նոր թարգմանություն, KJV-ից անկախ, 1800-ականների քննական հունարեն տեքստերից։",
+  "New translations": "Նոր թարգմանություններ",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "Արված եբրայերենից և հունարենից նոր խմբերի կողմից՝ բառ առ բառի և իմաստ առ իմաստի միջև",
+  "A translation balancing word and meaning, made by an international team.":
+    "Բառն ու իմաստը հավասարակշռող թարգմանություն, արված միջազգային խմբի կողմից։",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "Նոր թարգմանություն KJV-ի շարքից դուրս, ժամանակակից քննական տեքստերից. KJV-ի ամենաշատ ընթերցվող այլընտրանքը։",
+  "The NIV in simpler words, for young and new readers.": "NIV-ը ավելի պարզ բառերով՝ երիտասարդ և նոր ընթերցողների համար։",
+  "Simplified from the NIV, so outside the KJV's line.": "Պարզեցված NIV-ից, ուստի KJV-ի շարքից դուրս։",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "Նոր թարգմանություն Holman Bible Publishers-ի համար, որը միաժամանակ ձգտում է ճշգրտության և ընթեռնելիության։",
+  "A new translation outside the KJV's line, from the modern critical texts.":
+    "Նոր թարգմանություն KJV-ի շարքից դուրս, ժամանակակից քննական տեքստերից։",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "New English Translation-ը, սկզբում հրատարակված առցանց, մոտ 60 000 թարգմանչական ծանոթագրությամբ, որոնք բացատրում են դրա ընտրությունները։",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "Նոր թարգմանություն KJV-ի շարքից դուրս. նրա ծանոթագրությունները հաճախ ասում են, թե որտեղ և ինչու է այն տարբերվում ավելի հին թարգմանություններից։",
+  "A new translation using recent manuscript finds.": "Նոր թարգմանություն, որն օգտագործում է ձեռագրերի վերջին գտածոները։",
+  "A translation of the original languages, put into the public domain in 2023.":
+    "Թարգմանություն բնագիր լեզուներից, որը 2023 թվականին դարձվեց հանրային սեփականություն։",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "Նոր թարգմանություն KJV-ի շարքից դուրս. նրա հունարենը մոտ է ժամանակակից քննական տեքստին։",
+  "The HCSB revised and renamed.": "HCSB-ը վերանայված և վերանվանված։",
+  "A revision of the HCSB, outside the KJV's line.": "HCSB-ի վերանայում, KJV-ի շարքից դուրս։",
+  "Plain English": "Պարզ անգլերեն",
+  "Translated for meaning, in everyday words": "Թարգմանված իմաստի համար, ամենօրյա բառերով",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "Kenneth Taylor-ի վերապատումը American Standard Version-ի, սկսված իր սեփական երեխաների համար։",
+  "A paraphrase of the ASV, so a distant descendant of the KJV's line.": "ASV-ի վերապատում, ուստի KJV-ի շարքի հեռավոր հետնորդ։",
+  "A meaning-for-meaning translation in plain, everyday English.": "Իմաստ առ իմաստ թարգմանություն պարզ, ամենօրյա անգլերենով։",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "Խզվում է KJV-ի ավանդույթից՝ թարգմանելով յուրաքանչյուր հատվածի իմաստը, ոչ թե բառ առ բառ։",
+  "Plain English written to be read aloud and understood at a first hearing.":
+    "Պարզ անգլերեն, գրված բարձրաձայն կարդալու և առաջին լսելուց հասկանալու համար։",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "KJV-ի շարքից դուրս. գրված լսելու և հասկանալու համար, ոչ թե բառ առ բառ ուսումնասիրության։",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "Living Bible-ը նորից թարգմանված եբրայերենից և հունարենից մոտ 90 գիտնականի կողմից։",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "Աճել է Living Bible-ի ASV-ի վերապատումից, բայց թարգմանություն է բնագիր լեզուներից։",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "Eugene Peterson-ի վերարտահայտումը Աստվածաշնչի՝ ամենօրյա ամերիկյան խոսակցական լեզվով։",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "Վերապատում եբրայերենից և հունարենից՝ KJV-ի բառ առ բառ մեթոդից այնքան հեռու, որքան անգլերեն Աստվածաշունչը կարող է լինել։",
+  "1611 (text of 1769)": "1611 (1769 թվականի տեքստ)",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "Արել են մոտ 47 գիտնական վեց խմբերում, 1604–1611, վերևի հրատարակություններից։",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "Անգլիայի եկեղեցու Authorised Version-ը։ Այսօր կարդացվող տեքստը Benjamin Blayney-ի 1769 թվականի Oxford-ի հրատարակությունն է, որն արդիականացրեց 1611-ի ուղղագրությունը և ուղղեց դրա տպագրական սխալները։",
+  "Textus Receptus, the Greek the KJV follows": "Textus Receptus, այն հունարենը, որին հետևում է KJV-ը",
+  "Majority Text, the Greek as most manuscripts give it": "Մեծամասնական տեքստ, հունարենն այն տեսքով, որով այն տալիս են ձեռագրերի մեծ մասը",
+  "the modern critical text, from the oldest manuscripts": "ժամանակակից քննական տեքստը՝ ամենահին ձեռագրերից",
 };
 
 export default hy;

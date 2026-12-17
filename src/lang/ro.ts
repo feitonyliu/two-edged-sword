@@ -1456,6 +1456,239 @@ const ro: Record<keyof typeof en, Entry> = {
     "← → imagini · space pauză · t temă · w versuri (fără flăcări) · v versete · c culori · b ritm · r repornire",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "⌘C sau Copiere în bara de unelte a versetului. Referința și traducerea merg întotdeauna pe ultima linie.",
+  // KJV History (src/lang/en/kjv.ts)
+  "Manuscript traditions": "Tradiții manuscrise",
+  "The handwritten copies behind the printed texts": "Copiile scrise de mână din spatele textelor tipărite",
+  "copies c. 900–1500": "copii c. 900–1500",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "Vechiul Testament ebraic, așa cum i-au fixat masoreții literele, vocalele și accentele. Vechiul Testament din KJV îl urmează.",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "Vechiul Testament din KJV este tradus după el, prin Biblia rabinică tipărită. Acolo unde Vechiul Testament din KJV diferă de Septuagint sau de Vulgate, de obicei urmează textul masoretic.",
+  "copies c. 400–1500": "copii c. 400–1500",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "Noul Testament grecesc așa cum îl dau cele mai multe manuscrise păstrate. Edițiile grecești tipărite din secolul al XVI-lea au fost făcute după o mână de copii bizantine târzii.",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "Noul Testament din KJV se sprijină pe el indirect: Textus Receptus a fost tipărit după câteva copii bizantine. Cele mai multe locuri în care KJV diferă de versiunile moderne sunt lecțiuni bizantine.",
+  "Jerome, c. 382–405": "Ieronim, c. 382–405",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "Biblia latină a Bisericii de Apus timp de o mie de ani; traducătorii au consultat-o mereu.",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "Traducătorii o citeau alături de ebraică și greacă, iar multe dintre cuvintele ei au ajuns în KJV prin Bibliile englezești anterioare. Erasmus a folosit-o ca să umple lacunele din greaca sa, așa că unele lecțiuni din Vulgate (ultimele versete din Apocalipsa) se află în KJV.",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "O ediție critică modernă a textului lui Ieronim, nu cea clementină pe care o cunoșteau traducătorii (îi lipsesc 1 Ioan 5:7 și Faptele Apostolilor 8:37).",
+  "Greek, c. 250–100 BC": "greacă, c. 250–100 î.Hr.",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "Vechiul Testament grecesc, citat de apostoli. Consultat pentru pasajele ebraice grele.",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "A doua mărturie pentru Vechiul Testament: traducătorii o verificau acolo unde ebraica era neclară. Noul Testament citează adesea Vechiul Testament după formularea ei, așa că citatele din KJV diferă uneori de propriul ei Vechi Testament.",
+  "Brenton's English translation (1844).": "Traducerea engleză a lui Brenton (1844).",
+  "c. 100–700": "c. 100–700",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "Parafraze aramaice ale textului ebraic, citite în sinagogă; tipărite în Bibliile rabinice și în poliglotele folosite de traducători.",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "I-a ajutat pe traducători cu cuvinte ebraice rare și cu înțelegerea iudaică a pasajelor grele; o aveau în Biblia rabinică și în poliglote.",
+  "c. 150–450": "c. 150–450",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "O traducere siriacă timpurie; Noul ei Testament a fost tipărit în Antwerp Polyglot și de Tremellius (1569).",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "O mărturie minoră pentru Noul Testament, pe care traducătorii îl puteau citi în latină în ediția lui Tremellius.",
+  "Printed editions the translators used": "Edițiile tipărite folosite de traducători",
+  "On the desks of the six companies at Westminster, Oxford and Cambridge":
+    "Pe mesele celor șase companii de la Westminster, Oxford și Cambridge",
+  "Bomberg, 1524–25": "Bomberg, 1524–25",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "Ediția lui Jacob ben Chayyim a textului masoretic împreună cu Targumurile: Biblia ebraică standard a vremii.",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "Textul ebraic după care au lucrat traducătorii: Vechiul Testament din KJV este o traducere a acestei ediții sau a unei retipăriri a ei.",
+  "The same Masoretic text from the Leningrad and Aleppo Codices.":
+    "Același text masoretic din Codexul de la Leningrad și Codexul de la Alep.",
+  "Alcalá, 1514–17": "Alcalá, 1514–17",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "Ebraică, greacă, latină și aramaică pe coloane paralele; primul Nou Testament grecesc tipărit.",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "Una dintre edițiile de referință de pe mesele traducătorilor: coloanele ei paralele le permiteau să compare lecțiunile ebraice, grecești și latine ale unui pasaj.",
+  "Plantin, 1569–72": "Plantin, 1569–72",
+  "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.": "Ebraică, greacă, latină, Targumurile și Noul Testament siriac.",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "Le-a dat traducătorilor Noul Testament siriac și Targumurile alături de ebraică și greacă, cu o latină cuvânt cu cuvânt care ajuta la înțeles.",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "Primul Nou Testament grecesc publicat, după aproximativ șapte manuscrise bizantine târzii; rădăcina Textus Receptus.",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "Începutul textului grecesc pe care îl urmează Noul Testament din KJV; lecțiuni precum Faptele Apostolilor 8:37 și ultimele versete din Apocalipsa au ajuns în KJV prin el.",
+  "Stephanus' 1550 text, built on Erasmus'.": "Textul lui Stephanus din 1550, construit pe cel al lui Erasmus.",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "Ediția lui Robert Estienne a textului lui Erasmus, cu lecțiuni din alte manuscrise: Textus Receptus.",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "Ediția sa din 1550 este forma Textus Receptus cu care se compară cel mai des KJV, iar ediția din 1551 a dat Noului Testament numerotarea versetelor folosită de KJV.",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "Revizuirile lui Theodore Beza la Textus Receptus, textul grecesc principal al traducătorilor.",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "Textul grecesc pe care KJV îl urmează cel mai îndeaproape: unde Beza diferă de Stephanus, KJV merge de obicei cu Beza.",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "Reconstrucția greacă a KJV făcută de Scrivener în 1894 (arătată ca variante în TR+ și ca σ în INT+) îl urmează pe Beza acolo unde îl urmează KJV.",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "O traducere latină protestantă din ebraică, cu latina lui Tremellius a Noului Testament siriac.",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "Consultată pentru Vechiul Testament, mai ales latina ei pentru ebraica grea; unele formulări din KJV îi urmează sensul.",
+  "Rome, 1587": "Roma, 1587",
+  "The Septuagint printed from Codex Vaticanus.": "Septuagint tipărită după Codex Vaticanus.",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "Septuagint tipărită standard a vremii, folosită pentru a compara Vechiul Testament grecesc cu cel ebraic.",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "Engleza lui Brenton (1844) traduce un text coborât din ediția sixtină; greaca lui Rahlfs (1935) se sprijină și ea în principal pe Vaticanus.",
+  "The Vulgate as revised under Pope Clement VIII.": "Vulgate revizuită sub papa Clement al VIII-lea.",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "Vulgate așa cum o cunoșteau traducătorii (1592) și latina din spatele Noului Testament de la Reims, pe care l-au consultat și el.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "O ediție critică modernă a Vulgate, nu cea clementină.",
+  "English Bibles before it": "Biblii englezești dinaintea ei",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    "Regula 1: se urmează Bishops' Bible, „cât mai puțin modificată, atât cât îngăduie adevărul originalului”",
+  "NT 1526, Pentateuch 1530": "NT 1526, Pentateuh 1530",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.":
+    "Primul Nou Testament englezesc după greacă; multe dintre formulările din KJV sunt ale lui.",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "Principala sursă engleză a KJV: după estimările obișnuite, peste 80% din formularea Noului ei Testament este a lui Tyndale, la fel ca mare parte din Pentateuh.",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "Prima Biblie engleză completă tipărită, în mare parte după Tyndale, latină și Luther.",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "A dat KJV multe expresii și a încheiat cărțile Vechiului Testament pe care Tyndale nu a apucat să le traducă.",
+  "Tyndale's work completed with Coverdale's, by John Rogers.": "Lucrarea lui Tyndale, completată cu cea a lui Coverdale, de John Rogers.",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "A dus cărțile Vechiului Testament ale lui Tyndale (de la Geneza la 2 Cronici) în șirul Bibliilor englezești care duce la KJV.",
+  "The first English Bible authorised for the churches.": "Prima Biblie engleză autorizată pentru biserici.",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "Începe șirul Bibliilor oficiale ale bisericii, pe care l-au continuat Bishops' Bible și apoi KJV.",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "Biblia Reformatorilor, cu note; după ebraică și greaca lui Beza. Biblia lui Shakespeare și a Pelerinilor.",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "KJV a fost gândită în parte să o înlocuiască. Traducătorii s-au folosit mult de erudiția și formulările ei, dar au lăsat deoparte notele.",
+  "1568; 1602 edition": "1568; ediția din 1602",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "Biblia engleză oficială; tipărirea din 1602 a fost textul de bază pe care l-au revizuit traducătorii.",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "KJV este formal o revizuire a ei: regulile traducătorilor le cereau să o urmeze și să o schimbe doar acolo unde originalul o cerea.",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "Noul Testament englezesc catolic după Vulgate; traducătorii au împrumutat o parte din cuvintele lui.",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "Un rival catolic, dar traducătorii l-au consultat și au luat o parte din cuvintele lui de origine latină.",
+  "Challoner's 1750 revision of the Douay-Rheims.": "Revizuirea din 1750 a lui Challoner după Douay-Rheims.",
+  "The KJV kept": "KJV păstrată",
+  "Its Hebrew and Greek kept, its English brought up to date": "Ebraica și greaca păstrate, engleza adusă la zi",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "Revizuirea ușoară a KJV făcută de Noah Webster, care a pus în engleza vremii sale cuvintele ce-și schimbaseră sensul.",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "Păstrează textul KJV, schimbând doar cuvintele devenite obscure sau înșelătoare.",
+  "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.":
+    "KJV în engleza modernă a lui Jay P. Green, după aceeași ebraică și greacă.",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "Păstrează textele de bază ale KJV (Textus Receptus și cel masoretic), modernizându-i engleza.",
+  "The KJV in modern English, from the same Hebrew and Greek.": "KJV în engleza modernă, după aceeași ebraică și greacă.",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "O revizuire a KJV însăși: aceeași ebraică și greacă, aceeași structură, cu lecțiunile altor texte notate pe margine.",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "KJV cu cuvintele care nu se mai înțeleg înlocuite, verificate în dicționarul lui Webster; în rest, formularea ei este păstrată.",
+  "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.":
+    "Păstrează textul KJV și Textus Receptus al ei, schimbând doar cuvintele ieșite din uz.",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "Tradusă de capelani și savanți în tradiția KJV, după Textus Receptus și textul masoretic.",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "O traducere nouă care păstrează ebraica și greaca KJV și mult din stilul ei formal.",
+  "The revision line": "Șirul revizuirilor",
+  "Each revising the one before it, from older Greek manuscripts":
+    "Fiecare o revizuiește pe cea dinainte, după manuscrise grecești mai vechi",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "Revizuirea oficială britanică a KJV, după manuscrise grecești mai vechi (textul lui Westcott și Hort).",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "Prima revizuire oficială a KJV. Noul ei Testament a schimbat multe lecțiuni ca să urmeze manuscrisele mai vechi, așa că se îndepărtează de Textus Receptus.",
+  "The Revised Version's American edition, as literal as English allows.":
+    "Ediția americană a Revised Version, cât de literală îngăduie engleza.",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "Duce revizuirea KJV în uzul american și este strămoșul RSV, NASB, WEB și Living Bible.",
+  "The ASV revised into modern English.": "ASV revizuită în engleza modernă.",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.":
+    "Continuă șirul revizuirilor KJV în engleza modernă, prin ASV și RV.",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "RSV revizuită de un comitet ecumenic, cu lecțiuni din Manuscrisele de la Marea Moartă și limbaj incluziv pentru persoane.",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "În șirul revizuirilor KJV prin RSV; Biblia cea mai folosită în studiile biblice.",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "RSV revizuită, într-o tradiție literală care urcă prin ASV și RV până la KJV.",
+  "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.":
+    "Cea mai nouă treaptă din șirul revizuirilor KJV: KJV, RV, ASV, RSV, ESV.",
+  "From the American Standard": "Din American Standard",
+  "Literal Bibles revised from the ASV": "Biblii literale revizuite după ASV",
+  "The ASV revised, keeping its word-for-word method.": "ASV revizuită, păstrându-și metoda cuvânt cu cuvânt.",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "În șirul KJV prin ASV, dar tradusă din textul grecesc critic modern, nu din Textus Receptus.",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "ASV revizuită în engleza modernă și dată în domeniul public; Noul ei Testament urmează Majority Text.",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.":
+    "Un descendent modern al KJV prin ASV, liber de copiat ca și KJV.",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "NASB din 1995 revizuită la The Master's Seminary, dând numele divin ca Yahweh și traducând un cuvânt la fel oriunde se poate.",
+  "In the KJV's line through the ASV and the NASB.": "În șirul KJV prin ASV și NASB.",
+  "Literal, made afresh": "Literale, făcute din nou",
+  "Word-for-word translations independent of the KJV": "Traduceri cuvânt cu cuvânt independente de KJV",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.":
+    "Traducerea cuvânt cu cuvânt a lui Robert Young, care păstrează timpurile verbale ebraice și grecești.",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "Nu o revizuire a KJV, ci o traducere literală nouă, în cea mai mare parte după Textus Receptus; adesea folosită pentru a verifica timpurile din KJV.",
+  "John Nelson Darby's literal translation from the best texts of his day.":
+    "Traducerea literală a lui John Nelson Darby după cele mai bune texte ale vremii sale.",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "O traducere nouă, independentă de KJV, după textele grecești critice din secolul al XIX-lea.",
+  "New translations": "Traduceri noi",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "Făcute din ebraică și greacă de echipe noi, între cuvânt cu cuvânt și sens cu sens",
+  "A translation balancing word and meaning, made by an international team.":
+    "O traducere care echilibrează cuvântul și sensul, făcută de o echipă internațională.",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "O traducere nouă în afara șirului KJV, după textele critice moderne; cea mai citită alternativă la KJV.",
+  "The NIV in simpler words, for young and new readers.": "NIV în cuvinte mai simple, pentru cititori tineri și începători.",
+  "Simplified from the NIV, so outside the KJV's line.": "Simplificată după NIV, deci în afara șirului KJV.",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "O traducere nouă pentru Holman Bible Publishers, care urmărește deopotrivă exactitatea și lizibilitatea.",
+  "A new translation outside the KJV's line, from the modern critical texts.":
+    "O traducere nouă în afara șirului KJV, după textele critice moderne.",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "New English Translation, publicată mai întâi pe internet, cu vreo 60.000 de note ale traducătorilor care își explică alegerile.",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "O traducere nouă în afara șirului KJV; notele ei spun adesea unde și de ce diferă de versiunile mai vechi.",
+  "A new translation using recent manuscript finds.": "O traducere nouă care folosește descoperiri recente de manuscrise.",
+  "A translation of the original languages, put into the public domain in 2023.":
+    "O traducere din limbile originale, dată în domeniul public în 2023.",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "O traducere nouă în afara șirului KJV; greaca ei este apropiată de textul critic modern.",
+  "The HCSB revised and renamed.": "HCSB revizuită și redenumită.",
+  "A revision of the HCSB, outside the KJV's line.": "O revizuire a HCSB, în afara șirului KJV.",
+  "Plain English": "Engleză simplă",
+  "Translated for meaning, in everyday words": "Traduse după sens, în cuvinte de fiecare zi",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "Parafraza lui Kenneth Taylor după American Standard Version, începută pentru proprii lui copii.",
+  "A paraphrase of the ASV, so a distant descendant of the KJV's line.": "O parafrază a ASV, deci un descendent îndepărtat al șirului KJV.",
+  "A meaning-for-meaning translation in plain, everyday English.": "O traducere sens cu sens în engleză simplă, de fiecare zi.",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "Rupe cu tradiția KJV, traducând sensul fiecărui pasaj, nu cuvânt cu cuvânt.",
+  "Plain English written to be read aloud and understood at a first hearing.":
+    "Engleză simplă scrisă ca să fie citită cu voce tare și înțeleasă de la prima auzire.",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "În afara șirului KJV; scrisă ca să fie ascultată și înțeleasă, nu pentru studiu cuvânt cu cuvânt.",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "Living Bible tradusă din nou din ebraică și greacă de vreo 90 de savanți.",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "A crescut din parafraza ASV din Living Bible, dar este o traducere din limbile originale.",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "Redarea Bibliei de către Eugene Peterson în graiul de fiecare zi al americanilor.",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "O parafrază după ebraică și greacă, atât de departe de metoda cuvânt cu cuvânt a KJV cât poate fi o Biblie engleză.",
+  "1611 (text of 1769)": "1611 (text din 1769)",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "Făcută de vreo 47 de savanți în șase companii, 1604–1611, după edițiile de mai sus.",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "Authorised Version a Bisericii Angliei. Textul citit astăzi este ediția de la Oxford a lui Benjamin Blayney din 1769, care a modernizat ortografia din 1611 și a corectat greșelile ei de tipar.",
+  "Textus Receptus, the Greek the KJV follows": "Textus Receptus, greaca pe care o urmează KJV",
+  "Majority Text, the Greek as most manuscripts give it": "Majority Text, greaca așa cum o dau cele mai multe manuscrise",
+  "the modern critical text, from the oldest manuscripts": "textul critic modern, după cele mai vechi manuscrise",
 };
 
 export default ro;

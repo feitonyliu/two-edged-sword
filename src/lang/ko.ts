@@ -1409,6 +1409,232 @@ const ko: Record<keyof typeof en, Entry> = {
     "← → 그림 · space 일시정지 · t 테마 · w 단어(불꽃 효과 없음) · v 구절 · c 색상 · b 박자 · r 재시작",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "⌘C 또는 구절 도구 모음의 복사. 참조와 번역본은 항상 마지막 줄에 표시됩니다.",
+  // KJV History (src/lang/en/kjv.ts)
+  "Manuscript traditions": "사본 전승",
+  "The handwritten copies behind the printed texts": "인쇄된 본문 뒤에 있는 손으로 쓴 필사본",
+  "copies c. 900–1500": "필사본 약 900–1500년",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "마소라 학자들이 글자, 모음, 악센트를 확정한 히브리어 구약성경. KJV의 구약은 이를 따릅니다.",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "KJV의 구약은 인쇄된 Rabbinic Bible을 거쳐 이 본문에서 번역되었습니다. KJV의 구약이 Septuagint나 Vulgate와 다른 곳에서는 대개 마소라 본문을 따른 것입니다.",
+  "copies c. 400–1500": "필사본 약 400–1500년",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "현존하는 대부분의 사본이 전하는 그리스어 신약성경. 16세기에 인쇄된 그리스어 판은 후기 비잔틴 사본 몇 개로 만들어졌습니다.",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "KJV의 신약은 이에 간접적으로 기초합니다. Textus Receptus는 몇 개의 비잔틴 사본으로 인쇄되었습니다. KJV가 현대 역본과 다른 곳의 대부분은 비잔틴 본문의 읽기입니다.",
+  "Jerome, c. 382–405": "히에로니무스, 약 382–405년",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "천 년 동안 서방 교회의 라틴어 성경이었으며, 번역자들이 내내 참조했습니다.",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "번역자들은 히브리어와 그리스어와 함께 이를 읽었고, 그 말씀의 상당수는 앞선 영어 성경들을 거쳐 KJV에 이르렀습니다. 에라스뮈스는 자신의 그리스어 본문의 빈틈을 메우는 데 이를 사용했기에, Vulgate의 일부 읽기(요한계시록의 마지막 구절들)가 KJV에 들어 있습니다.",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "히에로니무스 본문의 현대 비평 판으로, 번역자들이 알던 Clementine이 아닙니다(요한1서 5:7과 사도행전 8:37이 없습니다).",
+  "Greek, c. 250–100 BC": "그리스어, 기원전 약 250–100년",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "사도들이 인용한 그리스어 구약성경. 어려운 히브리어 구절에서 참조되었습니다.",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "구약성경의 또 다른 증거 본문. 번역자들은 히브리어가 불분명한 곳에서 이를 대조했습니다. 신약은 구약을 흔히 이 표현으로 인용하므로, KJV의 인용이 자체 구약과 다를 때가 있습니다.",
+  "Brenton's English translation (1844).": "Brenton의 영어 번역(1844년).",
+  "c. 100–700": "약 100–700년",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "회당에서 읽던 히브리어 성경의 아람어 의역본. 번역자들이 사용한 Rabbinic Bibles와 다국어 대역 성경에 인쇄되어 있습니다.",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "드문 히브리어 단어와 어려운 구절에 대한 유대교의 읽기에서 번역자들을 도왔습니다. 번역자들은 이를 Rabbinic Bible과 다국어 대역 성경에서 볼 수 있었습니다.",
+  "c. 150–450": "약 150–450년",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "초기 시리아어 번역. 그 신약은 Antwerp Polyglot과 Tremellius(1569년)에 의해 인쇄되었습니다.",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "신약성경의 부차적 증거 본문으로, 번역자들은 Tremellius의 판에서 라틴어로 읽을 수 있었습니다.",
+  "Printed editions the translators used": "번역자들이 사용한 인쇄본",
+  "On the desks of the six companies at Westminster, Oxford and Cambridge":
+    "웨스트민스터, 옥스퍼드, 케임브리지의 여섯 팀의 책상 위에 있던 것",
+  "Bomberg, 1524–25": "Bomberg, 1524–25년",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "Jacob ben Chayyim이 Targums와 함께 펴낸 마소라 본문 판. 당시의 표준 히브리어 성경.",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "번역자들이 작업한 히브리어 본문. KJV의 구약은 이 판 또는 그 재인쇄본의 번역입니다.",
+  "The same Masoretic text from the Leningrad and Aleppo Codices.": "레닌그라드 사본과 알레포 사본에서 가져온 같은 마소라 본문.",
+  "Alcalá, 1514–17": "Alcalá, 1514–17년",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "히브리어, 그리스어, 라틴어, 아람어를 나란한 단으로 실은 판. 처음 인쇄된 그리스어 신약성경.",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "번역자들의 책상에 있던 참고 판 가운데 하나. 나란한 단 덕분에 한 구절의 히브리어, 그리스어, 라틴어 읽기를 비교할 수 있었습니다.",
+  "Plantin, 1569–72": "Plantin, 1569–72년",
+  "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.": "히브리어, 그리스어, 라틴어, Targums, 시리아어 신약성경.",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "번역자들에게 히브리어와 그리스어와 함께 시리아어 신약성경과 Targums를 제공했고, 단어 대 단어의 라틴어가 뜻을 파악하는 데 도움이 되었습니다.",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "처음 출간된 그리스어 신약성경. 후기 비잔틴 사본 약 일곱 개를 바탕으로 했으며, Textus Receptus의 뿌리입니다.",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "KJV의 신약이 따르는 그리스어 본문의 시작. 사도행전 8:37과 요한계시록의 마지막 구절들 같은 읽기가 그를 통해 KJV에 들어왔습니다.",
+  "Stephanus' 1550 text, built on Erasmus'.": "Erasmus의 본문을 바탕으로 한 Stephanus의 1550년 본문.",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "Robert Estienne이 Erasmus의 본문에 다른 사본의 읽기를 더해 펴낸 판. Textus Receptus입니다.",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "그의 1550년 판은 KJV가 가장 자주 비교되는 Textus Receptus의 형태이며, 1551년 판은 신약성경에 KJV가 쓰는 절 번호를 붙였습니다.",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "Theodore Beza가 개정한 Textus Receptus로, 번역자들의 주된 그리스어 본문.",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "KJV가 가장 가깝게 따르는 그리스어 본문. Beza와 Stephanus가 다를 때 KJV는 대개 Beza를 따릅니다.",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "Scrivener의 1894년 KJV 그리스어 복원본(TR+에서는 이문으로, INT+에서는 σ로 표시)은 KJV가 Beza를 따르는 곳에서 Beza를 따릅니다.",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "히브리어에서 번역된 개신교의 라틴어 번역으로, 시리아어 신약성경에 대한 Tremellius의 라틴어가 함께 실려 있습니다.",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "구약성경을 위해 참조되었으며, 특히 어려운 히브리어에 대한 라틴어가 참고되었습니다. KJV의 일부 표현은 그 뜻을 따릅니다.",
+  "Rome, 1587": "로마, 1587년",
+  "The Septuagint printed from Codex Vaticanus.": "Codex Vaticanus에서 인쇄한 Septuagint.",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "당시의 표준 인쇄본 Septuagint로, 그리스어 구약과 히브리어를 비교하는 데 쓰였습니다.",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "Brenton의 영어(1844년)는 Sixtine에서 내려온 본문을 번역한 것이며, Rahlfs의 그리스어(1935년)도 주로 Vaticanus에 기초합니다.",
+  "The Vulgate as revised under Pope Clement VIII.": "교황 클레멘스 8세 아래에서 개정된 Vulgate.",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "번역자들이 알던 Vulgate(1592년)이며, 그들이 함께 참조한 Rheims New Testament의 바탕이 된 라틴어.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Vulgate의 현대 비평 판으로, Clementine이 아닙니다.",
+  "English Bibles before it": "그 이전의 영어 성경",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    "규칙 1: Bishops' Bible을 따르되, “원문의 진리가 허락하는 한 최소한만 바꿀 것”",
+  "NT 1526, Pentateuch 1530": "신약 1526년, 모세오경 1530년",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.":
+    "그리스어에서 번역된 최초의 영어 신약성경. KJV의 표현 상당수가 그의 것입니다.",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "KJV의 주된 영어 원천. 일반적인 추정으로 KJV 신약 표현의 80% 이상과 모세오경의 많은 부분이 Tyndale의 것입니다.",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "완전한 형태로 인쇄된 최초의 영어 성경으로, 대체로 Tyndale, 라틴어, 루터에 기초했습니다.",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "KJV에 많은 표현을 주었고, Tyndale가 살아서 번역하지 못한 구약의 책들을 완성했습니다.",
+  "Tyndale's work completed with Coverdale's, by John Rogers.": "Tyndale의 작업을 Coverdale의 작업과 합쳐 John Rogers가 완성한 것.",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "Tyndale의 구약 책들(창세기부터 역대하까지)을 KJV로 이어지는 영어 성경의 계보로 이어 주었습니다.",
+  "The first English Bible authorised for the churches.": "교회들을 위해 공인된 최초의 영어 성경.",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "Bishops' Bible과 이어서 KJV가 이은 공식 교회 성경 계보의 시작.",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "종교개혁자들의 성경. 주석이 있으며, 히브리어와 Beza의 그리스어에서 번역되었습니다. 셰익스피어와 청교도 순례자들의 성경.",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "KJV는 부분적으로 이를 대체하려는 의도로 만들어졌습니다. 번역자들은 그 학식과 표현을 많이 활용했으나 주석은 뺐습니다.",
+  "1568; 1602 edition": "1568년, 1602년 판",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "공식 영어 성경. 1602년 인쇄본이 번역자들이 개정한 바탕 본문이었습니다.",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "KJV는 형식상 이것의 개정판입니다. 번역자들의 규칙은 이를 따르고 원문이 요구하는 곳에서만 바꾸도록 했습니다.",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "Vulgate에서 번역한 가톨릭 영어 신약성경. 번역자들은 그 단어 일부를 빌려 썼습니다.",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "가톨릭의 경쟁 번역이었으나, 번역자들은 이를 참조하여 라틴어에서 온 단어 일부를 취했습니다.",
+  "Challoner's 1750 revision of the Douay-Rheims.": "Douay-Rheims에 대한 Challoner의 1750년 개정.",
+  "The KJV kept": "KJV가 유지한 것",
+  "Its Hebrew and Greek kept, its English brought up to date": "히브리어와 그리스어는 그대로 두고, 영어를 현대화함",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "Noah Webster가 KJV를 가볍게 개정하여, 뜻이 바뀐 단어를 당대의 영어로 바꾸었습니다.",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "KJV의 본문을 유지하면서 모호하거나 오해를 낳게 된 단어만 바꿉니다.",
+  "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.":
+    "Jay P. Green이 같은 히브리어와 그리스어에서 현대 영어로 옮긴 KJV.",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "KJV의 바탕 본문(Textus Receptus와 마소라 본문)을 유지하면서 영어를 현대화합니다.",
+  "The KJV in modern English, from the same Hebrew and Greek.": "같은 히브리어와 그리스어에서 현대 영어로 옮긴 KJV.",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "KJV 자체의 개정판. 같은 히브리어와 그리스어, 같은 구조이며 다른 본문의 읽기는 난외에 표시됩니다.",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "더는 이해되지 않는 단어를 바꾸고 Webster 사전으로 확인한 KJV. 그 밖의 표현은 유지했습니다.",
+  "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.":
+    "KJV의 본문과 그 Textus Receptus를 유지하고, 쓰이지 않는 단어만 바꿉니다.",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "KJV 전통의 목사들과 학자들이 Textus Receptus와 마소라 본문에서 번역했습니다.",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "KJV의 히브리어와 그리스어, 그리고 그 형식적 문체의 상당 부분을 유지하는 새 번역.",
+  "The revision line": "개정 계보",
+  "Each revising the one before it, from older Greek manuscripts": "각각 앞의 것을 더 오래된 그리스어 사본에 따라 개정함",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "더 오래된 그리스어 사본(Westcott와 Hort의 본문)에 따른 KJV의 영국 공식 개정판.",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "KJV의 첫 공식 개정판. 그 신약은 더 오래된 사본을 따라 많은 읽기를 바꾸었기에 Textus Receptus에서 벗어납니다.",
+  "The Revised Version's American edition, as literal as English allows.":
+    "Revised Version의 미국판으로, 영어가 허락하는 한 직역에 가깝습니다.",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "KJV의 개정을 미국의 어법으로 옮겼으며, RSV, NASB, WEB, Living Bible의 선조입니다.",
+  "The ASV revised into modern English.": "현대 영어로 개정된 ASV.",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.":
+    "ASV와 RV를 거쳐 현대 영어로 이어지는 KJV의 개정 계보를 잇습니다.",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "초교파 위원회가 개정한 RSV로, 사해 사본의 읽기와 사람에 대한 포괄적 언어를 담고 있습니다.",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "RSV를 거치는 KJV의 개정 계보에 속하며, 성경학에서 가장 많이 쓰이는 성경입니다.",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "개정된 RSV로, ASV와 RV를 거쳐 KJV로 거슬러 올라가는 직역 전통에 있습니다.",
+  "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.": "KJV 개정 계보의 가장 최근 단계: KJV, RV, ASV, RSV, ESV.",
+  "From the American Standard": "American Standard에서",
+  "Literal Bibles revised from the ASV": "ASV에서 개정된 직역 성경",
+  "The ASV revised, keeping its word-for-word method.": "개정된 ASV로, 단어 대 단어 방식을 유지합니다.",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "ASV를 거치는 KJV의 계보에 있지만, Textus Receptus가 아니라 현대 비평 그리스어 본문에서 번역되었습니다.",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "현대 영어로 개정되어 퍼블릭 도메인이 된 ASV. 그 신약은 Majority Text를 따릅니다.",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.":
+    "ASV를 거친 KJV의 현대 후손으로, KJV처럼 자유롭게 복사할 수 있습니다.",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "1995년 NASB를 The Master's Seminary에서 개정한 것으로, 하나님의 이름을 Yahweh로 옮기고 가능한 한 같은 단어는 같게 번역합니다.",
+  "In the KJV's line through the ASV and the NASB.": "ASV와 NASB를 거치는 KJV의 계보에 있습니다.",
+  "Literal, made afresh": "직역, 새로 만든 것",
+  "Word-for-word translations independent of the KJV": "KJV와 독립된 단어 대 단어 번역",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.":
+    "Robert Young의 단어 대 단어 번역으로, 히브리어와 그리스어의 시제를 유지합니다.",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "KJV의 개정이 아니라 주로 Textus Receptus에서 옮긴 새 직역입니다. KJV의 시제를 확인하는 데 자주 쓰입니다.",
+  "John Nelson Darby's literal translation from the best texts of his day.": "John Nelson Darby가 당대의 가장 좋은 본문에서 옮긴 직역.",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "19세기의 비평 그리스어 본문에서 옮긴, KJV와 독립된 새 번역.",
+  "New translations": "새 번역",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "새 팀이 히브리어와 그리스어에서 번역했으며, 직역과 의역 사이에 있음",
+  "A translation balancing word and meaning, made by an international team.": "단어와 뜻의 균형을 잡은, 국제 팀이 만든 번역.",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "현대 비평 본문에서 옮긴 KJV 계보 밖의 새 번역으로, KJV의 대안으로 가장 널리 읽힙니다.",
+  "The NIV in simpler words, for young and new readers.": "더 쉬운 말로 옮긴 NIV로, 어린 독자와 처음 읽는 독자를 위한 것입니다.",
+  "Simplified from the NIV, so outside the KJV's line.": "NIV를 단순화한 것이므로 KJV 계보 밖에 있습니다.",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "Holman Bible Publishers를 위한 새 번역으로, 정확성과 가독성을 함께 추구합니다.",
+  "A new translation outside the KJV's line, from the modern critical texts.": "현대 비평 본문에서 옮긴 KJV 계보 밖의 새 번역.",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "온라인에서 먼저 출간된 New English Translation으로, 번역 선택을 설명하는 약 60,000개의 번역자 주가 있습니다.",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "KJV 계보 밖의 새 번역. 그 주는 이전 역본과 어디서 왜 다른지를 자주 밝힙니다.",
+  "A new translation using recent manuscript finds.": "최근 발견된 사본을 사용한 새 번역.",
+  "A translation of the original languages, put into the public domain in 2023.": "원어에서 번역되어 2023년에 퍼블릭 도메인이 된 번역.",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "KJV 계보 밖의 새 번역으로, 그 그리스어는 현대 비평 본문에 가깝습니다.",
+  "The HCSB revised and renamed.": "개정되어 이름이 바뀐 HCSB.",
+  "A revision of the HCSB, outside the KJV's line.": "KJV 계보 밖에 있는 HCSB의 개정판.",
+  "Plain English": "쉬운 영어",
+  "Translated for meaning, in everyday words": "일상의 말로, 뜻을 중심으로 번역함",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "Kenneth Taylor가 자기 자녀들을 위해 시작한 American Standard Version의 의역.",
+  "A paraphrase of the ASV, so a distant descendant of the KJV's line.": "ASV의 의역이므로 KJV 계보의 먼 후손입니다.",
+  "A meaning-for-meaning translation in plain, everyday English.": "쉽고 일상적인 영어로 옮긴 의미 중심 번역.",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "단어 대 단어가 아니라 각 구절의 뜻을 번역하여 KJV 전통과 결별합니다.",
+  "Plain English written to be read aloud and understood at a first hearing.":
+    "소리 내어 읽고 처음 들어서 이해할 수 있도록 쓰인 쉬운 영어.",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "KJV 계보 밖에 있으며, 단어 대 단어 연구보다는 듣고 이해하도록 쓰였습니다.",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "약 90명의 학자가 히브리어와 그리스어에서 새로 번역한 Living Bible.",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "Living Bible의 ASV 의역에서 자라났지만, 원어에서 번역한 번역본입니다.",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "Eugene Peterson이 성경을 일상적인 미국 구어체로 옮긴 것.",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "히브리어와 그리스어에서 옮긴 의역으로, 영어 성경으로서는 KJV의 단어 대 단어 방식에서 가장 멀리 떨어져 있습니다.",
+  "1611 (text of 1769)": "1611년(1769년 본문)",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "약 47명의 학자가 여섯 팀으로 나뉘어 1604–1611년에 위의 판들로부터 만들었습니다.",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "영국 국교회의 Authorised Version. 오늘날 읽는 본문은 1769년 Benjamin Blayney의 옥스퍼드 판으로, 1611년의 철자를 현대화하고 인쇄 오류를 바로잡았습니다.",
+  "Textus Receptus, the Greek the KJV follows": "Textus Receptus, KJV가 따르는 그리스어",
+  "Majority Text, the Greek as most manuscripts give it": "Majority Text, 대부분의 사본이 전하는 그리스어",
+  "the modern critical text, from the oldest manuscripts": "가장 오래된 사본에 기초한 현대 비평 본문",
 };
 
 export default ko;

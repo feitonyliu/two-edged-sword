@@ -1434,6 +1434,236 @@ const sr: Record<keyof typeof en, Entry> = {
     "← → слике · space пауза · t тема · w текст (без пламена) · v стихови · c боје · b такт · r поново",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "⌘C или „Копирајте“ на траци стиха. Упута и превод иду увек у последњем реду.",
+  // KJV History (src/lang/en/kjv.ts)
+  "Manuscript traditions": "Рукописне традиције",
+  "The handwritten copies behind the printed texts": "Рукописне копије иза штампаних текстова",
+  "copies c. 900–1500": "копије око 900–1500",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "Хебрејски Стари завет какав су масорети учврстили у словима, самогласницима и акцентима. Стари завет KJV-а следи га.",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "Стари завет KJV-а преведен је с њега, преко штампане рабинске Библије. Где се Стари завет KJV-а разликује од Septuagint или Vulgate, углавном следи масоретски текст.",
+  "copies c. 400–1500": "копије око 400–1500",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "Грчки Нови завет какав дају већина сачуваних рукописа. Штампана грчка издања из 16. века направљена су по шачици касних византијских копија.",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "Нови завет KJV-а ослања се на њега посредно: Textus Receptus је штампан по неколико византијских копија. Већина места где се KJV разликује од савремених превода јесу византијска читања.",
+  "Jerome, c. 382–405": "Јероним, око 382–405",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "Латинска Библија западне цркве хиљаду година; преводиоци су је стално користили.",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "Преводиоци су је читали поред хебрејског и грчког, а многе њене речи су доспеле у KJV преко ранијих енглеских Библија. Erasmus ју је користио да попуни празнине у свом грчком тексту, па је неколико читања из Vulgate (последњи стихови Откривења) у KJV-у.",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "Савремено критичко издање Јеронимовог текста, а не климентинско које су преводиоци познавали (у њему нема 1. Јованове 5,7 и Дела 8,37).",
+  "Greek, c. 250–100 BC": "грчки, око 250–100. пре Хр.",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "Грчки Стари завет, који су цитирали апостоли. Консултован за тешка хебрејска места.",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "Други сведок Старог завета: преводиоци су га проверавали где је хебрејски био нејасан. Нови завет често цитира Стари по његовом изразу, па се цитати у KJV-у понекад разликују од његовог сопственог Старог завета.",
+  "Brenton's English translation (1844).": "Brentonov енглески превод (1844).",
+  "c. 100–700": "око 100–700",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "Арамејске парафразе хебрејског текста које су читане у синагоги; штампане у рабинским Библијама и полиглотама које су преводиоци користили.",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "Помагао је преводиоцима код ретких хебрејских речи и јеврејског читања тешких места; имали су га у рабинској Библији и полиглотама.",
+  "c. 150–450": "око 150–450",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "Рани сиријски превод; његов Нови завет штампан је у Antwerp Polyglot и код Tremellius (1569).",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "Споредан сведок Новог завета, који су преводиоци могли читати на латинском у Tremelliusovom издању.",
+  "Printed editions the translators used": "Штампана издања која су преводиоци користили",
+  "On the desks of the six companies at Westminster, Oxford and Cambridge": "На столовима шест група у Вестминстеру, Оксфорду и Кембриџу",
+  "Bomberg, 1524–25": "Bomberg, 1524–25",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "Издање масоретског текста са таргумима које је приредио Jacob ben Chayyim: тадашња стандардна хебрејска Библија.",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "Хебрејски текст по коме су преводиоци радили: Стари завет KJV-а превод је овог издања или његовог поновљеног штампања.",
+  "The same Masoretic text from the Leningrad and Aleppo Codices.": "Исти масоретски текст из Лењинградског и Алепског кодекса.",
+  "Alcalá, 1514–17": "Alcalá, 1514–17",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "Хебрејски, грчки, латински и арамејски у паралелним колонама; први штампани грчки Нови завет.",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "Једно од референтних издања на столовима преводилаца: паралелне колоне омогућавале су им да упореде хебрејска, грчка и латинска читања истог места.",
+  "Plantin, 1569–72": "Plantin, 1569–72",
+  "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.": "Хебрејски, грчки, латински, таргуми и сиријски Нови завет.",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "Дало је преводиоцима сиријски Нови завет и таргуме поред хебрејског и грчког, уз дослован латински који је помагао у разумевању смисла.",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "Први објављени грчки Нови завет, по око седам касних византијских рукописа; корен Textus Receptus.",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "Почетак грчког текста који следи Нови завет KJV-а; читања као што су Дела 8,37 и последњи стихови Откривења доспела су у KJV преко њега.",
+  "Stephanus' 1550 text, built on Erasmus'.": "Stephanusov текст из 1550, изграђен на Erasmusovom.",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "Издање Erasmusovog текста које је приредио Robert Estienne, са читањима из других рукописа: Textus Receptus.",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "Његово издање из 1550. је облик Textus Receptus са којим се KJV најчешће упоређује, а издање из 1551. дало је Новом завету нумерацију стихова коју KJV користи.",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "Ревизије Textus Receptus које је урадио Theodore Beza, главни грчки текст преводилаца.",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "Грчки текст који KJV следи најближе: где се Beza разликује од Stephanusa, KJV углавном иде за Bezom.",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "Scrivenerova реконструкција грчког текста KJV-а из 1894 (приказана као варијанте у TR+ и као σ у INT+) следи Bezu тамо где га следи KJV.",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "Протестантски латински превод с хебрејског, уз Tremelliusov латински превод сиријског Новог завета.",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "Консултован за Стари завет, нарочито његов латински за тешки хебрејски; нека изражавања KJV-а следе његов смисао.",
+  "Rome, 1587": "Рим, 1587",
+  "The Septuagint printed from Codex Vaticanus.": "Septuagint штампана по Codex Vaticanus.",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "Тадашња стандардна штампана Septuagint, коришћена за поређење грчког Старог завета са хебрејским.",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "Brentonov енглески (1844) преводи текст који потиче од сикстинског издања; Rahlfsov грчки (1935) такође се углавном ослања на Vaticanus.",
+  "The Vulgate as revised under Pope Clement VIII.": "Vulgate прерађена за папе Климента VIII.",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "Vulgate каква су је преводиоци познавали (1592) и латински иза Ремског Новог завета, који су такође консултовали.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Савремено критичко издање Vulgate, а не климентинско.",
+  "English Bibles before it": "Енглеске Библије пре ње",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    "Правило 1: следити Bishops' Bible, „што мање измењену колико истина оригинала дозвољава“",
+  "NT 1526, Pentateuch 1530": "НЗ 1526, Петокњижје 1530",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.":
+    "Први енглески Нови завет са грчког; велики део изражавања KJV-а потиче од њега.",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "Главни енглески извор KJV-а: према уобичајеним проценама, преко 80% изражавања њеног Новог завета је Tyndaleovo, као и велики део Петокњижја.",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "Прва потпуна штампана енглеска Библија, углавном по Tyndaleu, латинском тексту и Lutheru.",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "Дала је KJV-у многе изразе и довршила књиге Старог завета које Tyndale није дочекао да преведе.",
+  "Tyndale's work completed with Coverdale's, by John Rogers.": "Tyndaleovo дело употпуњено Coverdaleovim, од John Rogersa.",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "Увела је Tyndaleove књиге Старог завета (од Постања до 2. Дневника) у низ енглеских Библија који води ка KJV-у.",
+  "The first English Bible authorised for the churches.": "Прва енглеска Библија одобрена за цркве.",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "Започиње низ службених црквених Библија који су наставиле Bishops' Bible, а затим KJV.",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "Библија реформатора, са напоменама; по хебрејском и Bezinom грчком тексту. Библија Shakespearea и ходочасника.",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "KJV је делом требало да је замени. Преводиоци су се увелико ослањали на њену ученост и изражавање, али су изоставили њене напомене.",
+  "1568; 1602 edition": "1568; издање из 1602",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "Службена енглеска Библија; штампање из 1602. било је основни текст који су преводиоци ревидирали.",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "KJV је формално њена ревизија: правила преводилаца налагала су да је следе и мењају само где то оригинал захтева.",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "Католички енглески Нови завет по Vulgate; преводиоци су позајмили неке његове речи.",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "Католички ривал, ипак су га преводиоци консултовали и преузели неке његове речи латинског порекла.",
+  "Challoner's 1750 revision of the Douay-Rheims.": "Challonerova ревизија Douay-Rheims из 1750.",
+  "The KJV kept": "KJV сачувана",
+  "Its Hebrew and Greek kept, its English brought up to date": "Њен хебрејски и грчки сачувани, њен енглески осавремењен",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "Noah Websterova лака ревизија KJV-а, која је речи промењеног значења заменила енглеским његовог доба.",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "Задржава текст KJV-а, мењајући само речи које су постале нејасне или варљиве.",
+  "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.":
+    "Jay P. Greenova KJV на савременом енглеском, по истом хебрејском и грчком.",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "Задржава изворне текстове KJV-а (Textus Receptus и масоретски) уз осавремењивање њеног енглеског.",
+  "The KJV in modern English, from the same Hebrew and Greek.": "KJV на савременом енглеском, по истом хебрејском и грчком.",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "Ревизија саме KJV: исти хебрејски и грчки, иста структура, са читањима других текстова забележеним на маргини.",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "KJV са замењеним речима које се више не разумеју, проверених по Websterovom речнику; иначе је њено изражавање сачувано.",
+  "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.":
+    "Задржава текст KJV-а и њен Textus Receptus, мењајући само застареле речи.",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "Превели су је капелани и учењаци у традицији KJV-а, по Textus Receptus и масоретском тексту.",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "Нови превод који задржава хебрејски и грчки KJV-а и велики део њеног формалног стила.",
+  "The revision line": "Низ ревизија",
+  "Each revising the one before it, from older Greek manuscripts": "Свака ревидира претходну, по старијим грчким рукописима",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "Службена британска ревизија KJV-а по старијим грчким рукописима (текст Westcotta и Horta).",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "Прва службена ревизија KJV-а. Њен Нови завет променио је многа читања да би следио старије рукописе, па одступа од Textus Receptus.",
+  "The Revised Version's American edition, as literal as English allows.":
+    "Америчко издање Revised Version, дословно колико енглески дозвољава.",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "Преноси ревизију KJV-а у амерички говор и предак је RSV, NASB, WEB и Living Bible.",
+  "The ASV revised into modern English.": "ASV ревидирана на савремени енглески.",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.":
+    "Наставља низ ревизија KJV-а на савременом енглеском, преко ASV и RV.",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "RSV коју је ревидирао екуменски одбор, са читањима из Кумранских свитака и инклузивним језиком за људе.",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "У низу ревизија KJV-а преко RSV; Библија која се највише користи у библијским студијама.",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "RSV ревидирана, у дословној традицији која преко ASV и RV сеже до KJV-а.",
+  "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.":
+    "Најновији корак у низу ревизија KJV-а: KJV, RV, ASV, RSV, ESV.",
+  "From the American Standard": "Од American Standard",
+  "Literal Bibles revised from the ASV": "Дословне Библије ревидиране по ASV",
+  "The ASV revised, keeping its word-for-word method.": "ASV ревидирана, уз задржавање њеног метода реч по реч.",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "У низу KJV-а преко ASV, али преведена по савременом критичком грчком тексту уместо по Textus Receptus.",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "ASV ревидирана на савремени енглески и стављена у јавно власништво; њен Нови завет следи Majority Text.",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.":
+    "Савремени потомак KJV-а преко ASV, слободан за копирање као и KJV.",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "NASB из 1995. ревидирана на The Master's Seminary, која Божје име даје као Yahweh и реч преводи једнако где год може.",
+  "In the KJV's line through the ASV and the NASB.": "У низу KJV-а преко ASV и NASB.",
+  "Literal, made afresh": "Дословне, начињене изнова",
+  "Word-for-word translations independent of the KJV": "Преводи реч по реч независни од KJV-а",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.":
+    "Превод реч по реч који је урадио Robert Young, уз задржавање хебрејских и грчких глаголских времена.",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "Није ревизија KJV-а већ нов дослован превод, углавном по Textus Receptus; често се користи за проверу глаголских времена у KJV-у.",
+  "John Nelson Darby's literal translation from the best texts of his day.":
+    "Дослован превод који је урадио John Nelson Darby, по најбољим текстовима његовог доба.",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "Нов превод, независан од KJV-а, по критичким грчким текстовима из 19. века.",
+  "New translations": "Нови преводи",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "Начињени с хебрејског и грчког од стране нових тимова, између „реч по реч“ и „смисао по смисао“",
+  "A translation balancing word and meaning, made by an international team.":
+    "Превод који уравнотежује реч и смисао, начињен од међународног тима.",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "Нов превод ван низа KJV-а, по савременим критичким текстовима; најчитанија алтернатива KJV-у.",
+  "The NIV in simpler words, for young and new readers.": "NIV простијим речима, за младе и нове читаоце.",
+  "Simplified from the NIV, so outside the KJV's line.": "Поједностављена по NIV, дакле ван низа KJV-а.",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "Нов превод за Holman Bible Publishers, који тежи тачности и читкости заједно.",
+  "A new translation outside the KJV's line, from the modern critical texts.":
+    "Нов превод ван низа KJV-а, по савременим критичким текстовима.",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "New English Translation, прво објављена на интернету, са око 60.000 напомена преводилаца које објашњавају њихове изборе.",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "Нов превод ван низа KJV-а; његове напомене често кажу где и зашто се разликује од старијих превода.",
+  "A new translation using recent manuscript finds.": "Нов превод који користи новије налазе рукописа.",
+  "A translation of the original languages, put into the public domain in 2023.":
+    "Превод с изворних језика, стављен у јавно власништво 2023.",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "Нов превод ван низа KJV-а; његов грчки је близак савременом критичком тексту.",
+  "The HCSB revised and renamed.": "HCSB ревидирана и преименована.",
+  "A revision of the HCSB, outside the KJV's line.": "Ревизија HCSB, ван низа KJV-а.",
+  "Plain English": "Једноставан енглески",
+  "Translated for meaning, in everyday words": "Преведено по смислу, свакодневним речима",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "Kenneth Taylorova парафраза American Standard Version, започета за његову сопствену децу.",
+  "A paraphrase of the ASV, so a distant descendant of the KJV's line.": "Парафраза ASV, дакле далеки потомак низа KJV-а.",
+  "A meaning-for-meaning translation in plain, everyday English.": "Превод „смисао по смисао“ на једноставном, свакодневном енглеском.",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "Прекида традицију KJV-а, преводећи смисао сваког одломка, а не реч по реч.",
+  "Plain English written to be read aloud and understood at a first hearing.":
+    "Једноставан енглески написан да се чита наглас и разуме при првом слушању.",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "Ван низа KJV-а; написана да се слуша и разуме, а не за проучавање реч по реч.",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "Living Bible изнова преведена с хебрејског и грчког од стране око 90 учењака.",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "Израсла је из парафразе ASV у Living Bible, али је превод с изворних језика.",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "Eugene Petersonovo преношење Библије у идиом свакодневног америчког говора.",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "Парафраза с хебрејског и грчког, колико год је енглеска Библија могла бити далеко од KJV-овог метода реч по реч.",
+  "1611 (text of 1769)": "1611 (текст из 1769)",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "Начинило је око 47 учењака у шест група, 1604–1611, по горе наведеним издањима.",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "Authorised Version Англиканске цркве. Текст који се данас чита јесте Оксфордско издање Benjamina Blayneyја из 1769, које је осавременило правопис из 1611. и исправило његове штампарске грешке.",
+  "Textus Receptus, the Greek the KJV follows": "Textus Receptus, грчки текст који KJV следи",
+  "Majority Text, the Greek as most manuscripts give it": "Majority Text, грчки текст какав дају већина рукописа",
+  "the modern critical text, from the oldest manuscripts": "савремени критички текст, по најстаријим рукописима",
 };
 
 export default sr;

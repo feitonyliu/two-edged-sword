@@ -1437,6 +1437,237 @@ const hu: Record<keyof typeof en, Entry> = {
     "← → képek · space szünet · t téma · w dalszöveg (lángok nélkül) · v igék · c színek · b ütem · r újraindítás",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "⌘C vagy a Másolás gomb az igesávon. A hivatkozás és a fordítás mindig az utolsó sorba kerül.",
+  // KJV History (src/lang/en/kjv.ts)
+  "Manuscript traditions": "Kéziratos hagyományok",
+  "The handwritten copies behind the printed texts": "A nyomtatott szövegek mögötti kézzel írt másolatok",
+  "copies c. 900–1500": "másolatok kb. 900–1500",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "A héber Ószövetség, ahogyan a maszoréták rögzítették betűit, magánhangzóit és hangsúlyjeleit. A KJV Ószövetsége ezt követi.",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "A KJV Ószövetségét ebből fordították, a nyomtatott rabbinikus Biblián keresztül. Ahol a KJV Ószövetsége eltér a Septuagintától vagy a Vulgatától, ott általában a maszoréta szöveget követi.",
+  "copies c. 400–1500": "másolatok kb. 400–1500",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "A görög Újszövetség úgy, ahogyan a fennmaradt kéziratok többsége adja. A 16. századi nyomtatott görög kiadások néhány késői bizánci másolatból készültek.",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "A KJV Újszövetsége egy lépés távolságból támaszkodik rá: a Textus Receptust néhány bizánci másolatból nyomtatták. A legtöbb helyen, ahol a KJV eltér a modern fordításoktól, bizánci olvasatról van szó.",
+  "Jerome, c. 382–405": "Jerome, kb. 382–405",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "A nyugati egyház latin Bibliája ezer éven át; a fordítók végig tanulmányozták.",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "A fordítók a héber és a görög mellett olvasták, és sok szava a korábbi angol Bibliákon át jutott a KJV-be. Erasmus ebből töltötte ki görög szövegének hézagait, így néhány vulgatai olvasat (a Jelenések könyve utolsó versei) benne van a KJV-ben.",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "Jerome szövegének modern kritikai kiadása, nem a Clementina, amelyet a fordítók ismertek (hiányzik belőle az 1Ján 5,7 és az ApCsel 8,37).",
+  "Greek, c. 250–100 BC": "görög, kb. i. e. 250–100",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "A görög Ószövetség, amelyet az apostolok idéztek. A nehéz héber helyeknél tanulmányozták.",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "Az Ószövetség második tanúja: a fordítók ott vetették össze vele, ahol a héber szöveg homályos volt. Az Újszövetség gyakran az ő megfogalmazásában idézi az Ószövetséget, ezért a KJV idézetei olykor eltérnek a saját Ószövetségétől.",
+  "Brenton's English translation (1844).": "Brenton angol fordítása (1844).",
+  "c. 100–700": "kb. 100–700",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "A héber szöveg arameus körülírásai, amelyeket a zsinagógában olvastak; a fordítók által használt rabbinikus Bibliákban és poliglottákban nyomtatták őket.",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "Segítették a fordítókat a ritka héber szavakban és a nehéz helyek zsidó értelmezésében; megvoltak nekik a rabbinikus Bibliában és a poliglottákban.",
+  "c. 150–450": "kb. 150–450",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "Korai szír fordítás; Újszövetségét az antwerpeni poliglottában és Tremellius nyomtatta ki (1569).",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "Az Újszövetség másodlagos tanúja, amelyet a fordítók latinul olvashattak Tremellius kiadásában.",
+  "Printed editions the translators used": "A fordítók által használt nyomtatott kiadások",
+  "On the desks of the six companies at Westminster, Oxford and Cambridge":
+    "A hat munkacsoport asztalán Westminsterben, Oxfordban és Cambridge-ben",
+  "Bomberg, 1524–25": "Bomberg, 1524–25",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "Jacob ben Chayyim kiadása a maszoréta szövegről a Targumokkal: a kor szokásos héber Bibliája.",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "A héber szöveg, amelyből a fordítók dolgoztak: a KJV Ószövetsége ennek a kiadásnak vagy újranyomásának fordítása.",
+  "The same Masoretic text from the Leningrad and Aleppo Codices.": "Ugyanez a maszoréta szöveg a leningrádi és az aleppói kódexből.",
+  "Alcalá, 1514–17": "Alcalá, 1514–17",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "Héber, görög, latin és arameus nyelven párhuzamos oszlopokban; az első nyomtatott görög Újszövetség.",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "A fordítók asztalán lévő egyik forráskiadás: párhuzamos oszlopai lehetővé tették, hogy egy hely héber, görög és latin olvasatát összevessék.",
+  "Plantin, 1569–72": "Plantin, 1569–72",
+  "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.": "Héber, görög, latin, a Targumok és a szír Újszövetség.",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "A héber és a görög mellett megadta a fordítóknak a szír Újszövetséget és a Targumokat, szó szerinti latinnal, amely segített az értelem megragadásában.",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "Az első kiadott görög Újszövetség, mintegy hét késői bizánci kéziratból; a Textus Receptus gyökere.",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "A görög szöveg kezdete, amelyet a KJV Újszövetsége követ; az olyan olvasatok, mint az ApCsel 8,37 és a Jelenések könyve utolsó versei, őrajta át jutottak a KJV-be.",
+  "Stephanus' 1550 text, built on Erasmus'.": "Stephanus 1550-es szövege, Erasmus szövegére építve.",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "Robert Estienne kiadása Erasmus szövegéről, más kéziratok olvasataival: a Textus Receptus.",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "Az 1550-es kiadása a Textus Receptusnak az a formája, amellyel a KJV-t leggyakrabban összehasonlítják, az 1551-es kiadása pedig megadta az Újszövetségnek a KJV által használt versszámozást.",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "Theodore Beza Textus Receptus-átdolgozásai, a fordítók fő görög szövege.",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "A görög szöveg, amelyet a KJV a legszorosabban követ: ahol Beza eltér Stephanustól, a KJV általában Bezával tart.",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "Scrivener 1894-es rekonstrukciója a KJV görög szövegéről (a TR+ változatként, az INT+ pedig σ jellel mutatja) Bezát követi ott, ahol a KJV is.",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "Protestáns latin fordítás a héberből, Tremellius latin szövegével a szír Újszövetségről.",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "Az Ószövetségnél használták, különösen a nehéz héber helyek latin fordítása miatt; a KJV néhány megfogalmazása ennek értelmét követi.",
+  "Rome, 1587": "Róma, 1587",
+  "The Septuagint printed from Codex Vaticanus.": "A Codex Vaticanus alapján kinyomtatott Septuaginta.",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "A kor szokásos nyomtatott Septuagintája, amellyel a görög Ószövetséget a héberrel vetették össze.",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "Brenton angol fordítása (1844) a Sixtusi kiadásból származó szöveget fordítja; Rahlfs görög szövege (1935) szintén főként a Vaticanusra épül.",
+  "The Vulgate as revised under Pope Clement VIII.": "A Vulgata VIII. Kelemen pápa alatt átdolgozva.",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "A Vulgata, ahogyan a fordítók ismerték (1592), és a latin szöveg a Rheimsi Újszövetség mögött, amelyet szintén tanulmányoztak.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "A Vulgata modern kritikai kiadása, nem a Clementina.",
+  "English Bibles before it": "Korábbi angol Bibliák",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    "1. szabály: a Bishops' Bible-t kell követni, „annyira kevéssé megváltoztatva, amennyire az eredeti igazsága megengedi”",
+  "NT 1526, Pentateuch 1530": "NT 1526, Pentateuchus 1530",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.":
+    "Az első angol Újszövetség görögből; a KJV megfogalmazásának nagy része az övé.",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "A KJV fő angol forrása: általános becslések szerint Újszövetsége megfogalmazásának több mint 80%-a Tyndale-é, és Pentateuchusának nagy része is.",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "Az első teljes nyomtatott angol Biblia, nagyrészt Tyndale-ből, a latinból és Lutherből.",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "Sok kifejezést adott a KJV-nek, és befejezte azokat az ószövetségi könyveket, amelyeket Tyndale már nem élt meg lefordítani.",
+  "Tyndale's work completed with Coverdale's, by John Rogers.": "Tyndale munkája Coverdale munkájával kiegészítve, John Rogers által.",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "Tyndale ószövetségi könyveit (a Teremtés könyvétől a 2Krónikákig) bevitte az angol Bibliák azon sorába, amely a KJV-hez vezet.",
+  "The first English Bible authorised for the churches.": "Az első, a gyülekezetek számára engedélyezett angol Biblia.",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "Elindítja a hivatalos egyházi Bibliák sorát, amelyet a Bishops' Bible, majd a KJV folytatott.",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "A reformátorok Bibliája, jegyzetekkel; a héberből és Beza görögjéből. Shakespeare és a zarándokok Bibliája.",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "A KJV-t részben ennek leváltására szánták. A fordítók sokat merítettek tudományosságából és megfogalmazásából, de a jegyzeteit elhagyták.",
+  "1568; 1602 edition": "1568; 1602-es kiadás",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "A hivatalos angol Biblia; az 1602-es nyomtatás volt az alapszöveg, amelyet a fordítók átdolgoztak.",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "A KJV formálisan ennek átdolgozása: a fordítók szabályai szerint ezt kellett követniük, és csak ott változtathattak rajta, ahol az eredeti megkívánta.",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "A katolikus angol Újszövetség a Vulgatából; a fordítók kölcsönvettek néhány szavát.",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "Katolikus vetélytárs, a fordítók mégis tanulmányozták, és átvettek néhány latin eredetű szavát.",
+  "Challoner's 1750 revision of the Douay-Rheims.": "Challoner 1750-es átdolgozása a Douay-Rheimsből.",
+  "The KJV kept": "A megőrzött KJV",
+  "Its Hebrew and Greek kept, its English brought up to date": "Héber és görög alapja megőrizve, angolja korszerűsítve",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "Noah Webster könnyű átdolgozása a KJV-ről, amely a jelentésüket megváltoztatott szavakat korának angoljára cseréli.",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "Megtartja a KJV szövegét, csak a homályossá vagy félrevezetővé vált szavakat változtatja meg.",
+  "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.":
+    "Jay P. Green KJV-je modern angolul, ugyanabból a héberből és görögből.",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "Megtartja a KJV alapszövegeit (a Textus Receptust és a maszoréta szöveget), miközben korszerűsíti angolját.",
+  "The KJV in modern English, from the same Hebrew and Greek.": "A KJV modern angolul, ugyanabból a héberből és görögből.",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "Maga a KJV átdolgozása: ugyanaz a héber és görög, ugyanaz a szerkezet, más szövegek olvasatai a margón jelezve.",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "A KJV, a már nem értett szavak lecserélésével, Webster szótárával ellenőrizve; megfogalmazása egyébként megmaradt.",
+  "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.":
+    "Megtartja a KJV szövegét és Textus Receptusát, csak az elavult szavakat változtatja meg.",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "Lelkészek és tudósok fordították a KJV hagyományában, a Textus Receptusból és a maszoréta szövegből.",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "Új fordítás, amely megtartja a KJV héber és görög alapját és formális stílusának nagy részét.",
+  "The revision line": "Az átdolgozások sora",
+  "Each revising the one before it, from older Greek manuscripts": "Mindegyik az előzőt dolgozza át, régebbi görög kéziratok alapján",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "A KJV hivatalos brit átdolgozása régebbi görög kéziratok alapján (Westcott és Hort szövege).",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "A KJV első hivatalos átdolgozása. Újszövetsége sok olvasatot megváltoztatott, hogy régebbi kéziratokat kövessen, ezért eltér a Textus Receptustól.",
+  "The Revised Version's American edition, as literal as English allows.":
+    "A Revised Version amerikai kiadása, olyan szó szerinti, amennyire az angol megengedi.",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "A KJV átdolgozását az amerikai nyelvhasználatba viszi át, és az RSV, a NASB, a WEB és a Living Bible őse.",
+  "The ASV revised into modern English.": "Az ASV modern angolra átdolgozva.",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.":
+    "Folytatja a KJV átdolgozásainak sorát modern angolul, az ASV-n és az RV-n át.",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "Az RSV, amelyet ökumenikus bizottság dolgozott át, a Holt-tengeri tekercsek olvasataival és az emberekre vonatkozó befogadó nyelvvel.",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "A KJV átdolgozásainak sorában az RSV-n át; a bibliatudományban leggyakrabban használt Biblia.",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "Az RSV átdolgozva, szó szerinti hagyományban, amely az ASV-n és az RV-n át a KJV-ig nyúlik vissza.",
+  "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.":
+    "A KJV átdolgozásainak sorában a legújabb lépés: KJV, RV, ASV, RSV, ESV.",
+  "From the American Standard": "Az American Standardból",
+  "Literal Bibles revised from the ASV": "Az ASV-ből átdolgozott szó szerinti Bibliák",
+  "The ASV revised, keeping its word-for-word method.": "Az ASV átdolgozva, megtartva szóról szóra módszerét.",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "A KJV sorában az ASV-n át, de a modern kritikai görög szövegből fordítva, nem a Textus Receptusból.",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "Az ASV modern angolra átdolgozva és közkinccsé téve; Újszövetsége a Többségi Szöveget követi.",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.":
+    "A KJV modern leszármazottja az ASV-n át, és szabadon másolható, mint a KJV.",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "Az 1995-ös NASB, amelyet a The Master's Seminaryban dolgoztak át, az isteni nevet Yahwehként adja, és egy szót mindenhol ugyanúgy fordít, ahol lehet.",
+  "In the KJV's line through the ASV and the NASB.": "A KJV sorában az ASV-n és a NASB-n át.",
+  "Literal, made afresh": "Szó szerinti, újonnan készült",
+  "Word-for-word translations independent of the KJV": "A KJV-től független, szóról szóra fordítások",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.":
+    "Robert Young szóról szóra fordítása, amely megőrzi a héber és görög igeidőket.",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "Nem a KJV átdolgozása, hanem új, szó szerinti fordítás, többnyire a Textus Receptusból; gyakran használják a KJV igeidőinek ellenőrzésére.",
+  "John Nelson Darby's literal translation from the best texts of his day.":
+    "John Nelson Darby szó szerinti fordítása korának legjobb szövegeiből.",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "Új fordítás, a KJV-től független, az 1800-as évek kritikai görög szövegeiből.",
+  "New translations": "Új fordítások",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "Új csapatok készítették a héberből és a görögből, a szóról szóra és az értelem szerinti között",
+  "A translation balancing word and meaning, made by an international team.":
+    "Szót és értelmet egyensúlyban tartó fordítás, nemzetközi csapat készítette.",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "Új fordítás a KJV soron kívül, a modern kritikai szövegekből; a KJV leggyakrabban olvasott alternatívája.",
+  "The NIV in simpler words, for young and new readers.": "A NIV egyszerűbb szavakkal, fiatal és új olvasóknak.",
+  "Simplified from the NIV, so outside the KJV's line.": "A NIV-ből egyszerűsítve, ezért a KJV soron kívül.",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "Új fordítás a Holman Bible Publishers számára, amely pontosságra és olvashatóságra egyszerre törekszik.",
+  "A new translation outside the KJV's line, from the modern critical texts.":
+    "Új fordítás a KJV soron kívül, a modern kritikai szövegekből.",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "A New English Translation, amely először az interneten jelent meg, mintegy 60 000 fordítói jegyzettel, amelyek megmagyarázzák döntéseit.",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "Új fordítás a KJV soron kívül; jegyzetei gyakran megmondják, hol és miért tér el a régebbi fordításoktól.",
+  "A new translation using recent manuscript finds.": "Új fordítás, amely a legutóbbi kéziratleleteket használja.",
+  "A translation of the original languages, put into the public domain in 2023.":
+    "Az eredeti nyelvekből készült fordítás, amelyet 2023-ban közkinccsé tettek.",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "Új fordítás a KJV soron kívül; görög szövege közel áll a modern kritikai szöveghez.",
+  "The HCSB revised and renamed.": "A HCSB átdolgozva és átnevezve.",
+  "A revision of the HCSB, outside the KJV's line.": "A HCSB átdolgozása, a KJV soron kívül.",
+  "Plain English": "Egyszerű angol",
+  "Translated for meaning, in everyday words": "Az értelem szerint fordítva, hétköznapi szavakkal",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "Kenneth Taylor körülírása az American Standard Versionről, amelyet saját gyermekeinek kezdett.",
+  "A paraphrase of the ASV, so a distant descendant of the KJV's line.": "Az ASV körülírása, tehát a KJV sorának távoli leszármazottja.",
+  "A meaning-for-meaning translation in plain, everyday English.": "Értelem szerinti fordítás egyszerű, hétköznapi angolsággal.",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "Szakít a KJV hagyományával: az egyes szakaszok értelmét fordítja, nem szóról szóra.",
+  "Plain English written to be read aloud and understood at a first hearing.":
+    "Egyszerű angol, hangos felolvasásra írva, hogy már elsőre hallásra érthető legyen.",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "A KJV soron kívül; hallgatásra és megértésre írták, nem szóról szóra történő tanulmányozásra.",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "A Living Bible újrafordítva a héberből és a görögből mintegy 90 tudós által.",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "A Living Bible ASV-körülírásából nőtt ki, de az eredeti nyelvekből készült fordítás.",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "Eugene Peterson átültetése a Bibliáról a hétköznapi amerikai beszéd nyelvére.",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "Körülírás a héberből és a görögből, olyan messze a KJV szóról szóra módszerétől, amennyire egy angol Biblia csak lehet.",
+  "1611 (text of 1769)": "1611 (az 1769-es szöveg)",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "Mintegy 47 tudós készítette hat munkacsoportban, 1604–1611 között, a fenti kiadásokból.",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "Az Anglikán Egyház Authorised Versionje. A ma olvasott szöveg Benjamin Blayney 1769-es oxfordi kiadása, amely korszerűsítette az 1611-es helyesírását és kijavította nyomdahibáit.",
+  "Textus Receptus, the Greek the KJV follows": "Textus Receptus, a görög szöveg, amelyet a KJV követ",
+  "Majority Text, the Greek as most manuscripts give it": "Többségi Szöveg, a görög szöveg úgy, ahogyan a legtöbb kézirat adja",
+  "the modern critical text, from the oldest manuscripts": "a modern kritikai szöveg, a legrégebbi kéziratokból",
 };
 
 export default hu;

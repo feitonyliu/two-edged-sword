@@ -1443,6 +1443,241 @@ const el: Record<keyof typeof en, Entry> = {
     "← → εικόνες · space παύση · t θέμα · w στίχοι τραγουδιού (όχι στις φλόγες) · v εδάφια · c χρώματα · b παλμός · r επανεκκίνηση",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "⌘C ή Αντιγραφή στη γραμμή εργαλείων στίχου. Η παραπομπή και η μετάφραση μπαίνουν πάντα στην τελευταία γραμμή.",
+  // KJV History (src/lang/en/kjv.ts)
+  "Manuscript traditions": "Χειρόγραφες παραδόσεις",
+  "The handwritten copies behind the printed texts": "Τα χειρόγραφα αντίγραφα πίσω από τα έντυπα κείμενα",
+  "copies c. 900–1500": "αντίγραφα π. 900–1500",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "Η Παλαιά Διαθήκη στα εβραϊκά, όπως οι Μασορίτες καθόρισαν τα γράμματα, τα φωνήεντα και τους τόνους της. Η Παλαιά Διαθήκη της KJV την ακολουθεί.",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "Η Παλαιά Διαθήκη της KJV μεταφράστηκε από αυτό, μέσω της έντυπης Ραβινικής Βίβλου. Όπου η Παλαιά Διαθήκη της KJV διαφέρει από την Septuagint ή τη Vulgate, συνήθως ακολουθεί το Μασορητικό κείμενο.",
+  "copies c. 400–1500": "αντίγραφα π. 400–1500",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "Η Καινή Διαθήκη στα ελληνικά, όπως τη δίνουν τα περισσότερα σωζόμενα χειρόγραφα. Οι έντυπες ελληνικές εκδόσεις του 1500 έγιναν από λίγα όψιμα βυζαντινά αντίγραφα.",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "Η Καινή Διαθήκη της KJV στηρίζεται σε αυτό με μία ενδιάμεση βαθμίδα: το Textus Receptus τυπώθηκε από λίγα βυζαντινά αντίγραφα. Τα περισσότερα σημεία όπου η KJV διαφέρει από τις σύγχρονες εκδόσεις είναι βυζαντινές αναγνώσεις.",
+  "Jerome, c. 382–405": "Ιερώνυμος, π. 382–405",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "Η λατινική Βίβλος της Δυτικής εκκλησίας επί χίλια χρόνια· οι μεταφραστές τη συμβουλεύονταν σε όλη τη διάρκεια.",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "Οι μεταφραστές τη διάβαζαν δίπλα στο εβραϊκό και το ελληνικό κείμενο, και πολλές από τις λέξεις της έφτασαν στην KJV μέσω παλαιότερων αγγλικών Βίβλων. Ο Erasmus τη χρησιμοποίησε για να συμπληρώσει κενά στο ελληνικό του κείμενο, και έτσι μερικές αναγνώσεις της Vulgate (οι τελευταίοι στίχοι της Αποκάλυψης) βρίσκονται στην KJV.",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "Μια σύγχρονη κριτική έκδοση του κειμένου του Ιερωνύμου, όχι η Clementine που γνώριζαν οι μεταφραστές (της λείπουν το 1 Ιωάννη 5:7 και οι Πράξεις 8:37).",
+  "Greek, c. 250–100 BC": "Ελληνικά, π. 250–100 π.Χ.",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "Η Παλαιά Διαθήκη στα ελληνικά, την οποία παραθέτουν οι απόστολοι. Συμβουλευόταν για δύσκολα εβραϊκά χωρία.",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "Δεύτερη μαρτυρία για την Παλαιά Διαθήκη: οι μεταφραστές την έλεγχαν όπου το εβραϊκό κείμενο ήταν σκοτεινό. Η Καινή Διαθήκη παραθέτει συχνά την Παλαιά με τη διατύπωσή της, γι' αυτό οι παραθέσεις της KJV διαφέρουν μερικές φορές από τη δική της Παλαιά Διαθήκη.",
+  "Brenton's English translation (1844).": "Η αγγλική μετάφραση του Brenton (1844).",
+  "c. 100–700": "π. 100–700",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "Αραμαϊκές παραφράσεις του εβραϊκού κειμένου που διαβάζονταν στη συναγωγή· τυπώθηκαν στις Ραβινικές Βίβλους και στις πολύγλωττες εκδόσεις που χρησιμοποίησαν οι μεταφραστές.",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "Βοήθησε τους μεταφραστές με σπάνιες εβραϊκές λέξεις και με την ιουδαϊκή ανάγνωση δύσκολων χωρίων· την είχαν στη Ραβινική Βίβλο και στις πολύγλωττες εκδόσεις.",
+  "c. 150–450": "π. 150–450",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "Μια πρώιμη συριακή μετάφραση· η Καινή Διαθήκη της τυπώθηκε στην Πολύγλωττη της Αμβέρσας και από τον Tremellius (1569).",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "Δευτερεύουσα μαρτυρία για την Καινή Διαθήκη, την οποία οι μεταφραστές μπορούσαν να διαβάσουν στα λατινικά στην έκδοση του Tremellius.",
+  "Printed editions the translators used": "Έντυπες εκδόσεις που χρησιμοποίησαν οι μεταφραστές",
+  "On the desks of the six companies at Westminster, Oxford and Cambridge":
+    "Στα γραφεία των έξι ομάδων στο Westminster, την Οξφόρδη και το Cambridge",
+  "Bomberg, 1524–25": "Bomberg, 1524–25",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "Η έκδοση του Jacob ben Chayyim του Μασορητικού κειμένου με τα Targum: η καθιερωμένη εβραϊκή Βίβλος της εποχής.",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "Το εβραϊκό κείμενο από το οποίο δούλεψαν οι μεταφραστές: η Παλαιά Διαθήκη της KJV είναι μετάφραση αυτής της έκδοσης ή αναδημοσίευσής της.",
+  "The same Masoretic text from the Leningrad and Aleppo Codices.":
+    "Το ίδιο Μασορητικό κείμενο από τους Κώδικες του Λένινγκραντ και του Χαλεπιού.",
+  "Alcalá, 1514–17": "Alcalá, 1514–17",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "Εβραϊκά, ελληνικά, λατινικά και αραμαϊκά σε παράλληλες στήλες· η πρώτη έντυπη ελληνική Καινή Διαθήκη.",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "Μία από τις εκδόσεις αναφοράς στα γραφεία των μεταφραστών: οι παράλληλες στήλες της τους επέτρεπαν να συγκρίνουν τις εβραϊκές, ελληνικές και λατινικές αναγνώσεις ενός χωρίου.",
+  "Plantin, 1569–72": "Plantin, 1569–72",
+  "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.": "Εβραϊκά, ελληνικά, λατινικά, τα Targum και η συριακή Καινή Διαθήκη.",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "Έδωσε στους μεταφραστές τη συριακή Καινή Διαθήκη και τα Targum δίπλα στο εβραϊκό και το ελληνικό κείμενο, με μια κατά λέξη λατινική απόδοση που βοηθούσε στο νόημα.",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "Η πρώτη δημοσιευμένη ελληνική Καινή Διαθήκη, από περίπου επτά όψιμα βυζαντινά χειρόγραφα· η ρίζα του Textus Receptus.",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "Η αρχή του ελληνικού κειμένου που ακολουθεί η Καινή Διαθήκη της KJV· αναγνώσεις όπως οι Πράξεις 8:37 και οι τελευταίοι στίχοι της Αποκάλυψης έφτασαν στην KJV μέσω αυτού.",
+  "Stephanus' 1550 text, built on Erasmus'.": "Το κείμενο του Stephanus του 1550, χτισμένο πάνω σε εκείνο του Erasmus.",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "Η έκδοση του Robert Estienne του κειμένου του Erasmus με αναγνώσεις από άλλα χειρόγραφα: το Textus Receptus.",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "Η έκδοσή του του 1550 είναι η μορφή του Textus Receptus με την οποία συγκρίνεται συχνότερα η KJV, και η έκδοσή του του 1551 έδωσε στην Καινή Διαθήκη την αρίθμηση των στίχων που χρησιμοποιεί η KJV.",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "Οι αναθεωρήσεις του Theodore Beza του Textus Receptus, το κύριο ελληνικό κείμενο των μεταφραστών.",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "Το ελληνικό κείμενο που ακολουθεί στενότερα η KJV: όπου ο Beza διαφέρει από τον Stephanus, η KJV συνήθως πηγαίνει με τον Beza.",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "Η ανασύσταση του Scrivener το 1894 του ελληνικού κειμένου της KJV (εμφανίζεται ως παραλλαγές στο TR+, και ως σ στο INT+) ακολουθεί τον Beza όπου τον ακολουθεί η KJV.",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "Μια προτεσταντική λατινική μετάφραση από τα εβραϊκά, με τα λατινικά του Tremellius για τη συριακή Καινή Διαθήκη.",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "Συμβουλευόταν για την Παλαιά Διαθήκη, ιδίως για τα λατινικά της σε δύσκολα εβραϊκά χωρία· κάποιες διατυπώσεις της KJV ακολουθούν το νόημά της.",
+  "Rome, 1587": "Ρώμη, 1587",
+  "The Septuagint printed from Codex Vaticanus.": "Η Septuagint τυπωμένη από τον Codex Vaticanus.",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "Η καθιερωμένη έντυπη Septuagint της εποχής, που χρησιμοποιούνταν για να συγκριθεί η ελληνική Παλαιά Διαθήκη με την εβραϊκή.",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "Η αγγλική του Brenton (1844) μεταφράζει ένα κείμενο που προέρχεται από την Sixtine· και το ελληνικό του Rahlfs (1935) στηρίζεται κυρίως στον Vaticanus.",
+  "The Vulgate as revised under Pope Clement VIII.": "Η Vulgate όπως αναθεωρήθηκε επί Πάπα Κλήμεντος Η΄.",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "Η Vulgate όπως τη γνώριζαν οι μεταφραστές (1592), και τα λατινικά πίσω από την Καινή Διαθήκη της Ρεμς που επίσης συμβουλεύτηκαν.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Μια σύγχρονη κριτική έκδοση της Vulgate, όχι η Clementine.",
+  "English Bibles before it": "Οι αγγλικές Βίβλοι πριν από αυτήν",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    "Κανόνας 1: ακολουθήστε τη Bishops' Bible, «όσο λιγότερο αλλαγμένη επιτρέπει η αλήθεια του πρωτοτύπου»",
+  "NT 1526, Pentateuch 1530": "NT 1526, Πεντάτευχος 1530",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.":
+    "Η πρώτη αγγλική Καινή Διαθήκη από τα ελληνικά· μεγάλο μέρος της διατύπωσης της KJV είναι δικό του.",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "Η κύρια αγγλική πηγή της KJV: κατά κοινές εκτιμήσεις, πάνω από το 80% της διατύπωσης της Καινής Διαθήκης της είναι του Tyndale, καθώς και πολλά από την Πεντάτευχό της.",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "Η πρώτη πλήρης έντυπη αγγλική Βίβλος, κυρίως από τον Tyndale, τα λατινικά και τον Λούθηρο.",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "Έδωσε στην KJV πολλές φράσεις και ολοκλήρωσε τα βιβλία της Παλαιάς Διαθήκης που ο Tyndale δεν πρόλαβε να μεταφράσει.",
+  "Tyndale's work completed with Coverdale's, by John Rogers.":
+    "Το έργο του Tyndale ολοκληρωμένο με εκείνο του Coverdale, από τον John Rogers.",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "Μετέφερε τα βιβλία της Παλαιάς Διαθήκης του Tyndale (από τη Γένεση έως τα Β΄ Παραλειπομένων) στη σειρά των αγγλικών Βίβλων που οδηγεί στην KJV.",
+  "The first English Bible authorised for the churches.": "Η πρώτη αγγλική Βίβλος που εγκρίθηκε για τις εκκλησίες.",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "Αρχίζει τη σειρά των επίσημων εκκλησιαστικών Βίβλων που συνέχισαν η Bishops' Bible και έπειτα η KJV.",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "Η Βίβλος των Μεταρρυθμιστών, με σημειώσεις· από τα εβραϊκά και τα ελληνικά του Beza. Η Βίβλος του Shakespeare και των Προσκυνητών.",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "Η KJV προοριζόταν εν μέρει να την αντικαταστήσει. Οι μεταφραστές αντλούσαν πολλά από την επιστημοσύνη και τη διατύπωσή της, αλλά άφησαν έξω τις σημειώσεις της.",
+  "1568; 1602 edition": "1568· έκδοση 1602",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "Η επίσημη αγγλική Βίβλος· η εκτύπωση του 1602 ήταν το βασικό κείμενο που αναθεώρησαν οι μεταφραστές.",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "Η KJV είναι επίσημα αναθεώρησή της: οι κανόνες των μεταφραστών τούς όριζαν να την ακολουθούν και να την αλλάζουν μόνο όπου το απαιτούσε το πρωτότυπο.",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "Η καθολική αγγλική Καινή Διαθήκη από τη Vulgate· οι μεταφραστές δανείστηκαν κάποιες από τις λέξεις της.",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "Ένας καθολικός αντίπαλος, ωστόσο οι μεταφραστές τη συμβουλεύτηκαν και πήραν μερικές λέξεις της λατινικής προέλευσης.",
+  "Challoner's 1750 revision of the Douay-Rheims.": "Η αναθεώρηση του Challoner το 1750 της Douay-Rheims.",
+  "The KJV kept": "Η KJV διατηρημένη",
+  "Its Hebrew and Greek kept, its English brought up to date":
+    "Το εβραϊκό και το ελληνικό της κείμενο διατηρούνται, τα αγγλικά της εκσυγχρονίζονται",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "Η ελαφριά αναθεώρηση της KJV από τον Noah Webster, που έβαλε λέξεις που είχαν αλλάξει νόημα στα αγγλικά της εποχής του.",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "Διατηρεί το κείμενο της KJV, αλλάζοντας μόνο τις λέξεις που είχαν γίνει ασαφείς ή παραπλανητικές.",
+  "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.":
+    "Η KJV του Jay P. Green στα σύγχρονα αγγλικά, από το ίδιο εβραϊκό και ελληνικό κείμενο.",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "Διατηρεί τα υποκείμενα κείμενα της KJV (το Textus Receptus και το Μασορητικό) εκσυγχρονίζοντας τα αγγλικά της.",
+  "The KJV in modern English, from the same Hebrew and Greek.": "Η KJV στα σύγχρονα αγγλικά, από το ίδιο εβραϊκό και ελληνικό κείμενο.",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "Αναθεώρηση της ίδιας της KJV: ίδιο εβραϊκό και ελληνικό κείμενο, ίδια δομή, με τις αναγνώσεις άλλων κειμένων σημειωμένες στο περιθώριο.",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "Η KJV με αντικατεστημένες τις λέξεις που δεν γίνονται πια κατανοητές, ελεγμένες με το λεξικό του Webster· κατά τα άλλα η διατύπωσή της διατηρείται.",
+  "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.":
+    "Διατηρεί το κείμενο της KJV και το Textus Receptus της, αλλάζοντας μόνο τις απαρχαιωμένες λέξεις.",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "Μεταφράστηκε από ιερείς και λογίους στην παράδοση της KJV, από το Textus Receptus και το Μασορητικό κείμενο.",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "Μια νέα μετάφραση που διατηρεί το εβραϊκό και το ελληνικό κείμενο της KJV και μεγάλο μέρος του τυπικού ύφους της.",
+  "The revision line": "Η σειρά των αναθεωρήσεων",
+  "Each revising the one before it, from older Greek manuscripts":
+    "Η καθεμία αναθεωρεί την προηγούμενη, από παλαιότερα ελληνικά χειρόγραφα",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "Η επίσημη βρετανική αναθεώρηση της KJV, από παλαιότερα ελληνικά χειρόγραφα (το κείμενο των Westcott και Hort).",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "Η πρώτη επίσημη αναθεώρηση της KJV. Η Καινή Διαθήκη της άλλαξε πολλές αναγνώσεις ώστε να ακολουθούν παλαιότερα χειρόγραφα, και έτσι απομακρύνεται από το Textus Receptus.",
+  "The Revised Version's American edition, as literal as English allows.":
+    "Η αμερικανική έκδοση της Revised Version, όσο κατά λέξη επιτρέπουν τα αγγλικά.",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "Μεταφέρει την αναθεώρηση της KJV στην αμερικανική χρήση, και είναι πρόγονος των RSV, NASB, WEB και Living Bible.",
+  "The ASV revised into modern English.": "Η ASV αναθεωρημένη στα σύγχρονα αγγλικά.",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.":
+    "Συνεχίζει τη σειρά αναθεωρήσεων της KJV στα σύγχρονα αγγλικά, μέσω της ASV και της RV.",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "Η RSV αναθεωρημένη από μια οικουμενική επιτροπή, με αναγνώσεις από τα Χειρόγραφα της Νεκράς Θάλασσας και με περιεκτική γλώσσα για τους ανθρώπους.",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "Στη σειρά αναθεωρήσεων της KJV μέσω της RSV· η Βίβλος που χρησιμοποιείται περισσότερο στη βιβλική επιστήμη.",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "Η RSV αναθεωρημένη, σε μια κατά λέξη παράδοση που φτάνει πίσω, μέσω της ASV και της RV, ως την KJV.",
+  "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.":
+    "Το τελευταίο βήμα στη σειρά αναθεωρήσεων της KJV: KJV, RV, ASV, RSV, ESV.",
+  "From the American Standard": "Από την American Standard",
+  "Literal Bibles revised from the ASV": "Κατά λέξη Βίβλοι αναθεωρημένες από την ASV",
+  "The ASV revised, keeping its word-for-word method.": "Η ASV αναθεωρημένη, με διατήρηση της κατά λέξη μεθόδου της.",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "Στη σειρά της KJV μέσω της ASV, αλλά μεταφρασμένη από το σύγχρονο κριτικό ελληνικό κείμενο και όχι από το Textus Receptus.",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "Η ASV αναθεωρημένη στα σύγχρονα αγγλικά και δοσμένη στον δημόσιο τομέα· η Καινή Διαθήκη της ακολουθεί το Majority Text.",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.":
+    "Ένας σύγχρονος απόγονος της KJV μέσω της ASV, ελεύθερος προς αντιγραφή όπως η KJV.",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "Η NASB του 1995 αναθεωρημένη στο The Master's Seminary, που αποδίδει το θεϊκό όνομα ως Yahweh και μεταφράζει μια λέξη με τον ίδιο τρόπο όπου μπορεί.",
+  "In the KJV's line through the ASV and the NASB.": "Στη σειρά της KJV μέσω της ASV και της NASB.",
+  "Literal, made afresh": "Κατά λέξη, φτιαγμένη από την αρχή",
+  "Word-for-word translations independent of the KJV": "Κατά λέξη μεταφράσεις ανεξάρτητες από την KJV",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.":
+    "Η κατά λέξη μετάφραση του Robert Young, που διατηρεί τους εβραϊκούς και ελληνικούς χρόνους.",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "Όχι αναθεώρηση της KJV αλλά νέα κατά λέξη μετάφραση, κυρίως από το Textus Receptus· χρησιμοποιείται συχνά για να ελεγχθούν οι χρόνοι της KJV.",
+  "John Nelson Darby's literal translation from the best texts of his day.":
+    "Η κατά λέξη μετάφραση του John Nelson Darby από τα καλύτερα κείμενα της εποχής του.",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "Μια νέα μετάφραση, ανεξάρτητη από την KJV, από τα κριτικά ελληνικά κείμενα του 1800.",
+  "New translations": "Νέες μεταφράσεις",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "Φτιαγμένες από τα εβραϊκά και τα ελληνικά από νέες ομάδες, ανάμεσα στην κατά λέξη και την κατά νόημα απόδοση",
+  "A translation balancing word and meaning, made by an international team.":
+    "Μια μετάφραση που ισορροπεί λέξη και νόημα, φτιαγμένη από διεθνή ομάδα.",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "Μια νέα μετάφραση εκτός της σειράς της KJV, από τα σύγχρονα κριτικά κείμενα· η πιο διαδεδομένη εναλλακτική της KJV.",
+  "The NIV in simpler words, for young and new readers.": "Η NIV με απλούστερες λέξεις, για νέους και πρωτάρηδες αναγνώστες.",
+  "Simplified from the NIV, so outside the KJV's line.": "Απλοποιημένη από την NIV, γι' αυτό εκτός της σειράς της KJV.",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "Μια νέα μετάφραση για την Holman Bible Publishers, που στοχεύει μαζί στην ακρίβεια και την αναγνωσιμότητα.",
+  "A new translation outside the KJV's line, from the modern critical texts.":
+    "Μια νέα μετάφραση εκτός της σειράς της KJV, από τα σύγχρονα κριτικά κείμενα.",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "Η New English Translation, που δημοσιεύτηκε πρώτα στο διαδίκτυο, με περίπου 60.000 σημειώσεις μεταφραστών που εξηγούν τις επιλογές της.",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "Μια νέα μετάφραση εκτός της σειράς της KJV· οι σημειώσεις της λένε συχνά πού και γιατί διαφέρει από παλαιότερες εκδόσεις.",
+  "A new translation using recent manuscript finds.": "Μια νέα μετάφραση που χρησιμοποιεί πρόσφατα ευρήματα χειρογράφων.",
+  "A translation of the original languages, put into the public domain in 2023.":
+    "Μετάφραση από τις πρωτότυπες γλώσσες, δοσμένη στον δημόσιο τομέα το 2023.",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "Μια νέα μετάφραση εκτός της σειράς της KJV· το ελληνικό κείμενό της είναι κοντά στο σύγχρονο κριτικό κείμενο.",
+  "The HCSB revised and renamed.": "Η HCSB αναθεωρημένη και μετονομασμένη.",
+  "A revision of the HCSB, outside the KJV's line.": "Αναθεώρηση της HCSB, εκτός της σειράς της KJV.",
+  "Plain English": "Απλά αγγλικά",
+  "Translated for meaning, in everyday words": "Μεταφρασμένα κατά νόημα, με καθημερινές λέξεις",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "Η παράφραση του Kenneth Taylor της American Standard Version, που ξεκίνησε για τα δικά του παιδιά.",
+  "A paraphrase of the ASV, so a distant descendant of the KJV's line.": "Παράφραση της ASV, άρα μακρινός απόγονος της σειράς της KJV.",
+  "A meaning-for-meaning translation in plain, everyday English.": "Μια κατά νόημα μετάφραση σε απλά, καθημερινά αγγλικά.",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "Σπάει με την παράδοση της KJV, μεταφράζοντας το νόημα κάθε χωρίου και όχι λέξη προς λέξη.",
+  "Plain English written to be read aloud and understood at a first hearing.":
+    "Απλά αγγλικά γραμμένα για να διαβάζονται φωναχτά και να γίνονται κατανοητά με την πρώτη ακρόαση.",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "Εκτός της σειράς της KJV· γραμμένη για να ακούγεται και να γίνεται κατανοητή και όχι για μελέτη κατά λέξη.",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "Η Living Bible μεταφρασμένη εκ νέου από τα εβραϊκά και τα ελληνικά από περίπου 90 λογίους.",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "Αναπτύχθηκε από την παράφραση της ASV στη Living Bible, αλλά είναι μετάφραση από τις πρωτότυπες γλώσσες.",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "Η απόδοση της Βίβλου από τον Eugene Peterson στην ιδιωματική καθημερινή αμερικανική ομιλία.",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "Μια παράφραση από τα εβραϊκά και τα ελληνικά, όσο πιο μακριά από την κατά λέξη μέθοδο της KJV μπορεί να φτάσει μια αγγλική Βίβλος.",
+  "1611 (text of 1769)": "1611 (κείμενο του 1769)",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "Έγινε από περίπου 47 λογίους σε έξι ομάδες, 1604–1611, από τις παραπάνω εκδόσεις.",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "Η Authorised Version της Εκκλησίας της Αγγλίας. Το κείμενο που διαβάζεται σήμερα είναι η έκδοση της Οξφόρδης του Benjamin Blayney του 1769, που εκσυγχρόνισε την ορθογραφία του 1611 και διόρθωσε τα τυπογραφικά του λάθη.",
+  "Textus Receptus, the Greek the KJV follows": "Textus Receptus, το ελληνικό κείμενο που ακολουθεί η KJV",
+  "Majority Text, the Greek as most manuscripts give it": "Majority Text, το ελληνικό κείμενο όπως το δίνουν τα περισσότερα χειρόγραφα",
+  "the modern critical text, from the oldest manuscripts": "το σύγχρονο κριτικό κείμενο, από τα αρχαιότερα χειρόγραφα",
 };
 
 export default el;

@@ -1401,6 +1401,228 @@ const te: Record<keyof typeof en, Entry> = {
     "← → బొమ్మలు · space విరామం · t థీమ్ · w పద్యలు (flames లేకుండా) · v వచనాలు · c రంగులు · b బీట్ · r మళ్ళీ మొదలు",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "వచన సాధన పట్టీలో ⌘C లేదా కాపీ చేయండి. సూచన, అనువాదం ఎల్లప్పుడూ చివరి పంక్తిలో వస్తాయి.",
+  // KJV History (src/lang/en/kjv.ts)
+  "Manuscript traditions": "చేతిప్రతుల సంప్రదాయాలు",
+  "The handwritten copies behind the printed texts": "ముద్రిత పాఠాల వెనుక ఉన్న చేతివ్రాత ప్రతులు",
+  "copies c. 900–1500": "ప్రతులు సుమారు 900–1500",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "మసోరెట్లు అక్షరాలు, అచ్చులు, ఒత్తిడి గుర్తులను స్థిరపరిచిన హీబ్రూ పాత నిబంధన. KJV పాత నిబంధన దీనిని అనుసరిస్తుంది.",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "KJV పాత నిబంధన ముద్రిత Rabbinic Bible ద్వారా దీని నుండి అనువదించబడింది. KJV పాత నిబంధన Septuagint లేదా Vulgate నుండి భిన్నంగా ఉన్నచోట, సాధారణంగా అది మసోరెటిక్ పాఠాన్నే అనుసరిస్తోంది.",
+  "copies c. 400–1500": "ప్రతులు సుమారు 400–1500",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "మిగిలి ఉన్న చేతిప్రతుల్లో చాలావాటిలో ఉన్న గ్రీకు కొత్త నిబంధన. 1500లలో ముద్రించిన గ్రీకు సంస్కరణలు ఆలస్యంగా వచ్చిన కొన్ని బైజాంటైన్ ప్రతుల నుండి తయారయ్యాయి.",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "KJV కొత్త నిబంధన దీనిపై ఒక అడుగు దూరంలో ఆధారపడి ఉంది: Textus Receptus కొన్ని బైజాంటైన్ ప్రతుల నుండి ముద్రించబడింది. KJV ఆధునిక అనువాదాల నుండి భిన్నంగా ఉన్న చాలా చోట్ల బైజాంటైన్ పాఠాలే ఉన్నాయి.",
+  "Jerome, c. 382–405": "Jerome, సుమారు 382–405",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "వెయ్యి సంవత్సరాలు పశ్చిమ సంఘపు లాటిన్ బైబిలు; అనువాదకులు దీనిని మొదటి నుండి చివరి వరకు చూసుకున్నారు.",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "అనువాదకులు దీనిని హీబ్రూ, గ్రీకుతో పాటు చదివారు; దీని చాలా పదాలు ముందటి ఇంగ్లీషు బైబిళ్ళ ద్వారా KJV కి చేరాయి. Erasmus తన గ్రీకులోని ఖాళీలను పూరించడానికి దీనిని వాడాడు, అందువల్ల కొన్ని Vulgate పాఠాలు (ప్రకటన గ్రంథం చివరి వచనాలు) KJV లో ఉన్నాయి.",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "Jerome పాఠం యొక్క ఆధునిక విమర్శనాత్మక సంస్కరణ; అనువాదకులు ఎరిగిన Clementine కాదు (ఇందులో 1 యోహాను 5:7, అపొస్తలుల కార్యములు 8:37 లేవు).",
+  "Greek, c. 250–100 BC": "గ్రీకు, సుమారు క్రీ.పూ. 250–100",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "అపొస్తలులు ఉటంకించిన గ్రీకు పాత నిబంధన. కఠినమైన హీబ్రూ భాగాలకు దీనిని చూశారు.",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "పాత నిబంధనకు రెండవ సాక్షి: హీబ్రూ అస్పష్టంగా ఉన్నచోట అనువాదకులు దీనిని సరిచూశారు. కొత్త నిబంధన తరచు పాత నిబంధనను దీని మాటల్లోనే ఉటంకిస్తుంది; అందువల్ల KJV ఉటంకింపులు కొన్నిసార్లు దాని సొంత పాత నిబంధనకు భిన్నంగా ఉంటాయి.",
+  "Brenton's English translation (1844).": "Brenton ఇంగ్లీషు అనువాదం (1844).",
+  "c. 100–700": "సుమారు 100–700",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "సమాజమందిరంలో చదివిన హీబ్రూకు అరామిక్ భావానువాదాలు; అనువాదకులు వాడిన Rabbinic Bible లలో, బహుభాషా బైబిళ్ళలో ముద్రించబడ్డాయి.",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "అరుదైన హీబ్రూ పదాలలో, కఠినమైన భాగాల యూదుల పఠనంలో అనువాదకులకు సహాయపడింది; వారికి ఇది Rabbinic Bible లో, బహుభాషా బైబిళ్ళలో లభించింది.",
+  "c. 150–450": "సుమారు 150–450",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "ప్రారంభ సిరియాక్ అనువాదం; దీని కొత్త నిబంధన Antwerp Polyglot లో, Tremellius ద్వారా (1569) ముద్రించబడింది.",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "కొత్త నిబంధనకు ఒక చిన్న సాక్షి; అనువాదకులు దీనిని Tremellius సంస్కరణలో లాటిన్‌లో చదవగలిగారు.",
+  "Printed editions the translators used": "అనువాదకులు వాడిన ముద్రిత సంస్కరణలు",
+  "On the desks of the six companies at Westminster, Oxford and Cambridge": "Westminster, Oxford, Cambridge లోని ఆరు బృందాల బల్లలపై",
+  "Bomberg, 1524–25": "Bomberg, 1524–25",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "Targum లతో కూడిన మసోరెటిక్ పాఠపు Jacob ben Chayyim సంస్కరణ: ఆ కాలపు ప్రామాణిక హీబ్రూ బైబిలు.",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "అనువాదకులు పనిచేసిన హీబ్రూ పాఠం: KJV పాత నిబంధన ఈ సంస్కరణ లేదా దాని పునర్ముద్రణ యొక్క అనువాదం.",
+  "The same Masoretic text from the Leningrad and Aleppo Codices.": "Leningrad, Aleppo కోడెక్స్‌ల నుండి అదే మసోరెటిక్ పాఠం.",
+  "Alcalá, 1514–17": "Alcalá, 1514–17",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "హీబ్రూ, గ్రీకు, లాటిన్, అరామిక్ సమాంతర వరుసలలో; ముద్రించిన మొదటి గ్రీకు కొత్త నిబంధన.",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "అనువాదకుల బల్లలపై ఉన్న ఆధార సంస్కరణలలో ఒకటి: దీని సమాంతర వరుసలు ఒక భాగపు హీబ్రూ, గ్రీకు, లాటిన్ పాఠాలను పోల్చడానికి వీలు కల్పించాయి.",
+  "Plantin, 1569–72": "Plantin, 1569–72",
+  "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.": "హీబ్రూ, గ్రీకు, లాటిన్, Targum లు, సిరియాక్ కొత్త నిబంధన.",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "హీబ్రూ, గ్రీకుతో పాటు సిరియాక్ కొత్త నిబంధనను, Targum లను అనువాదకులకు ఇచ్చింది; పదానికి పదం లాటిన్ భావం గ్రహించడానికి తోడ్పడింది.",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "ప్రచురించబడిన మొదటి గ్రీకు కొత్త నిబంధన, సుమారు ఏడు ఆలస్యపు బైజాంటైన్ చేతిప్రతుల నుండి; Textus Receptus యొక్క మూలం.",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "KJV కొత్త నిబంధన అనుసరించే గ్రీకు పాఠానికి ఆరంభం; అపొస్తలుల కార్యములు 8:37, ప్రకటన గ్రంథం చివరి వచనాల వంటి పాఠాలు అతని ద్వారా KJV కి చేరాయి.",
+  "Stephanus' 1550 text, built on Erasmus'.": "Erasmus పాఠంపై నిర్మించిన Stephanus 1550 పాఠం.",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "ఇతర చేతిప్రతుల పాఠాలతో Erasmus పాఠాన్ని ఇచ్చిన Robert Estienne సంస్కరణ: Textus Receptus.",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "అతని 1550 సంస్కరణ KJV తరచుగా పోల్చబడే Textus Receptus రూపం; అతని 1551 సంస్కరణ కొత్త నిబంధనకు KJV వాడే వచన సంఖ్యలను ఇచ్చింది.",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "Theodore Beza చేసిన Textus Receptus సవరణలు, అనువాదకుల ప్రధాన గ్రీకు పాఠం.",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "KJV అత్యంత దగ్గరగా అనుసరించే గ్రీకు పాఠం: Beza, Stephanus భిన్నంగా ఉన్నచోట KJV సాధారణంగా Beza తో వెళ్తుంది.",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "KJV గ్రీకును Scrivener 1894 లో పునర్నిర్మించిన పాఠం (TR+ లో భేదాలుగా, INT+ లో σ గా చూపబడింది) KJV అనుసరించే చోట Beza ను అనుసరిస్తుంది.",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "హీబ్రూ నుండి ప్రొటెస్టెంట్ లాటిన్ అనువాదం; సిరియాక్ కొత్త నిబంధనకు Tremellius లాటిన్‌తో.",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "పాత నిబంధన కోసం చూశారు, ముఖ్యంగా కఠినమైన హీబ్రూకు దాని లాటిన్; KJV లోని కొన్ని పదాలు దాని భావాన్ని అనుసరిస్తాయి.",
+  "Rome, 1587": "రోము, 1587",
+  "The Septuagint printed from Codex Vaticanus.": "Codex Vaticanus నుండి ముద్రించిన Septuagint.",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "ఆ కాలపు ప్రామాణిక ముద్రిత Septuagint, గ్రీకు పాత నిబంధనను హీబ్రూతో పోల్చడానికి వాడారు.",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "Brenton ఇంగ్లీషు (1844) Sixtine నుండి వచ్చిన పాఠాన్ని అనువదిస్తుంది; Rahlfs గ్రీకు (1935) కూడా ప్రధానంగా Vaticanus పై ఆధారపడి ఉంది.",
+  "The Vulgate as revised under Pope Clement VIII.": "పోప్ Clement VIII కాలంలో సవరించిన Vulgate.",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "అనువాదకులు ఎరిగిన Vulgate (1592), వారు చూసిన Rheims కొత్త నిబంధన వెనుక ఉన్న లాటిన్.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Vulgate యొక్క ఆధునిక విమర్శనాత్మక సంస్కరణ, Clementine కాదు.",
+  "English Bibles before it": "దీనికి ముందటి ఇంగ్లీషు బైబిళ్ళు",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    "నియమం 1: Bishops' Bible ను అనుసరించండి, “మూలం యొక్క సత్యం అనుమతించినంత తక్కువగా మార్చి”",
+  "NT 1526, Pentateuch 1530": "కొత్త నిబంధన 1526, పంచకాండాలు 1530",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.":
+    "గ్రీకు నుండి మొదటి ఇంగ్లీషు కొత్త నిబంధన; KJV పదజాలంలో చాలా భాగం అతనిదే.",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "KJV యొక్క ప్రధాన ఇంగ్లీషు ఆధారం: సాధారణ అంచనాల ప్రకారం దాని కొత్త నిబంధన పదజాలంలో 80% కంటే ఎక్కువ Tyndale దే, పంచకాండాలలో కూడా చాలా భాగం.",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "ముద్రించబడిన మొదటి సంపూర్ణ ఇంగ్లీషు బైబిలు, ఎక్కువగా Tyndale, లాటిన్, Luther నుండి.",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "KJV కి అనేక పదబంధాలను ఇచ్చింది; Tyndale అనువదించక ముందే మరణించడం వల్ల మిగిలిన పాత నిబంధన గ్రంథాలను పూర్తిచేసింది.",
+  "Tyndale's work completed with Coverdale's, by John Rogers.": "Tyndale పనిని Coverdale పనితో John Rogers పూర్తిచేశాడు.",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "Tyndale పాత నిబంధన గ్రంథాలను (ఆదికాండము నుండి 2 దినవృత్తాంతములు వరకు) KJV కి దారితీసే ఇంగ్లీషు బైబిళ్ళ పరంపరలోకి తీసుకువెళ్ళింది.",
+  "The first English Bible authorised for the churches.": "సంఘాల కోసం అధికారికంగా అనుమతించబడిన మొదటి ఇంగ్లీషు బైబిలు.",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "Bishops' Bible, ఆ తర్వాత KJV కొనసాగించిన అధికారిక సంఘ బైబిళ్ళ పరంపరను ఆరంభిస్తుంది.",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "సంస్కర్తల బైబిలు, వ్యాఖ్యలతో; హీబ్రూ నుండి, Beza గ్రీకు నుండి. Shakespeare, Pilgrim ల బైబిలు.",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "KJV కొంతవరకు దీనికి బదులుగా రావడానికే ఉద్దేశించబడింది. అనువాదకులు దీని పాండిత్యాన్ని, పదజాలాన్ని బాగా వాడుకున్నారు, కానీ దీని వ్యాఖ్యలను వదిలేశారు.",
+  "1568; 1602 edition": "1568; 1602 సంస్కరణ",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "అధికారిక ఇంగ్లీషు బైబిలు; 1602 ముద్రణ అనువాదకులు సవరించిన ఆధార పాఠం.",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "KJV అధికారికంగా దీని సవరణ: దీనిని అనుసరించి, మూలం కోరినప్పుడు మాత్రమే మార్చాలని అనువాదకుల నియమాలు చెప్పాయి.",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "Vulgate నుండి క్యాథలిక్ ఇంగ్లీషు కొత్త నిబంధన; అనువాదకులు దీని కొన్ని పదాలను అరువు తీసుకున్నారు.",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "క్యాథలిక్ ప్రత్యర్థి అయినా, అనువాదకులు దీనిని చూసి, లాటిన్ నుండి వచ్చిన దీని కొన్ని పదాలను తీసుకున్నారు.",
+  "Challoner's 1750 revision of the Douay-Rheims.": "Douay-Rheims కు Challoner 1750 లో చేసిన సవరణ.",
+  "The KJV kept": "KJV నిలుపుకున్నవి",
+  "Its Hebrew and Greek kept, its English brought up to date": "దాని హీబ్రూ, గ్రీకు నిలుపబడ్డాయి; దాని ఇంగ్లీషు ఆధునీకరించబడింది",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "Noah Webster చేసిన KJV తేలికపాటి సవరణ; అర్థం మారిన పదాలను తన కాలపు ఇంగ్లీషులో పెట్టింది.",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "KJV పాఠాన్ని నిలుపుతుంది; అస్పష్టంగా లేదా తప్పుదారి పట్టించేవిగా మారిన పదాలను మాత్రమే మారుస్తుంది.",
+  "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.": "అవే హీబ్రూ, గ్రీకుల నుండి Jay P. Green ఆధునిక ఇంగ్లీషు KJV.",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "KJV ఆధార పాఠాలను (Textus Receptus, మసోరెటిక్) నిలుపుతూ దాని ఇంగ్లీషును ఆధునీకరిస్తుంది.",
+  "The KJV in modern English, from the same Hebrew and Greek.": "అవే హీబ్రూ, గ్రీకుల నుండి ఆధునిక ఇంగ్లీషులో KJV.",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "KJV యొక్క సొంత సవరణ: అవే హీబ్రూ, గ్రీకు, అదే నిర్మాణం; ఇతర పాఠాల పఠనాలు అంచున గుర్తించబడ్డాయి.",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "ఇక అర్థం కాని పదాలను మార్చిన KJV, Webster నిఘంటువుతో సరిచూసినది; మిగతా పదజాలం అలాగే ఉంచబడింది.",
+  "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.":
+    "KJV పాఠాన్ని, దాని Textus Receptus ను నిలుపుతుంది; వాడుకలో లేని పదాలను మాత్రమే మారుస్తుంది.",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "KJV సంప్రదాయంలో సైనిక గురువులు, పండితులు Textus Receptus, మసోరెటిక్ పాఠం నుండి అనువదించారు.",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "KJV హీబ్రూ, గ్రీకులను, దాని లాంఛనప్రాయ శైలిలో చాలా భాగాన్ని నిలుపుకునే కొత్త అనువాదం.",
+  "The revision line": "సవరణల పరంపర",
+  "Each revising the one before it, from older Greek manuscripts": "ప్రతి ఒక్కటీ అంతకు ముందటిదానిని, పాత గ్రీకు చేతిప్రతుల నుండి సవరిస్తుంది",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "పాత గ్రీకు చేతిప్రతుల నుండి (Westcott, Hort పాఠం) KJV కి చేసిన అధికారిక బ్రిటిష్ సవరణ.",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "KJV కి మొదటి అధికారిక సవరణ. దీని కొత్త నిబంధన పాత చేతిప్రతులను అనుసరించడానికి అనేక పాఠాలను మార్చింది, అందువల్ల Textus Receptus నుండి వేరవుతుంది.",
+  "The Revised Version's American edition, as literal as English allows.": "Revised Version యొక్క అమెరికన్ సంస్కరణ; ఇంగ్లీషు అనుమతించినంత అక్షరార్థంగా.",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "KJV సవరణను అమెరికన్ వాడుకలోకి తీసుకువెళ్తుంది; RSV, NASB, WEB, Living Bible లకు పూర్వీకురాలు.",
+  "The ASV revised into modern English.": "ఆధునిక ఇంగ్లీషులోకి సవరించిన ASV.",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.":
+    "ASV, RV ద్వారా ఆధునిక ఇంగ్లీషులో KJV సవరణల పరంపరను కొనసాగిస్తుంది.",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "సర్వసంఘాల కమిటీ సవరించిన RSV; మృత సముద్రపు చుట్టల పాఠాలతో, ప్రజల విషయంలో అందరినీ కలుపుకొనే భాషతో.",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "RSV ద్వారా KJV సవరణల పరంపరలో; బైబిలు పాండిత్యంలో ఎక్కువగా వాడే బైబిలు.",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "సవరించిన RSV; ASV, RV ద్వారా KJV వరకు వెళ్ళే అక్షరార్థ సంప్రదాయంలో.",
+  "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.": "KJV సవరణల పరంపరలో తాజా అడుగు: KJV, RV, ASV, RSV, ESV.",
+  "From the American Standard": "American Standard నుండి",
+  "Literal Bibles revised from the ASV": "ASV నుండి సవరించిన అక్షరార్థ బైబిళ్ళు",
+  "The ASV revised, keeping its word-for-word method.": "సవరించిన ASV; దాని పదానికి పదం పద్ధతిని నిలుపుకుంది.",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "ASV ద్వారా KJV పరంపరలో; కానీ Textus Receptus నుండి కాకుండా ఆధునిక విమర్శనాత్మక గ్రీకు పాఠం నుండి అనువదించబడింది.",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "ఆధునిక ఇంగ్లీషులోకి సవరించి, పబ్లిక్ డొమైన్‌లో ఉంచిన ASV; దీని కొత్త నిబంధన Majority Text ను అనుసరిస్తుంది.",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.":
+    "ASV ద్వారా KJV యొక్క ఆధునిక వారసురాలు; KJV లాగే స్వేచ్ఛగా కాపీ చేయవచ్చు.",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "The Master's Seminary లో సవరించిన 1995 NASB; దేవుని నామాన్ని Yahweh అని ఇస్తుంది, వీలైన ప్రతిచోటా ఒకే పదాన్ని ఒకేలా అనువదిస్తుంది.",
+  "In the KJV's line through the ASV and the NASB.": "ASV, NASB ద్వారా KJV పరంపరలో.",
+  "Literal, made afresh": "అక్షరార్థం, కొత్తగా చేసినవి",
+  "Word-for-word translations independent of the KJV": "KJV పై ఆధారపడని పదానికి పదం అనువాదాలు",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.":
+    "హీబ్రూ, గ్రీకు కాలాలను నిలుపుకునే Robert Young పదానికి పదం అనువాదం.",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "KJV సవరణ కాదు, ఎక్కువగా Textus Receptus నుండి కొత్త అక్షరార్థ అనువాదం; KJV కాలాలను సరిచూడడానికి తరచు వాడతారు.",
+  "John Nelson Darby's literal translation from the best texts of his day.": "John Nelson Darby తన కాలపు ఉత్తమ పాఠాల నుండి చేసిన అక్షరార్థ అనువాదం.",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "1800ల విమర్శనాత్మక గ్రీకు పాఠాల నుండి, KJV పై ఆధారపడని కొత్త అనువాదం.",
+  "New translations": "కొత్త అనువాదాలు",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "కొత్త బృందాలు హీబ్రూ, గ్రీకుల నుండి, పదానికి పదం, భావానికి భావం మధ్య చేసినవి",
+  "A translation balancing word and meaning, made by an international team.": "పదాన్ని, భావాన్ని సమతూకం చేసే అనువాదం, అంతర్జాతీయ బృందం చేసినది.",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "KJV పరంపర వెలుపల, ఆధునిక విమర్శనాత్మక పాఠాల నుండి కొత్త అనువాదం; KJV కి ఎక్కువగా చదివే ప్రత్యామ్నాయం.",
+  "The NIV in simpler words, for young and new readers.": "యువ, కొత్త పాఠకుల కోసం సరళమైన పదాలతో NIV.",
+  "Simplified from the NIV, so outside the KJV's line.": "NIV నుండి సరళీకరించబడింది, కాబట్టి KJV పరంపర వెలుపల.",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "Holman Bible Publishers కోసం కొత్త అనువాదం; ఖచ్చితత్వం, చదవడానికి సులభతను కలిపి లక్ష్యంగా పెట్టుకుంది.",
+  "A new translation outside the KJV's line, from the modern critical texts.": "KJV పరంపర వెలుపల, ఆధునిక విమర్శనాత్మక పాఠాల నుండి కొత్త అనువాదం.",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "మొదట ఆన్‌లైన్‌లో ప్రచురించబడిన New English Translation; తన ఎంపికలను వివరించే సుమారు 60,000 అనువాదకుల వ్యాఖ్యలతో.",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "KJV పరంపర వెలుపల కొత్త అనువాదం; ఇది పాత అనువాదాల నుండి ఎక్కడ, ఎందుకు భిన్నంగా ఉందో దాని వ్యాఖ్యలు తరచు చెబుతాయి.",
+  "A new translation using recent manuscript finds.": "ఇటీవలి చేతిప్రతుల ఆవిష్కరణలను వాడే కొత్త అనువాదం.",
+  "A translation of the original languages, put into the public domain in 2023.": "మూల భాషల నుండి అనువాదం, 2023 లో పబ్లిక్ డొమైన్‌లో ఉంచబడింది.",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "KJV పరంపర వెలుపల కొత్త అనువాదం; దీని గ్రీకు ఆధునిక విమర్శనాత్మక పాఠానికి దగ్గరగా ఉంది.",
+  "The HCSB revised and renamed.": "సవరించి పేరు మార్చిన HCSB.",
+  "A revision of the HCSB, outside the KJV's line.": "HCSB సవరణ, KJV పరంపర వెలుపల.",
+  "Plain English": "సరళ ఇంగ్లీషు",
+  "Translated for meaning, in everyday words": "భావం కోసం, రోజువారీ పదాలలో అనువదించినవి",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "Kenneth Taylor తన సొంత పిల్లల కోసం ప్రారంభించిన American Standard Version భావానువాదం.",
+  "A paraphrase of the ASV, so a distant descendant of the KJV's line.": "ASV భావానువాదం, కాబట్టి KJV పరంపరకు దూరపు వారసురాలు.",
+  "A meaning-for-meaning translation in plain, everyday English.": "సరళమైన, రోజువారీ ఇంగ్లీషులో భావానికి భావం అనువాదం.",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "KJV సంప్రదాయం నుండి విడిపోయి, పదానికి పదంగా కాక ప్రతి భాగపు భావాన్ని అనువదిస్తుంది.",
+  "Plain English written to be read aloud and understood at a first hearing.": "బిగ్గరగా చదవడానికి, మొదటిసారి వినగానే అర్థమయ్యేలా రాసిన సరళ ఇంగ్లీషు.",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "KJV పరంపర వెలుపల; పదానికి పదం అధ్యయనం కోసం కాక, వినడానికి, అర్థం చేసుకోడానికి రాయబడింది.",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "సుమారు 90 మంది పండితులు హీబ్రూ, గ్రీకుల నుండి కొత్తగా అనువదించిన Living Bible.",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "Living Bible యొక్క ASV భావానువాదం నుండి ఎదిగింది, కానీ మూల భాషల నుండి చేసిన అనువాదం.",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "Eugene Peterson బైబిలును రోజువారీ అమెరికన్ మాటల శైలిలోకి మార్చినది.",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "హీబ్రూ, గ్రీకుల నుండి భావానువాదం; ఇంగ్లీషు బైబిలు వెళ్ళగలిగినంత దూరం KJV పదానికి పదం పద్ధతికి దూరంగా.",
+  "1611 (text of 1769)": "1611 (1769 పాఠం)",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "పై సంస్కరణల నుండి, ఆరు బృందాలలోని సుమారు 47 మంది పండితులు, 1604–1611 లో చేశారు.",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "ఇంగ్లాండ్ సంఘపు Authorised Version. నేడు చదివే పాఠం Benjamin Blayney యొక్క 1769 Oxford సంస్కరణ; అది 1611 స్పెల్లింగ్‌ను ఆధునీకరించి, దాని ముద్రణ తప్పులను సరిచేసింది.",
+  "Textus Receptus, the Greek the KJV follows": "Textus Receptus, KJV అనుసరించే గ్రీకు",
+  "Majority Text, the Greek as most manuscripts give it": "Majority Text, చాలా చేతిప్రతులు ఇచ్చే గ్రీకు",
+  "the modern critical text, from the oldest manuscripts": "ఆధునిక విమర్శనాత్మక పాఠం, అత్యంత పురాతన చేతిప్రతుల నుండి",
 };
 
 export default te;

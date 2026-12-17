@@ -1436,6 +1436,240 @@ const nl: Record<keyof typeof en, Entry> = {
     "← → afbeeldingen · space pauze · t thema · w woorden (vlammen zonder) · v versen · c kleuren · b ritme · r herstart",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "⌘C of Kopiëren op de verswerkbalk. De verwijzing en vertaling komen altijd op de laatste regel.",
+  // KJV History (src/lang/en/kjv.ts)
+  "Manuscript traditions": "Handschrifttradities",
+  "The handwritten copies behind the printed texts": "De met de hand geschreven afschriften achter de gedrukte teksten",
+  "copies c. 900–1500": "afschriften ca. 900–1500",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "Het Hebreeuwse Oude Testament zoals de masoreten de letters, klinkers en accenten vastlegden. Het Oude Testament van de KJV volgt deze tekst.",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "Het Oude Testament van de KJV is hieruit vertaald, via de gedrukte Rabbinic Bible. Waar het Oude Testament van de KJV afwijkt van de Septuagint of de Vulgate, volgt het meestal de masoretische tekst.",
+  "copies c. 400–1500": "afschriften ca. 400–1500",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "Het Griekse Nieuwe Testament zoals de meeste overgeleverde handschriften het geven. De gedrukte Griekse uitgaven uit de zestiende eeuw zijn gemaakt naar een handvol late Byzantijnse afschriften.",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "Het Nieuwe Testament van de KJV rust hier indirect op: de Textus Receptus is gedrukt naar enkele Byzantijnse afschriften. De meeste plaatsen waar de KJV van moderne vertalingen verschilt, zijn Byzantijnse lezingen.",
+  "Jerome, c. 382–405": "Hieronymus, ca. 382–405",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "De Latijnse bijbel van de westerse kerk gedurende duizend jaar; de vertalers raadpleegden hem voortdurend.",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "De vertalers lazen hem naast het Hebreeuws en het Grieks, en veel van zijn woorden kwamen via eerdere Engelse bijbels in de KJV. Erasmus gebruikte hem om hiaten in zijn Griekse tekst op te vullen, dus enkele lezingen van de Vulgate (de laatste verzen van Openbaring) staan in de KJV.",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "Een moderne kritische uitgave van de tekst van Hieronymus, niet de Clementine die de vertalers kenden (daarin ontbreken 1 Joh. 5:7 en Hand. 8:37).",
+  "Greek, c. 250–100 BC": "Grieks, ca. 250–100 v.Chr.",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "Het Griekse Oude Testament, geciteerd door de apostelen. Geraadpleegd bij moeilijke Hebreeuwse passages.",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "Een tweede getuige voor het Oude Testament: de vertalers controleerden hem waar het Hebreeuws onduidelijk was. Het Nieuwe Testament citeert het Oude vaak in zijn bewoording, zodat de citaten in de KJV soms afwijken van het eigen Oude Testament van de KJV.",
+  "Brenton's English translation (1844).": "Brentons Engelse vertaling (1844).",
+  "c. 100–700": "ca. 100–700",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "Aramese parafrasen van de Hebreeuwse tekst, voorgelezen in de synagoge; gedrukt in de Rabbinic Bibles en polyglotten die de vertalers gebruikten.",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "Hielp de vertalers bij zeldzame Hebreeuwse woorden en de Joodse lezing van moeilijke passages; ze hadden hem in de Rabbinic Bible en de polyglotten.",
+  "c. 150–450": "ca. 150–450",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "Een vroege Syrische vertaling; het Nieuwe Testament ervan werd gedrukt in de Antwerp Polyglot en door Tremellius (1569).",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "Een secundaire getuige voor het Nieuwe Testament, dat de vertalers in het Latijn konden lezen in de uitgave van Tremellius.",
+  "Printed editions the translators used": "Gedrukte uitgaven die de vertalers gebruikten",
+  "On the desks of the six companies at Westminster, Oxford and Cambridge":
+    "Op de bureaus van de zes groepen in Westminster, Oxford en Cambridge",
+  "Bomberg, 1524–25": "Bomberg, 1524–25",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "De uitgave van Jacob ben Chayyim van de masoretische tekst met de Targums: de standaard Hebreeuwse bijbel van die tijd.",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "De Hebreeuwse tekst waarnaar de vertalers werkten: het Oude Testament van de KJV is een vertaling van deze uitgave of van een herdruk ervan.",
+  "The same Masoretic text from the Leningrad and Aleppo Codices.":
+    "Dezelfde masoretische tekst uit de Codex Leningradensis en de Codex Aleppo.",
+  "Alcalá, 1514–17": "Alcalá, 1514–17",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "Hebreeuws, Grieks, Latijn en Aramees in parallelle kolommen; het eerste gedrukte Griekse Nieuwe Testament.",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "Een van de naslaguitgaven op de bureaus van de vertalers: dankzij de parallelle kolommen konden ze de Hebreeuwse, Griekse en Latijnse lezingen van een passage vergelijken.",
+  "Plantin, 1569–72": "Plantin, 1569–72",
+  "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.":
+    "Hebreeuws, Grieks, Latijn, de Targums en het Syrische Nieuwe Testament.",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "Gaf de vertalers het Syrische Nieuwe Testament en de Targums naast het Hebreeuws en het Grieks, met een woordelijk Latijn dat hielp bij de betekenis.",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "Het eerste uitgegeven Griekse Nieuwe Testament, naar ongeveer zeven late Byzantijnse handschriften; de wortel van de Textus Receptus.",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "Het begin van de Griekse tekst die het Nieuwe Testament van de KJV volgt; lezingen als Hand. 8:37 en de laatste verzen van Openbaring kwamen via hem in de KJV.",
+  "Stephanus' 1550 text, built on Erasmus'.": "De tekst van Stephanus uit 1550, gebouwd op die van Erasmus.",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "De uitgave van Robert Estienne van de tekst van Erasmus met lezingen uit andere handschriften: de Textus Receptus.",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "Zijn uitgave van 1550 is de vorm van de Textus Receptus waarmee de KJV het vaakst wordt vergeleken, en zijn uitgave van 1551 gaf het Nieuwe Testament de versnummers die de KJV gebruikt.",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "De herzieningen van Theodorus Beza van de Textus Receptus, de belangrijkste Griekse tekst van de vertalers.",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "De Griekse tekst die de KJV het nauwst volgt: waar Beza van Stephanus verschilt, kiest de KJV meestal voor Beza.",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "Scriveners reconstructie uit 1894 van het Grieks van de KJV (weergegeven als varianten in TR+, en σ in INT+) volgt Beza waar de KJV dat doet.",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "Een protestantse Latijnse vertaling uit het Hebreeuws, met het Latijn van Tremellius van het Syrische Nieuwe Testament.",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "Geraadpleegd voor het Oude Testament, vooral voor zijn Latijn bij moeilijk Hebreeuws; een deel van de bewoording van de KJV volgt de strekking ervan.",
+  "Rome, 1587": "Rome, 1587",
+  "The Septuagint printed from Codex Vaticanus.": "De Septuagint gedrukt naar de Codex Vaticanus.",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "De gedrukte standaard-Septuagint van die tijd, gebruikt om het Griekse Oude Testament met het Hebreeuwse te vergelijken.",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "Brentons Engels (1844) vertaalt een tekst die van de Sixtine afstamt; ook Rahlfs' Grieks (1935) rust vooral op de Vaticanus.",
+  "The Vulgate as revised under Pope Clement VIII.": "De Vulgate zoals herzien onder paus Clemens VIII.",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "De Vulgate zoals de vertalers haar kenden (1592), en het Latijn achter het Rheims New Testament dat ze ook raadpleegden.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Een moderne kritische uitgave van de Vulgate, niet de Clementine.",
+  "English Bibles before it": "Engelse bijbels van vóór de KJV",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    "Regel 1: volg de Bishops' Bible, “zo weinig gewijzigd als de waarheid van de grondtekst toestaat”",
+  "NT 1526, Pentateuch 1530": "NT 1526, Pentateuch 1530",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.":
+    "Het eerste Engelse Nieuwe Testament uit het Grieks; een groot deel van de bewoording van de KJV is van hem.",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "De belangrijkste Engelse bron van de KJV: naar gangbare schattingen is meer dan 80% van de bewoording van het Nieuwe Testament van de KJV van Tyndale, en veel van de Pentateuch.",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "De eerste volledige gedrukte Engelse bijbel, grotendeels naar Tyndale, het Latijn en Luther.",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "Gaf de KJV veel formuleringen, en voltooide de boeken van het Oude Testament die Tyndale niet meer kon vertalen.",
+  "Tyndale's work completed with Coverdale's, by John Rogers.": "Tyndales werk, door John Rogers voltooid met dat van Coverdale.",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "Bracht Tyndales boeken van het Oude Testament (Genesis tot 2 Kronieken) in de lijn van Engelse bijbels die naar de KJV leidt.",
+  "The first English Bible authorised for the churches.": "De eerste Engelse bijbel die voor de kerken was goedgekeurd.",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "Begint de lijn van officiële kerkbijbels die de Bishops' Bible en daarna de KJV voortzetten.",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "De bijbel van de Reformatoren, met aantekeningen; uit het Hebreeuws en het Grieks van Beza. De bijbel van Shakespeare en van de Pilgrims.",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "De KJV was deels bedoeld om hem te vervangen. De vertalers putten sterk uit zijn geleerdheid en bewoording, maar lieten de aantekeningen weg.",
+  "1568; 1602 edition": "1568; uitgave van 1602",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "De officiële Engelse bijbel; de druk van 1602 was de basistekst die de vertalers herzagen.",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "De KJV is formeel een herziening ervan: de regels van de vertalers schreven voor hem te volgen en alleen te wijzigen waar de grondtekst dat vereiste.",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "Het katholieke Engelse Nieuwe Testament uit de Vulgate; de vertalers namen enkele van zijn woorden over.",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "Een katholieke concurrent, maar de vertalers raadpleegden hem en namen enkele van zijn van het Latijn afgeleide woorden over.",
+  "Challoner's 1750 revision of the Douay-Rheims.": "Challoners herziening uit 1750 van de Douay-Rheims.",
+  "The KJV kept": "De KJV bleef",
+  "Its Hebrew and Greek kept, its English brought up to date": "Hebreeuws en Grieks behouden, het Engels bijgewerkt",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "Noah Websters lichte herziening van de KJV, waarbij woorden die van betekenis waren veranderd in het Engels van zijn tijd werden gezet.",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "Behoudt de tekst van de KJV en wijzigt alleen woorden die duister of misleidend waren geworden.",
+  "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.":
+    "Jay P. Greens KJV in modern Engels, naar dezelfde Hebreeuwse en Griekse tekst.",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "Behoudt de onderliggende teksten van de KJV (de Textus Receptus en de masoretische) en moderniseert het Engels.",
+  "The KJV in modern English, from the same Hebrew and Greek.": "De KJV in modern Engels, naar dezelfde Hebreeuwse en Griekse tekst.",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "Een herziening van de KJV zelf: dezelfde Hebreeuwse en Griekse tekst, dezelfde opzet, met lezingen van andere teksten in de kantlijn vermeld.",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "De KJV waarin niet meer begrepen woorden zijn vervangen, getoetst aan Websters woordenboek; verder is de bewoording behouden.",
+  "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.":
+    "Behoudt de tekst van de KJV en haar Textus Receptus, en wijzigt alleen verouderde woorden.",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "Vertaald door kapelaans en geleerden in de traditie van de KJV, naar de Textus Receptus en de masoretische tekst.",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "Een nieuwe vertaling die de Hebreeuwse en Griekse grondtekst van de KJV en veel van haar formele stijl behoudt.",
+  "The revision line": "De herzieningslijn",
+  "Each revising the one before it, from older Greek manuscripts": "Elk een herziening van de vorige, naar oudere Griekse handschriften",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "De officiële Britse herziening van de KJV, naar oudere Griekse handschriften (de tekst van Westcott en Hort).",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "De eerste officiële herziening van de KJV. Het Nieuwe Testament wijzigde veel lezingen om oudere handschriften te volgen, en wijkt dus af van de Textus Receptus.",
+  "The Revised Version's American edition, as literal as English allows.":
+    "De Amerikaanse uitgave van de Revised Version, zo letterlijk als het Engels toelaat.",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "Brengt de herziening van de KJV over naar Amerikaans taalgebruik, en is de stamvader van de RSV, NASB, WEB en de Living Bible.",
+  "The ASV revised into modern English.": "De ASV herzien in modern Engels.",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.":
+    "Zet de lijn van herzieningen van de KJV voort in modern Engels, via de ASV en de RV.",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "De RSV herzien door een oecumenische commissie, met lezingen uit de Dode Zeerollen en inclusief taalgebruik voor mensen.",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "In de lijn van herzieningen van de KJV via de RSV; de bijbel die het meest wordt gebruikt in de bijbelwetenschap.",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "De RSV herzien, in een letterlijke traditie die via de ASV en de RV terugreikt tot de KJV.",
+  "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.":
+    "De jongste stap in de lijn van herzieningen van de KJV: KJV, RV, ASV, RSV, ESV.",
+  "From the American Standard": "Uit de American Standard",
+  "Literal Bibles revised from the ASV": "Letterlijke bijbels herzien naar de ASV",
+  "The ASV revised, keeping its word-for-word method.": "De ASV herzien, met behoud van haar woord-voor-woordmethode.",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "In de lijn van de KJV via de ASV, maar vertaald uit de moderne kritische Griekse tekst in plaats van de Textus Receptus.",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "De ASV herzien in modern Engels en in het publiek domein gebracht; het Nieuwe Testament ervan volgt de Majority Text.",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.":
+    "Een moderne afstammeling van de KJV via de ASV, en vrij te kopiëren zoals de KJV.",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "De NASB van 1995 herzien aan The Master's Seminary, met de goddelijke naam als Yahweh en met een woord overal gelijk vertaald waar het kan.",
+  "In the KJV's line through the ASV and the NASB.": "In de lijn van de KJV via de ASV en de NASB.",
+  "Literal, made afresh": "Letterlijk, opnieuw gemaakt",
+  "Word-for-word translations independent of the KJV": "Woord-voor-woordvertalingen onafhankelijk van de KJV",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.":
+    "Robert Youngs woord-voor-woordvertaling, die de Hebreeuwse en Griekse tijden behoudt.",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "Geen herziening van de KJV maar een nieuwe letterlijke vertaling, grotendeels naar de Textus Receptus; vaak gebruikt om de tijden van de KJV te controleren.",
+  "John Nelson Darby's literal translation from the best texts of his day.":
+    "John Nelson Darbys letterlijke vertaling naar de beste teksten van zijn tijd.",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "Een nieuwe vertaling, onafhankelijk van de KJV, naar de kritische Griekse teksten van de negentiende eeuw.",
+  "New translations": "Nieuwe vertalingen",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "Door nieuwe teams gemaakt uit het Hebreeuws en Grieks, tussen woord-voor-woord en zin-voor-zin in",
+  "A translation balancing word and meaning, made by an international team.":
+    "Een vertaling die woord en betekenis in evenwicht houdt, gemaakt door een internationaal team.",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "Een nieuwe vertaling buiten de lijn van de KJV, naar de moderne kritische teksten; het meest gelezen alternatief voor de KJV.",
+  "The NIV in simpler words, for young and new readers.": "De NIV in eenvoudiger woorden, voor jonge en nieuwe lezers.",
+  "Simplified from the NIV, so outside the KJV's line.": "Vereenvoudigd uit de NIV, en dus buiten de lijn van de KJV.",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "Een nieuwe vertaling voor Holman Bible Publishers, gericht op nauwkeurigheid en leesbaarheid tegelijk.",
+  "A new translation outside the KJV's line, from the modern critical texts.":
+    "Een nieuwe vertaling buiten de lijn van de KJV, naar de moderne kritische teksten.",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "De New English Translation, eerst online gepubliceerd, met zo'n 60.000 vertalersnoten die de keuzes toelichten.",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "Een nieuwe vertaling buiten de lijn van de KJV; haar noten vermelden vaak waar en waarom ze van oudere vertalingen verschilt.",
+  "A new translation using recent manuscript finds.": "Een nieuwe vertaling die gebruikmaakt van recente handschriftvondsten.",
+  "A translation of the original languages, put into the public domain in 2023.":
+    "Een vertaling uit de oorspronkelijke talen, in 2023 in het publiek domein gebracht.",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "Een nieuwe vertaling buiten de lijn van de KJV; haar Grieks ligt dicht bij de moderne kritische tekst.",
+  "The HCSB revised and renamed.": "De HCSB herzien en hernoemd.",
+  "A revision of the HCSB, outside the KJV's line.": "Een herziening van de HCSB, buiten de lijn van de KJV.",
+  "Plain English": "Eenvoudig Engels",
+  "Translated for meaning, in everyday words": "Vertaald naar de betekenis, in alledaagse woorden",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "Kenneth Taylors parafrase van de American Standard Version, begonnen voor zijn eigen kinderen.",
+  "A paraphrase of the ASV, so a distant descendant of the KJV's line.":
+    "Een parafrase van de ASV, dus een verre afstammeling van de lijn van de KJV.",
+  "A meaning-for-meaning translation in plain, everyday English.": "Een zin-voor-zinvertaling in eenvoudig, alledaags Engels.",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "Breekt met de KJV-traditie door de betekenis van elke passage te vertalen in plaats van woord voor woord.",
+  "Plain English written to be read aloud and understood at a first hearing.":
+    "Eenvoudig Engels, geschreven om hardop te worden voorgelezen en bij de eerste keer horen te worden begrepen.",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "Buiten de lijn van de KJV; geschreven om te worden gehoord en begrepen in plaats van voor woord-voor-woordstudie.",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "De Living Bible opnieuw vertaald uit het Hebreeuws en Grieks door zo'n 90 geleerden.",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "Voortgekomen uit de parafrase van de ASV in de Living Bible, maar is een vertaling uit de oorspronkelijke talen.",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "Eugene Petersons weergave van de bijbel in het idioom van de Amerikaanse spreektaal.",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "Een parafrase uit het Hebreeuws en Grieks, zo ver van de woord-voor-woordmethode van de KJV als een Engelse bijbel maar kan zijn.",
+  "1611 (text of 1769)": "1611 (tekst van 1769)",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "Gemaakt door ongeveer 47 geleerden in zes groepen, 1604–1611, naar de bovenstaande uitgaven.",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "De Authorised Version van de Church of England. De tekst die nu wordt gelezen is de Oxford-uitgave van Benjamin Blayney uit 1769, die de spelling van 1611 moderniseerde en de drukfouten verbeterde.",
+  "Textus Receptus, the Greek the KJV follows": "Textus Receptus, het Grieks dat de KJV volgt",
+  "Majority Text, the Greek as most manuscripts give it": "Majority Text, het Grieks zoals de meeste handschriften het geven",
+  "the modern critical text, from the oldest manuscripts": "de moderne kritische tekst, naar de oudste handschriften",
 };
 
 export default nl;

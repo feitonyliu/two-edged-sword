@@ -216,6 +216,11 @@ export function tIn(l: Lang, src: string): string {
  *  "Samantha (Enhanced)" still ends with its bracket. Left to right it is returned as it is. */
 export const bidiIsolate = (s: string) => (isRtl(current) ? `\u2068${s}\u2069` : s);
 
+/** In a right-to-left interface, each number range ("150–450", "1588–89, 1598") kept left to right,
+ *  which bidi would otherwise turn round ("450–150"). */
+export const isolateRanges = (s: string) =>
+  isRtl(current) ? s.replace(/\d+(?:[–-]\d+)+(?:,\s*\d+(?:[–-]\d+)*)*/g, (m) => `\u2066${m}\u2069`) : s;
+
 /** The direction a piece of writing reads in, by its first letter that has one (as `dir="auto"` decides):
  *  for laying out a whole card in its text's direction, its labels included. */
 export const textDir = (s: string) => {

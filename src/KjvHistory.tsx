@@ -4,7 +4,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { AskPanel } from "./Ask";
 import { useAssistant } from "./assistant";
-import { t } from "./i18n";
+import { isolateRanges, t } from "./i18n";
 import { Icon } from "./icons";
 import { Topbar } from "./Shell";
 import { useApp } from "./state";
@@ -153,9 +153,9 @@ export function KjvHistoryScreen() {
           </button>
         </div>
         <span className="n" style={{ fontSize: 11.5, display: "flex", alignItems: "center", gap: 6 }}>
-          <bdi dir="ltr">{s.date}</bdi>
+          <bdi>{isolateRanges(t(s.date))}</bdi>
           {s.nt && (
-            <span className="ks-nt" title={t("New Testament: {text}", { text: NT_TEXT[s.nt] })}>
+            <span className="ks-nt" title={t("New Testament: {text}", { text: t(NT_TEXT[s.nt]) })}>
               {s.nt}
             </span>
           )}
@@ -236,15 +236,15 @@ export function KjvHistoryScreen() {
     );
   };
 
-  const tier = (t: { name: string; hint: string; items: Source[] }) => (
-    <section key={t.name} style={{ position: "relative", display: "flex", flexDirection: "column", gap: 10 }}>
+  const tier = (x: { name: string; hint: string; items: Source[] }) => (
+    <section key={x.name} style={{ position: "relative", display: "flex", flexDirection: "column", gap: 10 }}>
       <div style={{ display: "flex", alignItems: "baseline", gap: 10, justifyContent: "center", flexWrap: "wrap" }}>
-        <span className="label">{t.name}</span>
+        <span className="label">{t(x.name)}</span>
         <span className="n" style={{ fontSize: 11.5 }}>
-          <bdi>{t.hint}</bdi>
+          <bdi>{t(x.hint)}</bdi>
         </span>
       </div>
-      <div style={{ display: "flex", flexWrap: "wrap", gap: 14, justifyContent: "center" }}>{t.items.map((s) => card(s))}</div>
+      <div style={{ display: "flex", flexWrap: "wrap", gap: 14, justifyContent: "center" }}>{x.items.map((s) => card(s))}</div>
     </section>
   );
 
@@ -396,9 +396,9 @@ export function KjvHistoryScreen() {
                     key={f.name}
                     style={{ gridColumn: "2 / -1", gridRow: 2 + i * 2, display: "flex", gap: 10, alignItems: "baseline", marginTop: 14 }}
                   >
-                    <span className="label">{f.name}</span>
+                    <span className="label">{t(f.name)}</span>
                     <span className="n" style={{ fontSize: 11.5 }}>
-                      {f.hint}
+                      {t(f.hint)}
                     </span>
                   </div>,
                   ...ERAS.map((_, k) => (
@@ -447,16 +447,16 @@ export function KjvHistoryScreen() {
             <div>
               <b style={{ font: "500 18px/1.2 var(--display)" }}>{about.s.name}</b>
               <div className="n" style={{ fontSize: 12 }}>
-                <bdi dir="ltr">{about.s.date}</bdi>
+                <bdi>{isolateRanges(t(about.s.date))}</bdi>
               </div>
             </div>
-            <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.5 }}>{about.s.note}</p>
+            <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.5 }}>{isolateRanges(t(about.s.note))}</p>
             <span className="label" style={{ marginTop: 4 }}>
               {about.s.id === "kjv" ? t("The text") : t("For the KJV")}
             </span>
-            <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.5 }}>{about.s.kjv}</p>
+            <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.5 }}>{isolateRanges(t(about.s.kjv))}</p>
             {about.near && about.s.nearNote && (
-              <p style={{ margin: 0, fontSize: 12.5, lineHeight: 1.5, color: "var(--muted)" }}>{about.s.nearNote}</p>
+              <p style={{ margin: 0, fontSize: 12.5, lineHeight: 1.5, color: "var(--muted)" }}>{isolateRanges(t(about.s.nearNote))}</p>
             )}
             <CompareButtons
               s={about.s}

@@ -12,11 +12,12 @@
 import type { Dict } from "../i18n.ts";
 import chrome from "./en/chrome.ts";
 import journal from "./en/journal.ts";
+import kjv from "./en/kjv.ts";
 import misc from "./en/misc.ts";
 import reader from "./en/reader.ts";
 import settings from "./en/settings.ts";
 import worship from "./en/worship.ts";
 
-const en: Dict = Object.assign({}, chrome, settings, reader, journal, worship, misc);
+const en: Dict = Object.assign({}, chrome, settings, reader, journal, worship, misc, kjv);
 
 export default en;

@@ -1395,6 +1395,227 @@ const am: Record<keyof typeof en, Entry> = {
     "← → ምስሎች · space ለአፍታ ማቆም · t ገጽታ · w ግጥሞች (ያለ እሳቶች) · v ጥቅሶች · c ቀለሞች · b ምትር · r እንደገና ማስጀመሪያ",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "⌘C ወይም በጥቅስ መሣሪያ ባንዲቱ ላይ ያለው ቅዳ። ማጣቀሻውና ትርጉሙ ሁልጊዜ በመጨረሻው መስመር ላይ ይሆናሉ።",
+  // KJV History (src/lang/en/kjv.ts)
+  "Manuscript traditions": "የብራና ጽሑፎች ወግ",
+  "The handwritten copies behind the printed texts": "ከታተሙት ጽሑፎች በስተጀርባ ያሉ በእጅ የተጻፉ ቅጂዎች",
+  "copies c. 900–1500": "ቅጂዎች በግምት 900–1500",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "ማሶሬቶች ፊደላቱን፣ አናባቢዎቹንና ምልክቶቹን ያጸኑት የዕብራይስጥ አሮጌ ኪዳን። የKJV አሮጌ ኪዳን ይከተለዋል።",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "የKJV አሮጌ ኪዳን ከእርሱ የተተረጎመው በታተመው Rabbinic Bible በኩል ነው። የKJV አሮጌ ኪዳን ከSeptuagint ወይም ከVulgate በሚለይበት ቦታ ሁሉ አብዛኛውን ጊዜ የማሶሬቶችን ጽሑፍ እየተከተለ ነው።",
+  "copies c. 400–1500": "ቅጂዎች በግምት 400–1500",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "አብዛኞቹ የተረፉ የብራና ጽሑፎች እንደሚሰጡት የግሪክ አዲስ ኪዳን። በ1500ዎቹ የታተሙት የግሪክ ዕትሞች የተሠሩት ከጥቂት የኋለኛ የቢዛንታይን ቅጂዎች ነው።",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "የKJV አዲስ ኪዳን በአንድ እርከን ርቆ በእርሱ ላይ ያርፋል፦ Textus Receptus የታተመው ከጥቂት የቢዛንታይን ቅጂዎች ነው። KJV ከዘመናዊ ትርጉሞች የሚለይባቸው አብዛኞቹ ቦታዎች የቢዛንታይን ንባቦች ናቸው።",
+  "Jerome, c. 382–405": "ጀሮም፣ በግምት 382–405",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "ለአንድ ሺሕ ዓመት የምዕራብ ቤተ ክርስቲያን የላቲን መጽሐፍ ቅዱስ፤ ተርጓሚዎቹ ከመጀመሪያ እስከ መጨረሻ ተመልክተውታል።",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "ተርጓሚዎቹ ከዕብራይስጡና ከግሪኩ ጋር አብረው አንብበውታል፤ ብዙዎቹ ቃላቱም ቀደም ባሉ የእንግሊዝኛ መጽሐፍ ቅዱሶች በኩል ወደ KJV ደርሰዋል። Erasmus በግሪክ ጽሑፉ ውስጥ ያሉትን ክፍተቶች ለመሙላት ተጠቅሞበታል፤ ስለዚህ ጥቂት የVulgate ንባቦች (የራእይ የመጨረሻ ቁጥሮች) በKJV ውስጥ አሉ።",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "የጀሮም ጽሑፍ ዘመናዊ ሒሳዊ ዕትም ነው፤ ተርጓሚዎቹ ያወቁት Clementine አይደለም (1 ዮሐንስ 5:7 እና የሐዋርያት ሥራ 8:37 የሉትም)።",
+  "Greek, c. 250–100 BC": "ግሪክኛ፣ በግምት 250–100 ዓ.ዓ.",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "ሐዋርያት የጠቀሱት የግሪክ አሮጌ ኪዳን። ለአስቸጋሪ የዕብራይስጥ ምንባቦች ተመልክተውታል።",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "ለአሮጌ ኪዳን ሁለተኛ ምስክር፦ ዕብራይስጡ ግልጽ ባልሆነበት ተርጓሚዎቹ ፈትሸውታል። አዲስ ኪዳን አሮጌውን ብዙ ጊዜ በራሱ አባባል ይጠቅሳል፤ ስለዚህ የKJV ጥቅሶች አንዳንድ ጊዜ ከራሱ አሮጌ ኪዳን ይለያያሉ።",
+  "Brenton's English translation (1844).": "የBrenton የእንግሊዝኛ ትርጉም (1844)።",
+  "c. 100–700": "በግምት 100–700",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "በምኩራብ የሚነበቡ የዕብራይስጡ የአረማይክ ትርጓሜዎች፤ ተርጓሚዎቹ በተጠቀሙባቸው Rabbinic Bibles እና polyglots ውስጥ ታትመዋል።",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "ተርጓሚዎቹን ብርቅ በሆኑ የዕብራይስጥ ቃላትና በአስቸጋሪ ምንባቦች የአይሁድ አነባበብ ረድቷቸዋል፤ በRabbinic Bible እና በpolyglots ውስጥ ነበራቸው።",
+  "c. 150–450": "በግምት 150–450",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "ጥንታዊ የሱርያ ትርጉም፤ አዲስ ኪዳኑ በAntwerp Polyglot እና በTremellius (1569) ታትሟል።",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "ለአዲስ ኪዳን ጥቃቅን ምስክር፤ ተርጓሚዎቹ በTremellius ዕትም በላቲን ማንበብ ይችሉ ነበር።",
+  "Printed editions the translators used": "ተርጓሚዎቹ የተጠቀሙባቸው የታተሙ ዕትሞች",
+  "On the desks of the six companies at Westminster, Oxford and Cambridge": "በWestminster፣ በOxford እና በCambridge በነበሩት ስድስት ቡድኖች ጠረጴዛ ላይ",
+  "Bomberg, 1524–25": "Bomberg፣ 1524–25",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "የJacob ben Chayyim የማሶሬቶች ጽሑፍ ከTargums ጋር ዕትም፦ የዘመኑ መደበኛ የዕብራይስጥ መጽሐፍ ቅዱስ።",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "ተርጓሚዎቹ የሠሩበት የዕብራይስጥ ጽሑፍ፦ የKJV አሮጌ ኪዳን የዚህ ዕትም ወይም የእርሱ ድጋሚ ህትመት ትርጉም ነው።",
+  "The same Masoretic text from the Leningrad and Aleppo Codices.": "ተመሳሳዩ የማሶሬቶች ጽሑፍ ከLeningrad እና ከAleppo Codices።",
+  "Alcalá, 1514–17": "Alcalá፣ 1514–17",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "ዕብራይስጥ፣ ግሪክ፣ ላቲንና አረማይክ በትይዩ ዓምዶች፤ የመጀመሪያው የታተመ የግሪክ አዲስ ኪዳን።",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "በተርጓሚዎቹ ጠረጴዛ ላይ ከነበሩት የማጣቀሻ ዕትሞች አንዱ፦ ትይዩ ዓምዶቹ የአንድን ምንባብ የዕብራይስጥ፣ የግሪክና የላቲን ንባቦች እንዲያወዳድሩ አስችሏቸዋል።",
+  "Plantin, 1569–72": "Plantin፣ 1569–72",
+  "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.": "ዕብራይስጥ፣ ግሪክ፣ ላቲን፣ Targums እና የሱርያ አዲስ ኪዳን።",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "ከዕብራይስጡና ከግሪኩ ጎን የሱርያን አዲስ ኪዳንና Targums ሰጥቷቸዋል፤ ቃል በቃል የተተረጎመው ላቲን ደግሞ ትርጉሙን ለመረዳት ረድቷል።",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "የመጀመሪያው የታተመ የግሪክ አዲስ ኪዳን፣ ከሰባት ያህል የኋለኛ የቢዛንታይን የብራና ጽሑፎች፤ የTextus Receptus ሥር።",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "የKJV አዲስ ኪዳን የሚከተለው የግሪክ ጽሑፍ መነሻ፤ እንደ የሐዋርያት ሥራ 8:37 እና የራእይ የመጨረሻ ቁጥሮች ያሉ ንባቦች በእርሱ በኩል ወደ KJV ደርሰዋል።",
+  "Stephanus' 1550 text, built on Erasmus'.": "የStephanus የ1550 ጽሑፍ፣ በErasmus ላይ የተመሠረተ።",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "የRobert Estienne የErasmus ጽሑፍ ዕትም ከሌሎች የብራና ጽሑፎች ንባቦች ጋር፦ Textus Receptus።",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "የ1550 ዕትሙ KJV ብዙ ጊዜ የሚነጻጸርበት የTextus Receptus ቅርጽ ነው፤ የ1551 ዕትሙ ደግሞ ለአዲስ ኪዳን KJV የሚጠቀምባቸውን የየጥቅስ ቁጥሮች ሰጥቷል።",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "የTheodore Beza የTextus Receptus ማሻሻያዎች፣ የተርጓሚዎቹ ዋና የግሪክ ጽሑፍ።",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "KJV በጣም በቅርበት የሚከተለው የግሪክ ጽሑፍ፦ Beza ከStephanus በሚለይበት KJV አብዛኛውን ጊዜ Bezaን ይከተላል።",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "የScrivener የ1894 የKJV ግሪክ መልሶ ግንባታ (በTR+ እንደ ልዩነት፣ በINT+ ደግሞ እንደ σ የሚታየው) KJV Bezaን በሚከተልበት ሁሉ Bezaን ይከተላል።",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "ከዕብራይስጥ የተተረጎመ የፕሮቴስታንት ላቲን ትርጉም፣ ከTremellius የሱርያ አዲስ ኪዳን ላቲን ጋር።",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "ለአሮጌ ኪዳን ተመልክተውታል፣ በተለይ የአስቸጋሪ ዕብራይስጥ ላቲኑን፤ አንዳንድ የKJV አባባሎች ትርጉሙን ይከተላሉ።",
+  "Rome, 1587": "ሮም፣ 1587",
+  "The Septuagint printed from Codex Vaticanus.": "ከCodex Vaticanus የታተመው Septuagint።",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "የዘመኑ መደበኛ የታተመ Septuagint፣ የግሪክ አሮጌ ኪዳንን ከዕብራይስጡ ጋር ለማወዳደር ያገለገለ።",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "የBrenton እንግሊዝኛ (1844) ከSixtine የወረደ ጽሑፍን ይተረጉማል፤ የRahlfs ግሪክ (1935) ደግሞ በዋናነት በVaticanus ላይ ያርፋል።",
+  "The Vulgate as revised under Pope Clement VIII.": "በጳጳስ Clement VIII ሥር የተሻሻለው Vulgate።",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "ተርጓሚዎቹ እንዳወቁት (1592) Vulgate፣ እንዲሁም ያማከሩት የRheims አዲስ ኪዳን ከጀርባው ያለው ላቲን።",
+  "A modern critical edition of the Vulgate, not the Clementine.": "የVulgate ዘመናዊ ሒሳዊ ዕትም፣ Clementine አይደለም።",
+  "English Bibles before it": "ከእርሱ በፊት የነበሩ የእንግሊዝኛ መጽሐፍ ቅዱሶች",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    "ደንብ 1፦ Bishops' Bibleን ተከተል፣ “የመጀመሪያው እውነት በሚፈቅደው መጠን ብቻ ተለውጦ”",
+  "NT 1526, Pentateuch 1530": "NT 1526፣ Pentateuch 1530",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.":
+    "ከግሪክ የተተረጎመ የመጀመሪያው የእንግሊዝኛ አዲስ ኪዳን፤ የKJV አባባል አብዛኛው የእርሱ ነው።",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "የKJV ዋና የእንግሊዝኛ ምንጭ፦ በተለመደ ግምት ከአዲስ ኪዳኑ አባባል ከ80% በላይ የTyndale ነው፣ ከPentateuchም ብዙው።",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "የመጀመሪያው የተሟላ የታተመ የእንግሊዝኛ መጽሐፍ ቅዱስ፣ በአብዛኛው ከTyndale፣ ከላቲንና ከLuther።",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "ለKJV ብዙ ሐረጎችን ሰጥቷል፤ Tyndale ሊተረጉማቸው ያልኖረባቸውንም የአሮጌ ኪዳን መጻሕፍት ፈጽሟል።",
+  "Tyndale's work completed with Coverdale's, by John Rogers.": "የTyndale ሥራ ከCoverdale ሥራ ጋር በJohn Rogers የተሟላ።",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "የTyndale የአሮጌ ኪዳን መጻሕፍትን (ከዘፍጥረት እስከ 2 ዜና መዋዕል) ወደ KJV ወደሚያደርሰው የእንግሊዝኛ መጽሐፍ ቅዱሶች መስመር አስተላልፏል።",
+  "The first English Bible authorised for the churches.": "ለአብያተ ክርስቲያናት የተፈቀደው የመጀመሪያው የእንግሊዝኛ መጽሐፍ ቅዱስ።",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "Bishops' Bible ከዚያም KJV የቀጠሉትን የይፋዊ የቤተ ክርስቲያን መጽሐፍ ቅዱሶች መስመር ይጀምራል።",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "የተሐድሶ አራማጆች መጽሐፍ ቅዱስ፣ ከማብራሪያ ማስታወሻዎች ጋር፤ ከዕብራይስጥና ከBeza ግሪክ። የShakespeare እና የPilgrims መጽሐፍ ቅዱስ።",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "KJV በከፊል እሱን ለመተካት ታስቦ ነበር። ተርጓሚዎቹ ከምሁራዊነቱና ከአባባሉ ብዙ ወስደዋል፣ ማስታወሻዎቹን ግን ተዉ።",
+  "1568; 1602 edition": "1568፤ የ1602 ዕትም",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "ይፋዊው የእንግሊዝኛ መጽሐፍ ቅዱስ፤ የ1602 ህትመት ተርጓሚዎቹ ያሻሻሉት መሠረት ጽሑፍ ነበር።",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "KJV በመደበኛ አነጋገር የእሱ ክለሳ ነው፦ የተርጓሚዎቹ ደንቦች እሱን እንዲከተሉና ዋናው ጽሑፍ ሲጠይቅ ብቻ እንዲለውጡ ነግረዋቸዋል።",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "ከVulgate የተተረጎመ የካቶሊክ እንግሊዝኛ አዲስ ኪዳን፤ ተርጓሚዎቹ ከቃላቱ የተወሰኑትን ተውሰዋል።",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "የካቶሊክ ተቀናቃኝ፤ ሆኖም ተርጓሚዎቹ አማክረውታል እና ከላቲን የተገኙ አንዳንድ ቃላቱን ወስደዋል።",
+  "Challoner's 1750 revision of the Douay-Rheims.": "የChalloner የ1750 የDouay-Rheims ክለሳ።",
+  "The KJV kept": "KJVን የጠበቁ",
+  "Its Hebrew and Greek kept, its English brought up to date": "ዕብራይስጡና ግሪኩ እንደተጠበቁ፣ እንግሊዝኛው ወቅታዊ ሆኖ",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "የNoah Webster ቀላል የKJV ክለሳ፣ ትርጉማቸው የተለወጡ ቃላትን በዘመኑ እንግሊዝኛ የተካ።",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "የKJVን ጽሑፍ ይጠብቃል፣ የተሰወሩ ወይም አሳሳች የሆኑ ቃላትን ብቻ ይለውጣል።",
+  "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.": "የJay P. Green የKJV በዘመናዊ እንግሊዝኛ፣ ከተመሳሳዩ ዕብራይስጥና ግሪክ።",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "የKJVን መሠረታዊ ጽሑፎች (Textus Receptus እና የማሶሬቶችን) ይጠብቃል፣ እንግሊዝኛውን ግን ያዘምናል።",
+  "The KJV in modern English, from the same Hebrew and Greek.": "KJV በዘመናዊ እንግሊዝኛ፣ ከተመሳሳዩ ዕብራይስጥና ግሪክ።",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "የKJV ራሱ ክለሳ፦ ተመሳሳይ ዕብራይስጥና ግሪክ፣ ተመሳሳይ አወቃቀር፣ የሌሎች ጽሑፎች ንባቦች በኅዳግ ተጠቅሰው።",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "ከእንግዲህ የማይታወቁት ቃላት የተተኩበት KJV፣ በWebster መዝገበ ቃላት የተፈተሸ፤ ሌላው አባባሉ ተጠብቋል።",
+  "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.":
+    "የKJVን ጽሑፍና Textus Receptusን ይጠብቃል፣ ጊዜ ያለፈባቸውን ቃላት ብቻ ይለውጣል።",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "በKJV ወግ ውስጥ ባሉ ቄሶችና ምሁራን የተተረጎመ፣ ከTextus Receptus እና ከማሶሬቶች ጽሑፍ።",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "የKJVን ዕብራይስጥና ግሪክ እንዲሁም ብዙ መደበኛ ዘይቤውን የሚጠብቅ አዲስ ትርጉም።",
+  "The revision line": "የክለሳ መስመር",
+  "Each revising the one before it, from older Greek manuscripts": "እያንዳንዳቸው ከእነሱ በፊት ያለውን የሚከልሱ፣ ከጥንት የግሪክ የብራና ጽሑፎች",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "የKJV ይፋዊ የእንግሊዝ ክለሳ፣ ከጥንት የግሪክ የብራና ጽሑፎች (የWestcott እና Hort ጽሑፍ)።",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "የKJV የመጀመሪያው ይፋዊ ክለሳ። አዲስ ኪዳኑ ብዙ ንባቦችን ከጥንት የብራና ጽሑፎች ጋር እንዲስማሙ ለውጧል፤ ስለዚህ ከTextus Receptus ይለያል።",
+  "The Revised Version's American edition, as literal as English allows.": "የRevised Version የአሜሪካ ዕትም፣ እንግሊዝኛ በሚፈቅደው መጠን ቃል በቃል።",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "የKJVን ክለሳ ወደ አሜሪካ አጠቃቀም ያደርሳል፣ እና የRSV፣ NASB፣ WEB እና Living Bible ቅድመ አያት ነው።",
+  "The ASV revised into modern English.": "ASV ወደ ዘመናዊ እንግሊዝኛ የተከለሰ።",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.":
+    "የKJVን የክለሳ መስመር በASV እና በRV በኩል በዘመናዊ እንግሊዝኛ ይቀጥላል።",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "RSV በአብያተ ክርስቲያናት ኅብረት ኮሚቴ የተከለሰ፣ ከDead Sea Scrolls ንባቦችና ለሰዎች አካታች ቋንቋ ጋር።",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "በRSV በኩል በKJV የክለሳ መስመር ውስጥ፤ በመጽሐፍ ቅዱስ ምርምር ብዙ ጥቅም ላይ የሚውል መጽሐፍ ቅዱስ።",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "RSV የተከለሰ፣ በASV እና በRV በኩል እስከ KJV በሚደርስ ቃል በቃል ወግ ውስጥ።",
+  "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.": "በKJV የክለሳ መስመር የቅርብ ጊዜ እርምጃ፦ KJV፣ RV፣ ASV፣ RSV፣ ESV።",
+  "From the American Standard": "ከAmerican Standard",
+  "Literal Bibles revised from the ASV": "ከASV የተከለሱ ቃል በቃል መጽሐፍ ቅዱሶች",
+  "The ASV revised, keeping its word-for-word method.": "ASV የተከለሰ፣ ቃል በቃል ዘዴውን የሚጠብቅ።",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "በASV በኩል በKJV መስመር ውስጥ፣ ነገር ግን ከTextus Receptus ይልቅ ከዘመናዊው ሒሳዊ የግሪክ ጽሑፍ የተተረጎመ።",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "ASV ወደ ዘመናዊ እንግሊዝኛ ተከልሶ የሕዝብ ንብረት የተደረገ፤ አዲስ ኪዳኑ Majority Textን ይከተላል።",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.": "በASV በኩል የKJV ዘመናዊ ተወላጅ፣ እና እንደ KJV በነጻ ለመቅዳት የተፈቀደ።",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "የ1995 NASB በThe Master's Seminary የተከለሰ፣ መለኮታዊ ስሙን ያህዌ ብሎ የሚሰጥና አንድን ቃል በሚቻልበት ሁሉ ተመሳሳይ የሚተረጉም።",
+  "In the KJV's line through the ASV and the NASB.": "በASV እና በNASB በኩል በKJV መስመር ውስጥ።",
+  "Literal, made afresh": "ቃል በቃል፣ እንደ አዲስ የተሠራ",
+  "Word-for-word translations independent of the KJV": "ከKJV ነጻ የሆኑ ቃል በቃል ትርጉሞች",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.":
+    "የRobert Young ቃል በቃል ትርጉም፣ የዕብራይስጡንና የግሪኩን ጊዜያት (tenses) የሚጠብቅ።",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "የKJV ክለሳ ሳይሆን አዲስ ቃል በቃል ትርጉም፣ በአብዛኛው ከTextus Receptus፤ የKJVን ጊዜያት ለመፈተሽ ብዙ ጊዜ ያገለግላል።",
+  "John Nelson Darby's literal translation from the best texts of his day.": "የJohn Nelson Darby በዘመኑ ከነበሩ ምርጥ ጽሑፎች የተተረጎመ ቃል በቃል ትርጉም።",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "ከKJV ነጻ የሆነ አዲስ ትርጉም፣ ከ1800ዎቹ ሒሳዊ የግሪክ ጽሑፎች።",
+  "New translations": "አዳዲስ ትርጉሞች",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "በአዳዲስ ቡድኖች ከዕብራይስጥና ከግሪክ የተሠሩ፣ በቃል በቃልና በትርጉም በትርጉም መካከል",
+  "A translation balancing word and meaning, made by an international team.": "ቃልንና ትርጉምን የሚያመዛዝን፣ በዓለም አቀፍ ቡድን የተሠራ ትርጉም።",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "ከKJV መስመር ውጭ፣ ከዘመናዊ ሒሳዊ ጽሑፎች የተሠራ አዲስ ትርጉም፤ ከKJV ሌላ በጣም በስፋት የሚነበብ አማራጭ።",
+  "The NIV in simpler words, for young and new readers.": "NIV በቀላል ቃላት፣ ለወጣት እና ለአዲስ አንባቢዎች።",
+  "Simplified from the NIV, so outside the KJV's line.": "ከNIV የተቃለለ፣ ስለዚህ ከKJV መስመር ውጭ።",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "ለHolman Bible Publishers የተሠራ አዲስ ትርጉም፣ ትክክለኛነትንና ተነባቢነትን አብሮ የሚያቀና።",
+  "A new translation outside the KJV's line, from the modern critical texts.": "ከKJV መስመር ውጭ፣ ከዘመናዊ ሒሳዊ ጽሑፎች የተሠራ አዲስ ትርጉም።",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "New English Translation፣ መጀመሪያ በበይነመረብ የታተመ፣ ምርጫዎቹን የሚያብራሩ 60,000 ያህል የተርጓሚዎች ማስታወሻዎች ያሉት።",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "ከKJV መስመር ውጭ የሆነ አዲስ ትርጉም፤ ማስታወሻዎቹ ከቀደሙ ትርጉሞች የት እና ለምን እንደሚለይ ብዙ ጊዜ ይናገራሉ።",
+  "A new translation using recent manuscript finds.": "የቅርብ ጊዜ የብራና ጽሑፍ ግኝቶችን የሚጠቀም አዲስ ትርጉም።",
+  "A translation of the original languages, put into the public domain in 2023.": "የዋናዎቹ ቋንቋዎች ትርጉም፣ በ2023 የሕዝብ ንብረት የተደረገ።",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "ከKJV መስመር ውጭ የሆነ አዲስ ትርጉም፤ ግሪኩ ከዘመናዊው ሒሳዊ ጽሑፍ ጋር ይቀራረባል።",
+  "The HCSB revised and renamed.": "HCSB ተከልሶ ስሙ የተለወጠ።",
+  "A revision of the HCSB, outside the KJV's line.": "የHCSB ክለሳ፣ ከKJV መስመር ውጭ።",
+  "Plain English": "ግልጽ እንግሊዝኛ",
+  "Translated for meaning, in everyday words": "ለትርጉም የተተረጎሙ፣ በዕለታዊ ቃላት",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "የKenneth Taylor የAmerican Standard Version አጭር ገለጻ (paraphrase)፣ ለራሱ ልጆች የጀመረው።",
+  "A paraphrase of the ASV, so a distant descendant of the KJV's line.": "የASV paraphrase፣ ስለዚህ የKJV መስመር ሩቅ ተወላጅ።",
+  "A meaning-for-meaning translation in plain, everyday English.": "በግልጽና በዕለታዊ እንግሊዝኛ ትርጉም በትርጉም የተተረጎመ።",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "ከKJV ወግ ይለያል፤ የእያንዳንዱን ምንባብ ትርጉም እንጂ ቃል በቃል አይተረጉምም።",
+  "Plain English written to be read aloud and understood at a first hearing.": "ጮክ ብሎ እንዲነበብና በመጀመሪያ ሲሰማ እንዲገባ ተብሎ የተጻፈ ግልጽ እንግሊዝኛ።",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "ከKJV መስመር ውጭ፤ ለቃል በቃል ጥናት ሳይሆን ለመሰማትና ለመረዳት የተጻፈ።",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "Living Bible ከዕብራይስጥና ከግሪክ በ90 ያህል ምሁራን እንደ አዲስ የተተረጎመ።",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "ከLiving Bible የASV paraphrase አደገ፣ ነገር ግን ከዋናዎቹ ቋንቋዎች የተተረጎመ ትርጉም ነው።",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "የEugene Peterson የመጽሐፍ ቅዱስ በዕለታዊ አሜሪካዊ አነጋገር ዘይቤ አቀራረብ።",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "ከዕብራይስጥና ከግሪክ paraphrase፣ ከKJV ቃል በቃል ዘዴ አንድ የእንግሊዝኛ መጽሐፍ ቅዱስ ሊርቅ እስከሚችልበት ድረስ የራቀ።",
+  "1611 (text of 1769)": "1611 (የ1769 ጽሑፍ)",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "ከላይ ከተዘረዘሩት ዕትሞች፣ በስድስት ቡድኖች በተከፈሉ 47 ያህል ምሁራን፣ 1604–1611 የተሠራ።",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "የእንግሊዝ ቤተ ክርስቲያን Authorised Version። ዛሬ የሚነበበው ጽሑፍ የBenjamin Blayney የ1769 Oxford ዕትም ነው፤ የ1611ን ሆሄያት ያዘመነና የህትመት ስህተቶቹን ያረመ።",
+  "Textus Receptus, the Greek the KJV follows": "Textus Receptus፣ KJV የሚከተለው ግሪክ",
+  "Majority Text, the Greek as most manuscripts give it": "Majority Text፣ አብዛኞቹ የብራና ጽሑፎች እንደሚሰጡት ግሪክ",
+  "the modern critical text, from the oldest manuscripts": "ዘመናዊው ሒሳዊ ጽሑፍ፣ ከጥንታዊዎቹ የብራና ጽሑፎች",
 };
 
 export default am;

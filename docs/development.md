@@ -249,6 +249,10 @@ The interface language is a setting (Settings › Appearance › Language, `sett
   `refs.ts`/`findBook` only read English book names — so keep them English in every language and
   translate only the words around them. (A verse *citation* shown to the reader, like
   "Psalm 46:10" under a quotation, is prose: translate it.)
+- Content shown from a data table is translated where it's shown, by a fragment of its own:
+  KJV History's sections, dates and notes (`kjvSources.ts`) are keys in `src/lang/en/kjv.ts`, which
+  `tools/kjv_strings.ts` lists and `tools/lang_test.ts` checks. Its sources' names stay English, like
+  module names. Change a note there and change its key in every dictionary.
 - `tools/screenshots.py` scenes take `{"settings": {"language": "ar"}}` to shoot a translated screen.
 - Not translated: the help guides' text (`docs/*.md` is English), the phone app (`mobile/`),
   the macOS native menu items, and speech voices other than English, Hebrew, Greek and Latin.

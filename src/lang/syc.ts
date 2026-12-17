@@ -1399,6 +1399,228 @@ const syc: Record<keyof typeof en, Entry> = {
     "← → ܨܘܪ̈ܬܐ · space ܡܫܬܡܕܢܘܬܐ · t ܡܠܒܫܢܘܬܐ · w ܡܠ̈ܬܐ (ܠܐ ܡܫܘܢ̈ܐ) · v ܦܣܘܩ̈ܐ · c ܓܘܢ̈ܐ · b ܩܥܐ · r ܡܚܕܬ",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "⌘C ܐܘ ܡܫܬܡܕܢܘܬܐ ܥܠ ܡܕܒܪܢܘܬܐ ܕܦܣܘܩܐ. ܡܕܟܠܐ ܘܬܪܓܘܡܐ ܬܡܝܕ ܥܠ ܫܘܪܐ ܐܚܪܝܬܐ ܡܫܬܡܕܪܝܢ.",
+  // KJV History (src/lang/en/kjv.ts)
+  "Manuscript traditions": "ܡܣܘܪܬܐ ܕܢܘܣܚܐ ܒܐܝܕܐ ܟܬܝܒܐ",
+  "The handwritten copies behind the printed texts": "ܢܘܣܚܐ ܕܟܬܝܒܝܢ ܒܐܝܕܐ ܕܒܬܪ ܟܬܒܐ ܛܒܝܥܐ",
+  "copies c. 900–1500": "ܢܘܣܚܐ ܐܝܟ 900–1500",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "ܥܗܕܢܐ ܥܬܝܩܐ ܥܒܪܝܐ ܐܝܟܢܐ ܕܩܒܥܘ Masoretes ܐܬܘܬܗ ܘܙܘܥܗ ܘܛܥܡܗ. ܥܗܕܢܐ ܥܬܝܩܐ ܕKJV ܐܙܠ ܒܬܪܗ.",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "ܥܗܕܢܐ ܥܬܝܩܐ ܕKJV ܡܬܬܪܓܡ ܡܢܗ ܒܝܕ Rabbinic Bible ܛܒܝܥܐ. ܐܝܟ ܕܥܗܕܢܐ ܥܬܝܩܐ ܕKJV ܫܢܝ ܡܢ Septuagint ܐܘ ܡܢ Vulgate، ܐܙܠ ܒܬܪ ܢܘܣܚܐ Masoretic ܒܪܒܐ.",
+  "copies c. 400–1500": "ܢܘܣܚܐ ܐܝܟ 400–1500",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "ܒܪܝܬܐ ܚܕܬܐ ܝܘܢܝܬܐ ܐܝܟܢܐ ܕܪܒܐ ܕܢܘܣܚܐ ܕܫܪܝܢ ܡܝܬܪܝܢ ܠܗ. ܡܕܢܚܬܐ ܝܘܢܝܬܐ ܛܒܝܥܬܐ ܕܫܢܬܐ ܕ1500 ܐܬܥܒܕܘ ܡܢ ܩܠܝܠܝܢ ܢܘܣܚܐ ܒܝܙܢܛܝܐ ܐܚܪܝܐ.",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "ܒܪܝܬܐ ܚܕܬܐ ܕKJV ܣܡܝܟܐ ܥܠܘܗܝ ܒܡܨܥܝܬܐ: Textus Receptus ܐܬܛܒܥ ܡܢ ܩܠܝܠܐ ܢܘܣܚܐ ܒܝܙܢܛܝܐ. ܪܒܐ ܕܐܬܪܘܬܐ ܕKJV ܫܢܝܐ ܡܢ ܬܘܪܓܡܐ ܚܕܬܐ ܗܘ ܩܪܝܢܐ ܒܝܙܢܛܝܐ.",
+  "Jerome, c. 382–405": "Jerome، ܐܝܟ 382–405",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "ܟܬܒܐ ܩܕܝܫܐ ܠܛܝܢܝܐ ܕܥܕܬܐ ܕܡܥܪܒܐ ܐܠܦܐ ܫܢܝܢ، ܡܬܪܓܡܢܐ ܚܪܘ ܒܗ ܡܢ ܪܫܐ ܥܕܡܐ ܠܫܘܠܡܐ.",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "ܡܬܪܓܡܢܐ ܩܪܘ ܠܗ ܥܡ ܥܒܪܝܐ ܘܝܘܢܝܐ، ܘܣܓܝܐܐ ܡܢ ܡܠܘܗܝ ܐܬܘ ܠKJV ܒܝܕ ܟܬܒܐ ܩܕܝܫܐ ܐܢܓܠܝܐ ܩܕܡܝܐ. Erasmus ܐܬܡܫܡܫ ܒܗ ܠܡܡܠܝܘ ܚܣܝܪܘܬܐ ܕܝܘܢܝܐ ܕܝܠܗ، ܡܛܠ ܗܢܐ ܩܠܝܠܝܢ ܩܪܝܢܐ ܕVulgate (ܦܣܘܩܐ ܐܚܪܝܐ ܕܓܠܝܢܐ) ܐܝܬ ܒKJV.",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "ܡܕܢܚܬܐ ܚܕܬܐ ܕܒܘܚܪܢܐ ܕܟܬܒܐ ܕJerome، ܠܐ Clementine ܕܝܕܥܘ ܡܬܪܓܡܢܐ (ܠܝܬ ܒܗ 1 ܝܘܚܢܢ 5:7 ܘܡܥܒܕܢܘܬܐ 8:37).",
+  "Greek, c. 250–100 BC": "ܝܘܢܝܐ، ܐܝܟ 250–100 ܩܕܡ ܡܫܝܚܐ",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "ܥܗܕܢܐ ܥܬܝܩܐ ܝܘܢܝܐ ܕܫܠܝܚܐ ܐܡܪܘ ܡܢܗ. ܐܬܒܥܝ ܒܗ ܠܦܣܘܩܐ ܥܒܪܝܐ ܩܫܝܐ.",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "ܣܗܕܐ ܕܬܪܝܢ ܠܥܗܕܢܐ ܥܬܝܩܐ: ܡܬܪܓܡܢܐ ܒܚܪܘ ܒܗ ܒܐܬܪܐ ܕܥܒܪܝܐ ܛܫܝ. ܒܪܝܬܐ ܚܕܬܐ ܒܪܒܐ ܐܡܪܐ ܡܢ ܥܗܕܢܐ ܥܬܝܩܐ ܒܡܠܘܗܝ، ܡܛܠ ܗܢܐ ܐܡܪܐ ܕKJV ܡܢ ܙܒܢ ܠܙܒܢ ܫܢܝܢ ܡܢ ܥܗܕܢܐ ܥܬܝܩܐ ܕܝܠܗ.",
+  "Brenton's English translation (1844).": "ܬܘܪܓܡܐ ܐܢܓܠܝܐ ܕBrenton (1844).",
+  "c. 100–700": "ܐܝܟ 100–700",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "ܦܘܫܩܐ ܐܪܡܝܐ ܕܥܒܪܝܐ ܕܡܬܩܪܐ ܒܟܢܘܫܬܐ، ܛܒܝܥܝܢ ܒܟܬܒܐ Rabbinic Bible ܘܒܟܬܒܐ ܕܣܓܝܐܬܐ ܠܫܢܐ ܕܡܬܪܓܡܢܐ ܐܬܠܒܫܘ ܒܗܘܢ.",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "ܥܕܪ ܠܡܬܪܓܡܢܐ ܒܡܠܐ ܥܒܪܝܐ ܕܠܐ ܕܡܝܢ ܘܒܩܪܝܢܐ ܕܝܗܘܕܝܐ ܕܦܣܘܩܐ ܩܫܝܐ، ܐܝܬ ܗܘܐ ܠܗܘܢ ܒRabbinic Bible ܘܒܟܬܒܐ ܕܣܓܝܐܬܐ ܠܫܢܐ.",
+  "c. 150–450": "ܐܝܟ 150–450",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "ܬܘܪܓܡܐ ܣܘܪܝܝܐ ܩܕܡܝܐ، ܒܪܝܬܐ ܚܕܬܐ ܕܝܠܗ ܐܬܛܒܥܬ ܒAntwerp Polyglot ܘܒܐܝܕܗ ܕTremellius (1569).",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "ܣܗܕܐ ܙܥܘܪܐ ܠܒܪܝܬܐ ܚܕܬܐ، ܕܡܬܪܓܡܢܐ ܩܪܘܗܝ ܒܠܛܝܢܝܐ ܒܢܘܣܚܗ ܕTremellius.",
+  "Printed editions the translators used": "ܡܕܢܚܬܐ ܛܒܝܥܬܐ ܕܡܬܪܓܡܢܐ ܐܬܠܒܫܘ ܒܗܝܢ",
+  "On the desks of the six companies at Westminster, Oxford and Cambridge": "ܥܠ ܦܬܘܪܐ ܕܫܬ ܟܢܘܫܝܐ ܒWestminster ܘܒOxford ܘܒCambridge",
+  "Bomberg, 1524–25": "Bomberg، 1524–25",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "ܢܘܣܚܐ ܕJacob ben Chayyim ܕܟܬܒܐ Masoretic ܥܡ Targum: ܟܬܒܐ ܩܕܝܫܐ ܥܒܪܝܐ ܕܫܘܝܐ ܕܗܘ ܙܒܢܐ.",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "ܟܬܒܐ ܥܒܪܝܐ ܕܡܢܗ ܥܒܕܘ ܡܬܪܓܡܢܐ: ܥܗܕܢܐ ܥܬܝܩܐ ܕKJV ܗܘ ܬܘܪܓܡܐ ܕܗܢܐ ܢܘܣܚܐ ܐܘ ܕܛܒܥܗ ܚܕܬܐ.",
+  "The same Masoretic text from the Leningrad and Aleppo Codices.": "ܗܘ ܟܬܒܐ Masoretic ܡܢ Codex Leningrad ܘܡܢ Codex Aleppo.",
+  "Alcalá, 1514–17": "Alcalá، 1514–17",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "ܥܒܪܝܐ ܘܝܘܢܝܐ ܘܠܛܝܢܝܐ ܘܐܪܡܝܐ ܒܣܛܘܢܐ ܡܬܩܒܠܢܐ، ܒܪܝܬܐ ܚܕܬܐ ܝܘܢܝܬܐ ܩܕܡܝܬܐ ܕܐܬܛܒܥܬ.",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "ܚܕܐ ܡܢ ܡܕܢܚܬܐ ܕܡܬܚܙܝܢ ܥܠ ܦܬܘܪܐ ܕܡܬܪܓܡܢܐ: ܣܛܘܢܐ ܡܬܩܒܠܢܐ ܕܝܠܗ ܝܗܒܘ ܠܗܘܢ ܕܢܗܘܘܢ ܡܚܘܝܢ ܩܪܝܢܐ ܥܒܪܝܐ ܘܝܘܢܝܐ ܘܠܛܝܢܝܐ ܕܦܣܘܩܐ.",
+  "Plantin, 1569–72": "Plantin، 1569–72",
+  "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.": "ܥܒܪܝܐ ܘܝܘܢܝܐ ܘܠܛܝܢܝܐ ܘTargum ܘܒܪܝܬܐ ܚܕܬܐ ܣܘܪܝܝܬܐ.",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "ܝܗܒ ܠܡܬܪܓܡܢܐ ܒܪܝܬܐ ܚܕܬܐ ܣܘܪܝܝܬܐ ܘTargum ܥܡ ܥܒܪܝܐ ܘܝܘܢܝܐ، ܘܠܛܝܢܝܐ ܡܠܬܐ ܒܡܠܬܐ ܕܥܕܪܗ ܠܣܘܟܠܐ.",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "ܒܪܝܬܐ ܚܕܬܐ ܝܘܢܝܬܐ ܩܕܡܝܬܐ ܕܐܬܦܪܣܝܬ، ܡܢ ܐܝܟ ܫܒܥܐ ܢܘܣܚܐ ܒܝܙܢܛܝܐ ܐܚܪܝܐ، ܫܪܫܐ ܕTextus Receptus.",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "ܫܘܪܝܐ ܕܟܬܒܐ ܝܘܢܝܐ ܕܒܪܝܬܐ ܚܕܬܐ ܕKJV ܐܙܠܐ ܒܬܪܗ، ܩܪܝܢܐ ܐܝܟ ܡܥܒܕܢܘܬܐ 8:37 ܘܦܣܘܩܐ ܐܚܪܝܐ ܕܓܠܝܢܐ ܐܬܘ ܠKJV ܒܝܕܗ.",
+  "Stephanus' 1550 text, built on Erasmus'.": "ܟܬܒܐ ܕStephanus ܕܫܢܬ 1550، ܕܒܢܝܐ ܥܠ ܕErasmus.",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "ܢܘܣܚܐ ܕRobert Estienne ܕܟܬܒܐ ܕErasmus ܥܡ ܩܪܝܢܐ ܡܢ ܢܘܣܚܐ ܐܚܪܢܐ: Textus Receptus.",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "ܢܘܣܚܗ ܕ1550 ܗܘ ܓܘܢܐ ܕTextus Receptus ܕKJV ܡܬܚܙܝܐ ܥܡܗ ܝܬܝܪ، ܘܢܘܣܚܗ ܕ1551 ܝܗܒ ܠܒܪܝܬܐ ܚܕܬܐ ܡܢܝܢܐ ܕܦܣܘܩܐ ܕKJV ܡܫܬܡܫ ܒܗ.",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "ܬܘܩܢܐ ܕTextus Receptus ܕTheodore Beza، ܟܬܒܐ ܝܘܢܝܐ ܪܫܝܐ ܕܡܬܪܓܡܢܐ.",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "ܟܬܒܐ ܝܘܢܝܐ ܕKJV ܐܙܠ ܒܬܪܗ ܒܩܪܝܒܘܬܐ ܝܬܝܪܬܐ: ܐܝܟ ܕBeza ܫܢܝ ܡܢ Stephanus، KJV ܒܪܒܐ ܐܙܠ ܥܡ Beza.",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "ܒܢܝܢܐ ܚܕܬܐ ܕScrivener ܕܫܢܬ 1894 ܠܝܘܢܝܐ ܕKJV (ܡܬܚܙܐ ܐܝܟ ܫܘܚܠܦܐ ܒTR+، ܘσ ܒINT+) ܐܙܠ ܒܬܪ Beza ܒܐܬܪܐ ܕKJV ܐܙܠ ܒܬܪܗ.",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "ܬܘܪܓܡܐ ܠܛܝܢܝܐ ܕܦܪܘܛܣܛܢܛܝܐ ܡܢ ܥܒܪܝܐ، ܥܡ ܠܛܝܢܝܐ ܕTremellius ܕܒܪܝܬܐ ܚܕܬܐ ܣܘܪܝܝܬܐ.",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "ܐܬܒܥܝ ܒܗ ܠܥܗܕܢܐ ܥܬܝܩܐ، ܝܬܝܪ ܠܠܛܝܢܝܐ ܕܝܠܗ ܕܥܒܪܝܐ ܩܫܝܐ، ܐܝܬ ܡܠܐ ܕKJV ܕܐܙܠܝܢ ܒܬܪ ܡܕܥܗ.",
+  "Rome, 1587": "ܪܗܘܡܐ، 1587",
+  "The Septuagint printed from Codex Vaticanus.": "Septuagint ܕܐܬܛܒܥܬ ܡܢ Codex Vaticanus.",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "Septuagint ܛܒܝܥܬܐ ܕܫܘܝܐ ܕܗܘ ܙܒܢܐ، ܕܐܬܠܒܫܬ ܠܡܚܘܝܘ ܥܗܕܢܐ ܥܬܝܩܐ ܝܘܢܝܐ ܥܡ ܥܒܪܝܐ.",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "ܐܢܓܠܝܐ ܕBrenton (1844) ܡܬܪܓܡܐ ܟܬܒܐ ܕܐܬܐ ܡܢ Sixtine، ܝܘܢܝܐ ܕRahlfs (1935) ܐܦ ܗܘ ܣܡܝܟ ܝܬܝܪ ܥܠ Vaticanus.",
+  "The Vulgate as revised under Pope Clement VIII.": "Vulgate ܐܝܟܢܐ ܕܐܬܬܩܢܬ ܬܚܝܬ Clement VIII ܐܦܝܣܩܘܦܐ ܕܪܗܘܡܐ.",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "Vulgate ܐܝܟܢܐ ܕܝܕܥܘ ܡܬܪܓܡܢܐ (1592)، ܘܠܛܝܢܝܐ ܕܒܬܪ ܒܪܝܬܐ ܚܕܬܐ ܕRheims ܕܐܦ ܗܝ ܐܬܒܥܝܘ ܒܗ.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "ܡܕܢܚܬܐ ܚܕܬܐ ܕܒܘܚܪܢܐ ܕVulgate، ܠܐ Clementine.",
+  "English Bibles before it": "ܟܬܒܐ ܩܕܝܫܐ ܐܢܓܠܝܐ ܕܩܕܡ ܡܢܗ",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    'ܢܡܘܣܐ 1: ܐܙܠ ܒܬܪ Bishops\' Bible، "ܒܙܥܘܪܐ ܒܠܚܘܕ ܡܫܬܢܐ ܐܝܟܢܐ ܕܫܪܝܪܘܬܐ ܕܩܕܡܝܬܐ ܫܒܩܐ"',
+  "NT 1526, Pentateuch 1530": "ܒܪܝܬܐ ܚܕܬܐ 1526، ܚܡܫܐ ܣܦܪܐ 1530",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.":
+    "ܒܪܝܬܐ ܚܕܬܐ ܐܢܓܠܝܬܐ ܩܕܡܝܬܐ ܡܢ ܝܘܢܝܐ، ܣܓܝܐܐ ܡܢ ܡܠܘܗܝ ܕKJV ܕܝܠܗ ܐܝܬܝܗܝܢ.",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "ܡܒܘܥܐ ܪܫܝܐ ܐܢܓܠܝܐ ܕKJV: ܐܝܟ ܚܘܫܒܢܐ ܕܫܘܝܐ، ܝܬܝܪ ܡܢ 80% ܡܢ ܡܠܘܗܝ ܕܒܪܝܬܐ ܚܕܬܐ ܕܝܠܗ ܕTyndale ܐܝܬܝܗܝܢ، ܘܣܓܝܐܐ ܡܢ ܚܡܫܐ ܣܦܪܐ ܕܝܠܗ.",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "ܟܬܒܐ ܩܕܝܫܐ ܐܢܓܠܝܐ ܕܡܠܝܐ ܩܕܡܝܐ ܕܐܬܛܒܥ، ܝܬܝܪ ܡܢ Tyndale ܘܡܢ ܠܛܝܢܝܐ ܘܡܢ Luther.",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "ܝܗܒ ܠKJV ܡܠܐ ܣܓܝܐܐ، ܘܓܡܪ ܣܦܪܐ ܕܥܗܕܢܐ ܥܬܝܩܐ ܕܠܐ ܐܫܬܘܕܥ ܠTyndale ܕܢܬܪܓܡܝܢ ܒܚܝܘܗܝ.",
+  "Tyndale's work completed with Coverdale's, by John Rogers.": "ܥܒܕܗ ܕTyndale ܕܐܬܓܡܪ ܥܡ ܥܒܕܗ ܕCoverdale ܒܝܕ John Rogers.",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "ܐܘܒܠ ܣܦܪܐ ܕܥܗܕܢܐ ܥܬܝܩܐ ܕTyndale (ܡܢ ܒܪܝܫܝܬ ܥܕܡܐ ܠ2 ܕܒܪܝ ܝܘܡܐ) ܠܫܘܪܓܝܐ ܕܟܬܒܐ ܩܕܝܫܐ ܐܢܓܠܝܐ ܕܡܘܒܠ ܠKJV.",
+  "The first English Bible authorised for the churches.": "ܟܬܒܐ ܩܕܝܫܐ ܐܢܓܠܝܐ ܩܕܡܝܐ ܕܐܬܫܠܛ ܠܥܕܬܐ.",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "ܫܪܐ ܫܘܪܓܝܐ ܕܟܬܒܐ ܩܕܝܫܐ ܕܥܕܬܐ ܕܫܠܝܛܐ ܕܒܬܪܗ ܐܚܪܘ Bishops' Bible ܘܡܟܝܠ KJV.",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "ܟܬܒܐ ܩܕܝܫܐ ܕܡܬܬܩܢܢܐ، ܥܡ ܗܡܙܬܐ، ܡܢ ܥܒܪܝܐ ܘܡܢ ܝܘܢܝܐ ܕBeza. ܟܬܒܐ ܩܕܝܫܐ ܕShakespeare ܘܕܐܘܪܚܝܐ ܕPilgrim.",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "KJV ܐܬܥܒܕܬ ܡܢ ܡܨܥܬܐ ܕܬܗܘܐ ܚܠܦܗ. ܡܬܪܓܡܢܐ ܐܬܡܫܡܫܘ ܣܓܝܐܐ ܒܝܘܠܦܢܗ ܘܒܡܠܘܗܝ، ܐܠܐ ܫܒܩܘ ܗܡܙܬܗ.",
+  "1568; 1602 edition": "1568، ܢܘܣܚܐ ܕ1602",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "ܟܬܒܐ ܩܕܝܫܐ ܐܢܓܠܝܐ ܕܫܠܝܛܐ، ܛܒܥܗ ܕ1602 ܗܘܐ ܟܬܒܐ ܕܫܬܐܣܬܐ ܕܡܬܪܓܡܢܐ ܬܩܢܘ.",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "KJV ܒܡܠܬܐ ܗܝ ܬܘܩܢܐ ܕܝܠܗ: ܢܡܘܣܐ ܕܡܬܪܓܡܢܐ ܐܡܪܘ ܠܗܘܢ ܕܢܐܙܠܘܢ ܒܬܪܗ ܘܠܐ ܢܫܢܘܢ ܐܠܐ ܒܐܬܪܐ ܕܩܕܡܝܬܐ ܒܥܝܐ.",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "ܒܪܝܬܐ ܚܕܬܐ ܐܢܓܠܝܬܐ ܩܬܘܠܝܩܝܬܐ ܡܢ Vulgate، ܡܬܪܓܡܢܐ ܐܣܬܥܠܘ ܡܢܗ ܡܠܐ.",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "ܚܪܝܦܐ ܩܬܘܠܝܩܝܐ، ܐܠܐ ܡܬܪܓܡܢܐ ܒܚܪܘ ܒܗ ܘܢܣܒܘ ܡܢܗ ܡܠܐ ܕܠܛܝܢܝܐ.",
+  "Challoner's 1750 revision of the Douay-Rheims.": "ܬܘܩܢܐ ܕChalloner ܕܫܢܬ 1750 ܕDouay-Rheims.",
+  "The KJV kept": "KJV ܕܐܬܢܛܪܬ",
+  "Its Hebrew and Greek kept, its English brought up to date": "ܥܒܪܝܐ ܘܝܘܢܝܐ ܕܝܠܗ ܐܬܢܛܪܘ، ܘܐܢܓܠܝܐ ܕܝܠܗ ܐܬܚܕܬ ܠܙܒܢܐ ܕܗܫܐ",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "ܬܘܩܢܐ ܩܠܝܠܐ ܕKJV ܕNoah Webster، ܕܣܡ ܡܠܐ ܕܐܫܬܢܝ ܡܕܥܗܘܢ ܒܐܢܓܠܝܐ ܕܙܒܢܗ.",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "ܢܛܪ ܟܬܒܐ ܕKJV، ܘܫܢܐ ܠܚܘܕ ܡܠܐ ܕܗܘܝ ܛܫܝܢ ܐܘ ܡܛܥܝܢ.",
+  "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.": "KJV ܒܐܢܓܠܝܐ ܚܕܬܐ ܕJay P. Green، ܡܢ ܗܘ ܥܒܪܝܐ ܘܝܘܢܝܐ.",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "ܢܛܪ ܟܬܒܐ ܕܫܬܐܣܬܐ ܕKJV (Textus Receptus ܘMasoretic) ܘܡܚܕܬ ܐܢܓܠܝܐ ܕܝܠܗ.",
+  "The KJV in modern English, from the same Hebrew and Greek.": "KJV ܒܐܢܓܠܝܐ ܚܕܬܐ، ܡܢ ܗܘ ܥܒܪܝܐ ܘܝܘܢܝܐ.",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "ܬܘܩܢܐ ܕKJV ܗܝ ܒܢܦܫܗ: ܗܘ ܥܒܪܝܐ ܘܝܘܢܝܐ، ܗܘ ܒܢܝܢܐ، ܘܩܪܝܢܐ ܕܟܬܒܐ ܐܚܪܢܐ ܟܬܝܒܝܢ ܒܣܘܓܝܐ.",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "KJV ܕܡܠܐ ܕܠܐ ܡܬܝܕܥܢ ܬܘܒ ܐܬܚܠܦܘ ܒܗ، ܘܐܬܒܚܪܘ ܥܡ ܡܠܘܠܐ ܕWebster، ܫܪܟܐ ܕܡܠܘܗܝ ܐܬܢܛܪܘ.",
+  "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.":
+    "ܢܛܪ ܟܬܒܐ ܕKJV ܘTextus Receptus ܕܝܠܗ، ܘܫܢܐ ܠܚܘܕ ܡܠܐ ܥܬܝܩܐ.",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "ܡܬܪܓܡ ܒܐܝܕܐ ܕܟܗܢܐ ܕܚܝܠܐ ܘܣܦܪܐ ܒܡܣܘܪܬܐ ܕKJV، ܡܢ Textus Receptus ܘܡܢ ܟܬܒܐ Masoretic.",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "ܬܘܪܓܡܐ ܚܕܬܐ ܕܢܛܪ ܥܒܪܝܐ ܘܝܘܢܝܐ ܕKJV ܘܣܓܝܐܐ ܡܢ ܣܘܓܐܗ ܕܡܠܬܐ.",
+  "The revision line": "ܫܘܪܓܝܐ ܕܬܘܩܢܐ",
+  "Each revising the one before it, from older Greek manuscripts": "ܟܠ ܚܕ ܡܬܩܢ ܠܗܘ ܕܩܕܡܘܗܝ، ܡܢ ܢܘܣܚܐ ܝܘܢܝܐ ܥܬܝܩܐ ܝܬܝܪ",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "ܬܘܩܢܐ ܕܫܠܝܛܐ ܕܒܪܝܛܢܝܐ ܠKJV، ܡܢ ܢܘܣܚܐ ܝܘܢܝܐ ܥܬܝܩܐ ܝܬܝܪ (ܟܬܒܐ ܕWestcott ܘHort).",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "ܬܘܩܢܐ ܕܫܠܝܛܐ ܩܕܡܝܐ ܠKJV. ܒܪܝܬܐ ܚܕܬܐ ܕܝܠܗ ܫܢܝ ܩܪܝܢܐ ܣܓܝܐܐ ܕܬܐܙܠ ܒܬܪ ܢܘܣܚܐ ܥܬܝܩܐ ܝܬܝܪ، ܡܛܠ ܗܢܐ ܦܪܫ ܡܢ Textus Receptus.",
+  "The Revised Version's American edition, as literal as English allows.":
+    "ܡܕܢܚܬܐ ܐܡܪܝܩܝܬܐ ܕRevised Version، ܐܝܟ ܡܠܬܐ ܒܡܠܬܐ ܐܝܟܢܐ ܕܐܢܓܠܝܐ ܫܒܩܐ.",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "ܡܘܒܠܐ ܬܘܩܢܐ ܕKJV ܠܡܫܬܡܫܢܘܬܐ ܐܡܪܝܩܝܬܐ، ܘܐܒܐ ܗܘ ܕRSV ܘNASB ܘWEB ܘLiving Bible.",
+  "The ASV revised into modern English.": "ASV ܕܐܬܬܩܢܬ ܠܐܢܓܠܝܐ ܚܕܬܐ.",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.":
+    "ܡܘܬܪ ܫܘܪܓܝܐ ܕܬܘܩܢܐ ܕKJV ܒܐܢܓܠܝܐ ܚܕܬܐ، ܒܝܕ ASV ܘRV.",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "RSV ܕܬܩܢܘ ܠܗ ܡܠܟܐ ܕܥܕܬܐ ܣܓܝܐܬܐ، ܥܡ ܩܪܝܢܐ ܡܢ ܡܓܠܬܐ ܕܝܡܐ ܕܡܠܚܐ ܘܠܫܢܐ ܕܓܡܪ ܠܒܢܝ ܐܢܫܐ.",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "ܒܫܘܪܓܝܐ ܕܬܘܩܢܐ ܕKJV ܒܝܕ RSV، ܟܬܒܐ ܩܕܝܫܐ ܕܝܬܝܪ ܡܫܬܡܫ ܒܝܘܠܦܢܐ ܕܟܬܒܐ ܩܕܝܫܐ.",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "RSV ܕܐܬܬܩܢܬ، ܒܡܣܘܪܬܐ ܕܡܠܬܐ ܒܡܠܬܐ ܕܡܬܚܪܐ ܒܝܕ ASV ܘRV ܥܕܡܐ ܠKJV.",
+  "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.": "ܓܘܠܐ ܐܚܪܝܐ ܒܫܘܪܓܝܐ ܕܬܘܩܢܐ ܕKJV: KJV ܘRV ܘASV ܘRSV ܘESV.",
+  "From the American Standard": "ܡܢ American Standard",
+  "Literal Bibles revised from the ASV": "ܟܬܒܐ ܩܕܝܫܐ ܡܠܬܐ ܒܡܠܬܐ ܕܐܬܬܩܢܘ ܡܢ ASV",
+  "The ASV revised, keeping its word-for-word method.": "ASV ܕܐܬܬܩܢܬ، ܘܢܛܪܐ ܣܘܥܪܢܗ ܕܡܠܬܐ ܒܡܠܬܐ.",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "ܒܫܘܪܓܝܐ ܕKJV ܒܝܕ ASV، ܐܠܐ ܡܬܪܓܡܐ ܡܢ ܟܬܒܐ ܝܘܢܝܐ ܕܒܘܚܪܢܐ ܚܕܬܐ ܘܠܐ ܡܢ Textus Receptus.",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "ASV ܕܐܬܬܩܢܬ ܠܐܢܓܠܝܐ ܚܕܬܐ ܘܐܬܣܝܡܬ ܒܪܫܘܬܐ ܕܥܡܐ، ܒܪܝܬܐ ܚܕܬܐ ܕܝܠܗ ܐܙܠܐ ܒܬܪ Majority Text.",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.": "ܒܪ ܒܪܗ ܚܕܬܐ ܕKJV ܒܝܕ ASV، ܘܚܐܪܐ ܕܬܬܢܣܚ ܐܝܟ KJV.",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "NASB ܕܫܢܬ 1995 ܕܐܬܬܩܢܬ ܒThe Master's Seminary، ܝܗܒܐ ܫܡܗ ܕܐܠܗܐ ܐܝܟ Yahweh ܘܡܬܪܓܡܐ ܡܠܬܐ ܚܕܐ ܒܚܕ ܐܦܐ ܒܟܠ ܐܬܪܐ ܕܡܨܐ.",
+  "In the KJV's line through the ASV and the NASB.": "ܒܫܘܪܓܝܐ ܕKJV ܒܝܕ ASV ܘNASB.",
+  "Literal, made afresh": "ܡܠܬܐ ܒܡܠܬܐ، ܕܐܬܥܒܕܘ ܡܢ ܪܫܐ",
+  "Word-for-word translations independent of the KJV": "ܬܘܪܓܡܐ ܡܠܬܐ ܒܡܠܬܐ ܕܠܐ ܣܡܝܟܝܢ ܥܠ KJV",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.":
+    "ܬܘܪܓܡܐ ܡܠܬܐ ܒܡܠܬܐ ܕRobert Young، ܕܢܛܪ ܙܒܢܐ ܕܥܒܪܝܐ ܘܝܘܢܝܐ.",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "ܠܐ ܬܘܩܢܐ ܕKJV ܐܠܐ ܬܘܪܓܡܐ ܚܕܬܐ ܡܠܬܐ ܒܡܠܬܐ، ܝܬܝܪ ܡܢ Textus Receptus، ܣܓܝܐܐ ܡܫܬܡܫ ܠܡܒܚܪܘ ܙܒܢܐ ܕKJV.",
+  "John Nelson Darby's literal translation from the best texts of his day.": "ܬܘܪܓܡܐ ܡܠܬܐ ܒܡܠܬܐ ܕJohn Nelson Darby ܡܢ ܟܬܒܐ ܛܒܐ ܕܙܒܢܗ.",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "ܬܘܪܓܡܐ ܚܕܬܐ ܕܠܐ ܣܡܝܟ ܥܠ KJV، ܡܢ ܟܬܒܐ ܝܘܢܝܐ ܕܒܘܚܪܢܐ ܕܫܢܐ ܕ1800.",
+  "New translations": "ܬܘܪܓܡܐ ܚܕܬܐ",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "ܕܐܬܥܒܕܘ ܡܢ ܥܒܪܝܐ ܘܝܘܢܝܐ ܒܐܝܕܐ ܕܟܢܫܐ ܚܕܬܐ، ܒܝܬ ܡܠܬܐ ܒܡܠܬܐ ܘܡܕܥܐ ܒܡܕܥܐ",
+  "A translation balancing word and meaning, made by an international team.": "ܬܘܪܓܡܐ ܕܡܫܘܐ ܡܠܬܐ ܘܡܕܥܐ، ܕܥܒܕܗ ܟܢܫܐ ܕܥܡܡܐ.",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "ܬܘܪܓܡܐ ܚܕܬܐ ܠܒܪ ܡܢ ܫܘܪܓܝܐ ܕKJV، ܡܢ ܟܬܒܐ ܕܒܘܚܪܢܐ ܚܕܬܐ، ܗܘ ܚܠܝܦܐ ܕKJV ܕܝܬܝܪ ܡܬܩܪܐ.",
+  "The NIV in simpler words, for young and new readers.": "NIV ܒܡܠܐ ܦܫܝܛܬܐ ܝܬܝܪ، ܠܩܪܘܝܐ ܛܠܝܐ ܘܚܕܬܐ.",
+  "Simplified from the NIV, so outside the KJV's line.": "ܦܫܝܛ ܡܢ NIV، ܡܛܠ ܗܢܐ ܠܒܪ ܡܢ ܫܘܪܓܝܐ ܕKJV.",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "ܬܘܪܓܡܐ ܚܕܬܐ ܠHolman Bible Publishers، ܕܒܥܐ ܕܬܗܘܐ ܡܬܚܒܠܐ ܘܡܬܩܪܝܐ ܐܝܟ ܚܕܐ.",
+  "A new translation outside the KJV's line, from the modern critical texts.": "ܬܘܪܓܡܐ ܚܕܬܐ ܠܒܪ ܡܢ ܫܘܪܓܝܐ ܕKJV، ܡܢ ܟܬܒܐ ܕܒܘܚܪܢܐ ܚܕܬܐ.",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "New English Translation، ܕܐܬܦܪܣܝܬ ܩܕܝܡ ܒܐܢܛܪܢܛ، ܥܡ ܐܝܟ 60,000 ܗܡܙܬܐ ܕܡܬܪܓܡܢܐ ܕܡܦܫܩܢ ܓܒܝܬܗܘܢ.",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "ܬܘܪܓܡܐ ܚܕܬܐ ܠܒܪ ܡܢ ܫܘܪܓܝܐ ܕKJV، ܗܡܙܬܗ ܣܓܝܐܐ ܐܡܪܢ ܐܝܟܐ ܘܠܡܢܐ ܫܢܝܐ ܡܢ ܬܘܪܓܡܐ ܥܬܝܩܐ.",
+  "A new translation using recent manuscript finds.": "ܬܘܪܓܡܐ ܚܕܬܐ ܕܡܫܬܡܫ ܒܓܠܝܢܐ ܕܢܘܣܚܐ ܕܩܪܝܒ ܐܫܬܟܚܘ.",
+  "A translation of the original languages, put into the public domain in 2023.": "ܬܘܪܓܡܐ ܡܢ ܠܫܢܐ ܩܕܡܝܐ، ܕܐܬܣܝܡ ܒܪܫܘܬܐ ܕܥܡܐ ܒܫܢܬ 2023.",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "ܬܘܪܓܡܐ ܚܕܬܐ ܠܒܪ ܡܢ ܫܘܪܓܝܐ ܕKJV، ܝܘܢܝܐ ܕܝܠܗ ܩܪܝܒ ܠܟܬܒܐ ܕܒܘܚܪܢܐ ܚܕܬܐ.",
+  "The HCSB revised and renamed.": "HCSB ܕܐܬܬܩܢܬ ܘܐܬܚܠܦ ܫܡܗ.",
+  "A revision of the HCSB, outside the KJV's line.": "ܬܘܩܢܐ ܕHCSB، ܠܒܪ ܡܢ ܫܘܪܓܝܐ ܕKJV.",
+  "Plain English": "ܐܢܓܠܝܐ ܦܫܝܛܐ",
+  "Translated for meaning, in everyday words": "ܕܐܬܬܪܓܡܘ ܠܡܕܥܐ، ܒܡܠܐ ܕܟܠܝܘܡ",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "ܦܘܫܩܐ ܕKenneth Taylor ܕAmerican Standard Version، ܕܫܪܝ ܠܒܢܘܗܝ ܕܝܠܗ.",
+  "A paraphrase of the ASV, so a distant descendant of the KJV's line.": "ܦܘܫܩܐ ܕASV، ܡܛܠ ܗܢܐ ܒܪ ܒܪܗ ܪܚܝܩܐ ܕܫܘܪܓܝܐ ܕKJV.",
+  "A meaning-for-meaning translation in plain, everyday English.": "ܬܘܪܓܡܐ ܡܕܥܐ ܒܡܕܥܐ ܒܐܢܓܠܝܐ ܦܫܝܛܐ ܕܟܠܝܘܡ.",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "ܦܪܫ ܡܢ ܡܣܘܪܬܐ ܕKJV، ܘܡܬܪܓܡ ܡܕܥܗ ܕܟܠ ܦܣܘܩܐ ܘܠܐ ܡܠܬܐ ܒܡܠܬܐ.",
+  "Plain English written to be read aloud and understood at a first hearing.": "ܐܢܓܠܝܐ ܦܫܝܛܐ ܕܐܬܟܬܒܬ ܕܬܬܩܪܐ ܒܩܠܐ ܘܬܬܝܕܥ ܡܢ ܫܘܪܝܐ ܕܫܡܥܐ.",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "ܠܒܪ ܡܢ ܫܘܪܓܝܐ ܕKJV، ܐܬܟܬܒܬ ܕܬܫܬܡܥ ܘܬܬܝܕܥ ܘܠܐ ܠܡܕܪܫܐ ܕܡܠܬܐ ܒܡܠܬܐ.",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "Living Bible ܕܐܬܬܪܓܡܬ ܡܢ ܪܫܐ ܡܢ ܥܒܪܝܐ ܘܝܘܢܝܐ ܒܐܝܕܐ ܕܐܝܟ 90 ܣܦܪܐ.",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "ܐܬܪܒܝܬ ܡܢ ܦܘܫܩܐ ܕASV ܕLiving Bible، ܐܠܐ ܗܝ ܬܘܪܓܡܐ ܡܢ ܠܫܢܐ ܩܕܡܝܐ.",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "ܬܘܪܓܡܐ ܕEugene Peterson ܕܟܬܒܐ ܩܕܝܫܐ ܠܡܠܬܐ ܕܟܠܝܘܡ ܕܐܡܪܝܩܝܐ.",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "ܦܘܫܩܐ ܡܢ ܥܒܪܝܐ ܘܝܘܢܝܐ، ܪܚܝܩܐ ܡܢ ܣܘܥܪܢܗ ܕܡܠܬܐ ܒܡܠܬܐ ܕKJV ܐܝܟܢܐ ܕܟܬܒܐ ܩܕܝܫܐ ܐܢܓܠܝܐ ܡܨܐ ܠܡܗܘܐ.",
+  "1611 (text of 1769)": "1611 (ܟܬܒܐ ܕ1769)",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "ܐܬܥܒܕ ܒܐܝܕܐ ܕܐܝܟ 47 ܣܦܪܐ ܒܫܬ ܟܢܫܐ، 1604–1611، ܡܢ ܡܕܢܚܬܐ ܕܡܢ ܠܥܠ.",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "Authorised Version ܕܥܕܬܐ ܕܐܢܓܠܛܪܐ. ܟܬܒܐ ܕܡܬܩܪܐ ܝܘܡܢܐ ܗܘ ܢܘܣܚܐ ܕOxford ܕܫܢܬ 1769 ܕBenjamin Blayney، ܕܚܕܬ ܐܬܘܬܐ ܕ1611 ܘܬܩܢ ܛܥܝܘܬܐ ܕܛܒܥܗ.",
+  "Textus Receptus, the Greek the KJV follows": "Textus Receptus، ܝܘܢܝܐ ܕKJV ܐܙܠ ܒܬܪܗ",
+  "Majority Text, the Greek as most manuscripts give it": "Majority Text، ܝܘܢܝܐ ܐܝܟܢܐ ܕܪܒܐ ܕܢܘܣܚܐ ܝܗܒܝܢ ܠܗ",
+  "the modern critical text, from the oldest manuscripts": "ܟܬܒܐ ܕܒܘܚܪܢܐ ܚܕܬܐ، ܡܢ ܢܘܣܚܐ ܥܬܝܩܐ ܝܬܝܪ",
 };
 
 export default syc;

@@ -1433,6 +1433,238 @@ const id: Record<keyof typeof en, Entry> = {
     "← → gambar · spasi jeda · t tema · w lirik (api tanpa lirik) · v ayat · c warna · b ketukan · r ulang",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "⌘C atau Salin di bilah alat ayat. Referensi dan terjemahan selalu diletakkan di baris terakhir.",
+  // KJV History (src/lang/en/kjv.ts)
+  "Manuscript traditions": "Tradisi naskah",
+  "The handwritten copies behind the printed texts": "Salinan tulisan tangan di balik teks-teks cetak",
+  "copies c. 900–1500": "salinan ca. 900–1500",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "Perjanjian Lama Ibrani sebagaimana para Masoret menetapkan huruf, vokal, dan aksennya. Perjanjian Lama KJV mengikutinya.",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "Perjanjian Lama KJV diterjemahkan dari teks ini, melalui Alkitab Rabinik cetak. Di tempat Perjanjian Lama KJV berbeda dari Septuaginta atau Vulgata, biasanya ia mengikuti teks Masoret.",
+  "copies c. 400–1500": "salinan ca. 400–1500",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "Perjanjian Baru Yunani sebagaimana diberikan oleh sebagian besar naskah yang masih ada. Edisi-edisi Yunani cetak abad ke-16 dibuat dari segelintir salinan Bizantium yang terlambat.",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "Perjanjian Baru KJV bertumpu padanya dengan satu langkah perantara: Textus Receptus dicetak dari beberapa salinan Bizantium. Sebagian besar tempat di mana KJV berbeda dari versi modern adalah bacaan Bizantium.",
+  "Jerome, c. 382–405": "Jerome, ca. 382–405",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "Alkitab Latin Gereja Barat selama seribu tahun; para penerjemah merujuknya sepanjang pekerjaan.",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "Para penerjemah membacanya di samping bahasa Ibrani dan Yunani, dan banyak katanya sampai ke KJV lewat Alkitab-Alkitab Inggris sebelumnya. Erasmus memakainya untuk mengisi kekosongan dalam teks Yunaninya, sehingga beberapa bacaan Vulgata (ayat-ayat terakhir Wahyu) ada di KJV.",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "Edisi kritis modern atas teks Jerome, bukan Clementina yang dikenal para penerjemah (tidak memuat 1 Yohanes 5:7 dan Kisah Para Rasul 8:37).",
+  "Greek, c. 250–100 BC": "Yunani, ca. 250–100 SM",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "Perjanjian Lama Yunani, yang dikutip oleh para rasul. Dirujuk untuk bagian-bagian Ibrani yang sulit.",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "Saksi kedua bagi Perjanjian Lama: para penerjemah memeriksanya di tempat teks Ibrani kabur. Perjanjian Baru sering mengutip Perjanjian Lama dengan kata-katanya, sehingga kutipan KJV kadang berbeda dari Perjanjian Lama KJV sendiri.",
+  "Brenton's English translation (1844).": "Terjemahan Inggris Brenton (1844).",
+  "c. 100–700": "ca. 100–700",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "Parafrase Aram atas teks Ibrani yang dibacakan di sinagoga; dicetak dalam Alkitab-Alkitab Rabinik dan poliglot yang dipakai para penerjemah.",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "Membantu para penerjemah dengan kata-kata Ibrani yang jarang dan pembacaan Yahudi atas bagian-bagian sulit; mereka memilikinya dalam Alkitab Rabinik dan poliglot.",
+  "c. 150–450": "ca. 150–450",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "Terjemahan Siria awal; Perjanjian Barunya dicetak dalam Poliglot Antwerpen dan oleh Tremellius (1569).",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "Saksi kecil bagi Perjanjian Baru, yang dapat dibaca para penerjemah dalam bahasa Latin pada edisi Tremellius.",
+  "Printed editions the translators used": "Edisi cetak yang dipakai para penerjemah",
+  "On the desks of the six companies at Westminster, Oxford and Cambridge": "Di meja keenam kelompok di Westminster, Oxford, dan Cambridge",
+  "Bomberg, 1524–25": "Bomberg, 1524–25",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "Edisi Jacob ben Chayyim atas teks Masoret beserta Targum: Alkitab Ibrani standar pada masanya.",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "Teks Ibrani yang dikerjakan para penerjemah: Perjanjian Lama KJV adalah terjemahan dari edisi ini atau cetak ulangnya.",
+  "The same Masoretic text from the Leningrad and Aleppo Codices.": "Teks Masoret yang sama dari Kodeks Leningrad dan Aleppo.",
+  "Alcalá, 1514–17": "Alcalá, 1514–17",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "Ibrani, Yunani, Latin, dan Aram dalam kolom-kolom sejajar; Perjanjian Baru Yunani cetak yang pertama.",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "Salah satu edisi rujukan di meja para penerjemah: kolom-kolom sejajarnya memungkinkan mereka membandingkan bacaan Ibrani, Yunani, dan Latin dari suatu bagian.",
+  "Plantin, 1569–72": "Plantin, 1569–72",
+  "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.": "Ibrani, Yunani, Latin, Targum, dan Perjanjian Baru Siria.",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "Memberi para penerjemah Perjanjian Baru Siria dan Targum di samping teks Ibrani dan Yunani, dengan bahasa Latin kata demi kata yang membantu memahami maknanya.",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "Perjanjian Baru Yunani pertama yang diterbitkan, dari sekitar tujuh naskah Bizantium yang terlambat; akar Textus Receptus.",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "Awal teks Yunani yang diikuti Perjanjian Baru KJV; bacaan seperti Kisah Para Rasul 8:37 dan ayat-ayat terakhir Wahyu sampai ke KJV melalui dia.",
+  "Stephanus' 1550 text, built on Erasmus'.": "Teks Stephanus tahun 1550, yang dibangun di atas teks Erasmus.",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "Edisi Robert Estienne atas teks Erasmus dengan bacaan dari naskah-naskah lain: Textus Receptus.",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "Edisinya tahun 1550 adalah bentuk Textus Receptus yang paling sering dibandingkan dengan KJV, dan edisinya tahun 1551 memberi Perjanjian Baru nomor ayat yang dipakai KJV.",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "Revisi Textus Receptus oleh Theodore Beza, teks Yunani utama para penerjemah.",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "Teks Yunani yang paling dekat diikuti KJV: di tempat Beza berbeda dari Stephanus, KJV biasanya mengikuti Beza.",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "Rekonstruksi Scrivener tahun 1894 atas teks Yunani KJV (ditampilkan sebagai varian di TR+, dan σ di INT+) mengikuti Beza di tempat KJV mengikutinya.",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "Terjemahan Latin Protestan dari bahasa Ibrani, dengan terjemahan Latin Tremellius atas Perjanjian Baru Siria.",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "Dirujuk untuk Perjanjian Lama, terutama terjemahan Latinnya atas bagian Ibrani yang sulit; sebagian pilihan kata KJV mengikuti maknanya.",
+  "Rome, 1587": "Roma, 1587",
+  "The Septuagint printed from Codex Vaticanus.": "Septuaginta yang dicetak dari Codex Vaticanus.",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "Septuaginta cetak standar pada masanya, dipakai untuk membandingkan Perjanjian Lama Yunani dengan yang Ibrani.",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "Terjemahan Inggris Brenton (1844) menerjemahkan teks yang diturunkan dari edisi Sixtus; teks Yunani Rahlfs (1935) juga terutama bertumpu pada Vaticanus.",
+  "The Vulgate as revised under Pope Clement VIII.": "Vulgata yang direvisi pada masa Paus Clement VIII.",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "Vulgata sebagaimana dikenal para penerjemah (1592), dan bahasa Latin di balik Perjanjian Baru Rheims yang juga mereka rujuk.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Edisi kritis modern atas Vulgata, bukan Clementina.",
+  "English Bibles before it": "Alkitab-Alkitab Inggris sebelumnya",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    "Aturan 1: ikuti Bishops' Bible, “diubah sesedikit mungkin sejauh kebenaran naskah asli mengizinkan”",
+  "NT 1526, Pentateuch 1530": "PB 1526, Pentateukh 1530",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.":
+    "Perjanjian Baru Inggris pertama dari bahasa Yunani; banyak pilihan kata KJV berasal darinya.",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "Sumber Inggris utama KJV: menurut perkiraan umum, lebih dari 80% kata-kata Perjanjian Barunya adalah milik Tyndale, juga banyak dari Pentateukhnya.",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "Alkitab Inggris cetak lengkap yang pertama, sebagian besar dari Tyndale, bahasa Latin, dan Luther.",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "Memberi KJV banyak ungkapan, dan menyelesaikan kitab-kitab Perjanjian Lama yang tidak sempat diterjemahkan Tyndale.",
+  "Tyndale's work completed with Coverdale's, by John Rogers.": "Karya Tyndale yang dilengkapi dengan karya Coverdale, oleh John Rogers.",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "Membawa kitab-kitab Perjanjian Lama Tyndale (Kejadian sampai 2 Tawarikh) ke dalam rangkaian Alkitab Inggris yang menuju KJV.",
+  "The first English Bible authorised for the churches.": "Alkitab Inggris pertama yang diizinkan untuk gereja-gereja.",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "Memulai rangkaian Alkitab resmi gereja yang dilanjutkan oleh Bishops' Bible dan kemudian KJV.",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "Alkitab para Reformator, dengan catatan; dari bahasa Ibrani dan Yunani Beza. Alkitab Shakespeare dan para Pilgrim.",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "KJV dimaksudkan sebagian untuk menggantikannya. Para penerjemah banyak menimba dari kesarjanaan dan pilihan katanya, tetapi menghilangkan catatan-catatannya.",
+  "1568; 1602 edition": "1568; edisi 1602",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "Alkitab Inggris resmi; cetakan 1602 adalah teks dasar yang direvisi para penerjemah.",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "KJV secara resmi adalah revisinya: aturan para penerjemah menyuruh mereka mengikutinya dan mengubahnya hanya jika naskah asli menuntutnya.",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "Perjanjian Baru Inggris Katolik dari Vulgata; para penerjemah meminjam sebagian katanya.",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "Pesaing Katolik, namun para penerjemah merujuknya dan mengambil sebagian kata turunan Latinnya.",
+  "Challoner's 1750 revision of the Douay-Rheims.": "Revisi Challoner tahun 1750 atas Douay-Rheims.",
+  "The KJV kept": "KJV yang dipertahankan",
+  "Its Hebrew and Greek kept, its English brought up to date": "Teks Ibrani dan Yunaninya dipertahankan, bahasa Inggrisnya dimutakhirkan",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "Revisi ringan KJV oleh Noah Webster, yang mengganti kata-kata yang telah berubah maknanya dengan bahasa Inggris zamannya.",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "Mempertahankan teks KJV, hanya mengubah kata-kata yang telah menjadi kabur atau menyesatkan.",
+  "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.":
+    "KJV dalam bahasa Inggris modern oleh Jay P. Green, dari teks Ibrani dan Yunani yang sama.",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "Mempertahankan teks dasar KJV (Textus Receptus dan teks Masoret) sambil memodernkan bahasa Inggrisnya.",
+  "The KJV in modern English, from the same Hebrew and Greek.": "KJV dalam bahasa Inggris modern, dari teks Ibrani dan Yunani yang sama.",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "Revisi atas KJV itu sendiri: teks Ibrani dan Yunani yang sama, struktur yang sama, dengan bacaan dari teks lain dicatat di pinggir.",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "KJV dengan kata-kata yang tidak lagi dipahami diganti, diperiksa dengan kamus Webster; selebihnya pilihan katanya dipertahankan.",
+  "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.":
+    "Mempertahankan teks KJV dan Textus Receptus-nya, hanya mengubah kata-kata yang usang.",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "Diterjemahkan oleh para pendeta dan sarjana dalam tradisi KJV, dari Textus Receptus dan teks Masoret.",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "Terjemahan baru yang mempertahankan teks Ibrani dan Yunani KJV serta banyak gaya formalnya.",
+  "The revision line": "Rangkaian revisi",
+  "Each revising the one before it, from older Greek manuscripts":
+    "Masing-masing merevisi yang sebelumnya, dari naskah Yunani yang lebih tua",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "Revisi resmi Inggris atas KJV, dari naskah Yunani yang lebih tua (teks Westcott dan Hort).",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "Revisi resmi pertama atas KJV. Perjanjian Barunya mengubah banyak bacaan agar mengikuti naskah yang lebih tua, sehingga menyimpang dari Textus Receptus.",
+  "The Revised Version's American edition, as literal as English allows.":
+    "Edisi Amerika dari Revised Version, seharfiah yang diizinkan bahasa Inggris.",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "Membawa revisi KJV ke dalam pemakaian Amerika, dan menjadi leluhur RSV, NASB, WEB, dan Living Bible.",
+  "The ASV revised into modern English.": "ASV yang direvisi ke dalam bahasa Inggris modern.",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.":
+    "Melanjutkan rangkaian revisi KJV dalam bahasa Inggris modern, melalui ASV dan RV.",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "RSV yang direvisi oleh komite ekumenis, dengan bacaan dari Gulungan Laut Mati dan bahasa inklusif untuk manusia.",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "Dalam rangkaian revisi KJV melalui RSV; Alkitab yang paling banyak dipakai dalam kajian Alkitab.",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "RSV yang direvisi, dalam tradisi harfiah yang kembali melalui ASV dan RV sampai ke KJV.",
+  "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.":
+    "Langkah terbaru dalam rangkaian revisi KJV: KJV, RV, ASV, RSV, ESV.",
+  "From the American Standard": "Dari American Standard",
+  "Literal Bibles revised from the ASV": "Alkitab-Alkitab harfiah yang direvisi dari ASV",
+  "The ASV revised, keeping its word-for-word method.": "ASV yang direvisi, dengan mempertahankan metode kata demi kata.",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "Dalam rangkaian KJV melalui ASV, tetapi diterjemahkan dari teks Yunani kritis modern, bukan Textus Receptus.",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "ASV yang direvisi ke dalam bahasa Inggris modern dan dijadikan milik umum; Perjanjian Barunya mengikuti Teks Mayoritas.",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.":
+    "Keturunan modern KJV melalui ASV, dan bebas disalin seperti KJV.",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "NASB 1995 yang direvisi di The Master's Seminary, menuliskan nama ilahi sebagai Yahweh dan menerjemahkan satu kata dengan cara yang sama di mana pun mungkin.",
+  "In the KJV's line through the ASV and the NASB.": "Dalam rangkaian KJV melalui ASV dan NASB.",
+  "Literal, made afresh": "Harfiah, dibuat baru",
+  "Word-for-word translations independent of the KJV": "Terjemahan kata demi kata yang tidak bergantung pada KJV",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.":
+    "Terjemahan kata demi kata oleh Robert Young, yang mempertahankan kala Ibrani dan Yunani.",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "Bukan revisi KJV melainkan terjemahan harfiah baru, sebagian besar dari Textus Receptus; sering dipakai untuk memeriksa kala dalam KJV.",
+  "John Nelson Darby's literal translation from the best texts of his day.":
+    "Terjemahan harfiah John Nelson Darby dari teks-teks terbaik pada zamannya.",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "Terjemahan baru, tidak bergantung pada KJV, dari teks-teks Yunani kritis abad ke-19.",
+  "New translations": "Terjemahan-terjemahan baru",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "Dibuat dari bahasa Ibrani dan Yunani oleh tim-tim baru, di antara kata demi kata dan makna demi makna",
+  "A translation balancing word and meaning, made by an international team.":
+    "Terjemahan yang menyeimbangkan kata dan makna, dibuat oleh tim internasional.",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "Terjemahan baru di luar rangkaian KJV, dari teks-teks kritis modern; alternatif KJV yang paling banyak dibaca.",
+  "The NIV in simpler words, for young and new readers.": "NIV dengan kata-kata yang lebih sederhana, untuk pembaca muda dan baru.",
+  "Simplified from the NIV, so outside the KJV's line.": "Disederhanakan dari NIV, sehingga di luar rangkaian KJV.",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "Terjemahan baru untuk Holman Bible Publishers, yang bertujuan pada ketepatan sekaligus keterbacaan.",
+  "A new translation outside the KJV's line, from the modern critical texts.":
+    "Terjemahan baru di luar rangkaian KJV, dari teks-teks kritis modern.",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "New English Translation, pertama kali diterbitkan secara daring, dengan sekitar 60.000 catatan penerjemah yang menjelaskan pilihan-pilihannya.",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "Terjemahan baru di luar rangkaian KJV; catatannya sering menyebutkan di mana dan mengapa ia berbeda dari versi-versi yang lebih tua.",
+  "A new translation using recent manuscript finds.": "Terjemahan baru yang memakai temuan naskah terbaru.",
+  "A translation of the original languages, put into the public domain in 2023.":
+    "Terjemahan dari bahasa-bahasa asli, dijadikan milik umum pada 2023.",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "Terjemahan baru di luar rangkaian KJV; teks Yunaninya dekat dengan teks kritis modern.",
+  "The HCSB revised and renamed.": "HCSB yang direvisi dan diganti namanya.",
+  "A revision of the HCSB, outside the KJV's line.": "Revisi HCSB, di luar rangkaian KJV.",
+  "Plain English": "Bahasa Inggris sederhana",
+  "Translated for meaning, in everyday words": "Diterjemahkan menurut makna, dengan kata-kata sehari-hari",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "Parafrase Kenneth Taylor atas American Standard Version, yang dimulai untuk anak-anaknya sendiri.",
+  "A paraphrase of the ASV, so a distant descendant of the KJV's line.": "Parafrase ASV, sehingga keturunan jauh dari rangkaian KJV.",
+  "A meaning-for-meaning translation in plain, everyday English.":
+    "Terjemahan makna demi makna dalam bahasa Inggris yang sederhana dan sehari-hari.",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "Memutus tradisi KJV, menerjemahkan makna setiap bagian, bukan kata demi kata.",
+  "Plain English written to be read aloud and understood at a first hearing.":
+    "Bahasa Inggris sederhana yang ditulis untuk dibacakan dan dipahami pada pendengaran pertama.",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "Di luar rangkaian KJV; ditulis untuk didengar dan dipahami, bukan untuk kajian kata demi kata.",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "Living Bible yang diterjemahkan ulang dari bahasa Ibrani dan Yunani oleh sekitar 90 sarjana.",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "Tumbuh dari parafrase ASV oleh Living Bible, tetapi merupakan terjemahan dari bahasa-bahasa asli.",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "Pengungkapan Alkitab oleh Eugene Peterson dalam idiom percakapan sehari-hari Amerika.",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "Parafrase dari bahasa Ibrani dan Yunani, sejauh mungkin dari metode kata demi kata KJV yang dapat dicapai sebuah Alkitab Inggris.",
+  "1611 (text of 1769)": "1611 (teks 1769)",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "Dibuat oleh sekitar 47 sarjana dalam enam kelompok, 1604–1611, dari edisi-edisi di atas.",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "Authorised Version dari Gereja Inggris. Teks yang dibaca sekarang adalah edisi Oxford Benjamin Blayney tahun 1769, yang memodernkan ejaan edisi 1611 dan memperbaiki kesalahan cetaknya.",
+  "Textus Receptus, the Greek the KJV follows": "Textus Receptus, teks Yunani yang diikuti KJV",
+  "Majority Text, the Greek as most manuscripts give it": "Teks Mayoritas, teks Yunani sebagaimana diberikan oleh sebagian besar naskah",
+  "the modern critical text, from the oldest manuscripts": "teks kritis modern, dari naskah-naskah tertua",
 };
 
 export default id;

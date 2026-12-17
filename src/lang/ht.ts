@@ -1415,6 +1415,233 @@ const ht: Record<keyof typeof en, Entry> = {
     "← → foto · space pòz · t tèm · w mo (flanm san) · v vèsè · c koulè · b bat · r rekòmanse",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "⌘C oswa Kopye sou ba zouti vèsè a. Referans ak tradiksyon toujou ale sou dènye liy lan.",
+  // KJV History (src/lang/en/kjv.ts)
+  "Manuscript traditions": "Tradisyon manyiskri",
+  "The handwritten copies behind the printed texts": "Kopi ki ekri ak men dèyè tèks ki enprime yo",
+  "copies c. 900–1500": "kopi anviwon 900–1500",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "Ansyen Testaman an Ebre jan mazorèt yo te fikse lèt li yo, vwayèl li yo ak aksan li yo. Ansyen Testaman KJV la swiv li.",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "Se avè l Ansyen Testaman KJV la tradui, atravè Bib rabinik enprime a. Kote Ansyen Testaman KJV la diferan de Septuagint la oswa de Vulgate la, an jeneral li swiv tèks mazorèt la.",
+  "copies c. 400–1500": "kopi anviwon 400–1500",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "Nouvo Testaman an Grèk jan pifò manyiskri ki rete yo bay li. Edisyon grèk ki enprime nan ane 1500 yo te fèt apati yon ti ponyen kopi bizantin ki te fèt anreta.",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "Nouvo Testaman KJV la repoze sou li yon fason endirèk: Textus Receptus la te enprime apati kèk kopi bizantin. Pifò kote KJV la diferan de vèsyon modèn yo se lekti bizantin yo.",
+  "Jerome, c. 382–405": "Jerome, anviwon 382–405",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "Bib latin Legliz lwès la pandan mil ane; tradiktè yo te konsilte l tout tan.",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "Tradiktè yo te li l akote tèks ebre ak grèk la, e anpil nan mo li yo te antre nan KJV la atravè ansyen Bib anglè yo. Erasmus te sèvi ak li pou ranpli twou nan grèk li a, kidonk kèk lekti Vulgate (dènye vèsè Revelasyon yo) nan KJV la.",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "Yon edisyon kritik modèn tèks Jerome, pa Clementine tradiktè yo te konnen an (li pa gen 1 Jan 5:7 ni Travay 8:37).",
+  "Greek, c. 250–100 BC": "Grèk, anviwon 250–100 anvan Jezikri",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "Ansyen Testaman an Grèk, ke apot yo te site. Yo te konsilte l pou pasaj ebre ki difisil yo.",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "Yon dezyèm temwen pou Ansyen Testaman an: tradiktè yo te verifye l kote tèks ebre a pa t klè. Nouvo Testaman an souvan site Ansyen Testaman an nan fòmilasyon li, kidonk sitasyon KJV yo pafwa diferan de pwòp Ansyen Testaman li a.",
+  "Brenton's English translation (1844).": "Tradiksyon anglè Brenton (1844).",
+  "c. 100–700": "anviwon 100–700",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "Parafraz aramewen tèks ebre a yo te li nan sinagòg; yo enprime yo nan Bib rabinik yo ak nan poliglòt tradiktè yo te itilize yo.",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "Yo te ede tradiktè yo ak mo ebre ki ra yo ak lekti jwif pasaj difisil yo; yo te genyen yo nan Bib rabinik la ak nan poliglòt yo.",
+  "c. 150–450": "anviwon 150–450",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "Yon ansyen tradiksyon siryak; yo te enprime Nouvo Testaman li a nan Poliglòt Anvè a ak pa Tremellius (1569).",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "Yon temwen minè pou Nouvo Testaman an, ke tradiktè yo te kapab li an latin nan edisyon Tremellius la.",
+  "Printed editions the translators used": "Edisyon enprime tradiktè yo te itilize",
+  "On the desks of the six companies at Westminster, Oxford and Cambridge": "Sou biwo sis konpayi yo nan Westminster, Oxford ak Cambridge",
+  "Bomberg, 1524–25": "Bomberg, 1524–25",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "Edisyon Jacob ben Chayyim nan tèks mazorèt la ak Targums yo: Bib ebre estanda epòk la.",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "Tèks ebre tradiktè yo te travay ladan l la: Ansyen Testaman KJV la se yon tradiksyon edisyon sa a oswa yon reimpresyon li.",
+  "The same Masoretic text from the Leningrad and Aleppo Codices.": "Menm tèks mazorèt la apati kodèks Leningrad ak Alep yo.",
+  "Alcalá, 1514–17": "Alcalá, 1514–17",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "Ebre, grèk, latin ak aramewen nan kolòn paralèl; premye Nouvo Testaman grèk ki enprime.",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "Youn nan edisyon referans ki te sou biwo tradiktè yo: kolòn paralèl li yo te pèmèt yo konpare lekti ebre, grèk ak latin yon pasaj.",
+  "Plantin, 1569–72": "Plantin, 1569–72",
+  "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.": "Ebre, grèk, latin, Targums yo ak Nouvo Testaman siryak la.",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "Li te bay tradiktè yo Nouvo Testaman siryak la ak Targums yo akote tèks ebre ak grèk la, ak yon latin mo pou mo ki te ede pou konprann sans lan.",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "Premye Nouvo Testaman grèk ki te pibliye, apati anviwon sèt manyiskri bizantin ki te fèt anreta; rasin Textus Receptus la.",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "Kòmansman tèks grèk Nouvo Testaman KJV la swiv; lekti tankou Travay 8:37 ak dènye vèsè Revelasyon yo te antre nan KJV la atravè li.",
+  "Stephanus' 1550 text, built on Erasmus'.": "Tèks Stephanus 1550 la, bati sou tèks Erasmus la.",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "Edisyon Robert Estienne nan tèks Erasmus la ak lekti ki sòti nan lòt manyiskri: Textus Receptus la.",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "Edisyon 1550 li a se fòm Textus Receptus la yo konpare KJV la ak li pi souvan, e edisyon 1551 li a te bay Nouvo Testaman an nimewo vèsè KJV la itilize yo.",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "Revizyon Theodore Beza yo nan Textus Receptus la, prensipal tèks grèk tradiktè yo.",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "Tèks grèk KJV la swiv pi pre a: kote Beza diferan de Stephanus, KJV la an jeneral al ak Beza.",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "Rekonstriksyon Scrivener nan ane 1894 nan grèk KJV la (ki parèt kòm varyant nan TR+, ak σ nan INT+) swiv Beza kote KJV la fè sa.",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "Yon tradiksyon latin pwotestan apati tèks ebre a, ak latin Tremellius nan Nouvo Testaman siryak la.",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "Yo te konsilte l pou Ansyen Testaman an, sitou pou latin li nan ebre ki difisil yo; kèk fòmilasyon nan KJV la swiv sans li.",
+  "Rome, 1587": "Wòm, 1587",
+  "The Septuagint printed from Codex Vaticanus.": "Septuagint la enprime apati Codex Vaticanus.",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "Septuagint estanda ki enprime nan epòk la, yo te itilize l pou konpare Ansyen Testaman grèk la ak ebre a.",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "Anglè Brenton (1844) la tradui yon tèks ki sòti nan edisyon Sixtine lan; grèk Rahlfs (1935) la tou repoze sitou sou Vaticanus.",
+  "The Vulgate as revised under Pope Clement VIII.": "Vulgate la jan yo te revize l sou Pap Clement VIII.",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "Vulgate la jan tradiktè yo te konnen l (1592), ak latin ki dèyè Nouvo Testaman Rheims la yo te konsilte tou.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Yon edisyon kritik modèn Vulgate la, pa Clementine.",
+  "English Bibles before it": "Bib anglè ki te anvan l yo",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    "Règ 1: swiv Bishops' Bible la, “chanje kont mwens posib jan verite orijinal la pèmèt li”",
+  "NT 1526, Pentateuch 1530": "NT 1526, Pantatèk 1530",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.":
+    "Premye Nouvo Testaman anglè apati grèk la; anpil nan fòmilasyon KJV la se pa li.",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "Prensipal sous anglè KJV la: dapre estimasyon komen yo, plis pase 80% fòmilasyon Nouvo Testaman li a se pa Tyndale, ansanm ak anpil nan Pantatèk li a.",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "Premye Bib anglè konplè ki enprime, ki sòti sitou nan Tyndale, nan latin lan ak nan Luther.",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "Li te bay KJV la anpil ekspresyon, e li te fini liv Ansyen Testaman Tyndale pa t viv ase pou l tradui yo.",
+  "Tyndale's work completed with Coverdale's, by John Rogers.": "Travay Tyndale konplete ak travay Coverdale, pa John Rogers.",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "Li te pote liv Ansyen Testaman Tyndale yo (Jenèz rive 2 Kwonik) nan liy Bib anglè ki mennen nan KJV la.",
+  "The first English Bible authorised for the churches.": "Premye Bib anglè ki te otorize pou legliz yo.",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "Li kòmanse liy Bib ofisyèl Legliz la Bishops' Bible la epi apresa KJV la te kontinye.",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "Bib Refòmatè yo, ak nòt; apati ebre a ak grèk Beza a. Bib Shakespeare ak Pelren yo.",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "KJV la te fèt an pati pou ranplase l. Tradiktè yo te pran anpil nan konesans li ak fòmilasyon li, men yo te kite nòt li yo.",
+  "1568; 1602 edition": "1568; edisyon 1602",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "Bib anglè ofisyèl la; enpresyon 1602 lan se te tèks de baz tradiktè yo te revize.",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "KJV la se fòmèlman yon revizyon li: règ tradiktè yo te di yo swiv li epi chanje l sèlman kote orijinal la egzije sa.",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "Nouvo Testaman anglè katolik la apati Vulgate la; tradiktè yo te prete kèk nan mo li yo.",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "Yon rival katolik, poutan tradiktè yo te konsilte l e yo te pran kèk nan mo li yo ki soti nan latin.",
+  "Challoner's 1750 revision of the Douay-Rheims.": "Revizyon Challoner nan ane 1750 nan Douay-Rheims.",
+  "The KJV kept": "KJV la konsève",
+  "Its Hebrew and Greek kept, its English brought up to date": "Ebre li ak grèk li konsève, anglè li mete ajou",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "Revizyon lejè Noah Webster nan KJV la, ki mete mo ki te chanje sans yo nan anglè epòk li.",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "Li kenbe tèks KJV la, li chanje sèlman mo ki te vin pa klè oswa ki twonpe.",
+  "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.": "KJV Jay P. Green nan anglè modèn, apati menm ebre ak grèk la.",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "Li kenbe tèks de baz KJV la (Textus Receptus la ak mazorèt la) pandan l modènize anglè li.",
+  "The KJV in modern English, from the same Hebrew and Greek.": "KJV la nan anglè modèn, apati menm ebre ak grèk la.",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "Yon revizyon KJV la menm: menm ebre ak grèk, menm estrikti, ak lekti lòt tèks yo make sou kote paj la.",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "KJV la ak mo yo pa konprann ankò ranplase, verifye ak diksyonè Webster; apa de sa fòmilasyon li kenbe.",
+  "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.":
+    "Li kenbe tèks KJV la ak Textus Receptus li a, li chanje sèlman mo ki demode.",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "Tradui pa chapelen ak save nan tradisyon KJV la, apati Textus Receptus la ak tèks mazorèt la.",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "Yon nouvo tradiksyon ki kenbe ebre ak grèk KJV la ak anpil nan style fòmèl li.",
+  "The revision line": "Liy revizyon yo",
+  "Each revising the one before it, from older Greek manuscripts": "Chak yo revize sa ki te anvan l la, apati ansyen manyiskri grèk",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "Revizyon ofisyèl Britanik KJV la, apati ansyen manyiskri grèk (tèks Westcott ak Hort).",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "Premye revizyon ofisyèl KJV la. Nouvo Testaman li a te chanje anpil lekti pou swiv ansyen manyiskri, kidonk li kite Textus Receptus la.",
+  "The Revised Version's American edition, as literal as English allows.": "Edisyon ameriken Revised Version nan, litèral jan anglè pèmèt.",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "Li pote revizyon KJV la nan itilizasyon ameriken, e li se zansèt RSV, NASB, WEB ak Living Bible.",
+  "The ASV revised into modern English.": "ASV la revize nan anglè modèn.",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.":
+    "Li kontinye liy revizyon KJV la nan anglè modèn, atravè ASV ak RV.",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "RSV la revize pa yon komite ekumenik, ak lekti ki sòti nan Woulo Lanmè Mouri yo ak yon lang ki enklizif pou moun.",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "Nan liy revizyon KJV la atravè RSV; Bib ki pi itilize nan etid biblik.",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "RSV la revize, nan yon tradisyon litèral ki remonte atravè ASV ak RV jouk nan KJV la.",
+  "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.": "Dènye etap nan liy revizyon KJV la: KJV, RV, ASV, RSV, ESV.",
+  "From the American Standard": "Soti nan American Standard",
+  "Literal Bibles revised from the ASV": "Bib litèral revize apati ASV la",
+  "The ASV revised, keeping its word-for-word method.": "ASV la revize, ak kenbe metòd li mo pou mo.",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "Nan liy KJV la atravè ASV, men tradui apati tèks grèk kritik modèn nan olye de Textus Receptus la.",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "ASV la revize nan anglè modèn e mete nan domèn piblik; Nouvo Testaman li a swiv Tèks Majorite a.",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.":
+    "Yon desandan modèn KJV la atravè ASV, e lib pou kopye tankou KJV la.",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "NASB 1995 la revize nan The Master's Seminary, ki bay non diven an kòm Yahweh e ki tradui yon mo menm jan toupatou kote li kapab.",
+  "In the KJV's line through the ASV and the NASB.": "Nan liy KJV la atravè ASV ak NASB.",
+  "Literal, made afresh": "Litèral, fè nèf",
+  "Word-for-word translations independent of the KJV": "Tradiksyon mo pou mo ki endepandan de KJV la",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.":
+    "Tradiksyon mo pou mo Robert Young, ki kenbe tan ebre ak grèk yo.",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "Se pa yon revizyon KJV la men yon nouvo tradiksyon litèral, sitou apati Textus Receptus la; souvan yo itilize l pou verifye tan KJV la.",
+  "John Nelson Darby's literal translation from the best texts of his day.":
+    "Tradiksyon litèral John Nelson Darby apati pi bon tèks epòk li yo.",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "Yon nouvo tradiksyon, endepandan de KJV la, apati tèks grèk kritik ane 1800 yo.",
+  "New translations": "Nouvo tradiksyon",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "Fèt apati ebre ak grèk pa nouvo ekip, ant mo pou mo ak sans pou sans",
+  "A translation balancing word and meaning, made by an international team.":
+    "Yon tradiksyon ki balanse mo ak sans, fèt pa yon ekip entènasyonal.",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "Yon nouvo tradiksyon andeyò liy KJV la, apati tèks kritik modèn yo; altènativ ki pi lajman li pou KJV la.",
+  "The NIV in simpler words, for young and new readers.": "NIV la ak mo ki pi senp, pou jèn lektè ak nouvo lektè.",
+  "Simplified from the NIV, so outside the KJV's line.": "Senplifye apati NIV la, kidonk andeyò liy KJV la.",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "Yon nouvo tradiksyon pou Holman Bible Publishers, ki vize egzaktitid ak lizibilite ansanm.",
+  "A new translation outside the KJV's line, from the modern critical texts.":
+    "Yon nouvo tradiksyon andeyò liy KJV la, apati tèks kritik modèn yo.",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "New English Translation lan, ki te pibliye an premye sou entènèt, ak anviwon 60 000 nòt tradiktè ki eksplike chwa li yo.",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "Yon nouvo tradiksyon andeyò liy KJV la; nòt li yo souvan di kote ak poukisa li diferan de vèsyon ki pi ansyen yo.",
+  "A new translation using recent manuscript finds.": "Yon nouvo tradiksyon ki itilize dekouvèt manyiskri resan yo.",
+  "A translation of the original languages, put into the public domain in 2023.":
+    "Yon tradiksyon apati lang orijinal yo, ki te mete nan domèn piblik an 2023.",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "Yon nouvo tradiksyon andeyò liy KJV la; grèk li a pre tèks kritik modèn nan.",
+  "The HCSB revised and renamed.": "HCSB la revize e chanje non.",
+  "A revision of the HCSB, outside the KJV's line.": "Yon revizyon HCSB la, andeyò liy KJV la.",
+  "Plain English": "Anglè senp",
+  "Translated for meaning, in everyday words": "Tradui pou sans, ak mo chak jou",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "Parafraz Kenneth Taylor nan American Standard Version, ki te kòmanse pou pwòp pitit li yo.",
+  "A paraphrase of the ASV, so a distant descendant of the KJV's line.": "Yon parafraz ASV la, kidonk yon desandan byen lwen liy KJV la.",
+  "A meaning-for-meaning translation in plain, everyday English.": "Yon tradiksyon sans pou sans nan yon anglè senp, chak jou.",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "Li kase ak tradisyon KJV la, li tradui sans chak pasaj olye de mo pou mo.",
+  "Plain English written to be read aloud and understood at a first hearing.":
+    "Anglè senp ekri pou yo li l byen fò epi konprann li depi premye fwa yo tande l.",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "Andeyò liy KJV la; ekri pou yo tande l epi konprann li olye pou etid mo pou mo.",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "Living Bible la tradui ankò apati ebre ak grèk pa anviwon 90 save.",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "Li grandi apati parafraz ASV Living Bible la, men se yon tradiksyon apati lang orijinal yo.",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "Vèsyon Eugene Peterson nan Bib la nan lang chak jou pale ameriken an.",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "Yon parafraz apati ebre ak grèk, osi lwen metòd mo pou mo KJV la ke yon Bib anglè kapab ye.",
+  "1611 (text of 1769)": "1611 (tèks 1769)",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "Fèt pa anviwon 47 save nan sis konpayi, 1604–1611, apati edisyon ki anwo yo.",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "Authorised Version Legliz Angletè a. Tèks yo li jodi a se edisyon Oxford Benjamin Blayney nan ane 1769, ki te modènize òtograf edisyon 1611 la e korije erè enpresyon li yo.",
+  "Textus Receptus, the Greek the KJV follows": "Textus Receptus, grèk KJV la swiv",
+  "Majority Text, the Greek as most manuscripts give it": "Tèks Majorite, grèk jan pifò manyiskri bay li",
+  "the modern critical text, from the oldest manuscripts": "tèks kritik modèn nan, apati pi ansyen manyiskri yo",
 };
 
 export default ht;

@@ -1430,6 +1430,238 @@ const vi: Record<keyof typeof en, Entry> = {
     "← → hình ảnh · space tạm dừng · t chủ đề · w chữ (ngọn lửa không kèm chữ) · v các câu · c màu sắc · b nhịp điệu · r khởi động lại",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "⌘C hoặc Sao chép trên thanh công cụ câu Kinh Thánh. Tham chiếu và bản dịch luôn nằm ở dòng cuối.",
+  // KJV History (src/lang/en/kjv.ts)
+  "Manuscript traditions": "Các truyền thống bản chép tay",
+  "The handwritten copies behind the printed texts": "Những bản chép tay đứng sau các văn bản in",
+  "copies c. 900–1500": "các bản chép khoảng 900–1500",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "Cựu Ước tiếng Hê-bơ-rơ theo cách các nhà Masorete định rõ các chữ cái, nguyên âm và dấu nhấn. Cựu Ước của KJV theo bản này.",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "Cựu Ước của KJV được dịch từ bản này, qua Rabbinic Bible in. Khi Cựu Ước của KJV khác với Septuagint hay Vulgate, thường là vì nó theo bản văn Masoretic.",
+  "copies c. 400–1500": "các bản chép khoảng 400–1500",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "Tân Ước tiếng Hy Lạp như phần lớn các bản chép tay còn lại đã ghi. Các ấn bản tiếng Hy Lạp in vào thế kỷ 16 được làm từ một số ít bản chép Byzantine muộn.",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "Tân Ước của KJV dựa vào đó qua một khâu trung gian: Textus Receptus được in từ vài bản chép Byzantine. Phần lớn những chỗ KJV khác các bản dịch hiện đại là các cách đọc Byzantine.",
+  "Jerome, c. 382–405": "Jerome, khoảng 382–405",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "Bản Kinh Thánh tiếng Latinh của Hội Thánh phương Tây suốt một ngàn năm; các dịch giả đã tham khảo nó từ đầu đến cuối.",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "Các dịch giả đọc nó bên cạnh bản Hê-bơ-rơ và Hy Lạp, và nhiều từ của nó đến với KJV qua các bản Kinh Thánh tiếng Anh trước đó. Erasmus dùng nó để bù những chỗ thiếu trong bản Hy Lạp của mình, nên một vài cách đọc của Vulgate (những câu cuối sách Khải Huyền) có trong KJV.",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "Một ấn bản phê bình hiện đại của bản văn Jerome, không phải bản Clementine mà các dịch giả đã biết (bản này không có 1 Giăng 5:7 và Công vụ 8:37).",
+  "Greek, c. 250–100 BC": "tiếng Hy Lạp, khoảng 250–100 TCN",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "Cựu Ước tiếng Hy Lạp, được các sứ đồ trích dẫn. Được tham khảo cho những đoạn Hê-bơ-rơ khó.",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "Một chứng cứ thứ hai cho Cựu Ước: các dịch giả đối chiếu với nó ở những chỗ bản Hê-bơ-rơ tối nghĩa. Tân Ước thường trích Cựu Ước theo lời văn của nó, nên các câu trích trong KJV đôi khi khác với Cựu Ước của chính KJV.",
+  "Brenton's English translation (1844).": "Bản dịch tiếng Anh của Brenton (1844).",
+  "c. 100–700": "khoảng 100–700",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "Các bản diễn giải bằng tiếng Aram của bản Hê-bơ-rơ, được đọc trong nhà hội; được in trong các Rabbinic Bible và bản đa ngữ mà các dịch giả đã dùng.",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "Giúp các dịch giả với những từ Hê-bơ-rơ hiếm và cách hiểu của người Do Thái về những đoạn khó; họ có nó trong Rabbinic Bible và các bản đa ngữ.",
+  "c. 150–450": "khoảng 150–450",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "Một bản dịch tiếng Syriac thời đầu; Tân Ước của nó được in trong Antwerp Polyglot và bởi Tremellius (1569).",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "Một chứng cứ phụ cho Tân Ước, mà các dịch giả có thể đọc bằng tiếng Latinh trong ấn bản của Tremellius.",
+  "Printed editions the translators used": "Các ấn bản in mà các dịch giả đã dùng",
+  "On the desks of the six companies at Westminster, Oxford and Cambridge":
+    "Trên bàn làm việc của sáu nhóm tại Westminster, Oxford và Cambridge",
+  "Bomberg, 1524–25": "Bomberg, 1524–25",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "Ấn bản của Jacob ben Chayyim về bản văn Masoretic cùng các Targum: bản Kinh Thánh Hê-bơ-rơ chuẩn thời ấy.",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "Bản văn Hê-bơ-rơ mà các dịch giả đã dùng: Cựu Ước của KJV là bản dịch của ấn bản này hoặc một bản in lại của nó.",
+  "The same Masoretic text from the Leningrad and Aleppo Codices.": "Cùng bản văn Masoretic ấy, từ các Codex Leningrad và Aleppo.",
+  "Alcalá, 1514–17": "Alcalá, 1514–17",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "Tiếng Hê-bơ-rơ, Hy Lạp, Latinh và Aram trong các cột song song; Tân Ước tiếng Hy Lạp in đầu tiên.",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "Một trong những ấn bản tham khảo trên bàn các dịch giả: các cột song song cho phép họ so sánh cách đọc Hê-bơ-rơ, Hy Lạp và Latinh của một đoạn.",
+  "Plantin, 1569–72": "Plantin, 1569–72",
+  "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.": "Tiếng Hê-bơ-rơ, Hy Lạp, Latinh, các Targum và Tân Ước tiếng Syriac.",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "Cho các dịch giả Tân Ước tiếng Syriac và các Targum bên cạnh bản Hê-bơ-rơ và Hy Lạp, cùng một bản Latinh dịch từng chữ giúp hiểu ý nghĩa.",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "Tân Ước tiếng Hy Lạp được xuất bản đầu tiên, từ khoảng bảy bản chép tay Byzantine muộn; cội rễ của Textus Receptus.",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "Khởi đầu của bản văn Hy Lạp mà Tân Ước của KJV theo; các cách đọc như Công vụ 8:37 và những câu cuối sách Khải Huyền đến với KJV qua ông.",
+  "Stephanus' 1550 text, built on Erasmus'.": "Bản văn năm 1550 của Stephanus, dựa trên bản của Erasmus.",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "Ấn bản của Robert Estienne về bản văn của Erasmus, kèm các cách đọc từ những bản chép tay khác: Textus Receptus.",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "Ấn bản 1550 của ông là dạng Textus Receptus mà KJV thường được đem ra so sánh nhất, và ấn bản 1551 của ông đã cho Tân Ước hệ thống số câu mà KJV dùng.",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "Các bản hiệu đính Textus Receptus của Theodore Beza, bản văn Hy Lạp chính của các dịch giả.",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "Bản văn Hy Lạp mà KJV theo sát nhất: khi Beza khác Stephanus, KJV thường theo Beza.",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "Bản dựng lại phần Hy Lạp của KJV do Scrivener thực hiện năm 1894 (hiện ra dưới dạng các dị bản trong TR+, và σ trong INT+) theo Beza ở những chỗ KJV theo.",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "Một bản dịch Latinh theo Tin Lành từ bản Hê-bơ-rơ, kèm bản Latinh của Tremellius dịch từ Tân Ước tiếng Syriac.",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "Được tham khảo cho Cựu Ước, nhất là phần Latinh của nó cho những đoạn Hê-bơ-rơ khó; một số lời văn của KJV theo ý nghĩa của nó.",
+  "Rome, 1587": "Rome, 1587",
+  "The Septuagint printed from Codex Vaticanus.": "Bản Septuagint được in theo Codex Vaticanus.",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "Bản Septuagint in chuẩn thời ấy, dùng để đối chiếu Cựu Ước tiếng Hy Lạp với bản Hê-bơ-rơ.",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "Bản tiếng Anh của Brenton (1844) dịch một bản văn bắt nguồn từ bản Sixtine; bản Hy Lạp của Rahlfs (1935) cũng chủ yếu dựa vào Vaticanus.",
+  "The Vulgate as revised under Pope Clement VIII.": "Vulgate được hiệu đính dưới thời Giáo hoàng Clement VIII.",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "Vulgate như các dịch giả đã biết (1592), và bản Latinh đứng sau Tân Ước Rheims mà họ cũng tham khảo.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Một ấn bản phê bình hiện đại của Vulgate, không phải bản Clementine.",
+  "English Bibles before it": "Các bản Kinh Thánh tiếng Anh trước đó",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    "Quy tắc 1: theo Bishops' Bible, “sửa đổi càng ít càng tốt trong chừng mực lẽ thật của bản gốc cho phép”",
+  "NT 1526, Pentateuch 1530": "Tân Ước 1526, Ngũ Kinh 1530",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.":
+    "Tân Ước tiếng Anh đầu tiên dịch từ tiếng Hy Lạp; phần lớn lời văn của KJV là của ông.",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "Nguồn tiếng Anh chính của KJV: theo các ước tính phổ biến, hơn 80% lời văn Tân Ước của nó là của Tyndale, cùng phần lớn Ngũ Kinh.",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "Bản Kinh Thánh tiếng Anh in trọn bộ đầu tiên, phần lớn dựa vào Tyndale, bản Latinh và Luther.",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "Cho KJV nhiều cụm từ, và hoàn tất các sách Cựu Ước mà Tyndale không sống đủ lâu để dịch.",
+  "Tyndale's work completed with Coverdale's, by John Rogers.":
+    "Công trình của Tyndale được John Rogers hoàn tất cùng với công trình của Coverdale.",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "Đưa các sách Cựu Ước của Tyndale (từ Sáng Thế Ký đến 2 Sử Ký) vào dòng các bản Kinh Thánh tiếng Anh dẫn đến KJV.",
+  "The first English Bible authorised for the churches.": "Bản Kinh Thánh tiếng Anh đầu tiên được cho phép dùng trong các hội thánh.",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "Mở đầu dòng các bản Kinh Thánh chính thức của hội thánh mà Bishops' Bible rồi KJV tiếp nối.",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "Bản Kinh Thánh của những người Cải chánh, có chú thích; dịch từ bản Hê-bơ-rơ và bản Hy Lạp của Beza. Bản Kinh Thánh của Shakespeare và của những người Pilgrim.",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "KJV một phần được làm ra để thay thế nó. Các dịch giả dựa nhiều vào học thuật và lời văn của nó, nhưng bỏ đi các chú thích.",
+  "1568; 1602 edition": "1568; ấn bản 1602",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "Bản Kinh Thánh tiếng Anh chính thức; bản in năm 1602 là bản văn nền mà các dịch giả đã hiệu đính.",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "Về hình thức, KJV là bản hiệu đính của nó: các quy tắc của dịch giả bảo họ theo nó và chỉ sửa khi bản gốc đòi hỏi.",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "Tân Ước tiếng Anh của Công giáo dịch từ Vulgate; các dịch giả đã mượn một số từ của nó.",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "Một đối thủ Công giáo, nhưng các dịch giả vẫn tham khảo và lấy một số từ gốc Latinh của nó.",
+  "Challoner's 1750 revision of the Douay-Rheims.": "Bản hiệu đính năm 1750 của Challoner đối với Douay-Rheims.",
+  "The KJV kept": "KJV 得以保留",
+  "Its Hebrew and Greek kept, its English brought up to date": "Giữ nguyên Hê-bơ-rơ và Hy Lạp, cập nhật tiếng Anh",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "Bản hiệu đính nhẹ của Noah Webster đối với KJV, đưa những từ đã đổi nghĩa về tiếng Anh thời ông.",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "Giữ nguyên bản văn của KJV, chỉ đổi những từ đã trở nên khó hiểu hoặc gây hiểu lầm.",
+  "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.":
+    "KJV bằng tiếng Anh hiện đại của Jay P. Green, từ cùng bản Hê-bơ-rơ và Hy Lạp.",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "Giữ các bản văn nền của KJV (Textus Receptus và Masoretic) trong khi làm mới tiếng Anh của nó.",
+  "The KJV in modern English, from the same Hebrew and Greek.": "KJV bằng tiếng Anh hiện đại, từ cùng bản Hê-bơ-rơ và Hy Lạp.",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "Một bản hiệu đính của chính KJV: cùng bản Hê-bơ-rơ và Hy Lạp, cùng cấu trúc, với các cách đọc của những bản văn khác được ghi ở lề.",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "KJV với những từ không còn ai hiểu được đã thay đổi, đối chiếu với từ điển của Webster; lời văn còn lại được giữ nguyên.",
+  "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.":
+    "Giữ bản văn của KJV và Textus Receptus của nó, chỉ đổi những từ đã lỗi thời.",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "Do các tuyên úy và học giả dịch theo truyền thống KJV, từ Textus Receptus và bản văn Masoretic.",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "Một bản dịch mới giữ bản Hê-bơ-rơ và Hy Lạp của KJV và phần lớn văn phong trang trọng của nó.",
+  "The revision line": "Dòng hiệu đính",
+  "Each revising the one before it, from older Greek manuscripts": "Mỗi bản hiệu đính bản trước, theo các bản chép tay Hy Lạp xưa hơn",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "Bản hiệu đính chính thức của Anh đối với KJV, theo các bản chép tay Hy Lạp xưa hơn (bản văn của Westcott và Hort).",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "Bản hiệu đính chính thức đầu tiên của KJV. Tân Ước của nó đổi nhiều cách đọc để theo các bản chép tay xưa hơn, nên khác với Textus Receptus.",
+  "The Revised Version's American edition, as literal as English allows.":
+    "Ấn bản Mỹ của Revised Version, sát chữ đến mức tiếng Anh cho phép.",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "Đưa bản hiệu đính của KJV vào cách dùng của người Mỹ, và là tổ tiên của RSV, NASB, WEB và Living Bible.",
+  "The ASV revised into modern English.": "ASV được hiệu đính sang tiếng Anh hiện đại.",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.":
+    "Tiếp nối dòng hiệu đính của KJV bằng tiếng Anh hiện đại, qua ASV và RV.",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "RSV được một ủy ban liên giáo hội hiệu đính, có các cách đọc từ Các Cuộn Biển Chết và ngôn ngữ bao gồm khi nói về con người.",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "Thuộc dòng hiệu đính của KJV qua RSV; bản Kinh Thánh được dùng nhiều nhất trong nghiên cứu Kinh Thánh.",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "RSV được hiệu đính, theo truyền thống sát chữ đi ngược qua ASV và RV đến KJV.",
+  "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.":
+    "Bước mới nhất trong dòng hiệu đính của KJV: KJV, RV, ASV, RSV, ESV.",
+  "From the American Standard": "Từ American Standard",
+  "Literal Bibles revised from the ASV": "Các bản Kinh Thánh sát chữ được hiệu đính từ ASV",
+  "The ASV revised, keeping its word-for-word method.": "ASV được hiệu đính, giữ phương pháp từng chữ của nó.",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "Thuộc dòng KJV qua ASV, nhưng dịch từ bản văn Hy Lạp phê bình hiện đại thay vì Textus Receptus.",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "ASV được hiệu đính sang tiếng Anh hiện đại và đưa vào phạm vi công cộng; Tân Ước của nó theo Majority Text.",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.":
+    "Một hậu duệ hiện đại của KJV qua ASV, và được sao chép tự do như KJV.",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "NASB năm 1995 được hiệu đính tại The Master's Seminary, ghi danh Đức Chúa Trời là Yahweh và dịch một từ giống nhau ở mọi nơi có thể.",
+  "In the KJV's line through the ASV and the NASB.": "Thuộc dòng KJV qua ASV và NASB.",
+  "Literal, made afresh": "Sát chữ, dịch mới hoàn toàn",
+  "Word-for-word translations independent of the KJV": "Các bản dịch từng chữ độc lập với KJV",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.":
+    "Bản dịch từng chữ của Robert Young, giữ các thì của tiếng Hê-bơ-rơ và Hy Lạp.",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "Không phải bản hiệu đính của KJV mà là một bản dịch sát chữ mới, phần lớn từ Textus Receptus; thường được dùng để kiểm tra các thì trong KJV.",
+  "John Nelson Darby's literal translation from the best texts of his day.":
+    "Bản dịch sát chữ của John Nelson Darby từ những bản văn tốt nhất thời ông.",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "Một bản dịch mới, độc lập với KJV, từ các bản văn Hy Lạp phê bình của thế kỷ 19.",
+  "New translations": "Các bản dịch mới",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "Được các nhóm mới dịch từ bản Hê-bơ-rơ và Hy Lạp, nằm giữa dịch từng chữ và dịch từng ý",
+  "A translation balancing word and meaning, made by an international team.":
+    "Một bản dịch cân bằng giữa chữ và ý, do một nhóm quốc tế thực hiện.",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "Một bản dịch mới nằm ngoài dòng KJV, từ các bản văn phê bình hiện đại; bản thay thế KJV được đọc rộng rãi nhất.",
+  "The NIV in simpler words, for young and new readers.": "NIV bằng những từ đơn giản hơn, dành cho độc giả trẻ và người mới.",
+  "Simplified from the NIV, so outside the KJV's line.": "Được đơn giản hóa từ NIV, nên nằm ngoài dòng KJV.",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "Một bản dịch mới cho Holman Bible Publishers, nhắm đến vừa chính xác vừa dễ đọc.",
+  "A new translation outside the KJV's line, from the modern critical texts.":
+    "Một bản dịch mới nằm ngoài dòng KJV, từ các bản văn phê bình hiện đại.",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "New English Translation, lúc đầu được xuất bản trực tuyến, với khoảng 60.000 chú thích của dịch giả giải thích những lựa chọn của mình.",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "Một bản dịch mới nằm ngoài dòng KJV; các chú thích của nó thường cho biết nó khác các bản cũ ở đâu và vì sao.",
+  "A new translation using recent manuscript finds.": "Một bản dịch mới dùng những phát hiện bản chép tay gần đây.",
+  "A translation of the original languages, put into the public domain in 2023.":
+    "Một bản dịch từ các ngôn ngữ gốc, được đưa vào phạm vi công cộng năm 2023.",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "Một bản dịch mới nằm ngoài dòng KJV; bản Hy Lạp của nó gần với bản văn phê bình hiện đại.",
+  "The HCSB revised and renamed.": "HCSB được hiệu đính và đổi tên.",
+  "A revision of the HCSB, outside the KJV's line.": "Một bản hiệu đính của HCSB, nằm ngoài dòng KJV.",
+  "Plain English": "Tiếng Anh giản dị",
+  "Translated for meaning, in everyday words": "Dịch theo ý nghĩa, bằng từ ngữ hằng ngày",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "Bản diễn ý của Kenneth Taylor dựa trên American Standard Version, bắt đầu làm cho các con của ông.",
+  "A paraphrase of the ASV, so a distant descendant of the KJV's line.": "Một bản diễn ý của ASV, nên là hậu duệ xa của dòng KJV.",
+  "A meaning-for-meaning translation in plain, everyday English.": "Một bản dịch từng ý bằng tiếng Anh giản dị, hằng ngày.",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "Tách khỏi truyền thống KJV, dịch ý nghĩa của từng đoạn thay vì từng chữ.",
+  "Plain English written to be read aloud and understood at a first hearing.":
+    "Tiếng Anh giản dị được viết để đọc to và hiểu ngay lần nghe đầu tiên.",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "Nằm ngoài dòng KJV; được viết để nghe và hiểu, chứ không để nghiên cứu từng chữ.",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "Living Bible được khoảng 90 học giả dịch lại từ bản Hê-bơ-rơ và Hy Lạp.",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "Phát triển từ bản diễn ý ASV của Living Bible, nhưng là bản dịch từ các ngôn ngữ gốc.",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "Bản chuyển Kinh Thánh sang lối nói hằng ngày của người Mỹ do Eugene Peterson thực hiện.",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "Một bản diễn ý từ tiếng Hê-bơ-rơ và Hy Lạp, xa phương pháp từng chữ của KJV đến mức một bản Kinh Thánh tiếng Anh có thể xa.",
+  "1611 (text of 1769)": "1611 (bản văn năm 1769)",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "Do khoảng 47 học giả trong sáu nhóm thực hiện, 1604–1611, từ các ấn bản kể trên.",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "Authorised Version của Giáo hội Anh. Bản văn đọc ngày nay là ấn bản Oxford năm 1769 của Benjamin Blayney, đã hiện đại hóa chính tả của bản 1611 và sửa các lỗi in.",
+  "Textus Receptus, the Greek the KJV follows": "Textus Receptus, bản Hy Lạp mà KJV theo",
+  "Majority Text, the Greek as most manuscripts give it": "Majority Text, bản Hy Lạp như phần lớn các bản chép tay ghi",
+  "the modern critical text, from the oldest manuscripts": "bản văn phê bình hiện đại, từ các bản chép tay cổ nhất",
 };
 
 export default vi;

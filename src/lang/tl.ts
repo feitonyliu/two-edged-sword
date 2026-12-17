@@ -1443,6 +1443,242 @@ const tl: Record<keyof typeof en, Entry> = {
     "← → mga larawan · space i-pause · t tema · w mga salita (walang flames) · v mga talata · c mga kulay · b beat · r i-restart",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "⌘C o Kopyahin sa toolbar ng talata. Palaging nalalagay sa huling linya ang reference at salin.",
+  // KJV History (src/lang/en/kjv.ts)
+  "Manuscript traditions": "Mga tradisyon ng manuskrito",
+  "The handwritten copies behind the printed texts": "Ang mga kopyang isinulat-kamay sa likod ng mga nakalimbag na teksto",
+  "copies c. 900–1500": "mga kopya c. 900–1500",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "Ang Lumang Tipan sa Hebreo ayon sa pagkakatakda ng mga Masorete sa mga titik, patinig at tuldik nito. Sinusunod ito ng Lumang Tipan ng KJV.",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "Ang Lumang Tipan ng KJV ay isinalin mula rito, sa pamamagitan ng nakalimbag na Rabbinic Bible. Kapag iba ang Lumang Tipan ng KJV sa Septuagint o sa Vulgate, kadalasan ay sinusunod nito ang tekstong Masoretiko.",
+  "copies c. 400–1500": "mga kopya c. 400–1500",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "Ang Bagong Tipan sa Griyego ayon sa ibinibigay ng karamihan sa mga manuskritong nananatili. Ang mga nakalimbag na edisyong Griyego noong 1500s ay ginawa mula sa iilang kopyang Byzantine na huli na.",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "Nakasalalay ang Bagong Tipan ng KJV dito nang may isang pagitan: ang Textus Receptus ay inilimbag mula sa ilang kopyang Byzantine. Karamihan sa mga lugar na iba ang KJV sa makabagong salin ay mga basang Byzantine.",
+  "Jerome, c. 382–405": "Jerome, c. 382–405",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "Ang Bibliyang Latin ng simbahan sa Kanluran sa loob ng isang libong taon; sumangguni rito ang mga tagasalin sa buong gawain.",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "Binasa ito ng mga tagasalin kasabay ng Hebreo at Griyego, at maraming salita nito ang nakarating sa KJV sa pamamagitan ng mas naunang mga Bibliyang Ingles. Ginamit ito ni Erasmus upang punan ang mga puwang sa kaniyang Griyego, kaya may ilang basa ng Vulgate (ang mga huling talata ng Pahayag) na nasa KJV.",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "Isang makabagong kritikal na edisyon ng teksto ni Jerome, hindi ang Clementine na kilala ng mga tagasalin (wala rito ang 1 Juan 5:7 at Gawa 8:37).",
+  "Greek, c. 250–100 BC": "Griyego, c. 250–100 BC",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "Ang Lumang Tipan sa Griyego, na sinipi ng mga apostol. Sinangguni para sa mahihirap na bahagi sa Hebreo.",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "Ikalawang saksi sa Lumang Tipan: sinuri ito ng mga tagasalin kung saan malabo ang Hebreo. Madalas sipiin ng Bagong Tipan ang Luma sa mga salita nito, kaya ang mga sipi sa KJV ay minsang naiiba sa sarili nitong Lumang Tipan.",
+  "Brenton's English translation (1844).": "Ang salin sa Ingles ni Brenton (1844).",
+  "c. 100–700": "c. 100–700",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "Mga paliwanag na salin sa Aramaiko ng Hebreo na binabasa sa sinagoga; nakalimbag sa mga Rabbinic Bible at polyglot na ginamit ng mga tagasalin.",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "Tumulong sa mga tagasalin sa mga bihirang salitang Hebreo at sa pagbasa ng mga Judio sa mahihirap na bahagi; mayroon sila nito sa Rabbinic Bible at sa mga polyglot.",
+  "c. 150–450": "c. 150–450",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "Isang sinaunang salin sa Siriaco; ang Bagong Tipan nito ay inilimbag sa Antwerp Polyglot at ni Tremellius (1569).",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "Isang maliit na saksi para sa Bagong Tipan, na mababasa ng mga tagasalin sa Latin sa edisyon ni Tremellius.",
+  "Printed editions the translators used": "Mga nakalimbag na edisyong ginamit ng mga tagasalin",
+  "On the desks of the six companies at Westminster, Oxford and Cambridge":
+    "Sa mga mesa ng anim na pangkat sa Westminster, Oxford at Cambridge",
+  "Bomberg, 1524–25": "Bomberg, 1524–25",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "Ang edisyon ni Jacob ben Chayyim ng tekstong Masoretiko kasama ang mga Targum: ang karaniwang Bibliyang Hebreo noong panahong iyon.",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "Ang tekstong Hebreo na pinagtrabahuhan ng mga tagasalin: ang Lumang Tipan ng KJV ay salin ng edisyong ito o ng isang muling limbag nito.",
+  "The same Masoretic text from the Leningrad and Aleppo Codices.": "Ang parehong tekstong Masoretiko mula sa Leningrad at Aleppo Codex.",
+  "Alcalá, 1514–17": "Alcalá, 1514–17",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "Hebreo, Griyego, Latin at Aramaiko sa magkatabing hanay; ang unang nakalimbag na Bagong Tipan sa Griyego.",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "Isa sa mga edisyong sanggunian sa mesa ng mga tagasalin: sa magkatabing hanay nito ay naihambing nila ang mga basang Hebreo, Griyego at Latin ng isang talata.",
+  "Plantin, 1569–72": "Plantin, 1569–72",
+  "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.":
+    "Hebreo, Griyego, Latin, ang mga Targum at ang Bagong Tipan sa Siriaco.",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "Ibinigay sa mga tagasalin ang Bagong Tipan sa Siriaco at ang mga Targum katabi ng Hebreo at Griyego, kasama ang Latin na salita-por-salita na tumulong sa pag-unawa sa kahulugan.",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "Ang unang nailathalang Bagong Tipan sa Griyego, mula sa mga pitong manuskritong Byzantine na huli na; ang ugat ng Textus Receptus.",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "Ang simula ng tekstong Griyego na sinusunod ng Bagong Tipan ng KJV; ang mga basang tulad ng Gawa 8:37 at ng mga huling talata ng Pahayag ay nakarating sa KJV sa pamamagitan niya.",
+  "Stephanus' 1550 text, built on Erasmus'.": "Ang teksto ni Stephanus noong 1550, na itinayo sa kay Erasmus.",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "Ang edisyon ni Robert Estienne ng teksto ni Erasmus na may mga basa mula sa ibang manuskrito: ang Textus Receptus.",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "Ang kaniyang edisyon noong 1550 ang anyo ng Textus Receptus na pinakamadalas ihambing sa KJV, at ang kaniyang edisyon noong 1551 ang nagbigay sa Bagong Tipan ng mga bilang ng talatang ginagamit ng KJV.",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "Ang mga rebisyon ni Theodore Beza sa Textus Receptus, ang pangunahing tekstong Griyego ng mga tagasalin.",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "Ang tekstong Griyego na pinakamalapit na sinusunod ng KJV: kapag iba si Beza kay Stephanus, karaniwang kay Beza sumasama ang KJV.",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "Ang muling pagbuo ni Scrivener noong 1894 sa Griyego ng KJV (ipinapakita bilang mga baryante sa TR+, at σ sa INT+) ay sumusunod kay Beza kung saan sumusunod ang KJV.",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "Isang salin sa Latin ng mga Protestante mula sa Hebreo, kasama ang Latin ni Tremellius ng Bagong Tipan sa Siriaco.",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "Sinangguni para sa Lumang Tipan, lalo na ang Latin nito ng mahihirap na Hebreo; may ilang pananalita ng KJV na sumusunod sa kahulugan nito.",
+  "Rome, 1587": "Roma, 1587",
+  "The Septuagint printed from Codex Vaticanus.": "Ang Septuagint na inilimbag mula sa Codex Vaticanus.",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "Ang karaniwang nakalimbag na Septuagint noong panahong iyon, ginamit upang ihambing ang Lumang Tipan sa Griyego sa Hebreo.",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "Ang Ingles ni Brenton (1844) ay nagsasalin ng tekstong nagmula sa Sixtine; ang Griyego ni Rahlfs (1935) ay nakasalig din higit sa lahat sa Vaticanus.",
+  "The Vulgate as revised under Pope Clement VIII.": "Ang Vulgate na binago sa ilalim ni Papa Clement VIII.",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "Ang Vulgate na kilala ng mga tagasalin (1592), at ang Latin sa likod ng Bagong Tipan ng Rheims na sinangguni rin nila.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Isang makabagong kritikal na edisyon ng Vulgate, hindi ang Clementine.",
+  "English Bibles before it": "Mga Bibliyang Ingles bago nito",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    "Tuntunin 1: sundin ang Bishops' Bible, “nang kasing-kaunti ang pagbabago hangga't pinahihintulutan ng katotohanan ng orihinal”",
+  "NT 1526, Pentateuch 1530": "Bagong Tipan 1526, Pentateuco 1530",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.":
+    "Ang unang Bagong Tipan sa Ingles mula sa Griyego; marami sa pananalita ng KJV ay sa kaniya.",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "Ang pangunahing pinagmulang Ingles ng KJV: ayon sa karaniwang tantiya, mahigit 80% ng pananalita ng Bagong Tipan nito ay kay Tyndale, at marami rin sa Pentateuco nito.",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "Ang unang kumpletong nakalimbag na Bibliyang Ingles, higit na mula kay Tyndale, sa Latin at kay Luther.",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "Nagbigay sa KJV ng maraming parirala, at tinapos ang mga aklat ng Lumang Tipan na hindi na naisalin ni Tyndale bago siya namatay.",
+  "Tyndale's work completed with Coverdale's, by John Rogers.":
+    "Ang gawa ni Tyndale na kinumpleto ni John Rogers kasama ang gawa ni Coverdale.",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "Dinala ang mga aklat ng Lumang Tipan ni Tyndale (Genesis hanggang 2 Cronica) sa hanay ng mga Bibliyang Ingles na humahantong sa KJV.",
+  "The first English Bible authorised for the churches.": "Ang unang Bibliyang Ingles na pinahintulutan para sa mga iglesia.",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "Pinasimulan ang hanay ng mga opisyal na Bibliya ng simbahan na ipinagpatuloy ng Bishops' Bible at pagkatapos ay ng KJV.",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "Ang Bibliya ng mga Repormador, na may mga tala; mula sa Hebreo at sa Griyego ni Beza. Ang Bibliya ni Shakespeare at ng mga Pilgrim.",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "Bahagyang itinakda ang KJV na palitan ito. Malaki ang ginamit ng mga tagasalin sa karunungan at pananalita nito, ngunit iniwan ang mga tala nito.",
+  "1568; 1602 edition": "1568; edisyong 1602",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "Ang opisyal na Bibliyang Ingles; ang paglilimbag noong 1602 ang batayang tekstong binago ng mga tagasalin.",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "Pormal na rebisyon nito ang KJV: sinabi ng mga tuntunin ng mga tagasalin na sundin ito at baguhin lamang kung kailangan ng orihinal.",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "Ang Bagong Tipan sa Ingles ng mga Katoliko mula sa Vulgate; humiram ang mga tagasalin ng ilang salita nito.",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "Katolikong karibal, ngunit sinangguni pa rin ito ng mga tagasalin at kinuha ang ilan sa mga salita nitong hango sa Latin.",
+  "Challoner's 1750 revision of the Douay-Rheims.": "Ang rebisyon ni Challoner noong 1750 sa Douay-Rheims.",
+  "The KJV kept": "Ang pinanatili ng KJV",
+  "Its Hebrew and Greek kept, its English brought up to date": "Pinanatili ang Hebreo at Griyego nito, ginawang makabago ang Ingles nito",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "Magaang rebisyon ni Noah Webster sa KJV, na inilagay sa Ingles ng kaniyang panahon ang mga salitang nag-iba ng kahulugan.",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "Pinananatili ang teksto ng KJV, binabago lamang ang mga salitang naging malabo o nakalilinlang.",
+  "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.":
+    "Ang KJV sa makabagong Ingles ni Jay P. Green, mula sa parehong Hebreo at Griyego.",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "Pinananatili ang mga tekstong pinagbabatayan ng KJV (ang Textus Receptus at ang Masoretiko) habang ginagawang makabago ang Ingles nito.",
+  "The KJV in modern English, from the same Hebrew and Greek.": "Ang KJV sa makabagong Ingles, mula sa parehong Hebreo at Griyego.",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "Isang rebisyon ng mismong KJV: parehong Hebreo at Griyego, parehong istruktura, na may mga basa ng ibang teksto na nakatala sa gilid.",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "Ang KJV na pinalitan ang mga salitang hindi na naiintindihan, sinuri laban sa diksiyonaryo ni Webster; pinanatili ang iba pa nitong pananalita.",
+  "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.":
+    "Pinananatili ang teksto ng KJV at ang Textus Receptus nito, binabago lamang ang mga lipas nang salita.",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "Isinalin ng mga kapelyan at iskolar sa tradisyon ng KJV, mula sa Textus Receptus at sa tekstong Masoretiko.",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "Isang bagong salin na nagpapanatili sa Hebreo at Griyego ng KJV at sa malaking bahagi ng pormal na estilo nito.",
+  "The revision line": "Ang hanay ng rebisyon",
+  "Each revising the one before it, from older Greek manuscripts":
+    "Bawat isa ay nagbabago sa nauna rito, mula sa mas matatandang manuskritong Griyego",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "Ang opisyal na rebisyong Britaniko ng KJV, mula sa mas matatandang manuskritong Griyego (ang teksto nina Westcott at Hort).",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "Ang unang opisyal na rebisyon ng KJV. Maraming binago ang Bagong Tipan nito upang sundin ang mas matatandang manuskrito, kaya lumilihis ito sa Textus Receptus.",
+  "The Revised Version's American edition, as literal as English allows.":
+    "Ang edisyong Amerikano ng Revised Version, na literal hangga't pinahihintulutan ng Ingles.",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "Dinadala ang rebisyon ng KJV sa gamit na Amerikano, at ninuno ng RSV, NASB, WEB at ng Living Bible.",
+  "The ASV revised into modern English.": "Ang ASV na binago sa makabagong Ingles.",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.":
+    "Ipinagpapatuloy ang hanay ng mga rebisyon ng KJV sa makabagong Ingles, sa pamamagitan ng ASV at ng RV.",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "Ang RSV na binago ng isang ekumenikal na lupon, na may mga basa mula sa Dead Sea Scrolls at wikang inklusibo para sa mga tao.",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "Nasa hanay ng mga rebisyon ng KJV sa pamamagitan ng RSV; ang Bibliyang pinakamadalas gamitin sa pag-aaral ng Bibliya.",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "Ang RSV na binago, sa tradisyong literal na umaabot sa pamamagitan ng ASV at ng RV hanggang sa KJV.",
+  "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.":
+    "Ang pinakabagong hakbang sa hanay ng mga rebisyon ng KJV: KJV, RV, ASV, RSV, ESV.",
+  "From the American Standard": "Mula sa American Standard",
+  "Literal Bibles revised from the ASV": "Mga literal na Bibliyang binago mula sa ASV",
+  "The ASV revised, keeping its word-for-word method.": "Ang ASV na binago, na pinananatili ang paraan nitong salita-por-salita.",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "Nasa hanay ng KJV sa pamamagitan ng ASV, ngunit isinalin mula sa makabagong kritikal na tekstong Griyego sa halip na sa Textus Receptus.",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "Ang ASV na binago sa makabagong Ingles at inilagay sa public domain; ang Bagong Tipan nito ay sumusunod sa Majority Text.",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.":
+    "Isang makabagong inapo ng KJV sa pamamagitan ng ASV, at malayang kopyahin tulad ng KJV.",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "Ang NASB ng 1995 na binago sa The Master's Seminary, na ibinibigay ang pangalan ng Diyos bilang Yahweh at isinasaling magkapareho ang isang salita saanman maaari.",
+  "In the KJV's line through the ASV and the NASB.": "Nasa hanay ng KJV sa pamamagitan ng ASV at ng NASB.",
+  "Literal, made afresh": "Literal, ginawang muli",
+  "Word-for-word translations independent of the KJV": "Mga salin na salita-por-salita na hiwalay sa KJV",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.":
+    "Ang salin ni Robert Young na salita-por-salita, na pinananatili ang mga panahunan ng Hebreo at Griyego.",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "Hindi rebisyon ng KJV kundi bagong literal na salin, karamihan mula sa Textus Receptus; madalas gamitin upang suriin ang mga panahunan ng KJV.",
+  "John Nelson Darby's literal translation from the best texts of his day.":
+    "Ang literal na salin ni John Nelson Darby mula sa pinakamahuhusay na teksto ng kaniyang panahon.",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "Isang bagong salin, hiwalay sa KJV, mula sa mga kritikal na tekstong Griyego noong 1800s.",
+  "New translations": "Mga bagong salin",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "Ginawa mula sa Hebreo at Griyego ng mga bagong pangkat, sa pagitan ng salita-por-salita at kahulugan-por-kahulugan",
+  "A translation balancing word and meaning, made by an international team.":
+    "Isang salin na nagbabalanse ng salita at kahulugan, gawa ng isang pandaigdigang pangkat.",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "Isang bagong salin sa labas ng hanay ng KJV, mula sa makabagong kritikal na teksto; ang pinakamalawak na binabasang alternatibo sa KJV.",
+  "The NIV in simpler words, for young and new readers.":
+    "Ang NIV sa mas simpleng mga salita, para sa mga batang mambabasa at mga baguhan.",
+  "Simplified from the NIV, so outside the KJV's line.": "Pinasimple mula sa NIV, kaya nasa labas ng hanay ng KJV.",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "Isang bagong salin para sa Holman Bible Publishers, na naglalayong maging tumpak at madaling basahin nang sabay.",
+  "A new translation outside the KJV's line, from the modern critical texts.":
+    "Isang bagong salin sa labas ng hanay ng KJV, mula sa makabagong kritikal na teksto.",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "Ang New English Translation, unang inilathala online, na may humigit-kumulang 60,000 tala ng mga tagasalin na nagpapaliwanag sa kanilang mga pinili.",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "Isang bagong salin sa labas ng hanay ng KJV; madalas sabihin ng mga tala nito kung saan at bakit ito naiiba sa mas matatandang salin.",
+  "A new translation using recent manuscript finds.": "Isang bagong salin na gumagamit ng mga kamakailang natuklasang manuskrito.",
+  "A translation of the original languages, put into the public domain in 2023.":
+    "Isang salin mula sa orihinal na mga wika, na inilagay sa public domain noong 2023.",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "Isang bagong salin sa labas ng hanay ng KJV; ang Griyego nito ay malapit sa makabagong kritikal na teksto.",
+  "The HCSB revised and renamed.": "Ang HCSB na binago at pinalitan ng pangalan.",
+  "A revision of the HCSB, outside the KJV's line.": "Isang rebisyon ng HCSB, sa labas ng hanay ng KJV.",
+  "Plain English": "Payak na Ingles",
+  "Translated for meaning, in everyday words": "Isinalin ayon sa kahulugan, sa pang-araw-araw na salita",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "Ang paraphrase ni Kenneth Taylor ng American Standard Version, na sinimulan para sa sarili niyang mga anak.",
+  "A paraphrase of the ASV, so a distant descendant of the KJV's line.": "Isang paraphrase ng ASV, kaya malayong inapo ng hanay ng KJV.",
+  "A meaning-for-meaning translation in plain, everyday English.":
+    "Isang salin na kahulugan-por-kahulugan sa payak at pang-araw-araw na Ingles.",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "Humihiwalay sa tradisyon ng KJV, isinasalin ang kahulugan ng bawat talata sa halip na salita-por-salita.",
+  "Plain English written to be read aloud and understood at a first hearing.":
+    "Payak na Ingles na isinulat upang basahin nang malakas at maunawaan sa unang dinig.",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "Sa labas ng hanay ng KJV; isinulat upang pakinggan at maunawaan sa halip na para sa pag-aaral na salita-por-salita.",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "Ang Living Bible na isinalin muli mula sa Hebreo at Griyego ng humigit-kumulang 90 iskolar.",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "Lumago mula sa paraphrase ng Living Bible sa ASV, ngunit isa itong salin mula sa orihinal na mga wika.",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "Ang pagsasalin ni Eugene Peterson ng Bibliya sa pang-araw-araw na wika ng mga Amerikano.",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "Isang paraphrase mula sa Hebreo at Griyego, kasinlayo ng paraan ng KJV na salita-por-salita hangga't maaabot ng isang Bibliyang Ingles.",
+  "1611 (text of 1769)": "1611 (teksto ng 1769)",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "Ginawa ng humigit-kumulang 47 iskolar sa anim na pangkat, 1604–1611, mula sa mga edisyong nasa itaas.",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "Ang Authorised Version ng Church of England. Ang tekstong binabasa ngayon ay ang edisyong Oxford ni Benjamin Blayney noong 1769, na ginawang makabago ang baybay ng 1611 at itinama ang mga mali nito sa paglilimbag.",
+  "Textus Receptus, the Greek the KJV follows": "Textus Receptus, ang Griyegong sinusunod ng KJV",
+  "Majority Text, the Greek as most manuscripts give it": "Majority Text, ang Griyego ayon sa ibinibigay ng karamihan sa mga manuskrito",
+  "the modern critical text, from the oldest manuscripts": "ang makabagong kritikal na teksto, mula sa pinakamatatandang manuskrito",
 };
 
 export default tl;

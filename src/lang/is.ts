@@ -1426,6 +1426,234 @@ const is: Record<keyof typeof en, Entry> = {
     "← → myndir · space hlé · t þema · w texti (án eldslogna) · v vers · c litir · b taktur · r endurræsa",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "⌘C eða Afrita á verkfærasjá versins. Tilvísunin og þýðingin fara alltaf á síðasta línu.",
+  // KJV History (src/lang/en/kjv.ts)
+  "Manuscript traditions": "Handritahefðir",
+  "The handwritten copies behind the printed texts": "Handskrifuðu afritin að baki prentuðu textunum",
+  "copies c. 900–1500": "afrit um 900–1500",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "Hebreska Gamla testamentið eins og masóretarnir festu stafi þess, sérhljóða og áherslumerki. Gamla testamenti KJV fylgir því.",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "Gamla testamenti KJV er þýtt úr því, í gegnum prentuðu Rabbinic Bible. Þar sem Gamla testamenti KJV víkur frá Septuagint eða Vulgate fylgir það yfirleitt masóretatextanum.",
+  "copies c. 400–1500": "afrit um 400–1500",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "Gríska Nýja testamentið eins og flest varðveitt handrit gefa það. Prentuðu grísku útgáfurnar á 16. öld voru gerðar eftir örfáum síðbýsönskum afritum.",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "Nýja testamenti KJV byggist á því óbeint: Textus Receptus var prentaður eftir fáeinum býsönskum afritum. Flestir staðir þar sem KJV víkur frá nútímaþýðingum eru býsönsk lesbrigði.",
+  "Jerome, c. 382–405": "Híerónýmus, um 382–405",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "Latneska Biblía vestrænu kirkjunnar í þúsund ár; þýðendurnir höfðu hana til hliðsjónar allan tímann.",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "Þýðendurnir lásu hana við hlið hebresku og grísku, og mörg orð hennar bárust í KJV með fyrri enskum biblíum. Erasmus notaði hana til að fylla í eyður í grískum texta sínum, svo nokkur lesbrigði úr Vulgate (síðustu vers Opinberunarbókarinnar) eru í KJV.",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "Gagnrýnin nútímaútgáfa af texta Híerónýmusar, ekki Clementine sem þýðendurnir þekktu (hana vantar 1Jóh 5:7 og Post 8:37).",
+  "Greek, c. 250–100 BC": "Gríska, um 250–100 f.Kr.",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "Gríska Gamla testamentið, sem postularnir vitna í. Haft til hliðsjónar við erfiða hebreska kafla.",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "Annað vitni um Gamla testamentið: þýðendurnir bára sig saman við hana þar sem hebreskan var óljós. Nýja testamentið vitnar oft í hið gamla í orðalagi hennar, svo tilvitnanir KJV víkja stundum frá eigin Gamla testamenti hennar.",
+  "Brenton's English translation (1844).": "Ensk þýðing Brentons (1844).",
+  "c. 100–700": "um 100–700",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "Arameískar umritanir á hebreska textanum sem lesnar voru í samkunduhúsinu; prentaðar í Rabbinic Bibles og margmála biblíum sem þýðendurnir notuðu.",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "Hjálpuðu þýðendunum með sjaldgæf hebresk orð og skilning Gyðinga á erfiðum köflum; þeir höfðu þau í Rabbinic Bible og margmála biblíunum.",
+  "c. 150–450": "um 150–450",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "Snemmbúin sýrlensk þýðing; Nýja testamenti hennar var prentað í Antwerp Polyglot og af Tremellius (1569).",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "Aukavitni um Nýja testamentið, sem þýðendurnir gátu lesið á latínu í útgáfu Tremelliusar.",
+  "Printed editions the translators used": "Prentaðar útgáfur sem þýðendurnir notuðu",
+  "On the desks of the six companies at Westminster, Oxford and Cambridge": "Á borðum flokkanna sex í Westminster, Oxford og Cambridge",
+  "Bomberg, 1524–25": "Bomberg, 1524–25",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "Útgáfa Jacobs ben Chayyims af masóretatextanum með Targums: hefðbundin hebresk biblía þess tíma.",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "Hebreski textinn sem þýðendurnir unnu eftir: Gamla testamenti KJV er þýðing á þessari útgáfu eða endurprentun hennar.",
+  "The same Masoretic text from the Leningrad and Aleppo Codices.": "Sami masóretatexti eftir Leningrad- og Aleppo-kódexunum.",
+  "Alcalá, 1514–17": "Alcalá, 1514–17",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "Hebreska, gríska, latína og arameíska í samhliða dálkum; fyrsta prentaða gríska Nýja testamentið.",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "Ein af uppflettiútgáfunum á borðum þýðendanna: samhliða dálkarnir gerðu þeim kleift að bera saman hebresk, grísk og latnesk lesbrigði kafla.",
+  "Plantin, 1569–72": "Plantin, 1569–72",
+  "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.": "Hebreska, gríska, latína, Targums og sýrlenska Nýja testamentið.",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "Gaf þýðendunum sýrlenska Nýja testamentið og Targums við hlið hebresku og grísku, með orð-fyrir-orð latínu sem hjálpaði við merkinguna.",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "Fyrsta útgefna gríska Nýja testamentið, eftir um sjö síðbýsönskum handritum; rót Textus Receptus.",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "Upphaf gríska textans sem Nýja testamenti KJV fylgir; lesbrigði eins og Post 8:37 og síðustu vers Opinberunarbókarinnar bárust í KJV í gegnum hann.",
+  "Stephanus' 1550 text, built on Erasmus'.": "Texti Stephanusar frá 1550, byggður á texta Erasmusar.",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "Útgáfa Roberts Estienne á texta Erasmusar með lesbrigðum úr öðrum handritum: Textus Receptus.",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "Útgáfa hans frá 1550 er sú mynd Textus Receptus sem KJV er oftast borin saman við, og útgáfa hans frá 1551 gaf Nýja testamentinu versanúmerin sem KJV notar.",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "Endurskoðanir Theodors Beza á Textus Receptus, aðalgríski texti þýðendanna.",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "Gríski textinn sem KJV fylgir næst: þar sem Beza víkur frá Stephanusi fylgir KJV yfirleitt Beza.",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "Endurgerð Scriveners frá 1894 á grísku KJV (sýnd sem afbrigði í TR+, og σ í INT+) fylgir Beza þar sem KJV gerir það.",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "Latnesk mótmælendaþýðing úr hebresku, með latínu Tremelliusar af sýrlenska Nýja testamentinu.",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "Höfð til hliðsjónar við Gamla testamentið, einkum latína hennar á erfiðri hebresku; sum orðun KJV fylgir merkingu hennar.",
+  "Rome, 1587": "Róm, 1587",
+  "The Septuagint printed from Codex Vaticanus.": "Septuagint prentuð eftir Codex Vaticanus.",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "Hin prentaða staðal-Septuagint þess tíma, notuð til að bera gríska Gamla testamentið saman við það hebreska.",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "Enska Brentons (1844) þýðir texta sem er kominn af Sixtine; gríski texti Rahlfs (1935) byggist einnig aðallega á Vaticanus.",
+  "The Vulgate as revised under Pope Clement VIII.": "Vulgate eins og hún var endurskoðuð undir stjórn Klemens VIII páfa.",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "Vulgate eins og þýðendurnir þekktu hana (1592), og latínan að baki Rheims New Testament sem þeir höfðu einnig til hliðsjónar.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Gagnrýnin nútímaútgáfa af Vulgate, ekki Clementine.",
+  "English Bibles before it": "Enskar biblíur á undan henni",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    "Regla 1: fylgja Bishops' Bible, „sem minnst breyttri eins og sannleikur frumtextans leyfir“",
+  "NT 1526, Pentateuch 1530": "NT 1526, Fimmbókaritið 1530",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.":
+    "Fyrsta enska Nýja testamentið úr grísku; mikið af orðalagi KJV er hans.",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "Helsta enska heimild KJV: samkvæmt almennu mati er yfir 80% af orðalagi Nýja testamentis hennar frá Tyndale, og mikið af Fimmbókaritinu.",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "Fyrsta fullkomna prentaða enska biblían, að mestu eftir Tyndale, latínunni og Lúther.",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "Gaf KJV mörg orðasambönd og lauk við bækur Gamla testamentisins sem Tyndale entist ekki aldur til að þýða.",
+  "Tyndale's work completed with Coverdale's, by John Rogers.": "Verk Tyndales fullgert með verki Coverdales, af John Rogers.",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "Flutti bækur Tyndales úr Gamla testamentinu (1. Mósebók til 2. Kroníkubókar) inn í röð enskra biblía sem leiðir til KJV.",
+  "The first English Bible authorised for the churches.": "Fyrsta enska biblían sem var heimiluð fyrir kirkjurnar.",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "Hefur röð opinberra kirkjubiblía sem Bishops' Bible og síðan KJV héldu áfram.",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "Biblía siðbótarmanna, með skýringum; úr hebresku og grísku Beza. Biblía Shakespeares og pílagrímanna.",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "KJV var að hluta ætluð til að koma í hennar stað. Þýðendurnir sóttu mikið í fræði hennar og orðalag en slepptu skýringunum.",
+  "1568; 1602 edition": "1568; útgáfan 1602",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "Opinbera enska biblían; prentunin 1602 var grunntextinn sem þýðendurnir endurskoðuðu.",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "KJV er formlega endurskoðun hennar: reglur þýðendanna sögðu þeim að fylgja henni og breyta henni aðeins þar sem frumtextinn krafðist þess.",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "Kaþólska enska Nýja testamentið úr Vulgate; þýðendurnir fengu nokkur orð að láni úr því.",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "Kaþólskur keppinautur, en þýðendurnir höfðu hana þó til hliðsjónar og tóku upp nokkur orð hennar af latneskum uppruna.",
+  "Challoner's 1750 revision of the Douay-Rheims.": "Endurskoðun Challoners frá 1750 á Douay-Rheims.",
+  "The KJV kept": "Það sem KJV hélt",
+  "Its Hebrew and Greek kept, its English brought up to date": "Hebreska og gríska haldið, enskan færð til nútímans",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "Létt endurskoðun Noah Websters á KJV, sem setur orð sem höfðu breytt um merkingu í ensku hans tíma.",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "Heldur texta KJV og breytir aðeins orðum sem voru orðin óskýr eða villandi.",
+  "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.": "KJV Jays P. Green á nútímaensku, úr sömu hebresku og grísku.",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "Heldur undirliggjandi textum KJV (Textus Receptus og masóretatextanum) en færir enskuna til nútímans.",
+  "The KJV in modern English, from the same Hebrew and Greek.": "KJV á nútímaensku, úr sömu hebresku og grísku.",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "Endurskoðun á KJV sjálfri: sama hebreska og gríska, sama gerð, með lesbrigðum annarra texta tilgreindum á spássíu.",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "KJV þar sem orð sem ekki eru lengur skilin eru endurnýjuð, borin saman við orðabók Websters; orðalag að öðru leyti haldið.",
+  "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.":
+    "Heldur texta KJV og Textus Receptus hennar og breytir aðeins úreltum orðum.",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "Þýdd af kapelánum og fræðimönnum í hefð KJV, úr Textus Receptus og masóretatextanum.",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "Ný þýðing sem heldur hebresku og grísku KJV og miklu af formlegum stíl hennar.",
+  "The revision line": "Endurskoðunarröðin",
+  "Each revising the one before it, from older Greek manuscripts": "Hver endurskoðar þá næstu á undan, eftir eldri grískum handritum",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "Opinbera breska endurskoðunin á KJV, eftir eldri grískum handritum (texti Westcotts og Horts).",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "Fyrsta opinbera endurskoðunin á KJV. Nýja testamenti hennar breytti mörgum lesbrigðum til að fylgja eldri handritum og víkur því frá Textus Receptus.",
+  "The Revised Version's American edition, as literal as English allows.":
+    "Ameríska útgáfa Revised Version, eins bókstafleg og enska leyfir.",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "Flytur endurskoðun KJV yfir í amerískt málfar og er forfaðir RSV, NASB, WEB og Living Bible.",
+  "The ASV revised into modern English.": "ASV endurskoðuð á nútímaensku.",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.":
+    "Heldur áfram röð endurskoðana KJV á nútímaensku, í gegnum ASV og RV.",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "RSV endurskoðuð af samkirkjulegri nefnd, með lesbrigðum úr Dauðahafshandritunum og kynhlutlausu máli um fólk.",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "Í röð endurskoðana KJV í gegnum RSV; biblían sem mest er notuð í biblíufræðum.",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "RSV endurskoðuð, í bókstaflegri hefð sem nær aftur í gegnum ASV og RV til KJV.",
+  "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.":
+    "Síðasta skrefið í röð endurskoðana KJV: KJV, RV, ASV, RSV, ESV.",
+  "From the American Standard": "Frá American Standard",
+  "Literal Bibles revised from the ASV": "Bókstaflegar biblíur endurskoðaðar eftir ASV",
+  "The ASV revised, keeping its word-for-word method.": "ASV endurskoðuð, með orð-fyrir-orð aðferð sinni haldið.",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "Í röð KJV í gegnum ASV, en þýdd úr nútíma gagnrýnum grískum texta í stað Textus Receptus.",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "ASV endurskoðuð á nútímaensku og gerð almenningseign; Nýja testamenti hennar fylgir Majority Text.",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.":
+    "Nútímaafkomandi KJV í gegnum ASV, og frjáls til afritunar eins og KJV.",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "NASB frá 1995 endurskoðuð við The Master's Seminary, sem ritar nafn Guðs sem Yahweh og þýðir orð eins hvarvetna þar sem unnt er.",
+  "In the KJV's line through the ASV and the NASB.": "Í röð KJV í gegnum ASV og NASB.",
+  "Literal, made afresh": "Bókstafleg, gerð að nýju",
+  "Word-for-word translations independent of the KJV": "Orð-fyrir-orð þýðingar óháðar KJV",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.":
+    "Orð-fyrir-orð þýðing Roberts Young, sem heldur hebreskum og grískum tíðum.",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "Ekki endurskoðun á KJV heldur ný bókstafleg þýðing, að mestu eftir Textus Receptus; oft notuð til að athuga tíðir KJV.",
+  "John Nelson Darby's literal translation from the best texts of his day.":
+    "Bókstafleg þýðing Johns Nelson Darby úr bestu textum síns tíma.",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "Ný þýðing, óháð KJV, úr gagnrýnum grískum textum 19. aldar.",
+  "New translations": "Nýjar þýðingar",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "Gerðar úr hebresku og grísku af nýjum hópum, milli orð-fyrir-orð og merking-fyrir-merkingu",
+  "A translation balancing word and meaning, made by an international team.":
+    "Þýðing sem jafnar orð og merkingu, gerð af alþjóðlegum hópi.",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "Ný þýðing utan raðar KJV, úr nútíma gagnrýnum textum; mest lesni valkosturinn við KJV.",
+  "The NIV in simpler words, for young and new readers.": "NIV með einfaldari orðum, fyrir unga og nýja lesendur.",
+  "Simplified from the NIV, so outside the KJV's line.": "Einfölduð úr NIV og því utan raðar KJV.",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "Ný þýðing fyrir Holman Bible Publishers, sem stefnir að nákvæmni og læsileika í senn.",
+  "A new translation outside the KJV's line, from the modern critical texts.": "Ný þýðing utan raðar KJV, úr nútíma gagnrýnum textum.",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "New English Translation, fyrst gefin út á netinu, með um 60.000 þýðendaskýringum sem útskýra val hennar.",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "Ný þýðing utan raðar KJV; skýringar hennar segja oft hvar og hvers vegna hún víkur frá eldri þýðingum.",
+  "A new translation using recent manuscript finds.": "Ný þýðing sem nýtir nýleg handritafundi.",
+  "A translation of the original languages, put into the public domain in 2023.":
+    "Þýðing úr frummálunum, gerð að almenningseign árið 2023.",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "Ný þýðing utan raðar KJV; gríska hennar er nálægt nútíma gagnrýnum texta.",
+  "The HCSB revised and renamed.": "HCSB endurskoðuð og endurnefnd.",
+  "A revision of the HCSB, outside the KJV's line.": "Endurskoðun á HCSB, utan raðar KJV.",
+  "Plain English": "Einföld enska",
+  "Translated for meaning, in everyday words": "Þýdd eftir merkingu, með daglegum orðum",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "Umritun Kenneths Taylor á American Standard Version, hafin fyrir hans eigin börn.",
+  "A paraphrase of the ASV, so a distant descendant of the KJV's line.": "Umritun á ASV og því fjarlægur afkomandi raðar KJV.",
+  "A meaning-for-meaning translation in plain, everyday English.": "Merking-fyrir-merkingu þýðing á einfaldri, daglegri ensku.",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "Rýfur með hefð KJV með því að þýða merkingu hvers kafla frekar en orð fyrir orð.",
+  "Plain English written to be read aloud and understood at a first hearing.":
+    "Einföld enska skrifuð til að vera lesin upphátt og skilin við fyrstu heyrn.",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "Utan raðar KJV; skrifuð til að vera heyrð og skilin frekar en til orð-fyrir-orð náms.",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "Living Bible þýdd að nýju úr hebresku og grísku af um 90 fræðimönnum.",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "Spratt af umritun Living Bible á ASV, en er þýðing úr frummálunum.",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "Endursögn Eugenes Peterson á Biblíunni á máli daglegs amerísks talmáls.",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "Umritun úr hebresku og grísku, eins fjarri orð-fyrir-orð aðferð KJV og ensk biblía getur orðið.",
+  "1611 (text of 1769)": "1611 (texti frá 1769)",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "Gerð af um 47 fræðimönnum í sex flokkum, 1604–1611, eftir útgáfunum hér að ofan.",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "Authorised Version ensku kirkjunnar. Textinn sem lesinn er í dag er Oxford-útgáfa Benjamins Blayney frá 1769, sem færði stafsetningu 1611 til nútímans og leiðrétti prentvillur hennar.",
+  "Textus Receptus, the Greek the KJV follows": "Textus Receptus, gríska sem KJV fylgir",
+  "Majority Text, the Greek as most manuscripts give it": "Majority Text, gríska eins og flest handrit gefa hana",
+  "the modern critical text, from the oldest manuscripts": "gagnrýni nútímatextinn, eftir elstu handritunum",
 };
 
 export default is;

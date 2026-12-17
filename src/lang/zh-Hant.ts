@@ -1394,6 +1394,225 @@ const zhHant: Record<keyof typeof en, Entry> = {
     "← → 圖片 · space 暫停 · t 主題 · w 歌詞（無歌詞時有火燄） · v 經文 · c 顏色 · b 節拍 · r 重新開始",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "⌘C 或經文工具列上的「複製」。出處與譯本一律放在最後一行。",
+  // KJV History (src/lang/en/kjv.ts)
+  "Manuscript traditions": "抄本傳統",
+  "The handwritten copies behind the printed texts": "印刷文本背後的手抄本",
+  "copies c. 900–1500": "抄本約 900–1500 年",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "馬所拉學者確定了字母、元音和重音符號的希伯來文舊約。KJV 的舊約依從它。",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "KJV 的舊約是通過印刷的 Rabbinic Bible 從它翻譯而來。KJV 的舊約與 Septuagint 或 Vulgate 不同之處，通常是依從馬所拉文本。",
+  "copies c. 400–1500": "抄本約 400–1500 年",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "大多數現存抄本所載的希臘文新約。16 世紀印刷的希臘文版本，是根據少數晚期拜占庭抄本製成的。",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "KJV 的新約間接以它為根據：Textus Receptus 是依據少數幾份拜占庭抄本印刷的。KJV 與現代譯本不同的地方，大多是拜占庭讀法。",
+  "Jerome, c. 382–405": "Jerome，約 382–405 年",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "西方教會使用了一千年的拉丁文聖經；譯者們自始至終都參考它。",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "譯者們把它與希伯來文和希臘文對照閱讀，它的許多用詞也經由早期英文聖經傳入 KJV。Erasmus 用它來補足自己希臘文本的缺漏，因此有幾處 Vulgate 的讀法（啟示錄最後幾節）出現在 KJV 中。",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "Jerome 文本的現代校勘本，而非譯者們所知的 Clementine 版（它沒有約翰一書 5:7 和使徒行傳 8:37）。",
+  "Greek, c. 250–100 BC": "希臘文，約公元前 250–100 年",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "使徒們所引用的希臘文舊約。遇到難解的希伯來文經文時參考。",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "舊約的第二份見證：希伯來文不清楚的地方，譯者們用它核對。新約常以它的字句引用舊約，所以 KJV 中的引文有時與它自己的舊約不同。",
+  "Brenton's English translation (1844).": "Brenton 的英文譯本（1844）。",
+  "c. 100–700": "約 100–700 年",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "在會堂中誦讀的希伯來文經文的亞蘭文意譯本；刊印於譯者們所用的 Rabbinic Bible 和多語對照聖經中。",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "在罕見的希伯來文詞語和猶太人對難解經文的理解上幫助了譯者們；他們從 Rabbinic Bible 和多語對照聖經中得到它。",
+  "c. 150–450": "約 150–450 年",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "早期的敘利亞文譯本；它的新約刊印於 Antwerp Polyglot，以及 Tremellius 的版本（1569）中。",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "新約的次要見證；譯者們可以在 Tremellius 的版本中讀到它的拉丁文譯文。",
+  "Printed editions the translators used": "譯者們所用的印刷版本",
+  "On the desks of the six companies at Westminster, Oxford and Cambridge": "在威斯敏斯特、牛津和劍橋六個小組的案頭上",
+  "Bomberg, 1524–25": "Bomberg，1524–25 年",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "Jacob ben Chayyim 的馬所拉文本版，附有 Targum：當時標准的希伯來文聖經。",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "譯者們據以工作的希伯來文本：KJV 的舊約就是這個版本或其重印本的譯文。",
+  "The same Masoretic text from the Leningrad and Aleppo Codices.": "出自 Leningrad 抄本和 Aleppo 抄本的同一馬所拉文本。",
+  "Alcalá, 1514–17": "Alcalá，1514–17 年",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "希伯來文、希臘文、拉丁文和亞蘭文並列成欄；第一部印刷的希臘文新約。",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "譯者們案頭的參考版本之一：並列的欄目讓他們可以比較同一段經文的希伯來文、希臘文和拉丁文讀法。",
+  "Plantin, 1569–72": "Plantin，1569–72 年",
+  "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.": "希伯來文、希臘文、拉丁文、Targum 和敘利亞文新約。",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "在希伯來文和希臘文之外，為譯者們提供了敘利亞文新約和 Targum，並有逐字對譯的拉丁文，幫助理解經文的意思。",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "第一部出版的希臘文新約，依據約七份晚期拜占庭抄本；是 Textus Receptus 的根源。",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "KJV 新約所依從的希臘文本的開端；使徒行傳 8:37 和啟示錄最後幾節這樣的讀法，是通過他傳入 KJV 的。",
+  "Stephanus' 1550 text, built on Erasmus'.": "Stephanus 1550 年的文本，建立在 Erasmus 的文本之上。",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "Robert Estienne 編訂的 Erasmus 文本，附有其他抄本的讀法：即 Textus Receptus。",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "他的 1550 年版是人們最常拿來與 KJV 比較的 Textus Receptus 形式，他的 1551 年版則給新約加上了 KJV 所用的節號。",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "Theodore Beza 對 Textus Receptus 的修訂本，是譯者們主要使用的希臘文本。",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "KJV 最緊密依從的希臘文本：Beza 與 Stephanus 不同之處，KJV 通常依從 Beza。",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "Scrivener 於 1894 年重建的 KJV 希臘文本（在 TR+ 中顯示為異文，在 INT+ 中顯示為 σ），凡 KJV 依從 Beza 之處，它也依從 Beza。",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "從希伯來文譯出的新教拉丁文譯本，附有 Tremellius 從敘利亞文新約譯出的拉丁文。",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "舊約參考了它，尤其是它對難解希伯來文的拉丁文譯法；KJV 的一些措辭依從它的意思。",
+  "Rome, 1587": "羅馬，1587 年",
+  "The Septuagint printed from Codex Vaticanus.": "據 Codex Vaticanus 印刷的 Septuagint。",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "當時標准的印刷本 Septuagint，用來對照希臘文舊約與希伯來文。",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "Brenton 的英文本（1844）譯自源於 Sixtine 的文本；Rahlfs 的希臘文本（1935）也主要以 Vaticanus 為根據。",
+  "The Vulgate as revised under Pope Clement VIII.": "教宗克勉八世（Clement VIII）主持修訂的 Vulgate。",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "譯者們所知的 Vulgate（1592），以及他們同樣參考過的 Rheims 新約所依據的拉丁文。",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Vulgate 的現代校勘本，而非 Clementine 版。",
+  "English Bibles before it": "在它之前的英文聖經",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    "規則一：依從 Bishops' Bible，「在原文真意許可的範圍內盡量少作改動」",
+  "NT 1526, Pentateuch 1530": "新約 1526 年，摩西五經 1530 年",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.":
+    "第一部從希臘文譯出的英文新約；KJV 的許多措辭出自他。",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "KJV 最主要的英文來源：據一般估計，它新約的措辭八成以上出自 Tyndale，摩西五經也有很多出自他。",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "第一部完整印刷的英文聖經，主要依據 Tyndale、拉丁文和 Luther。",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "給了 KJV 許多短語，並完成了 Tyndale 沒有活到翻譯的舊約各卷。",
+  "Tyndale's work completed with Coverdale's, by John Rogers.": "John Rogers 把 Tyndale 的工作與 Coverdale 的工作合在一起完成。",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "把 Tyndale 的舊約各卷（創世記到歷代志下）帶入通向 KJV 的英文聖經系列。",
+  "The first English Bible authorised for the churches.": "第一部獲准在教會中使用的英文聖經。",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "開啟了官方教會聖經的系列，Bishops' Bible 以及後來的 KJV 都延續了這個系列。",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "宗教改革者的聖經，帶注釋；據希伯來文和 Beza 的希臘文譯出。莎士比亞和清教徒先輩所用的聖經。",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "KJV 的部分目的就是取代它。譯者們大量採用它的學術成果和措辭，但略去了它的注釋。",
+  "1568; 1602 edition": "1568 年；1602 年版",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "官方的英文聖經；1602 年的印本是譯者們修訂所用的底本。",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "KJV 在形式上是它的修訂本：譯者們的規則要求他們依從它，只有原文需要時才改動。",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "據 Vulgate 譯出的天主教英文新約；譯者們借用了其中一些詞語。",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "天主教的對手譯本，但譯者們仍參考它，並採用了其中一些源於拉丁文的詞語。",
+  "Challoner's 1750 revision of the Douay-Rheims.": "Challoner 於 1750 年對 Douay-Rheims 的修訂。",
+  "The KJV kept": "KJV 的保留",
+  "Its Hebrew and Greek kept, its English brought up to date": "保留它的希伯來文和希臘文，英文則更新為現代用語",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "Noah Webster 對 KJV 的輕度修訂，把詞義已變的詞語換成他那個時代的英文。",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "保留 KJV 的文本，只改動已變得晦澀或容易誤導的詞語。",
+  "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.": "Jay P. Green 的現代英文 KJV，據同樣的希伯來文和希臘文譯出。",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "保留 KJV 所依據的文本（Textus Receptus 和馬所拉文本），同時使其英文現代化。",
+  "The KJV in modern English, from the same Hebrew and Greek.": "現代英文的 KJV，據同樣的希伯來文和希臘文譯出。",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "KJV 本身的修訂本：同樣的希伯來文和希臘文，同樣的結構，其他文本的讀法注在頁邊。",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "把已無人明白的詞語換掉的 KJV，並對照 Webster 詞典核對；其餘措辭保持不變。",
+  "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.": "保留 KJV 的文本及其 Textus Receptus，只改動過時的詞語。",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "由隨軍牧師和學者按 KJV 的傳統，據 Textus Receptus 和馬所拉文本譯出。",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "一部保留 KJV 的希伯來文和希臘文以及大部分正式文體的新譯本。",
+  "The revision line": "修訂系列",
+  "Each revising the one before it, from older Greek manuscripts": "每一部都依據較古老的希臘文抄本修訂前一部",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "據較古老的希臘文抄本（Westcott 和 Hort 的文本）對 KJV 所作的英國官方修訂。",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "KJV 的第一次官方修訂。它的新約改動了許多讀法以依從較古老的抄本，因此與 Textus Receptus 不同。",
+  "The Revised Version's American edition, as literal as English allows.": "Revised Version 的美國版，在英文允許的範圍內盡量直譯。",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "把 KJV 的修訂帶入美國用語，是 RSV、NASB、WEB 和 Living Bible 的先祖。",
+  "The ASV revised into modern English.": "把 ASV 修訂成現代英文。",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.": "通過 ASV 和 RV，以現代英文延續 KJV 的修訂系列。",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "由一個跨宗派委員會修訂的 RSV，採用了死海古卷的讀法，並對人使用包容性語言。",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "通過 RSV 屬於 KJV 的修訂系列；聖經研究中使用最多的聖經。",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "修訂後的 RSV，屬於一脈相承的直譯傳統，經 ASV 和 RV 上溯到 KJV。",
+  "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.": "KJV 修訂系列的最新一步：KJV、RV、ASV、RSV、ESV。",
+  "From the American Standard": "源自 American Standard",
+  "Literal Bibles revised from the ASV": "由 ASV 修訂而成的直譯本聖經",
+  "The ASV revised, keeping its word-for-word method.": "修訂後的 ASV，保留其逐字翻譯的方法。",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "通過 ASV 屬於 KJV 的系列，但譯自現代校勘的希臘文本，而非 Textus Receptus。",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "把 ASV 修訂成現代英文並歸入公有領域；它的新約依從 Majority Text。",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.":
+    "通過 ASV 而來的 KJV 的現代後裔，並且和 KJV 一樣可自由復制。",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "1995 年的 NASB 在 The Master's Seminary 修訂，把神的名字譯為 Yahweh，並盡可能把同一個詞譯成同一個詞。",
+  "In the KJV's line through the ASV and the NASB.": "通過 ASV 和 NASB 屬於 KJV 的系列。",
+  "Literal, made afresh": "直譯，重新翻譯",
+  "Word-for-word translations independent of the KJV": "獨立於 KJV 的逐字翻譯",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.": "Robert Young 的逐字翻譯，保留希伯來文和希臘文的時態。",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "不是 KJV 的修訂本，而是一部全新的直譯本，主要據 Textus Receptus 譯出；常用來核對 KJV 的時態。",
+  "John Nelson Darby's literal translation from the best texts of his day.": "John Nelson Darby 據他那個時代最好的文本所作的直譯。",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "一部獨立於 KJV 的新譯本，據 19 世紀的校勘希臘文本譯出。",
+  "New translations": "新譯本",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "由新的團隊據希伯來文和希臘文譯出，介於逐字翻譯和意思翻譯之間",
+  "A translation balancing word and meaning, made by an international team.": "由一個國際團隊翻譯、兼顧字句與意思的譯本。",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "一部不屬於 KJV 系列的新譯本，據現代校勘文本譯出；是閱讀最廣的 KJV 替代譯本。",
+  "The NIV in simpler words, for young and new readers.": "用更簡單的詞語表達的 NIV，供年輕讀者和初讀者使用。",
+  "Simplified from the NIV, so outside the KJV's line.": "由 NIV 簡化而來，因此不屬於 KJV 的系列。",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "為 Holman Bible Publishers 翻譯的新譯本，力求准確與易讀兼備。",
+  "A new translation outside the KJV's line, from the modern critical texts.": "一部不屬於 KJV 系列的新譯本，據現代校勘文本譯出。",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "New English Translation，最初在網上發布，附有約 60,000 條譯者注釋，說明他們的選擇。",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "一部不屬於 KJV 系列的新譯本；它的注釋常說明它在哪裡、為什麼與較早的譯本不同。",
+  "A new translation using recent manuscript finds.": "一部採用近年抄本發現的新譯本。",
+  "A translation of the original languages, put into the public domain in 2023.": "一部據原文翻譯、於 2023 年歸入公有領域的譯本。",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "一部不屬於 KJV 系列的新譯本；它的希臘文接近現代校勘文本。",
+  "The HCSB revised and renamed.": "經修訂並更名的 HCSB。",
+  "A revision of the HCSB, outside the KJV's line.": "HCSB 的修訂本，不屬於 KJV 的系列。",
+  "Plain English": "通俗英文",
+  "Translated for meaning, in everyday words": "按意思翻譯，用日常的詞語",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "Kenneth Taylor 對 American Standard Version 的意譯本，最初是為他自己的孩子而作。",
+  "A paraphrase of the ASV, so a distant descendant of the KJV's line.": "ASV 的意譯本，因此是 KJV 系列的遠代後裔。",
+  "A meaning-for-meaning translation in plain, everyday English.": "用樸素的日常英文按意思翻譯的譯本。",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "脫離 KJV 的傳統，翻譯每段經文的意思，而不是逐字翻譯。",
+  "Plain English written to be read aloud and understood at a first hearing.": "寫成朗讀時初次聽到就能明白的通俗英文。",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "不屬於 KJV 的系列；為了聽懂而寫，而不是為了逐字研讀。",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "由約 90 位學者據希伯來文和希臘文重新翻譯的 Living Bible。",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "由 Living Bible 對 ASV 的意譯發展而來，但是一部據原文翻譯的譯本。",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "Eugene Peterson 把聖經改寫成日常美式口語的譯本。",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "據希伯來文和希臘文所作的意譯，與 KJV 的逐字翻譯方法相距之遠，是英文聖經所能達到的極限。",
+  "1611 (text of 1769)": "1611 年（1769 年文本）",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "由約 47 位學者分成六個小組，於 1604–1611 年間，據上述各版本譯成。",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "英國國教會的 Authorised Version。今天通行的文本是 Benjamin Blayney 於 1769 年出版的牛津版，它把 1611 年版的拼寫現代化，並更正了其中的印刷錯誤。",
+  "Textus Receptus, the Greek the KJV follows": "Textus Receptus，KJV 所依從的希臘文本",
+  "Majority Text, the Greek as most manuscripts give it": "Majority Text，大多數抄本所載的希臘文本",
+  "the modern critical text, from the oldest manuscripts": "現代校勘文本，據最古老的抄本",
 };
 
 export default zhHant;

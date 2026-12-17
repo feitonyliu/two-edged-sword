@@ -1411,6 +1411,229 @@ const km: Record<keyof typeof en, Entry> = {
     "← → រូបភាព · space ផ្អាក · t រូបរាង · w ពាក្យ (ភ្លើងដោយគ្មាន) · v ខ្ទាត់ · c ពណ៌ · b ចង្វាក់ · r ចាប់ផ្តើមឡើងវិញ",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "⌘C ឬ ចម្លងនៅលើរបារឧបករណ៍ខ្ទាត់។ ការយោង និងការបកប្រែតែងតែស្ថិតនៅលើបន្ទាត់ចុងក្រោយ។",
+  // KJV History (src/lang/en/kjv.ts)
+  "Manuscript traditions": "ទំនៀមទម្លាប់នៃឯកសារសរសេរដៃ",
+  "The handwritten copies behind the printed texts": "ច្បាប់ចម្លងសរសេរដោយដៃ ដែលនៅពីក្រោយអត្ថបទបោះពុម្ព",
+  "copies c. 900–1500": "ច្បាប់ចម្លង ប្រហែល 900–1500",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "ព្រះគម្ពីរចាស់ភាសាហេប្រឺ ដូចដែលពួក Masoretes បានកំណត់អក្សរ ស្រៈ និងសញ្ញាសំឡេងរបស់វា។ ព្រះគម្ពីរចាស់របស់ KJV ធ្វើតាមអត្ថបទនេះ។",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "ព្រះគម្ពីរចាស់របស់ KJV ត្រូវបានបកប្រែពីអត្ថបទនេះ តាមរយៈ Rabbinic Bible ដែលបានបោះពុម្ព។ កន្លែងណាដែលព្រះគម្ពីរចាស់របស់ KJV ខុសពី Septuagint ឬ Vulgate ជាទូទៅវាធ្វើតាមអត្ថបទ Masoretic។",
+  "copies c. 400–1500": "ច្បាប់ចម្លង ប្រហែល 400–1500",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "ព្រះនិគមន៍ថ្មីភាសាក្រិក ដូចដែលឯកសារសរសេរដៃភាគច្រើនដែលនៅសល់ផ្តល់ឲ្យ។ ការបោះពុម្ពភាសាក្រិកក្នុងសតវត្សទី 16 ត្រូវបានធ្វើពីច្បាប់ចម្លង Byzantine ក្រោយៗមួយចំនួនតូច។",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "ព្រះនិគមន៍ថ្មីរបស់ KJV ពឹងលើវាដោយប្រយោល៖ Textus Receptus ត្រូវបានបោះពុម្ពពីច្បាប់ចម្លង Byzantine មួយចំនួនតូច។ កន្លែងភាគច្រើនដែល KJV ខុសពីការបកប្រែសម័យទំនើប គឺជាការអានតាម Byzantine។",
+  "Jerome, c. 382–405": "Jerome ប្រហែល 382–405",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "ព្រះគម្ពីរភាសាឡាតាំងរបស់ក្រុមជំនុំខាងលិចអស់មួយពាន់ឆ្នាំ។ អ្នកបកប្រែបានយោងវាជានិច្ច។",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "អ្នកបកប្រែបានអានវាជាមួយភាសាហេប្រឺ និងក្រិក ហើយពាក្យជាច្រើនរបស់វាបានមកដល់ KJV តាមរយៈព្រះគម្ពីរអង់គ្លេសមុនៗ។ Erasmus បានប្រើវាដើម្បីបំពេញចន្លោះក្នុងអត្ថបទក្រិករបស់គាត់ ដូច្នេះការអាន Vulgate មួយចំនួនតូច (ខបញ្ចប់នៃវិវរណៈ) មាននៅក្នុង KJV។",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "ការបោះពុម្ពរិះគន់សម័យទំនើបនៃអត្ថបទរបស់ Jerome មិនមែន Clementine ដែលអ្នកបកប្រែស្គាល់ទេ (វាមិនមាន 1 យ៉ូហាន 5:7 និងកិច្ចការ 8:37)។",
+  "Greek, c. 250–100 BC": "ភាសាក្រិក ប្រហែល 250–100 មុនគ.ស.",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "ព្រះគម្ពីរចាស់ភាសាក្រិក ដែលពួកសាវ័កបានដកស្រង់។ ត្រូវបានយោងសម្រាប់កន្លែងហេប្រឺដែលពិបាក។",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "សាក្សីទីពីរនៃព្រះគម្ពីរចាស់៖ អ្នកបកប្រែបានពិនិត្យវា កន្លែងណាដែលភាសាហេប្រឺមិនច្បាស់។ ព្រះនិគមន៍ថ្មីតែងដកស្រង់ព្រះគម្ពីរចាស់តាមពាក្យរបស់វា ដូច្នេះការដកស្រង់របស់ KJV ពេលខ្លះខុសពីព្រះគម្ពីរចាស់របស់ខ្លួនឯង។",
+  "Brenton's English translation (1844).": "ការបកប្រែភាសាអង់គ្លេសរបស់ Brenton (1844)។",
+  "c. 100–700": "ប្រហែល 100–700",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "ការបកស្រាយភាសាអារ៉ាមេនៃភាសាហេប្រឺ ដែលអានក្នុងសាលាប្រជុំ។ បោះពុម្ពក្នុង Rabbinic Bibles និងព្រះគម្ពីរច្រើនភាសា ដែលអ្នកបកប្រែបានប្រើ។",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "បានជួយអ្នកបកប្រែក្នុងពាក្យហេប្រឺដ៏កម្រ និងការអានតាមបែបជ្វីវនៃកន្លែងដែលពិបាក។ ពួកគេមានវាក្នុង Rabbinic Bible និងព្រះគម្ពីរច្រើនភាសា។",
+  "c. 150–450": "ប្រហែល 150–450",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "ការបកប្រែភាសាស៊ីរីយ៉ាក់ដំបូង។ ព្រះនិគមន៍ថ្មីរបស់វាត្រូវបានបោះពុម្ពក្នុង Antwerp Polyglot និងដោយ Tremellius (1569)។",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "សាក្សីតូចតាចសម្រាប់ព្រះនិគមន៍ថ្មី ដែលអ្នកបកប្រែអាចអានជាភាសាឡាតាំងក្នុងការបោះពុម្ពរបស់ Tremellius។",
+  "Printed editions the translators used": "ការបោះពុម្ពដែលអ្នកបកប្រែបានប្រើ",
+  "On the desks of the six companies at Westminster, Oxford and Cambridge": "នៅលើតុរបស់ក្រុមទាំងប្រាំមួយនៅ Westminster, Oxford និង Cambridge",
+  "Bomberg, 1524–25": "Bomberg, 1524–25",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "ការបោះពុម្ពរបស់ Jacob ben Chayyim នៃអត្ថបទ Masoretic ជាមួយ Targums៖ ព្រះគម្ពីរហេប្រឺស្តង់ដារនៃសម័យនោះ។",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "អត្ថបទហេប្រឺដែលអ្នកបកប្រែបានធ្វើការតាម៖ ព្រះគម្ពីរចាស់របស់ KJV ជាការបកប្រែនៃការបោះពុម្ពនេះ ឬការបោះពុម្ពឡើងវិញរបស់វា។",
+  "The same Masoretic text from the Leningrad and Aleppo Codices.": "អត្ថបទ Masoretic ដូចគ្នាពី Leningrad Codex និង Aleppo Codex។",
+  "Alcalá, 1514–17": "Alcalá, 1514–17",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "ភាសាហេប្រឺ ក្រិក ឡាតាំង និងអារ៉ាមេ ក្នុងជួរឈរស្របគ្នា។ ព្រះនិគមន៍ថ្មីភាសាក្រិកដែលបានបោះពុម្ពដំបូងគេ។",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "ការបោះពុម្ពយោងមួយនៅលើតុរបស់អ្នកបកប្រែ៖ ជួរឈរស្របគ្នាអនុញ្ញាតឲ្យពួកគេប្រៀបធៀបការអានភាសាហេប្រឺ ក្រិក និងឡាតាំងនៃកន្លែងមួយ។",
+  "Plantin, 1569–72": "Plantin, 1569–72",
+  "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.": "ភាសាហេប្រឺ ក្រិក ឡាតាំង Targums និងព្រះនិគមន៍ថ្មីភាសាស៊ីរីយ៉ាក់។",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "បានផ្តល់ឲ្យអ្នកបកប្រែនូវព្រះនិគមន៍ថ្មីភាសាស៊ីរីយ៉ាក់ និង Targums ជាមួយភាសាហេប្រឺ និងក្រិក ព្រមទាំងភាសាឡាតាំងពាក្យតពាក្យ ដែលជួយឲ្យយល់អត្ថន័យ។",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "ព្រះនិគមន៍ថ្មីភាសាក្រិកដែលបានបោះពុម្ពផ្សាយដំបូងគេ ពីឯកសារសរសេរដៃ Byzantine ក្រោយៗប្រហែលប្រាំពីរ។ ជាឫសគល់នៃ Textus Receptus។",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "ការចាប់ផ្តើមនៃអត្ថបទក្រិកដែលព្រះនិគមន៍ថ្មីរបស់ KJV ធ្វើតាម។ ការអានដូចជាកិច្ចការ 8:37 និងខបញ្ចប់នៃវិវរណៈ បានមកដល់ KJV តាមរយៈគាត់។",
+  "Stephanus' 1550 text, built on Erasmus'.": "អត្ថបទរបស់ Stephanus ឆ្នាំ 1550 ដែលសង់លើអត្ថបទរបស់ Erasmus។",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "ការបោះពុម្ពរបស់ Robert Estienne នៃអត្ថបទរបស់ Erasmus ជាមួយការអានពីឯកសារសរសេរដៃផ្សេងទៀត៖ Textus Receptus។",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "ការបោះពុម្ពឆ្នាំ 1550 របស់គាត់ ជាទម្រង់នៃ Textus Receptus ដែល KJV ត្រូវបានប្រៀបធៀបជាញឹកញាប់បំផុត ហើយការបោះពុម្ពឆ្នាំ 1551 បានផ្តល់ឲ្យព្រះនិគមន៍ថ្មីនូវលេខខដែល KJV ប្រើ។",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "ការកែសម្រួលរបស់ Theodore Beza នៃ Textus Receptus ដែលជាអត្ថបទក្រិកចម្បងរបស់អ្នកបកប្រែ។",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "អត្ថបទក្រិកដែល KJV ធ្វើតាមជិតបំផុត៖ កន្លែងណាដែល Beza ខុសពី Stephanus KJV ជាធម្មតាធ្វើតាម Beza។",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "ការស្ថាបនាឡើងវិញរបស់ Scrivener ឆ្នាំ 1894 នៃអត្ថបទក្រិករបស់ KJV (បង្ហាញជាការអានផ្សេងក្នុង TR+ និង σ ក្នុង INT+) ធ្វើតាម Beza កន្លែងណាដែល KJV ធ្វើដូច្នោះ។",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "ការបកប្រែភាសាឡាតាំងរបស់ប្រូតេស្ដង់ពីភាសាហេប្រឺ ជាមួយភាសាឡាតាំងរបស់ Tremellius នៃព្រះនិគមន៍ថ្មីភាសាស៊ីរីយ៉ាក់។",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "ត្រូវបានយោងសម្រាប់ព្រះគម្ពីរចាស់ ជាពិសេសភាសាឡាតាំងរបស់វាសម្រាប់ភាសាហេប្រឺដែលពិបាក។ ពាក្យខ្លះរបស់ KJV ធ្វើតាមអត្ថន័យរបស់វា។",
+  "Rome, 1587": "រ៉ូម, 1587",
+  "The Septuagint printed from Codex Vaticanus.": "Septuagint ដែលបានបោះពុម្ពពី Codex Vaticanus។",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "Septuagint ស្តង់ដារដែលបានបោះពុម្ពនៃសម័យនោះ ដែលប្រើដើម្បីប្រៀបធៀបព្រះគម្ពីរចាស់ភាសាក្រិកជាមួយភាសាហេប្រឺ។",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "ភាសាអង់គ្លេសរបស់ Brenton (1844) បកប្រែអត្ថបទដែលចុះមកពី Sixtine។ ភាសាក្រិករបស់ Rahlfs (1935) ក៏ពឹងផ្អែកភាគច្រើនលើ Vaticanus ដែរ។",
+  "The Vulgate as revised under Pope Clement VIII.": "Vulgate ដូចដែលបានកែសម្រួលក្រោមសម្តេចប៉ាប Clement VIII។",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "Vulgate ដូចដែលអ្នកបកប្រែស្គាល់ (1592) និងភាសាឡាតាំងនៅពីក្រោយ Rheims New Testament ដែលពួកគេក៏បានយោងដែរ។",
+  "A modern critical edition of the Vulgate, not the Clementine.": "ការបោះពុម្ពរិះគន់សម័យទំនើបនៃ Vulgate មិនមែន Clementine ទេ។",
+  "English Bibles before it": "ព្រះគម្ពីរអង់គ្លេសមុនវា",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    "ច្បាប់ទី 1៖ ធ្វើតាម Bishops' Bible “ដោយកែប្រែឲ្យតិចបំផុតតាមដែលសេចក្តីពិតនៃដើមអនុញ្ញាត”",
+  "NT 1526, Pentateuch 1530": "NT 1526, Pentateuch 1530",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.":
+    "ព្រះនិគមន៍ថ្មីភាសាអង់គ្លេសដំបូងគេពីភាសាក្រិក។ ពាក្យជាច្រើនរបស់ KJV គឺជារបស់គាត់។",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "ប្រភពភាសាអង់គ្លេសចម្បងរបស់ KJV៖ តាមការប៉ាន់ស្មានទូទៅ ជាង 80% នៃពាក្យក្នុងព្រះនិគមន៍ថ្មីរបស់ KJV គឺជារបស់ Tyndale និងច្រើនផងនៃ Pentateuch។",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "ព្រះគម្ពីរអង់គ្លេសពេញលេញដែលបានបោះពុម្ពដំបូងគេ ភាគច្រើនមកពី Tyndale ភាសាឡាតាំង និង Luther។",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "បានផ្តល់ឲ្យ KJV នូវឃ្លាជាច្រើន ហើយបានបញ្ចប់គម្ពីរព្រះគម្ពីរចាស់ដែល Tyndale មិនបានរស់នៅបកប្រែ។",
+  "Tyndale's work completed with Coverdale's, by John Rogers.": "ការងាររបស់ Tyndale ត្រូវបានបញ្ចប់ជាមួយការងាររបស់ Coverdale ដោយ John Rogers។",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "បាននាំគម្ពីរព្រះគម្ពីរចាស់របស់ Tyndale (ពីលោកុប្បត្តិដល់ 2 ប្រវត្តិ) ចូលក្នុងខ្សែព្រះគម្ពីរអង់គ្លេសដែលនាំទៅរក KJV។",
+  "The first English Bible authorised for the churches.": "ព្រះគម្ពីរអង់គ្លេសដំបូងគេដែលបានអនុញ្ញាតសម្រាប់ក្រុមជំនុំ។",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "ចាប់ផ្តើមខ្សែព្រះគម្ពីរផ្លូវការរបស់ក្រុមជំនុំ ដែល Bishops' Bible រួចមក KJV បានបន្ត។",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "ព្រះគម្ពីររបស់អ្នកកែទម្រង់ ជាមួយកំណត់សម្គាល់។ ពីភាសាហេប្រឺ និងភាសាក្រិករបស់ Beza។ ព្រះគម្ពីររបស់ Shakespeare និងពួក Pilgrims។",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "KJV ត្រូវបានបង្កើតឡើងមួយផ្នែកដើម្បីជំនួសវា។ អ្នកបកប្រែបានយកពីអក្សរសាស្ត្រ និងពាក្យរបស់វាច្រើន ប៉ុន្តែបានលុបកំណត់សម្គាល់ចោល។",
+  "1568; 1602 edition": "1568; ការបោះពុម្ពឆ្នាំ 1602",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "ព្រះគម្ពីរអង់គ្លេសផ្លូវការ។ ការបោះពុម្ពឆ្នាំ 1602 ជាអត្ថបទគោលដែលអ្នកបកប្រែបានកែសម្រួល។",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "KJV ជាផ្លូវការគឺជាការកែសម្រួលរបស់វា៖ ច្បាប់របស់អ្នកបកប្រែប្រាប់ឲ្យធ្វើតាមវា ហើយកែប្រែតែកន្លែងណាដែលអត្ថបទដើមតម្រូវ។",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "ព្រះនិគមន៍ថ្មីភាសាអង់គ្លេសកាតូលិកពី Vulgate។ អ្នកបកប្រែបានខ្ចីពាក្យខ្លះរបស់វា។",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "គូប្រជែងកាតូលិក ប៉ុន្តែអ្នកបកប្រែបានយោងវា ហើយយកពាក្យមួយចំនួនដែលមកពីភាសាឡាតាំង។",
+  "Challoner's 1750 revision of the Douay-Rheims.": "ការកែសម្រួលឆ្នាំ 1750 របស់ Challoner នៃ Douay-Rheims។",
+  "The KJV kept": "អ្វីដែល KJV រក្សាទុក",
+  "Its Hebrew and Greek kept, its English brought up to date": "ភាសាហេប្រឺ និងក្រិករក្សាទុក ភាសាអង់គ្លេសធ្វើឲ្យទាន់សម័យ",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "ការកែសម្រួលស្រាលៗរបស់ Noah Webster នៃ KJV ដោយដាក់ពាក្យដែលបានប្តូរអត្ថន័យ ទៅជាភាសាអង់គ្លេសនៃសម័យរបស់គាត់។",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "រក្សាអត្ថបទរបស់ KJV ដោយកែតែពាក្យដែលបានក្លាយជាមិនច្បាស់ ឬបំភ័ន្ត។",
+  "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.": "KJV របស់ Jay P. Green ជាភាសាអង់គ្លេសសម័យទំនើប ពីភាសាហេប្រឺ និងក្រិកដូចគ្នា។",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "រក្សាអត្ថបទគោលរបស់ KJV (Textus Receptus និង Masoretic) ខណៈធ្វើឲ្យភាសាអង់គ្លេសទាន់សម័យ។",
+  "The KJV in modern English, from the same Hebrew and Greek.": "KJV ជាភាសាអង់គ្លេសសម័យទំនើប ពីភាសាហេប្រឺ និងក្រិកដូចគ្នា។",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "ការកែសម្រួលនៃ KJV ខ្លួនវាផ្ទាល់៖ ភាសាហេប្រឺ និងក្រិកដូចគ្នា រចនាសម្ព័ន្ធដូចគ្នា ជាមួយការអាននៃអត្ថបទផ្សេងទៀតកត់ត្រានៅចំហៀង។",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "KJV ដែលជំនួសពាក្យដែលលែងយល់ ដោយពិនិត្យនឹងវចនានុក្រមរបស់ Webster ហើយពាក្យផ្សេងទៀតត្រូវបានរក្សាទុក។",
+  "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.":
+    "រក្សាអត្ថបទរបស់ KJV និង Textus Receptus របស់វា ដោយកែតែពាក្យដែលលែងប្រើ។",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "បកប្រែដោយពួកបព្វជិត និងអ្នកប្រាជ្ញក្នុងទំនៀមទម្លាប់របស់ KJV ពី Textus Receptus និងអត្ថបទ Masoretic។",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "ការបកប្រែថ្មីដែលរក្សាភាសាហេប្រឺ និងក្រិករបស់ KJV និងរចនាប័ទ្មផ្លូវការរបស់វាភាគច្រើន។",
+  "The revision line": "ខ្សែនៃការកែសម្រួល",
+  "Each revising the one before it, from older Greek manuscripts": "ម្នាក់ៗកែសម្រួលមុនវា ពីឯកសារសរសេរដៃភាសាក្រិកចាស់ជាង",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "ការកែសម្រួលផ្លូវការរបស់អង់គ្លេសនៃ KJV ពីឯកសារសរសេរដៃភាសាក្រិកចាស់ជាង (អត្ថបទរបស់ Westcott និង Hort)។",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "ការកែសម្រួលផ្លូវការដំបូងនៃ KJV។ ព្រះនិគមន៍ថ្មីរបស់វាបានប្តូរការអានជាច្រើនដើម្បីធ្វើតាមឯកសារសរសេរដៃចាស់ជាង ដូច្នេះវាចាកចេញពី Textus Receptus។",
+  "The Revised Version's American edition, as literal as English allows.":
+    "ការបោះពុម្ពអាមេរិករបស់ Revised Version តាមព្យញ្ជនៈតាមដែលភាសាអង់គ្លេសអនុញ្ញាត។",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "នាំការកែសម្រួលរបស់ KJV ចូលក្នុងការប្រើប្រាស់អាមេរិក ហើយជាបុព្វបុរសនៃ RSV, NASB, WEB និង Living Bible។",
+  "The ASV revised into modern English.": "ASV ដែលបានកែសម្រួលទៅជាភាសាអង់គ្លេសសម័យទំនើប។",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.":
+    "បន្តខ្សែនៃការកែសម្រួលរបស់ KJV ជាភាសាអង់គ្លេសសម័យទំនើប តាម ASV និង RV។",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "RSV ដែលកែសម្រួលដោយគណៈកម្មការអេគុយមេនីក ជាមួយការអានពីឯកសាររមូរនៃសមុទ្រស្លាប់ និងភាសារួមបញ្ចូលសម្រាប់មនុស្ស។",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "ក្នុងខ្សែនៃការកែសម្រួលរបស់ KJV តាម RSV។ ព្រះគម្ពីរដែលប្រើច្រើនបំផុតក្នុងការសិក្សាព្រះគម្ពីរ។",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "RSV ដែលបានកែសម្រួល ក្នុងទំនៀមទម្លាប់តាមព្យញ្ជនៈដែលត្រឡប់ទៅតាម ASV និង RV រហូតដល់ KJV។",
+  "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.": "ជំហានចុងក្រោយក្នុងខ្សែនៃការកែសម្រួលរបស់ KJV៖ KJV, RV, ASV, RSV, ESV។",
+  "From the American Standard": "ពី American Standard",
+  "Literal Bibles revised from the ASV": "ព្រះគម្ពីរតាមព្យញ្ជនៈដែលកែសម្រួលពី ASV",
+  "The ASV revised, keeping its word-for-word method.": "ASV ដែលបានកែសម្រួល ដោយរក្សាវិធីពាក្យតពាក្យរបស់វា។",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "ក្នុងខ្សែរបស់ KJV តាម ASV ប៉ុន្តែបកប្រែពីអត្ថបទក្រិករិះគន់សម័យទំនើប មិនមែន Textus Receptus ទេ។",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "ASV ដែលបានកែសម្រួលទៅជាភាសាអង់គ្លេសសម័យទំនើប ហើយដាក់ក្នុងដែនសាធារណៈ។ ព្រះនិគមន៍ថ្មីរបស់វាធ្វើតាម Majority Text។",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.": "កូនចៅសម័យទំនើបរបស់ KJV តាម ASV ហើយសេរីក្នុងការចម្លងដូច KJV។",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "NASB ឆ្នាំ 1995 ដែលបានកែសម្រួលនៅ The Master's Seminary ដោយបកព្រះនាមដ៏ទេវភាពជា Yahweh និងបកពាក្យតែមួយឲ្យដូចគ្នាគ្រប់ទីកន្លែងតាមដែលអាចធ្វើបាន។",
+  "In the KJV's line through the ASV and the NASB.": "ក្នុងខ្សែរបស់ KJV តាម ASV និង NASB។",
+  "Literal, made afresh": "តាមព្យញ្ជនៈ ធ្វើឡើងថ្មី",
+  "Word-for-word translations independent of the KJV": "ការបកប្រែពាក្យតពាក្យដែលឯករាជ្យពី KJV",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.":
+    "ការបកប្រែពាក្យតពាក្យរបស់ Robert Young ដែលរក្សាកាលភាសាហេប្រឺ និងក្រិក។",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "មិនមែនជាការកែសម្រួលរបស់ KJV ទេ ប៉ុន្តែជាការបកប្រែតាមព្យញ្ជនៈថ្មី ភាគច្រើនពី Textus Receptus។ ច្រើនប្រើដើម្បីពិនិត្យកាលរបស់ KJV។",
+  "John Nelson Darby's literal translation from the best texts of his day.":
+    "ការបកប្រែតាមព្យញ្ជនៈរបស់ John Nelson Darby ពីអត្ថបទល្អបំផុតនៃសម័យរបស់គាត់។",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "ការបកប្រែថ្មី ឯករាជ្យពី KJV ពីអត្ថបទក្រិករិះគន់នៃសតវត្សទី 1800។",
+  "New translations": "ការបកប្រែថ្មីៗ",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "ធ្វើពីភាសាហេប្រឺ និងក្រិកដោយក្រុមថ្មីៗ នៅចន្លោះពាក្យតពាក្យ និងអត្ថន័យតអត្ថន័យ",
+  "A translation balancing word and meaning, made by an international team.": "ការបកប្រែដែលថ្លឹងថ្លែងរវាងពាក្យ និងអត្ថន័យ ធ្វើដោយក្រុមអន្តរជាតិ។",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "ការបកប្រែថ្មីក្រៅខ្សែរបស់ KJV ពីអត្ថបទរិះគន់សម័យទំនើប។ ជម្រើសផ្សេងពី KJV ដែលគេអានយ៉ាងទូលំទូលាយបំផុត។",
+  "The NIV in simpler words, for young and new readers.": "NIV ដោយពាក្យងាយជាង សម្រាប់អ្នកអានវ័យក្មេង និងអ្នកអានថ្មី។",
+  "Simplified from the NIV, so outside the KJV's line.": "សម្រួលពី NIV ដូច្នេះនៅក្រៅខ្សែរបស់ KJV។",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "ការបកប្រែថ្មីសម្រាប់ Holman Bible Publishers ដែលមានគោលបំណងឲ្យមានភាពត្រឹមត្រូវ និងងាយអានជាមួយគ្នា។",
+  "A new translation outside the KJV's line, from the modern critical texts.": "ការបកប្រែថ្មីក្រៅខ្សែរបស់ KJV ពីអត្ថបទរិះគន់សម័យទំនើប។",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "New English Translation ដែលបោះពុម្ពផ្សាយលើអ៊ីនធឺណិតមុនគេ ជាមួយកំណត់សម្គាល់របស់អ្នកបកប្រែប្រហែល 60,000 ដែលពន្យល់ពីជម្រើសរបស់វា។",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "ការបកប្រែថ្មីក្រៅខ្សែរបស់ KJV។ កំណត់សម្គាល់របស់វាច្រើនប្រាប់ថាខុសពីការបកប្រែចាស់ៗនៅកន្លែងណា និងហេតុអ្វី។",
+  "A new translation using recent manuscript finds.": "ការបកប្រែថ្មីដែលប្រើការរកឃើញឯកសារសរសេរដៃថ្មីៗ។",
+  "A translation of the original languages, put into the public domain in 2023.": "ការបកប្រែពីភាសាដើម ដែលបានដាក់ក្នុងដែនសាធារណៈក្នុងឆ្នាំ 2023។",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "ការបកប្រែថ្មីក្រៅខ្សែរបស់ KJV។ ភាសាក្រិករបស់វាជិតនឹងអត្ថបទរិះគន់សម័យទំនើប។",
+  "The HCSB revised and renamed.": "HCSB ដែលបានកែសម្រួល និងប្តូរឈ្មោះ។",
+  "A revision of the HCSB, outside the KJV's line.": "ការកែសម្រួលនៃ HCSB ក្រៅខ្សែរបស់ KJV។",
+  "Plain English": "ភាសាអង់គ្លេសសាមញ្ញ",
+  "Translated for meaning, in everyday words": "បកប្រែតាមអត្ថន័យ ដោយពាក្យប្រចាំថ្ងៃ",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "ការបកស្រាយរបស់ Kenneth Taylor នៃ American Standard Version ដែលចាប់ផ្តើមសម្រាប់កូនៗរបស់គាត់ផ្ទាល់។",
+  "A paraphrase of the ASV, so a distant descendant of the KJV's line.": "ការបកស្រាយនៃ ASV ដូច្នេះជាកូនចៅឆ្ងាយនៃខ្សែរបស់ KJV។",
+  "A meaning-for-meaning translation in plain, everyday English.": "ការបកប្រែអត្ថន័យតអត្ថន័យ ជាភាសាអង់គ្លេសសាមញ្ញប្រចាំថ្ងៃ។",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "ផ្តាច់ពីទំនៀមទម្លាប់ KJV ដោយបកប្រែអត្ថន័យនៃកន្លែងនីមួយៗ ជាជាងពាក្យតពាក្យ។",
+  "Plain English written to be read aloud and understood at a first hearing.": "ភាសាអង់គ្លេសសាមញ្ញដែលសរសេរឡើងដើម្បីអានឮៗ និងយល់បានតាំងពីស្តាប់លើកដំបូង។",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "ក្រៅខ្សែរបស់ KJV។ សរសេរដើម្បីស្តាប់ និងយល់ ជាជាងសម្រាប់ការសិក្សាពាក្យតពាក្យ។",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "Living Bible ដែលបកប្រែថ្មីពីភាសាហេប្រឺ និងក្រិកដោយអ្នកប្រាជ្ញប្រហែល 90 នាក់។",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "ដុះចេញពីការបកស្រាយ ASV របស់ Living Bible ប៉ុន្តែជាការបកប្រែពីភាសាដើម។",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "ការបកប្រែព្រះគម្ពីររបស់ Eugene Peterson ទៅជាសំនួនភាសានិយាយប្រចាំថ្ងៃរបស់អាមេរិក។",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "ការបកស្រាយពីភាសាហេប្រឺ និងក្រិក ឆ្ងាយពីវិធីពាក្យតពាក្យរបស់ KJV តាមដែលព្រះគម្ពីរអង់គ្លេសអាចទៅបាន។",
+  "1611 (text of 1769)": "1611 (អត្ថបទឆ្នាំ 1769)",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "ធ្វើដោយអ្នកប្រាជ្ញប្រហែល 47 នាក់ក្នុងប្រាំមួយក្រុម ឆ្នាំ 1604–1611 ពីការបោះពុម្ពខាងលើ។",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "Authorised Version នៃក្រុមជំនុំអង់គ្លេស។ អត្ថបទដែលអានសព្វថ្ងៃគឺការបោះពុម្ព Oxford របស់ Benjamin Blayney ឆ្នាំ 1769 ដែលធ្វើឲ្យការសរសេរអក្ខរាវិរុទ្ធឆ្នាំ 1611 ទាន់សម័យ និងកែកំហុសក្នុងការបោះពុម្ព។",
+  "Textus Receptus, the Greek the KJV follows": "Textus Receptus ភាសាក្រិកដែល KJV ធ្វើតាម",
+  "Majority Text, the Greek as most manuscripts give it": "Majority Text ភាសាក្រិកដូចដែលឯកសារសរសេរដៃភាគច្រើនផ្តល់ឲ្យ",
+  "the modern critical text, from the oldest manuscripts": "អត្ថបទរិះគន់សម័យទំនើប ពីឯកសារសរសេរដៃចាស់បំផុត",
 };
 
 export default km;
