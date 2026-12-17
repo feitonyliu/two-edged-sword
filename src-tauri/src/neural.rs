@@ -969,8 +969,10 @@ struct Slot {
 }
 
 impl Slot {
-    fn new(app: AppHandle, model: &'static Model, text: String, sid: i32, rate: f64) -> Arc<Slot> {
-        let cuts = pieces(&text);
+    /// `cut`: in clause-sized pieces, for a verse wanted before it could be made whole; else whole,
+    /// as a voice says a clause made alone as if it ended a sentence.
+    fn new(app: AppHandle, model: &'static Model, text: String, sid: i32, rate: f64, cut: bool) -> Arc<Slot> {
+        let cuts = if cut { pieces(&text) } else { vec![(0, text.len(), 0.0)] };
         Arc::new(Slot {
             app,
             model,
@@ -1081,7 +1083,7 @@ pub fn neural_speak(app: AppHandle, id: u64, text: String, voice: String, rate: 
             if let Some(o) = other {
                 o.cancel();
             }
-            let s = Slot::new(app.clone(), model, text.clone(), sid, rate);
+            let s = Slot::new(app.clone(), model, text.clone(), sid, rate, true);
             enqueue(s.clone(), true);
             s
         }
@@ -1240,7 +1242,10 @@ pub fn neural_prepare(app: AppHandle, text: String, voice: String, rate: f64) {
     if let Some(old) = next.take() {
         old.cancel();
     }
-    let s = Slot::new(app, model, text, sid, rate);
+    // Cut only while the verse being read is still being made (just after play was pressed): then
+    // this one must start soon after that one's last piece. Otherwise there's a whole verse's time.
+    let busy = lock(&READING).as_ref().is_some_and(|r| !lock(&r.made).2);
+    let s = Slot::new(app, model, text, sid, rate, busy);
     *next = Some(s.clone());
     drop(next);
     enqueue(s, false);
