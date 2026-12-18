@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Leitura
 
@@ -23,7 +23,7 @@ A proteção de tela e o bloqueio não entram enquanto [Ler](app:read) ou [Compa
 - **Perguntas**: perguntas sobre o versículo ou o capítulo ([Perguntas](ask.md)).
 - **ⓘ Sobre**: a Bíblia que você está lendo: a edição, de onde ela vem e os termos dela, com a capa. Clique na capa para vê-la em tela cheia.
 
-Arraste a alça na borda do painel para deixá-lo mais largo ou mais estreito. Arraste a linha sob os botões de comentário ou de dicionário para dar mais espaço ao texto.
+Arraste a alça na borda do painel para deixá-lo mais largo ou mais estreito.
 
 ⌘\ mostra ou oculta o painel.
 

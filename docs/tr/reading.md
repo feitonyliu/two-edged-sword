@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Okuma
 
@@ -23,7 +23,7 @@ Oku, bölümü seçtiğiniz ayeti izleyen bir çalışma bölmesinin yanında g�
 - **Sor**: ayet veya bölüm hakkında sorular ([Sor](ask.md)).
 - **ⓘ Hakkında**: okuduğunuz Kutsal Kitap: sürümü, nereden geldiği ve koşulları, kapağıyla birlikte. Tam ekran görmek için kapağa tıklayın.
 
-Bölmeyi genişletmek veya daraltmak için kenarındaki tutamağı sürükleyin. Metne daha fazla yer açmak için yorum veya sözlük düğmelerinin altındaki çizgiyi sürükleyin.
+Bölmeyi genişletmek veya daraltmak için kenarındaki tutamağı sürükleyin.
 
 ⌘\ bölmeyi gösterir veya gizler.
 

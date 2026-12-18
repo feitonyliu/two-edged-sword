@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Læsning
 
@@ -23,7 +23,7 @@ Pauseskærm og skærmlås slår ikke til, mens [Læs](app:read) eller [Sammenlig
 - **Spørg**: spørgsmål om verset eller kapitlet ([Spørg](ask.md)).
 - **ⓘ Om**: den bibel, du læser: dens udgave, hvor den kommer fra, og dens vilkår, med dens omslag. Klik på omslaget for at se det i fuld skærm.
 
-Træk i håndtaget ved panelets kant for at gøre det bredere eller smallere. Træk i linjen under kommentar- eller ordbogsknapperne for at give teksten mere plads.
+Træk i håndtaget ved panelets kant for at gøre det bredere eller smallere.
 
 ⌘\ viser eller skjuler panelet.
 

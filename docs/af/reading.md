@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Lees
 
@@ -23,7 +23,7 @@ Die skermbeveiliger en slot kom nie aan terwyl [Lees](app:read) of [Vergelyk](ap
 - **Vra**: vrae oor die vers of hoofstuk ([Vra](ask.md)).
 - **ⓘ Oor**: die Bybel wat jy lees: sy uitgawe, waar dit vandaan kom en sy voorwaardes, met sy omslag. Klik die omslag om dit oor die hele skerm te sien.
 
-Sleep die handvatsel aan die venster se rand om dit wyer of smaller te maak. Sleep die lyn onder die kommentaar- of woordeboekknoppies om die teks meer ruimte te gee.
+Sleep die handvatsel aan die venster se rand om dit wyer of smaller te maak.
 
 ⌘\ wys of versteek die venster.
 

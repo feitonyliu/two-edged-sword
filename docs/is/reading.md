@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Lestur
 
@@ -23,7 +23,7 @@ Skjáhvílan og læsingin fara ekki í gang á meðan [Lesa](app:read) eða [Ber
 - **Spyrja**: spurningar um versið eða kaflann ([Spyrja](ask.md)).
 - **ⓘ Um**: Biblían sem þú ert að lesa: útgáfa hennar, hvaðan hún kemur og skilmálar hennar, með kápu hennar. Smelltu á kápuna til að sjá hana á öllum skjánum.
 
-Dragðu gripið á brún spjaldsins til að gera það breiðara eða mjórra. Dragðu línuna undir hnöppum skýringarrita eða orðabóka til að gefa textanum meira rými.
+Dragðu gripið á brún spjaldsins til að gera það breiðara eða mjórra.
 
 ⌘\ sýnir eða felur spjaldið.
 

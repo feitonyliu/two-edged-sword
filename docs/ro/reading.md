@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Citire
 
@@ -23,7 +23,7 @@ Protectorul de ecran și blocarea nu pornesc cât timp [Citire](app:read) sau [C
 - **Întreabă**: întrebări despre verset sau capitol ([Întreabă](ask.md)).
 - **ⓘ Despre**: Biblia pe care o citiți: ediția ei, de unde provine și condițiile ei, cu coperta. Faceți clic pe copertă pentru a o vedea pe tot ecranul.
 
-Trageți mânerul de la marginea panoului pentru a-l lărgi sau îngusta. Trageți linia de sub butoanele de comentariu sau de dicționar pentru a lăsa mai mult loc textului.
+Trageți mânerul de la marginea panoului pentru a-l lărgi sau îngusta.
 
 ⌘\ arată sau ascunde panoul.
 

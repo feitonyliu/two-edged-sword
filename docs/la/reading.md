@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Lectio
 
@@ -23,7 +23,7 @@ Servator tabulae et clausura non accenduntur dum [Lege](app:read) aut [Compara](
 - **Interroga**: quaestiones de versu aut capite ([Interroga](ask.md)).
 - **ⓘ About**: Biblia quam legis: editio eius, unde veniat et condiciones eius, cum tegumento. Tegumentum preme ut id tota tabula videas.
 
-Ansam in margine tabulae trahe ut eam latiorem aut angustiorem facias. Lineam sub globulis commentariorum aut dictionariorum trahe ut textui plus spatii des.
+Ansam in margine tabulae trahe ut eam latiorem aut angustiorem facias.
 
 ⌘\ tabulam ostendit aut celat.
 

@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Lettura
 
@@ -23,7 +23,7 @@ Il salvaschermo e il blocco non si attivano mentre [Leggi](app:read) o [Confront
 - **Chiedi**: domande sul versetto o sul capitolo ([Chiedi](ask.md)).
 - **ⓘ Informazioni**: la Bibbia che stai leggendo: la sua edizione, da dove proviene e le sue condizioni, con la copertina. Fai clic sulla copertina per vederla a schermo intero.
 
-Trascina la maniglia sul bordo del riquadro per allargarlo o restringerlo. Trascina la linea sotto i pulsanti dei commenti o dei dizionari per dare più spazio al testo.
+Trascina la maniglia sul bordo del riquadro per allargarlo o restringerlo.
 
 ⌘\ mostra o nasconde il riquadro.
 

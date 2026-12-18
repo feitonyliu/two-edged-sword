@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Kusoma
 
@@ -23,7 +23,7 @@ Kiokoa skrini na kufunga skrini havijitokezi wakati [Soma](app:read) au [Lingani
 - **Uliza**: maswali kuhusu mstari au sura ([Uliza](ask.md)).
 - **ⓘ Kuhusu**: Biblia unayosoma: toleo lake, inakotoka na masharti yake, pamoja na jalada lake. Bofya jalada ulione kwenye skrini nzima.
 
-Buruta kishikio kilicho ukingoni mwa paneli ili kuipanua au kuipunguza. Buruta mstari ulio chini ya vitufe vya ufafanuzi au kamusi ili kuyapa maandishi nafasi zaidi.
+Buruta kishikio kilicho ukingoni mwa paneli ili kuipanua au kuipunguza.
 
 ⌘\ huonyesha au huficha paneli.
 

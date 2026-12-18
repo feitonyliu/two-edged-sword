@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Lecture
 
@@ -23,7 +23,7 @@ L'économiseur d'écran et le verrouillage ne se déclenchent pas tant que [Lect
 - **Demander** : des questions sur le verset ou le chapitre ([Demander](ask.md)).
 - **ⓘ À propos** : la Bible que vous lisez : son édition, sa provenance et ses conditions, avec sa couverture. Cliquez sur la couverture pour la voir en plein écran.
 
-Faites glisser la poignée au bord du volet pour l'élargir ou le rétrécir. Faites glisser la ligne sous les boutons des commentaires ou des dictionnaires pour donner plus de place au texte.
+Faites glisser la poignée au bord du volet pour l'élargir ou le rétrécir.
 
 ⌘\ affiche ou masque le volet.
 

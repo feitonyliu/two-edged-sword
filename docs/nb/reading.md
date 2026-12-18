@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Lesing
 
@@ -23,7 +23,7 @@ Skjermsparer og skjermlås slår seg ikke på mens [Les](app:read) eller [Sammen
 - **Spør**: spørsmål om verset eller kapittelet ([Spør](ask.md)).
 - **ⓘ Om**: bibelen du leser: utgaven, hvor den kommer fra og vilkårene, med omslaget. Klikk omslaget for å se det i fullskjerm.
 
-Dra i håndtaket på kanten av panelet for å gjøre det bredere eller smalere. Dra i linjen under kommentar- eller ordbokknappene for å gi teksten mer plass.
+Dra i håndtaket på kanten av panelet for å gjøre det bredere eller smalere.
 
 ⌘\ viser eller skjuler panelet.
 

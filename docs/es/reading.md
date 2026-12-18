@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Lectura
 
@@ -23,7 +23,7 @@ El salvapantallas y el bloqueo no se activan mientras [Leer](app:read) o [Compar
 - **Preguntas**: preguntas sobre el versículo o el capítulo ([Preguntas](ask.md)).
 - **ⓘ Acerca de**: la Biblia que estás leyendo: su edición, de dónde procede y sus condiciones, con su portada. Haz clic en la portada para verla a pantalla completa.
 
-Arrastra el tirador del borde del panel para hacerlo más ancho o más estrecho. Arrastra la línea bajo los botones de comentarios o diccionarios para dar más espacio al texto.
+Arrastra el tirador del borde del panel para hacerlo más ancho o más estrecho.
 
 ⌘\ muestra u oculta el panel.
 

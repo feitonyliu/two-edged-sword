@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Membaca
 
@@ -23,7 +23,7 @@ Screensaver dan kunci layar tidak menyala selama [Baca](app:read) atau [Bandingk
 - **Tanya**: pertanyaan tentang ayat atau pasal itu ([Tanya](ask.md)).
 - **ⓘ Tentang**: Alkitab yang sedang Anda baca: edisinya, sumbernya, dan ketentuannya, beserta sampulnya. Klik sampul untuk melihatnya layar penuh.
 
-Seret pegangan di tepi panel untuk membuatnya lebih lebar atau lebih sempit. Seret garis di bawah tombol komentar atau kamus untuk memberi teks lebih banyak ruang.
+Seret pegangan di tepi panel untuk membuatnya lebih lebar atau lebih sempit.
 
 ⌘\ menampilkan atau menyembunyikan panel.
 

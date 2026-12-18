@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Czytanie
 
@@ -23,7 +23,7 @@ Wygaszacz ekranu i blokada nie włączają się, gdy na wierzchu jest [Czytaj](a
 - **Zapytaj**: pytania o werset lub rozdział ([Zapytaj](ask.md)).
 - **ⓘ Informacje**: Biblia, którą czytasz: jej wydanie, pochodzenie i warunki, wraz z okładką. Kliknij okładkę, aby zobaczyć ją na pełnym ekranie.
 
-Przeciągnij uchwyt na krawędzi panelu, aby go poszerzyć lub zwęzić. Przeciągnij linię pod przyciskami komentarzy lub słowników, aby dać tekstowi więcej miejsca.
+Przeciągnij uchwyt na krawędzi panelu, aby go poszerzyć lub zwęzić.
 
 ⌘\ pokazuje lub ukrywa panel.
 

@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Läsning
 
@@ -23,7 +23,7 @@ Skärmsläckaren och skärmlåset slås inte på medan [Läs](app:read) eller [J
 - **Fråga**: frågor om versen eller kapitlet ([Fråga](ask.md)).
 - **ⓘ Om**: bibeln du läser: dess utgåva, var den kommer ifrån och dess villkor, med dess omslag. Klicka på omslaget för att se det i helskärm.
 
-Dra i greppet vid panelens kant för att göra den bredare eller smalare. Dra i linjen under kommentar- eller ordboksknapparna för att ge texten mer plats.
+Dra i greppet vid panelens kant för att göra den bredare eller smalare.
 
 ⌘\ visar eller döljer panelen.
 

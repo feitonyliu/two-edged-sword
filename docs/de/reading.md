@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Lesen
 
@@ -23,7 +23,7 @@ Bildschirmschoner und Sperre schalten sich nicht ein, solange [Lesen](app:read) 
 - **Fragen**: Fragen zum Vers oder Kapitel ([Fragen](ask.md)).
 - **ⓘ Über**: die Bibel, die Sie lesen: ihre Ausgabe, ihre Herkunft und ihre Bedingungen, mit ihrem Cover. Klicken Sie auf das Cover, um es im Vollbild zu sehen.
 
-Ziehen Sie den Griff am Rand des Bereichs, um ihn breiter oder schmaler zu machen. Ziehen Sie die Linie unter den Kommentar- oder Wörterbuch-Schaltflächen, um dem Text mehr Platz zu geben.
+Ziehen Sie den Griff am Rand des Bereichs, um ihn breiter oder schmaler zu machen.
 
 ⌘\ blendet den Bereich ein oder aus.
 

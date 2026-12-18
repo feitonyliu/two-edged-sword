@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Olvasás
 
@@ -23,7 +23,7 @@ A képernyővédő és a zárolás nem kapcsol be, amíg az [Olvasás](app:read)
 - **Kérdezés**: kérdések az igéről vagy a fejezetről ([Kérdezés](ask.md)).
 - **ⓘ Névjegy**: az éppen olvasott Biblia: a kiadása, honnan származik és milyen feltételekkel használható, a borítójával együtt. Kattintson a borítóra, hogy teljes képernyőn lássa.
 
-A panel szélén lévő fogantyút húzva szélesebbre vagy keskenyebbre állíthatja. A kommentár- vagy szótárgombok alatti vonalat húzva több helyet adhat a szövegnek.
+A panel szélén lévő fogantyút húzva szélesebbre vagy keskenyebbre állíthatja.
 
 A ⌘\ megjeleníti vagy elrejti a panelt.
 

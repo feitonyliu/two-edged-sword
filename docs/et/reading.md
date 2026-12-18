@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Lugemine
 
@@ -23,7 +23,7 @@ Ekraanisäästja ja lukustus ei lülitu sisse, kui ees on [Loe](app:read) või [
 - **Küsi**: küsimused salmi või peatüki kohta ([Küsi](ask.md)).
 - **ⓘ Teave**: Piibel, mida loed: selle väljaanne, päritolu ja tingimused koos kaanega. Klõpsa kaanel, et näha seda täisekraanil.
 
-Lohista paneeli serval olevat pidet, et teha see laiemaks või kitsamaks. Lohista kommentaari- või sõnaraamatunuppude all olevat joont, et anda tekstile rohkem ruumi.
+Lohista paneeli serval olevat pidet, et teha see laiemaks või kitsamaks.
 
 ⌘\ näitab või peidab paneeli.
 

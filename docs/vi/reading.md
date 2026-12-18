@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Đọc
 
@@ -23,7 +23,7 @@ Trình bảo vệ màn hình và khóa máy không bật khi [Đọc](app:read) 
 - **Hỏi**: các câu hỏi về câu hoặc chương đó ([Hỏi](ask.md)).
 - **ⓘ Giới thiệu**: bản Kinh Thánh bạn đang đọc: ấn bản, nguồn gốc và điều khoản, kèm bìa. Bấm vào bìa để xem toàn màn hình.
 
-Kéo tay cầm ở mép khung để làm khung rộng hơn hoặc hẹp hơn. Kéo đường kẻ dưới các nút chú giải hoặc từ điển để dành thêm chỗ cho văn bản.
+Kéo tay cầm ở mép khung để làm khung rộng hơn hoặc hẹp hơn.
 
 ⌘\ hiện hoặc ẩn khung này.
 

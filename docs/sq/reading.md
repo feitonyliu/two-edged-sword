@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Leximi
 
@@ -23,7 +23,7 @@ Mbrojtësi i ekranit dhe kyçja nuk ndizen ndërsa [Lexo](app:read) ose [Krahaso
 - **Pyet**: pyetje për vargun ose kapitullin ([Pyet](ask.md)).
 - **ⓘ Rreth**: Bibla që po lexoni: botimi i saj, nga vjen dhe kushtet e saj, me kopertinën. Klikoni kopertinën për ta parë në ekran të plotë.
 
-Tërhiqni dorezën në skajin e panelit për ta bërë më të gjerë ose më të ngushtë. Tërhiqni vijën nën butonat e komenteve ose të fjalorëve për t'i dhënë tekstit më shumë hapësirë.
+Tërhiqni dorezën në skajin e panelit për ta bërë më të gjerë ose më të ngushtë.
 
 ⌘\ e shfaq ose e fsheh panelin.
 

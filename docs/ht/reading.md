@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Lekti
 
@@ -23,7 +23,7 @@ Ekonomizè ekran an ak vewouyaj la pa limen pandan [Li](app:read) oswa [Konpare]
 - **Mande**: kesyon sou vèsè a oswa chapit la ([Mande](ask.md)).
 - **ⓘ About**: Bib w ap li a: edisyon li, ki kote li soti ak kondisyon li, ak kouvèti li. Klike sou kouvèti a pou wè l sou tout ekran an.
 
-Trennen manch ki sou bò panèl la pou fè l pi laj oswa pi etwat. Trennen liy ki anba bouton kòmantè oswa diksyonè yo pou bay tèks la plis espas.
+Trennen manch ki sou bò panèl la pou fè l pi laj oswa pi etwat.
 
 ⌘\ montre oswa kache panèl la.
 

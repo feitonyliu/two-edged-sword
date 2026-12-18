@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Čtení
 
@@ -23,7 +23,7 @@ Spořič obrazovky a zámek se nezapnou, dokud je v popředí [Čtení](app:read
 - **Zeptat se**: otázky k verši nebo kapitole ([Zeptat se](ask.md)).
 - **ⓘ O aplikaci**: Bible, kterou čtete: její vydání, odkud pochází a její podmínky, s obálkou. Kliknutím na obálku ji zobrazíte na celé obrazovce.
 
-Tažením za úchyt na okraji panelu ho rozšíříte nebo zúžíte. Tažením čáry pod tlačítky komentářů nebo slovníků dáte textu více místa.
+Tažením za úchyt na okraji panelu ho rozšíříte nebo zúžíte.
 
 ⌘\ panel zobrazí nebo skryje.
 

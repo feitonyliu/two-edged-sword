@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Čitanje
 
@@ -23,7 +23,7 @@
 - **Pitaj**: pitanja o retku ili poglavlju ([Pitaj](ask.md)).
 - **ⓘ O Bibliji**: Biblija koju čitaš: njezino izdanje, odakle dolazi i njezini uvjeti, s naslovnicom. Klikni naslovnicu da je vidiš preko cijelog zaslona.
 
-Povuci hvatište na rubu okna da ga proširiš ili suziš. Povuci crtu ispod gumba za komentare ili rječnike da tekstu daš više mjesta.
+Povuci hvatište na rubu okna da ga proširiš ili suziš.
 
 ⌘\ prikazuje ili skriva okno.
 

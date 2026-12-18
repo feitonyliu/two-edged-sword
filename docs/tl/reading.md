@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Pagbabasa
 
@@ -23,7 +23,7 @@ Hindi bumubukas ang screensaver at lock habang nasa harap ang [Basahin](app:read
 - **Magtanong**: mga tanong tungkol sa talata o kabanata ([Magtanong](ask.md)).
 - **ⓘ Tungkol sa**: ang Bibliyang binabasa ninyo: ang edisyon nito, kung saan ito nagmula at ang mga tuntunin nito, kasama ang cover nito. I-click ang cover para makita ito nang full screen.
 
-I-drag ang hawakan sa gilid ng panel para palaparin o pakitirin ito. I-drag ang linya sa ilalim ng mga button ng komentaryo o diksyunaryo para bigyan ng mas maraming espasyo ang teksto.
+I-drag ang hawakan sa gilid ng panel para palaparin o pakitirin ito.
 
 Ipinapakita o itinatago ng ⌘\ ang panel.
 

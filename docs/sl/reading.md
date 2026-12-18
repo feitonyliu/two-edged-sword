@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Branje
 
@@ -23,7 +23,7 @@ Ohranjevalnik zaslona in zaklepanje se ne vklopita, dokler sta [Beri](app:read) 
 - **Vprašaj**: vprašanja o verzu ali poglavju ([Vprašaj](ask.md)).
 - **ⓘ O programu**: Biblija, ki jo berete: njena izdaja, od kod izvira in njeni pogoji, z njeno platnico. Kliknite platnico, da jo vidite čez cel zaslon.
 
-Povlecite ročico ob robu področja, da ga razširite ali zožite. Povlecite črto pod gumbi komentarjev ali slovarjev, da besedilu daste več prostora.
+Povlecite ročico ob robu področja, da ga razširite ali zožite.
 
 ⌘\ prikaže ali skrije področje.
 

@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Čítanie
 
@@ -23,7 +23,7 @@
 - **Opýtať sa**: otázky k veršu alebo kapitole ([Opýtať sa](ask.md)).
 - **ⓘ Informácie**: Biblia, ktorú čítaš: jej vydanie, odkiaľ pochádza a jej podmienky, s obálkou. Kliknutím na obálku ju uvidíš na celej obrazovke.
 
-Potiahnutím úchytu na okraji panela ho rozšíriš alebo zúžiš. Potiahnutím čiary pod tlačidlami komentárov alebo slovníkov dáš textu viac miesta.
+Potiahnutím úchytu na okraji panela ho rozšíriš alebo zúžiš.
 
 ⌘\ zobrazí alebo skryje panel.
 

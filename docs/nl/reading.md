@@ -1,4 +1,4 @@
-<!-- source: reading.md 4b4481dfc4c8 -->
+<!-- source: reading.md f93cb129b9bb -->
 
 # Lezen
 
@@ -23,7 +23,7 @@ De schermbeveiliging en vergrendeling gaan niet aan terwijl [Lezen](app:read) of
 - **Vragen**: vragen over het vers of hoofdstuk ([Vragen](ask.md)).
 - **ⓘ Over**: de bijbel die u leest: de uitgave, waar hij vandaan komt en de voorwaarden, met de omslag. Klik op de omslag om die schermvullend te zien.
 
-Sleep de greep aan de rand van het paneel om het breder of smaller te maken. Sleep de lijn onder de knoppen van commentaren of woordenboeken om de tekst meer ruimte te geven.
+Sleep de greep aan de rand van het paneel om het breder of smaller te maken.
 
 ⌘\ toont of verbergt het paneel.
 
