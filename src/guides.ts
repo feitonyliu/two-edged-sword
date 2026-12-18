@@ -4,10 +4,15 @@
 // The help's text: the user guides in docs/ (all but development.md), built in, so the help and
 // the guides are one copy. Each guide is a topic and each `##` a section. Their screenshots and
 // breadcrumbs are left out, and their links become links within the help.
+//
+// Translations are in docs/<lang>/, with the English guide's headings in the same order; each
+// heading keeps the English one's anchor, so links, screens and data-help ids work unchanged.
+// A language's guides load when it's chosen; until then, and for any guide it lacks, English shows.
 
+import { useSyncExternalStore } from "react";
 import { escHtml as esc } from "./dom";
 import { forPlatform as platformParts, mdHtml } from "./helpMd";
-import { t } from "./i18n";
+import { getLang, isRtl, Lang, t } from "./i18n";
 import { isMac, shortcut } from "./keys";
 import type { Screen } from "./state";
 
@@ -18,7 +23,7 @@ export interface HelpSection {
   body: string;
 }
 
-interface HelpTopic {
+export interface HelpTopic {
   /** The file name without `.md`. */
   id: string;
   title: string;
@@ -51,8 +56,9 @@ export const slug = (heading: string) =>
     .replace(/[^\w\s-]/g, "")
     .replace(/\s/g, "-");
 
-// Screenshots (and the HTML tables that lay them out), breadcrumbs, and a guide's row of links to its own sections (a line of it, if it wraps).
+// The translation's note of the English guide it was made from (tools/helpcheck.py), screenshots (and the HTML tables that lay them out), breadcrumbs, and a guide's row of links to its own sections (a line of it, if it wraps).
 const dropped = (l: string) =>
+  l.startsWith("<!-- source:") ||
   l.includes("images/") ||
   /^\s*<\/?(sub|table|tr|td)\b/.test(l) ||
   /^\[[^\]]+\]\(#[\w-]+\)( · \[[^\]]+\]\(#[\w-]+\))*( ·)?$/.test(l.trim());
@@ -79,6 +85,8 @@ function parseGuide(id: string, md: string): HelpTopic {
 }
 
 const FILES = import.meta.glob<string>("../docs/*.md", { query: "?raw", import: "default", eager: true });
+/** The translations, "../docs/<lang>/<guide>.md", each loaded when its language is chosen. */
+const TRANSLATED = import.meta.glob<string>(["../docs/*/*.md", "!../docs/images/**"], { query: "?raw", import: "default" });
 
 /** Mac-only and Windows-only parts of a guide, between `<!-- mac -->` and `<!-- /mac -->` or
  *  `<!-- windows -->` and `<!-- /windows -->`: the help shows only this computer's. Words that join
@@ -87,7 +95,64 @@ const FILES = import.meta.glob<string>("../docs/*.md", { query: "?raw", import: 
 export const forPlatform = (md: string) => platformParts(md, ["github", isMac ? "windows" : "mac"], ["mac", "windows"]);
 
 // The guides are written with macOS's keys; Windows reads its own.
-export const TOPICS: HelpTopic[] = PAGES.map((p) => parseGuide(p, shortcut(forPlatform(FILES[`../docs/${p}.md`] ?? ""))));
+const prepare = (md: string) => shortcut(forPlatform(md));
+const EN: HelpTopic[] = PAGES.map((p) => parseGuide(p, prepare(FILES[`../docs/${p}.md`] ?? "")));
+
+/** A translated guide with the English one's anchors, heading by heading; undefined when its
+ *  headings don't line up with the English (tools/helpcheck.py reports it), so English shows. */
+function translated(en: HelpTopic, md: string): HelpTopic | undefined {
+  const tr = parseGuide(en.id, md);
+  if (tr.sections.length !== en.sections.length) return undefined;
+  for (const [i, s] of tr.sections.entries()) {
+    if (s.anchors.length !== en.sections[i].anchors.length) return undefined;
+    s.anchors = en.sections[i].anchors;
+  }
+  return tr;
+}
+
+/** Each language's guides once loaded: English where a guide isn't translated. */
+const loaded = new Map<Lang, HelpTopic[]>([["en", EN]]);
+const loading = new Set<Lang>();
+const listeners = new Set<() => void>();
+
+function load(l: Lang) {
+  if (loaded.has(l) || loading.has(l)) return;
+  loading.add(l);
+  void Promise.all(
+    EN.map(async (en) => {
+      const get = TRANSLATED[`../docs/${l}/${en.id}.md`];
+      return (get && translated(en, prepare(await get()))) || en;
+    }),
+  )
+    .then((topics) => {
+      loaded.set(l, topics);
+      listeners.forEach((f) => f());
+    })
+    .catch(() => loaded.set(l, EN))
+    .finally(() => loading.delete(l));
+}
+
+/** The guides in the interface language, or English while they load. */
+export function topics(): HelpTopic[] {
+  const l = getLang();
+  load(l);
+  return loaded.get(l) ?? EN;
+}
+
+/** Whether a topic is shown translated: its text then reads in the language's direction. */
+export const guideDir = (topic: HelpTopic) => (EN.includes(topic) ? "ltr" : isRtl(getLang()) ? "rtl" : "ltr");
+
+/** Re-renders when a language's guides have loaded. */
+export function useGuides(): HelpTopic[] {
+  useSyncExternalStore(
+    (f) => {
+      listeners.add(f);
+      return () => listeners.delete(f);
+    },
+    () => loaded.get(getLang()),
+  );
+  return topics();
+}
 
 export interface GuideStep {
   title: string;
@@ -103,7 +168,7 @@ export interface Walkthrough {
   steps: GuideStep[];
 }
 
-export const WALKTHROUGHS: Walkthrough[] = (TOPICS.find((t) => t.id === "getting-started")?.sections ?? []).map((s) => {
+export const walkthroughs = (): Walkthrough[] => (topics().find((t) => t.id === "getting-started")?.sections ?? []).map((s) => {
   const [summary, ...steps] = s.body.split(/^### /m);
   return {
     id: s.anchors[0],
@@ -116,17 +181,17 @@ export const WALKTHROUGHS: Walkthrough[] = (TOPICS.find((t) => t.id === "getting
   };
 });
 
-/** Where a screen's help is: its topic and the section to open. Read shows a book's or a song's when one is open. */
+/** Where a screen's help is: its topic and the anchor of the section to open. Read shows a book's or a song's when one is open. */
 export function helpFor(screen: Screen, doc?: { view?: string } | null): { topic: string; section: string } {
   const at =
     screen === "read" && doc ? (doc.view === "lyrics" ? "quiet-time#worship-music" : "reading#books-and-devotionals") : SCREEN_HELP[screen];
   const [topic, anchor] = at.split("#");
-  return { topic, section: sectionAt(topic, anchor)?.title ?? "" };
+  return { topic, section: sectionAt(topic, anchor)?.anchors[0] ?? "" };
 }
 
 /** The section of a topic an anchor points into: a `##` or a `###` under it. */
 export function sectionAt(topic: string, anchor: string): HelpSection | undefined {
-  return TOPICS.find((t) => t.id === topic)?.sections.find((s) => s.anchors.includes(anchor));
+  return topics().find((t) => t.id === topic)?.sections.find((s) => s.anchors.includes(anchor));
 }
 
 interface HelpHit {
@@ -139,7 +204,7 @@ export function searchHelp(q: string): HelpHit[] {
   const words = q.toLowerCase().split(/\s+/).filter(Boolean);
   if (!words.length) return [];
   const hits: (HelpHit & { score: number })[] = [];
-  for (const topic of TOPICS)
+  for (const topic of topics())
     for (const section of topic.sections) {
       const head = `${topic.title} ${section.title}`.toLowerCase();
       const hay = `${head} ${section.body.toLowerCase()}`;
@@ -167,7 +232,7 @@ const SCREEN_OF: Record<string, string> = {
 /** A link to more help's tooltip: the guide and section it opens in the help. */
 function helpTip(href: string): string {
   const m = /^(?:([\w-]+)\.md)?(?:#([\w-]+))?$/.exec(href);
-  const topic = m?.[1] ? TOPICS.find((t) => t.id === m[1]) : undefined;
+  const topic = m?.[1] ? topics().find((t) => t.id === m[1]) : undefined;
   const section = m?.[2] && m[1] ? sectionAt(m[1], m[2])?.title : undefined;
   const where = [topic?.title, section].filter(Boolean).join(" › ");
   return where ? t("Read “{where}” in the help", { where: esc(where) }) : t("Read about this in the help");

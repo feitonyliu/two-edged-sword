@@ -9,7 +9,7 @@ import { listen } from "@tauri-apps/api/event";
 import { openUrl, revealItemInDir } from "@tauri-apps/plugin-opener";
 import { ReactNode, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { parseRef } from "./bible";
-import { helpFor, helpHtml, HelpSection, searchHelp, sectionAt, TOPICS, Walkthrough, WALKTHROUGHS } from "./guides";
+import { guideDir, helpFor, helpHtml, HelpSection, searchHelp, sectionAt, topics, useGuides, Walkthrough, walkthroughs } from "./guides";
 import { useAssistant } from "./assistant";
 import { Icon } from "./icons";
 import { getLang, pn, t } from "./i18n";
@@ -17,7 +17,7 @@ import { isMac } from "./keys";
 import { Screen, useApp } from "./state";
 import { ClearButton, Popover, SearchList } from "./ui";
 
-/** What the drawer shows: a topic at a section (the screen's when none is named), a Getting started
+/** What the drawer shows: a topic at a section, by its anchor (the screen's when none is named), a Getting started
  *  walk-through at a step, or a search. */
 type HelpView = { topic?: string; section?: string; guide?: string; step?: number; q?: string };
 
@@ -103,6 +103,7 @@ function runAction(app: ReturnType<typeof useApp>, action: string) {
 }
 
 function HelpText({ md, topic }: { md: string; topic: string }) {
+  const dir = guideDir(topics().find((x) => x.id === topic) ?? topics()[0]);
   const app = useApp();
   // The tooltips helpHtml builds are translated as it runs: rebuild it when the language changes.
   // (helpHtml reads the language through t(), so `lang` is a real dependency it can't see.)
@@ -112,8 +113,8 @@ function HelpText({ md, topic }: { md: string; topic: string }) {
   return (
     <div
       className="help-text"
-      // The guides are written in English only, so they read left to right in every language.
-      dir="ltr"
+      // A guide not yet translated reads left to right in every language.
+      dir={dir}
       onClick={(e) => {
         const a = (e.target as HTMLElement).closest("[data-href]") as HTMLElement | null;
         if (!a) return;
@@ -125,7 +126,7 @@ function HelpText({ md, topic }: { md: string; topic: string }) {
         const m = /^(?:([\w-]+)\.md)?(?:#([\w-]+))?$/.exec(href);
         if (!m) return;
         const to = m[1] ?? topic;
-        openHelp({ topic: to, section: m[2] ? sectionAt(to, m[2])?.title : undefined });
+        openHelp({ topic: to, section: m[2] ? sectionAt(to, m[2])?.anchors[0] : undefined });
       }}
       dangerouslySetInnerHTML={{ __html: html }}
     />
@@ -167,7 +168,7 @@ function GuideList() {
     <section className="help-block">
       <span className="lab">{t("Getting started")}</span>
       <div className="help-guides">
-        {WALKTHROUGHS.map((g) => (
+        {walkthroughs().map((g) => (
           <button
             key={g.id}
             type="button"
@@ -239,12 +240,12 @@ function Results({ q }: { q: string }) {
   return (
     <>
       {hits.map((h) => (
-        <div key={h.topic.id + h.section.title} className="help-hit">
+        <div key={h.topic.id + h.section.anchors[0]} className="help-hit">
           <button
             type="button"
             className="help-hit-topic"
             title={t("Open {title} at this section", { title: h.topic.title })}
-            onClick={() => openHelp({ topic: h.topic.id, section: h.section.title })}
+            onClick={() => openHelp({ topic: h.topic.id, section: h.section.anchors[0] })}
           >
             {h.topic.title}
           </button>
@@ -261,6 +262,7 @@ export function HelpDrawer() {
   const [q, setQ] = useState("");
   const [topics, setTopics] = useState<DOMRect | null>(null);
   const canAsk = useAssistant().available;
+  const all = useGuides();
 
   // `?` outside a text box opens and closes it; Esc closes it. Help › Two-edged Sword Help (⌘?) opens it.
   useEffect(() => {
@@ -293,8 +295,8 @@ export function HelpDrawer() {
 
   if (!v) return null;
   const here = helpFor(app.screen, app.doc);
-  const guide = v.guide ? WALKTHROUGHS.find((g) => g.id === v.guide) : undefined;
-  const topic = TOPICS.find((t) => t.id === (v.topic ?? here.topic)) ?? TOPICS[0];
+  const guide = v.guide ? walkthroughs().find((g) => g.id === v.guide) : undefined;
+  const topic = all.find((t) => t.id === (v.topic ?? here.topic)) ?? all[0];
   const first = v.topic ? v.section : here.section;
   const query = q.trim();
 
@@ -314,7 +316,7 @@ export function HelpDrawer() {
         {topic.intro && <HelpText md={topic.intro} topic={topic.id} />}
         <div>
           {topic.sections.map((s) => (
-            <Section key={`${topic.id}:${s.title}`} s={s} topic={topic.id} open={s.title === first} scroll={s.title === first} />
+            <Section key={`${topic.id}:${s.anchors[0]}`} s={s} topic={topic.id} open={s.anchors[0] === first} scroll={s.anchors[0] === first} />
           ))}
         </div>
         <GuideList />
@@ -376,7 +378,7 @@ export function HelpDrawer() {
               setTopics(null);
               openHelp({ topic: id });
             }}
-            items={TOPICS.map((t) => ({ key: t.id, label: t.title }))}
+            items={all.map((t) => ({ key: t.id, label: t.title }))}
           />
         </Popover>
       )}

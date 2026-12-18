@@ -217,6 +217,17 @@ and screen points at a heading that exists.
   `src/guides.ts`): a Settings section ("Settings › Listening"), Settings, the Library, Quiet
   time, the Journal, Word Study and KJV History. It skips them in bold, headings, links and code.
 - The drawer has its own back and forward, and one section open at a time.
+- **Translations** are in `docs/<lang>/<guide>.md`, one folder per interface language. The help
+  shows the interface language's, loading them when it's chosen, and English for a guide not
+  translated. A translation keeps the English guide's headings in the same order and level, and
+  each takes the English heading's anchor, so its links, `SCREEN_HELP` and `data-help` ids stay
+  English. It keeps the English links' targets (only their labels are translated), the
+  `<!-- mac/windows/github -->` parts and code spans, and leaves out the screenshots. Buttons and
+  settings use the dictionary's words (`src/lang/<lang>.ts`). Its first line is
+  `<!-- source: guide.md <hash> -->` (`python3 tools/helpcheck.py source`), naming the English it
+  was made from. `make help` fails on headings, links or parts that don't match, and warns on a
+  stale source line, a missing guide, or a bolded button whose dictionary word isn't used.
+  Automatic links (below) are English only, and Ask reads the English guides.
 
 Ask gets the same guides. `src-tauri/src/help.rs` builds them into the app and, before each
 question, writes them to `help/` in the chat's folder. The assistant searches them there when a
@@ -259,7 +270,7 @@ The interface language is a setting (Settings › Appearance › Language, `sett
   `tools/kjv_strings.ts` lists and `tools/lang_test.ts` checks. Its sources' names stay English, like
   module names. Change a note there and change its key in every dictionary.
 - `tools/screenshots.py` scenes take `{"settings": {"language": "ar"}}` to shoot a translated screen.
-- Not translated: the help guides' text (`docs/*.md` is English), the phone app (`mobile/`),
+- Not translated: the phone app (`mobile/`) and its guide,
   the macOS native menu items, and speech voices other than English, Hebrew, Greek and Latin.
 - Rust-owned strings the app shows (tray reminders, update notices) go through
   `src-tauri/src/i18n.rs`'s `tr()`; JS tells Rust the language with the `set_language` command.
