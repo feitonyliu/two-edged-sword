@@ -167,8 +167,8 @@ const sr: Record<keyof typeof en, Entry> = {
   "Change them on the Compare screen.": "Промените их на екрану „Упореди“.",
   "Change…": "Промени…",
   "Chapter intro": "Увод у поглавље",
-  "Drag to resize the module list": "Drag to resize the module list",
-  "Drag to resize the study pane": "Drag to resize the study pane",
+  "Drag to resize the module list": "Превуците да промените величину списка модула",
+  "Drag to resize the study pane": "Превуците да промените величину окна за проучавање",
   Chats: "Ћаскања",
   "Check for Updates…": "Провери ажурирања…",
   "Check grammar": "Провери граматику",
@@ -444,14 +444,14 @@ const sr: Record<keyof typeof en, Entry> = {
   "Hebrew & Aramaic": "јеврејски и арамејски",
   "Hebrew voice": "Јеврејски глас",
   "Making the audio…": "Правим звук…",
-  "Natural (needs internet)": "Prirodni (zahteva internet)",
-  "Built-in (offline)": "Ugrađeni (offline)",
-  "Neural (offline)": "Neuralno (offline)",
-  "Natural offline voices": "Prirodni offline glasovi",
+  "Natural (needs internet)": "Природни (захтева интернет)",
+  "Built-in (offline)": "Уграђени (офлајн)",
+  "Neural (offline)": "Неуронски (офлајн)",
+  "Natural offline voices": "Природни офлајн гласови",
   "Kokoro speaks English, Chinese, Spanish, French, Italian, Japanese, Portuguese and Hindi without the internet. Downloaded once; then choose a voice above.":
-    "Kokoro govori engleski, kineski, španski, francuski, italijanski, japanski, portugalski i hindi bez interneta. Preuzima se jednom; zatim izaberite glas gore.",
-  "Downloading… {pct}%": "Preuzimanje… {pct}%",
-  Download: "Preuzmi",
+    "Kokoro говори енглески, кинески, шпански, француски, италијански, јапански, португалски и хинди без интернета. Преузима се једном; затим изаберите глас изнад.",
+  "Downloading… {pct}%": "Преузимање… {pct}%",
+  Download: "Преузми",
   Help: "Помоћ",
   "Help for this screen (?)": "Помоћ за овај екран (?)",
   Hide: "Сакриј",
@@ -1677,7 +1677,7 @@ const sr: Record<keyof typeof en, Entry> = {
   "This computer has no Italian voice, so Latin is read in your English voice.":
     "Овај рачунар нема глас за италијански, па се латински чита вашим енглеским гласом.",
   "Or download a natural one under Natural offline voices in Settings › Listening.":
-    "Или преузмите природни глас под Prirodni offline glasovi у Подешавања › Слушање.",
+    "Или преузмите природни глас под Природни офлајн гласови у Подешавања › Слушање.",
 };
 
 export default sr;

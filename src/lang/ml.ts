@@ -138,11 +138,11 @@ const ml: Record<keyof typeof en, Entry> = {
   Bold: "ബോൾഡ്",
   "Bold ⌘B": "ബോൾഡ് ⌘B",
   "Book intro": "പുസ്തക പരിചയം",
-  Bookmark: "ബുമാർകക",
+  Bookmark: "ബുക്ക്മാർക്ക്",
   "Bookmark removed": "ബുമാർക്ക് നീക്കംചെയ്തു",
   "Bookmark these verses": "ഈ വചനങ്ങള് ബുക്ക്മാറ്ക്ക് ചെയ്യുക",
-  "Bookmark this paragraph": "ഈ അനുഛേദം ബുമാർകക ചെയ്യുക",
-  Bookmarked: "ബുമാർകക ചെയ്തത",
+  "Bookmark this paragraph": "ഈ അനുഛേദം ബുക്ക്മാർക്ക് ചെയ്യുക",
+  Bookmarked: "ബുക്ക്മാർക്ക് ചെയ്തു",
   Bookmarks: "ബുമാർക്കുകൾ",
   "Bookmarks, highlights, reading plans, Recent and your place in each book sync with the phone app whenever it's on the same Wi-Fi as this computer.":
     "ബുമാർക്കുകൾ, ഹൈലൈറ്റുകൾ, വായനാ പദ്ധതികൾ, Recent, ഓരോ പുസ്തകത്തിലെയും നിങ്ങളുടെ സ്ഥാനം — ഇവയെല്ലാം ഈ കമ്പ്യൂട്ടറുമായി ഒരേ Wi-Fi-ലുള്ളപ്പോൾ ഫോൺ ആപ്പുമായി സിങ്ക് ചെയ്യും.",
@@ -1220,7 +1220,7 @@ const ml: Record<keyof typeof en, Entry> = {
     "'എന്റെ ലൈബ്രിറി തിരയുക' പ്രവര്ത്ഥമാക്കുമ്പോൾ, ഒരു ഭാഗത്തിനെകുറിച്ചുള്ള സംഭാഷണത്തിനു, അതുമായി ബന്ധിച്ച് നിങ്ങളുടെ ദിനകുറപ്പ് എൻട്രികലുമ് ഉപയോഗിക്കാം: നിങ്ങളുടെ പ്രാര്ത്ഥനങ്ങളുമ് കുറപ്പുകലുമ് പ്രസങങളുമ്. നിങ്ങളുടെ ചോദണങ്ങളൊതുകൂടി അവ AI-യകു (Anthropic, OpenAI, Google) അയക്കുമ്.",
   "With it and {names} in your library, compare them here.": "നിങ്ങളുടെ ലൈബ്രിയില് ഇതുമ് {names}-ഉമ് ഉള്ലതുകൊണ്ടു ഇവ ഇവിട താരതമ്യം ചെയ്യുക.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
-    "സ്പെലിങുമ് കൂടി ഈ കമ്പ്യൂട്ടറിലെ Harper വഴി: നീല അണ്ഡര്ലൈന്; ക്ളിക്കിനാല് വിശദീകരണം.",
+    "അക്ഷരത്തെറ്റിനൊപ്പം, ഈ കമ്പ്യൂട്ടറിൽ Harper പരിശോധിക്കുന്നു: നീല അടിവര, ക്ലിക്ക് ചെയ്താൽ വിശദീകരണം.",
   "Word Study": "പദപഠനം",
   "Word or Strong's number": "പദമൊ Strong's നമ്പരൊ",
   "Word study": "പദപഠനം",
@@ -1657,7 +1657,7 @@ const ml: Record<keyof typeof en, Entry> = {
   "Background before I read {ref}": "{ref} വായിക്കുന്നതിനുമുമ്പ് പശ്ചാത്തലം",
   "What to look for in {ref}": "{ref}-ൽ എന്ത് ശ്രദ്ധിക്കണം",
   "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
-    "സ്പെലിങുമ് കൂടി ഈ Mac-ലെ Harper വഴി: നീല അണ്ഡര്ലൈന്; ക്ളിക്കിനാല് വിശദീകരണം.",
+    "അക്ഷരത്തെറ്റിനൊപ്പം, ഈ Mac-ൽ Harper പരിശോധിക്കുന്നു: നീല അടിവര, ക്ലിക്ക് ചെയ്താൽ വിശദീകരണം.",
   "Bookmark this chapter": "ഈ അധ്യായം ബുക്ക്മാർക്ക് ചെയ്യുക",
   "Bookmark this reading": "ഈ വായന ബുക്ക്മാർക്ക് ചെയ്യുക",
   "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":

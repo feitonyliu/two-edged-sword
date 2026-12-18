@@ -452,7 +452,7 @@ const hy: Record<keyof typeof en, Entry> = {
   "Natural (needs internet)": "Բնական (պահանջվում է ինտերնետ)",
   "Built-in (offline)": "Ներկառուցված (առանց ինտերնետի)",
   "Neural (offline)": "Նեյրոնային (առցանց չէ)",
-  "Natural offline voices": "Բնական առցանց չե ձայներ",
+  "Natural offline voices": "Բնական անցանց ձայներ",
   "Kokoro speaks English, Chinese, Spanish, French, Italian, Japanese, Portuguese and Hindi without the internet. Downloaded once; then choose a voice above.":
     "Kokoro-ն խոսում է անգլերեն, չինարեն, իսպաներեն, ֆրանսերեն, իտալերեն, ճապոներեն, պորտուգալերեն և հինդի՝ առանց ինտերնետի։ Ներբեռնվում է մեկ անգամ, այնուհետև ընտրեք ձայնը վերևում։",
   "Downloading… {pct}%": "Ներբեռնվում է… {pct}%",
@@ -1681,7 +1681,7 @@ const hy: Record<keyof typeof en, Entry> = {
   "This computer has no Italian voice, so Latin is read in your English voice.":
     "Այս համակարգիչը իտալերեն ձայն չունի, ուստի լատիներենը կարդացվում է ձեր անգլերեն ձայնով։",
   "Or download a natural one under Natural offline voices in Settings › Listening.":
-    "Կամ ներբեռնեք բնական ձայն Կարգավորումներ › Լսում բաժնի «Բնական առցանց չե ձայներ» մասում։",
+    "Կամ ներբեռնեք բնական ձայն Կարգավորումներ › Լսում բաժնի «Բնական անցանց ձայներ» մասում։",
 };
 
 export default hy;

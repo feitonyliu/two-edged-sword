@@ -19,7 +19,7 @@ const is: Record<keyof typeof en, Entry> = {
   "365 days of similar length": "365 dagar af svipaðri lengd",
   "89 days": "89 dagar",
   "90 days of similar length": "90 dagar af svipaðri lengd",
-  "A Greek or Hebrew word: its meaning and every use": "Grískt eða íbrennu orð: merking þess og öll notkun",
+  "A Greek or Hebrew word: its meaning and every use": "Grískt eða hebreskt orð: merking þess og öll notkun",
   "A note (optional)": "Athugasemd (valfrjálst)",
   "A notification at this time if today's reading isn't done. The app keeps running in the menu bar after its window is closed; it can't remind you once you quit it.":
     "Tilkynning á þessum tíma ef lesningunni í dag er ekki lokið. Forritið heldur áfram að keyra í valstikunni eftir að glugganum er lokað; það getur ekki minnt þig á þegar þú hefur hætt í því.",
@@ -391,9 +391,9 @@ const is: Record<keyof typeof en, Entry> = {
   "For the Greek Bibles. macOS's Greek voices (Melina) speak the modern pronunciation.":
     "Fyrir grísku Biblíurnar. Grísku talsraddir macOS (Melina) tala nútíma framburð.",
   "For the Hebrew Bibles and the Targums. Windows' Hebrew voice (Asaf) speaks the modern pronunciation.":
-    "Fyrir íbrensku Biblíurnar og Targumim. Íbrenska talsrödd Windows (Asaf) talar nútíma framburð.",
+    "Fyrir hebresku Biblíurnar og Targumim. Hebreska talsrödd Windows (Asaf) talar nútíma framburð.",
   "For the Hebrew Bibles and the Targums. macOS's Hebrew voices (Carmit) speak the modern pronunciation.":
-    "Fyrir íbrensku Biblíurnar og Targumim. Íbrensku talsraddir macOS (Carmit) tala nútíma framburð.",
+    "Fyrir hebresku Biblíurnar og Targumim. Hebresku talsraddir macOS (Carmit) tala nútíma framburð.",
   "For the KJV": "Fyrir KJV",
   "For the Latin Vulgates. An Italian voice ({names}) says Church Latin the way it is said.":
     "Fyrir latnesku Vulgöturnar. Ítönsk talsrödd ({names}) ber kirkjulegri latínu rétt fram.",
@@ -433,7 +433,7 @@ const is: Record<keyof typeof en, Entry> = {
   "Go to {book} {chapter}:{verse}": "Fara í {book} {chapter}:{verse}",
   Gold: "Gull",
   Greek: "gríska",
-  "Greek and Hebrew Bibles": "Grískar og íbrenskar Biblíur",
+  "Greek and Hebrew Bibles": "Grískar og hebreskar Biblíur",
   "Greek voice": "Grísk talsrödd",
   Green: "Grænn",
   Grey: "Grár",
@@ -442,14 +442,14 @@ const is: Record<keyof typeof en, Entry> = {
   Haitian: "haítíska",
   "Has the Apocrypha (hover for which)": "Er með apókrýfu bókir (haltu bendlinum yfir til að sjá hvaða)",
   Heading: "Fyrirsögn",
-  Hebrew: "Íbrúa",
-  "Hebrew & Aramaic": "Íbrúa og arameíska",
-  "Hebrew voice": "Íbrensk talsrödd",
+  Hebrew: "Hebreska",
+  "Hebrew & Aramaic": "Hebreska og arameíska",
+  "Hebrew voice": "Hebresk talsrödd",
   "Making the audio…": "Bý til hljóðið…",
   "Natural (needs internet)": "Náttúruleg (krefst nettengingar)",
   "Built-in (offline)": "Innbyggð (án nettengingar)",
   "Neural (offline)": "Neural (án nett)",
-  "Natural offline voices": "Náttúruleg rödd án nett",
+  "Natural offline voices": "Náttúrulegar raddir án nettengingar",
   "Kokoro speaks English, Chinese, Spanish, French, Italian, Japanese, Portuguese and Hindi without the internet. Downloaded once; then choose a voice above.":
     "Kokoro talar ensku, kínversku, spænsku, frönsku, ítölsku, japönsku, portúgölsku og hindí án nett. Sækt einu sinni; veldu síðan rödd hér að ofan.",
   "Downloading… {pct}%": "Sæki… {pct}%",
@@ -661,7 +661,7 @@ const is: Record<keyof typeof en, Entry> = {
   "Next ⌘G": "Næsta ⌘G",
   "Next: {label}": "Næst: {label}",
   "No Bibles found": "Engar Biblíur fundust",
-  "No Greek or Hebrew word found for “{word}”.": "Ekkert grískt eða íbrensku orð fannst fyrir „{word}“.",
+  "No Greek or Hebrew word found for “{word}”.": "Ekkert grískt eða hebresku orð fannst fyrir „{word}“.",
   "No chats yet.": "Engin spjöll ennþá.",
   "No commentary in your library covers {ref}.": "Ekkert athugasemdarit í safninu þínu nær til {ref}.",
   "No entries yet. Start one with New entry, or press N on a verse.": "Engar færslur ennþá. Hafðu eina með Ný færsla, eða ýttu á N á vers.",
@@ -1064,7 +1064,7 @@ const is: Record<keyof typeof en, Entry> = {
     "Gervigreindaraðstoðin velur þau úr tilbiðnalögum í Music-safninu þínu.",
   "The English Bibles since the King James": "Biblíur á ensku síðan King James",
   "The Gospels, a chapter a day": "Evangelíurnar, einn kafli á dag",
-  "The Greek and Hebrew words the KJV most often translates “{word}”:": "Grísku og íbrensku orðin sem KJV þýðir oftast sem „{word}“:",
+  "The Greek and Hebrew words the KJV most often translates “{word}”:": "Grísku og hebresku orðin sem KJV þýðir oftast sem „{word}“:",
   "The address must start with https://": "Vistfangið verður að byrja á https://",
   "The assistant is writing the overview…": "Aðstoðin er að skrifa yfirlitið…",
   "The blessing closes: no AI assistant is set up to choose a verse.":
@@ -1087,7 +1087,7 @@ const is: Record<keyof typeof en, Entry> = {
     "Saga myndmitsins og heimildir safnsins þíns fara með spurningunni.",
   "The entries from {when}.": "Færslurnar frá {when}.",
   "The interface language; Arabic and Hebrew read right to left.":
-    "Tungumál viðmótsins; arabíska og íbrúa eru lesin frá hægri til vinstri.",
+    "Tungumál viðmótsins; arabíska og hebreska eru lesin frá hægri til vinstri.",
   "not yet checked": "ekki enn yfirfarið",
   "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
     "Enginn sem talar málið hefur enn lesið þessa þýðingu yfir. Leiðréttingar eru vel þegnar á GitHub.",
@@ -1667,7 +1667,7 @@ const is: Record<keyof typeof en, Entry> = {
   "This computer has no Italian voice, so Latin is read in your English voice.":
     "Þessi tölva hefur enga ítalska talsrödd, svo latína er lesin með enskri talsrödd þinni.",
   "Or download a natural one under Natural offline voices in Settings › Listening.":
-    "Eða sæktu náttúrulega talsrödd undir Náttúruleg rödd án nett í Stillingar › Hlustun.",
+    "Eða sæktu náttúrulega talsrödd undir Náttúrulegar raddir án nettengingar í Stillingar › Hlustun.",
 };
 
 export default is;

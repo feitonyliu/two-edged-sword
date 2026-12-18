@@ -138,7 +138,7 @@ const am: Record<keyof typeof en, Entry> = {
   Bookmark: "መለያ",
   "Bookmark removed": "መለያ ተወግዷል",
   "Bookmark these verses": "እነዚህን ጥቅሶች መለያ አድርግ",
-  "Bookmark this paragraph": "ይህን ሐሳብ ውስ መለያ አድርግ",
+  "Bookmark this paragraph": "ይህን አንቀጽ መለያ አድርግ",
   Bookmarked: "መለያ ተደርጓል",
   Bookmarks: "መለያዎች",
   "Bookmarks, highlights, reading plans, Recent and your place in each book sync with the phone app whenever it's on the same Wi-Fi as this computer.":
@@ -1195,7 +1195,8 @@ const am: Record<keyof typeof en, Entry> = {
   "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
     "ቤተ መጻሕፍቴን ፈልግ ሲበራ፣ ስለ ፍቅጽ የሚደረግ ውይይት ለዚህ የተያያዙትን የዕለት መዝገቦችዎንም ሊጠቀም ይችላል፦ ጸሎቶችዎ፣ ማስታወሻዎችዎና ኔጮቹዎ። እነሱ ከጥያቄዎችዎ ጋር ወደ AI (Anthropic፣ OpenAI ወይም Google) ይሄዳሉ።",
   "With it and {names} in your library, compare them here.": "እርሱና {names} በቤተ መጻሕፍትዎ ስላሉ፣ እዚህ ያወዳድሯቸው።",
-  "With spelling, by Harper, on this PC: a blue underline, and a click explains it.": "በዚህ PC ላይ በHarper ከአናዋዊ ጋር፦ ሰማያዊ መስመር፣ ጫናውም ያብራራል።",
+  "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
+    "ከፊደል ማረሚያ ጋር፣ በዚህ PC ላይ በHarper፦ ሰማያዊ የስር መስመር፣ ጠቅ ሲያደርጉ ያብራራል።",
   "Word Study": "የቃል ጥናት",
   "Word or Strong's number": "ቃል ወይም የStrong ቁጥር",
   "Word study": "የቃል ጥናት",
@@ -1620,7 +1621,7 @@ const am: Record<keyof typeof en, Entry> = {
   "Background before I read {ref}": "{ref}ን ከማንበቤ በፊት ዳራ",
   "What to look for in {ref}": "በ{ref} ውስጥ ምን መፈለግ እንዳለብኝ",
   "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
-    "በዚህ Mac ላይ በHarper ከአናዋዊ ጋር፦ ሰማያዊ መስመር፣ ጫናውም ያብራራል።",
+    "ከፊደል ማረሚያ ጋር፣ በዚህ Mac ላይ በHarper፦ ሰማያዊ የስር መስመር፣ ጠቅ ሲያደርጉ ያብራራል።",
   "Bookmark this chapter": "ይህን ምዕራፍ መለያ አድርግ",
   "Bookmark this reading": "ይህን ንባብ መለያ አድርግ",
   "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":

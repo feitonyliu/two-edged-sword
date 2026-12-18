@@ -1293,7 +1293,7 @@ const my: Record<keyof typeof en, Entry> = {
   "plan's Bible": "အစီအစဉ်၏ ဘုရားစာ",
   praise: "ချီးမွမ်းခြင်း",
   "read today": "ယနေ့ ဖတ်ရန်",
-  reading: "ဖတ်ရှုနေသည်",
+  reading: "ဖတ်ရှုခြင်း",
   "reads e-Sword’s copy instead, as e-Sword has it: its text, notes and title may differ.":
     "e-Sword ၏ ကူးယူချက်ကို အစားထိုးဖတ်ရှုသည်၊ e-Sword တွင်ရှိသည့်အတိုင်း - ၎င်း၏ စာသား၊ မှတ်စုများနှင့် ခေါင်းစဉ်တို့ ကွဲပြားနိုင်သည်။",
   "red and purple": "အနီရောင်နှင့် ခရမ်းရောင်",

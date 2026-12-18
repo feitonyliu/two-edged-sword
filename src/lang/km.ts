@@ -383,9 +383,9 @@ const km: Record<keyof typeof en, Entry> = {
   "For a page that changes address each day, put {yyyy}, {mm} and {dd} where today's date goes.":
     "សម្រាប់ទំព័រដែលផ្លាស់ប្តូរអាសយដ្ឋានរាល់ថ្ងៃ សូមដាក់ {yyyy}, {mm} និង {dd} នៅកន្លែងដែលកាលបរិច្ឆេទថ្ងៃនេះស្ថិតនៅ។",
   "For the Greek Bibles. Windows' Greek voice (Stefanos) speaks the modern pronunciation.":
-    "សម្រាប់ព្រះគម្ពីរប្រាសចិន។ សំឡេងភាសាប្រាសចិនរបស់ Windows (Stefanos) និយាយការបញ្ចេញសំឡេងទំនើប។",
+    "សម្រាប់ព្រះគម្ពីរក្រិក។ សំឡេងភាសាក្រិករបស់ Windows (Stefanos) និយាយការបញ្ចេញសំឡេងទំនើប។",
   "For the Greek Bibles. macOS's Greek voices (Melina) speak the modern pronunciation.":
-    "សម្រាប់ព្រះគម្ពីរប្រាសចិន។ សំឡេងភាសាប្រាសចិនរបស់ macOS (Melina) និយាយការបញ្ចេញសំឡេងទំនើប។",
+    "សម្រាប់ព្រះគម្ពីរក្រិក។ សំឡេងភាសាក្រិករបស់ macOS (Melina) និយាយការបញ្ចេញសំឡេងទំនើប។",
   "For the Hebrew Bibles and the Targums. Windows' Hebrew voice (Asaf) speaks the modern pronunciation.":
     "សម្រាប់ព្រះគម្ពីរហេប្រឺ និង Targums។ សំឡេងភាសាហេប្រឺរបស់ Windows (Asaf) និយាយការបញ្ចេញសំឡេងទំនើប។",
   "For the Hebrew Bibles and the Targums. macOS's Hebrew voices (Carmit) speak the modern pronunciation.":
@@ -394,7 +394,7 @@ const km: Record<keyof typeof en, Entry> = {
   "For the Latin Vulgates. An Italian voice ({names}) says Church Latin the way it is said.":
     "សម្រាប់ព្រះគម្ពីរឡាតាំង Vulgate។ សំឡេងភាសាអ៊ីតាលី ({names}) និយាយភាសាឡាតាំងសាសនាតាមរបៀបដែលគេនិយាយ។",
   "For those with Strong's numbers but no English of their own, such as Hebrew OT+ and Greek NT BYZ+: each word's commonest rendering in the KJV, from your concordance.":
-    "សម្រាប់អ្នកដែលមានលេខ Strong's ប៉ុន្តែគ្មានការបកប្រែជាភាសាអង់គ្លេសផ្ទាល់ខ្លួន ដូចជា OT+ ភាសាហេប្រឺ និង NT BYZ+ ភាសាប្រាសចិន៖ ការបកប្រែដែលគេប្រើញឹកញាប់បំផុតនៅក្នុង KJV សម្រាប់ពាក្យនីមួយៗ ពីសៀវភៅស្វែងរកពាក្យរបស់អ្នក។",
+    "សម្រាប់អ្នកដែលមានលេខ Strong's ប៉ុន្តែគ្មានការបកប្រែជាភាសាអង់គ្លេសផ្ទាល់ខ្លួន ដូចជា OT+ ភាសាហេប្រឺ និង NT BYZ+ ភាសាក្រិក៖ ការបកប្រែដែលគេប្រើញឹកញាប់បំផុតនៅក្នុង KJV សម្រាប់ពាក្យនីមួយៗ ពីសៀវភៅស្វែងរកពាក្យរបស់អ្នក។",
   Forget: "ភ្លេច",
   Formatting: "ការរៀបចំទម្រង់",
   Forward: "ទៅមុខ",
@@ -428,9 +428,9 @@ const km: Record<keyof typeof en, Entry> = {
   "Go to the next step": "ទៅកាន់ជំហានបន្ទាប់",
   "Go to {book} {chapter}:{verse}": "ទៅកាន់ {book} {chapter}:{verse}",
   Gold: "មាស",
-  Greek: "ភាសាប្រាសចិន",
-  "Greek and Hebrew Bibles": "ព្រះគម្ពីរប្រាសចិន និងហេប្រឺ",
-  "Greek voice": "សំឡេងភាសាប្រាសចិន",
+  Greek: "ភាសាក្រិក",
+  "Greek and Hebrew Bibles": "ព្រះគម្ពីរក្រិក និងហេប្រឺ",
+  "Greek voice": "សំឡេងភាសាក្រិក",
   Green: "បៃតង",
   Grey: "ប្រផេះ",
   Group: "ក្រុម",
