@@ -338,13 +338,13 @@ export function AboutTab({ m, kind }: { m: ModuleInfo | undefined; kind: "Bible"
   );
 }
 
-/** The module chips above an article: as tall as they need, up to about three rows, then scrolling,
- *  so the article below gets the rest of the pane. */
+/** The module chips above an article: as tall as they need, however narrow the pane, until they'd
+ *  take nearly half of it (dozens of modules); only then do they scroll, so the article keeps room. */
 function ChipShelf({ children }: { children: ReactNode }) {
   return (
     <div
       style={{
-        maxHeight: 112,
+        maxHeight: "45%",
         flexShrink: 0,
         overflowY: "auto",
         display: "flex",
