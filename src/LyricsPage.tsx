@@ -294,7 +294,7 @@ export function LyricsPage({ focus, setFocus }: { focus: boolean; setFocus: (f: 
           ref={scroller}
           className="scroll lyrics-words"
           dir={lyrics ? textDir(lyrics.lines.map((l) => l.text).join(" ")) : undefined}
-          style={{ flex: "1 1 auto", padding: focus ? "0 10% 66vh" : "0 40px 66vh 36px" }}
+          style={{ flex: "1 1 auto", padding: focus ? "0 10% 66vh" : "0 40px 66vh 36px", textAlign: focus ? "center" : undefined }}
         >
           {error ? (
             <p className="err">{error}</p>
