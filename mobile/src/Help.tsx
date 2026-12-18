@@ -35,7 +35,7 @@ function parse(guide: string, dir: Guide["dir"]): Guide {
   const md = forPlatform(guide.replace(/^<!-- source:.*\n/, ""), [ANDROID ? "ios" : "android"], ["ios", "android"]);
   const parts = md.split(/^## /m);
   return {
-    intro: toHtml(parts[0].replace(/^# .*\n/, "")),
+    intro: toHtml(parts[0].replace(/^\s*# .*\n/, "")),
     sections: parts.slice(1).map((p) => {
       const nl = p.indexOf("\n");
       return { title: p.slice(0, nl).trim(), html: toHtml(p.slice(nl + 1)) };
