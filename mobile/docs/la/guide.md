@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # Two-edged Sword in telephono tuo
 
@@ -19,7 +19,7 @@ Tange ☰ in summo sinistro cuiusvis paginae pro menu.
 
 Tange verbum pro verbo graeco aut hebraico, significatione eius, quomodo KJV id vertat, et vocibus dictionariorum. Altoquens id voce dicit.
 
-- **Studium verbi** id in Studium verbi aperit. **Studium** Studium aperit. **Quaere** id in Biblia invenit. **Dictionarium** id quaerit.
+- **Studium verbi** id in Studium verbi aperit. **Studium versus** Studium aperit. **Quaere** id in Biblia invenit. **Dictionarium** id quaerit.
 - In Biblia sine numeris Strong, verbum in eodem versu KJV invenitur. Ubi ibi non est, vides verba ex quibus KJV id saepissime vertit, et **Studium verbi** ea enumerat ex quibus eligas.
 - Hoc in commentariis, dictionariis et libris quoque operatur.
 
@@ -237,7 +237,7 @@ In tabula transverse tenta arbor est cum lineis inter Biblias. Tange chartulam u
 - **Auditus**: vox, celeritas, et an ad caput sequens aut annotationem ephemeridis sequentem pergatur.
 - **Spatium quietum**: commonitio cottidiana.
 - **Synchronia**: copulatio cum computatrali tuo.
-- **De**: versio, licentia et situs interretialis.
+- **De Two-edged Sword**: versio, licentia et situs interretialis.
 
 ## Synchronia cum computatrali tuo
 

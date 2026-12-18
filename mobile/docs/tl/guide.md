@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # Two-edged Sword sa inyong telepono
 
@@ -237,7 +237,7 @@ Sa tablet na nakapatagilid, isa itong puno na may mga linya sa pagitan ng mga Bi
 - **Pakikinig**: boses, bilis, at kung magpapatuloy sa susunod na kabanata o entry sa journal.
 - **Tahimik na Oras**: araw-araw na paalala.
 - **Sync**: pag-pair sa inyong computer.
-- **Tungkol sa**: bersyon, lisensya at website.
+- **Tungkol sa Two-edged Sword**: bersyon, lisensya at website.
 
 ## I-sync sa inyong computer
 

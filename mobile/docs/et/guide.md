@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # Two-edged Sword sinu telefonis
 
@@ -237,7 +237,7 @@ Külili hoitud tahvelarvutis on see puu, mille Piibleid ühendavad jooned. Puudu
 - **Kuulamine**: hääl, kiirus ja kas jätkata järgmise peatüki või päevikukirjega.
 - **Vaikne aeg**: igapäevane meeldetuletus.
 - **Sünkroonimine**: arvutiga paari seadmine.
-- **Teave**: versioon, litsents ja veebisait.
+- **Two-edged Sword kohta**: versioon, litsents ja veebisait.
 
 ## Sünkroonimine arvutiga
 

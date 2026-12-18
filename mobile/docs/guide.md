@@ -235,7 +235,7 @@ On a tablet held sideways it's a tree with lines between Bibles. Tap a card to l
 - **Listening**: voice, speed, and whether to go on to the next chapter or journal entry.
 - **Quiet time**: a daily reminder.
 - **Sync**: pairing with your computer.
-- **About**: version, licence and website.
+- **About Two-edged Sword**: version, licence and website.
 
 ## Sync with your computer
 

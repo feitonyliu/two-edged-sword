@@ -2028,6 +2028,7 @@ const kn: Record<keyof typeof en, Entry> = {
     other: "{num} ಇರುವ {n} ವಚನಗಳು, ಮೊದಲ {shown} ತೋರಿಸಲಾಗಿದೆ",
   },
   "{n} with notes here": { one: "ಇಲ್ಲಿ ಟಿಪ್ಪಣಿಗಳಿರುವ {n}", other: "ಇಲ್ಲಿ ಟಿಪ್ಪಣಿಗಳಿರುವ {n}" },
+  "Study this verse": "ಈ ವಚನವನ್ನು ಅಧ್ಯಯನ ಮಾಡಿ",
 };
 
 export default kn;

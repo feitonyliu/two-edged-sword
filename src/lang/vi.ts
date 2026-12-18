@@ -2077,6 +2077,7 @@ const vi: Record<keyof typeof en, Entry> = {
     other: "{n} câu có {num}, hiển thị {shown} câu đầu",
   },
   "{n} with notes here": { one: "{n} sách có ghi chú ở đây", other: "{n} sách có ghi chú ở đây" },
+  "Study this verse": "Nghiên cứu câu này",
 };
 
 export default vi;

@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # Two-edged Sword sou telefòn ou
 
@@ -237,7 +237,7 @@ Sou yon tablèt ou kenbe sou kote, se yon pyebwa ak liy ant Bib yo. Touche yon k
 - **Koute**: vwa, vitès, epi si pou kontinye nan pwochen chapit la oswa pwochen antre jounal la.
 - **Tan kalm**: yon rapèl chak jou.
 - **Senkronizasyon**: pè ak òdinatè ou.
-- **Konsènan**: vèsyon, lisans ak sit wèb.
+- **Konsènan Two-edged Sword**: vèsyon, lisans ak sit wèb.
 
 ## Senkronize ak òdinatè ou
 

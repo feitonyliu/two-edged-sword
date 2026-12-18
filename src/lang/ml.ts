@@ -2048,6 +2048,7 @@ const ml: Record<keyof typeof en, Entry> = {
     other: "{num} ഉള്ള {n} വചനങ്ങൾ, ആദ്യത്തെ {shown} കാണിക്കുന്നു",
   },
   "{n} with notes here": { one: "{n} എണ്ണത്തിൽ ഇവിടെ കുറിപ്പുകളുണ്ട്", other: "{n} എണ്ണത്തിൽ ഇവിടെ കുറിപ്പുകളുണ്ട്" },
+  "Study this verse": "ഈ വചനം പഠിക്കുക",
 };
 
 export default ml;

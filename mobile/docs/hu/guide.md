@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # A Two-edged Sword a telefonján
 
@@ -19,7 +19,7 @@ A menühöz koppintson bármelyik képernyő bal felső sarkában a ☰ jelre.
 
 Koppintson egy szóra, hogy lássa a görög vagy héber alakját, a jelentését, azt, hogyan fordítja a KJV, és a szótári szócikkeit. A hangszóró felolvassa.
 
-- A **Szótanulmány** megnyitja a Szótanulmányban. A **Tanulmányozás** megnyitja a Tanulmányozást. A **Keresés** megkeresi a Bibliában. A **Szótár** kikeresi.
+- A **Szótanulmány** megnyitja a Szótanulmányban. Az **Ige tanulmányozása** megnyitja a Tanulmányozást. A **Keresés** megkeresi a Bibliában. A **Szótár** kikeresi.
 - Strong's-számok nélküli Bibliában a szót a KJV ugyanazon igéjében keresi meg. Ha ott nincs meg, azokat a szavakat látja, amelyekből a KJV a leggyakrabban így fordít, és a **Szótanulmány** felsorolja őket, hogy válasszon.
 - Ez kommentárokban, szótárakban és könyvekben is működik.
 
@@ -237,7 +237,7 @@ Fekvő helyzetű táblagépen fa formájában jelenik meg, a Bibliák között v
 - **Hallgatás**: hang, sebesség, és hogy a következő fejezettel vagy naplóbejegyzéssel folytassa-e.
 - **Csendes idő**: napi emlékeztető.
 - **Szinkronizálás**: párosítás a számítógépével.
-- **Névjegy**: verzió, licenc és webhely.
+- **A Two-edged Sword ismertetése**: verzió, licenc és webhely.
 
 ## Szinkronizálás a számítógépével
 

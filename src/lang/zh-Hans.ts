@@ -2000,6 +2000,7 @@ const zhHans: Record<keyof typeof en, Entry> = {
     other: "{n} 节经文含 {num}，显示前 {shown} 节",
   },
   "{n} with notes here": { one: "{n} 本在此有注解", other: "{n} 本在此有注解" },
+  "Study this verse": "研读这节经文",
 };
 
 export default zhHans;

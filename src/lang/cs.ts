@@ -2178,6 +2178,7 @@ const cs: Record<keyof typeof en, Entry> = {
     many: "{n} s poznámkami zde",
     other: "{n} s poznámkami zde",
   },
+  "Study this verse": "Studovat tento verš",
 };
 
 export default cs;

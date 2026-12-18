@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # Two-edged Sword sur votre téléphone
 
@@ -237,7 +237,7 @@ Sur une tablette tenue à l'horizontale, c'est un arbre avec des lignes entre le
 - **Écoute** : la voix, la vitesse, et s'il faut continuer au chapitre ou à l'entrée de journal suivants.
 - **Temps avec Dieu** : un rappel quotidien.
 - **Synchronisation** : l'association avec votre ordinateur.
-- **À propos** : version, licence et site web.
+- **À propos de Two-edged Sword** : version, licence et site web.
 
 ## Synchroniser avec votre ordinateur
 

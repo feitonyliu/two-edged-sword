@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # Two-edged Sword í símanum þínum
 
@@ -237,7 +237,7 @@ Einingar sem bætt hefur verið við eru merktar **Bætt við**. Eining með sam
 - **Hlustun**: talsrödd, hraði, og hvort halda eigi áfram í næsta kafla eða næstu dagbókarfærslu.
 - **Kyrrðartími**: dagleg áminning.
 - **Samstilling**: pörun við tölvuna þína.
-- **Um**: útgáfa, notkunarleyfi og vefsvæði.
+- **Um Two-edged Sword**: útgáfa, notkunarleyfi og vefsvæði.
 
 ## Samstilltu við tölvuna þína
 

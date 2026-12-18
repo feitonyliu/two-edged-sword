@@ -2037,6 +2037,7 @@ const ht: Record<keyof typeof en, Entry> = {
     other: "{n} vèsè ak {num}, premye {shown} yo montre",
   },
   "{n} with notes here": { one: "{n} gen nòt isit la", other: "{n} gen nòt isit la" },
+  "Study this verse": "Etidye vèsè sa a",
 };
 
 export default ht;

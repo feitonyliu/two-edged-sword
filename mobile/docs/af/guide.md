@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # Two-edged Sword op jou foon
 
@@ -237,7 +237,7 @@ Op 'n tablet wat dwars gehou word, is dit 'n boom met lyne tussen Bybels. Tik 'n
 - **Luister**: stem, spoed, en of dit na die volgende hoofstuk of joernaalinskrywing moet voortgaan.
 - **Stiltetyd**: 'n daaglikse herinnering.
 - **Sinkronisasie**: koppeling met jou rekenaar.
-- **Oor**: weergawe, lisensie en webwerf.
+- **Oor Two-edged Sword**: weergawe, lisensie en webwerf.
 
 ## Sinkroniseer met jou rekenaar
 

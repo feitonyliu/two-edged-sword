@@ -2096,6 +2096,7 @@ const el: Record<keyof typeof en, Entry> = {
     other: "{n} στίχοι με {num}, εμφανίζονται οι πρώτοι {shown}",
   },
   "{n} with notes here": { one: "{n} με σημειώσεις εδώ", other: "{n} με σημειώσεις εδώ" },
+  "Study this verse": "Μελέτη στίχου",
 };
 
 export default el;

@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # Two-edged Sword auf Ihrem Telefon
 
@@ -237,7 +237,7 @@ Auf einem quer gehaltenen Tablet ist es ein Baum mit Linien zwischen den Bibeln.
 - **Hören**: Stimme, Tempo und ob mit dem nächsten Kapitel oder Tagebucheintrag weitergemacht wird.
 - **Stille Zeit**: eine tägliche Erinnerung.
 - **Sync**: das Koppeln mit Ihrem Computer.
-- **Über**: Version, Lizenz und Website.
+- **Über Two-edged Sword**: Version, Lizenz und Website.
 
 ## Mit Ihrem Computer synchronisieren
 

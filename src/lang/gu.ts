@@ -2018,6 +2018,7 @@ const gu: Record<keyof typeof en, Entry> = {
     other: "{num} સાથે {n} કલમો, પહેલી {shown} બતાવી",
   },
   "{n} with notes here": { one: "{n}માં અહીં ટિપ્પણીઓ છે", other: "{n}માં અહીં ટિપ્પણીઓ છે" },
+  "Study this verse": "આ કલમનો અભ્યાસ કરો",
 };
 
 export default gu;

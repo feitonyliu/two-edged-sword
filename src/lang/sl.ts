@@ -374,7 +374,7 @@ const sl: Record<keyof typeof en, Entry> = {
   Finished: "Končano",
   Finnish: "finščina",
   "First chapter": "Prvo poglavje",
-  "First psalm": "Prvi psalam",
+  "First psalm": "Prvi psalm",
   "First week": "Prvi teden",
   "First {shown} of {total} shown.": "Prikazanih prvih {shown} od {total}.",
   "First {shown} of {total} shown. Narrow the range to see others.": "Prikazanih prvih {shown} od {total}. Zožite obseg, da vidite druge.",
@@ -2198,6 +2198,7 @@ const sl: Record<keyof typeof en, Entry> = {
     few: "{n} z zapiski za to mesto",
     other: "{n} z zapiski za to mesto",
   },
+  "Study this verse": "Študij verza",
 };
 
 export default sl;

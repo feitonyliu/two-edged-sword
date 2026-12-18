@@ -2003,6 +2003,7 @@ const th: Record<keyof typeof en, Entry> = {
   "{n} verse with {num}, first {shown} shown": { one: "{n} ข้อที่มี {num} แสดง {shown} ข้อแรก", other: "{n} ข้อที่มี {num} แสดง {shown} ข้อแรก" },
   "{n} with notes here": { one: "{n} เล่มมีบันทึกที่นี่", other: "{n} เล่มมีบันทึกที่นี่" },
   "Your changes couldn't be saved: the app's storage is full.": "บันทึกการเปลี่ยนแปลงของคุณไม่ได้: พื้นที่เก็บข้อมูลของแอปเต็ม",
+  "Study this verse": "ศึกษาข้อนี้",
 };
 
 export default th;

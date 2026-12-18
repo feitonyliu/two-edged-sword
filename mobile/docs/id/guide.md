@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # Two-edged Sword di ponsel Anda
 
@@ -237,7 +237,7 @@ Di tablet yang dipegang mendatar, tampilannya berupa pohon dengan garis di antar
 - **Mendengarkan**: suara, kecepatan, dan apakah berlanjut ke pasal atau entri jurnal berikutnya.
 - **Waktu teduh**: pengingat harian.
 - **Sinkronisasi**: memasangkan dengan komputer Anda.
-- **Tentang**: versi, lisensi, dan situs web.
+- **Tentang Two-edged Sword**: versi, lisensi, dan situs web.
 
 ## Sinkronisasi dengan komputer Anda
 

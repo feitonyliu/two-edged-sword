@@ -2079,6 +2079,7 @@ const sw: Record<keyof typeof en, Entry> = {
     other: "mistari {n} yenye {num}, ya kwanza {shown} imeonyeshwa",
   },
   "{n} with notes here": { one: "{n} yenye madokezo hapa", other: "{n} zenye madokezo hapa" },
+  "Study this verse": "Chunguza mstari huu",
 };
 
 export default sw;

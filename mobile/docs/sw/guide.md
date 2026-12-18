@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # Two-edged Sword kwenye simu yako
 
@@ -237,7 +237,7 @@ Kwenye kompyuta kibao iliyoshikwa kwa ubavu ni mti wenye mistari kati ya Biblia.
 - **Kusikiliza**: sauti, kasi, na kama iendelee kwa sura au ingizo la shajara linalofuata.
 - **Muda wa Kimya**: kikumbusho cha kila siku.
 - **Usawazishaji**: kuunganisha na kompyuta yako.
-- **Kuhusu**: toleo, leseni na tovuti.
+- **Kuhusu Two-edged Sword**: toleo, leseni na tovuti.
 
 ## Sawazisha na kompyuta yako
 

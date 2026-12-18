@@ -2062,6 +2062,7 @@ const nb: Record<keyof typeof en, Entry> = {
     other: "{n} vers med {num}, de første {shown} vises",
   },
   "{n} with notes here": { one: "{n} med notater her", other: "{n} med notater her" },
+  "Study this verse": "Studer dette verset",
 };
 
 export default nb;

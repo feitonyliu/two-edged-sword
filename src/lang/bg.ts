@@ -2072,6 +2072,7 @@ const bg: Record<keyof typeof en, Entry> = {
     other: "{n} стиха с {num}, показани са първите {shown}",
   },
   "{n} with notes here": { one: "{n} с бележки тук", other: "{n} с бележки тук" },
+  "Study this verse": "Изследване на стиха",
 };
 
 export default bg;

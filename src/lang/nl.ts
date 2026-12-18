@@ -2084,6 +2084,7 @@ const nl: Record<keyof typeof en, Entry> = {
     other: "{n} versen met {num}, eerste {shown} getoond",
   },
   "{n} with notes here": { one: "{n} met notities hier", other: "{n} met notities hier" },
+  "Study this verse": "Dit vers bestuderen",
 };
 
 export default nl;

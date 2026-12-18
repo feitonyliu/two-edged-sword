@@ -2096,6 +2096,7 @@ const de: Record<keyof typeof en, Entry> = {
     other: "{n} Verse mit {num}, die ersten {shown} angezeigt",
   },
   "{n} with notes here": { one: "{n} mit Anmerkungen hier", other: "{n} mit Anmerkungen hier" },
+  "Study this verse": "Diesen Vers studieren",
 };
 
 export default de;

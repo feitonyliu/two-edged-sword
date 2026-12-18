@@ -822,7 +822,7 @@ const sr: Record<keyof typeof en, Entry> = {
   Pronunciations: "Изговори",
   "Psalm {n}": "Псалам {n}",
   "Psalm, Proverb and one more": "Псалам, Прича и још једно",
-  "Public domain": "Јавни достатак",
+  "Public domain": "Јавно власништво",
   Punjabi: "панџапски",
   Purple: "Љубичаста",
   "Put this in simpler words": "Преведите ово једноставнијим речима",
@@ -2094,6 +2094,7 @@ const sr: Record<keyof typeof en, Entry> = {
     other: "{n} стихова са {num}, приказано првих {shown}",
   },
   "{n} with notes here": { one: "{n} са белешкама овде", few: "{n} са белешкама овде", other: "{n} са белешкама овде" },
+  "Study this verse": "Проучите овај стих",
 };
 
 export default sr;

@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # Two-edged Sword trên điện thoại của bạn
 
@@ -237,7 +237,7 @@ Trên máy tính bảng xoay ngang, đây là một cây với các đường n�
 - **Nghe**: giọng đọc, tốc độ, và có đọc tiếp sang chương hoặc mục nhật ký sau hay không.
 - **Thời gian tĩnh nguyện**: lời nhắc mỗi ngày.
 - **Đồng bộ**: ghép nối với máy tính của bạn.
-- **Giới thiệu**: phiên bản, giấy phép và trang web.
+- **Giới thiệu Two-edged Sword**: phiên bản, giấy phép và trang web.
 
 ## Đồng bộ với máy tính của bạn
 

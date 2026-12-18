@@ -2023,6 +2023,7 @@ const hi: Record<keyof typeof en, Entry> = {
     other: "{num} वाले {n} पद, पहले {shown} दिखाए गए",
   },
   "{n} with notes here": { one: "{n} में यहाँ नोट्स हैं", other: "{n} में यहाँ नोट्स हैं" },
+  "Study this verse": "इस पद का अध्ययन करें",
 };
 
 export default hi;

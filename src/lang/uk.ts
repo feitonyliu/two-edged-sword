@@ -2187,6 +2187,7 @@ const uk: Record<keyof typeof en, Entry> = {
     other: "{n} вірша з {num}, показано перші {shown}",
   },
   "{n} with notes here": { one: "Нотатки тут: {n}", few: "Нотатки тут: {n}", many: "Нотатки тут: {n}", other: "Нотатки тут: {n}" },
+  "Study this verse": "Вивчати цей вірш",
 };
 
 export default uk;

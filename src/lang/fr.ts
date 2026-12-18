@@ -2089,6 +2089,7 @@ const fr: Record<keyof typeof en, Entry> = {
     other: "{n} versets avec {num}, les {shown} premiers affichés",
   },
   "{n} with notes here": { one: "{n} avec des notes ici", other: "{n} avec des notes ici" },
+  "Study this verse": "Étudier ce verset",
 };
 
 export default fr;

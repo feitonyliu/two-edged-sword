@@ -2074,6 +2074,7 @@ const id: Record<keyof typeof en, Entry> = {
     other: "{n} ayat dengan {num}, {shown} pertama ditampilkan",
   },
   "{n} with notes here": { one: "{n} punya catatan di sini", other: "{n} punya catatan di sini" },
+  "Study this verse": "Kaji ayat ini",
 };
 
 export default id;

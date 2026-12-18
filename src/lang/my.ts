@@ -2021,6 +2021,7 @@ const my: Record<keyof typeof en, Entry> = {
     other: "{num} ပါသော ကျမ်းပိုဒ် {n} ပိုဒ်၊ ပထမ {shown} ပိုဒ်ကို ပြထားသည်",
   },
   "{n} with notes here": { one: "ဤနေရာတွင် မှတ်စုပါသော {n} ခု", other: "ဤနေရာတွင် မှတ်စုပါသော {n} ခု" },
+  "Study this verse": "ဤကျမ်းပိုဒ်ကို လေ့လာရန်",
 };
 
 export default my;

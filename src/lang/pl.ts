@@ -761,7 +761,7 @@ const pl: Record<keyof typeof en, Entry> = {
   "Open {title}": "Otwórz {title}",
   "Open {title} at this section": "Otwórz {title} w tej sekcji",
   "Open {url} in your browser": "Otwórz {url} w przeglądarce",
-  "Opens Pray through, one point at a time.": "Otwiera „Przeprzej listę”, intencja po intencji.",
+  "Opens Pray through, one point at a time.": "Otwiera „Módl się po kolei”, intencja po intencji.",
   Orange: "pomarańczowy",
   Order: "Kolejność",
   Overview: "Przegląd",
@@ -804,7 +804,7 @@ const pl: Record<keyof typeof en, Entry> = {
   "Pray again": "Módl się ponownie",
   "Pray for…": "Módl się za…",
   "Pray through": "Módl się po kolei",
-  "Pray through your prayer list": "Przeprzej swoją listę modlitewną",
+  "Pray through your prayer list": "Módl się po kolei za swoją listę modlitewną",
   "Pray through {n} point": {
     one: "Odmów {n} intencję modlitewną",
     few: "Odmów {n} intencje modlitewne",
@@ -2227,6 +2227,7 @@ const pl: Record<keyof typeof en, Entry> = {
     many: "{n} z notatkami tutaj",
     other: "{n} z notatkami tutaj",
   },
+  "Study this verse": "Studiuj ten werset",
 };
 
 export default pl;

@@ -2198,6 +2198,7 @@ const ru: Record<keyof typeof en, Entry> = {
     other: "{n} стиха с {num}, показаны первые {shown}",
   },
   "{n} with notes here": { one: "Заметки здесь: {n}", few: "Заметки здесь: {n}", many: "Заметки здесь: {n}", other: "Заметки здесь: {n}" },
+  "Study this verse": "Исследовать этот стих",
 };
 
 export default ru;

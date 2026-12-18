@@ -2255,6 +2255,7 @@ const ar: Record<keyof typeof en, Entry> = {
     many: "{n} فيها ملاحظات هنا",
     other: "{n} فيها ملاحظات هنا",
   },
+  "Study this verse": "دراسة هذه الآية",
 };
 
 export default ar;

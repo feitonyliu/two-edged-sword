@@ -2114,6 +2114,7 @@ const it: Record<keyof typeof en, Entry> = {
     other: "{n} versetti con {num}, mostrati i primi {shown}",
   },
   "{n} with notes here": { one: "{n} con note qui", many: "{n} con note qui", other: "{n} con note qui" },
+  "Study this verse": "Studia questo versetto",
 };
 
 export default it;

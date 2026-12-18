@@ -2202,6 +2202,7 @@ const be: Record<keyof typeof en, Entry> = {
     many: "З нататкамі тут: {n}",
     other: "З нататкамі тут: {n}",
   },
+  "Study this verse": "Даследаваць гэты верш",
 };
 
 export default be;

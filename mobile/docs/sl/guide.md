@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # Two-edged Sword na vašem telefonu
 
@@ -19,7 +19,7 @@ Za meni tapnite ☰ v zgornjem levem kotu katerega koli zaslona.
 
 Tapnite besedo za njeno grško ali hebrejsko obliko, pomen, kako jo prevaja KJV, in njene slovarske vnose. Zvočnik jo izgovori na glas.
 
-- **Študij besed** jo odpre v Študiju besed. **Študij** pri verzu odpre Študij. **Iskanje** jo poišče v Bibliji. **Slovar** jo poišče v slovarju.
+- **Študij besed** jo odpre v Študiju besed. **Študij verza** odpre Študij. **Iskanje** jo poišče v Bibliji. **Slovar** jo poišče v slovarju.
 - V Bibliji brez številk Strong's se beseda poišče v istem verzu KJV. Če je tam ni, vidite besede, iz katerih jo KJV najpogosteje prevaja, **Študij besed** pa jih navede, da izberete.
 - To deluje tudi v komentarjih, slovarjih in knjigah.
 
@@ -237,7 +237,7 @@ Na tablici, obrnjeni vodoravno, je to drevo s črtami med Biblijami. Tapnite kar
 - **Poslušanje**: glas, hitrost in ali naj nadaljuje v naslednje poglavje ali dnevniški vnos.
 - **Tihi čas**: dnevno opozorilo.
 - **Sinhronizacija**: seznanjanje z računalnikom.
-- **O programu**: različica, licenca in spletna stran.
+- **O Two-edged Sword**: različica, licenca in spletna stran.
 
 ## Sinhronizacija z računalnikom
 

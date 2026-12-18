@@ -2001,6 +2001,7 @@ const zhHant: Record<keyof typeof en, Entry> = {
     other: "{n} 節經文含 {num}，顯示前 {shown} 節",
   },
   "{n} with notes here": { one: "{n} 本在這裡有註解", other: "{n} 本在這裡有註解" },
+  "Study this verse": "研讀這節經文",
 };
 
 export default zhHant;

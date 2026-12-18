@@ -2064,6 +2064,7 @@ const sq: Record<keyof typeof en, Entry> = {
     other: "{n} vargje me {num}, shfaqen {shown} të parët",
   },
   "{n} with notes here": { one: "{n} me shënime këtu", other: "{n} me shënime këtu" },
+  "Study this verse": "Studio këtë varg",
 };
 
 export default sq;

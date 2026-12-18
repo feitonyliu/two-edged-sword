@@ -2128,6 +2128,7 @@ const ro: Record<keyof typeof en, Entry> = {
     other: "{n} de versete cu {num}, se afișează primele {shown}",
   },
   "{n} with notes here": { one: "{n} are note aici", few: "{n} au note aici", other: "{n} au note aici" },
+  "Study this verse": "Studiază acest verset",
 };
 
 export default ro;

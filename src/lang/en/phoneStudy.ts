@@ -71,6 +71,7 @@ const phoneStudy: Dict = {
   "Searching…": "Searching…",
   "Stop downloading {title}": "Stop downloading {title}",
   Study: "Study",
+  "Study this verse": "Study this verse",
   "Swipe for the next verse": "Swipe for the next verse",
   "Tap a card for its line of descent, ⓘ for what it is, a label to read it, or “vs” to compare.":
     "Tap a card for its line of descent, ⓘ for what it is, a label to read it, or “vs” to compare.",

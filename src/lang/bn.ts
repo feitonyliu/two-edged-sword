@@ -2028,6 +2028,7 @@ const bn: Record<keyof typeof en, Entry> = {
     other: "{num}-সহ {n}টি আয়াত, প্রথম {shown}টি দেখানো হয়েছে",
   },
   "{n} with notes here": { one: "{n}টিতে এখানে নোট আছে", other: "{n}টিতে এখানে নোট আছে" },
+  "Study this verse": "এই আয়াত অধ্যয়ন করুন",
 };
 
 export default bn;

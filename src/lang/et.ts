@@ -257,7 +257,7 @@ const et: Record<keyof typeof en, Entry> = {
   "Couldn't look that up: {error}": "Selle ülesotsimine ei õnnestunud: {error}",
   "Couldn't make the plan: {reason}": "Lugemiskava koostamine ei õnnestunud: {reason}",
   "Couldn't read Settings, so the journal's folder isn't known. The journal isn't shown or saved until the app is restarted.":
-    "Seadeid ei õnnestunud lugeda, joten päeviku kaust pole teada. Päevikut ei näidata ega salvestata, kuni rakenduse uuesti käivitad.",
+    "Seadeid ei õnnestunud lugeda, nii et päeviku kaust pole teada. Päevikut ei näidata ega salvestata, kuni rakenduse uuesti käivitad.",
   "Couldn't read the Bible's chapters: {reason}": "Piibli peatükkide lugemine ei õnnestunud: {reason}",
   "Couldn't read the journal: {error}": "Päeviku lugemine ei õnnestunud: {error}",
   "Couldn't read your saved data — changes this session won't be saved":
@@ -489,7 +489,7 @@ const et: Record<keyof typeof en, Entry> = {
   "In picker": "Valijas",
   "In the KJV": "KJV-s",
   "In the Psalm, Proverb and one more plan, Proverbs always follows the date and the Psalm and other chapter simply wait for you, so it never falls behind.":
-    "Psalmide ja Õpetussõnade ning veel ühes kavas järgivad Õpetussõnad alati kuupäeva, psalm ja ülejäänud peatükid ootavad sind lihtsalt, joten kava ei jää kunagi maha.",
+    "Psalmide ja Õpetussõnade ning veel ühes kavas järgivad Õpetussõnad alati kuupäeva, psalm ja ülejäänud peatükid ootavad sind lihtsalt, nii et kava ei jää kunagi maha.",
   "In the phone app, go to More › Settings › Sync and enter": "Telefoni rakenduses mine More › Settings › Sync ja sisesta",
   "In your library": "Sinu kogus",
   "In your words: the names, words and phrases you use, and when you write":
@@ -817,7 +817,7 @@ const et: Record<keyof typeof en, Entry> = {
   Pronunciations: "Hääldused",
   "Psalm {n}": "Psalm {n}",
   "Psalm, Proverb and one more": "Psalm, Õpetussõna ja veel üks",
-  "Public domain": "Paldomeen",
+  "Public domain": "Avalik omand",
   Punjabi: "pundžabi",
   Purple: "Lilla",
   "Put this in simpler words": "Ütle seda lihtsamates sõnades",
@@ -860,7 +860,7 @@ const et: Record<keyof typeof en, Entry> = {
   "Reading font": "Lugemise font",
   "Reading font and text size (⌘+ bigger, ⌘− smaller)": "Lugemise font ja teksti suurus (⌘+ suurem, ⌘− väiksem)",
   "Reading only": "Ainult lugemine",
-  "Reading plans and devotionals for today": "Lugemiskavad ja hengelikud mõtisklused selleks päevaks",
+  "Reading plans and devotionals for today": "Lugemiskavad ja vaimulikud mõtisklused selleks päevaks",
   "Reading text size": "Lugemisteksti suurus",
   "Reading the verses…": "Salmide ettelugemine…",
   "Reading your default translation": "Loed sinu vaikimisi tõlget",
@@ -1043,7 +1043,7 @@ const et: Record<keyof typeof en, Entry> = {
   "Textus Receptus": "Textus Receptus",
   Thai: "tai",
   "That code was entered wrongly too many times, so it no longer works. Show a new one to try again.":
-    "Seda koodi sisestati liiga palju kordi valesti, joten see enam ei tööta. Uuesti proovimiseks näita uut.",
+    "Seda koodi sisestati liiga palju kordi valesti, nii et see enam ei tööta. Uuesti proovimiseks näita uut.",
   "That isn't a reference I recognise.": "See ei ole viide, mida ära tunnen.",
   "That isn't a verse the app knows. Try “Phil 4:6” or “Psalm 23”.":
     "See ei ole salm, mida rakendus tunneb. Proovi „Phil 4:6” või „Psalm 23”.",
@@ -1064,14 +1064,14 @@ const et: Record<keyof typeof en, Entry> = {
   "The blessing closes: the assistant's choice couldn't be read.": "Õnnistus lõpeb: assistendi valikut ei õnnestunud lugeda.",
   "The blessing closes: {error}": "Õnnistus lõpeb: {error}",
   "The blessing closes: {ref} isn't in this Bible.": "Õnnistus lõpeb: {ref} pole selles Piiblis.",
-  "The computer couldn't read its journal, so nothing was synced.": "Arvuti ei suutnud lugeda oma päevikut, joten midagi ei sünkroonitud.",
+  "The computer couldn't read its journal, so nothing was synced.": "Arvuti ei suutnud lugeda oma päevikut, nii et midagi ei sünkroonitud.",
   "The computer couldn't read its saved data, so nothing was synced.":
-    "Arvuti ei suutnud lugeda oma salvestatud andmeid, joten midagi ei sünkroonitud.",
+    "Arvuti ei suutnud lugeda oma salvestatud andmeid, nii et midagi ei sünkroonitud.",
   "The computer couldn't read its sync records, so nothing was synced.":
-    "Arvuti ei suutnud lugeda oma sünkroonimiskirjeid, joten midagi ei sünkroonitud.",
+    "Arvuti ei suutnud lugeda oma sünkroonimiskirjeid, nii et midagi ei sünkroonitud.",
   "The computer couldn't read what the phone sent.": "Arvuti ei suutnud lugeda seda, mida telefon saatis.",
   "The computer couldn't save its journal, so the sync wasn't finished: {error}":
-    "Arvuti ei suutnud oma päevikut salvestada, joten sünkroonimine jäi lõpetamata: {error}",
+    "Arvuti ei suutnud oma päevikut salvestada, nii et sünkroonimine jäi lõpetamata: {error}",
   "The computer couldn't sync.": "Arvuti ei suutnud sünkroonida.",
   "The cover of {title}": "Raamatu „{title}“ kaas",
   "The devotional's reading for the day.": "Mõtiskluse selle päeva lugemine.",
@@ -1239,7 +1239,7 @@ const et: Record<keyof typeof en, Entry> = {
   "Your modules and their order": "Sinu moodulid ja nende järjekord",
   "Your own": "Sinu oma",
   "Your prayer list is empty": "Sinu palvenimekiri on tühi",
-  "Your prayer list is empty, so this step is left out": "Sinu palvenimekiri on tühi, joten see samm jäetakse välja",
+  "Your prayer list is empty, so this step is left out": "Sinu palvenimekiri on tühi, nii et see samm jäetakse välja",
   "Your prayer list, in categories of your own": "Sinu palvenimekiri omaenda kategooriates",
   "Your work is saved before it restarts.": "Sinu töö saljestatakse enne taaskäivitust.",
   "a passage a day, each with his note": "üks lõik päevas, igaühe juures tema märkus",
@@ -2063,6 +2063,7 @@ const et: Record<keyof typeof en, Entry> = {
     other: "{n} salmi, kus on {num}, näidatud esimesed {shown}",
   },
   "{n} with notes here": { one: "{n}-l on siin märkusi", other: "{n}-l on siin märkusi" },
+  "Study this verse": "Uuri seda salmi",
 };
 
 export default et;

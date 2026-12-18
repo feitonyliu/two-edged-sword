@@ -2062,6 +2062,7 @@ const sv: Record<keyof typeof en, Entry> = {
     other: "{n} verser med {num}, de första {shown} visas",
   },
   "{n} with notes here": { one: "{n} med anteckningar här", other: "{n} med anteckningar här" },
+  "Study this verse": "Studera den här versen",
 };
 
 export default sv;

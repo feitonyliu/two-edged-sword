@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # Two-edged Sword på telefonen
 
@@ -237,7 +237,7 @@ På en surfplatta som hålls på bredden är det ett träd med linjer mellan bib
 - **Uppläsning**: röst, hastighet och om den ska fortsätta till nästa kapitel eller nästa anteckning.
 - **Stillhet**: en daglig påminnelse.
 - **Synk**: ihopparning med din dator.
-- **Om**: version, licens och webbplats.
+- **Om Two-edged Sword**: version, licens och webbplats.
 
 ## Synka med din dator
 

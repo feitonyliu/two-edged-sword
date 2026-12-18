@@ -2062,6 +2062,7 @@ const da: Record<keyof typeof en, Entry> = {
     other: "{n} vers med {num}, de første {shown} vist",
   },
   "{n} with notes here": { one: "{n} med noter her", other: "{n} med noter her" },
+  "Study this verse": "Studér dette vers",
 };
 
 export default da;

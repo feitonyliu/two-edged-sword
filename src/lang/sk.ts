@@ -568,9 +568,9 @@ const sk: Record<keyof typeof en, Entry> = {
   "Loading…": "Načítava sa…",
   "Look for modules added to the folders since the app started": "Hľadať moduly pridané do priečinkov od spustenia aplikácie",
   "Look in": "Hľadať v",
-  "Look up": "Vyhladať",
-  "Look up a word or name": "Vyhladať slovo alebo meno",
-  "Look up: {word}": "Vyhladať: {word}",
+  "Look up": "Vyhľadať",
+  "Look up a word or name": "Vyhľadať slovo alebo meno",
+  "Look up: {word}": "Vyhľadať: {word}",
   Lyrics: "Text piesne",
   "Lyrics from LRCLIB": "Text piesne z LRCLIB",
   "Lyrics saved with the song": "Text uložený s piesňou",
@@ -2184,6 +2184,7 @@ const sk: Record<keyof typeof en, Entry> = {
     many: "{n} s poznámkami k tomuto miestu",
     other: "{n} s poznámkami k tomuto miestu",
   },
+  "Study this verse": "Študovať tento verš",
 };
 
 export default sk;

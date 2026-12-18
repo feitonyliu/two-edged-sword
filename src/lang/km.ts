@@ -2027,6 +2027,7 @@ const km: Record<keyof typeof en, Entry> = {
     other: "ខគម្ពីរ {n} ដែលមាន {num} បង្ហាញ {shown} ដំបូង",
   },
   "{n} with notes here": { one: "{n} មានកំណត់សម្គាល់នៅទីនេះ", other: "{n} មានកំណត់សម្គាល់នៅទីនេះ" },
+  "Study this verse": "សិក្សាខគម្ពីរនេះ",
 };
 
 export default km;

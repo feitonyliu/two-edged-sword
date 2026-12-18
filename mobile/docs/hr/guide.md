@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # Two-edged Sword na tvojem telefonu
 
@@ -237,7 +237,7 @@ Na tabletu okrenutom položeno to je stablo s linijama između Biblija. Dodirni 
 - **Slušanje**: glas, brzina i treba li nastaviti na sljedeće poglavlje ili unos u dnevniku.
 - **Tiho vrijeme**: dnevni podsjetnik.
 - **Sinkronizacija**: uparivanje s tvojim računalom.
-- **O programu**: verzija, licenca i web-stranica.
+- **O Two-edged Sword**: verzija, licenca i web-stranica.
 
 ## Sinkronizacija s računalom
 

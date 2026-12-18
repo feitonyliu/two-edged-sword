@@ -2029,6 +2029,7 @@ const or: Record<keyof typeof en, Entry> = {
     other: "{num} ସହିତ {n} ପଦ, ପ୍ରଥମ {shown} ଦେଖାଯାଇଛି",
   },
   "{n} with notes here": { one: "ଏଠାରେ ଟିପ୍ପଣୀ ଥିବା {n}", other: "ଏଠାରେ ଟିପ୍ପଣୀ ଥିବା {n}" },
+  "Study this verse": "ଏହି ପଦ ଅଧ୍ୟୟନ କରନ୍ତୁ",
 };
 
 export default or;

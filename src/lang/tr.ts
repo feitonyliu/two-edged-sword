@@ -2067,6 +2067,7 @@ const tr: Record<keyof typeof en, Entry> = {
     other: "{num} geçen {n} ayet, ilk {shown} tanesi gösteriliyor",
   },
   "{n} with notes here": { one: "{n} tanesinde burada not var", other: "{n} tanesinde burada not var" },
+  "Study this verse": "Bu ayeti çalış",
 };
 
 export default tr;

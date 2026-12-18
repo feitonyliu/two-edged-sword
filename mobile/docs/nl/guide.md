@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # Two-edged Sword op uw telefoon
 
@@ -237,7 +237,7 @@ Op een tablet die u liggend houdt, is het een boom met lijnen tussen de bijbels.
 - **Luisteren**: stem, snelheid, en of het doorgaat met het volgende hoofdstuk of dagboekitem.
 - **Stille tijd**: een dagelijkse herinnering.
 - **Synchronisatie**: koppelen met uw computer.
-- **Over**: versie, licentie en website.
+- **Over Two-edged Sword**: versie, licentie en website.
 
 ## Synchroniseren met uw computer
 

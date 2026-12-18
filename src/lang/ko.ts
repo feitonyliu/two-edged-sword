@@ -2032,6 +2032,7 @@ const ko: Record<keyof typeof en, Entry> = {
     other: "{num}이(가) 있는 구절 {n}개, 처음 {shown}개 표시",
   },
   "{n} with notes here": { one: "이 부분에 메모가 있는 주석 {n}개", other: "이 부분에 메모가 있는 주석 {n}개" },
+  "Study this verse": "이 구절 연구",
 };
 
 export default ko;

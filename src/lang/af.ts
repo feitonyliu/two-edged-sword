@@ -2071,6 +2071,7 @@ const af: Record<keyof typeof en, Entry> = {
     other: "{n} verse met {num}, eerste {shown} gewys",
   },
   "{n} with notes here": { one: "{n} met notas hier", other: "{n} met notas hier" },
+  "Study this verse": "Bestudeer hierdie vers",
 };
 
 export default af;

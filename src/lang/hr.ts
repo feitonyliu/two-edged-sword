@@ -2103,6 +2103,7 @@ const hr: Record<keyof typeof en, Entry> = {
     other: "{n} redaka s {num}, prikazano prvih {shown}",
   },
   "{n} with notes here": { one: "{n} s bilješkama ovdje", few: "{n} s bilješkama ovdje", other: "{n} s bilješkama ovdje" },
+  "Study this verse": "Proučavaj ovaj redak",
 };
 
 export default hr;

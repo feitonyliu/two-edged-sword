@@ -2063,6 +2063,7 @@ const la: Record<keyof typeof en, Entry> = {
     other: "{n} versus cum {num}, primi {shown} ostensi",
   },
   "{n} with notes here": { one: "{n} cum notationibus hic", other: "{n} cum notationibus hic" },
+  "Study this verse": "Studium versus",
 };
 
 export default la;

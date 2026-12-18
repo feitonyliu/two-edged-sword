@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # Telefonunuzda Two-edged Sword
 
@@ -237,7 +237,7 @@ Yan tutulan bir tablette, Kutsal Kitaplar arasında çizgiler olan bir ağaçtı
 - **Dinleme**: ses, hız ve sonraki bölüme veya günlük maddesine geçilip geçilmeyeceği.
 - **Sessiz zaman**: günlük bir hatırlatma.
 - **Eşitle**: bilgisayarınızla eşleştirme.
-- **Hakkında**: sürüm, lisans ve web sitesi.
+- **Two-edged Sword hakkında**: sürüm, lisans ve web sitesi.
 
 ## Bilgisayarınızla eşitleyin
 

@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # Two-edged Sword en tu teléfono
 
@@ -237,7 +237,7 @@ En una tableta en horizontal es un árbol con líneas entre las Biblias. Toca un
 - **Escucha**: voz, velocidad y si seguir con el capítulo o la entrada del diario siguiente.
 - **Tiempo a solas**: un recordatorio diario.
 - **Sincronización**: el emparejamiento con tu equipo.
-- **Acerca de**: versión, licencia y sitio web.
+- **Acerca de Two-edged Sword**: versión, licencia y sitio web.
 
 ## Sincronizar con tu equipo
 

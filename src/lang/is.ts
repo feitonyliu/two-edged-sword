@@ -2062,6 +2062,7 @@ const is: Record<keyof typeof en, Entry> = {
     other: "{n} vers með {num}, fyrstu {shown} sýnd",
   },
   "{n} with notes here": { one: "{n} með skýringum hér", other: "{n} með skýringum hér" },
+  "Study this verse": "Rannsaka þetta vers",
 };
 
 export default is;

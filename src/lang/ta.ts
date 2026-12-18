@@ -2045,6 +2045,7 @@ const ta: Record<keyof typeof en, Entry> = {
     other: "{num} உள்ள {n} வசனங்கள், முதல் {shown} காட்டப்பட்டுள்ளன",
   },
   "{n} with notes here": { one: "இங்கே குறிப்புகளுடன் {n}", other: "இங்கே குறிப்புகளுடன் {n}" },
+  "Study this verse": "இந்த வசனத்தை ஆய்வு செய்",
 };
 
 export default ta;

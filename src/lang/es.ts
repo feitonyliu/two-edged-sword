@@ -2082,6 +2082,7 @@ const es: Record<keyof typeof en, Entry> = {
   "{n} with notes here": { one: "{n} con notas aquí", other: "{n} con notas aquí" },
   "Your changes couldn't be saved: the app's storage is full.":
     "No se pudieron guardar tus cambios: el almacenamiento de la app está lleno.",
+  "Study this verse": "Estudiar este versículo",
 };
 
 export default es;

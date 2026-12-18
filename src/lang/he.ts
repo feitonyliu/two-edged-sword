@@ -2046,6 +2046,7 @@ const he: Record<keyof typeof en, Entry> = {
     other: "{n} פסוקים עם {num}, מוצגים {shown} הראשונים",
   },
   "{n} with notes here": { one: "{n} עם הערות כאן", two: "{n} עם הערות כאן", other: "{n} עם הערות כאן" },
+  "Study this verse": "לימוד הפסוק הזה",
 };
 
 export default he;

@@ -2074,6 +2074,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
     other: "{n} versículos com {num}, os {shown} primeiros exibidos",
   },
   "{n} with notes here": { one: "{n} com notas aqui", other: "{n} com notas aqui" },
+  "Study this verse": "Estudar este versículo",
 };
 
 export default ptBR;

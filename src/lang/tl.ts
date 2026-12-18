@@ -2095,6 +2095,7 @@ const tl: Record<keyof typeof en, Entry> = {
     other: "{n} talata na may {num}, unang {shown} ang ipinapakita",
   },
   "{n} with notes here": { one: "{n} na may tala rito", other: "{n} na may tala rito" },
+  "Study this verse": "Pag-aralan ang talatang ito",
 };
 
 export default tl;

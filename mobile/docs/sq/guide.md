@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # Two-edged Sword në telefonin tuaj
 
@@ -237,7 +237,7 @@ Në një tablet të mbajtur horizontalisht është një pemë me vija midis Bibl
 - **Dëgjimi**: zëri, shpejtësia dhe nëse vazhdon te kapitulli ose hyrja tjetër e ditarit.
 - **Koha e heshtjes**: një kujtesë e përditshme.
 - **Sinkronizimi**: palësimi me kompjuterin tuaj.
-- **Rreth**: versioni, licenca dhe faqja e internetit.
+- **Rreth Two-edged Sword**: versioni, licenca dhe faqja e internetit.
 
 ## Sinkronizoni me kompjuterin tuaj
 

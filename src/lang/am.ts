@@ -2005,6 +2005,7 @@ const am: Record<keyof typeof en, Entry> = {
     other: "{num} ያላቸው {n} ጥቅሶች፣ የመጀመሪያዎቹ {shown} ታይተዋል",
   },
   "{n} with notes here": { one: "እዚህ ማስታወሻ ያለው {n}", other: "እዚህ ማስታወሻ ያላቸው {n}" },
+  "Study this verse": "ይህን ጥቅስ አጥና",
 };
 
 export default am;

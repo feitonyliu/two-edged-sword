@@ -2045,6 +2045,7 @@ const ja: Record<keyof typeof en, Entry> = {
     other: "{num}を含む{n}節、最初の{shown}節を表示",
   },
   "{n} with notes here": { one: "ここに注があるもの：{n}", other: "ここに注があるもの：{n}" },
+  "Study this verse": "この節を学ぶ",
 };
 
 export default ja;

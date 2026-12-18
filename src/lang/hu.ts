@@ -2079,6 +2079,7 @@ const hu: Record<keyof typeof en, Entry> = {
     other: "{n} ige ezzel: {num}, az első {shown} látható",
   },
   "{n} with notes here": { one: "{n} tartalmaz itt jegyzetet", other: "{n} tartalmaz itt jegyzetet" },
+  "Study this verse": "Ige tanulmányozása",
 };
 
 export default hu;

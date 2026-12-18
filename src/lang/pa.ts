@@ -2023,6 +2023,7 @@ const pa: Record<keyof typeof en, Entry> = {
     other: "{num} ਵਾਲੀਆਂ {n} ਆਇਤਾਂ, ਪਹਿਲੀਆਂ {shown} ਦਿਖਾਈਆਂ",
   },
   "{n} with notes here": { one: "{n} ਵਿੱਚ ਇੱਥੇ ਨੋਟ ਹਨ", other: "{n} ਵਿੱਚ ਇੱਥੇ ਨੋਟ ਹਨ" },
+  "Study this verse": "ਇਸ ਆਇਤ ਦਾ ਅਧਿਐਨ ਕਰੋ",
 };
 
 export default pa;

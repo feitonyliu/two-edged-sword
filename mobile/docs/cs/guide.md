@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # Two-edged Sword v telefonu
 
@@ -237,7 +237,7 @@ Na tabletu otočeném na šířku je to strom s linkami mezi Biblemi. Klepnutím
 - **Poslech**: hlas, rychlost a zda pokračovat na další kapitolu nebo zápis v deníku.
 - **Tichý čas**: denní připomínka.
 - **Synchronizace**: spárování s počítačem.
-- **O aplikaci**: verze, licence a web.
+- **O Two-edged Sword**: verze, licence a web.
 
 ## Synchronizace s počítačem
 

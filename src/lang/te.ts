@@ -2010,6 +2010,7 @@ const te: Record<keyof typeof en, Entry> = {
     other: "{num} ఉన్న {n} వచనాలు, మొదటి {shown} చూపబడ్డాయి",
   },
   "{n} with notes here": { one: "{n}లో ఇక్కడ గమనికలు ఉన్నాయి", other: "{n}లో ఇక్కడ గమనికలు ఉన్నాయి" },
+  "Study this verse": "ఈ వచనాన్ని అధ్యయనం చేయండి",
 };
 
 export default te;

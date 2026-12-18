@@ -2015,6 +2015,7 @@ const syc: Record<keyof typeof en, Entry> = {
     other: "{n} ܦܣܘ̈ܩܐ ܥܡ {num}، ܡܬܚܙܝܢ {shown} ܩܕܡܝ̈ܐ",
   },
   "{n} with notes here": { one: "{n} ܥܡ ܥܘܗ̈ܕܢܐ ܗܪܟܐ", other: "{n} ܥܡ ܥܘܗ̈ܕܢܐ ܗܪܟܐ" },
+  "Study this verse": "ܒܚܘܢ ܗܢܐ ܦܣܘܩܐ",
 };
 
 export default syc;

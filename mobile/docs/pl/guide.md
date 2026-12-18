@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # Two-edged Sword na telefonie
 
@@ -237,7 +237,7 @@ Na tablecie trzymanym poziomo jest to drzewo z liniami między Bibliami. Dotknij
 - **Słuchanie**: głos, prędkość i to, czy przechodzić do następnego rozdziału lub wpisu w dzienniku.
 - **Czas wyciszenia**: codzienne przypomnienie.
 - **Synchronizacja**: parowanie z komputerem.
-- **Informacje**: wersja, licencja i strona internetowa.
+- **O Two-edged Sword**: wersja, licencja i strona internetowa.
 
 ## Synchronizacja z komputerem
 

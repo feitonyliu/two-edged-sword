@@ -2075,6 +2075,7 @@ const hy: Record<keyof typeof en, Entry> = {
     other: "{n} համար {num}-ով, ցուցադրված են առաջին {shown}-ը",
   },
   "{n} with notes here": { one: "{n}-ն այստեղ նշումներ ունի", other: "{n}-ն այստեղ նշումներ ունեն" },
+  "Study this verse": "Ուսումնասիրել այս համարը",
 };
 
 export default hy;

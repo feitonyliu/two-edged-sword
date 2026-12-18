@@ -1990,6 +1990,7 @@ const chr: Record<keyof typeof en, Entry> = {
     other: "{n} ᎤᏪᎵ {num} ᎬᏗ, ᎢᎬᏱᏱ {shown} ᎬᏂᎨᏒ ᏂᎬᏁᎭ",
   },
   "{n} with notes here": { one: "{n} ᎠᏓᏅᏖᏗ ᎠᏂ ᎤᏪᎧ", other: "{n} ᎠᏓᏅᏖᏗ ᎠᏂ ᎤᏂᏰᎧ" },
+  "Study this verse": "ᎯᎠ ᎤᏪᎵ ᎯᏕᎶᏆ",
 };
 
 export default chr;

@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # Two-edged Sword pe telefon
 
@@ -237,7 +237,7 @@ Pe o tabletă ținută orizontal este un arbore cu linii între Biblii. Atingeț
 - **Ascultare**: vocea, viteza și dacă se trece la capitolul sau intrarea de jurnal următoare.
 - **Timp de liniște**: un memento zilnic.
 - **Sincronizare**: asocierea cu calculatorul.
-- **Despre**: versiunea, licența și site-ul.
+- **Despre Two-edged Sword**: versiunea, licența și site-ul.
 
 ## Sincronizare cu calculatorul
 

@@ -1,4 +1,4 @@
-<!-- source: guide.md 9e2fd07692ae -->
+<!-- source: guide.md b0d0143d1691 -->
 
 # Two-edged Sword på telefonen
 
@@ -237,7 +237,7 @@ På et nettbrett som holdes på tvers, er det et tre med linjer mellom biblene. 
 - **Opplesing**: stemme, fart, og om den skal fortsette til neste kapittel eller dagboknotat.
 - **Stille tid**: en daglig påminnelse.
 - **Synkronisering**: tilkobling til datamaskinen din.
-- **Om**: versjon, lisens og nettsted.
+- **Om Two-edged Sword**: versjon, lisens og nettsted.
 
 ## Synkroniser med datamaskinen
 
