@@ -371,7 +371,7 @@ const worship: Dict = {
   "Sort by {what}": "Sort by {what}",
   Type: "Type",
   Year: "Year",
-  "{n} in your library": "{n} in your library",
+  "{n} in your library": { one: "{n} in your library", other: "{n} in your library" },
 
   // LyricsPage.tsx
   "Finding the words…": "Finding the words…",

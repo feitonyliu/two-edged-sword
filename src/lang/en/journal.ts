@@ -122,8 +122,8 @@ const journal: Dict = {
   "this year": "this year",
   "those dates": "those dates",
   to: "to",
-  "{n} entry": "{n} entry",
-  "{n} word": "{n} word",
+  "{n} entry": { one: "{n} entry", other: "{n} entries" },
+  "{n} word": { one: "{n} word", other: "{n} words" },
   "{state} (Space · ⌘P)": "{state} (Space · ⌘P)",
 };
 

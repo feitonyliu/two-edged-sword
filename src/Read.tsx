@@ -1474,7 +1474,7 @@ export function PlayerBar({ focus = false }: { focus?: boolean }) {
                         ? t("Sleep timer off")
                         : m === "chapter"
                           ? t("Stops at the end of {book} {chapter}", { book: bookName(s.book), chapter: s.chapter })
-                          : t("Stops in {n} minutes", { n: m }),
+                          : pn(m, "Stops in {n} minute", "Stops in {n} minutes"),
                     );
                   }}
                 >

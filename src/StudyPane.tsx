@@ -9,7 +9,7 @@ import { api, Article, Commentary, Coverage, isMapBook, ModuleInfo, Verse } from
 import { book, BOOKS, fmtRef, mentionsPassage, Ref } from "./bible";
 import { AskPanel } from "./Ask";
 import { plainText, renderHtml, docSegments } from "./esword";
-import { intlLocale, t, textDir } from "./i18n";
+import { intlLocale, pn, t, textDir } from "./i18n";
 import { Icon } from "./icons";
 import { ImageViewer } from "./ImageViewer";
 import { Place, PlacePopover } from "./MapPlaces";
@@ -460,7 +460,7 @@ function CommentaryTab(p: Props & { vref: Ref }) {
         ))}
         {others.length > 0 && (
           <span className="n" style={{ alignSelf: "center" }} title={others.map((o) => o.title).join(", ")}>
-            {t("{n} with nothing here", { n: others.length })}
+            {pn(others.length, "{n} with nothing here", "{n} with nothing here")}
           </span>
         )}
       </ChipShelf>
@@ -849,7 +849,7 @@ export function DictionaryTab({
         ))}
         {others.length > 0 && (
           <span className="n" style={{ alignSelf: "center" }} title={others.map((o) => o.title).join(", ")}>
-            {t("{n} with nothing here", { n: others.length })}
+            {pn(others.length, "{n} with nothing here", "{n} with nothing here")}
           </span>
         )}
       </ChipShelf>

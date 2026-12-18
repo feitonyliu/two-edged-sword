@@ -294,7 +294,7 @@ export function LibraryScreen() {
             <div style={{ display: "flex", justifyContent: "space-between", paddingBottom: 4 }}>
               <span className="label">{t("In e-Sword X too")}</span>
               <span className="n">
-                {both.length} · {t("{n} read from e-Sword X", { n: both.filter((m) => m.source === "esword").length })}
+                {both.length} · {pn(both.filter((m) => m.source === "esword").length, "{n} read from e-Sword X", "{n} read from e-Sword X")}
               </span>
             </div>
             <div className="hint" style={{ fontSize: 12.5, paddingBottom: 6 }}>

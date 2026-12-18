@@ -156,7 +156,7 @@ const misc: Dict = {
   "reads e-Sword’s copy instead, as e-Sword has it: its text, notes and title may differ.":
     "reads e-Sword’s copy instead, as e-Sword has it: its text, notes and title may differ.",
   "the one built into Two-edged Sword": "the one built into Two-edged Sword",
-  "{n} read from e-Sword X": "{n} read from e-Sword X",
+  "{n} read from e-Sword X": { one: "{n} read from e-Sword X", other: "{n} read from e-Sword X" },
   // DocReader.tsx
   " and look at its charts": " and look at its charts",
   "About this {what}: its edition, source and terms": "About this {what}: its edition, source and terms",

@@ -7,7 +7,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { api, MusicTrack } from "./api";
-import { t } from "./i18n";
+import { pn, t } from "./i18n";
 import { isMac } from "./keys";
 import { Icon, Pause, Play } from "./icons";
 import { ourPlaylist, useMusicState } from "./music";
@@ -115,7 +115,7 @@ export function SongsBrowser({ onClose }: { onClose: () => void }) {
       <div style={{ display: "flex", flexDirection: "column", height: "100%" }}>
         <div style={{ display: "flex", alignItems: "center", gap: 10, padding: "12px 16px 10px", borderBottom: "1px solid var(--border)" }}>
           <span style={{ font: "600 17px/1 var(--serif)" }}>{t("Songs")}</span>
-          <span className="n">{tracks ? t("{n} in your library", { n: tracks.length }) : ""}</span>
+          <span className="n">{tracks ? pn(tracks.length, "{n} in your library", "{n} in your library") : ""}</span>
           <button className="ibtn" type="button" aria-label={t("Close")} style={{ marginInlineStart: "auto" }} onClick={onClose}>
             <Icon name="x" />
           </button>
