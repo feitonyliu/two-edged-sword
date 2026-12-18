@@ -1250,7 +1250,11 @@ pub fn neural_speak(app: AppHandle, id: u64, text: String, voice: String, rate: 
                 std::thread::sleep(Duration::from_millis(10));
             };
             let Some((from, to, start, dur)) = found else { break };
-            let due = started + Duration::from_secs_f64(start + dur * (at - from) as f64 / (to - from).max(1) as f64);
+            // Over the speech alone, not the silence `trim` keeps at each end (0.05 s and 0.25 s),
+            // and a little early, for the time the page takes to show it.
+            let (head, tail) = (0.05f64.min(dur / 4.0), 0.25f64.min(dur / 4.0));
+            let spoken = start + head + (dur - head - tail) * (at - from) as f64 / (to - from).max(1) as f64;
+            let due = started + Duration::from_secs_f64((spoken - 0.06).max(0.0));
             while Instant::now() < due {
                 if !current() {
                     return;
