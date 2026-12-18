@@ -1339,10 +1339,14 @@ export function PrayThrough({
           <div className="pr-praybody" key={p.id}>
             <p className="pr-praycat">
               <span className="pr-dot" aria-hidden="true" />
-              {cat?.name}
+              <bdi>{cat?.name}</bdi>
             </p>
-            <h2>{p.title}</h2>
-            {p.note && <p className="pr-praynote">{p.note}</p>}
+            <h2 dir="auto">{p.title}</h2>
+            {p.note && (
+              <p className="pr-praynote" dir="auto">
+                {p.note}
+              </p>
+            )}
             {chapter && p.verses.length > 0 && (
               <Scripture
                 refs={p.verses}
