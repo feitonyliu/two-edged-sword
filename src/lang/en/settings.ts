@@ -124,7 +124,6 @@ const settings: Dict = {
   "Kept on this {machine}. Delete one from the Recent menu on any Ask card.":
     "Kept on this {machine}. Delete one from the Recent menu on any Ask card.",
   "{n} chat": { one: "{n} chat", other: "{n} chats" },
-  "all {n} chat": { one: "all {n} chat", other: "all {n} chats" },
   "Delete all chats": "Delete all chats",
   "Daily reminder": "Daily reminder",
   "A notification at this time if today's reading isn't done. The app keeps running in the menu bar after its window is closed; it can't remind you once you quit it.":

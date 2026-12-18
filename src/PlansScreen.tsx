@@ -261,7 +261,7 @@ export function PlansScreen({ openPalette }: { openPalette: () => void }) {
                 onClick={async () => {
                   if (
                     !(await confirmDelete(
-                      t("the plan “{name}”", { name: plan.name }),
+                      t("Delete the plan “{name}”?", { name: plan.name }),
                       t("Its progress is lost too. This can't be undone."),
                     ))
                   )

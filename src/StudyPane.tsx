@@ -248,7 +248,7 @@ export function StudyPane(p: Props) {
       )}
       {p.tab === "notes" && <NotesTab vref={vref} selRef={p.selRef} />}
       {p.tab === "maps" && <MapsTab bookN={p.book} chapter={p.chapter} verse={p.verse} />}
-      {p.tab === "about" && <AboutTab m={app.mod("bible", app.settings.bible)} what={t("Bible")} />}
+      {p.tab === "about" && <AboutTab m={app.mod("bible", app.settings.bible)} kind="Bible" />}
       {p.tab === "ask" && (
         <AskPanel
           source={t("Read")}
@@ -287,7 +287,7 @@ function linkPlainRefs(html: string): string {
 
 /** The study pane's About tab: the Bible or book being read, as its module describes itself, with its terms
  *  and where it came from. References in the description open the passage. */
-export function AboutTab({ m, what }: { m: ModuleInfo | undefined; what: string }) {
+export function AboutTab({ m, kind }: { m: ModuleInfo | undefined; kind: "Bible" | "book" | "devotional" }) {
   const app = useApp();
   const { onRefHover, preview, hide } = useRefPreview(app.settings.bible);
   // A cover the description opens with goes to the top right, the text round it.
@@ -295,7 +295,16 @@ export function AboutTab({ m, what }: { m: ModuleInfo | undefined; what: string 
     const [c, rest] = splitCover(m?.info ?? "");
     return [c, m ? linkPlainRefs(rest) : ""];
   }, [m]);
-  if (!m) return <div className="empty">{t("Nothing is known about this {what}.", { what })}</div>;
+  if (!m)
+    return (
+      <div className="empty">
+        {kind === "Bible"
+          ? t("Nothing is known about this Bible.")
+          : kind === "devotional"
+            ? t("Nothing is known about this devotional.")
+            : t("Nothing is known about this book.")}
+      </div>
+    );
   // Laid out in the direction of the module's own words (its title first), not the interface's: an
   // English description in a Hebrew interface reads, aligns and wraps round its cover as English.
   return (
@@ -316,7 +325,13 @@ export function AboutTab({ m, what }: { m: ModuleInfo | undefined; what: string 
           })}
         </div>
       ) : (
-        <div className="hint">{t("This {what} has no description.", { what })}</div>
+        <div className="hint">
+          {kind === "Bible"
+            ? t("This Bible has no description.")
+            : kind === "devotional"
+              ? t("This devotional has no description.")
+              : t("This book has no description.")}
+        </div>
       )}
       {preview}
     </div>

@@ -157,7 +157,7 @@ export function Sidebar() {
               className="labbtn"
               title={t("Clear the Recent list")}
               onClick={async () => {
-                if (await confirmDelete(t("the Recent list"), t("Your bookmarks and reading aren't affected."))) app.clearRecent();
+                if (await confirmDelete(t("Delete the Recent list?"), t("Your bookmarks and reading aren't affected."))) app.clearRecent();
               }}
             >
               {t("Clear")}

@@ -97,13 +97,13 @@ export function SongsBrowser({ onClose }: { onClose: () => void }) {
       .catch((e) => app.toast(String(e)));
   };
 
-  const head = (key: Sort, label: string) => (
+  const head = (key: Sort, label: string, tip: string) => (
     <button
       type="button"
       className="bm"
       style={{ minHeight: 30, border: 0, background: "transparent", width: "100%", justifyContent: "flex-start", gap: 4 }}
       onClick={() => (sort === key ? setUp(!up) : (setSort(key), setUp(true)))}
-      title={t("Sort by {what}", { what: label.toLowerCase() })}
+      title={tip}
     >
       <b style={{ fontWeight: sort === key ? 700 : 400 }}>{label}</b>
       {sort === key && <Icon name={up ? "up" : "down"} size={10} />}
@@ -155,10 +155,10 @@ export function SongsBrowser({ onClose }: { onClose: () => void }) {
             borderBottom: "1px solid var(--border)",
           }}
         >
-          {head("name", t("Song"))}
-          {head("artist", t("Artist"))}
-          {head("year", t("Year"))}
-          {head("genre", t("Type"))}
+          {head("name", t("Song"), t("Sort by song"))}
+          {head("artist", t("Artist"), t("Sort by artist"))}
+          {head("year", t("Year"), t("Sort by year"))}
+          {head("genre", t("Type"), t("Sort by type"))}
         </div>
         <div style={{ flex: 1, overflowY: "auto" }}>
           {tracks === null && (

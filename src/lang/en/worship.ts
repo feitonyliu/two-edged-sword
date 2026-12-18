@@ -92,8 +92,6 @@ const worship: Dict = {
   Sat: "Sat",
   "Short months": "Short months",
   "Skip them": "Skip them",
-  song: "song",
-  songs: "songs",
   Start: "Start",
   "Start plan": "Start plan",
   "Started {start} · finishes {end}": "Started {start} · finishes {end}",
@@ -135,7 +133,6 @@ const worship: Dict = {
   "of the last 7 weekdays": "of the last 7 weekdays",
   "of {n} day": { one: "of {n} day", other: "of {n} days" },
   "plan's Bible": "plan's Bible",
-  "the plan “{name}”": "the plan “{name}”",
   "then {book} {n}": "then {book} {n}",
   "{from} to {to}": "{from} to {to}",
   "{n} behind": { one: "{n} behind", other: "{n} behind" },
@@ -307,7 +304,6 @@ const worship: Dict = {
   "{n} minute of quiet": { one: "{n} minute of quiet", other: "{n} minutes of quiet" },
   "{n} song for today's reading": { one: "{n} song for today's reading", other: "{n} songs for today's reading" },
   "{n} step": { one: "{n} step", other: "{n} steps" },
-  "{n} {style} song for today's reading": { one: "{n} {style} song for today's reading", other: "{n} {style} songs for today's reading" },
   "· own window": "· own window",
 
   // QuietTime.tsx
@@ -368,7 +364,10 @@ const worship: Dict = {
   "No songs match.": "No songs match.",
   "Search songs": "Search songs",
   Song: "Song",
-  "Sort by {what}": "Sort by {what}",
+  "Sort by song": "Sort by song",
+  "Sort by artist": "Sort by artist",
+  "Sort by year": "Sort by year",
+  "Sort by type": "Sort by type",
   Type: "Type",
   Year: "Year",
   "{n} in your library": { one: "{n} in your library", other: "{n} in your library" },
@@ -419,7 +418,8 @@ const worship: Dict = {
     "No worship songs in your Music folder (Christian, gospel or worship genres).",
   "No worship songs in your Music library (Christian, gospel or worship genres).":
     "No worship songs in your Music library (Christian, gospel or worship genres).",
-  "{n} {style}{songs} for today's reading": "{n} {style}{songs} for today's reading",
+  "{n} praise song for today's reading": { one: "{n} praise song for today's reading", other: "{n} praise songs for today's reading" },
+  "{n} worship song for today's reading": { one: "{n} worship song for today's reading", other: "{n} worship songs for today's reading" },
   "Background before I read {ref}": "Background before I read {ref}",
   "What to look for in {ref}": "What to look for in {ref}",
 };

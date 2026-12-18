@@ -29,7 +29,6 @@ import { fmtRefUI } from "./booknames";
 import { entryPreview } from "./entries";
 
 /** What a devotional's days and a book's chapters are called in a sentence; translated when shown. */
-const unitName = (u: string) => (u === "reading" ? t("reading") : t("chapter"));
 
 /**
  * A reference book or a devotional in the reading column: its chapters (a devotional's days) down
@@ -49,6 +48,8 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
   const kind = doc.kind ?? "reference";
   const devo = kind === "devotional";
   const unit = devo ? "reading" : "chapter";
+  /** A book's chapter or a devotional's reading: whole sentences for each, so every language can agree with its noun. */
+  const byUnit = (chapter: string, reading: string) => (devo ? reading : chapter);
   const books = (app.lib?.modules ?? []).filter((m) => m.kind === kind);
   const mod = books.find((m) => m.id === doc.module);
   const [loaded, setLoaded] = useState<{ module: string; titles: string[] }>({ module: "", titles: [] });
@@ -414,7 +415,7 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
             className="ibtn"
             type="button"
             aria-label={t("Previous chapter")}
-            title={t("Previous {unit} (←)", { unit: unitName(unit) })}
+            title={byUnit(t("Previous chapter (←)"), t("Previous reading (←)"))}
             disabled={i <= 0}
             onClick={() => go(titles[i - 1])}
           >
@@ -448,7 +449,7 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
             className="ibtn"
             type="button"
             aria-label={t("Next chapter")}
-            title={t("Next {unit} (→)", { unit: unitName(unit) })}
+            title={byUnit(t("Next chapter (→)"), t("Next reading (→)"))}
             disabled={i < 0 || i >= titles.length - 1}
             onClick={() => go(titles[i + 1])}
           >
@@ -723,8 +724,11 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
                     {artLoading
                       ? t("Loading…")
                       : got.err
-                        ? t("This {unit} couldn’t be opened: {error}", { unit: unitName(unit), error: got.err })
-                        : t("This {unit} isn’t in the book.", { unit: unitName(unit) })}
+                        ? byUnit(
+                            t("This chapter couldn’t be opened: {error}", { error: got.err }),
+                            t("This reading couldn’t be opened: {error}", { error: got.err }),
+                          )
+                        : byUnit(t("This chapter isn’t in the book."), t("This reading isn’t in the book."))}
                   </div>
                 )
               )}
@@ -733,12 +737,24 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
           <SideNav
             prev={
               i > 0
-                ? { label: t("Previous {unit}: {title} (←)", { unit: unitName(unit), title: titles[i - 1] }), go: () => go(titles[i - 1]) }
+                ? {
+                    label: byUnit(
+                      t("Previous chapter: {title} (←)", { title: titles[i - 1] }),
+                      t("Previous reading: {title} (←)", { title: titles[i - 1] }),
+                    ),
+                    go: () => go(titles[i - 1]),
+                  }
                 : null
             }
             next={
               i >= 0 && i < titles.length - 1
-                ? { label: t("Next {unit}: {title} (→)", { unit: unitName(unit), title: titles[i + 1] }), go: () => go(titles[i + 1]) }
+                ? {
+                    label: byUnit(
+                      t("Next chapter: {title} (→)", { title: titles[i + 1] }),
+                      t("Next reading: {title} (→)", { title: titles[i + 1] }),
+                    ),
+                    go: () => go(titles[i + 1]),
+                  }
                 : null
             }
           />
@@ -758,13 +774,21 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
             <div className="tabs">
               {(
                 [
-                  ["notes", t("Notes"), t("Your journal entries on this {unit}", { unit: unitName(unit) })],
+                  ["notes", t("Notes"), byUnit(t("Your journal entries on this chapter"), t("Your journal entries on this reading"))],
                   ["dictionary", t("Dictionary"), t("Dictionary and encyclopedia articles")],
-                  ...(canAsk ? [["ask", t("Ask"), t("Ask about this {unit}, answered from the book", { unit: unitName(unit) })]] : []),
+                  ...(canAsk
+                    ? [
+                        [
+                          "ask",
+                          t("Ask"),
+                          byUnit(t("Ask about this chapter, answered from the book"), t("Ask about this reading, answered from the book")),
+                        ],
+                      ]
+                    : []),
                   [
                     "about",
                     t("About"),
-                    t("About this {what}: its edition, source and terms", { what: devo ? t("devotional") : t("book") }),
+                    devo ? t("About this devotional: its edition, source and terms") : t("About this book: its edition, source and terms"),
                   ],
                 ] as [typeof tab, string, string][]
               ).map(([t, l, tip]) => (
@@ -792,7 +816,7 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
                 onNew={() => (sel ? noteOnSel() : app.startEntry({ verses: [docLabel(bookTitle, doc.title)], title: doc.title }))}
               />
             )}
-            {tab === "about" && <AboutTab m={mod} what={devo ? "devotional" : "book"} />}
+            {tab === "about" && <AboutTab m={mod} kind={devo ? "devotional" : "book"} />}
             {tab === "dictionary" && (
               <DictionaryTab
                 dict={app.settings.studyDict}
@@ -838,15 +862,21 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
                     : {
                         context: askContext,
                         bookDir: () => exportBook().then((x) => x.dir),
-                        hint: t(
-                          "Ask anything about {what}. The {unit} goes with the question, and the model can search the rest of {book}{charts} when it needs to.",
-                          {
-                            what: asking === null ? t("this {unit}", { unit: unitName(unit) }) : t("this paragraph"),
-                            unit: unitName(unit),
-                            book: mod?.title ?? t("the book"),
-                            charts: devo ? "" : t(" and look at its charts"),
-                          },
-                        ),
+                        hint: ((p: Record<string, string>) =>
+                          byUnit(
+                            t(
+                              "Ask anything about {what}. The chapter goes with the question, and the model can search the rest of {book}{charts} when it needs to.",
+                              p,
+                            ),
+                            t(
+                              "Ask anything about {what}. The reading goes with the question, and the model can search the rest of {book}{charts} when it needs to.",
+                              p,
+                            ),
+                          ))({
+                          what: asking === null ? byUnit(t("this chapter"), t("this reading")) : t("this paragraph"),
+                          book: mod?.title ?? t("the book"),
+                          charts: devo ? "" : t(" and look at its charts"),
+                        }),
                       })}
                   suggestions={suggestions}
                   seed={askSeed}
@@ -946,22 +976,28 @@ function DocNotes({
   onNew: () => void;
 }) {
   const app = useApp();
+  const byUnit = (chapter: string, reading: string) => (unit === "reading" ? reading : chapter);
   return (
     <div className="scroll" style={{ flexGrow: 1, padding: "14px 18px", display: "flex", flexDirection: "column", gap: 10 }}>
       <button className="btn" type="button" style={{ alignSelf: "flex-start" }} onClick={onNew}>
         <Icon name="plus" size={13} />
-        {sel ? t("New note on {where}", { where: paraName(sel.from, sel.to) }) : t("New note on this {unit}", { unit: unitName(unit) })}
+        {sel
+          ? t("New note on {where}", { where: paraName(sel.from, sel.to) })
+          : byUnit(t("New note on this chapter"), t("New note on this reading"))}
       </button>
       {notes.length === 0 && (
         <div className="hint">
-          {t("No journal entries on this {unit} yet. Select a paragraph and choose Note, or start one here.", { unit: unitName(unit) })}
+          {byUnit(
+            t("No journal entries on this chapter yet. Select a paragraph and choose Note, or start one here."),
+            t("No journal entries on this reading yet. Select a paragraph and choose Note, or start one here."),
+          )}
         </div>
       )}
       {notes.map((e) => {
         const where = e.verses
           .map(parseDocLabel)
           .filter((l) => l && l.book === bookTitle && l.chapter === title)
-          .map((l) => (l!.from ? paraName(l!.from, l!.to) : t("whole {unit}", { unit: unitName(unit) })))
+          .map((l) => (l!.from ? paraName(l!.from, l!.to) : byUnit(t("whole chapter"), t("whole reading"))))
           .join(", ");
         return (
           <button

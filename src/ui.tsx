@@ -137,10 +137,11 @@ const setAsking = (a: Asking | null) => {
 };
 
 /** Asks before anything is deleted, in the app's own dialog with Delete as its button.
- *  Used for every delete in the app, rather than window.confirm. */
-export function confirmDelete(what: string, detail = t("This can't be undone.")): Promise<boolean> {
+ *  Used for every delete in the app, rather than window.confirm. `title` is the whole question
+ *  ("Delete the plan “{name}”?"), so every language can put what's deleted in the right case. */
+export function confirmDelete(title: string, detail = t("This can't be undone.")): Promise<boolean> {
   asking?.answer(false);
-  return new Promise((answer) => setAsking({ title: t("Delete {what}?", { what }), detail, answer }));
+  return new Promise((answer) => setAsking({ title, detail, answer }));
 }
 
 /** The dialog confirmDelete opens. Rendered once, in App. Enter deletes, Esc cancels. */

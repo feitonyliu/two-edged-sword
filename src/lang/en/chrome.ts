@@ -7,7 +7,10 @@ import type { Dict } from "../../i18n.ts";
 const chrome: Dict = {
   // ui.tsx
   "This can't be undone.": "This can't be undone.",
-  "Delete {what}?": "Delete {what}?",
+  "Delete all {n} chat?": { one: "Delete all {n} chat?", other: "Delete all {n} chats?" },
+  "Delete the chat “{title}”?": "Delete the chat “{title}”?",
+  "Delete the Recent list?": "Delete the Recent list?",
+  "Delete the plan “{name}”?": "Delete the plan “{name}”?",
   Cancel: "Cancel",
   Delete: "Delete",
   "Apocrypha: not in the Protestant canon (the KJV of 1611 printed it between the Testaments)":
@@ -47,7 +50,6 @@ const chrome: Dict = {
   "Remove bookmark": "Remove bookmark",
   Recent: "Recent",
   "Clear the Recent list": "Clear the Recent list",
-  "the Recent list": "the Recent list",
   "Your bookmarks and reading aren't affected.": "Your bookmarks and reading aren't affected.",
   "Remove from Recent": "Remove from Recent",
   "Today's readings in Quiet time": "Today's readings in Quiet time",

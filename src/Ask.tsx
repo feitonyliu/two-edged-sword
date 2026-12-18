@@ -1029,7 +1029,8 @@ function RecentChats({
         aria-label={t("Delete chat")}
         title={t("Delete chat")}
         onClick={async () => {
-          if (await confirmDelete(t("the chat “{title}”", { title: c.title }))) app.setChats((cs) => cs.filter((x) => x.id !== c.id));
+          if (await confirmDelete(t("Delete the chat “{title}”?", { title: c.title })))
+            app.setChats((cs) => cs.filter((x) => x.id !== c.id));
         }}
       >
         <Icon name="trash" size={13} />

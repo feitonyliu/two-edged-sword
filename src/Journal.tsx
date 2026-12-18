@@ -231,7 +231,7 @@ export function JournalScreen({
   };
   const remove = async () => {
     if (!cur) return;
-    if (!(await confirmDelete(`“${cur.title || t("Untitled")}”`))) return;
+    if (!(await confirmDelete(t("Delete “{title}”?", { title: cur.title || t("Untitled") })))) return;
     const cancelled = pendingSave.current?.id === cur.id ? pendingSave.current : null;
     if (cancelled) {
       window.clearTimeout(saveTimer.current);

@@ -37,7 +37,7 @@ import {
   withSteps,
 } from "./plans";
 import { prayingNow } from "./prayer";
-import { intlLocale, pn, t } from "./i18n";
+import { pn, t } from "./i18n";
 import { useApp } from "./state";
 import { InvertButton, inverts } from "./WebPage";
 import { HL_DOT } from "./ReaderTools";
@@ -82,11 +82,11 @@ function stepNote(x: PlanStep, n: Names & { points: number; noReading: boolean }
   const shared = sharedNote(x, n);
   if (shared) return shared;
   if (x.kind === "worship")
-    return t("{n} {style}{songs} for today's reading", {
-      n: x.songs,
-      style: x.style ? `${(x.style === "praise" ? t("Praise") : t("Worship")).toLocaleLowerCase(intlLocale())} ` : "",
-      songs: x.songs === 1 ? t("song") : t("songs"),
-    });
+    return x.style === "praise"
+      ? pn(x.songs, "{n} praise song for today's reading", "{n} praise songs for today's reading")
+      : x.style === "worship"
+        ? pn(x.songs, "{n} worship song for today's reading", "{n} worship songs for today's reading")
+        : pn(x.songs, "{n} song for today's reading", "{n} songs for today's reading");
   return x.kind === "closing" ? t("Chosen for today's reading") : "";
 }
 

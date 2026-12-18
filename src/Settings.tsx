@@ -514,7 +514,7 @@ export function SettingsScreen() {
                   type="button"
                   disabled={!app.chats.length}
                   onClick={async () => {
-                    if (await confirmDelete(pn(app.chats.length, "all {n} chat", "all {n} chats"))) app.setChats(() => []);
+                    if (await confirmDelete(pn(app.chats.length, "Delete all {n} chat?", "Delete all {n} chats?"))) app.setChats(() => []);
                   }}
                 >
                   <Icon name="trash" size={13} />

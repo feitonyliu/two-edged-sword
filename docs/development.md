@@ -229,6 +229,7 @@ The interface language is a setting (Settings › Appearance › Language, `sett
 
 - Strings are looked up by their English source text: `t("New entry")`, `t("Delete {what}?", { what })`.
   Anything missing from a dictionary shows in English, never as a broken key.
+- Never build a sentence from translated fragments (`t("Delete {what}?", { what: t("the plan") })`, `"Next {unit}"`): most languages must inflect the fragment, or agree with it, and can't. Write one whole string for each case (`t("Delete the plan “{name}”?")`, `"Next chapter"` and `"Next reading"`). A placeholder is for a name, a title or a number, never a word the sentence has to agree with.
 - Counts go through `pn(n, "{n} day behind", "{n} days behind")`; every form must contain `{n}`.
   Dictionaries store plurals as `{ one, two?, few?, many?, other }` keyed by the English singular,
   filled per the language's `Intl.PluralRules` categories (Arabic six, Slovenian four, Chinese one).
