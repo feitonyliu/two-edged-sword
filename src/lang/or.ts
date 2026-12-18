@@ -231,6 +231,7 @@ const or: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "ପରବର୍ତ୍ତୀ ଅଧ୍ୟାୟକୁ ଜାରି ରଖନ୍ତୁ",
   "Continue into the next entry": "ପରବର୍ତ୍ତୀ ଏଣ୍ଟ୍ରିକୁ ଜାରି ରଖନ୍ତୁ",
   "Continue into the next journal entry": "ପରବର୍ତ୍ତୀ ଜର୍ଣ୍ଣାଲ ଏଣ୍ଟ୍ରିକୁ ଜାରି ରଖନ୍ତୁ",
+  Continue: "ପଠନ ଜାରି ରଖନ୍ତୁ",
   "Continue reading": "ପଠନ ଜାରି ରଖନ୍ତୁ",
   "Continue reading {reading}": "{reading} ପଠନ ଜାରି ରଖନ୍ତୁ",
   Copied: "କପି ହୋଇଗଲା",

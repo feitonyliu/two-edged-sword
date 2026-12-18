@@ -231,6 +231,7 @@ const th: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "อ่านต่อในบทถัดไป",
   "Continue into the next entry": "อ่านต่อในรายการถัดไป",
   "Continue into the next journal entry": "อ่านต่อในรายการบันทึกถัดไป",
+  Continue: "อ่านต่อ",
   "Continue reading": "อ่านต่อ",
   "Continue reading {reading}": "อ่านต่อ {reading}",
   Copied: "คัดลอกแล้ว",

@@ -233,6 +233,7 @@ const te: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "తదుపరి అధ్యాయానికి వెళ్ళండి",
   "Continue into the next entry": "తదుపరి నమోదుకు వెళ్లండి",
   "Continue into the next journal entry": "తదుపరి డైరీ నమోదుకు వెళ్ళండి",
+  Continue: "చదవడం కొనసాగించండి",
   "Continue reading": "చదవడం కొనసాగించండి",
   "Continue reading {reading}": "{reading} చదవడం కొనసాగించండి",
   Copied: "కాపీ అయింది",

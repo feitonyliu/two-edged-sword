@@ -237,6 +237,7 @@ const et: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Jätka järgmises peatükis",
   "Continue into the next entry": "Jätka järgmise kirjeni",
   "Continue into the next journal entry": "Jätka järgmises päevikukirjes",
+  Continue: "Jätka lugemist",
   "Continue reading": "Jätka lugemist",
   "Continue reading {reading}": "Jätka lugemist: {reading}",
   Copied: "Kopeeritud",

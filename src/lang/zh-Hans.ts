@@ -230,6 +230,7 @@ const zhHans: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "继续到下一章",
   "Continue into the next entry": "继续到下一条日记",
   "Continue into the next journal entry": "继续到下一条日记",
+  Continue: "继续阅读",
   "Continue reading": "继续阅读",
   "Continue reading {reading}": "继续阅读{reading}",
   Copied: "已复制",

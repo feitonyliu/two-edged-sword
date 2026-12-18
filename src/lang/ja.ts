@@ -230,6 +230,7 @@ const ja: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "次の章へ進む",
   "Continue into the next entry": "次の項目へ進む",
   "Continue into the next journal entry": "次のジャーナルの項目へ進む",
+  Continue: "続ける",
   "Continue reading": "続きを読む",
   "Continue reading {reading}": "{reading}続きを読む",
   Copied: "コピーしました",

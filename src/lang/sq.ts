@@ -238,6 +238,7 @@ const sq: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Vazhdo te kapitulli tjetër",
   "Continue into the next entry": "Vazhdo te hyrja tjetër",
   "Continue into the next journal entry": "Vazhdo te hyrja tjetër në ditar",
+  Continue: "Vazhdo leximin",
   "Continue reading": "Vazhdo leximin",
   "Continue reading {reading}": "Vazhdo leximin {reading}",
   Copied: "U kopjua",

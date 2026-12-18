@@ -239,6 +239,7 @@ const sw: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Endelea hadi sura inayofuata",
   "Continue into the next entry": "Endelea hadi ingizo linalofuata",
   "Continue into the next journal entry": "Endelea hadi ingizo linalofuata la shajara",
+  Continue: "Endelea kusoma",
   "Continue reading": "Endelea kusoma",
   "Continue reading {reading}": "Endelea kusoma {reading}",
   Copied: "Imenakiliwa",

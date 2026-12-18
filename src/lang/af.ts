@@ -236,6 +236,7 @@ const af: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Gaan voort na die volgende hoofstuk",
   "Continue into the next entry": "Gaan voort na die volgende inskrywing",
   "Continue into the next journal entry": "Gaan voort na die volgende joernaalinskrywing",
+  Continue: "Gaan voort",
   "Continue reading": "Lees verder",
   "Continue reading {reading}": "Lees verder by {reading}",
   Copied: "Gekopieer",

@@ -238,6 +238,7 @@ const da: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Fortsæt til næste kapitel",
   "Continue into the next entry": "Fortsæt til næste indlæg",
   "Continue into the next journal entry": "Fortsæt til næste dagbogsinlæg",
+  Continue: "Læs videre",
   "Continue reading": "Læs videre",
   "Continue reading {reading}": "Læs videre {reading}",
   Copied: "Kopieret",

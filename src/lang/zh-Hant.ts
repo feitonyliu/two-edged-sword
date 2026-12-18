@@ -229,6 +229,7 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "繼續至下一章",
   "Continue into the next entry": "繼續至下一個條目",
   "Continue into the next journal entry": "繼續至下一篇日記",
+  Continue: "繼續閱讀",
   "Continue reading": "繼續閱讀",
   "Continue reading {reading}": "繼續閱讀 {reading}",
   Copied: "已複製",

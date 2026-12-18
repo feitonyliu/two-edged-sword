@@ -234,6 +234,7 @@ const la: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Perge in caput sequens",
   "Continue into the next entry": "Perge in annotationem sequentem",
   "Continue into the next journal entry": "Perge in annotationem ephemeridis sequentem",
+  Continue: "Perge legere",
   "Continue reading": "Perge legere",
   "Continue reading {reading}": "Perge legere {reading}",
   Copied: "Descriptum",

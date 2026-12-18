@@ -236,6 +236,7 @@ const nb: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Fortsett til neste kapittel",
   "Continue into the next entry": "Fortsett til neste avsnitt",
   "Continue into the next journal entry": "Fortsett til neste dagboknotat",
+  Continue: "Les videre",
   "Continue reading": "Les videre",
   "Continue reading {reading}": "Les videre {reading}",
   Copied: "Kopiert",

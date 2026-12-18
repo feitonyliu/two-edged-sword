@@ -239,6 +239,7 @@ const bg: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Продължи в следващата глава",
   "Continue into the next entry": "Продължи към следващата статия",
   "Continue into the next journal entry": "Продължи в следващия запис в дневника",
+  Continue: "Продължете четенето",
   "Continue reading": "Продължете четенето",
   "Continue reading {reading}": "Продължете четенето на {reading}",
   Copied: "Копирано",

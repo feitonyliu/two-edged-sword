@@ -237,6 +237,7 @@ const is: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Halda áfram í næsta kafla",
   "Continue into the next entry": "Halda áfram í næstu færslu",
   "Continue into the next journal entry": "Halda áfram í næstu dagbókarfærslu",
+  Continue: "Halda lestri áfram",
   "Continue reading": "Halda lestri áfram",
   "Continue reading {reading}": "Halda áfram með {reading}",
   Copied: "Afritað",

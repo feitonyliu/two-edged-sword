@@ -232,6 +232,7 @@ const ar: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "المتابعة إلى الإصحاح التالي",
   "Continue into the next entry": "المتابعة إلى التدوينة التالية",
   "Continue into the next journal entry": "المتابعة إلى التدوينة التالية",
+  Continue: "متابعة القراءة",
   "Continue reading": "متابعة القراءة",
   "Continue reading {reading}": "متابعة قراءة {reading}",
   Copied: "نُسِخ",

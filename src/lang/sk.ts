@@ -234,6 +234,7 @@ const sk: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Pokračovať do ďalšej kapitoly",
   "Continue into the next entry": "Pokračovať do ďalšieho záznamu",
   "Continue into the next journal entry": "Pokračovať do ďalšieho záznamu denníka",
+  Continue: "Pokračovať v čítaní",
   "Continue reading": "Pokračovať v čítaní",
   "Continue reading {reading}": "Pokračovať v čítaní {reading}",
   Copied: "Skopírované",

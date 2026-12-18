@@ -239,6 +239,7 @@ const hy: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Շարունակել հաջորդ գլխում",
   "Continue into the next entry": "Շարունակել հաջորդ գրառմանը",
   "Continue into the next journal entry": "Շարունակել օրագրի հաջորդ գրառմանը",
+  Continue: "Շարունակել ընթերցումը",
   "Continue reading": "Շարունակել ընթերցումը",
   "Continue reading {reading}": "Շարունակել ընթերցումը՝ {reading}",
   Copied: "Պատճենվեց",

@@ -231,6 +231,7 @@ const my: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "နောက်ခန်းသို့ ဆက်လက်ဖတ်ရှုပါ",
   "Continue into the next entry": "နောက်မှတ်တမ်းသို့ ဆက်ဖတ်ရန်",
   "Continue into the next journal entry": "နောက်မှတ်တမ်းသို့ ဆက်ဖတ်ရန်",
+  Continue: "ဆက်လက်ဖတ်ရှုပါ",
   "Continue reading": "ဆက်လက်ဖတ်ရှုပါ",
   "Continue reading {reading}": "{reading} ကို ဆက်လက်ဖတ်ရှုပါ",
   Copied: "ကူးယူပြီးပါပြီ",

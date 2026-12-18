@@ -237,6 +237,7 @@ const sv: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Fortsätt in i nästa kapitel",
   "Continue into the next entry": "Fortsätt in i nästa anteckning",
   "Continue into the next journal entry": "Fortsätt in i nästa anteckning",
+  Continue: "Fortsätt läsningen",
   "Continue reading": "Fortsätt läsningen",
   "Continue reading {reading}": "Fortsätt läsa {reading}",
   Copied: "Kopierad",

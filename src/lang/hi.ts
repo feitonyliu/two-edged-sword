@@ -233,6 +233,7 @@ const hi: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "अगले अध्याय में जारी रखें",
   "Continue into the next entry": "अगली प्रविष्टि में जारी रखें",
   "Continue into the next journal entry": "अगली दैनिकी प्रविष्टि में जारी रखें",
+  Continue: "पढ़ना जारी रखें",
   "Continue reading": "पढ़ना जारी रखें",
   "Continue reading {reading}": "{reading} पढ़ना जारी रखें",
   Copied: "कॉपी हो गया",

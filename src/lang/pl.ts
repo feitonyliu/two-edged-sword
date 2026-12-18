@@ -238,6 +238,7 @@ const pl: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Kontynuuj w następnym rozdziale",
   "Continue into the next entry": "Czytaj dalej w następnym wpisie",
   "Continue into the next journal entry": "Kontynuuj w następnym wpisie dziennika",
+  Continue: "Kontynuuj czytanie",
   "Continue reading": "Kontynuuj czytanie",
   "Continue reading {reading}": "Kontynuuj czytanie: {reading}",
   Copied: "Skopiowano",

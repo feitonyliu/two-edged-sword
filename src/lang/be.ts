@@ -235,6 +235,7 @@ const be: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Працягнуць у наступным раздзеле",
   "Continue into the next entry": "Працягнуць у наступным запісе",
   "Continue into the next journal entry": "Працягнуць у наступным запісе штодзённіка",
+  Continue: "Працягнуць чытанне",
   "Continue reading": "Працягнуць чытанне",
   "Continue reading {reading}": "Працягнуць чытанне: {reading}",
   Copied: "Скапіравана",

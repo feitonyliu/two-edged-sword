@@ -234,6 +234,7 @@ const hr: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Nastavi u sljedeće poglavlje",
   "Continue into the next entry": "Nastavi u sljedeći unos",
   "Continue into the next journal entry": "Nastavi u sljedeći unos u dnevniku",
+  Continue: "Nastavi čitati",
   "Continue reading": "Nastavi čitati",
   "Continue reading {reading}": "Nastavi čitati {reading}",
   Copied: "Kopirano",

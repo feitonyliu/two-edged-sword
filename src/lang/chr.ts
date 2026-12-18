@@ -225,6 +225,7 @@ const chr: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "ᎠᏂᏴᏫᏯ ᎠᏓᏅᏖᏗ ᎠᏂᏴᏫᏯ ᎠᏂᏬᏂᏍᎬᎢ",
   "Continue into the next entry": "ᎠᏂᏴᏫᏯ ᎠᏓᏅᏖᏗ ᎠᏂᏴᏫᏯ ᎠᏂᏬᏂᏍᎬᎢ",
   "Continue into the next journal entry": "ᎠᏂᏴᏫᏯ ᎠᏓᏅᏖᏗ ᎠᏂᏴᏫᏯ ᎠᏂᏬᏂᏍᎬᎢ",
+  Continue: "ᎠᏂᏴᏫᏯ ᎠᏂᏬᏂᏍᎬᎢ",
   "Continue reading": "ᎠᏂᏴᏫᏯ ᎠᏂᏬᏂᏍᎬᎢ",
   "Continue reading {reading}": "ᎠᏂᏴᏫᏯ ᎠᏂᏬᏂᏍᎬᎢ {reading}",
   Copied: "ᎠᏂᏴᏫᏯ ᎠᏂᏬᏂᏍᎬᎢ",

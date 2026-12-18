@@ -237,6 +237,7 @@ const ru: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Переходить к следующей главе",
   "Continue into the next entry": "Перейти к следующей записи",
   "Continue into the next journal entry": "Переходить к следующей записи дневника",
+  Continue: "Продолжить чтение",
   "Continue reading": "Продолжить чтение",
   "Continue reading {reading}": "Продолжить чтение {reading}",
   Copied: "Скопировано",

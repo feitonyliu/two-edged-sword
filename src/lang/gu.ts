@@ -232,6 +232,7 @@ const gu: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "આગળના પ્રકરણમાં ચાલુ રાખો",
   "Continue into the next entry": "આગલી નોંધમાં જાઓ",
   "Continue into the next journal entry": "આગળની રોજનીશી નોંધમાં ચાલુ રાખો",
+  Continue: "વાંચન ચાલુ રાખો",
   "Continue reading": "વાંચન ચાલુ રાખો",
   "Continue reading {reading}": "{reading} વાંચન ચાલુ રાખો",
   Copied: "કૉપી થયું",

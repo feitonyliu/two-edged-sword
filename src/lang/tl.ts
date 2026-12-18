@@ -243,6 +243,7 @@ const tl: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Magpatuloy sa susunod na kabanata",
   "Continue into the next entry": "Magpatuloy sa susunod na entry",
   "Continue into the next journal entry": "Magpatuloy sa susunod na entry sa journal",
+  Continue: "Ituloy ang pagbabasa",
   "Continue reading": "Ituloy ang pagbabasa",
   "Continue reading {reading}": "Ituloy ang pagbabasa ng {reading}",
   Copied: "Nakopya",

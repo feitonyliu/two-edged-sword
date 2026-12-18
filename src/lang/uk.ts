@@ -235,6 +235,7 @@ const uk: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Переходити до наступного розділу",
   "Continue into the next entry": "Перейти до наступного запису",
   "Continue into the next journal entry": "Переходити до наступного запису щоденника",
+  Continue: "Продовжити читання",
   "Continue reading": "Продовжити читання",
   "Continue reading {reading}": "Продовжити читання {reading}",
   Copied: "Скопійовано",

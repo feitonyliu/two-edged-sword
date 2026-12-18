@@ -234,6 +234,7 @@ const ht: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Kontinye nan pwochen chapit la",
   "Continue into the next entry": "Kontinye nan pwochen antre a",
   "Continue into the next journal entry": "Kontinye nan pwochen antre jounal la",
+  Continue: "Kontinye lekti",
   "Continue reading": "Kontinye lekti",
   "Continue reading {reading}": "Kontinye lekti {reading}",
   Copied: "Kopye",

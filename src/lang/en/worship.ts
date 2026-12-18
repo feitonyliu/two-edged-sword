@@ -87,6 +87,8 @@ const worship: Dict = {
   "Read today to keep it going": "Read today to keep it going",
   "Read today's readings and devotionals aloud, one after another": "Read today's readings and devotionals aloud, one after another",
   "Read with audio": "Read with audio",
+  // plans.ts WORDS.carryOn: Quiet time's Read once part of the day is ticked
+  Continue: "Continue",
   "Read: {reading}": "Read: {reading}",
   "Resume plan": "Resume plan",
   Sat: "Sat",

@@ -233,6 +233,7 @@ const ko: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "다음 장으로 계속",
   "Continue into the next entry": "다음 항목으로 계속",
   "Continue into the next journal entry": "다음 일지 항목으로 계속",
+  Continue: "계속 읽기",
   "Continue reading": "계속 읽기",
   "Continue reading {reading}": "{reading} 계속 읽기",
   Copied: "복사됨",

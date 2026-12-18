@@ -239,6 +239,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Continuar no próximo capítulo",
   "Continue into the next entry": "Continuar na próxima entrada",
   "Continue into the next journal entry": "Continuar na próxima entrada do diário",
+  Continue: "Continuar a leitura",
   "Continue reading": "Continuar a leitura",
   "Continue reading {reading}": "Continuar lendo {reading}",
   Copied: "Copiado",

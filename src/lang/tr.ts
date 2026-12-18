@@ -238,6 +238,7 @@ const tr: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Sonraki bölüme devam et",
   "Continue into the next entry": "Sonraki maddeye devam et",
   "Continue into the next journal entry": "Sonraki günlük maddesine devam et",
+  Continue: "Okumaya devam et",
   "Continue reading": "Okumaya devam et",
   "Continue reading {reading}": "{reading} okumaya devam et",
   Copied: "Kopyalandı",

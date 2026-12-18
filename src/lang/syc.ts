@@ -230,6 +230,7 @@ const syc: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "ܐܡܝܢ ܠܨܚܚܐ ܕܒܬܪܗ",
   "Continue into the next entry": "ܐܡܝܢ ܠܟܬܝܒܬܐ ܕܒܬܪܗ̇",
   "Continue into the next journal entry": "ܐܡܝܢ ܠܟܬܝܒܬܐ ܕܒܬܪܗ̇ ܕܟܬܒܐ ܕܝܘܡܬܐ",
+  Continue: "ܐܡܝܢ ܩܪܝܢܐ",
   "Continue reading": "ܐܡܝܢ ܩܪܝܢܐ",
   "Continue reading {reading}": "ܐܡܝܢ ܩܪܝܢܐ {reading}",
   Copied: "ܐܬܢܣܚ",

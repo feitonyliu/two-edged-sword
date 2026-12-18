@@ -231,6 +231,7 @@ const am: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "ወደ ቀጣዩ ምዕራፍ ቀጥል",
   "Continue into the next entry": "ወደ ቀጣዩ መዝገብ ቀጥል",
   "Continue into the next journal entry": "ወደ ቀጣዩ የዕለት መዝገብ ቀጥል",
+  Continue: "ንባብ ቀጥል",
   "Continue reading": "ንባብ ቀጥል",
   "Continue reading {reading}": "{reading} ማንበብ ቀጥል",
   Copied: "ተቀድቷል",

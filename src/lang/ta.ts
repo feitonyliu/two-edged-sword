@@ -236,6 +236,7 @@ const ta: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "அடுத்த அதிகாரத்தில் தொடரவும்",
   "Continue into the next entry": "அடுத்த நுழைவுக்குத் தொடர்",
   "Continue into the next journal entry": "அடுத்த நாட்குறிப்பு நுழைவில் தொடரவும்",
+  Continue: "வாசிப்பைத் தொடர்",
   "Continue reading": "வாசிப்பைத் தொடர்",
   "Continue reading {reading}": "{reading} வாசிப்பைத் தொடர்",
   Copied: "நகலெடுக்கப்பட்டது",

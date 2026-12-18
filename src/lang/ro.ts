@@ -241,6 +241,7 @@ const ro: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Continuă cu capitolul următor",
   "Continue into the next entry": "Continuă cu intrarea următoare",
   "Continue into the next journal entry": "Continuă cu intrarea următoare din jurnal",
+  Continue: "Continuă citirea",
   "Continue reading": "Continuă citirea",
   "Continue reading {reading}": "Continuă citirea {reading}",
   Copied: "Copiat",

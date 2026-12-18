@@ -240,6 +240,7 @@ const el: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Συνέχεια στο επόμενο κεφάλαιο",
   "Continue into the next entry": "Συνέχεια στην επόμενη καταχώρηση",
   "Continue into the next journal entry": "Συνέχεια στην επόμενη καταχώρηση ημερολογίου",
+  Continue: "Συνέχεια ανάγνωσης",
   "Continue reading": "Συνέχεια ανάγνωσης",
   "Continue reading {reading}": "Συνέχεια ανάγνωσης: {reading}",
   Copied: "Αντιγράφηκε",

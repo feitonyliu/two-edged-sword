@@ -232,6 +232,7 @@ const pa: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "ਅਗਲੇ ਅਧਿਆਇ ਵਿੱਚ ਜਾਰੀ ਰੱਖੋ",
   "Continue into the next entry": "ਅਗਲੀ ਐਂਟਰੀ ਵਿੱਚ ਜਾਰੀ ਰੱਖੋ",
   "Continue into the next journal entry": "ਡਾਇਰੀ ਦੀ ਅਗਲੀ ਐਂਟਰੀ ਵਿੱਚ ਜਾਰੀ ਰੱਖੋ",
+  Continue: "ਪੜ੍ਹਨਾ ਜਾਰੀ ਰੱਖੋ",
   "Continue reading": "ਪੜ੍ਹਨਾ ਜਾਰੀ ਰੱਖੋ",
   "Continue reading {reading}": "{reading} ਪੜ੍ਹਨਾ ਜਾਰੀ ਰੱਖੋ",
   Copied: "ਕਾਪੀ ਹੋ ਗਿਆ",

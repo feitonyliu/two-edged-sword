@@ -236,6 +236,7 @@ const ml: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "അടുത്ത അധ്യായത്തിലേക്ക് തുടരുക",
   "Continue into the next entry": "അടുത്ത എൻട്രിയിലേക്ക് തുടരുക",
   "Continue into the next journal entry": "അടുത്ത ദിനക്കുറിപ്പ് എൻട്രിയിലേക്ക് തുടരുക",
+  Continue: "വായന തുടരുക",
   "Continue reading": "വായന തുടരുക",
   "Continue reading {reading}": "{reading} വായന തുടരുക",
   Copied: "കോപ്പി ചെയ്തു",

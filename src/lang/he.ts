@@ -232,6 +232,7 @@ const he: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "להמשיך אל הפרק הבא",
   "Continue into the next entry": "להמשיך לרשומה הבאה",
   "Continue into the next journal entry": "להמשיך לרשומת היומן הבאה",
+  Continue: "המשך",
   "Continue reading": "המשך הקריאה",
   "Continue reading {reading}": "המשך קריאת {reading}",
   Copied: "הועתק",

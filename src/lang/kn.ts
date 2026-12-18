@@ -232,6 +232,7 @@ const kn: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "ಮುಂದಿನ ಅಧ್ಯಾಯಕ್ಕೆ ಮುಂದುವರಿಸಿ",
   "Continue into the next entry": "ಮುಂದಿನ ನಮೂದಿಗೆ ಮುಂದುವರಿಸಿ",
   "Continue into the next journal entry": "ಮುಂದಿನ ದಿನಚರಿ ನಮೂದಿಗೆ ಮುಂದುವರಿಸಿ",
+  Continue: "ಓದುವಿಕೆ ಮುಂದುವರಿಸಿ",
   "Continue reading": "ಓದುವಿಕೆ ಮುಂದುವರಿಸಿ",
   "Continue reading {reading}": "{reading} ಓದುವಿಕೆ ಮುಂದುವರಿಸಿ",
   Copied: "ನಕಲಿಸಲಾಗಿದೆ",

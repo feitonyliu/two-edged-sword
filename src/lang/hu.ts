@@ -241,6 +241,7 @@ const hu: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Folytatás a következő fejezetben",
   "Continue into the next entry": "Folytatás a következő bejegyzésbe",
   "Continue into the next journal entry": "Folytatás a következő naplóbejegyzésben",
+  Continue: "Olvasás folytatása",
   "Continue reading": "Olvasás folytatása",
   "Continue reading {reading}": "{reading} olvasásának folytatása",
   Copied: "Másolva",

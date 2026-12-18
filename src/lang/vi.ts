@@ -236,6 +236,7 @@ const vi: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Tiếp tục sang chương tiếp theo",
   "Continue into the next entry": "Tiếp tục sang mục tiếp theo",
   "Continue into the next journal entry": "Tiếp tục sang mục nhật ký tiếp theo",
+  Continue: "Tiếp tục đọc",
   "Continue reading": "Tiếp tục đọc",
   "Continue reading {reading}": "Tiếp tục đọc {reading}",
   Copied: "Đã sao chép",

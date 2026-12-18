@@ -238,6 +238,7 @@ const id: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Lanjut ke pasal berikutnya",
   "Continue into the next entry": "Lanjut ke entri berikutnya",
   "Continue into the next journal entry": "Lanjut ke entri jurnal berikutnya",
+  Continue: "Lanjutkan bacaan",
   "Continue reading": "Lanjutkan bacaan",
   "Continue reading {reading}": "Lanjutkan bacaan {reading}",
   Copied: "Tersalin",

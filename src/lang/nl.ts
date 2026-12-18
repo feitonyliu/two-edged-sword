@@ -238,6 +238,7 @@ const nl: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Doorgaan naar het volgende hoofdstuk",
   "Continue into the next entry": "Doorgaan naar het volgende item",
   "Continue into the next journal entry": "Doorgaan naar het volgende dagboekitem",
+  Continue: "Verder lezen",
   "Continue reading": "Verder lezen",
   "Continue reading {reading}": "Lees verder met {reading}",
   Copied: "Gekopieerd",

@@ -231,6 +231,7 @@ const km: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "បន្តទៅជំពូកបន្ទាប់",
   "Continue into the next entry": "បន្តទៅកំណត់ត្រាបន្ទាប់",
   "Continue into the next journal entry": "បន្តទៅកំណត់ត្រាបន្ទាប់ក្នុងកំណត់ហេតុ",
+  Continue: "បន្តអាន",
   "Continue reading": "បន្តអាន",
   "Continue reading {reading}": "បន្តអាន {reading}",
   Copied: "បានចម្លង",

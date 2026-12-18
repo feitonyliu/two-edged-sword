@@ -241,6 +241,7 @@ const it: Record<keyof typeof en, Entry> = {
   "Continue into the next chapter": "Continua con il capitolo successivo",
   "Continue into the next entry": "Continua con la voce successiva",
   "Continue into the next journal entry": "Continua con la voce di diario successiva",
+  Continue: "Continua a leggere",
   "Continue reading": "Continua a leggere",
   "Continue reading {reading}": "Continua la lettura di {reading}",
   Copied: "Copiato",
