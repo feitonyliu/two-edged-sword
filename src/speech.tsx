@@ -14,14 +14,16 @@ import { useKeepAwake } from "./awake";
 import { book, stepChapter } from "./bible";
 import { escHtml, speechBlocks } from "./dom";
 import { entryParas, entrySpoken } from "./entries";
-import { docSegments, plainText, titleSkip } from "./esword";
+import { docSegments, listNumbers, plainText, titleSkip } from "./esword";
+import { t } from "./i18n";
 import { bibleSizes } from "./sizes";
 import { useApp } from "./state";
 import { Icon } from "./icons";
 import { Dialog } from "./ui";
 import { cmdKey, isMac } from "./keys";
-import { isLatin, scriptOf, speakable, speechText, spokenChapter, voicesFor } from "./spoken";
-export { voicesFor } from "./spoken";
+import { defaultVoice, isLatin, pronPairs, scriptOf, speakable, speechText, spokenChapter, voicesFor } from "./spoken";
+import { bookName } from "./booknames";
+export { voiceOnline, voicesFor } from "./spoken";
 
 export interface PlayerState {
   on: boolean;
@@ -73,6 +75,11 @@ interface PlayerCtx {
   sleep: (minutes: number | "chapter" | null) => void;
   /** Pronounces a Greek or Hebrew word (Strong's `num` says which), pausing any reading. */
   say: (word: string, num: string, pron?: string) => void;
+  /** Writes the passage being read to a WAV file the user chooses. */
+  exportAudio: () => Promise<void>;
+  /** Whether the voice reading gives back audio to save: the system voices speak through the OS,
+   *  which keeps theirs. Only the app's own voices can be exported. */
+  canExport: boolean;
   /** Screenshot mode: show the player at a given place without speaking. */
   still: (s: Partial<PlayerState>) => void;
 }
@@ -140,7 +147,13 @@ function sayNoVoice(lang: "he" | "el" | "la") {
   noVoiceSubs.forEach((f) => f());
 }
 
-const NO_VOICE = { he: ["Hebrew", "Hebrew and Syriac"], el: ["Greek", "Greek"], la: ["Italian", "Latin"] } as const;
+/** What the dialog says for each language, at render time so it's in the interface's language. */
+const noVoiceTitle = (lang: "he" | "el" | "la") =>
+  lang === "he"
+    ? t("This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.")
+    : lang === "el"
+      ? t("This computer has no Greek voice, so Greek is read in your English voice.")
+      : t("This computer has no Italian voice, so Latin is read in your English voice.");
 
 /** Says, once, that a language is being read in the reading voice as the computer has none of its
  *  own, and where to add one. Rendered once, in App. */
@@ -157,27 +170,26 @@ export function NoVoiceHost() {
     noVoice = null;
     noVoiceSubs.forEach((f) => f());
   };
-  const [voice, what] = NO_VOICE[lang];
+  const title = noVoiceTitle(lang);
   return (
-    <Dialog onClose={close} width={420} label={`No ${voice} voice`}>
+    <Dialog onClose={close} width={420} label={title}>
       <div className="confirm">
         <span className="confirm-icon" aria-hidden>
           <Icon name="speaker" />
         </span>
         <div>
-          <div className="confirm-title">
-            This computer has no {voice} voice, so {what} is read in your English voice.
-          </div>
+          <div className="confirm-title">{title}</div>
           <div className="confirm-detail">
             {isMac
-              ? `Add one in System Settings › Accessibility › Spoken Content › System Voice › Manage Voices, then choose it in Settings › Listening.`
-              : `Add one in Windows Settings › Time & language › Speech › Add voices, then choose it in Settings › Listening.`}
+              ? t("More voices: System Settings › Accessibility › Spoken Content › System Voice › Manage Voices.")
+              : t("More voices: Windows Settings › Time & language › Speech › Add voices.")}{" "}
+            {t("Or download a natural one under Natural offline voices in Settings › Listening.")}
           </div>
         </div>
       </div>
       <div className="foot">
-        <button className="btn primary" type="button" style={{ marginLeft: "auto" }} onClick={close} autoFocus>
-          OK
+        <button className="btn primary" type="button" style={{ marginInlineStart: "auto" }} onClick={close} autoFocus>
+          {t("OK")}
         </button>
       </div>
     </Dialog>
@@ -198,22 +210,33 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
   settings.current = app.settings;
   const appRef = useRef(app);
   appRef.current = app;
+  const [voiceUsed, setVoiceUsed] = useState<string>(); // the voice the current passage is read in
   const gen = useRef(0); // bumps on every restart, so stale utterance callbacks do nothing
   const opts = useRef<PlayOpts>({}); // this reading's stopping point and what to do after it
   const held = useRef(false); // paused mid-utterance, so play carries on with it
   const resumeAt = useRef<number | null>(null); // paused as a verse ended: play starts the next
   const announce = useRef<string | null>(null); // said before the next verse: the chapter just begun
 
-  // Reloaded when the window regains focus, so voices downloaded in System Settings appear.
+  // Reloaded when the window regains focus, so voices downloaded in System Settings appear —
+  // and so neural voices downloaded in this app's Settings appear without a restart.
   useEffect(() => {
-    const load = () =>
-      api
-        .ttsVoices()
-        .then(setAllVoices)
-        .catch(() => {});
-    load();
+    const load = async () => {
+      const [system, neural] = await Promise.all([
+        api.ttsVoices().catch(() => [] as Voice[]),
+        api.neuralVoices().catch(() => [] as Voice[]),
+      ]);
+      setAllVoices([...system, ...neural]);
+    };
+    void load();
     window.addEventListener("focus", load);
-    return () => window.removeEventListener("focus", load);
+    // A neural model finishing its download makes its voices available at once.
+    const un = listen<{ done: number; total: number; error: string | null }>("neural", ({ payload: e }) => {
+      if (!e.error && !e.done && !e.total) void load();
+    });
+    return () => {
+      window.removeEventListener("focus", load);
+      void un.then((f) => f());
+    };
   }, []);
 
   // The utterance being spoken: its id (the generation), how much of it is the spoken heading,
@@ -260,8 +283,7 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
         all.find((v) => v.id === want) ??
         voicesRef.current.find((v) => v.id === want) ??
         all.find((v) => v.name === want) ??
-        all.find((v) => v.default) ??
-        all[0]
+        defaultVoice(all)
       )?.id;
     },
     [langVoice],
@@ -405,7 +427,10 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
       // The heading and verse number are English: not said in a Hebrew, Greek or Latin voice.
       const latin = !s.doc && isLatin(appRef.current.mod("bible", s.bible));
       const prefix = scriptOf(text) || latin ? "" : heading + (settings.current.readNumbers && !s.doc ? `Verse ${verse.v}. ` : "");
-      const { spoken, at } = speakable(text);
+      // The user's pronunciations (Settings › Listening), for every voice, neural or system.
+      const pron = pronPairs(settings.current.pronunciations);
+      const v = voiceFor(text, latin);
+      const { spoken, at } = speakable(text, pron, v?.startsWith("neural:"), s.doc ? listNumbers(verse.text) : []);
       // Paused just as the verse ended: play goes on from the next one.
       utt.current = {
         id: g,
@@ -420,9 +445,25 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
       };
       held.current = false;
       setState((p) => ({ ...p, verse: verse.v, char: -1, len: text.length }));
-      api.ttsSpeak(g, prefix + spoken, voiceFor(text, latin), settings.current.rate).catch(() => {
+      setVoiceUsed(v);
+      api.ttsSpeak(g, prefix + spoken, v, settings.current.rate).catch(() => {
         if (g === gen.current) stop();
       });
+      // The next four verses (or a book's, devotional's or entry's paragraphs), made while this one
+      // plays: a neural voice takes seconds to say one, and without this the pause between them is
+      // that waiting. Four, as at a faster speed it makes speech barely faster than it plays, and
+      // a long paragraph after short ones needs the lead they built.
+      for (const nx of vs.slice(i + 1, i + 5)) {
+        if (!nx || (!s.doc && to && nx.v > to)) break;
+        const ntext = s.doc ? plainText(nx.text) : speechText(nx.text);
+        const nv = voiceFor(ntext, latin);
+        const nspoken = speakable(ntext, pron, nv?.startsWith("neural:"), s.doc ? listNumbers(nx.text) : []).spoken;
+        if (nspoken) {
+          // Exactly what speakFrom will ask for: no heading (this verse took it), same voice.
+          const nprefix = s.doc || scriptOf(ntext) || latin ? "" : settings.current.readNumbers ? `Verse ${nx.v}. ` : "";
+          api.ttsPrepare(nprefix + nspoken, nv, settings.current.rate).catch(() => {});
+        }
+      }
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [stop, voiceFor],
@@ -614,7 +655,7 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
   }, [playPause, step]);
 
   // Tell macOS what is being read, so the media keys and Control Centre come here.
-  const npTitle = !state.on ? null : state.doc ? state.doc.title : state.book ? `${book(state.book).name} ${state.chapter}` : null;
+  const npTitle = !state.on ? null : state.doc ? state.doc.title : state.book ? `${bookName(state.book)} ${state.chapter}` : null;
   useEffect(() => {
     api.mediaState(npTitle, state.on && !state.paused).catch(() => {});
   }, [npTitle, state.on, state.paused]);
@@ -643,6 +684,17 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
     else held.current = false; // paused: play begins the verse again, in the new speed or voice
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [rate, voice, voiceHe, voiceEl, voiceLa]);
+
+  // On a reader, load the model of the voice it would read in (a natural voice's first verse would
+  // otherwise wait a second more for it). Only that one: each model holds hundreds of MB.
+  const bibleLang = app.mod("bible", app.settings.bible)?.lang ?? "";
+  const voiceCount = allVoices.length;
+  useEffect(() => {
+    if (app.screen !== "read" && app.screen !== "journal") return;
+    const lang = app.screen === "read" ? (/Hebrew/.test(bibleLang) ? "he" : /Greek/.test(bibleLang) ? "el" : null) : null;
+    void api.ttsWarm((lang && langVoice(lang)) || voiceFor()).catch(() => {});
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [app.screen, bibleLang, voice, voiceHe, voiceEl, voiceCount]);
 
   // Reading aloud belongs to the readers (Read, with its books and Quiet time) and the journal:
   // going anywhere else, or from one of those to the other, stops it and closes the player.
@@ -682,13 +734,47 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
       }
       held.current = false;
       // Voices downloaded since the window last came to the front count too.
-      voicesRef.current = await api.ttsVoices().catch(() => voicesRef.current);
-      const v = langVoice(num.startsWith("H") ? "he" : "el");
+      const [system, neural] = await Promise.all([
+        api.ttsVoices().catch(() => voicesRef.current),
+        api.neuralVoices().catch(() => [] as Voice[]),
+      ]);
+      voicesRef.current = [...system, ...neural];
+      // The voice chosen for the language (Settings › Listening), best installed if none. A pointed
+      // Hebrew word once went to the computer's own voice so its vowels were read exactly as
+      // marked — but the voice chosen here is what the user wants to hear, and a neural one
+      // (BlueTTS) re-vocalizes the pointed text (blue.rs strips the marks and RenikudPlus reads
+      // it), which is the fair trade for a natural voice.
+      const he = num.startsWith("H");
+      const v = langVoice(he ? "he" : "el");
+      // With no voice for the language the guide below is English syllables — say so, once, and
+      // where to get a real voice, rather than seeming to mispronounce on purpose.
+      if (!v) sayNoVoice(he ? "he" : "el");
       const said = v ? api.ttsSpeak(0, word, v, 0.8) : pron ? api.ttsSpeak(0, pron.replace(/[-'ʼ]/g, " "), voiceFor(), 0.9) : null;
       said?.catch(() => {});
     },
     [voiceFor, langVoice],
   );
+
+  // The whole passage being read, written to a WAV file the user chooses (neural voices only).
+  // Verse by verse as listening says it — verse numbers and all — in the voice it is read in.
+  const exportAudio = useCallback(async () => {
+    const s = st.current;
+    const vs = verses.current;
+    if (!vs.length || !voiceUsed?.startsWith("neural:")) return;
+    const latin = !s.doc && isLatin(appRef.current.mod("bible", s.bible));
+    const pron = pronPairs(settings.current.pronunciations);
+    const text = vs
+      .map((x) => {
+        const t = s.doc ? plainText(x.text) : speechText(x.text);
+        const num = !s.doc && !latin && !scriptOf(t) && settings.current.readNumbers ? `Verse ${x.v}. ` : "";
+        return num + speakable(t, pron, true, s.doc ? listNumbers(x.text) : []).spoken;
+      })
+      .join(" ")
+      .trim();
+    if (!text) return;
+    const name = (s.doc?.title ?? `${book(s.book).name} ${s.chapter}`).replace(/[\\/:*?"<>|]/g, "-");
+    await api.neuralExport(text, voiceUsed, settings.current.rate, name);
+  }, [voiceUsed]);
 
   const still = useCallback((s: Partial<PlayerState>) => {
     const next = { ...IDLE, on: true, ...s };
@@ -701,7 +787,26 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
   useKeepAwake("reading aloud", awake);
 
   return (
-    <Ctx.Provider value={{ state, voices, allVoices, play, playDoc, toggle, stop, skip, jump, starter, quiet, sleep, say, still }}>
+    <Ctx.Provider
+      value={{
+        state,
+        voices,
+        allVoices,
+        play,
+        playDoc,
+        toggle,
+        stop,
+        skip,
+        jump,
+        starter,
+        quiet,
+        sleep,
+        say,
+        exportAudio,
+        canExport: !!voiceUsed?.startsWith("neural:"),
+        still,
+      }}
+    >
       {children}
     </Ctx.Provider>
   );
@@ -721,8 +826,8 @@ export function SayButton({ word, num, pron, size = 14 }: { word: string; num: s
       role="button"
       tabIndex={0}
       className="ibtn say"
-      aria-label={`Pronounce ${word}`}
-      title="Pronounce"
+      aria-label={t("Pronounce {word}", { word })}
+      title={t("Pronounce")}
       onClick={go}
       onKeyDown={(e) => {
         if (e.key === "Enter" || e.key === " ") go(e);

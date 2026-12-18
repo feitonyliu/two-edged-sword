@@ -1,16 +1,29 @@
 # Library
 
-The app reads Bibles and books from three places, and never changes them:
+<!-- mac -->
+On a Mac, the app reads Bibles and books from three places, and never changes them:
 
 | Folder | What |
 |---|---|
 | `~/Library/Application Support/Two-edged Sword/Modules/` | Your modules folder: what you copy in, and modules you build |
-| `~/Library/Containers/net.e-sword.e-Sword-X/Data/Library/Application Support/` | e-Sword X's library, if you have e-Sword X |
 | Inside the app | The built-in modules (below) |
+| `~/Library/Containers/net.e-sword.e-Sword-X/Data/Library/Application Support/` | e-Sword X's library, if you have e-Sword X |
 
-- Where more than one has a module, the first in this list is used.
+- Where more than one has a module, the first in this list is used, unless you choose e-Sword X's copy under **In e-Sword X too**.
 - e-Sword X isn't needed. Without it, that folder is skipped.
 - To leave e-Sword X's library out, turn off **Read e-Sword X** on the Library screen.
+<!-- /mac -->
+
+<!-- windows -->
+On Windows, the app reads Bibles and books from two places, and never changes them:
+
+| Folder | What |
+|---|---|
+| `%APPDATA%\Two-edged Sword\Modules` | Your modules folder: what you copy in, and modules you build |
+| Inside the app | The built-in modules (below) |
+
+Where both have a module, your modules folder's copy is used.
+<!-- /windows -->
 
 <!-- github -->
 **Contents:** [The Library screen](#the-library-screen) · [Built-in modules](#built-in-modules) · [Formats](#formats) · [Adding modules](#adding-modules) · [Building modules](#building-modules) · [Free modules worth having](#free-modules-worth-having) · [Thanks to e-Sword](#thanks-to-e-sword)
@@ -20,14 +33,15 @@ The app reads Bibles and books from three places, and never changes them:
 
 <a href="images/index.md#library"><picture><source media="(prefers-color-scheme: dark)" srcset="images/library-dark.png"><img alt="The Library searched for Strong: the Bibles with Strong's numbers, each with its features and licence" src="images/library-light.png"></picture></a>
 
-- It lists every module, with its size and features. The ⓘ beside one shows its description, its
-  terms (public domain, open licence, non-commercial or personal use) and which folder it came from. The modules the app builds also have a short history of the work.
-- **In picker** chooses which Bibles appear in the Bible menu.
+- It lists every module, with its size and features. The ⓘ beside one shows its description, its terms (public domain, open licence, non-commercial or personal use) and which folder it came from. The modules the app builds also have a short history of the work.
+- **In picker** chooses which Bibles appear in the Bible menu. The menu groups them by language: English first, then other languages, then the original languages.
 - Set the default Bible, and the order of [commentaries](app:library#commentaries) and [dictionaries](app:library#dictionaries).
 - **Rescan** picks up modules added since the app started.
 - **Show in <!-- mac -->Finder<!-- /mac --><!-- github --> (Mac) or <!-- /github --><!-- windows -->File Explorer<!-- /windows --><!-- github --> (Windows)<!-- /github -->** opens your modules folder.
+<!-- mac -->
 - **Read e-Sword X** turns e-Sword X's library on or off.
-- [In e-Sword X too](app:library#copies) lists the modules both the app and e-Sword X have, and which copy is read for each. The app's own copy is the default. The ⓘ beside each choice explains it. e-Sword's copies of the books the app builds count too, under whatever name e-Sword gives them ("Fox's Book of Martyrs", Larkin's books, Edersheim), so each shows once. e-Sword's modules that are parts of a book the app has whole (Josephus's *Antiquities* and *Wars*, four of Bounds's books, *Dispensational Truth Charts*) are left out.
+- [In e-Sword X too](app:library#copies) lists the modules both the app and e-Sword X have, and which copy is read for each. The app's own copy is the default. The ⓘ beside each choice explains it.
+<!-- /mac -->
 
 ## Built-in modules
 
@@ -102,7 +116,9 @@ The app comes with these, so it works with nothing else installed. All are publi
 | Sheldon's In His Steps (1896) | Christian Classics Ethereal Library |
 | Strong's Systematic Theology (1907), all three volumes | Project Gutenberg |
 
+<!-- mac -->
 If e-Sword X has one of these too, you can read its copy instead: choose **e-Sword X** beside it under [In e-Sword X too](app:library#copies) on the Library screen. That list shows only while **Read e-Sword X** is on.
+<!-- /mac -->
 
 ## Formats
 
@@ -117,31 +133,28 @@ The app reads e-Sword X's Mac formats:
 | `.refi` | Reference books, and maps and timelines |
 | `.devi` | Devotionals |
 
-The Library screen gives maps and timelines a card of their own. These are e-Sword's picture books (a star before the title) and books with Maps or Atlas in the title. The Talmud's tractates have their own card too.
+The Library screen gives maps and timelines a card of their own, and the Talmud's tractates too.
 
-It doesn't read the Windows formats (`.bblx`, `.cmtx` and so on), EPUB or SWORD modules. Where a
-module comes in both formats, get the Mac one, on Windows too: e-Sword for Windows encrypts its
-modules' text, so the app can't read it.
+It doesn't read e-Sword for Windows' formats (`.bblx`, `.cmtx` and so on), EPUB or SWORD modules. Where a module comes in both formats, get the Mac one, on Windows too: e-Sword for Windows encrypts its modules' text, so the app can't read it.
 
 ## Adding modules
 
-- **From e-Sword**: download them in e-Sword X's Download window. They go into its library, which
-  the app reads.
-- **From elsewhere**: copy the file into your modules folder (not a subfolder). **Show in <!-- mac -->Finder<!-- /mac --><!-- github --> (Mac) or <!-- /github --><!-- windows -->File Explorer<!-- /windows --><!-- github --> (Windows)<!-- /github -->**
-  on the Library screen opens it.
+<!-- mac -->
+- **From e-Sword**: download them in e-Sword X's Download window. They go into its library, which the app reads.
+<!-- /mac -->
+- **From elsewhere**: copy the file into your modules folder (not a subfolder). **Show in <!-- mac -->Finder<!-- /mac --><!-- github --> (Mac) or <!-- /github --><!-- windows -->File Explorer<!-- /windows --><!-- github --> (Windows)<!-- /github -->** on the Library screen opens it.
 
 Then press **Rescan**.
 
+On a phone or tablet, open ☰ › Library:
+
+- **To download** lists more modules: tap the download button beside one.
+- **Add from Files** adds a module file you have on the device.
+- The bin beside a module you downloaded or added removes it.
+
 ## Building modules
 
-Some texts aren't e-Sword downloads. Scripts in the app's source code (not in the app itself) build
-them from free sources. Put a built module in your modules folder and it shows after **Rescan**.
-Their verses are numbered like the KJV's, so they line up beside it in Compare.
-
-- The scripts need Python 3, and run on a Mac or on Windows. The Rheims New Testament reads a
-  little better built on a Mac.
-- A script that reads an e-Sword module (Latin+ reads e-Sword's Latin Vulgate) finds it in your
-  modules folder<!-- mac --> or in e-Sword X's<!-- /mac -->.
+Some texts aren't e-Sword downloads. Scripts in the app's source code (not in the app itself) build them from free sources. They need Python 3, on a Mac or on Windows. Put a built module in your modules folder and it shows after **Rescan**. Their verses are numbered like the KJV's, so they line up beside it in Compare.
 
 | Text | From |
 |---|---|
@@ -153,47 +166,35 @@ Their verses are numbered like the KJV's, so they line up beside it in Compare.
 | The Rheims New Testament (1582), read from the scanned book | Internet Archive |
 | Stephanus' Textus Receptus (1550), TR 1550+ word by word, and Green's Modern King James Version in its 1993 text, as MKJV 1993 (e-Sword's MKJV is his 1998 revision); each has its own differences from the KJV | CrossWire, STEPBible |
 
-All are public domain or openly licensed, except some Sefaria translations, SEDRA's glosses,
-Jastrow's dictionary and the Textus Receptus, which are for non-commercial use only, and the
-Modern King James Version, which is in copyright. Personal study is fine.
+All are public domain or openly licensed, except some Sefaria translations, SEDRA's glosses, Jastrow's dictionary and the Textus Receptus, which are for non-commercial use only, and the Modern King James Version, which is in copyright. Personal study is fine.
 
 ## Free modules worth having
 
-These are public domain. Those marked e-Sword come from e-Sword X's Download window; the rest are
-on [Bible Support](https://www.biblesupport.com) (free sign-in).
+These are public domain. Those marked e-Sword come from e-Sword X's Download window; the rest are on [Bible Support](https://www.biblesupport.com) (free sign-in).
 
 **Bibles**
 
 - Greek NT INT+ (e-Sword): the best single tool for the Greek behind the KJV and modern versions.
 - Greek NT TR+ and WH+ (e-Sword): two more Greek texts with Strong's numbers and grammar.
-- Greek OT+ and Hebrew OT+ (e-Sword): the Old Testament in Greek and Hebrew, with Strong's
-  numbers.
+- Greek OT+ and Hebrew OT+ (e-Sword): the Old Testament in Greek and Hebrew, with Strong's numbers.
 
 **Commentaries**
 
-- Keil & Delitzsch on the Old Testament, and Spurgeon's Treasury of David on the Psalms
-  (e-Sword).
 - Vincent's Word Studies (e-Sword): notes on the Greek words, verse by verse. Robertson's Word Pictures (e-Sword) is similar, but not all public domain: its last two volumes are in copyright in the US until 2028 and 2029.
-- The Cambridge Bible, Bullinger's Companion Bible and MacLaren's Expositions (e-Sword); Lange and
-  Meyer (Bible Support).
+- The Cambridge Bible, Bullinger's Companion Bible and MacLaren's Expositions (e-Sword); Lange and Meyer (Bible Support).
 
 **Books and devotionals**
 
-- Edersheim's Life and Times of Jesus the Messiah, the Ante-Nicene Fathers, Calvin's Institutes
-  and Schaff's History of the Christian Church (e-Sword).
+- The Ante-Nicene Fathers, Calvin's Institutes and Schaff's History of the Christian Church (e-Sword).
 - Spurgeon's Faith's Checkbook and his sermons (Bible Support).
 
 - Download each module yourself: e-Sword's modules may not be passed on, so don't copy someone else's.
 - For copyrighted works, such as modern translations and commentaries, [eStudySource](https://estudysource.com/) sells licensed, high-quality modules.
-- On Windows, download the e-Sword X (Mac) versions, such as `.bbli` and `.cmti`: modules made for e-Sword on Windows can't be read.
 - A book that exists only as EPUB or plain text must be converted to a `.refi` first.
 
 ## Thanks to e-Sword
 
-Rick Meyers has given e-Sword away free since 2000, and it has put God's word, with a lifetime of
-commentaries, dictionaries and lexicons, into the hands of millions. This app reads e-Sword X's
-formats and, if you have e-Sword X, its library. It owes that to his work. Thank you, Rick.
+Rick Meyers has given e-Sword away free since 2000, and it has put God's word, with a lifetime of commentaries, dictionaries and lexicons, into the hands of millions. This app reads e-Sword X's formats and, if you have e-Sword X, its library. It owes that to his work. Thank you, Rick.
 
-- e-Sword is free, but it isn't ours to share. Its licence doesn't allow its modules to be passed
-  on, so the app never copies them, and nothing from e-Sword is built into it.
+- e-Sword is free, but it isn't ours to share. Its licence doesn't allow its modules to be passed on, so the app never copies them, and nothing from e-Sword is built into it.
 - To support his work, see [e-sword.net](https://www.e-sword.net/support.html).

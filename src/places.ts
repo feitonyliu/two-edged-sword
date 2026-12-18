@@ -126,4 +126,5 @@ export function refsByBook(refs: Ref[]): Ref[][] {
 export const placeNote = (p: Place) => `${p.sure ? "" : "Site uncertain · "}${p.refs.length === 1 ? "1 verse" : `${p.refs.length} verses`}`;
 
 /** A verse on a place's card: the first of a book in full ("Genesis 12:8"), the rest without the book ("13:3"). */
-export const refInBook = (r: Ref, first: boolean) => (first ? fmtRef(r) : fmtRef(r).replace(/^.* (?=\d+:)/, ""));
+export const refInBook = (r: Ref, first: boolean, fmt: (r: Ref) => string = fmtRef) =>
+  first ? fmt(r) : fmt(r).replace(/^.* (?=\d+:)/, "");

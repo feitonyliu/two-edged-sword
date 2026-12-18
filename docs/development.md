@@ -168,8 +168,12 @@ GitHub runs these; alerts are under the repository's Security tab:
 | Settings, bookmarks, highlights, plans, chats | `~/Library/Application Support/Two-edged Sword/*.json` |
 | Search index | `~/Library/Application Support/Two-edged Sword/search-index.sqlite` |
 | Library material written out for Ask | `~/Library/Application Support/Two-edged Sword/ask/` and `books/` |
+| Ask's chats, and each chat's working files | `chats.json`; `ask/studies/<chat>/` and `ask/journal/<chat>/`, removed after 60 days unused (`src-tauri/src/study.rs`) |
+| The AI tools' own history of questions | `~/.claude/`, `~/.codex/`, `~/.gemini/antigravity-cli/`, `~/.copilot/` |
 | Differences from the KJV | Shipped: `src-tauri/variances/`. Built on this Mac (read first): `~/Library/Application Support/Two-edged Sword/variances-<module>.json`, with working files in `variances-work/` |
 | Downloads cached by `tools/` | `~/Library/Caches/Two-edged Sword/` |
+
+Each AI tool may only read and search. Claude Code, Antigravity and Copilot are kept to the chat's own folder, though an allow rule in the user's Claude Code settings could widen that. Codex runs in its read-only sandbox and is told to stay in the chat's folder, which nothing enforces.
 
 ## Signing and Full Disk Access
 
@@ -217,6 +221,66 @@ and screen points at a heading that exists.
 Ask gets the same guides. `src-tauri/src/help.rs` builds them into the app and, before each
 question, writes them to `help/` in the chat's folder. The assistant searches them there when a
 question is about the app.
+
+## Translations
+
+The interface language is a setting (Settings › Appearance › Language, `settings.language`);
+`src/i18n.ts` holds the machinery and `src/lang/` the dictionaries.
+
+- Strings are looked up by their English source text: `t("New entry")`, `t("Delete {what}?", { what })`.
+  Anything missing from a dictionary shows in English, never as a broken key.
+- Never build a sentence from translated fragments (`t("Delete {what}?", { what: t("the plan") })`, `"Next {unit}"`): most languages must inflect the fragment, or agree with it, and can't. Write one whole string for each case (`t("Delete the plan “{name}”?")`, `"Next chapter"` and `"Next reading"`). A placeholder is for a name, a title or a number, never a word the sentence has to agree with.
+- Counts go through `pn(n, "{n} day behind", "{n} days behind")`; every form must contain `{n}`.
+  Dictionaries store plurals as `{ one, two?, few?, many?, other }` keyed by the English singular,
+  filled per the language's `Intl.PluralRules` categories (Arabic six, Slovenian four, Chinese one).
+- `src/lang/en/` (the per-cluster fragments, gathered by `en.ts`) is the source of truth: every
+  `t()`/`pn()` literal lives in a fragment, and `tools/i18ncheck.py` fails on a literal missing
+  from the fragments or a dictionary key that isn't one. Generate the other dictionaries from the
+  fragments, never the reverse.
+- Call `t()`/`pn()` while rendering, never at module top level: a module constant built with
+  `t()` freezes English. Module-level tables of strings (the `NAV` array, the tray's status
+  lines) are functions called at render time instead.
+- Arabic and Hebrew set `dir="rtl"` on the page. Stylesheets use logical properties
+  (`margin-inline-start`, `inset-inline-end`, `text-align: start`); `tools/i18ncheck.py` fails
+  new physical `left`/`right` declarations. Keep `dir="ltr"` islands where content is
+  inherently left-to-right (the verse toolbar, shortcut chips, Bible references).
+- `tools/i18ncheck.py` (part of `make check`) enforces all of this; after an extraction pass run
+  `python3 tools/i18ncheck.py --rebaseline` to shrink the baseline, never to hide a new violation.
+- `tools/dictcheck.py` builds and checks the dictionaries: `validate` fails on a translation that
+  dropped a `{placeholder}` or a plural form's `{n}` (which tsc can't see), `assemble <locale> <json>`
+  writes one from a `{key: translation}` map (English for any key it omits), and `wire` regenerates
+  `src/lang/index.ts` from the dictionaries that pass. Run prettier after `wire`.
+- Reference examples inside strings (`rom 8 28`, `Phil 4:6`, `Psalm 23`) are literal parser input —
+  `refs.ts`/`findBook` only read English book names — so keep them English in every language and
+  translate only the words around them. (A verse *citation* shown to the reader, like
+  "Psalm 46:10" under a quotation, is prose: translate it.)
+- Content shown from a data table is translated where it's shown, by a fragment of its own:
+  KJV History's sections, dates and notes (`kjvSources.ts`) are keys in `src/lang/en/kjv.ts`, which
+  `tools/kjv_strings.ts` lists and `tools/lang_test.ts` checks. Its sources' names stay English, like
+  module names. Change a note there and change its key in every dictionary.
+- `tools/screenshots.py` scenes take `{"settings": {"language": "ar"}}` to shoot a translated screen.
+- Not translated: the help guides' text (`docs/*.md` is English), the phone app (`mobile/`),
+  the macOS native menu items, and speech voices other than English, Hebrew, Greek and Latin.
+- Rust-owned strings the app shows (tray reminders, update notices) go through
+  `src-tauri/src/i18n.rs`'s `tr()`; JS tells Rust the language with the `set_language` command.
+- Every language but English is marked "not yet checked" in the language menu until someone who
+  speaks it has read the dictionary through. Then add it to `CHECKED` in `src/i18n.ts`, with the
+  name they'd like shown.
+
+## Natural offline voices
+
+`src-tauri/src/neural.rs` downloads each model as a list of `Part`s: a URL, a SHA-256, a size and
+where the file goes. Nothing is unpacked or used until its SHA-256 matches.
+
+- Files come from their original source at a fixed revision: sherpa-onnx's releases for Kokoro,
+  `notmax123/BlueV3-onnx` for Hebrew, `MaTsaou/pocket-tts-greek-onnx` for Greek. Hugging Face URLs
+  use `/resolve/<commit>/`, never a branch name, and a test enforces it.
+- Files no source publishes are on this repository's `voice-models-1` release: the int8
+  RenikudPlus model (Apache-2.0, quantised from `notmax123/RenikudPlus`) and the eight Greek voice
+  states. Their licence and source go in that release's notes.
+- To change a model, download the new files, take each one's `shasum -a 256` and size, and update
+  its `Part`s. Never point a `Part` at a personal fork.
+- Licences and credits for users are in `docs/features.md` › Licence and credits. Keep that row in step with the `Part`s. Makers: Kokoro-82M by hexgrad, packaged by sherpa-onnx; BlueV3 by Maxim Melichov; RenikudPlus by Melichov, Kolani and Alper; the Greek model by Myned AI, ONNX by MaTsaou.
 
 ## Writing the docs
 

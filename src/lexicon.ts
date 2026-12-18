@@ -6,6 +6,11 @@ import { concordanceRenderings, headwords, lexiconParts, plainText, Token } from
 import { orderTopics } from "./study";
 import { commonest, numbersInVerse, relatedNums, testamentLang, WORD_LIMITS } from "./words";
 
+/** A Strong's number's page on Blue Letter Bible: its own native-speaker audio, etymology and
+ * dictionaries. Greek pages read the Textus Receptus, Hebrew the Masoretic text. */
+export const blbUrl = (num: string) =>
+  `https://www.blueletterbible.org/lexicon/${num.toLowerCase()}/kjv/${num.startsWith("G") ? "tr" : "wlc"}/0-1/`;
+
 /** A Strong's number's lexicon entry, in its parts, and how the KJV renders it. */
 export interface Lex {
   num: string;

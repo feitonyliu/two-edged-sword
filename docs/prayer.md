@@ -14,7 +14,7 @@ Prayer (⌘7) keeps the people and things you pray for, in categories of your ow
 
 - **New category** adds one. Type its name and press Return; it's then ready for its first point.
 - **Add a point** at the foot of a category adds a prayer point. Return adds it and leaves the box open for the next.
-- Click a point to change it. A point can have a short note under it and verses to pray over: type one such as `Phil 4:6` in **Add a verse**. Return adds it; **Done** saves the point with it. Esc leaves the point as it was.
+- Click a point to change it. A point can have a short note and verses to pray over: type one such as `Phil 4:6` in **Add a verse** and press Return. **Done** saves the point; Esc leaves it as it was.
 - Click a verse on a point to read it.
 - A category's **⋯** renames it, changes its colour, or deletes it with its points.
 - Click a category's name, or its arrow, to fold it away. Folding is kept on each device.
@@ -40,7 +40,9 @@ Drag a point to move it up or down, or into another category, even a folded one.
 
 <a href="images/index.md#prayer"><picture><source media="(prefers-color-scheme: dark)" srcset="images/prayer-answered-dark.png"><img alt="Answered prayers, each with the day it was answered" src="images/prayer-answered-light.png"></picture></a>
 
-Tick the circle beside a point when it's answered. It moves to **Answered** with the day, under the tab at the top. There you can look back on what God has done, **Pray again** to put a point back in its category, or delete it.
+The tabs at the top switch between **Praying for** (your list) and **Answered**, each with its count.
+
+Tick the circle beside a point when it's answered. It moves to **Answered** with the day. There you can look back on what God has done, **Pray again** to put a point back in its category, or delete it.
 
 ## Pray through
 
@@ -50,5 +52,6 @@ Tick the circle beside a point when it's answered. It moves to **Answered** with
 
 - **Next** and **Back**, → and ←, or a swipe left or right on a phone or tablet, step through them. Esc closes.
 - **Answered** marks the point answered and goes on.
+- **Finish**, on the last point, ends the list. Then **Start again** goes back to the first point, and **Close** closes.
 
-To pray through your list in Quiet time, add a **Prayer** step to a plan's [steps](quiet-time.md#steps), wherever you want it in Quiet time.
+To pray through your list in Quiet time, add a **Prayer** step to a plan's [steps](quiet-time.md#steps).

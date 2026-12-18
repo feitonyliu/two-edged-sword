@@ -277,7 +277,7 @@ function BehindSheet({ plan, onClose, onApply }: { plan: SequencePlan; onClose: 
         <p style={{ margin: 0, fontSize: 18, fontWeight: 600 }}>{title}</p>
         <p className="m" style={{ margin: "2px 0 12px" }}>
           {plan.name}
-          {missed ? ` · ${missed}` : ""}
+          {missed}
         </p>
         {choices.map((c) => (
           <button

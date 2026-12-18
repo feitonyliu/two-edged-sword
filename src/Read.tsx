@@ -1,15 +1,16 @@
 // Copyright © 2026 Wayne Davies. Free software under the GNU General Public License, version 3 or later.
 // SPDX-License-Identifier: GPL-3.0-or-later. See LICENSE in the project root.
 
-import { LISTEN_SPEEDS, SLEEP_MINUTES, sleepLabel as sleepShort } from "./spoken";
+import { defaultVoice, LISTEN_SPEEDS } from "./spoken";
 import { Fragment, memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { api, Verse, Voice } from "./api";
-import { apocryphaName, book, BookSizes, fmtRef, isApocrypha, missingWhy, Ref, sectionOf, stepChapter, testament } from "./bible";
+import { apocryphaName, BookSizes, fmtRef, isApocrypha, Ref, sectionOf, stepChapter, testament } from "./bible";
 import { alignStrongs, EDITIONS, isOriginal, kjvGloss, plainText, Token, tokenize, variantSource } from "./esword";
 import { SongsButton } from "./ChapterSongs";
 import { Icon, Pause, Play } from "./icons";
+import { bidiIsolate, intlLocale, pn, t } from "./i18n";
 import { BibleSelect, RefButton, SearchField, Topbar } from "./Shell";
-import { useListenKey, usePlayer, voicesFor } from "./speech";
+import { useListenKey, usePlayer, voiceOnline, voicesFor } from "./speech";
 import { DictAt, HL_COLOURS, HlColor, hlName, READ_SIZE, useApp, vkey } from "./state";
 import { StudyPane, StudyTab } from "./StudyPane";
 import { followWord } from "./dom";
@@ -23,8 +24,9 @@ import { WordLookup } from "./WordLookup";
 import { BooksButton } from "./DocReader";
 import { useAssistant } from "./assistant";
 import { useVariances, Variance, VariancePopover } from "./variances";
-import { shortcut } from "./keys";
+import { isMac, shortcut } from "./keys";
 import { BibleNotePopover, noteLabels, useBibleNotes } from "./BibleNotes";
+import { bookName } from "./booknames";
 
 export interface WordPick {
   token: Token;
@@ -38,10 +40,12 @@ export const textToken = (text: string): Token => ({ text, word: true, red: fals
 export const HL: HlColor[] = HL_COLOURS;
 export { HL_DOT, hlLabel } from "./ReaderTools";
 
-/** The study pane's width: 520px, narrower in a narrow window (down to 440px, where its tabs still fit) so the chapter keeps room
- *  to read; the player centres itself on what's left of the window beside it. */
-const STUDY_PANE_W = "min(520px, max(440px, 44%))";
-const STUDY_PANE_RIGHT = "min(520px, max(440px, calc((100vw - 200px) * 0.44)))";
+/** The study pane's width: the one the user dragged (settings.studyW), never below 440px (where
+ *  its tabs still fit) nor so wide the chapter has no room left; the player centres itself on what's
+ *  left of the window beside it. */
+const studyPaneW = (px: number) => `clamp(440px, ${px}px, calc(100vw - 700px))`;
+/** The dragged width kept inside the same bounds, for the grip's maths. */
+export const clampStudyW = (px: number) => Math.round(Math.min(Math.max(px, 440), window.innerWidth - 700));
 
 /** The verses of a chapter that journal entries mention. */
 function useNotedVerses(b: number, chapter: number, verses: Verse[]) {
@@ -80,9 +84,10 @@ export const VerseText = memo(function VerseText({
   /** A click on one of the Bible's note markers; without it, they aren't shown. */
   onNote?: (id: string, el: HTMLElement) => void;
 }) {
-  const vtitle = `${variantFrom} reads`;
+  const vtitle = t("{edition} reads", { edition: variantFrom });
+  const onlyIn = (editions: string) => t("Only in: {editions}", { editions });
   const tip = (t: Token) =>
-    [t.variant && vtitle, t.lemma, t.parse, t.editions && `Only in: ${[...t.editions].map((c) => EDITIONS[c] ?? c).join(", ")}`]
+    [t.variant && vtitle, t.lemma, t.parse, t.editions && onlyIn([...t.editions].map((c) => EDITIONS[c] ?? c).join(", "))]
       .filter(Boolean)
       .join(" · ") || undefined;
   // An interlinear Bible: each original word stacked over its English, Strong's number and grammar.
@@ -144,6 +149,7 @@ export const VerseText = memo(function VerseText({
     );
   }
   const labels = onNote ? noteLabels(tokens.flatMap((t) => (t.note ? [t.note] : []))) : null;
+  const markTip = (xref: boolean) => (xref ? t("Cross-references") : t("Footnote"));
   return (
     <>
       {tokens.map((t, i) => {
@@ -153,7 +159,7 @@ export const VerseText = memo(function VerseText({
               key={i}
               className={`bnote-mark ${/^R/i.test(t.note) ? "xref" : ""}`}
               role="button"
-              title={/^R/i.test(t.note) ? "Cross-references" : "Footnote"}
+              title={markTip(/^R/i.test(t.note))}
               onClick={(e) => {
                 e.stopPropagation();
                 onNote!(t.note!, e.currentTarget);
@@ -213,7 +219,7 @@ function withMissing(verses: Verse[], byVerse: Map<number, Variance>): (Verse & 
 }
 
 function VarianceButton({ v, base, onPick }: { v: Variance; base: string; onPick: (rect: DOMRect) => void }) {
-  const title = `Differs from the ${base.toUpperCase()}: ${v.change}`;
+  const title = t("Differs from the {base}: {change}", { base: base.toUpperCase(), change: v.change });
   return (
     <button
       className="ibtn"
@@ -243,6 +249,24 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
   const [strongVerses, setStrongVerses] = useState<Map<number, string>>(new Map());
   const [err, setErr] = useState<string | null>(null);
   const [sel, setSel] = useState<{ from: number; to: number } | null>(null);
+  // The study pane's width while its grip is being dragged; committed to settings on release.
+  const [paneDrag, setPaneDrag] = useState<number | null>(null);
+  const startPaneDrag = (e: React.PointerEvent) => {
+    e.preventDefault();
+    const x0 = e.clientX;
+    const w0 = settings.studyW;
+    const rtl = document.documentElement.dir === "rtl";
+    const at = (ev: PointerEvent) => clampStudyW(w0 + (rtl ? 1 : -1) * (ev.clientX - x0));
+    const move = (ev: PointerEvent) => setPaneDrag(at(ev));
+    const up = (ev: PointerEvent) => {
+      window.removeEventListener("pointermove", move);
+      window.removeEventListener("pointerup", up);
+      setPaneDrag(null);
+      app.set({ studyW: at(ev) });
+    };
+    window.addEventListener("pointermove", move);
+    window.addEventListener("pointerup", up);
+  };
   const [word, setWord] = useState<WordPick | null>(null);
   const [picker, setPicker] = useState<DOMRect | null>(null);
   // The study pane's choices are remembered between sessions.
@@ -563,7 +587,7 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
   // Apocrypha: a book of it, or a chapter a canonical book has only in some Bibles (Daniel 13, Susanna).
   const apo = isApocrypha(loc.book, loc.chapter);
   const apoName = apocryphaName(loc.book, loc.chapter);
-  const pill = apo && <ApoPill title={apoName ? `${apoName}: Apocrypha, not in the Protestant canon` : undefined} />;
+  const pill = apo && <ApoPill title={apoName ? t("{name}: Apocrypha, not in the Protestant canon", { name: apoName }) : undefined} />;
   // The chapter's name stays at the top of the column as it scrolls.
   const header = (
     <div
@@ -582,7 +606,7 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
       {focus ? (
         <div style={{ width: "100%", display: "flex", flexDirection: "column", alignItems: "center", gap: 6 }}>
           <div className="label">
-            {apoName ?? sectionOf(loc.book)} · {apo ? "Apocrypha" : testament(loc.book)}
+            {apoName ?? sectionOf(loc.book)} · {apo ? t("Apocrypha") : t(testament(loc.book))}
           </div>
           <h1
             data-quiet-anchor
@@ -596,7 +620,7 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
             }}
           >
             <span>
-              {book(loc.book).name} <span style={{ color: "var(--muted)" }}>{loc.chapter}</span>
+              {bookName(loc.book)} <span style={{ color: "var(--muted)" }}>{loc.chapter}</span>
             </span>
             {pill}
           </h1>
@@ -605,23 +629,23 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
         <>
           <div style={{ display: "flex", alignItems: "baseline", flexWrap: "wrap", gap: "2px 12px", minWidth: 0 }}>
             <h1 data-quiet-anchor style={{ margin: 0, font: "500 30px/1 var(--display)", whiteSpace: "nowrap" }}>
-              {book(loc.book).name} {loc.chapter}
+              {bookName(loc.book)} {loc.chapter}
             </h1>
             {pill && <span style={{ alignSelf: "center" }}>{pill}</span>}
             <span style={{ color: "var(--muted)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis", maxWidth: "100%" }}>
-              {bmod?.title ?? bible} · {verses.length} verses
+              <bdi>{bmod?.title ?? bible}</bdi> · {pn(verses.length, "{n} verse", "{n} verses")}
             </span>
           </div>
-          <div style={{ display: "flex", alignItems: "center", gap: 8, marginLeft: "auto" }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 8, marginInlineStart: "auto" }}>
             {/* The favourite translations from Settings, one click away (for this session, like the Bible picker). */}
             {favs.length > 0 && (
-              <div className="seg" role="group" aria-label="Favourite translations">
+              <div className="seg" role="group" aria-label={t("Favourite translations")}>
                 {favs.map((m) => (
                   <button
                     key={m.id}
                     type="button"
                     className={m.id === bible ? "on" : ""}
-                    title={m.id === bible ? m.title : `Read in ${m.title}`}
+                    title={m.id === bible ? m.title : t("Read in {title}", { title: m.title })}
                     onClick={() => app.openBible(m.id)}
                   >
                     {m.abbrev}
@@ -632,8 +656,8 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
             <Seg
               value={settings.layout}
               options={[
-                ["paragraph", "Paragraph"],
-                ["verse", "Verse"],
+                ["paragraph", t("Paragraph")],
+                ["verse", t("Verse")],
               ]}
               onChange={(v) => app.set({ layout: v })}
             />
@@ -643,13 +667,24 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
     </div>
   );
 
-  const dir = bmod?.rtl ? "rtl" : undefined;
+  const dir = bmod?.rtl ? "rtl" : "ltr";
   // A chapter, or the verse asked for, that this Bible doesn't have: say so, and why if it can be told.
   const loaded = loadedAt === `${bible}/${loc.book}/${loc.chapter}`;
-  const place = `${book(loc.book).name} ${loc.chapter}`;
+  const place = `${bookName(loc.book)} ${loc.chapter}`;
   const name = bmod?.title ?? bible;
   const other = app.defaultBible !== bible ? app.mod("bible", app.defaultBible) : undefined;
-  const why = missingWhy(books ?? null, loc.book, apo && loaded && !verses.length);
+  const noChapterHint =
+    !books || books.has(loc.book)
+      ? apo && loaded && !verses.length
+        ? t("The {name} has no {place}. It doesn't have the Apocrypha.", { name, place })
+        : t("The {name} has no {place}.", { name, place })
+      : loc.book > 66
+        ? t("The {name} has no {place}. It doesn't have the Apocrypha.", { name, place })
+        : [...books].every((b) => b <= 39)
+          ? t("The {name} has no {place}. It has only the Old Testament.", { name, place })
+          : [...books].every((b) => b >= 40 && b <= 66)
+            ? t("The {name} has no {place}. It has only the New Testament.", { name, place })
+            : t("The {name} has no {place}. It doesn't include {book}.", { name, place, book: bookName(loc.book) });
   const noChapter = loaded && !verses.length && !err;
   const noVerse = loaded && !!verses.length && !!loc.verse && !verses.some((v) => v.v === loc.verse) && !variances.byVerse.has(loc.verse);
   const hint = (text: string) => (
@@ -658,14 +693,14 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
       <span>{text}</span>
       {other && noChapter && (
         <button className="btn" type="button" onClick={() => app.set({ bible: other.id })}>
-          Read it in {other.abbrev}
+          {t("Read it in {abbrev}", { abbrev: other.abbrev })}
         </button>
       )}
     </div>
   );
 
   const body = noChapter ? (
-    hint(`The ${name} has no ${place}.${why}`)
+    hint(noChapterHint)
   ) : settings.layout === "verse" && !focus ? (
     <div className="verses" dir={dir}>
       {withMissing(verses, variances.byVerse).map((v) => {
@@ -677,7 +712,7 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
                 <span>{v.v}</span>
               </div>
               <div className="vt" style={{ color: "var(--muted)", fontStyle: "italic" }}>
-                Not in this translation.
+                {t("Not in this translation.")}
               </div>
               <div className="gut">
                 {variance && (
@@ -700,7 +735,7 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
           >
             {isSel && sel!.from === v.v && toolbar}
             <div className="vn">
-              <span title={shortcut("Click the verse (not a word) to select it · ⇧-click for a range")}>{v.v}</span>
+              <span title={shortcut(t("Click the verse (not a word) to select it · ⇧-click for a range"))}>{v.v}</span>
             </div>
             <div className="vt selectable">
               <span className={hl ? `hl-${hlName(hl)}` : undefined}>
@@ -725,8 +760,8 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
                 <button
                   className="ibtn"
                   style={{ width: 16, height: 16 }}
-                  aria-label="Journal notes on this verse"
-                  title="Journal notes on this verse"
+                  aria-label={t("Journal notes on this verse")}
+                  title={t("Journal notes on this verse")}
                   onClick={(e) => {
                     e.stopPropagation();
                     setStudyVerse(v.v);
@@ -786,17 +821,23 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
     <div className="main" style={{ minHeight: 0 }}>
       {focus ? (
         <header className="topbar drag" style={{ borderBottom: 0, paddingLeft: 84 }}>
-          <button className="ibtn" type="button" aria-label="Previous chapter" title="Previous chapter (←)" onClick={() => go(-1)}>
+          <button
+            className="ibtn"
+            type="button"
+            aria-label={t("Previous chapter")}
+            title={t("Previous chapter (←)")}
+            onClick={() => go(-1)}
+          >
             <Icon name="back" />
           </button>
           <div className="spacer" style={{ display: "flex", alignItems: "center", justifyContent: "center", color: "var(--muted)" }}>
-            {book(loc.book).name} {loc.chapter} · {bmod?.title}
+            {bookName(loc.book)} {loc.chapter} · {bmod?.title}
           </div>
           <button
             className={`ibtn ${player.state.on ? "on" : ""}`}
             type="button"
-            aria-label="Listen"
-            title={shortcut("Listen (Space · ⌘P)")}
+            aria-label={t("Listen")}
+            title={shortcut(t("Listen (Space · ⌘P)"))}
             onClick={() => (player.state.on ? player.toggle() : player.play(bible, loc.book, loc.chapter))}
           >
             <Icon name="speaker" />
@@ -804,9 +845,10 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
           <HighlightsButton />
           <TextSizeButton />
           <button className="btn" type="button" onClick={() => setFocus(false)}>
-            Exit focus<span className="kbd">esc</span>
+            {t("Exit focus")}
+            <span className="kbd">esc</span>
           </button>
-          <button className="ibtn" type="button" aria-label="Next chapter" title="Next chapter (→)" onClick={() => go(1)}>
+          <button className="ibtn" type="button" aria-label={t("Next chapter")} title={t("Next chapter (→)")} onClick={() => go(1)}>
             <Icon name="fwd" />
           </button>
         </header>
@@ -817,8 +859,8 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
               <button
                 className={`ibtn ${player.state.on ? "on" : ""}`}
                 type="button"
-                aria-label="Listen"
-                title={shortcut("Listen (Space · ⌘P)")}
+                aria-label={t("Listen")}
+                title={shortcut(t("Listen (Space · ⌘P)"))}
                 onClick={() => (player.state.on ? player.toggle() : player.play(bible, loc.book, loc.chapter, sel?.from))}
               >
                 <Icon name="speaker" />
@@ -829,8 +871,8 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
               <button
                 className="ibtn"
                 type="button"
-                aria-label="Focus mode"
-                title={shortcut("Focus mode (⌘.)")}
+                aria-label={t("Focus mode")}
+                title={shortcut(t("Focus mode (⌘.)"))}
                 onClick={() => setFocus(true)}
               >
                 <Icon name="focus" />
@@ -838,8 +880,8 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
               <button
                 className={`ibtn ${settings.studyPane ? "on" : ""}`}
                 type="button"
-                aria-label="Study pane"
-                title={shortcut("Study pane (⌘\\)")}
+                aria-label={t("Study pane")}
+                title={shortcut(t("Study pane (⌘\\)"))}
                 onClick={() => app.set({ studyPane: !settings.studyPane })}
               >
                 <Icon name="pane" />
@@ -847,15 +889,19 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
             </div>
           }
         >
-          <RefButton onClick={() => setPicker(document.activeElement?.getBoundingClientRect() ?? new DOMRect(300, 40, 100, 20))} />
+          <RefButton onClick={setPicker} />
           <BibleSelect value={bible} onChange={(id) => app.set({ bible: id })} />
           {(() => {
             // Back to the default translation from Settings; there all along, greyed out when it's the one showing.
             const def = app.mod("bible", app.defaultBible);
             const here = bible === app.defaultBible;
             const tip = here
-              ? `Reading your default translation${def ? `, ${def.abbrev}` : ""}`
-              : `Back to your default translation${def ? `, ${def.abbrev}` : ""} (set in Settings)`;
+              ? def
+                ? t("Reading your default translation, {abbrev}", { abbrev: def.abbrev })
+                : t("Reading your default translation")
+              : def
+                ? t("Back to your default translation, {abbrev} (set in Settings)", { abbrev: def.abbrev })
+                : t("Back to your default translation (set in Settings)");
             return (
               <button
                 className="ibtn"
@@ -879,7 +925,8 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
           flexGrow: 1,
           minHeight: 0,
           display: "grid",
-          gridTemplateColumns: !focus && settings.studyPane ? `minmax(0,1fr) ${STUDY_PANE_W}` : "minmax(0,1fr)",
+          gridTemplateColumns:
+            !focus && settings.studyPane ? `minmax(0,1fr) 8px ${studyPaneW(paneDrag ?? settings.studyW)}` : "minmax(0,1fr)",
         }}
       >
         <div className="sidenav-wrap">
@@ -898,13 +945,22 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
               </div>
             ) : (
               <>
-                {noVerse && hint(`The ${name} has no verse ${loc.verse} in ${place}.`)}
+                {noVerse && hint(t("The {name} has no verse {verse} in {place}.", { name, verse: loc.verse!, place }))}
                 {body}
               </>
             )}
           </main>
           <ChapterNav onGo={go} sizes={sizes} />
         </div>
+        {!focus && settings.studyPane && (
+          <div
+            className="pane-grip"
+            role="separator"
+            aria-orientation="vertical"
+            title={t("Drag to resize the study pane")}
+            onPointerDown={startPaneDrag}
+          />
+        )}
         {!focus && settings.studyPane && (
           <StudyPane
             tab={tab}
@@ -991,7 +1047,7 @@ export function ReadScreen({ focus, setFocus, openPalette }: { focus: boolean; s
           }}
         />
       )}
-      {focus && <FocusHints click="Click any word to look it up" />}
+      {focus && <FocusHints click={t("Click any word to look it up")} />}
     </div>
   );
 }
@@ -1003,8 +1059,8 @@ function ChapterNav({ onGo, sizes }: { onGo: (d: 1 | -1) => void; sizes: BookSiz
     n = stepChapter(loc.book, loc.chapter, 1, sizes);
   return (
     <SideNav
-      prev={p && { label: `Previous chapter: ${book(p[0]).name} ${p[1]} (←)`, go: () => onGo(-1) }}
-      next={n && { label: `Next chapter: ${book(n[0]).name} ${n[1]} (→)`, go: () => onGo(1) }}
+      prev={p && { label: t("Previous chapter: {book} {chapter} (←)", { book: bookName(p[0]), chapter: p[1] }), go: () => onGo(-1) }}
+      next={n && { label: t("Next chapter: {book} {chapter} (→)", { book: bookName(n[0]), chapter: n[1] }), go: () => onGo(1) }}
     />
   );
 }
@@ -1017,9 +1073,9 @@ export function HighlightsButton() {
     <button
       className={`ibtn ${on ? "on" : ""}`}
       type="button"
-      aria-label="Show highlights"
+      aria-label={t("Show highlights")}
       aria-pressed={on}
-      title={on ? "Hide highlights" : "Show highlights"}
+      title={on ? t("Hide highlights") : t("Show highlights")}
       onClick={() => app.set({ showHighlights: !on })}
       style={{ flexDirection: "column", gap: 1 }}
     >
@@ -1037,8 +1093,8 @@ export function TextSizeButton() {
       <button
         className="ibtn"
         type="button"
-        aria-label="Text size"
-        title={shortcut("Reading font and text size (⌘+ bigger, ⌘− smaller)")}
+        aria-label={t("Text size")}
+        title={shortcut(t("Reading font and text size (⌘+ bigger, ⌘− smaller)"))}
         onClick={(e) => setA(e.currentTarget.getBoundingClientRect())}
       >
         <Icon name="textsize" />
@@ -1046,7 +1102,7 @@ export function TextSizeButton() {
       {a && (
         <Popover anchor={a} onClose={() => setA(null)} width={260}>
           <div style={{ padding: 14, display: "flex", flexDirection: "column", gap: 10 }}>
-            <div className="label">Text size · {app.settings.readSize}px</div>
+            <div className="label">{t("Text size · {n}px", { n: app.settings.readSize })}</div>
             <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
               <span style={{ fontSize: 12 }}>A</span>
               <input
@@ -1056,13 +1112,13 @@ export function TextSizeButton() {
                 value={app.settings.readSize}
                 onChange={(e) => app.set({ readSize: +e.target.value })}
                 style={{ flexGrow: 1 }}
-                aria-label="Text size"
+                aria-label={t("Text size")}
               />
               <span style={{ fontSize: 18 }}>A</span>
             </div>
             <label className="opt">
               <input type="checkbox" checked={app.settings.redLetters} onChange={(e) => app.set({ redLetters: e.target.checked })} />
-              Words of Jesus in red
+              {t("Words of Jesus in red")}
             </label>
           </div>
         </Popover>
@@ -1077,6 +1133,7 @@ export function PlayerBar({ focus = false }: { focus?: boolean }) {
   const p = usePlayer();
   const [menu, setMenu] = useState<DOMRect | null>(null);
   const [sleepMenu, setSleepMenu] = useState<DOMRect | null>(null);
+  const [exporting, setExporting] = useState(false);
   const drag = useDrag(p.state.on);
   // Tick while a sleep timer runs, so the countdown stays current.
   const [, tick] = useState(0);
@@ -1103,20 +1160,22 @@ export function PlayerBar({ focus = false }: { focus?: boolean }) {
   const space = app.screen === "read" || (app.screen === "journal" && s.doc?.module === "journal");
   const pct = s.count ? Math.min(100, ((s.verse - 1 + (s.char > 0 && s.len ? Math.min(1, s.char / s.len) : 0)) / s.count) * 100) : 0;
   const minsLeft = s.sleepAt ? Math.max(1, Math.ceil((s.sleepAt - Date.now()) / 60000)) : 0;
-  const sleepLabel = sleepShort(s.sleepAt ? minsLeft : null, !!s.sleepEndOfChapter);
+  const sleepLabel = s.sleepAt ? t("{n} min", { n: minsLeft }) : s.sleepEndOfChapter ? t("end of ch.") : "";
   const SLEEP: [number | "chapter" | null, string][] = [
-    ...SLEEP_MINUTES.map((m): [number, string] => [m, m === 60 ? "In an hour" : `In ${m} minutes`]),
-    ["chapter", "At the end of this chapter"],
-    [null, "Off"],
+    [15, t("In 15 minutes")],
+    [30, t("In 30 minutes")],
+    [60, t("In an hour")],
+    ["chapter", t("At the end of this chapter")],
+    [null, t("Off")],
   ];
   return (
     <div
       role="region"
-      aria-label="Listen"
+      aria-label={t("Listen")}
       style={{
         position: "fixed",
         left: focus ? 0 : 200,
-        right: app.screen === "read" && !focus && app.settings.studyPane ? STUDY_PANE_RIGHT : 0,
+        right: app.screen === "read" && !focus && app.settings.studyPane ? studyPaneW(app.settings.studyW) : 0,
         bottom: 18,
         display: "flex",
         justifyContent: "center",
@@ -1145,16 +1204,20 @@ export function PlayerBar({ focus = false }: { focus?: boolean }) {
           <button
             className="ibtn"
             type="button"
-            aria-label={s.doc ? "Previous paragraph" : "Previous verse"}
-            title={`${s.doc ? "Previous paragraph" : "Previous verse"} · F7: previous ${s.doc?.module === "journal" ? "entry" : "chapter"}`}
+            aria-label={s.doc ? t("Previous paragraph") : t("Previous verse")}
+            title={`${s.doc ? t("Previous paragraph") : t("Previous verse")} · ${s.doc?.module === "journal" ? t("F7: previous entry") : t("F7: previous chapter")}`}
             onClick={() => p.skip(-1)}
           >
             <Icon name="prev" />
           </button>
           <button
             type="button"
-            aria-label={s.paused ? "Play" : "Pause"}
-            title={shortcut(`${s.paused ? "Play" : "Pause"} (${space ? "Space · " : ""}⌘P)`)}
+            aria-label={s.paused ? t("Play") : t("Pause")}
+            title={shortcut(
+              space
+                ? t("{state} (Space · ⌘P)", { state: s.paused ? t("Play") : t("Pause") })
+                : t("{state} (⌘P)", { state: s.paused ? t("Play") : t("Pause") }),
+            )}
             onClick={p.toggle}
             style={{
               width: 40,
@@ -1174,8 +1237,8 @@ export function PlayerBar({ focus = false }: { focus?: boolean }) {
           <button
             className="ibtn"
             type="button"
-            aria-label={s.doc ? "Next paragraph" : "Next verse"}
-            title={`${s.doc ? "Next paragraph" : "Next verse"} · F9: next ${s.doc?.module === "journal" ? "entry" : "chapter"}`}
+            aria-label={s.doc ? t("Next paragraph") : t("Next verse")}
+            title={`${s.doc ? t("Next paragraph") : t("Next verse")} · ${s.doc?.module === "journal" ? t("F9: next entry") : t("F9: next chapter")}`}
             onClick={() => p.skip(1)}
           >
             <Icon name="next" />
@@ -1185,10 +1248,10 @@ export function PlayerBar({ focus = false }: { focus?: boolean }) {
           type="button"
           title={
             s.doc?.module === "journal"
-              ? "Show this entry"
+              ? t("Show this entry")
               : s.doc
-                ? `Open ${s.doc.title}`
-                : `Go to ${book(s.book).name} ${s.chapter}:${s.verse}`
+                ? t("Open {title}", { title: s.doc.title })
+                : t("Go to {book} {chapter}:{verse}", { book: bookName(s.book), chapter: s.chapter, verse: s.verse })
           }
           onClick={() =>
             s.doc?.module === "journal"
@@ -1223,14 +1286,14 @@ export function PlayerBar({ focus = false }: { focus?: boolean }) {
             ) : (
               <>
                 <b style={{ fontSize: 13 }}>
-                  {book(s.book).name} {s.chapter}:{s.verse}
+                  {bookName(s.book)} {s.chapter}:{s.verse}
                 </b>
                 {isApocrypha(s.book, s.chapter) && <ApoPill small />}
                 <span className="n">{app.mod("bible", s.bible)?.abbrev}</span>
               </>
             )}
             <span className="n" style={{ marginLeft: "auto", fontVariantNumeric: "tabular-nums" }}>
-              {s.verse} of {s.count}
+              {t("{cur} of {total}", { cur: s.verse, total: s.count })}
             </span>
           </span>
           <span style={{ position: "relative", height: 3, borderRadius: 999, background: "var(--border)", width: "100%" }}>
@@ -1254,8 +1317,8 @@ export function PlayerBar({ focus = false }: { focus?: boolean }) {
         <div style={{ display: "flex", alignItems: "center", gap: 2 }}>
           <button
             type="button"
-            aria-label="Speed and voice"
-            title="Speed and voice"
+            aria-label={t("Speed and voice")}
+            title={t("Speed and voice")}
             onClick={(e) => setMenu(e.currentTarget.getBoundingClientRect())}
             style={{
               height: 28,
@@ -1271,11 +1334,35 @@ export function PlayerBar({ focus = false }: { focus?: boolean }) {
           >
             {app.settings.rate}×
           </button>
+          {p.canExport && (
+            <button
+              className="ibtn"
+              type="button"
+              aria-label={t("Export audio")}
+              title={exporting ? t("Making the audio…") : t("Export this passage as a WAV file")}
+              disabled={exporting}
+              style={exporting ? { opacity: 0.55 } : undefined}
+              onClick={() => {
+                setExporting(true);
+                p.exportAudio()
+                  .catch(() => {})
+                  .finally(() => setExporting(false));
+              }}
+            >
+              <Icon name="export" />
+            </button>
+          )}
           <button
             className={`ibtn ${sleepLabel ? "on" : ""}`}
             type="button"
-            aria-label={sleepLabel ? `Sleep timer: ${sleepLabel}` : "Sleep timer"}
-            title={sleepLabel ? `Stops ${s.sleepAt ? "in " + sleepLabel : "at the end of the chapter"}` : "Sleep timer"}
+            aria-label={sleepLabel ? t("Sleep timer: {label}", { label: sleepLabel }) : t("Sleep timer")}
+            title={
+              sleepLabel
+                ? s.sleepAt
+                  ? t("Stops in {label}", { label: sleepLabel })
+                  : t("Stops at the end of the chapter")
+                : t("Sleep timer")
+            }
             onClick={(e) => setSleepMenu(e.currentTarget.getBoundingClientRect())}
             style={
               sleepLabel
@@ -1286,7 +1373,7 @@ export function PlayerBar({ focus = false }: { focus?: boolean }) {
             <Icon name="moon" />
             {sleepLabel}
           </button>
-          <button className="ibtn" type="button" aria-label="Stop and close" title="Stop and close (Esc)" onClick={p.stop}>
+          <button className="ibtn" type="button" aria-label={t("Stop and close")} title={t("Stop and close (Esc)")} onClick={p.stop}>
             <Icon name="x" />
           </button>
         </div>
@@ -1296,7 +1383,7 @@ export function PlayerBar({ focus = false }: { focus?: boolean }) {
           <div style={{ padding: "14px 16px 12px", display: "flex", flexDirection: "column", gap: 12 }}>
             <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
               <div style={{ display: "flex", justifyContent: "space-between" }}>
-                <span className="label">Speed</span>
+                <span className="label">{t("Speed")}</span>
                 <b>{app.settings.rate}×</b>
               </div>
               <div className="seg" style={{ display: "grid", gridTemplateColumns: "repeat(5, minmax(0,1fr))" }}>
@@ -1313,11 +1400,11 @@ export function PlayerBar({ focus = false }: { focus?: boolean }) {
                 step={0.05}
                 value={app.settings.rate}
                 onChange={(e) => app.set({ rate: Math.round(+e.target.value * 100) / 100 })}
-                aria-label="Fine speed"
+                aria-label={t("Fine speed")}
               />
             </div>
             <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
-              <span className="label">Voice</span>
+              <span className="label">{t("Voice")}</span>
               <VoiceSelect />
             </div>
             <div style={{ display: "flex", flexDirection: "column", gap: 2, borderTop: "1px solid var(--border)", paddingTop: 10 }}>
@@ -1328,7 +1415,7 @@ export function PlayerBar({ focus = false }: { focus?: boolean }) {
                     checked={app.settings.continueEntry}
                     onChange={(e) => app.set({ continueEntry: e.target.checked })}
                   />
-                  Continue into the next entry
+                  {t("Continue into the next entry")}
                 </label>
               ) : (
                 <label className="opt">
@@ -1337,12 +1424,12 @@ export function PlayerBar({ focus = false }: { focus?: boolean }) {
                     checked={app.settings.continueChapter}
                     onChange={(e) => app.set({ continueChapter: e.target.checked })}
                   />
-                  Continue into the next chapter
+                  {t("Continue into the next chapter")}
                 </label>
               )}
               <label className="opt">
                 <input type="checkbox" checked={app.settings.readNumbers} onChange={(e) => app.set({ readNumbers: e.target.checked })} />
-                Read verse numbers aloud
+                {t("Read verse numbers aloud")}
               </label>
             </div>
           </div>
@@ -1352,13 +1439,17 @@ export function PlayerBar({ focus = false }: { focus?: boolean }) {
         <Popover anchor={sleepMenu} onClose={() => setSleepMenu(null)} width={250} place="above" style={{ pointerEvents: "auto" }}>
           <div style={{ padding: 6, display: "flex", flexDirection: "column" }}>
             <div style={{ padding: "6px 10px 6px", display: "flex", flexDirection: "column", gap: 2 }}>
-              <span className="label">Sleep timer</span>
+              <span className="label">{t("Sleep timer")}</span>
               <span className="hint">
                 {s.sleepAt
-                  ? `Stops in ${minsLeft} minute${minsLeft === 1 ? "" : "s"}, at the end of the verse it is reading.`
+                  ? pn(
+                      minsLeft,
+                      "Stops in {n} minute, at the end of the verse it is reading.",
+                      "Stops in {n} minutes, at the end of the verse it is reading.",
+                    )
                   : s.sleepEndOfChapter
-                    ? `Stops at the end of ${book(s.book).name} ${s.chapter}.`
-                    : "Off. Reading carries on until you stop it."}
+                    ? t("Stops at the end of {book} {chapter}.", { book: bookName(s.book), chapter: s.chapter })
+                    : t("Off. Reading carries on until you stop it.")}
               </span>
             </div>
             {SLEEP.map(([m, l]) => {
@@ -1380,10 +1471,10 @@ export function PlayerBar({ focus = false }: { focus?: boolean }) {
                     setSleepMenu(null);
                     app.toast(
                       m === null
-                        ? "Sleep timer off"
+                        ? t("Sleep timer off")
                         : m === "chapter"
-                          ? `Stops at the end of ${book(s.book).name} ${s.chapter}`
-                          : `Stops in ${m} minutes`,
+                          ? t("Stops at the end of {book} {chapter}", { book: bookName(s.book), chapter: s.chapter })
+                          : pn(m, "Stops in {n} minute", "Stops in {n} minutes"),
                     );
                   }}
                 >
@@ -1409,36 +1500,51 @@ export function VoiceSelect({ lang }: { lang?: "he" | "el" | "la" } = {}) {
   const app = useApp();
   const { voices: english, allVoices } = usePlayer();
   const key = lang === "he" ? "voiceHebrew" : lang === "el" ? "voiceGreek" : lang === "la" ? "voiceLatin" : "voice";
-  const voices = lang ? voicesFor(allVoices, lang) : english;
   const want = app.settings[key];
+  let voices = lang ? voicesFor(allVoices, lang) : english;
+  // English: Windows ships a dozen legacy desktop voices (Zira, David, George, Hazel, …) that
+  // sound robotic — clutter in the picker. Show only the natural and neural ones; with none
+  // installed the picker just reads "System voice" and the reading uses the computer's default.
+  // The voice already chosen is always kept, so this never silently changes it. Not on the Mac,
+  // whose own voices (Ava, Daniel, …) are offline and good, and never named "Natural".
+  if (!lang && !isMac) {
+    const good = (v: Voice) => v.id.startsWith("neural:") || voiceOnline(v);
+    voices = voices.filter((v) => good(v) || v.id === want);
+  }
   const label = (v: Voice) =>
-    `${v.name} · ${new Intl.DisplayNames(["en"], { type: "language" }).of(v.lang) ?? v.lang}${v.quality > 1 && !v.name.includes("(") ? (v.quality > 2 ? " (Premium)" : " (Enhanced)") : ""}`;
+    `${v.name} · ${new Intl.DisplayNames([intlLocale()], { type: "language" }).of(v.lang) ?? v.lang}${
+      v.quality > 1 && !v.name.includes("(") ? ` ${v.quality > 2 ? t("(Premium)") : t("(Enhanced)")}` : ""
+    }`;
   const cur = lang
     ? voices.find((v) => v.id === want)
-    : (voices.find((v) => v.id === want) ?? voices.find((v) => v.name === want) ?? voices.find((v) => v.default) ?? voices[0]);
-  const shown = cur
-    ? label(cur)
-    : lang
-      ? voices[0]
-        ? `Automatic (${voices[0].name})`
-        : "None installed: the reading voice"
-      : "System voice";
+    : (voices.find((v) => v.id === want) ?? voices.find((v) => v.name === want) ?? defaultVoice(voices));
+  const automatic = voices[0] ? t("Automatic ({name})", { name: voices[0].name }) : t("None installed: the reading voice");
+  const shown = cur ? label(cur) : lang ? automatic : t("System voice");
+  // Windows' natural voices stream from the internet; group them apart from the offline ones,
+  // and the downloaded neural ones (neural.rs) apart from the system's.
+  const neu = voices.filter((v) => v.id.startsWith("neural:")),
+    rest = voices.filter((v) => !v.id.startsWith("neural:")),
+    on = rest.filter(voiceOnline),
+    off = rest.filter((v) => !voiceOnline(v));
+  const opt = (v: Voice) => (
+    <option key={v.id} value={v.id}>
+      {bidiIsolate(label(v))}
+    </option>
+  );
   return (
     <label className="btn" style={{ position: "relative", justifyContent: "space-between", width: "100%" }}>
-      <span style={{ overflow: "hidden", textOverflow: "ellipsis" }}>{shown}</span>
+      <bdi style={{ overflow: "hidden", textOverflow: "ellipsis" }}>{shown}</bdi>
       <Icon name="down" className="sm" style={{ color: "var(--muted)" }} />
       <select
-        aria-label={lang === "he" ? "Hebrew voice" : lang === "el" ? "Greek voice" : lang === "la" ? "Latin voice" : "Voice"}
+        aria-label={lang === "he" ? t("Hebrew voice") : lang === "el" ? t("Greek voice") : lang === "la" ? t("Latin voice") : t("Voice")}
         value={cur?.id ?? ""}
         onChange={(e) => app.set({ [key]: e.target.value })}
         style={{ position: "absolute", inset: 0, opacity: 0, cursor: "pointer" }}
       >
-        {lang && <option value="">{voices[0] ? `Automatic (${voices[0].name})` : "None installed: the reading voice"}</option>}
-        {voices.map((v) => (
-          <option key={v.id} value={v.id}>
-            {label(v)}
-          </option>
-        ))}
+        {lang && <option value="">{automatic}</option>}
+        {on.length > 0 && <optgroup label={t("Natural (needs internet)")}>{on.map(opt)}</optgroup>}
+        {neu.length > 0 && <optgroup label={t("Neural (offline)")}>{neu.map(opt)}</optgroup>}
+        {off.length > 0 && <optgroup label={t("Built-in (offline)")}>{off.map(opt)}</optgroup>}
       </select>
     </label>
   );

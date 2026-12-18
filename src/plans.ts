@@ -6,8 +6,10 @@
 // follows the date, while the Psalm and the other chapter move on each time a day is read.
 
 import { book, BOOKS, isApocrypha, psalmLabel, type Ref } from "./bible.ts";
-import type { HlColor } from "./marks.ts";
+import { bookName } from "./booknames.ts";
 import { uid } from "./entries.ts";
+import { intlLocale, pn, t } from "./i18n.ts";
+import type { HlColor } from "./marks.ts";
 
 /** One passage: whole chapters (c..c2), or a verse range when v is set. */
 export interface Part {
@@ -314,8 +316,8 @@ export const today = (at = Date.now()) => {
   return d;
 };
 export const fmtDay = (d: Date, opts: Intl.DateTimeFormatOptions = { weekday: "short", day: "numeric", month: "short" }) =>
-  d.toLocaleDateString("en-GB", opts);
-export const fmtLong = (d: Date) => d.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+  d.toLocaleDateString(intlLocale(), opts);
+export const fmtLong = (d: Date) => d.toLocaleDateString(intlLocale(), { weekday: "long", day: "numeric", month: "long", year: "numeric" });
 
 /** The calendar date of plan day i. */
 export function dateOf(p: SequencePlan, i: number): Date {
@@ -371,7 +373,7 @@ export function partRef(x: Part): Ref {
 }
 
 export function partLabel(x: Part): string {
-  const b = book(x.b).name;
+  const b = bookName(x.b);
   if (x.v) {
     if (x.c2 && x.c2 !== x.c) return `${b} ${x.c}:${x.v}–${x.c2}:${x.v2}`;
     return `${b} ${x.c}:${x.v}${x.v2 && x.v2 !== x.v ? "–" + x.v2 : ""}`;
@@ -795,26 +797,40 @@ export function behindChoices(p: SequencePlan): {
   const oldEnd = dateOf(p, p.days.length - 1);
   const newEnd = dateOf(movedLater(p), p.days.length - 1);
   return {
-    title: late ? `You're ${late} reading${late === 1 ? "" : "s"} behind` : "You're up to date",
+    title: late ? pn(late, "You're {n} reading behind", "You're {n} readings behind") : t("You're up to date"),
     missed: missed.length
-      ? `missed ${missed
-          .slice(0, 4)
-          .map((i) => dayLabel(p.days[i]))
-          .join(", ")}${missed.length > 4 ? "…" : ""}`
+      ? t("· missed {readings}", {
+          readings: `${missed
+            .slice(0, 4)
+            .map((i) => dayLabel(p.days[i]))
+            .join(", ")}${missed.length > 4 ? "…" : ""}`,
+        })
       : "",
     choices: [
       {
         id: "move",
-        name: "Move the rest later",
+        name: t("Move the rest later"),
         meta: late
-          ? `Carry on from ${dayLabel(p.days[missed[0]])} today. The plan now finishes ${fmtLong(newEnd)} instead of ${fmtLong(oldEnd)}.`
-          : "You're up to date. Nothing to move.",
+          ? t("Carry on from {reading} today. The plan now finishes {now} instead of {before}.", {
+              reading: dayLabel(p.days[missed[0]]),
+              now: fmtLong(newEnd),
+              before: fmtLong(oldEnd),
+            })
+          : t("You're up to date. Nothing to move."),
       },
-      { id: "catchup", name: "Catch up", meta: "Keep the dates and read the missed days alongside today's. Tick them off as you go." },
+      {
+        id: "catchup",
+        name: t("Catch up"),
+        meta: t("Keep the dates and read the missed days alongside today's. Tick them off as you go."),
+      },
       {
         id: "skip",
-        name: "Skip them",
-        meta: `Mark ${missed.length} missed reading${missed.length === 1 ? "" : "s"} as skipped. They stay in the calendar so you can read them any time.`,
+        name: t("Skip them"),
+        meta: pn(
+          missed.length,
+          "Mark {n} missed reading as skipped. They stay in the calendar so you can read them any time.",
+          "Mark {n} missed readings as skipped. They stay in the calendar so you can read them any time.",
+        ),
       },
     ],
   };
@@ -859,16 +875,16 @@ export const WORDS = {
 /** The streak under a plan's progress, in words: the run ("3 days"), the best one, how many of the last
  *  seven, whether today would keep the run going, and all of it as one line. */
 export function streakWords(p: Plan, st = streak(p)): { current: string; best: string; week: string; keep: boolean; line: string } {
-  const unit = p.kind === "sequence" && p.weekdaysOnly ? "weekday" : "day";
-  const days = (n: number) => `${n} ${n === 1 ? unit : unit + "s"}`;
+  const days = (n: number) =>
+    p.kind === "sequence" && p.weekdaysOnly ? pn(n, "{n} weekday", "{n} weekdays") : pn(n, "{n} day", "{n} days");
   const keep = !!st.current && !st.today;
-  const week = `of the last 7 ${unit}s`;
+  const week = p.kind === "sequence" && p.weekdaysOnly ? t("of the last 7 weekdays") : t("of the last 7 days");
   return {
     current: days(st.current),
     best: days(st.best),
     week,
     keep,
-    line: `${days(st.current)} in a row${keep ? " · read today to keep it going" : ""} · Best ${days(st.best)} · ${st.week} ${week}`,
+    line: `${days(st.current)} ${t("in a row")}${keep ? ` ${t("· read today to keep it going")}` : ""} · ${t("Best")} ${days(st.best)} · ${st.week} ${week}`,
   };
 }
 
@@ -921,7 +937,7 @@ export function todayFor(p: Plan): Today {
     }
     return {
       label: parts.map((x) => psalmLabel(partLabel(x))).join(" · "),
-      progress: done ? "read today" : `day ${p.doneDates.length + 1}`,
+      progress: done ? t("read today") : t("day {n}", { n: p.doneDates.length + 1 }),
       pct: Math.round((pos / total) * 100),
       parts,
     };
@@ -930,8 +946,8 @@ export function todayFor(p: Plan): Today {
   const idx = i < 0 ? p.days.length - 1 : i;
   const parts = p.days[idx] ?? [];
   return {
-    label: i < 0 ? "Finished" : dayLabel(parts),
-    progress: `day ${idx + 1} of ${p.days.length}`,
+    label: i < 0 ? t("Finished") : dayLabel(parts),
+    progress: t("day {n} of {total}", { n: idx + 1, total: p.days.length }),
     pct: Math.round((p.done.length / p.days.length) * 100),
     parts,
   };

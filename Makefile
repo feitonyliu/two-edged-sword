@@ -18,13 +18,19 @@ check:
 	cd src-tauri && cargo test --lib
 	npx tsc --noEmit -p tsconfig.json
 	node --experimental-strip-types tools/sync_test.ts
+	python3 tools/i18ncheck.py
 	node --experimental-strip-types tools/passage_test.ts
 	node --experimental-strip-types tools/marks_test.ts
 	node --experimental-strip-types tools/words_test.ts
 	node --experimental-strip-types tools/study_test.ts
 	node --experimental-strip-types tools/entries_test.ts
+	node --experimental-strip-types tools/lang_test.ts
+	node --experimental-strip-types tools/bible_test.ts
+	node --experimental-strip-types tools/refs_test.ts
+	node --experimental-strip-types tools/i18n_test.ts
 	node --experimental-strip-types tools/plans_test.ts
 	node --experimental-strip-types tools/searching_test.ts
+	python3 tools/dictcheck.py validate
 
 test: check
 

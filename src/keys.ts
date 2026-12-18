@@ -12,15 +12,24 @@ const ORDER = ["Ctrl", "Alt", "Shift"];
 const NAMES: Record<string, string> = { "+": "Plus", "−": "Minus" };
 
 /** Shortcuts as they're written on macOS ("⇧⌘G", "⌥↩", "⇧-click", "⌘+"), in Windows' words there
- *  ("Ctrl+Shift+G", "Alt+Enter", "Shift-click", "Ctrl+Plus"); unchanged on macOS. */
+ *  ("Ctrl+Shift+G", "Alt+Enter", "Shift-click", "Ctrl+Plus"); unchanged on macOS. Right to left,
+ *  each shortcut is isolated so it still reads left to right (⌘G, not G⌘), tooltips included. */
 export function shortcut(s: string): string {
-  if (isMac) return s;
-  return s
-    .replace(/([⌃⌥⇧⌘]+)([^\s)·⌃⌥⇧⌘-])?/g, (_, mods: string, key?: string) => {
-      const names = ORDER.filter((n) => [...mods].some((m) => MODS[m] === n));
-      return [...names, ...(key ? [NAMES[key] ?? key.toUpperCase()] : [])].join("+");
-    })
-    .replace(/[↩⏎]/g, "Enter");
+  const out = isMac
+    ? s
+    : s
+        .replace(/([⌃⌥⇧⌘]+)([^\s)·⌃⌥⇧⌘-])?/g, (_, mods: string, key?: string) => {
+          const names = ORDER.filter((n) => [...mods].some((m) => MODS[m] === n));
+          return [...names, ...(key ? [NAMES[key] ?? key.toUpperCase()] : [])].join("+");
+        })
+        .replace(/[↩⏎]/g, "Enter");
+  return document.documentElement.dir === "rtl" ? isolate(out) : out;
+}
+
+/** Wraps each shortcut in a string ("⇧⌘G", "Ctrl+Shift+G") in Unicode's left-to-right isolate
+ *  marks, which show nothing but keep its keys in order inside right-to-left text. */
+function isolate(s: string): string {
+  return s.replace(/[⌃⌥⇧⌘]+(?:-[A-Za-z]+|[^\s)·⌃⌥⇧⌘-])?|(?:Ctrl|Alt|Shift)(?:\+[^\s)·+]+)+/g, (m) => `\u2066${m}\u2069`);
 }
 
 /** What the app's words call the computer and its parts, on macOS and on Windows. */

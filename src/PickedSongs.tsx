@@ -1,13 +1,16 @@
 // Copyright © 2026 Wayne Davies. Free software under the GNU General Public License, version 3 or later.
 // SPDX-License-Identifier: GPL-3.0-or-later. See LICENSE in the project root.
 
+import { textDir } from "./i18n";
 import { Picked } from "./worship";
 
 /** Songs the assistant chose (for Quiet time's Worship part or a chapter): what they're chosen for,
  *  any note (why there are none, in red), and each song with why it suits. */
 export function PickedSongs({ intro, note, songs }: Pick<Picked, "intro" | "note" | "songs">) {
+  // The assistant's words read in their own direction, whatever the interface's.
+  const dir = textDir([intro, note, ...songs.map((x) => `${x.name} ${x.why ?? ""}`)].join(" "));
   return (
-    <>
+    <div dir={dir} style={{ display: "contents" }}>
       {intro && <p style={{ margin: 0, font: "400 15px/1.55 var(--serif)" }}>{intro}</p>}
       {note && (
         <div className={songs.length ? "hint" : "err"} style={{ fontSize: 12.5 }}>
@@ -15,7 +18,7 @@ export function PickedSongs({ intro, note, songs }: Pick<Picked, "intro" | "note
         </div>
       )}
       {songs.length > 0 && (
-        <ol style={{ margin: 0, paddingLeft: 22, display: "flex", flexDirection: "column", gap: 8 }}>
+        <ol style={{ margin: 0, paddingInlineStart: 22, display: "flex", flexDirection: "column", gap: 8 }}>
           {songs.map((x) => (
             <li key={x.id}>
               <b style={{ fontWeight: 600 }}>{x.name}</b> <span className="n">— {x.artist}</span>
@@ -24,6 +27,6 @@ export function PickedSongs({ intro, note, songs }: Pick<Picked, "intro" | "note
           ))}
         </ol>
       )}
-    </>
+    </div>
   );
 }

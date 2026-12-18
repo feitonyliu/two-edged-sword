@@ -4,8 +4,9 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { api, Article, Commentary, SearchMode, SearchResults, Verse } from "./api";
 import { AskPanel, withheld, Working } from "./Ask";
-import { book, fmtRef, isApocrypha, Ref } from "./bible";
+import { fmtRef, isApocrypha, Ref } from "./bible";
 import { docSegments, plainText, renderHtml } from "./esword";
+import { intlLocale, modDir, pn, t } from "./i18n";
 import { Icon } from "./icons";
 import { mdPlain } from "./md";
 import { BibleSelect, Topbar } from "./Shell";
@@ -13,21 +14,16 @@ import { useApp } from "./state";
 import { short, useRefPreview, useTopics } from "./StudyPane";
 import { ApoPill, TrailButtons, useTrail } from "./ui";
 import { shortcut } from "./keys";
+import { bookName, fmtRefUI, sectionName } from "./booknames";
 import {
-  bibleCount,
   commentRef,
-  countLabel,
   DEFAULT_MODE,
   DEFAULT_WHOLE,
-  firstShown,
   journalMatches,
   journalSnippet,
   mark,
   matchPara,
   moreShown,
-  resultsHeading,
-  SEARCH_EMPTY,
-  SEARCH_HINT,
   SEARCH_MODES,
   SEARCH_RANGES,
   SEARCH_SCOPES,
@@ -66,6 +62,9 @@ type Pick =
   | { kind: "book"; module: string; doc: "reference" | "devotional"; title: string; snippet: string };
 
 const RANGES = SEARCH_RANGES;
+/** A range's name in the interface language: the short one where there is one, a section's as this language's Bibles head them. */
+const rangeName = (r: SearchRange) =>
+  r.short ? t(r.short) : ["Gospels", "Letters", "Prophets", "Wisdom"].includes(r.name) ? sectionName(r.name) : t(r.name);
 
 export function SearchScreen() {
   const app = useApp();
@@ -203,12 +202,13 @@ export function SearchScreen() {
             e.preventDefault();
             submit();
           }}
-          style={{ marginLeft: 16, flexGrow: 1, maxWidth: 520 }}
+          style={{ marginInlineStart: 16, flexGrow: 1, maxWidth: 520 }}
         >
           <label className="field">
             <Icon name="search" />
             <input
               autoFocus
+              dir={q ? "auto" : undefined}
               value={q}
               onChange={(e) => setQ(e.target.value)}
               onKeyDown={(e) => {
@@ -218,16 +218,16 @@ export function SearchScreen() {
                   clear();
                 }
               }}
-              placeholder={SEARCH_HINT}
-              aria-label="Search"
+              placeholder={t("Words, a phrase, or a Strong's number like G509")}
+              aria-label={t("Search")}
             />
-            {busy && <span className="spinner" role="status" aria-label="Searching" />}
+            {busy && <span className="spinner" role="status" aria-label={t("Searching")} />}
             {(q || res) && !busy && (
               <button
                 type="button"
                 className="ibtn"
-                aria-label="Clear search"
-                title="Clear (esc)"
+                aria-label={t("Clear search")}
+                title={t("Clear (esc)")}
                 onClick={clear}
                 style={{ width: 20, height: 20, flexShrink: 0 }}
               >
@@ -240,11 +240,11 @@ export function SearchScreen() {
       <div style={{ flexGrow: 1, minHeight: 0, display: "grid", gridTemplateColumns: "236px minmax(0,1fr) 440px" }}>
         <div
           className="scroll"
-          style={{ padding: "16px 14px", display: "flex", flexDirection: "column", gap: 18, borderRight: "1px solid var(--border)" }}
+          style={{ padding: "16px 14px", display: "flex", flexDirection: "column", gap: 18, borderInlineEnd: "1px solid var(--border)" }}
         >
           <div style={{ display: "flex", flexDirection: "column", gap: 2 }}>
             <div className="label" style={{ padding: "0 10px 6px" }}>
-              Look in
+              {t("Look in")}
             </div>
             {SEARCH_SCOPES.map(({ id: s, name: l }) => (
               <button
@@ -259,17 +259,17 @@ export function SearchScreen() {
                 }}
                 onClick={() => setScope(s)}
               >
-                {l}
+                {t(l)}
                 <span className="r">{res ? totals[s] : ""}</span>
               </button>
             ))}
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: 8, padding: "0 10px" }}>
-            <div className="label">Bible</div>
+            <div className="label">{t("Bible")}</div>
             <BibleSelect value={bible} onChange={setBible} style={{ justifyContent: "space-between" }} />
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: 8, padding: "0 10px" }}>
-            <div className="label">Range</div>
+            <div className="label">{t("Range")}</div>
             <div style={{ display: "flex", flexWrap: "wrap", gap: 5 }}>
               {RANGES.map((r) => (
                 <button
@@ -278,42 +278,43 @@ export function SearchScreen() {
                   className={`chip ${range.name === r.name ? "on" : ""}`}
                   onClick={() => setRange(range.name === r.name ? RANGES[0] : r)}
                 >
-                  {r.short ?? r.name}
+                  {rangeName(r)}
                 </button>
               ))}
             </div>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: 2, padding: "0 10px" }}>
             <div className="label" style={{ paddingBottom: 6 }}>
-              Match
+              {t("Match")}
             </div>
             {SEARCH_MODES.map(({ id: m, name: l }) => (
               <label key={m} className="opt">
                 <input type="radio" name="m" checked={mode === m} onChange={() => setMode(m)} />
-                {l}
+                {t(l)}
               </label>
             ))}
             <label className="opt">
               <input type="checkbox" checked={whole} onChange={(e) => setWhole(e.target.checked)} />
-              {WHOLE_WORDS}
+              {t(WHOLE_WORDS)}
             </label>
           </div>
           <div
             className="card"
             style={{ margin: "0 4px", padding: 12, display: "flex", flexDirection: "column", gap: 6, fontSize: 12.5, lineHeight: 1.5 }}
           >
-            <b>Search the original words</b>
+            <b>{t("Search the original words")}</b>
             <div>
-              Type a Strong's number such as{" "}
-              <span className="kbd" style={{ fontSize: 12 }}>
-                {STRONGS_EXAMPLE}
-              </span>{" "}
-              to find every verse that uses the word, however it is translated.
+              {t("Type a Strong's number such as {num} to find every verse that uses the word, however it is translated.", {
+                num: STRONGS_EXAMPLE,
+              })}
             </div>
           </div>
           {ix?.building && (
             <div className="hint" style={{ padding: "0 10px" }}>
-              Indexing your library for faster search: {ix.done} of {ix.total} books. Searches still work meanwhile.
+              {t("Indexing your library for faster search: {done} of {total} books. Searches still work meanwhile.", {
+                done: ix.done,
+                total: ix.total,
+              })}
             </div>
           )}
         </div>
@@ -335,7 +336,7 @@ export function SearchScreen() {
           )}
           {busy && !res && (
             <div className="empty">
-              <Working text={`Searching your library for “${searching}”`} />
+              <Working text={t("Searching your library for “{q}”", { q: searching })} />
             </div>
           )}
           {err && (
@@ -343,15 +344,25 @@ export function SearchScreen() {
               {err}
             </div>
           )}
-          {!res && !err && !busy && <div className="empty">{SEARCH_EMPTY}</div>}
+          {!res && !err && !busy && (
+            <div className="empty">{t("Search the Bible, every commentary and dictionary in your library, and your journal.")}</div>
+          )}
           {res && (
             <div style={{ opacity: busy ? 0.45 : 1, transition: "opacity .15s", pointerEvents: busy ? "none" : undefined }}>
-              <h1 style={{ margin: 0, padding: "8px 12px 0", font: "500 26px/1.2 var(--display)" }}>{resultsHeading(total, ran)}</h1>
+              <h1 style={{ margin: 0, padding: "8px 12px 0", font: "500 26px/1.2 var(--display)" }}>
+                {pn(total, "{n} result for “{q}”", "{n} results for “{q}”", { q: ran })}
+              </h1>
               {show("bible") && (
                 <>
                   <div style={{ display: "flex", alignItems: "center", gap: 8, padding: "18px 12px 6px" }}>
-                    <span className="label">Bible · {res.bible.abbrev}</span>
-                    <span className="n">{bibleCount(res.bible.hits.length, res.bible.count)}</span>
+                    <span className="label">{t("Bible · {name}", { name: res.bible.abbrev })}</span>
+                    <span className="n">
+                      {res.bible.count > res.bible.hits.length
+                        ? pn(res.bible.count, "{n} verse, first {shown} shown", "{n} verses, first {shown} shown", {
+                            shown: res.bible.hits.length,
+                          })
+                        : pn(res.bible.count, "{n} verse", "{n} verses")}
+                    </span>
                   </div>
                   {res.bible.hits.map((h) => {
                     const r = { book: h.book, chapter: h.chapter, verse: h.verse };
@@ -387,8 +398,8 @@ export function SearchScreen() {
               {show("commentary") && res.commentaries.length > 0 && (
                 <>
                   <div style={{ display: "flex", alignItems: "center", gap: 8, padding: "18px 12px 6px" }}>
-                    <span className="label">Commentaries</span>
-                    <span className="n">{countLabel("commentary", cTotal)}</span>
+                    <span className="label">{t("Commentaries")}</span>
+                    <span className="n">{pn(cTotal, "{n} passage", "{n} passages")}</span>
                   </div>
                   <div style={{ display: "flex", flexWrap: "wrap", gap: 6, padding: "0 12px 6px" }}>
                     {res.commentaries.map((m) => (
@@ -427,13 +438,15 @@ export function SearchScreen() {
                         }}
                       >
                         <b style={{ fontSize: 12.5 }}>{fmtRef(r, "short")}</b>
-                        <span style={{ font: "400 14.5px/1.55 var(--serif)" }}>{mark(h.snippet, terms, whole)}</span>
+                        <span dir="auto" style={{ font: "400 14.5px/1.55 var(--serif)" }}>
+                          {mark(h.snippet, terms, whole)}
+                        </span>
                       </button>
                     );
                   })}
                   {cur && cur.count > cur.hits.length && (
                     <div className="n" style={{ padding: "4px 12px" }}>
-                      {firstShown(cur.hits.length, cur.count, true)}
+                      {t("First {shown} of {total} shown. Narrow the range to see others.", { shown: cur.hits.length, total: cur.count })}
                     </div>
                   )}
                 </>
@@ -441,8 +454,8 @@ export function SearchScreen() {
               {show("dictionary") && res.dictionaries.length > 0 && (
                 <>
                   <div style={{ display: "flex", alignItems: "center", gap: 8, padding: "18px 12px 6px" }}>
-                    <span className="label">Dictionaries</span>
-                    <span className="n">{countLabel("dictionary", dTotal)}</span>
+                    <span className="label">{t("Dictionaries")}</span>
+                    <span className="n">{pn(dTotal, "{n} article", "{n} articles")}</span>
                   </div>
                   {res.dictionaries.map((m) => (
                     <div
@@ -481,8 +494,8 @@ export function SearchScreen() {
               {show("book") && docs.length > 0 && (
                 <>
                   <div style={{ display: "flex", alignItems: "center", gap: 8, padding: "18px 12px 6px" }}>
-                    <span className="label">Books</span>
-                    <span className="n">{countLabel("book", bTotal)}</span>
+                    <span className="label">{t("Books")}</span>
+                    <span className="n">{pn(bTotal, "{n} chapter", "{n} chapters")}</span>
                   </div>
                   <div style={{ display: "flex", flexWrap: "wrap", gap: 6, padding: "0 12px 6px" }}>
                     {docs.map((m) => (
@@ -515,13 +528,15 @@ export function SearchScreen() {
                         }}
                       >
                         <b style={{ fontSize: 12.5 }}>{h.title}</b>
-                        <span style={{ font: "400 14.5px/1.55 var(--serif)" }}>{mark(h.snippet, terms, whole)}</span>
+                        <span dir="auto" style={{ font: "400 14.5px/1.55 var(--serif)" }}>
+                          {mark(h.snippet, terms, whole)}
+                        </span>
                       </button>
                     );
                   })}
                   {bcur && bcur.count > bcur.hits.length && (
                     <div className="n" style={{ padding: "4px 12px" }}>
-                      {firstShown(bcur.hits.length, bcur.count)}
+                      {t("First {shown} of {total} shown.", { shown: bcur.hits.length, total: bcur.count })}
                     </div>
                   )}
                 </>
@@ -529,8 +544,8 @@ export function SearchScreen() {
               {show("journal") && journalHits.length > 0 && (
                 <>
                   <div style={{ display: "flex", alignItems: "center", gap: 8, padding: "18px 12px 6px" }}>
-                    <span className="label">Journal</span>
-                    <span className="n">{countLabel("journal", journalHits.length)}</span>
+                    <span className="label">{t("Journal")}</span>
+                    <span className="n">{pn(journalHits.length, "{n} entry", "{n} entries")}</span>
                   </div>
                   {journalHits.map((e) => (
                     <button
@@ -548,9 +563,9 @@ export function SearchScreen() {
                       }}
                     >
                       <b style={{ fontSize: 12.5 }}>
-                        {new Date(e.created).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}
+                        {new Date(e.created).toLocaleDateString(intlLocale(), { day: "numeric", month: "short", year: "numeric" })}
                       </b>
-                      <span style={{ font: "400 14.5px/1.55 var(--serif)" }}>
+                      <span dir="auto" style={{ font: "400 14.5px/1.55 var(--serif)" }}>
                         <b>{e.title}.</b> {mark(journalSnippet(e.body), terms, whole)}
                       </span>
                     </button>
@@ -562,9 +577,9 @@ export function SearchScreen() {
         </div>
 
         <aside
-          aria-label="Preview"
+          aria-label={t("Preview")}
           style={{
-            borderLeft: "1px solid var(--border)",
+            borderInlineStart: "1px solid var(--border)",
             background: "var(--panel)",
             display: "flex",
             flexDirection: "column",
@@ -575,7 +590,7 @@ export function SearchScreen() {
           {res && (
             <div style={{ padding: "12px 14px 14px", borderTop: "1px solid var(--border)" }}>
               <AskPanel
-                source="Search"
+                source={t("Search")}
                 about={`“${ran}” (${total} results)`}
                 style={{ border: 0, padding: 0, background: "transparent" }}
                 context={() =>
@@ -671,7 +686,7 @@ function Preview({ pick, bible, terms, whole }: { pick: Pick | null; bible: stri
   if (!pick)
     return (
       <div className="empty" style={{ flexGrow: 1 }}>
-        Choose a result to see it here.
+        {t("Choose a result to see it here.")}
       </div>
     );
   const openRef = (r: Ref) => {
@@ -683,11 +698,15 @@ function Preview({ pick, bible, terms, whole }: { pick: Pick | null; bible: stri
     const e = app.journal.find((x) => x.id === pick.id);
     return (
       <div className="scroll" style={{ flexGrow: 1, padding: "16px 22px" }}>
-        <div className="label">Journal</div>
-        <h2 style={{ margin: "4px 0 10px", font: "500 24px var(--display)" }}>{e?.title}</h2>
-        <div style={{ font: "400 15.5px/1.6 var(--serif)" }}>{mark(mdPlain(e?.body ?? ""), terms, whole)}</div>
+        <div className="label">{t("Journal")}</div>
+        <h2 dir="auto" style={{ margin: "4px 0 10px", font: "500 24px var(--display)" }}>
+          {e?.title}
+        </h2>
+        <div dir="auto" style={{ font: "400 15.5px/1.6 var(--serif)" }}>
+          {mark(mdPlain(e?.body ?? ""), terms, whole)}
+        </div>
         <button className="btn primary" type="button" style={{ marginTop: 14 }} onClick={() => app.startEntry({ openId: pick.id })}>
-          Open entry
+          {t("Open entry")}
         </button>
       </div>
     );
@@ -696,11 +715,11 @@ function Preview({ pick, bible, terms, whole }: { pick: Pick | null; bible: stri
     pick.kind === "dict"
       ? (art?.topic ?? pick.topic)
       : pick.kind === "verse"
-        ? `${book(pick.ref.book).name} ${pick.ref.chapter}:${Math.max(1, pick.ref.verse! - 3)}–${pick.ref.verse! + 3}`
-        : fmtRef(pick.ref);
+        ? `${bookName(pick.ref.book)} ${pick.ref.chapter}:${Math.max(1, pick.ref.verse! - 3)}–${pick.ref.verse! + 3}`
+        : fmtRefUI(pick.ref);
   const where =
     pick.kind === "verse"
-      ? "In context"
+      ? t("In context")
       : pick.kind === "comment"
         ? app.mod("commentary", pick.module)?.title
         : app.mod("dictionary", pick.module)?.title;
@@ -719,12 +738,13 @@ function Preview({ pick, bible, terms, whole }: { pick: Pick | null; bible: stri
           </div>
         </div>
         {target && (
-          <div style={{ marginLeft: "auto", display: "flex", gap: 6 }}>
+          <div style={{ marginInlineStart: "auto", display: "flex", gap: 6 }}>
             <button className="btn" type="button" onClick={() => app.open(target, "compare")}>
-              Compare
+              {t("Compare")}
             </button>
             <button className="btn primary" type="button" onClick={() => app.open(target, "read")}>
-              Open<span style={{ opacity: 0.75 }}>{shortcut("⏎")}</span>
+              {t("Open")}
+              <span style={{ opacity: 0.75 }}>{shortcut("⏎")}</span>
             </button>
           </div>
         )}
@@ -748,12 +768,12 @@ function Preview({ pick, bible, terms, whole }: { pick: Pick | null; bible: stri
             </p>
           ))}
         {comm && (
-          <div className="es prose selectable">
+          <div className="es prose selectable" dir={modDir(pick.kind === "comment" ? app.mod("commentary", pick.module) : undefined)}>
             {renderHtml(comm.verse.map((e) => e.html).join(""), { onRef: openRef, onRefHover, onStrongs: app.studyWord })}
           </div>
         )}
         {art && pick.kind === "dict" && (
-          <div className="es prose selectable">
+          <div className="es prose selectable" dir={modDir(app.mod("dictionary", pick.module))}>
             {renderHtml(art.html, { onRef: openRef, onRefHover, onStrongs: app.studyWord, topic, onTopic: (t) => openTopic(t) })}
           </div>
         )}
@@ -800,18 +820,24 @@ function BookPreview({ pick, terms, whole }: { pick: Extract<Pick, { kind: "book
           </div>
           <div style={{ font: "500 22px/1.3 var(--display)" }}>{pick.title}</div>
         </div>
-        <button className="btn primary" type="button" style={{ marginLeft: "auto" }} onClick={open}>
-          Open<span style={{ opacity: 0.75 }}>{shortcut("⏎")}</span>
+        <button className="btn primary" type="button" style={{ marginInlineStart: "auto" }} onClick={open}>
+          {t("Open")}
+          <span style={{ opacity: 0.75 }}>{shortcut("⏎")}</span>
         </button>
       </div>
       <div className="scroll" style={{ flexGrow: 1, padding: "16px 22px" }}>
         {html === null ? (
-          <div className="hint">Loading…</div>
+          <div className="hint">{t("Loading…")}</div>
         ) : (
           segs.slice(Math.max(0, at - 1), at + 2).map((s, k) => {
             const i = Math.max(0, at - 1) + k;
             return (
-              <div key={i} className="es prose selectable" style={{ marginBottom: 12, color: i === at ? "var(--text)" : "var(--muted)" }}>
+              <div
+                key={i}
+                dir="auto"
+                className="es prose selectable"
+                style={{ marginBottom: 12, color: i === at ? "var(--text)" : "var(--muted)" }}
+              >
                 {i === at
                   ? mark(plainText(s), terms, whole)
                   : renderHtml(s, {
