@@ -665,9 +665,28 @@ fn load_pocket(cache: &mut Option<(PathBuf, pocket::Pocket)>, app: &AppHandle, m
     true
 }
 
+/// Bring a voice up to about music's loudness. Kokoro and Pocket speak near -25 dBFS, so a
+/// voice that followed a song sounded far off; BlueTTS is near -14 already. A fixed gain per
+/// model (every verse alike), then a soft knee so the loudest syllables round off, never clip.
+fn louder(model: &Model, mut s: Vec<f32>) -> Vec<f32> {
+    let gain = if model.blue { 1.0 } else { 2.8 };
+    const KNEE: f32 = 0.7;
+    for x in s.iter_mut() {
+        let y = *x * gain;
+        let a = y.abs();
+        *x = if a <= KNEE { y } else { y.signum() * (KNEE + (1.0 - KNEE) * ((a - KNEE) / (1.0 - KNEE)).tanh()) };
+    }
+    s
+}
+
 /// Make the sound of `text` in a model's voice, loading the model first if it isn't in memory.
 /// The engine is held only while this runs.
 fn synth(app: &AppHandle, model: &'static Model, text: &str, sid: i32, rate: f64) -> Option<(Vec<f32>, u32)> {
+    synth_raw(app, model, text, sid, rate).map(|(s, sr)| (louder(model, s), sr))
+}
+
+/// `synth` before `louder`.
+fn synth_raw(app: &AppHandle, model: &'static Model, text: &str, sid: i32, rate: f64) -> Option<(Vec<f32>, u32)> {
     if model.pocket {
         let mut cache = POCKET.lock().unwrap_or_else(|e| e.into_inner());
         if !load_pocket(&mut cache, app, model) {
@@ -1397,6 +1416,16 @@ pub async fn neural_export(app: AppHandle, text: String, voice: String, rate: f6
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn louder_never_clips() {
+        let kokoro = find("kokoro").unwrap();
+        let out = louder(kokoro, vec![0.0, 0.1, -0.2, 0.42, -1.0]);
+        assert!((out[1] - 0.28).abs() < 1e-6);
+        assert!(out.iter().all(|x| x.abs() < 1.0));
+        assert!(out[3] > 0.7 && out[3] < out[4].abs());
+        assert_eq!(louder(find("hebrew").unwrap(), vec![0.5])[0], 0.5);
+    }
 
     #[test]
     fn dashes_become_commas() {
