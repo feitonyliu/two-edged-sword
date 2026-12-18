@@ -1,4 +1,4 @@
-<!-- source: guide.md b0d0143d1691 -->
+<!-- source: guide.md 16434a899115 -->
 
 # Two-edged Sword në telefonin tuaj
 
@@ -233,7 +233,7 @@ Në një tablet të mbajtur horizontalisht është një pemë me vija midis Bibl
 ## Cilësimet
 
 - **Pamja**: motivi, gjuha, shkronjat dhe madhësia e leximit, fjalët e Jezusit me të kuqe, dhe numrat e vargjeve kur kopjoni.
-- **Gjuha**: aplikacioni ndjek gjuhën e telefonit tuaj derisa të zgjidhni një tjetër. Pesëdhjetë e pesë gjuhë përveç anglishtes; arabishtja, hebraishtja dhe siriakishtja lexohen nga e djathta në të majtë.
+- **Gjuha**: aplikacioni ndjek gjuhën e telefonit tuaj derisa të zgjidhni një tjetër. Pesëdhjetë e katër gjuhë përveç anglishtes; arabishtja, hebraishtja dhe siriakishtja lexohen nga e djathta në të majtë.
 - **Dëgjimi**: zëri, shpejtësia dhe nëse vazhdon te kapitulli ose hyrja tjetër e ditarit.
 - **Koha e heshtjes**: një kujtesë e përditshme.
 - **Sinkronizimi**: palësimi me kompjuterin tuaj.

@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Recursos
 
@@ -93,7 +93,7 @@ Funciona do mesmo jeito no Windows, exceto:
 
 ## Idiomas
 
-- **Idioma**, nas [Configurações](app:settings#appearance), muda a interface entre o inglês e outros cinquenta e cinco idiomas. Cada um aparece na própria escrita: Español, 简体中文, العربية, עברית.
+- **Idioma**, nas [Configurações](app:settings#appearance), muda a interface entre o inglês e outros cinquenta e quatro idiomas. Cada um aparece na própria escrita: Español, 简体中文, العربية, עברית.
 - Todos estão totalmente traduzidos, mas a maioria ainda não foi revisada por alguém que fala o idioma, então algumas palavras podem soar estranhas ou estar erradas. O menu marca esses como “ainda não revisado”.
 - Os nomes dos livros na barra lateral, no leitor e nos seletores aparecem no idioma da interface: 創世記 em japonês, Бытие em russo.
 - Mudar o idioma também muda a tradução padrão para a Bíblia mais usada nesse idioma, quando a sua biblioteca tem uma.

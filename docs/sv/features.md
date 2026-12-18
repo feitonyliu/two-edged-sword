@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Funktioner
 
@@ -93,7 +93,7 @@ Appen fungerar likadant i Windows, utom:
 
 ## Språk
 
-- **Språk**, i [Inställningar](app:settings#appearance), växlar gränssnittet mellan engelska och femtiofem andra språk. Vart och ett står i sin egen skrift: Español, 简体中文, العربية, עברית.
+- **Språk**, i [Inställningar](app:settings#appearance), växlar gränssnittet mellan engelska och femtiofyra andra språk. Vart och ett står i sin egen skrift: Español, 简体中文, العربية, עברית.
 - Alla är helt översatta, men de flesta har ännu inte lästs igenom av någon som talar språket, så vissa formuleringar kan vara konstiga eller fel. Menyn markerar dem med ”inte granskat ännu”.
 - Boknamnen i sidofältet, läsaren och väljarna visas på gränssnittets språk: 創世記 på japanska, Бытие på ryska.
 - När du byter språk byts också standardöversättningen till språkets mest använda bibel, om ditt bibliotek har en.

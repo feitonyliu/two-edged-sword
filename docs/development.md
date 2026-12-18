@@ -278,6 +278,9 @@ The interface language is a setting (Settings › Appearance › Language, `sett
 - Every language but English is marked "not yet checked" in the language menu until someone who
   speaks it has read the dictionary through. Then add it to `CHECKED` in `src/i18n.ts`, with the
   name they'd like shown.
+- `HIDDEN` in `src/i18n.ts` keeps a language out of the menus while its translation is kept; a
+  saved choice of it shows English. Cherokee is hidden: most of its dictionary is filler words
+  (ᎠᏂᏴᏫᏯ, "people", stands for hundreds of labels) until a speaker can redo it.
 
 ## Natural offline voices
 

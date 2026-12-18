@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Facultates
 
@@ -93,7 +93,7 @@ In Windows eodem modo operatur, nisi quod:
 
 ## Linguae
 
-- **Lingua**, in [Optionibus](app:settings#appearance), interfaciem inter linguam Anglicam et quinquaginta quinque alias linguas mutat. Quaeque suis litteris enumeratur: Español, 简体中文, العربية, עברית.
+- **Lingua**, in [Optionibus](app:settings#appearance), interfaciem inter linguam Anglicam et quinquaginta quattuor alias linguas mutat. Quaeque suis litteris enumeratur: Español, 简体中文, العربية, עברית.
 - Omnes plene translatae sunt, sed plurimae nondum ab aliquo qui linguam loquitur perlectae sunt, itaque quaedam verba mira aut falsa esse possunt. Menu eas notat "nondum recognita".
 - Nomina librorum in latere, in lectore et in selectoribus lingua interfaciei ostenduntur: 創世記 Iaponice, Бытие Russice.
 - Lingua mutata etiam translationem praefinitam ad Bibliam in ea lingua maxime usitatam mutat, si bibliotheca tua unam habet.

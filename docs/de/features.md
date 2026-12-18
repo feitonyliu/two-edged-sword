@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Funktionen
 
@@ -93,7 +93,7 @@ Unter Windows funktioniert alles gleich, mit diesen Ausnahmen:
 
 ## Sprachen
 
-- **Sprache** in den [Einstellungen](app:settings#appearance) stellt die Oberfläche auf Englisch oder eine von fünfundfünfzig weiteren Sprachen um. Jede ist in ihrer eigenen Schrift aufgeführt: Español, 简体中文, العربية, עברית.
+- **Sprache** in den [Einstellungen](app:settings#appearance) stellt die Oberfläche auf Englisch oder eine von vierundfünfzig weiteren Sprachen um. Jede ist in ihrer eigenen Schrift aufgeführt: Español, 简体中文, العربية, עברית.
 - Alle sind vollständig übersetzt, aber die meisten wurden noch nicht von jemandem durchgesehen, der die Sprache spricht; manche Formulierungen können daher seltsam oder falsch sein. Das Menü kennzeichnet diese mit „noch nicht geprüft“.
 - Die Namen der biblischen Bücher in der Seitenleiste, im Lesebereich und in den Auswahllisten erscheinen in der Sprache der Oberfläche: 創世記 auf Japanisch, Бытие auf Russisch.
 - Ein Sprachwechsel stellt auch die Standardübersetzung auf die meistgenutzte Bibel dieser Sprache um, wenn Ihre Bibliothek eine hat.

@@ -1,4 +1,4 @@
-<!-- source: guide.md b0d0143d1691 -->
+<!-- source: guide.md 16434a899115 -->
 
 # Two-edged Sword di ponsel Anda
 
@@ -233,7 +233,7 @@ Di tablet yang dipegang mendatar, tampilannya berupa pohon dengan garis di antar
 ## Pengaturan
 
 - **Tampilan**: tema, bahasa, fon dan ukuran bacaan, perkataan Yesus berwarna merah, dan nomor ayat saat menyalin.
-- **Bahasa**: aplikasi mengikuti bahasa ponsel Anda sampai Anda memilih yang lain. Lima puluh lima bahasa selain bahasa Inggris; bahasa Arab, Ibrani, dan Suryani dibaca dari kanan ke kiri.
+- **Bahasa**: aplikasi mengikuti bahasa ponsel Anda sampai Anda memilih yang lain. Lima puluh empat bahasa selain bahasa Inggris; bahasa Arab, Ibrani, dan Suryani dibaca dari kanan ke kiri.
 - **Mendengarkan**: suara, kecepatan, dan apakah berlanjut ke pasal atau entri jurnal berikutnya.
 - **Waktu teduh**: pengingat harian.
 - **Sinkronisasi**: memasangkan dengan komputer Anda.

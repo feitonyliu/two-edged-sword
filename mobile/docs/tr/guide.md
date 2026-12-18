@@ -1,4 +1,4 @@
-<!-- source: guide.md b0d0143d1691 -->
+<!-- source: guide.md 16434a899115 -->
 
 # Telefonunuzda Two-edged Sword
 
@@ -233,7 +233,7 @@ Yan tutulan bir tablette, Kutsal Kitaplar arasında çizgiler olan bir ağaçtı
 ## Ayarlar
 
 - **Görünüm**: tema, dil, okuma yazı tipi ve boyutu, İsa'nın sözleri kırmızı ve kopyalarken ayet numaraları.
-- **Dil**: uygulama siz başka bir dil seçene kadar telefonunuzun dilini izler. İngilizcenin yanında elli beş dil; Arapça, İbranice ve Süryanice sağdan sola okunur.
+- **Dil**: uygulama siz başka bir dil seçene kadar telefonunuzun dilini izler. İngilizcenin yanında elli dört dil; Arapça, İbranice ve Süryanice sağdan sola okunur.
 - **Dinleme**: ses, hız ve sonraki bölüme veya günlük maddesine geçilip geçilmeyeceği.
 - **Sessiz zaman**: günlük bir hatırlatma.
 - **Eşitle**: bilgisayarınızla eşleştirme.

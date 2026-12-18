@@ -1,4 +1,4 @@
-<!-- source: guide.md b0d0143d1691 -->
+<!-- source: guide.md 16434a899115 -->
 
 # Two-edged Sword sur votre téléphone
 
@@ -233,7 +233,7 @@ Sur une tablette tenue à l'horizontale, c'est un arbre avec des lignes entre le
 ## Réglages
 
 - **Apparence** : thème, langue, police et taille de lecture, paroles de Jésus en rouge, et numéros de verset lors de la copie.
-- **Langue** : l'application suit la langue de votre téléphone jusqu'à ce que vous en choisissiez une autre. Cinquante-cinq langues en plus de l'anglais ; l'arabe, l'hébreu et le syriaque se lisent de droite à gauche.
+- **Langue** : l'application suit la langue de votre téléphone jusqu'à ce que vous en choisissiez une autre. Cinquante-quatre langues en plus de l'anglais ; l'arabe, l'hébreu et le syriaque se lisent de droite à gauche.
 - **Écoute** : la voix, la vitesse, et s'il faut continuer au chapitre ou à l'entrée de journal suivants.
 - **Temps avec Dieu** : un rappel quotidien.
 - **Synchronisation** : l'association avec votre ordinateur.

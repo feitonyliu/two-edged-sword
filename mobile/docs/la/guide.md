@@ -1,4 +1,4 @@
-<!-- source: guide.md b0d0143d1691 -->
+<!-- source: guide.md 16434a899115 -->
 
 # Two-edged Sword in telephono tuo
 
@@ -233,7 +233,7 @@ In tabula transverse tenta arbor est cum lineis inter Biblias. Tange chartulam u
 ## Optiones
 
 - **Species**: thema, lingua, forma litterarum et magnitudo, verba Iesu rubra, et numeri versuum in copiando.
-- **Lingua**: applicatio linguam telephoni tui sequitur donec aliam eligis. Quinquaginta quinque linguae praeter anglicam; arabica, hebraica et syriaca a dextra ad sinistram leguntur.
+- **Lingua**: applicatio linguam telephoni tui sequitur donec aliam eligis. Quinquaginta quattuor linguae praeter anglicam; arabica, hebraica et syriaca a dextra ad sinistram leguntur.
 - **Auditus**: vox, celeritas, et an ad caput sequens aut annotationem ephemeridis sequentem pergatur.
 - **Spatium quietum**: commonitio cottidiana.
 - **Synchronia**: copulatio cum computatrali tuo.

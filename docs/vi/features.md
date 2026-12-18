@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Tính năng
 
@@ -93,7 +93,7 @@ Nếu lỡ từ chối điều gì, bạn có thể cho phép lại trong System
 
 ## Ngôn ngữ
 
-- **Ngôn ngữ**, trong [Cài đặt](app:settings#appearance), chuyển giao diện giữa tiếng Anh và năm mươi lăm ngôn ngữ khác. Mỗi ngôn ngữ được ghi bằng chữ viết của chính nó: Español, 简体中文, العربية, עברית.
+- **Ngôn ngữ**, trong [Cài đặt](app:settings#appearance), chuyển giao diện giữa tiếng Anh và năm mươi tư ngôn ngữ khác. Mỗi ngôn ngữ được ghi bằng chữ viết của chính nó: Español, 简体中文, العربية, עברית.
 - Tất cả đều đã được dịch đầy đủ, nhưng phần lớn chưa được người nói ngôn ngữ đó đọc lại, nên một số chữ có thể nghe lạ hoặc sai. Menu đánh dấu những ngôn ngữ đó là "chưa được kiểm tra".
 - Tên các sách trong thanh bên, trình đọc và các ô chọn hiển thị theo ngôn ngữ giao diện: 創世記 trong tiếng Nhật, Бытие trong tiếng Nga.
 - Đổi ngôn ngữ cũng chuyển bản dịch mặc định sang bản Kinh Thánh được dùng nhiều nhất của ngôn ngữ đó, nếu thư viện của bạn có.

@@ -1,4 +1,4 @@
-<!-- source: guide.md b0d0143d1691 -->
+<!-- source: guide.md 16434a899115 -->
 
 # Two-edged Sword på telefonen
 
@@ -233,7 +233,7 @@ På en surfplatta som hålls på bredden är det ett träd med linjer mellan bib
 ## Inställningar
 
 - **Utseende**: tema, språk, lästypsnitt och storlek, Jesu ord i rött och versnummer vid kopiering.
-- **Språk**: appen följer telefonens språk tills du väljer ett annat. Femtiofem språk utöver engelska; arabiska, hebreiska och syriska läses från höger till vänster.
+- **Språk**: appen följer telefonens språk tills du väljer ett annat. Femtiofyra språk utöver engelska; arabiska, hebreiska och syriska läses från höger till vänster.
 - **Uppläsning**: röst, hastighet och om den ska fortsätta till nästa kapitel eller nästa anteckning.
 - **Stillhet**: en daglig påminnelse.
 - **Synk**: ihopparning med din dator.

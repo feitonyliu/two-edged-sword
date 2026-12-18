@@ -1,4 +1,4 @@
-<!-- source: guide.md b0d0143d1691 -->
+<!-- source: guide.md 16434a899115 -->
 
 # Two-edged Sword sa inyong telepono
 
@@ -233,7 +233,7 @@ Sa tablet na nakapatagilid, isa itong puno na may mga linya sa pagitan ng mga Bi
 ## Mga Setting
 
 - **Itsura**: tema, wika, font at laki ng pagbasa, mga salita ni Jesus sa pula, at mga numero ng talata kapag kumokopya.
-- **Wika**: sinusunod ng app ang wika ng inyong telepono hanggang pumili kayo ng iba. Limampu't limang wika bukod sa English; binabasa mula kanan pakaliwa ang Arabic, Hebreo at Siriako.
+- **Wika**: sinusunod ng app ang wika ng inyong telepono hanggang pumili kayo ng iba. Limampu't apat na wika bukod sa English; binabasa mula kanan pakaliwa ang Arabic, Hebreo at Siriako.
 - **Pakikinig**: boses, bilis, at kung magpapatuloy sa susunod na kabanata o entry sa journal.
 - **Tahimik na Oras**: araw-araw na paalala.
 - **Sync**: pag-pair sa inyong computer.

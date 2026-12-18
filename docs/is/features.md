@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Eiginleikar
 
@@ -93,7 +93,7 @@ Forritið er ekki kóðaundirritað. Ef Windows segist hafa varið tölvuna þí
 
 ## Tungumál
 
-- **Tungumál**, í [Stillingum](app:settings#appearance), skiptir viðmótinu milli ensku og fimmtíu og fimm annarra tungumála. Hvert þeirra er skráð með eigin letri: Español, 简体中文, العربية, עברית.
+- **Tungumál**, í [Stillingum](app:settings#appearance), skiptir viðmótinu milli ensku og fimmtíu og fjögurra annarra tungumála. Hvert þeirra er skráð með eigin letri: Español, 简体中文, العربية, עברית.
 - Þau eru öll fullþýdd, en flest hafa enn ekki verið lesin yfir af einhverjum sem talar málið, svo sumt orðalag getur verið skrítið eða rangt. Valmyndin merkir þau „ekki enn yfirfarið“.
 - Bókanöfn í hliðarstikunni, lesaranum og valmyndunum birtast á tungumáli viðmótsins: 創世記 á japönsku, Бытие á rússnesku.
 - Þegar skipt er um tungumál skiptir sjálfgefna þýðingin líka yfir í mest notuðu Biblíu þess tungumáls, ef safnið þitt hefur hana.

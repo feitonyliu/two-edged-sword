@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Vipengele
 
@@ -93,7 +93,7 @@ Inafanya kazi vivyo hivyo kwenye Windows, isipokuwa:
 
 ## Lugha
 
-- **Lugha**, katika [Mipangilio](app:settings#appearance), hubadilisha kiolesura kati ya Kiingereza na lugha nyingine hamsini na tano. Kila moja imeorodheshwa kwa maandishi yake: Español, 简体中文, العربية, עברית.
+- **Lugha**, katika [Mipangilio](app:settings#appearance), hubadilisha kiolesura kati ya Kiingereza na lugha nyingine hamsini na nne. Kila moja imeorodheshwa kwa maandishi yake: Español, 简体中文, العربية, עברית.
 - Zote zimetafsiriwa kikamilifu, lakini nyingi bado hazijasomwa na mtu anayezungumza lugha hiyo, kwa hiyo baadhi ya maneno yanaweza kuwa ya ajabu au yasiyo sahihi. Menyu huziwekea alama "bado haijakaguliwa".
 - Majina ya vitabu katika utepe wa kando, kisomaji na vichagua huonyeshwa katika lugha ya kiolesura: 創世記 kwa Kijapani, Бытие kwa Kirusi.
 - Kubadilisha lugha pia hubadilisha tafsiri chaguo-msingi kuwa Biblia inayotumiwa zaidi katika lugha hiyo, ikiwa maktaba yako ina mojawapo.

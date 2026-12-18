@@ -1,4 +1,4 @@
-<!-- source: guide.md b0d0143d1691 -->
+<!-- source: guide.md 16434a899115 -->
 
 # Two-edged Sword op uw telefoon
 
@@ -233,7 +233,7 @@ Op een tablet die u liggend houdt, is het een boom met lijnen tussen de bijbels.
 ## Instellingen
 
 - **Weergave**: thema, taal, leeslettertype en -grootte, woorden van Jezus in het rood, en versnummers bij het kopiëren.
-- **Taal**: de app volgt de taal van uw telefoon totdat u een andere kiest. Vijfenvijftig talen naast het Engels; Arabisch, Hebreeuws en Syrisch lezen van rechts naar links.
+- **Taal**: de app volgt de taal van uw telefoon totdat u een andere kiest. Vierenvijftig talen naast het Engels; Arabisch, Hebreeuws en Syrisch lezen van rechts naar links.
 - **Luisteren**: stem, snelheid, en of het doorgaat met het volgende hoofdstuk of dagboekitem.
 - **Stille tijd**: een dagelijkse herinnering.
 - **Synchronisatie**: koppelen met uw computer.

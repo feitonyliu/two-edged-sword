@@ -1,4 +1,4 @@
-<!-- source: guide.md b0d0143d1691 -->
+<!-- source: guide.md 16434a899115 -->
 
 # Two-edged Sword kwenye simu yako
 
@@ -233,7 +233,7 @@ Kwenye kompyuta kibao iliyoshikwa kwa ubavu ni mti wenye mistari kati ya Biblia.
 ## Mipangilio
 
 - **Muonekano**: mandhari, lugha, fonti ya usomaji na ukubwa wake, maneno ya Yesu kwa nyekundu, na nambari za mistari wakati wa kunakili.
-- **Lugha**: programu hufuata lugha ya simu yako hadi uchague nyingine. Lugha hamsini na tano zaidi ya Kiingereza; Kiarabu, Kiebrania na Kisiria husomwa kutoka kulia kwenda kushoto.
+- **Lugha**: programu hufuata lugha ya simu yako hadi uchague nyingine. Lugha hamsini na nne zaidi ya Kiingereza; Kiarabu, Kiebrania na Kisiria husomwa kutoka kulia kwenda kushoto.
 - **Kusikiliza**: sauti, kasi, na kama iendelee kwa sura au ingizo la shajara linalofuata.
 - **Muda wa Kimya**: kikumbusho cha kila siku.
 - **Usawazishaji**: kuunganisha na kompyuta yako.

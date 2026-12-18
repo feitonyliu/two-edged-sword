@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Funktioner
 
@@ -93,7 +93,7 @@ Det virker på samme måde på Windows, bortset fra:
 
 ## Sprog
 
-- **Sprog**, i [Indstillinger](app:settings#appearance), skifter brugerfladen mellem engelsk og femoghalvtreds andre sprog. Hvert sprog står med sin egen skrift: Español, 简体中文, العربية, עברית.
+- **Sprog**, i [Indstillinger](app:settings#appearance), skifter brugerfladen mellem engelsk og fireoghalvtreds andre sprog. Hvert sprog står med sin egen skrift: Español, 简体中文, العربية, עברית.
 - Alle er fuldt oversat, men de fleste er endnu ikke blevet læst igennem af en, der taler sproget, så noget af ordlyden kan være mærkelig eller forkert. Menuen markerer dem med "endnu ikke tjekket".
 - Bøgernes navne i sidepanelet, læseren og vælgerne vises på brugerfladens sprog: 創世記 på japansk, Бытие på russisk.
 - Når du skifter sprog, skifter standardoversættelsen også til sprogets mest brugte bibel, hvis dit bibliotek har en.

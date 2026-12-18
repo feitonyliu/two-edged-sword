@@ -1,4 +1,4 @@
-<!-- source: guide.md b0d0143d1691 -->
+<!-- source: guide.md 16434a899115 -->
 
 # Two-edged Sword på din telefon
 
@@ -233,7 +233,7 @@ På en tablet, der holdes på tværs, er det et træ med linjer mellem biblerne.
 ## Indstillinger
 
 - **Udseende**: tema, sprog, skrifttype og -størrelse til læsning, Jesu ord i rødt og versnumre ved kopiering.
-- **Sprog**: appen følger din telefons sprog, indtil du vælger et andet. Femoghalvtreds sprog ud over engelsk; arabisk, hebraisk og syrisk læses fra højre mod venstre.
+- **Sprog**: appen følger din telefons sprog, indtil du vælger et andet. Fireoghalvtreds sprog ud over engelsk; arabisk, hebraisk og syrisk læses fra højre mod venstre.
 - **Lytning**: stemme, hastighed, og om den skal fortsætte til næste kapitel eller dagbogsindlæg.
 - **Stille tid**: en daglig påmindelse.
 - **Synkronisering**: sammenkobling med din computer.

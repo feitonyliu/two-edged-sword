@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Fonctionnalités
 
@@ -93,7 +93,7 @@ Tout fonctionne de la même façon sous Windows, sauf :
 
 ## Langues
 
-- **Langue**, dans les [Réglages](app:settings#appearance), fait passer l'interface de l'anglais à l'une de cinquante-cinq autres langues. Chacune est écrite dans sa propre écriture : Español, 简体中文, العربية, עברית.
+- **Langue**, dans les [Réglages](app:settings#appearance), fait passer l'interface de l'anglais à l'une de cinquante-quatre autres langues. Chacune est écrite dans sa propre écriture : Español, 简体中文, العربية, עברית.
 - Toutes sont entièrement traduites, mais la plupart n'ont pas encore été relues par une personne qui parle la langue : certaines formulations peuvent donc être étranges ou fausses. Le menu les marque « pas encore vérifiée ».
 - Les noms des livres dans la barre latérale, le lecteur et les sélecteurs s'affichent dans la langue de l'interface : 創世記 en japonais, Бытие en russe.
 - Changer de langue fait aussi passer la traduction par défaut à la Bible la plus utilisée dans cette langue, si votre bibliothèque en contient une.

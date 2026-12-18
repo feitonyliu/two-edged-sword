@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Funkciók
 
@@ -93,7 +93,7 @@ Windowson ugyanígy működik, kivéve:
 
 ## Nyelvek
 
-- A [Beállításokban](app:settings#appearance) található **Nyelv** az angol és ötvenöt további nyelv között váltja a felületet. Mindegyik a saját írásával szerepel: Español, 简体中文, العربية, עברית.
+- A [Beállításokban](app:settings#appearance) található **Nyelv** az angol és ötvennégy további nyelv között váltja a felületet. Mindegyik a saját írásával szerepel: Español, 简体中文, العربية, עברית.
 - Mindegyik teljesen le van fordítva, de a többségüket még nem olvasta át olyan valaki, aki beszéli a nyelvet, így egyes megfogalmazások furcsák vagy hibásak lehetnek. A menü ezeket „még nincs ellenőrizve” jelöléssel látja el.
 - Az oldalsávban, az olvasóban és a választókban a könyvek nevei a felület nyelvén jelennek meg: japánul 創世記, oroszul Бытие.
 - A nyelvváltás az alapértelmezett fordítást is az adott nyelv leggyakrabban használt Bibliájára állítja, ha a könyvtárában van ilyen.

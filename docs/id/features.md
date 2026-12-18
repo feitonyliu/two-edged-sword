@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Fitur
 
@@ -93,7 +93,7 @@ Di Windows semuanya berfungsi sama, kecuali:
 
 ## Bahasa
 
-- **Bahasa**, di [Pengaturan](app:settings#appearance), mengganti bahasa antarmuka antara bahasa Inggris dan lima puluh lima bahasa lain. Setiap bahasa ditulis dalam aksaranya sendiri: Español, 简体中文, العربية, עברית.
+- **Bahasa**, di [Pengaturan](app:settings#appearance), mengganti bahasa antarmuka antara bahasa Inggris dan lima puluh empat bahasa lain. Setiap bahasa ditulis dalam aksaranya sendiri: Español, 简体中文, العربية, עברית.
 - Semuanya sudah diterjemahkan penuh, tetapi sebagian besar belum dibaca oleh penutur bahasa itu, jadi beberapa kata mungkin janggal atau salah. Menu menandainya dengan "belum diperiksa".
 - Nama kitab di bilah samping, pembaca, dan pemilih ditampilkan dalam bahasa antarmuka: 創世記 dalam bahasa Jepang, Бытие dalam bahasa Rusia.
 - Mengganti bahasa juga mengganti terjemahan bawaan ke Alkitab yang paling banyak dipakai dalam bahasa itu, jika ada di pustaka Anda.

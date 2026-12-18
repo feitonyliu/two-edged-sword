@@ -1,4 +1,4 @@
-<!-- source: guide.md b0d0143d1691 -->
+<!-- source: guide.md 16434a899115 -->
 
 # Two-edged Sword v telefonu
 
@@ -233,7 +233,7 @@ Na tabletu otočeném na šířku je to strom s linkami mezi Biblemi. Klepnutím
 ## Nastavení
 
 - **Vzhled**: motiv, jazyk, písmo a velikost textu, slova Ježíše červeně a čísla veršů při kopírování.
-- **Jazyk**: aplikace se řídí jazykem vašeho telefonu, dokud nevyberete jiný. Kromě angličtiny padesát pět jazyků; arabština, hebrejština a syrština se čtou zprava doleva.
+- **Jazyk**: aplikace se řídí jazykem vašeho telefonu, dokud nevyberete jiný. Kromě angličtiny padesát čtyři jazyků; arabština, hebrejština a syrština se čtou zprava doleva.
 - **Poslech**: hlas, rychlost a zda pokračovat na další kapitolu nebo zápis v deníku.
 - **Tichý čas**: denní připomínka.
 - **Synchronizace**: spárování s počítačem.

@@ -1,4 +1,4 @@
-<!-- source: guide.md b0d0143d1691 -->
+<!-- source: guide.md 16434a899115 -->
 
 # Two-edged Sword på telefonen
 
@@ -233,7 +233,7 @@ På et nettbrett som holdes på tvers, er det et tre med linjer mellom biblene. 
 ## Innstillinger
 
 - **Utseende**: tema, språk, leseskrift og størrelse, Jesu ord i rødt, og versenumre ved kopiering.
-- **Språk**: appen følger telefonens språk til du velger et annet. Femtifem språk i tillegg til engelsk; arabisk, hebraisk og syrisk leses fra høyre mot venstre.
+- **Språk**: appen følger telefonens språk til du velger et annet. Femtifire språk i tillegg til engelsk; arabisk, hebraisk og syrisk leses fra høyre mot venstre.
 - **Opplesing**: stemme, fart, og om den skal fortsette til neste kapittel eller dagboknotat.
 - **Stille tid**: en daglig påminnelse.
 - **Synkronisering**: tilkobling til datamaskinen din.

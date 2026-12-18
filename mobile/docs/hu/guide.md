@@ -1,4 +1,4 @@
-<!-- source: guide.md b0d0143d1691 -->
+<!-- source: guide.md 16434a899115 -->
 
 # A Two-edged Sword a telefonján
 
@@ -233,7 +233,7 @@ Fekvő helyzetű táblagépen fa formájában jelenik meg, a Bibliák között v
 ## Beállítások
 
 - **Megjelenés**: téma, nyelv, olvasási betűtípus és méret, Jézus szavai pirosan, valamint az igeszámok másoláskor.
-- **Nyelv**: az alkalmazás a telefon nyelvét követi, amíg másikat nem választ. Az angolon kívül ötvenöt nyelv; az arab, a héber és a szír jobbról balra olvasható.
+- **Nyelv**: az alkalmazás a telefon nyelvét követi, amíg másikat nem választ. Az angolon kívül ötvennégy nyelv; az arab, a héber és a szír jobbról balra olvasható.
 - **Hallgatás**: hang, sebesség, és hogy a következő fejezettel vagy naplóbejegyzéssel folytassa-e.
 - **Csendes idő**: napi emlékeztető.
 - **Szinkronizálás**: párosítás a számítógépével.

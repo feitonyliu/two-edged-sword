@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Funkcje
 
@@ -93,7 +93,7 @@ W systemie Windows działa tak samo, z wyjątkiem:
 
 ## Języki
 
-- **Język** w [Ustawieniach](app:settings#appearance) przełącza interfejs między angielskim a pięćdziesięcioma pięcioma innymi językami. Każdy jest wymieniony we własnym piśmie: Español, 简体中文, العربية, עברית.
+- **Język** w [Ustawieniach](app:settings#appearance) przełącza interfejs między angielskim a pięćdziesięcioma czterema innymi językami. Każdy jest wymieniony we własnym piśmie: Español, 简体中文, العربية, עברית.
 - Wszystkie są w pełni przetłumaczone, ale większości nie przeczytał jeszcze w całości ktoś, kto mówi w danym języku, więc niektóre sformułowania mogą być dziwne lub błędne. Menu oznacza je jako „jeszcze niesprawdzone”.
 - Nazwy ksiąg na pasku bocznym, w czytniku i w oknach wyboru są pokazywane w języku interfejsu: 創世記 po japońsku, Бытие po rosyjsku.
 - Zmiana języka przełącza też domyślny przekład na najpopularniejszą Biblię w tym języku, jeśli masz ją w bibliotece.

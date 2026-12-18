@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Fonksyonalite
 
@@ -93,7 +93,7 @@ Li mache menm jan sou Windows, eksepte:
 
 ## Lang
 
-- **Lang**, nan [Paramèt](app:settings#appearance), chanje lang entèfas la ant angle ak senkannsenk lòt lang. Chak lang parèt nan pwòp ekriti li: Español, 简体中文, العربية, עברית.
+- **Lang**, nan [Paramèt](app:settings#appearance), chanje lang entèfas la ant angle ak senkannkat lòt lang. Chak lang parèt nan pwòp ekriti li: Español, 简体中文, العربية, עברית.
 - Yo tout tradwi nèt, men pifò poko gen yon moun ki pale lang nan ki li yo de bout an bout, kidonk kèk mo ka sanble dwòl oswa pa kòrèk. Meni an make yo "poko verifye".
 - Non liv yo nan ba bò kote a, nan lektè a ak nan seleksyon yo parèt nan lang entèfas la: 創世記 an japonè, Бытие an ris.
 - Lè ou chanje lang, tradiksyon default la chanje tou pou Bib yo plis itilize nan lang sa a, si bibliyotèk ou genyen l.

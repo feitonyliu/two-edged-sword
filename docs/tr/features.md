@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Özellikler
 
@@ -93,7 +93,7 @@ Windows'ta da aynı şekilde çalışır; şunlar dışında:
 
 ## Diller
 
-- [Ayarlar](app:settings#appearance)'daki **Dil**, arayüzü İngilizce ile elli beş başka dil arasında değiştirir. Her biri kendi yazısıyla listelenir: Español, 简体中文, العربية, עברית.
+- [Ayarlar](app:settings#appearance)'daki **Dil**, arayüzü İngilizce ile elli dört başka dil arasında değiştirir. Her biri kendi yazısıyla listelenir: Español, 简体中文, العربية, עברית.
 - Hepsi tamamen çevrilmiştir, ancak çoğu henüz o dili konuşan biri tarafından baştan sona okunmamıştır; bu yüzden bazı ifadeler tuhaf veya yanlış olabilir. Menü bunları "henüz denetlenmedi" olarak işaretler.
 - Kenar çubuğundaki, okuyucudaki ve seçicilerdeki kitap adları arayüz dilinde görünür: Japoncada 創世記, Rusçada Бытие.
 - Dili değiştirmek, kütüphanenizde varsa varsayılan çeviriyi de o dilde en çok kullanılan Kutsal Kitaba çevirir.

@@ -749,7 +749,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
   if (getLang() !== settings.language) setLang(settings.language);
   useEffect(() => {
     // Rust needs the tag too: tray reminders and update notices are worded there (src-tauri/src/i18n.rs).
-    void invoke("set_language", { lang: settings.language }).catch(() => {});
+    void invoke("set_language", { lang: getLang() }).catch(() => {}); // a hidden language is English
   }, [settings.language]);
   useEffect(() => {
     document.documentElement.classList.toggle("hide-hl", settings.showHighlights === false);

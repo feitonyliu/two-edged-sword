@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Karakteristika
 
@@ -93,7 +93,7 @@ Punon njësoj në Windows, përveç:
 
 ## Gjuhët
 
-- **Gjuha**, te [Cilësimet](app:settings#appearance), e ndërron ndërfaqen midis anglishtes dhe pesëdhjetë e pesë gjuhëve të tjera. Secila renditet me shkrimin e vet: Español, 简体中文, العربية, עברית.
+- **Gjuha**, te [Cilësimet](app:settings#appearance), e ndërron ndërfaqen midis anglishtes dhe pesëdhjetë e katër gjuhëve të tjera. Secila renditet me shkrimin e vet: Español, 简体中文, العربية, עברית.
 - Të gjitha janë përkthyer plotësisht, por shumicën ende nuk e ka lexuar nga fillimi në fund dikush që e flet gjuhën, ndaj disa shprehje mund të jenë të çuditshme ose të gabuara. Menuja i shënon ato "ende e pakontrolluar".
 - Emrat e librave në shiritin anësor, në lexues dhe në përzgjedhës shfaqen në gjuhën e ndërfaqes: 創世記 në japonisht, Бытие në rusisht.
 - Ndërrimi i gjuhës e ndërron edhe përkthimin e parazgjedhur me Biblën më të përdorur të asaj gjuhe, kur libraria juaj ka një të tillë.

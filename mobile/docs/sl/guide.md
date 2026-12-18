@@ -1,4 +1,4 @@
-<!-- source: guide.md b0d0143d1691 -->
+<!-- source: guide.md 16434a899115 -->
 
 # Two-edged Sword na vašem telefonu
 
@@ -233,7 +233,7 @@ Na tablici, obrnjeni vodoravno, je to drevo s črtami med Biblijami. Tapnite kar
 ## Nastavitve
 
 - **Videz**: tema, jezik, pisava in velikost za branje, Jezusove besede v rdeči in številke verzov pri kopiranju.
-- **Jezik**: aplikacija sledi jeziku vašega telefona, dokler ne izberete drugega. Poleg angleščine petinpetdeset jezikov; arabščina, hebrejščina in sirščina se berejo od desne proti levi.
+- **Jezik**: aplikacija sledi jeziku vašega telefona, dokler ne izberete drugega. Poleg angleščine štiriinpetdeset jezikov; arabščina, hebrejščina in sirščina se berejo od desne proti levi.
 - **Poslušanje**: glas, hitrost in ali naj nadaljuje v naslednje poglavje ali dnevniški vnos.
 - **Tihi čas**: dnevno opozorilo.
 - **Sinhronizacija**: seznanjanje z računalnikom.

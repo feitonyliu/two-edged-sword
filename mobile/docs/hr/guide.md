@@ -1,4 +1,4 @@
-<!-- source: guide.md b0d0143d1691 -->
+<!-- source: guide.md 16434a899115 -->
 
 # Two-edged Sword na tvojem telefonu
 
@@ -233,7 +233,7 @@ Na tabletu okrenutom položeno to je stablo s linijama između Biblija. Dodirni 
 ## Postavke
 
 - **Izgled**: tema, jezik, font i veličina za čitanje, Isusove riječi crvenom bojom i brojevi redaka pri kopiranju.
-- **Jezik**: aplikacija prati jezik tvojeg telefona dok ne odabereš drugi. Pedeset i pet jezika osim engleskog; arapski, hebrejski i sirski čitaju se zdesna nalijevo.
+- **Jezik**: aplikacija prati jezik tvojeg telefona dok ne odabereš drugi. Pedeset i četiri jezika osim engleskog; arapski, hebrejski i sirski čitaju se zdesna nalijevo.
 - **Slušanje**: glas, brzina i treba li nastaviti na sljedeće poglavlje ili unos u dnevniku.
 - **Tiho vrijeme**: dnevni podsjetnik.
 - **Sinkronizacija**: uparivanje s tvojim računalom.

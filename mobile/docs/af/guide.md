@@ -1,4 +1,4 @@
-<!-- source: guide.md b0d0143d1691 -->
+<!-- source: guide.md 16434a899115 -->
 
 # Two-edged Sword op jou foon
 
@@ -233,7 +233,7 @@ Op 'n tablet wat dwars gehou word, is dit 'n boom met lyne tussen Bybels. Tik 'n
 ## Instellings
 
 - **Voorkoms**: tema, taal, leeslettertipe en -grootte, woorde van Jesus in rooi, en versnommers wanneer jy kopieer.
-- **Taal**: die program volg jou foon se taal totdat jy 'n ander kies. Vyf-en-vyftig tale behalwe Engels; Arabies, Hebreeus en Siries lees van regs na links.
+- **Taal**: die program volg jou foon se taal totdat jy 'n ander kies. Vier-en-vyftig tale behalwe Engels; Arabies, Hebreeus en Siries lees van regs na links.
 - **Luister**: stem, spoed, en of dit na die volgende hoofstuk of joernaalinskrywing moet voortgaan.
 - **Stiltetyd**: 'n daaglikse herinnering.
 - **Sinkronisasie**: koppeling met jou rekenaar.

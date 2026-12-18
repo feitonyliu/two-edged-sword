@@ -1,4 +1,4 @@
-<!-- source: guide.md b0d0143d1691 -->
+<!-- source: guide.md 16434a899115 -->
 
 # Two-edged Sword trên điện thoại của bạn
 
@@ -233,7 +233,7 @@ Trên máy tính bảng xoay ngang, đây là một cây với các đường n�
 ## Cài đặt
 
 - **Giao diện**: chủ đề, ngôn ngữ, phông chữ và cỡ chữ khi đọc, lời của Chúa Giê-xu bằng chữ đỏ, và số câu khi sao chép.
-- **Ngôn ngữ**: ứng dụng theo ngôn ngữ của điện thoại cho đến khi bạn chọn ngôn ngữ khác. Có năm mươi lăm ngôn ngữ ngoài tiếng Anh; tiếng Ả Rập, Hê-bơ-rơ và Sy-ri đọc từ phải sang trái.
+- **Ngôn ngữ**: ứng dụng theo ngôn ngữ của điện thoại cho đến khi bạn chọn ngôn ngữ khác. Có năm mươi tư ngôn ngữ ngoài tiếng Anh; tiếng Ả Rập, Hê-bơ-rơ và Sy-ri đọc từ phải sang trái.
 - **Nghe**: giọng đọc, tốc độ, và có đọc tiếp sang chương hoặc mục nhật ký sau hay không.
 - **Thời gian tĩnh nguyện**: lời nhắc mỗi ngày.
 - **Đồng bộ**: ghép nối với máy tính của bạn.

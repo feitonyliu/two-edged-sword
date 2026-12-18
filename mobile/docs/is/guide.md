@@ -1,4 +1,4 @@
-<!-- source: guide.md b0d0143d1691 -->
+<!-- source: guide.md 16434a899115 -->
 
 # Two-edged Sword í símanum þínum
 
@@ -233,7 +233,7 @@ Einingar sem bætt hefur verið við eru merktar **Bætt við**. Eining með sam
 ## Stillingar
 
 - **Útlit**: þema, tungumál, letur og stærð í lestri, orð Jesú á rauðu, og versatölur við afritun.
-- **Tungumál**: forritið fylgir tungumáli símans þar til þú velur annað. Fimmtíu og fimm tungumál auk ensku; arabíska, hebreska og sýrlenska eru lesnar frá hægri til vinstri.
+- **Tungumál**: forritið fylgir tungumáli símans þar til þú velur annað. Fimmtíu og fjögur tungumál auk ensku; arabíska, hebreska og sýrlenska eru lesnar frá hægri til vinstri.
 - **Hlustun**: talsrödd, hraði, og hvort halda eigi áfram í næsta kafla eða næstu dagbókarfærslu.
 - **Kyrrðartími**: dagleg áminning.
 - **Samstilling**: pörun við tölvuna þína.

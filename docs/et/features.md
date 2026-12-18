@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Võimalused
 
@@ -93,7 +93,7 @@ Windowsis töötab kõik samamoodi, välja arvatud:
 
 ## Keeled
 
-- [Seadetes](app:settings#appearance) olev **Keel** vahetab liidese keele inglise ja viiekümne viie muu keele vahel. Iga keel on loetletud tema enda kirjas: Español, 简体中文, العربية, עברית.
+- [Seadetes](app:settings#appearance) olev **Keel** vahetab liidese keele inglise ja viiekümne nelja muu keele vahel. Iga keel on loetletud tema enda kirjas: Español, 简体中文, العربية, עברית.
 - Kõik need on täielikult tõlgitud, kuid enamikku pole veel keegi, kes seda keelt räägib, läbi lugenud, nii et mõni sõnastus võib olla veider või vale. Menüü märgib need sõnadega „veel kontrollimata“.
 - Raamatute nimed külgribal, lugejas ja valijates on liidese keeles: jaapani keeles 創世記, vene keeles Бытие.
 - Keele vahetamine vahetab ka vaikimisi tõlke selle keele enim kasutatud Piibli vastu, kui see sinu kogus on.

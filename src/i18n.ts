@@ -72,7 +72,7 @@ export type Lang =
  *  low-resource enough that a machine translation of context-free UI fragments would be worse
  *  than English, and the last four were dropped as not worth finishing. All nine fall back to
  *  English (missing dicts fall back by design); their Bibles and books are unaffected. */
-export const LANGS: { id: Lang; label: string }[] = [
+const ALL_LANGS: { id: Lang; label: string }[] = [
   { id: "en", label: "English" },
   { id: "af", label: "Afrikaans" },
   { id: "da", label: "Dansk" },
@@ -131,6 +131,13 @@ export const LANGS: { id: Lang; label: string }[] = [
   { id: "ko", label: "한국어" },
 ];
 
+/** Languages left out of the menus for now, their translations kept: Cherokee's dictionary is
+ *  mostly filler words until a speaker can redo it. A saved choice of one shows English. */
+const HIDDEN: Lang[] = ["chr"];
+
+/** The languages offered in the menus (ALL_LANGS without HIDDEN). */
+export const LANGS = ALL_LANGS.filter((l) => !HIDDEN.includes(l.id));
+
 /** Languages whose dictionary someone who speaks the language has read through, and who: the
  *  language menu marks every other translation as not yet checked. Add a language here once a
  *  speaker has checked it, with their name or handle as they'd like it shown
@@ -159,6 +166,7 @@ export const intlLocale = () => current;
 /** Switch the interface language: page lang/dir (RTL flips the layout), the mirror that lets the
  *  next launch start in the right direction before settings load, and a re-render of every useT(). */
 export function setLang(l: Lang) {
+  if (HIDDEN.includes(l)) l = "en";
   if (l === current) return;
   current = l;
   applyTo(l);

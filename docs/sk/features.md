@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Funkcie
 
@@ -93,7 +93,7 @@ Vo Windows to funguje rovnako, okrem tohto:
 
 ## Jazyky
 
-- **Jazyk** v [Nastaveniach](app:settings#appearance) prepína rozhranie medzi angličtinou a päťdesiatimi piatimi ďalšími jazykmi. Každý je uvedený vo vlastnom písme: Español, 简体中文, العربية, עברית.
+- **Jazyk** v [Nastaveniach](app:settings#appearance) prepína rozhranie medzi angličtinou a päťdesiatimi štyrmi ďalšími jazykmi. Každý je uvedený vo vlastnom písme: Español, 简体中文, العربية, עברית.
 - Všetky sú preložené úplne, ale väčšinu ešte neprečítal človek, ktorý daným jazykom hovorí, takže niektoré formulácie môžu byť zvláštne alebo nesprávne. Ponuka ich označuje ako „zatiaľ neskontrolované“.
 - Názvy kníh v bočnom paneli, v čítačke a vo výberoch sa zobrazujú v jazyku rozhrania: 創世記 v japončine, Бытие v ruštine.
 - Zmena jazyka prepne aj predvolený preklad na najpoužívanejšiu Bibliu daného jazyka, ak ju tvoja knižnica má.

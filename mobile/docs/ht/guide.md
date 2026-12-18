@@ -1,4 +1,4 @@
-<!-- source: guide.md b0d0143d1691 -->
+<!-- source: guide.md 16434a899115 -->
 
 # Two-edged Sword sou telefòn ou
 
@@ -233,7 +233,7 @@ Sou yon tablèt ou kenbe sou kote, se yon pyebwa ak liy ant Bib yo. Touche yon k
 ## Paramèt
 
 - **Aparans**: tèm, lang, polis lekti ak gwosè, pawòl Jezi an wouj, ak nimewo vèsè lè w ap kopye.
-- **Lang**: aplikasyon an swiv lang telefòn ou jiskaske ou chwazi yon lòt. Senkannsenk lang anplis anglè; arab, ebre ak siryak li de dwat a goch.
+- **Lang**: aplikasyon an swiv lang telefòn ou jiskaske ou chwazi yon lòt. Senkannkat lang anplis anglè; arab, ebre ak siryak li de dwat a goch.
 - **Koute**: vwa, vitès, epi si pou kontinye nan pwochen chapit la oswa pwochen antre jounal la.
 - **Tan kalm**: yon rapèl chak jou.
 - **Senkronizasyon**: pè ak òdinatè ou.

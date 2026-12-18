@@ -93,7 +93,7 @@ It works the same on Windows, except:
 
 ## Languages
 
-- **Language**, in [Settings](app:settings#appearance), switches the interface between English and fifty-five other languages. Each is listed in its own script: Español, 简体中文, العربية, עברית.
+- **Language**, in [Settings](app:settings#appearance), switches the interface between English and fifty-four other languages. Each is listed in its own script: Español, 简体中文, العربية, עברית.
 - All of them are fully translated, but most haven't yet been read through by someone who speaks the language, so some wording may be odd or wrong. The menu marks those "not yet checked".
 - Book names in the sidebar, the reader and the pickers show in the interface language: 創世記 in Japanese, Бытие in Russian.
 - Changing language also switches the default translation to that language's most-used Bible, when your library has one.

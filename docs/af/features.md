@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Kenmerke
 
@@ -93,7 +93,7 @@ Dit werk op Windows dieselfde, behalwe:
 
 ## Tale
 
-- **Taal**, in [Instellings](app:settings#appearance), wissel die koppelvlak tussen Engels en vyf-en-vyftig ander tale. Elkeen word in sy eie skrif gelys: Español, 简体中文, العربية, עברית.
+- **Taal**, in [Instellings](app:settings#appearance), wissel die koppelvlak tussen Engels en vier-en-vyftig ander tale. Elkeen word in sy eie skrif gelys: Español, 简体中文, العربية, עברית.
 - Almal is volledig vertaal, maar die meeste is nog nie deur iemand wat die taal praat deurgelees nie, dus kan sommige bewoording vreemd of verkeerd wees. Die kieslys merk dié as "nog nie nagegaan nie".
 - Boekname in die kantbalk, die leser en die kiesers verskyn in die koppelvlaktaal: 創世記 in Japannees, Бытие in Russies.
 - As jy die taal verander, wissel die verstekvertaling ook na daardie taal se mees gebruikte Bybel, as jou biblioteek een het.

@@ -1,4 +1,4 @@
-<!-- source: guide.md b0d0143d1691 -->
+<!-- source: guide.md 16434a899115 -->
 
 # Two-edged Sword en tu teléfono
 
@@ -233,7 +233,7 @@ En una tableta en horizontal es un árbol con líneas entre las Biblias. Toca un
 ## Ajustes
 
 - **Apariencia**: tema, idioma, fuente y tamaño de lectura, palabras de Jesús en rojo y números de versículo al copiar.
-- **Idioma**: la app sigue el idioma de tu teléfono hasta que elijas otro. Cincuenta y cinco idiomas además del inglés; el árabe, el hebreo y el siríaco se leen de derecha a izquierda.
+- **Idioma**: la app sigue el idioma de tu teléfono hasta que elijas otro. Cincuenta y cuatro idiomas además del inglés; el árabe, el hebreo y el siríaco se leen de derecha a izquierda.
 - **Escucha**: voz, velocidad y si seguir con el capítulo o la entrada del diario siguiente.
 - **Tiempo a solas**: un recordatorio diario.
 - **Sincronización**: el emparejamiento con tu equipo.

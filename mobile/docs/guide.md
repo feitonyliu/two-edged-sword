@@ -231,7 +231,7 @@ On a tablet held sideways it's a tree with lines between Bibles. Tap a card to l
 ## Settings
 
 - **Appearance**: theme, language, reading font and size, words of Jesus in red, and verse numbers when copying.
-- **Language**: the app follows your phone's language until you choose another. Fifty-five languages besides English; Arabic, Hebrew and Syriac read right to left.
+- **Language**: the app follows your phone's language until you choose another. Fifty-four languages besides English; Arabic, Hebrew and Syriac read right to left.
 - **Listening**: voice, speed, and whether to go on to the next chapter or journal entry.
 - **Quiet time**: a daily reminder.
 - **Sync**: pairing with your computer.

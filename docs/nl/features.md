@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Functies
 
@@ -93,7 +93,7 @@ Op Windows werkt alles hetzelfde, behalve:
 
 ## Talen
 
-- **Taal**, in [Instellingen](app:settings#appearance), zet de interface in het Engels of in een van vijfenvijftig andere talen. Elke taal staat in haar eigen schrift in de lijst: Español, 简体中文, العربية, עברית.
+- **Taal**, in [Instellingen](app:settings#appearance), zet de interface in het Engels of in een van vierenvijftig andere talen. Elke taal staat in haar eigen schrift in de lijst: Español, 简体中文, العربية, עברית.
 - Alle talen zijn volledig vertaald, maar de meeste zijn nog niet nagelezen door iemand die de taal spreekt, dus sommige formuleringen kunnen vreemd of fout zijn. Het menu markeert die met "nog niet nagekeken".
 - Boeknamen in de zijbalk, de lezer en de kiezers verschijnen in de taal van de interface: 創世記 in het Japans, Бытие in het Russisch.
 - Een andere taal kiezen zet ook de standaardvertaling op de meest gebruikte bijbel in die taal, als uw bibliotheek er een heeft.

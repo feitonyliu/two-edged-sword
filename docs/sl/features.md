@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Funkcije
 
@@ -93,7 +93,7 @@ V sistemu Windows deluje enako, razen:
 
 ## Jeziki
 
-- **Jezik** v [Nastavitvah](app:settings#appearance) preklopi vmesnik med angleščino in petinpetdesetimi drugimi jeziki. Vsak je naveden v svoji pisavi: Español, 简体中文, العربية, עברית.
+- **Jezik** v [Nastavitvah](app:settings#appearance) preklopi vmesnik med angleščino in štiriinpetdesetimi drugimi jeziki. Vsak je naveden v svoji pisavi: Español, 简体中文, العربية, עברית.
 - Vsi so v celoti prevedeni, vendar jih večine še ni prebral nekdo, ki jezik govori, zato je lahko kakšna beseda nenavadna ali napačna. Meni jih označi z »še ni preverjeno«.
 - Imena knjig v stranski vrstici, bralniku in izbiralnikih so prikazana v jeziku vmesnika: 創世記 v japonščini, Бытие v ruščini.
 - Ob menjavi jezika se privzeti prevod preklopi na najbolj razširjeno Biblijo v tem jeziku, če jo vaša knjižnica ima.

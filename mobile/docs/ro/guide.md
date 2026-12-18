@@ -1,4 +1,4 @@
-<!-- source: guide.md b0d0143d1691 -->
+<!-- source: guide.md 16434a899115 -->
 
 # Two-edged Sword pe telefon
 
@@ -233,7 +233,7 @@ Pe o tabletă ținută orizontal este un arbore cu linii între Biblii. Atingeț
 ## Setări
 
 - **Aspect**: tema, limba, fontul și mărimea textului, cuvintele lui Isus cu roșu și numerele versetelor la copiere.
-- **Limbă**: aplicația urmează limba telefonului până alegeți alta. Cincizeci și cinci de limbi pe lângă engleză; araba, ebraica și siriaca se citesc de la dreapta la stânga.
+- **Limbă**: aplicația urmează limba telefonului până alegeți alta. Cincizeci și patru de limbi pe lângă engleză; araba, ebraica și siriaca se citesc de la dreapta la stânga.
 - **Ascultare**: vocea, viteza și dacă se trece la capitolul sau intrarea de jurnal următoare.
 - **Timp de liniște**: un memento zilnic.
 - **Sincronizare**: asocierea cu calculatorul.

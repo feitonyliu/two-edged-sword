@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Mga Feature
 
@@ -93,7 +93,7 @@ Pareho itong gumagana sa Windows, maliban sa:
 
 ## Mga wika
 
-- Ang **Wika**, sa [Mga Setting](app:settings#appearance), ay naglilipat ng interface sa pagitan ng Ingles at limampu't limang iba pang wika. Nakalista ang bawat isa sa sarili nitong sulat: Español, 简体中文, العربية, עברית.
+- Ang **Wika**, sa [Mga Setting](app:settings#appearance), ay naglilipat ng interface sa pagitan ng Ingles at limampu't apat na iba pang wika. Nakalista ang bawat isa sa sarili nitong sulat: Español, 简体中文, العربية, עברית.
 - Buong naisalin ang lahat ng ito, pero karamihan ay hindi pa nababasa nang buo ng isang nagsasalita ng wika, kaya maaaring may kakaiba o maling pananalita. Minamarkahan ng menu ang mga iyon na "hindi pa nasusuri".
 - Ipinapakita sa wika ng interface ang mga pangalan ng aklat sa sidebar, sa reader at sa mga picker: 創世記 sa Hapones, Бытие sa Ruso.
 - Kapag nagpalit ng wika, napapalitan din ang default na salin ng pinakaginagamit na Bibliya sa wikang iyon, kung mayroon nito ang inyong aklatan.

@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Funcții
 
@@ -93,7 +93,7 @@ Funcționează la fel pe Windows, cu excepția:
 
 ## Limbi
 
-- **Limbă**, în [Setări](app:settings#appearance), comută interfața între engleză și alte cincizeci și cinci de limbi. Fiecare apare în propria scriere: Español, 简体中文, العربية, עברית.
+- **Limbă**, în [Setări](app:settings#appearance), comută interfața între engleză și alte cincizeci și patru de limbi. Fiecare apare în propria scriere: Español, 简体中文, العربية, עברית.
 - Toate sunt traduse complet, dar cele mai multe nu au fost încă citite de cineva care vorbește limba, așa că unele formulări pot fi ciudate sau greșite. Meniul le marchează ca „încă neverificată”.
 - Numele cărților din bara laterală, din cititor și din selectoare apar în limba interfeței: 創世記 în japoneză, Бытие în rusă.
 - Schimbarea limbii comută și traducerea implicită la Biblia cea mai folosită în acea limbă, dacă biblioteca dumneavoastră are una.

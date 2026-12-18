@@ -1,4 +1,4 @@
-<!-- source: guide.md b0d0143d1691 -->
+<!-- source: guide.md 16434a899115 -->
 
 # Two-edged Sword sinu telefonis
 
@@ -233,7 +233,7 @@ Külili hoitud tahvelarvutis on see puu, mille Piibleid ühendavad jooned. Puudu
 ## Seaded
 
 - **Välimus**: teema, keel, lugemise font ja suurus, Jeesuse sõnad punaselt ning salminumbrid kopeerimisel.
-- **Keel**: rakendus järgib sinu telefoni keelt, kuni valid mõne teise. Lisaks inglise keelele viiskümmend viis keelt; araabia, heebrea ja süüria keelt loetakse paremalt vasakule.
+- **Keel**: rakendus järgib sinu telefoni keelt, kuni valid mõne teise. Lisaks inglise keelele viiskümmend neli keelt; araabia, heebrea ja süüria keelt loetakse paremalt vasakule.
 - **Kuulamine**: hääl, kiirus ja kas jätkata järgmise peatüki või päevikukirjega.
 - **Vaikne aeg**: igapäevane meeldetuletus.
 - **Sünkroonimine**: arvutiga paari seadmine.

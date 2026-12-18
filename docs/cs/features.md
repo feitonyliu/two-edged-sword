@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Funkce
 
@@ -93,7 +93,7 @@ Ve Windows vše funguje stejně, až na tyto rozdíly:
 
 ## Jazyky
 
-- **Jazyk** v [Nastavení](app:settings#appearance) přepíná rozhraní mezi angličtinou a padesáti pěti dalšími jazyky. Každý je uveden ve svém vlastním písmu: Español, 简体中文, العربية, עברית.
+- **Jazyk** v [Nastavení](app:settings#appearance) přepíná rozhraní mezi angličtinou a padesáti čtyřmi dalšími jazyky. Každý je uveden ve svém vlastním písmu: Español, 简体中文, العربية, עברית.
 - Všechny jsou přeložené celé, ale většinu zatím nepřečetl rodilý mluvčí, takže některé formulace mohou být zvláštní nebo chybné. Nabídka je označuje „zatím nezkontrolováno“.
 - Názvy biblických knih v postranním panelu, ve čtečce a ve výběrech se zobrazují v jazyce rozhraní: 創世記 v japonštině, Бытие v ruštině.
 - Změna jazyka přepne i výchozí překlad na nejpoužívanější Bibli daného jazyka, pokud ji ve své knihovně máte.

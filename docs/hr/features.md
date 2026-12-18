@@ -1,4 +1,4 @@
-<!-- source: features.md 0b09581db77f -->
+<!-- source: features.md 175e0fff69f9 -->
 
 # Značajke
 
@@ -93,7 +93,7 @@ Na Windowsima radi jednako, osim ovoga:
 
 ## Jezici
 
-- **Jezik**, u [Postavkama](app:settings#appearance), prebacuje sučelje između engleskog i pedeset pet drugih jezika. Svaki je naveden u vlastitom pismu: Español, 简体中文, العربية, עברית.
+- **Jezik**, u [Postavkama](app:settings#appearance), prebacuje sučelje između engleskog i pedeset četiri druga jezika. Svaki je naveden u vlastitom pismu: Español, 简体中文, العربية, עברית.
 - Svi su potpuno prevedeni, ali većinu još nije pročitao netko tko govori taj jezik, pa neki izrazi mogu biti neobični ili pogrešni. Izbornik takve označava s „još nije provjereno”.
 - Nazivi knjiga u bočnoj traci, čitaču i izbornicima prikazuju se na jeziku sučelja: 創世記 na japanskom, Бытие na ruskom.
 - Promjena jezika prebacuje i zadani prijevod na najkorišteniju Bibliju tog jezika, ako je tvoja knjižnica ima.
