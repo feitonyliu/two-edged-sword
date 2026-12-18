@@ -338,49 +338,24 @@ export function AboutTab({ m, kind }: { m: ModuleInfo | undefined; kind: "Bible"
   );
 }
 
-/** The module chips above an article: a shelf that scrolls at a height the user drags (the handle
- *  under it), remembered in settings, so the article below gets the rest of the pane. */
+/** The module chips above an article: as tall as they need, up to about three rows, then scrolling,
+ *  so the article below gets the rest of the pane. */
 function ChipShelf({ children }: { children: ReactNode }) {
-  const app = useApp();
-  const [drag, setDrag] = useState<number | null>(null);
-  const h = Math.max(40, drag ?? app.settings.studyChipsH);
-  const clamp = (n: number) => Math.round(Math.min(Math.max(n, 40), window.innerHeight * 0.6));
-  const start = (e: React.PointerEvent) => {
-    e.preventDefault();
-    const y0 = e.clientY;
-    const h0 = h;
-    const move = (ev: PointerEvent) => setDrag(clamp(h0 + ev.clientY - y0));
-    const up = (ev: PointerEvent) => {
-      window.removeEventListener("pointermove", move);
-      window.removeEventListener("pointerup", up);
-      setDrag(null);
-      app.set({ studyChipsH: clamp(h0 + ev.clientY - y0) });
-    };
-    window.addEventListener("pointermove", move);
-    window.addEventListener("pointerup", up);
-  };
   return (
-    <>
-      <div
-        style={{
-          height: h,
-          flexShrink: 0,
-          overflowY: "auto",
-          display: "flex",
-          gap: 6,
-          padding: "10px 18px 0",
-          alignContent: "start",
-          flexWrap: "wrap",
-        }}
-      >
-        {children}
-      </div>
-      <div
-        onPointerDown={start}
-        title={t("Drag to resize the module list")}
-        style={{ height: 8, margin: "2px 18px", borderRadius: 4, cursor: "row-resize", background: "var(--border)", flexShrink: 0 }}
-      />
-    </>
+    <div
+      style={{
+        maxHeight: 112,
+        flexShrink: 0,
+        overflowY: "auto",
+        display: "flex",
+        gap: 6,
+        padding: "10px 18px 8px",
+        alignContent: "start",
+        flexWrap: "wrap",
+      }}
+    >
+      {children}
+    </div>
   );
 }
 

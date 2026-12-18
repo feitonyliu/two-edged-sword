@@ -23,7 +23,7 @@ The screensaver and lock don't come on while [Read](app:read) or [Compare](app:c
 - **Ask**: questions about the verse or chapter ([Ask](ask.md)).
 - **ⓘ About**: the Bible you're reading: its edition, where it comes from and its terms, with its cover. Click the cover to see it full screen.
 
-Drag the grip at the pane's edge to make it wider or narrower. Drag the line under the commentary or dictionary buttons to give the text more room.
+Drag the grip at the pane's edge to make it wider or narrower.
 
 <a href="images/index.md#reading"><picture><source media="(prefers-color-scheme: dark)" srcset="images/maps-place-dark.png"><img alt="John 4 beside the Maps tab, Capernaum clicked: its verses in each Gospel" src="images/maps-place-light.png"></picture></a>
 

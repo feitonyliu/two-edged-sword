@@ -91,8 +91,6 @@ export interface Settings {
   favBibles: string[];
   hiddenBibles: string[];
   commentaryOrder: string[];
-  /** Height in px of the module-chip shelf in the study pane, set by dragging the handle under it. */
-  studyChipsH: number;
   /** Width in px of the study pane, set by dragging the grip at its edge. */
   studyW: number;
   /** The cross-references shown under the commentary (a module in `xrefs`): "" for the first. */
@@ -184,7 +182,6 @@ const DEFAULTS: Settings = {
   favBibles: [],
   hiddenBibles: [],
   commentaryOrder: COMMENTARY_ORDER,
-  studyChipsH: 120,
   studyW: 520,
   crossRefs: "",
   dictionaryOrder: DICTIONARY_ORDER,
