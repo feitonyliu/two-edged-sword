@@ -15,7 +15,7 @@ const nb: Record<keyof typeof en, Entry> = {
   "(for “{name}”). It works for 2 minutes, while this is open.": "(for “{name}”). Den er gyldig i 2 minutter, så lenge dette er åpent.",
   "+{n} more": "+{n} til",
   "3 chapters a day · Proverbs by the date · the rest in order, round and round":
-    "3 kapitler om dagen · Ordsprikene etter datoen · resten i rekkefølge, om og om igjen",
+    "3 kapitler om dagen · Ordspråkene etter datoen · resten i rekkefølge, om og om igjen",
   "365 days of similar length": "365 dager av omtrent lik lengde",
   "89 days": "89 dager",
   "90 days of similar length": "90 dager av omtrent lik lengde",
@@ -487,7 +487,7 @@ const nb: Record<keyof typeof en, Entry> = {
   "In picker": "I velgeren",
   "In the KJV": "I KJV",
   "In the Psalm, Proverb and one more plan, Proverbs always follows the date and the Psalm and other chapter simply wait for you, so it never falls behind.":
-    "I planen Salme, ordtak og én til følger Ordsprikene alltid datoen, mens salmen og det andre kapittelet bare venter på deg, så planen aldri kommer bakpå.",
+    "I planen Salme, ordtak og én til følger Ordspråkene alltid datoen, mens salmen og det andre kapittelet bare venter på deg, så planen aldri kommer bakpå.",
   "In the phone app, go to More › Settings › Sync and enter":
     "I telefonappen går du til Mer › Innstillinger › Synkronisering og skriver inn",
   "In your library": "I biblioteket ditt",
@@ -1116,7 +1116,7 @@ const nb: Record<keyof typeof en, Entry> = {
   "This is the first step": "Dette er det første steget",
   "This week": "Denne uken",
   "Three chapters a day. Proverbs follows the date. Psalms and the other chapter carry on in order and start again at the beginning when they run out.":
-    "Tre kapitler om dagen. Ordsprikene følger datoen. Salmer og det andre kapittelet går i sin rekkefølge og begynner forfra når de er slutt.",
+    "Tre kapitler om dagen. Ordspråkene følger datoen. Salmer og det andre kapittelet går i sin rekkefølge og begynner forfra når de er slutt.",
   "Through the Bible": "Gjennom Bibelen",
   Thu: "Tor",
   "Tick a point when God answers it. It comes here, with the day, to look back on.":

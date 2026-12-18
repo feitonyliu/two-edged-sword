@@ -34,7 +34,7 @@ Klikni bilo koju riječ za njezin grčki ili hebrejski izvornik, kako je KJV pre
 - **U Bibliji bez Strongovih brojeva** riječ se traži u istom retku KJV-a. Kad je ondje nema, vidiš riječi iz kojih je KJV najčešće prevodi.
 - **Bilo gdje drugdje** vidiš grčke i hebrejske riječi iz kojih je KJV najčešće prevodi.
 - **Pretraga** pronalazi riječ u Bibliji.
-- **Preučavanje riječi** otvara broj riječi u [Preučavanju riječi](study.md#word-study). Za pretpostavljenu riječ navodi grčke i hebrejske riječi između kojih biraš.
+- **Proučavanje riječi** otvara broj riječi u [Proučavanju riječi](study.md#word-study). Za pretpostavljenu riječ navodi grčke i hebrejske riječi između kojih biraš.
 - **Rječnik** traži riječ u tvojim rječnicima.
 - **Pitaj** pita pomoćnika što riječ ovdje znači ([Pitaj](ask.md)).
 

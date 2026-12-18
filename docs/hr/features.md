@@ -13,7 +13,7 @@ Aplikacija za proučavanje Biblije za macOS i Windows, za čitanje Biblija, kome
 | [Uvod](getting-started.md) | Vodiči korak po korak kroz sve što aplikacija radi |
 | [Upute](https://two-edged-sword.davies.co.za/tutorials/) | Na web-stranici: pet uputa, svaka je jedan stvaran zadatak sa slikom za svaki korak |
 | [Čitanje](reading.md) | Čitanje uz okno za proučavanje, knjige i razmišljanja, Slušaj, pjesme za poglavlje |
-| [Proučavanje](study.md) | Usporedba prijevoda, Pretraga, Preučavanje riječi |
+| [Proučavanje](study.md) | Usporedba prijevoda, Pretraga, Proučavanje riječi |
 | [Prijevodi i rukopisi](manuscripts.md) | Razlike u odnosu na KJV, grčki i hebrejski, Povijest KJV-a, targumi i Talmud |
 | [Dnevnik](journal.md) | Unosi povezani s recima, usklađeni s aplikacijama za bilješke u Markdownu kao što je [Brainstead](https://brainstead.davies.co.za/), i ispisani kao PDF |
 | [Tiho vrijeme](quiet-time.md) | Planovi čitanja, glazba za štovanje, podsjetnik, traka izbornika |

@@ -39,7 +39,7 @@ Nema se što dopustiti: aplikacija ne traži nikakva dopuštenja.
 
 ### Kretanje između zaslona
 
-Bočna traka ima devet zaslona, ⌘1 do ⌘9: [Čitanje](app:read), [Usporedba](app:compare), [Pretraga](app:search), [Preučavanje riječi](app:word), [Dnevnik](app:journal), [Tiho vrijeme](app:plans), [Molitva](app:prayer), [Knjižnica](app:library) i [Povijest KJV-a](app:history).
+Bočna traka ima devet zaslona, ⌘1 do ⌘9: [Čitanje](app:read), [Usporedba](app:compare), [Pretraga](app:search), [Proučavanje riječi](app:word), [Dnevnik](app:journal), [Tiho vrijeme](app:plans), [Molitva](app:prayer), [Knjižnica](app:library) i [Povijest KJV-a](app:history).
 
 Ispod njih su tvoje knjižne oznake i nedavna poglavlja.
 
@@ -113,11 +113,11 @@ Izvorne riječi iza bilo kojeg retka, bez poznavanja tih jezika. [Grčki i hebre
 
 Klikni bilo koju riječ. Okvir prikazuje grčku ili hebrejsku riječ iza nje, njezin Strongov broj, kako je KJV prevodi drugdje i članke iz rječnika.
 
-### Preučavanje riječi
+### Proučavanje riječi
 
-Klikni **Preučavanje riječi** u tom okviru, ili pritisni ⌘4, za sve o jednoj riječi: svaki redak koji je koristi, gdje se koristi, povezane riječi i članke o njoj.
+Klikni **Proučavanje riječi** u tom okviru, ili pritisni ⌘4, za sve o jednoj riječi: svaki redak koji je koristi, gdje se koristi, povezane riječi i članke o njoj.
 
-[Otvori Preučavanje riječi](app:word)
+[Otvori Proučavanje riječi](app:word)
 
 ### Biblije riječ po riječ
 

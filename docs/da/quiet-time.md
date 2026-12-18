@@ -158,7 +158,7 @@ Når du lukker vinduet, bliver appen i <!-- mac -->menulinjen<!-- /mac --><!-- g
 - Dagens læsning, planen og hvor langt du er i den. Den siger, når dagen i dag er klaret.
 - **Daglig række**, **Denne uge** og **Plan**: dage læst i træk, dage læst af de sidste syv og planens fremskridt. Klik på en af dem for at åbne Planer.
 - **Start stille tid** (↩). Højttalerknappen ved siden af (⌥↩) starter den med lyd. Når dagen i dag er klaret, står der **Se planen**, og uden en plan **Vælg en plan**.
-- **Læs videre**, hvor du slap (⌘R), **Nyt dagbogsinlæg** (⌘J) og **Søg i Bibelen** (⌘F).
+- **Læs videre**, hvor du slap (⌘R), **Nyt dagbogsindlæg** (⌘J) og **Søg i Bibelen** (⌘F).
 - **Daglig påmindelse**, for at slå den til eller fra.
 - **Åbn ved login**, for at starte appen i menulinjen, når du logger ind.
 - **Åbn Two-edged Sword** (⌘O), **Indstillinger…** (⌘,) og **Afslut** (⌘Q).

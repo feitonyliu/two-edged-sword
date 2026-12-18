@@ -4,7 +4,7 @@
 
 <sub>[Značajke](features.md) › Proučavanje</sub>
 
-[Usporedba](#compare) · [Pretraga](#search) · [Preučavanje riječi](#word-study)
+[Usporedba](#compare) · [Pretraga](#search) · [Proučavanje riječi](#word-study)
 
 ## Usporedba
 
@@ -32,7 +32,7 @@ Pretraga istodobno pretražuje Bibliju, svaki komentar i rječnik, tvoje knjige 
 
 Odaberi rezultat da ga pročitaš u kontekstu. Pitaj može sažeti što rezultati govore.
 
-## Preučavanje riječi
+## Proučavanje riječi
 
 Sve o jednoj grčkoj ili hebrejskoj riječi: njezina Strongova natuknica, njezine natuknice u tvojim drugim leksikonima (kao što je Brown-Driver-Briggs), gdje se koristi, svaki redak u kontekstu, povezane riječi i članci o njoj u tvojoj knjižnici.
 
