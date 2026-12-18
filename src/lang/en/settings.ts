@@ -94,8 +94,8 @@ const settings: Dict = {
   "Use default": "Use default",
   "Show notes beside verses": "Show notes beside verses",
   "Check grammar": "Check grammar",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "With spelling, by macOS: a blue underline, and a click explains it.",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "With spelling, by Harper, on this PC: a blue underline, and a click explains it.",
   "AI assistant": "AI assistant",

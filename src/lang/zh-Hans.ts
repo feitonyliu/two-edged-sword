@@ -552,7 +552,7 @@ const zhHans: Record<keyof typeof en, Entry> = {
   "Listen to this entry (⌘P)": "收听这条日记（⌘P）",
   "Listen to {book} {chapter} in {bible}": "用{bible}收听{book} {chapter}",
   "Listen: then click the page where reading should start (⌘P)": "收听：然后点击希望开始朗读的页面（⌘P）",
-  Listening: "正在收听",
+  Listening: "收听",
   "Loading {title}": "正在加载 {title}",
   "Loading {title}…": "正在加载 {title}…",
   "Loading…": "加载中…",
@@ -1197,7 +1197,6 @@ const zhHans: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "如果您的图书馆中有它和 {names}，可在此对比。",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "使用这台电脑上 Harper 的拼写检查：以蓝色下划线标记，点击即可查看说明。",
-  "With spelling, by macOS: a blue underline, and a click explains it.": "使用 macOS 的拼写检查：以蓝色下划线标记，点击即可查看说明。",
   "Word Study": "字词研究",
   "Word or Strong's number": "词语或 Strong's 编号",
   "Word study": "字词研究",
@@ -1619,6 +1618,17 @@ const zhHans: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "来自{source}的 {n} 个",
   "Background before I read {ref}": "阅读{ref}之前的背景",
   "What to look for in {ref}": "{ref}中值得留意的地方",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "使用这台 Mac 上 Harper 的拼写检查：以蓝色下划线标记，点击即可查看说明。",
+  "Bookmark this chapter": "为此章加书签",
+  "Bookmark this reading": "为此阅读加书签",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "这台电脑没有希伯来文语音，因此希伯来文和叙利亚语将用您的英语语音朗读。",
+  "This computer has no Greek voice, so Greek is read in your English voice.": "这台电脑没有希腊文语音，因此希腊文将用您的英语语音朗读。",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "这台电脑没有意大利语语音，因此拉丁语将用您的英语语音朗读。",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "或者在“设置 › 收听”的“自然离线语音”中下载一个自然语音。",
 };
 
 export default zhHans;

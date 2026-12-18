@@ -557,7 +557,7 @@ const he: Record<keyof typeof en, Entry> = {
   "Listen to this entry (⌘P)": "האזנה לרשומה הזאת (⌘P)",
   "Listen to {book} {chapter} in {bible}": "האזנה ל{book} {chapter} ב{bible}",
   "Listen: then click the page where reading should start (⌘P)": "האזנה: ואז לחץ על הדף שבו הקריאה צריכה להתחיל (⌘P)",
-  Listening: "מאזין",
+  Listening: "האזנה",
   "Loading {title}": "טוען את {title}",
   "Loading {title}…": "טוען את {title}…",
   "Loading…": "טוען…",
@@ -1207,7 +1207,6 @@ const he: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "כשהוא ו־{names} בספרייה שלך, אפשר להשוות ביניהם כאן.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "בדיקת איות של Harper במחשב זה: קו תחתי כחול, ולחיצה מסבירה.",
-  "With spelling, by macOS: a blue underline, and a click explains it.": "בדיקת איות של macOS: קו תחתי כחול, ולחיצה מסבירה.",
   "Word Study": "לימוד מילה",
   "Word or Strong's number": "מילה או מספר Strong's",
   "Word study": "לימוד מילה",
@@ -1640,6 +1639,18 @@ const he: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} מתוך {source}",
   "Background before I read {ref}": "רקע לפני שאקרא את {ref}",
   "What to look for in {ref}": "למה לשים לב ב־{ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "בדיקת איות של Harper ב-Mac זה: קו תחתי כחול, ולחיצה מסבירה.",
+  "Bookmark this chapter": "סמן את הפרק הזה בסימנייה",
+  "Bookmark this reading": "סמן את הקריאה הזאת בסימנייה",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "למחשב זה אין קול עברי, ולכן עברית וסורית מוקראות בקול האנגלי שלך.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "למחשב זה אין קול יווני, ולכן יוונית מוקראת בקול האנגלי שלך.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "למחשב זה אין קול איטלקי, ולכן לטינית מוקראת בקול האנגלי שלך.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "או הורד קול טבעי תחת קולות טבעיים לא מקוונים ב־הגדרות › האזנה.",
 };
 
 export default he;

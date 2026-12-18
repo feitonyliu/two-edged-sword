@@ -1242,8 +1242,6 @@ const cs: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Máte-li ve knihovně ji i {names}, srovnejte je zde.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "S kontrolou pravopisu, od Harper, na tomto PC: modré podtržení a kliknutí vysvětlí.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "S kontrolou pravopisu, od macOS: modré podtržení a kliknutí vysvětlí.",
   "Word Study": "Studium slov",
   "Word or Strong's number": "Slovo nebo číslo Strong's",
   "Word study": "Studium slov",
@@ -1709,6 +1707,18 @@ const cs: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} z {source}",
   "Background before I read {ref}": "Souvislosti, než budu číst {ref}",
   "What to look for in {ref}": "Čeho si všímat v {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "S kontrolou pravopisu, od Harper, na tomto Macu: modré podtržení a kliknutí vysvětlí.",
+  "Bookmark this chapter": "Přidat tuto kapitolu mezi záložky",
+  "Bookmark this reading": "Přidat toto čtení mezi záložky",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Tento počítač nemá hebrejský hlas, takže hebrejština a sýrština se čtou vaším anglickým hlasem.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Tento počítač nemá řecký hlas, takže řečtina se čte vaším anglickým hlasem.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Tento počítač nemá italský hlas, takže latina se čte vaším anglickým hlasem.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Nebo si stáhněte přirozený hlas v části Přirozené offline hlasy v Nastavení › Poslech.",
 };
 
 export default cs;

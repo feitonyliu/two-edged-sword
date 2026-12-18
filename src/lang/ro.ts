@@ -1239,8 +1239,6 @@ const ro: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "O aveți în bibliotecă, împreună cu {names}: comparați-le aici.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Cu verificarea ortografiei Harper, pe acest PC: un subliniat albastru, și un click îl explică.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Cu verificarea ortografiei de macOS: un subliniat albastru, și un click îl explică.",
   "Word Study": "Studiu de cuvânt",
   "Word or Strong's number": "Cuvânt sau număr Strong",
   "Word study": "Studiu de cuvânt",
@@ -1693,6 +1691,18 @@ const ro: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} din {source}",
   "Background before I read {ref}": "Context înainte să citesc {ref}",
   "What to look for in {ref}": "La ce să fiu atent în {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Cu verificarea ortografiei Harper, pe acest Mac: un subliniat albastru, și un click îl explică.",
+  "Bookmark this chapter": "Adaugă acest capitol la marcaje",
+  "Bookmark this reading": "Adaugă această citire la marcaje",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Acest computer nu are o voce în ebraică, așa că ebraica și siriaca sunt citite cu vocea dvs. în engleză.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Acest computer nu are o voce în greacă, așa că greaca este citită cu vocea dvs. în engleză.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Acest computer nu are o voce în italiană, așa că latina este citită cu vocea dvs. în engleză.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Sau descărcați o voce naturală din Voci naturale offline, în Setări › Ascultare.",
 };
 
 export default ro;

@@ -1207,7 +1207,6 @@ const hi: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "यह और {names} आपके पुस्तकालय में हैं; यहाँ इनकी तुलना करें।",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "स्पेलिंग सहित, Harper से, इस PC पर: नीली रेखा, और क्लिक करने पर कारण।",
-  "With spelling, by macOS: a blue underline, and a click explains it.": "स्पेलिंग सहित, macOS से: नीली रेखा, और क्लिक करने पर कारण।",
   "Word Study": "शब्द अध्ययन",
   "Word or Strong's number": "शब्द या Strong's संख्या",
   "Word study": "शब्द अध्ययन",
@@ -1635,6 +1634,18 @@ const hi: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{source} से {n}",
   "Background before I read {ref}": "{ref} पढ़ने से पहले पृष्ठभूमि",
   "What to look for in {ref}": "{ref} में किन बातों पर ध्यान दूँ",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "स्पेलिंग सहित, Harper से, इस Mac पर: नीली रेखा, और क्लिक करने पर कारण।",
+  "Bookmark this chapter": "इस अध्याय को बुकमार्क करें",
+  "Bookmark this reading": "इस पाठ को बुकमार्क करें",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "इस कंप्यूटर में कोई हिब्रू आवाज़ नहीं है, इसलिए हिब्रू और सीरियाई आपकी अंग्रेज़ी आवाज़ में पढ़ी जाती हैं।",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "इस कंप्यूटर में कोई यूनानी आवाज़ नहीं है, इसलिए यूनानी आपकी अंग्रेज़ी आवाज़ में पढ़ी जाती है।",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "इस कंप्यूटर में कोई इतालवी आवाज़ नहीं है, इसलिए लातीनी आपकी अंग्रेज़ी आवाज़ में पढ़ी जाती है।",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "या सेटिंग › सुनना में प्राकृतिक ऑफ़लाइन आवाज़ें के अंतर्गत एक प्राकृतिक आवाज़ डाउनलोड करें।",
 };
 
 export default hi;

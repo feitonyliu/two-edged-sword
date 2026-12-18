@@ -1219,8 +1219,6 @@ const bn: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "এটি আর আপনার লাইব্রেরির {names} — এখান এদর তুলনা করুন।",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "বানান সহ, এই পিসিতে Harper-র দ্বারা: নীল আন্ডারলাইন, আর ক্লিক করলে ব্যাখ্যা।",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "বানান সহ, macOS-র দ্বারা: নীল আন্ডারলাইন, আর ক্লিক করলে ব্যাখ্যা।",
   "Word Study": "শব্দ অধ্যয়ন",
   "Word or Strong's number": "শব্দ ব Strong's নম্বর",
   "Word study": "শব্দ অধ্যয়ন",
@@ -1565,6 +1563,13 @@ const bn: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{source} থেকে {n}টি",
   "Background before I read {ref}": "{ref} পড়ার আগে পটভূমি",
   "What to look for in {ref}": "{ref}-এ কী খেয়াল করব",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.": "বানান সহ, এই Mac-এ Harper-র দ্বারা: নীল আন্ডারলাইন, আর ক্লিক করলে ব্যাখ্যা।",
+  "Bookmark this chapter": "এই অধ্যায় বুকমার্ক করুন",
+  "Bookmark this reading": "এই পাঠ বুকমার্ক করুন",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.": "এই কম্পিউটারে কোনো হিব্রু কণ্ঠস্বর নেই, তাই হিব্রু ও সিরিয়াক আপনার ইংরেজি কণ্ঠস্বরে পড়া হয়।",
+  "This computer has no Greek voice, so Greek is read in your English voice.": "এই কম্পিউটারে কোনো গ্রিক কণ্ঠস্বর নেই, তাই গ্রিক আপনার ইংরেজি কণ্ঠস্বরে পড়া হয়।",
+  "This computer has no Italian voice, so Latin is read in your English voice.": "এই কম্পিউটারে কোনো ইতালীয় কণ্ঠস্বর নেই, তাই ল্যাটিন আপনার ইংরেজি কণ্ঠস্বরে পড়া হয়।",
+  "Or download a natural one under Natural offline voices in Settings › Listening.": "অথবা সেটিংস › শোনা-তে প্রাকৃতিক অফলাইন কণ্ঠস্বর থেকে একটি প্রাকৃতিক কণ্ঠস্বর ডাউনলোড করুন।",
 };
 
 export default bn;

@@ -555,7 +555,7 @@ const pa: Record<keyof typeof en, Entry> = {
   "Listen to this entry (⌘P)": "ਇਸ ਐਂਟਰੀ ਨੂੰ ਸੁਣੋ (⌘P)",
   "Listen to {book} {chapter} in {bible}": "{bible} ਵਿੱਚ {book} {chapter} ਸੁਣੋ",
   "Listen: then click the page where reading should start (⌘P)": "ਸੁਣੋ: ਫਿਰ ਪੰਨੇ 'ਤੇ ਕਲਿੱਕ ਕਰੋ ਜਿੱਥੋਂ ਪੜ੍ਹਨਾ ਸ਼ੁਰੂ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ (⌘P)",
-  Listening: "ਸੁਣ ਰਿਹਾ ਹੈ",
+  Listening: "ਸੁਣਨਾ",
   "Loading {title}": "{title} ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ",
   "Loading {title}…": "{title} ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ…",
   "Loading…": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ…",
@@ -1206,7 +1206,6 @@ const pa: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "ਇਸ ਦੇ ਨਾਲ ਅਤੇ ਤੁਹਾਡੀ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚਲੇ {names} ਦੇ ਨਾਲ, ਇਹਨਾਂ ਦੀ ਇੱਥੇ ਤੁਲਨਾ ਕਰੋ।",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "ਸਪੈਲਿੰਗ ਸਮੇਤ, Harper ਵੱਲੋਂ, ਇਸ PC ’ਤੇ: ਇੱਕ ਨੀਲੀ ਰੇਖਾ, ਅਤੇ ਕਲਿੱਕ ਇਸ ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ।",
-  "With spelling, by macOS: a blue underline, and a click explains it.": "ਸਪੈਲਿੰਗ ਸਮੇਤ, macOS ਵੱਲੋਂ: ਇੱਕ ਨੀਲੀ ਰੇਖਾ, ਅਤੇ ਕਲਿੱਕ ਇਸ ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ।",
   "Word Study": "ਸ਼ਬਦ ਅਧਿਐਨ",
   "Word or Strong's number": "ਸ਼ਬਦ ਜਾਂ Strong's ਨੰਬਰ",
   "Word study": "ਸ਼ਬਦ ਅਧਿਐਨ",
@@ -1634,6 +1633,18 @@ const pa: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{source} ਤੋਂ {n}",
   "Background before I read {ref}": "{ref} ਪੜ੍ਹਨ ਤੋਂ ਪਹਿਲਾਂ ਪਿਛੋਕੜ",
   "What to look for in {ref}": "{ref} ਵਿੱਚ ਕਿਸ ਗੱਲ ਵੱਲ ਧਿਆਨ ਦੇਣਾ ਹੈ",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "ਸਪੈਲਿੰਗ ਸਮੇਤ, Harper ਵੱਲੋਂ, ਇਸ Mac ’ਤੇ: ਇੱਕ ਨੀਲੀ ਰੇਖਾ, ਅਤੇ ਕਲਿੱਕ ਇਸ ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ।",
+  "Bookmark this chapter": "ਇਸ ਅਧਿਆਇ ਨੂੰ ਬੁੱਕਮਾਰਕ ਕਰੋ",
+  "Bookmark this reading": "ਇਸ ਪੜ੍ਹਨੇ ਨੂੰ ਬੁੱਕਮਾਰਕ ਕਰੋ",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "ਇਸ ਕੰਪਿਊਟਰ ਵਿੱਚ ਇਬਰਾਨੀ ਆਵਾਜ਼ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਇਬਰਾਨੀ ਅਤੇ ਸੀਰੀਆਈ ਤੁਹਾਡੀ ਅੰਗਰੇਜ਼ੀ ਆਵਾਜ਼ ਵਿੱਚ ਪੜ੍ਹੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "ਇਸ ਕੰਪਿਊਟਰ ਵਿੱਚ ਯੂਨਾਨੀ ਆਵਾਜ਼ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਯੂਨਾਨੀ ਤੁਹਾਡੀ ਅੰਗਰੇਜ਼ੀ ਆਵਾਜ਼ ਵਿੱਚ ਪੜ੍ਹੀ ਜਾਂਦੀ ਹੈ।",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "ਇਸ ਕੰਪਿਊਟਰ ਵਿੱਚ ਇਤਾਲਵੀ ਆਵਾਜ਼ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਲਾਤੀਨੀ ਤੁਹਾਡੀ ਅੰਗਰੇਜ਼ੀ ਆਵਾਜ਼ ਵਿੱਚ ਪੜ੍ਹੀ ਜਾਂਦੀ ਹੈ।",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "ਜਾਂ ਸੈਟਿੰਗਾਂ › ਸੁਣਨਾ ਵਿੱਚ ਕੁਦਰਤੀ ਆਫਲਾਈਨ ਆਵਾਜ਼ਾਂ ਹੇਠੋਂ ਇੱਕ ਕੁਦਰਤੀ ਆਵਾਜ਼ ਡਾਊਨਲੋਡ ਕਰੋ।",
 };
 
 export default pa;

@@ -1213,8 +1213,6 @@ const ja: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "それとお手元のライブラリの{names}で、ここで比較できます。",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "このPCのHarperによるスペルチェック付き：青い下線が表示され、クリックすると説明されます。",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "macOSによるスペルチェック付き：青い下線が表示され、クリックすると説明されます。",
   "Word Study": "ことばの研究",
   "Word or Strong's number": "ことばまたはストロング番号",
   "Word study": "ことばの研究",
@@ -1646,6 +1644,18 @@ const ja: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{source}から {n}",
   "Background before I read {ref}": "{ref}を読む前の背景",
   "What to look for in {ref}": "{ref}で注目すべきこと",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "このMacのHarperによるスペルチェック付き：青い下線が表示され、クリックすると説明されます。",
+  "Bookmark this chapter": "この章をブックマーク",
+  "Bookmark this reading": "この読み箇所をブックマーク",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "このコンピュータにはヘブライ語音声がないため、ヘブライ語とシリア語は英語音声で読み上げられます。",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "このコンピュータにはギリシャ語音声がないため、ギリシャ語は英語音声で読み上げられます。",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "このコンピュータにはイタリア語音声がないため、ラテン語は英語音声で読み上げられます。",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "または、設定 › 聴取 の「自然なオフライン音声」から自然な音声をダウンロードしてください。",
 };
 
 export default ja;

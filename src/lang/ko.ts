@@ -557,7 +557,7 @@ const ko: Record<keyof typeof en, Entry> = {
   "Listen to this entry (⌘P)": "이 항목 듣기 (⌘P)",
   "Listen to {book} {chapter} in {bible}": "{bible}로 {book} {chapter}장 듣기",
   "Listen: then click the page where reading should start (⌘P)": "듣기: 읽기를 시작할 페이지를 클릭하세요 (⌘P)",
-  Listening: "듣는 중",
+  Listening: "듣기",
   "Loading {title}": "{title} 불러오는 중",
   "Loading {title}…": "{title} 불러오는 중…",
   "Loading…": "불러오는 중…",
@@ -1209,8 +1209,6 @@ const ko: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "이것과 {names}이 서재에 있으면 여기서 비교할 수 있습니다.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Harper 맞춤법 검사 사용: 파란 밑줄이 표시되고, 클릭하면 설명을 볼 수 있습니다.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "macOS 맞춤법 검사 사용: 파란 밑줄이 표시되고, 클릭하면 설명을 볼 수 있습니다.",
   "Word Study": "말씀 연구",
   "Word or Strong's number": "단어 또는 Strong's 번호",
   "Word study": "말씀 연구",
@@ -1639,6 +1637,18 @@ const ko: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{source}에서 {n}개",
   "Background before I read {ref}": "{ref}을 읽기 전 배경",
   "What to look for in {ref}": "{ref}에서 눈여겨볼 점",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "이 Mac에서 Harper 맞춤법 검사 사용: 파란 밑줄이 표시되고, 클릭하면 설명을 볼 수 있습니다.",
+  "Bookmark this chapter": "이 장에 책갈피",
+  "Bookmark this reading": "이 독서에 책갈피",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "이 컴퓨터에는 히브리어 음성이 없어 히브리어와 시리아어는 영어 음성으로 읽습니다.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "이 컴퓨터에는 그리스어 음성이 없어 그리스어는 영어 음성으로 읽습니다.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "이 컴퓨터에는 이탈리아어 음성이 없어 라틴어는 영어 음성으로 읽습니다.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "또는 설정 › 듣기의 자연스러운 오프라인 음성에서 자연스러운 음성을 다운로드하세요.",
 };
 
 export default ko;

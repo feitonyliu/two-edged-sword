@@ -552,7 +552,7 @@ const am: Record<keyof typeof en, Entry> = {
   "Listen to this entry (⌘P)": "ይህን መዝገብ አዳምጥ (⌘P)",
   "Listen to {book} {chapter} in {bible}": "{book} {chapter}ን በ{bible} አዳምጥ",
   "Listen: then click the page where reading should start (⌘P)": "አዳምጥ፦ ከዚያም ንባብ የሚጀምርበትን ገጽ ይጫኑ (⌘P)",
-  Listening: "በማዳመጥ ላይ",
+  Listening: "ማዳመጥ",
   "Loading {title}": "{title} በመጫን ላይ",
   "Loading {title}…": "{title} በመጫን ላይ…",
   "Loading…": "በመጫን ላይ…",
@@ -1196,7 +1196,6 @@ const am: Record<keyof typeof en, Entry> = {
     "ቤተ መጻሕፍቴን ፈልግ ሲበራ፣ ስለ ፍቅጽ የሚደረግ ውይይት ለዚህ የተያያዙትን የዕለት መዝገቦችዎንም ሊጠቀም ይችላል፦ ጸሎቶችዎ፣ ማስታወሻዎችዎና ኔጮቹዎ። እነሱ ከጥያቄዎችዎ ጋር ወደ AI (Anthropic፣ OpenAI ወይም Google) ይሄዳሉ።",
   "With it and {names} in your library, compare them here.": "እርሱና {names} በቤተ መጻሕፍትዎ ስላሉ፣ እዚህ ያወዳድሯቸው።",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.": "በዚህ PC ላይ በHarper ከአናዋዊ ጋር፦ ሰማያዊ መስመር፣ ጫናውም ያብራራል።",
-  "With spelling, by macOS: a blue underline, and a click explains it.": "በmacOS ከአናዋዊ ጋር፦ ሰማያዊ መስመር፣ ጫናውም ያብራራል።",
   "Word Study": "የቃል ጥናት",
   "Word or Strong's number": "ቃል ወይም የStrong ቁጥር",
   "Word study": "የቃል ጥናት",
@@ -1620,6 +1619,16 @@ const am: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} ከ{source}",
   "Background before I read {ref}": "{ref}ን ከማንበቤ በፊት ዳራ",
   "What to look for in {ref}": "በ{ref} ውስጥ ምን መፈለግ እንዳለብኝ",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "በዚህ Mac ላይ በHarper ከአናዋዊ ጋር፦ ሰማያዊ መስመር፣ ጫናውም ያብራራል።",
+  "Bookmark this chapter": "ይህን ምዕራፍ መለያ አድርግ",
+  "Bookmark this reading": "ይህን ንባብ መለያ አድርግ",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "ይህ ኮምፒውተር የዕብራይስጥ ድምጽ የለውም፤ ስለዚህ ዕብራይስጥና ሱርያዊ በእንግሊዝኛ ድምጽዎ ይነበባሉ።",
+  "This computer has no Greek voice, so Greek is read in your English voice.": "ይህ ኮምፒውተር የግሪክኛ ድምጽ የለውም፤ ስለዚህ ግሪክኛ በእንግሊዝኛ ድምጽዎ ይነበባል።",
+  "This computer has no Italian voice, so Latin is read in your English voice.": "ይህ ኮምፒውተር የኢጣልያውኛ ድምጽ የለውም፤ ስለዚህ ላቲን በእንግሊዝኛ ድምጽዎ ይነበባል።",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "ወይም ተፈጥሯዊ ድምጽ ከ«ተፈጥሯዊ ኦፍላይን ድምፆች» ያውርዱ፦ ቅንብሮች › ማዳመጥ።",
 };
 
 export default am;

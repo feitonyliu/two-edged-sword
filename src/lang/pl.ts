@@ -1245,8 +1245,6 @@ const pl: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Mając ją i {names} w bibliotece, porównaj je tutaj.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Razem z pisownią, przez Harper, na tym komputerze: niebieskie podkreślenie, a kliknięcie wyjaśnia problem.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Razem z pisownią, przez macOS: niebieskie podkreślenie, a kliknięcie wyjaśnia problem.",
   "Word Study": "Studium słowa",
   "Word or Strong's number": "Słowo lub numer Strong's",
   "Word study": "Studium słowa",
@@ -1740,6 +1738,18 @@ const pl: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} z: {source}",
   "Background before I read {ref}": "Tło, zanim przeczytam {ref}",
   "What to look for in {ref}": "Na co zwrócić uwagę w {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Razem z pisownią, przez Harper, na tym Macu: niebieskie podkreślenie, a kliknięcie wyjaśnia problem.",
+  "Bookmark this chapter": "Dodaj ten rozdział do zakładek",
+  "Bookmark this reading": "Dodaj to czytanie do zakładek",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Ten komputer nie ma głosu hebrajskiego, więc hebrajski i syryjski są czytane głosem angielskim.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Ten komputer nie ma głosu greckiego, więc grecki jest czytany głosem angielskim.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Ten komputer nie ma głosu włoskiego, więc łacina jest czytana głosem angielskim.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Albo pobierz naturalny głos w sekcji Naturalne głosy offline w Ustawienia › Odsłuch.",
 };
 
 export default pl;

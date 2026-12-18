@@ -147,7 +147,13 @@ function sayNoVoice(lang: "he" | "el" | "la") {
   noVoiceSubs.forEach((f) => f());
 }
 
-const NO_VOICE = { he: ["Hebrew", "Hebrew and Syriac"], el: ["Greek", "Greek"], la: ["Italian", "Latin"] } as const;
+/** What the dialog says for each language, at render time so it's in the interface's language. */
+const noVoiceTitle = (lang: "he" | "el" | "la") =>
+  lang === "he"
+    ? t("This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.")
+    : lang === "el"
+      ? t("This computer has no Greek voice, so Greek is read in your English voice.")
+      : t("This computer has no Italian voice, so Latin is read in your English voice.");
 
 /** Says, once, that a language is being read in the reading voice as the computer has none of its
  *  own, and where to add one. Rendered once, in App. */
@@ -164,27 +170,26 @@ export function NoVoiceHost() {
     noVoice = null;
     noVoiceSubs.forEach((f) => f());
   };
-  const [voice, what] = NO_VOICE[lang];
+  const title = noVoiceTitle(lang);
   return (
-    <Dialog onClose={close} width={420} label={`No ${voice} voice`}>
+    <Dialog onClose={close} width={420} label={title}>
       <div className="confirm">
         <span className="confirm-icon" aria-hidden>
           <Icon name="speaker" />
         </span>
         <div>
-          <div className="confirm-title">
-            This computer has no {voice} voice, so {what} is read in your English voice.
-          </div>
+          <div className="confirm-title">{title}</div>
           <div className="confirm-detail">
             {isMac
-              ? `Add one in System Settings › Accessibility › Spoken Content › System Voice › Manage Voices, or download a natural one under Natural offline voices in Settings › Listening.`
-              : `Add one in Windows Settings › Time & language › Speech › Add voices, or download a natural one under Natural offline voices in Settings › Listening.`}
+              ? t("More voices: System Settings › Accessibility › Spoken Content › System Voice › Manage Voices.")
+              : t("More voices: Windows Settings › Time & language › Speech › Add voices.")}{" "}
+            {t("Or download a natural one under Natural offline voices in Settings › Listening.")}
           </div>
         </div>
       </div>
       <div className="foot">
         <button className="btn primary" type="button" style={{ marginInlineStart: "auto" }} onClick={close} autoFocus>
-          OK
+          {t("OK")}
         </button>
       </div>
     </Dialog>

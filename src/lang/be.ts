@@ -1242,8 +1242,6 @@ const be: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Калі яна і {names} ёсць у вашай бібліятэцы, параўнайце іх тут.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Разам з правапісам, сродкамі Harper на гэтым ПК: сіняе падкрэсліванне, тлумачэнне — па пстрычцы.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Разам з правапісам, сродкамі macOS: сіняе падкрэсліванне, тлумачэнне — па пстрычцы.",
   "Word Study": "Даследаванне слова",
   "Word or Strong's number": "Слова або нумар Strong's",
   "Word study": "Даследаванне слова",
@@ -1713,6 +1711,18 @@ const be: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} з {source}",
   "Background before I read {ref}": "Кантэкст перад чытаннем {ref}",
   "What to look for in {ref}": "На што звярнуць увагу ў {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Разам з правапісам, сродкамі Harper на гэтым Mac: сіняе падкрэсліванне, тлумачэнне — па пстрычцы.",
+  "Bookmark this chapter": "Дадаць гэты раздзел у закладкі",
+  "Bookmark this reading": "Дадаць гэта чытанне ў закладкі",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "На гэтым камп’ютары няма голасу для іўрыту, таму іўрыт і сірыйская мова чытаюцца вашым англійскім голасам.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "На гэтым камп’ютары няма грэчаскага голасу, таму грэчаская мова чытаецца вашым англійскім голасам.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "На гэтым камп’ютары няма італьянскага голасу, таму лацінская мова чытаецца вашым англійскім голасам.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Або спампуйце натуральны голас у «Натуральныя афлайн-галасы» ў Налады › Прайграванне.",
 };
 
 export default be;

@@ -551,7 +551,7 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "Listen to this entry (⌘P)": "聆聽此條目（⌘P）",
   "Listen to {book} {chapter} in {bible}": "以{bible}聆聽{book} {chapter}",
   "Listen: then click the page where reading should start (⌘P)": "聆聽：接著點擊頁面中要開始閱讀的位置（⌘P）",
-  Listening: "聆聽中",
+  Listening: "聆聽",
   "Loading {title}": "載入{title}中",
   "Loading {title}…": "載入{title}中…",
   "Loading…": "載入中…",
@@ -1195,7 +1195,6 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "若您的書庫中有它與 {names}，可在此比較它們。",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "由這台電腦上的 Harper 檢查拼字：藍色底線，點擊即可說明。",
-  "With spelling, by macOS: a blue underline, and a click explains it.": "由 macOS 檢查拼字：藍色底線，點擊即可說明。",
   "Word Study": "字詞研究",
   "Word or Strong's number": "單字或 Strong's 編號",
   "Word study": "字詞研究",
@@ -1617,6 +1616,17 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "來自{source}的 {n} 個",
   "Background before I read {ref}": "閱讀{ref}之前的背景",
   "What to look for in {ref}": "{ref}中值得留意的地方",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "由這台 Mac 上的 Harper 檢查拼字：藍色底線，點擊即可說明。",
+  "Bookmark this chapter": "將此章加入書籤",
+  "Bookmark this reading": "將此閱讀加入書籤",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "這台電腦沒有希伯來文語音，因此希伯來文和敘利亞語會以您的英語語音朗讀。",
+  "This computer has no Greek voice, so Greek is read in your English voice.": "這台電腦沒有希臘文語音，因此希臘文會以您的英語語音朗讀。",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "這台電腦沒有義大利語語音，因此拉丁語會以您的英語語音朗讀。",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "或在「設定 › 聆聽」的「自然離線語音」中下載一個自然語音。",
 };
 
 export default zhHant;

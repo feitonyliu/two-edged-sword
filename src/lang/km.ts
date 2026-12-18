@@ -558,7 +558,7 @@ const km: Record<keyof typeof en, Entry> = {
   "Listen to this entry (⌘P)": "ស្តាប់ចំណងជើងនេះ (⌘P)",
   "Listen to {book} {chapter} in {bible}": "ស្តាប់ {book} {chapter} ក្នុង {bible}",
   "Listen: then click the page where reading should start (⌘P)": "ស្តាប់៖ បន្ទាប់មកចុចលើទំព័រដែលត្រូវចាប់ផ្តើមអាន (⌘P)",
-  Listening: "កំពុងស្តាប់",
+  Listening: "ការស្តាប់",
   "Loading {title}": "កំពុងផ្ទុក {title}",
   "Loading {title}…": "កំពុងផ្ទុក {title}…",
   "Loading…": "កំពុងផ្ទុក…",
@@ -1209,7 +1209,6 @@ const km: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "ជាមួយនឹងវា និង {names} នៅក្នុងបណ្ណាល័យរបស់អ្នក ប្រៀបធៀបពួកវានៅទីនេះ។",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "ជាមួយនឹងការត្រួតពិនិត្យអក្សរសព្ទ ដោយ Harper នៅលើកុំព្យូទ័រនេះ៖ បន្ទាត់ពណ៌ខៀវ និងការចុចមួយពន្យល់ពីវា។",
-  "With spelling, by macOS: a blue underline, and a click explains it.": "មានការពិនិត្យអក្សរសព្ទ ដោយ macOS៖ បន្ទាត់ខៀវនៅខាងក្រោម ហើយចុចម្តងដើម្បីពន្យល់។",
   "Word Study": "ការសិក្សាពាក្យ",
   "Word or Strong's number": "ពាក្យ ឬលេខ Strong's",
   "Word study": "ការសិក្សាពាក្យ",
@@ -1638,6 +1637,18 @@ const km: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} ពី {source}",
   "Background before I read {ref}": "ផ្ទៃខាងក្រោយ មុនពេលខ្ញុំអាន {ref}",
   "What to look for in {ref}": "អ្វីដែលត្រូវសម្គាល់ក្នុង {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "ជាមួយនឹងការត្រួតពិនិត្យអក្សរសព្ទ ដោយ Harper នៅលើ Mac នេះ៖ បន្ទាត់ពណ៌ខៀវ និងការចុចមួយពន្យល់ពីវា។",
+  "Bookmark this chapter": "ចំណាំជំពូកនេះ",
+  "Bookmark this reading": "ចំណាំការអាននេះ",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "កុំព្យូទ័រនេះគ្មានសំឡេងភាសាហេប្រឺទេ ដូច្នេះភាសាហេប្រឺ និងភាសាស៊ីរីយ៉ាត្រូវបានអានដោយសំឡេងភាសាអង់គ្លេសរបស់អ្នក។",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "កុំព្យូទ័រនេះគ្មានសំឡេងភាសាក្រិកទេ ដូច្នេះភាសាក្រិកត្រូវបានអានដោយសំឡេងភាសាអង់គ្លេសរបស់អ្នក។",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "កុំព្យូទ័រនេះគ្មានសំឡេងភាសាអ៊ីតាលីទេ ដូច្នេះភាសាឡាតាំងត្រូវបានអានដោយសំឡេងភាសាអង់គ្លេសរបស់អ្នក។",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "ឬទាញយកសំឡេងធម្មជាតិមួយនៅក្រោម សំឡេងធម្មជាតិអូហ្វឡាញ ក្នុង ការកំណត់ › ការស្តាប់។",
 };
 
 export default km;

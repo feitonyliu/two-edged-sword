@@ -1177,7 +1177,6 @@ const chr: Record<keyof typeof en, Entry> = {
     "ᎯᎠ Search my library ᎤᏪᎵ, ᎯᎠ ᎤᏪᎵ ᎤᏪᎵ ᎤᏪᎵ ᎤᏪᎵ ᎤᏪᎵ: ᎯᎠ ᎤᏪᎵ, ᎤᏪᎵ ᎠᎴ ᎤᏪᎵ. ᎯᎠ ᎤᏪᎵ ᎾᎿ AI (Anthropic, OpenAI ᎠᎴ Google) ᎾᎿ ᎯᎠ ᎤᏪᎵ.",
   "With it and {names} in your library, compare them here.": "ᎯᎠ ᎠᎴ {names} ᎾᎿ ᎤᏪᎵ, ᎯᎠ ᎤᏪᎵ ᎾᎿ.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.": "ᎯᎠ ᎤᏪᎵ, ᎾᎿ Harper, ᎾᎿ ᎯᎠ PC: ᎤᏪᎵ ᎤᏪᎵ, ᎠᎴ ᎯᎠ ᎤᏪᎵ.",
-  "With spelling, by macOS: a blue underline, and a click explains it.": "ᎯᎠ ᎤᏪᎵ, ᎾᎿ macOS: ᎤᏪᎵ ᎤᏪᎵ, ᎠᎴ ᎯᎠ ᎤᏪᎵ.",
   "Word Study": "ᎤᏪᎵ ᎤᏪᎵ",
   "Word or Strong's number": "ᎤᏪᎵ ᎠᎴ Strong's ᎤᏪᎵ",
   "Word study": "ᎤᏬᏂᎯᏳ ᎠᏓᏅᏖᏗ",
@@ -1605,6 +1604,14 @@ const chr: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} {source} ᏅᏓᏳᎶᏒ",
   "Background before I read {ref}": "{ref} ᎠᏏ ᏂᎦᏴᎵᎨ ᏂᏥᎪᏩᏛᏗ",
   "What to look for in {ref}": "{ref} ᎦᏙ ᎬᏩᎪᏩᏛᏗ",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.": "ᎯᎠ ᎤᏪᎵ, ᎾᎿ Harper, ᎾᎿ ᎯᎠ Mac: ᎤᏪᎵ ᎤᏪᎵ, ᎠᎴ ᎯᎠ ᎤᏪᎵ.",
+  "Bookmark this chapter": "ᎯᎠᏍᏓᏴᎲᏍᎦ ᎯᎠ ᎢᏳᏍᏗ",
+  "Bookmark this reading": "ᎯᎠᏍᏓᏴᎲᏍᎦ ᎯᎠ ᎢᏳᏍᏗ",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "ᎯᎠ ᎠᏍᏆᏂᎪᏗ ᎥᏝ ᎠᏓᏁᎸᎢ ᎤᏪᎵ ᏳᏓᎴᏅ; ᎠᏓᏁᎸᎢ ᎠᎴ ᎠᏓᏅᏘ ᎠᏂᏴᏫᏯ ᎠᏂᏬᏂᏍᎬᎢ ᎤᏪᎵ ᎬᏗ.",
+  "This computer has no Greek voice, so Greek is read in your English voice.": "ᎯᎠ ᎠᏍᏆᏂᎪᏗ ᎥᏝ ᎠᏓᏁᎸᎢ ᎤᏪᎵ ᏳᏓᎴᏅ; ᎠᏓᏁᎸᎢ ᎠᏂᏴᏫᏯ ᎠᏂᏬᏂᏍᎬᎢ ᎤᏪᎵ ᎬᏗ.",
+  "This computer has no Italian voice, so Latin is read in your English voice.": "ᎯᎠ ᎠᏍᏆᏂᎪᏗ ᎥᏝ ᎠᏓᎵᏯᏂ ᎤᏪᎵ ᏳᏓᎴᏅ; ᎳᏘᏂ ᎠᏂᏴᏫᏯ ᎠᏂᏬᏂᏍᎬᎢ ᎤᏪᎵ ᎬᏗ.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.": "ᎠᎴ Natural offline voices ᎾᎿ ᎠᏓᏅᏖᏗ › ᎯᎠ ᎢᎦᏛ.",
 };
 
 export default chr;

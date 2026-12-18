@@ -1242,8 +1242,6 @@ const de: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Wenn es und {names} in Ihrer Bibliothek sind, vergleichen Sie sie hier.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Mit der Rechtschreibprüfung von Harper auf diesem PC: ein blauer Strich, und ein Klick erklärt ihn.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Mit der Rechtschreibprüfung von macOS: ein blauer Strich, und ein Klick erklärt ihn.",
   "Word Study": "Wortstudium",
   "Word or Strong's number": "Wort oder Strong's Nummer",
   "Word study": "Wortstudium",
@@ -1682,6 +1680,18 @@ const de: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} aus {source}",
   "Background before I read {ref}": "Hintergrund, bevor ich {ref} lese",
   "What to look for in {ref}": "Worauf ich in {ref} achten sollte",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Mit der Rechtschreibprüfung von Harper auf diesem Mac: ein blauer Strich, und ein Klick erklärt ihn.",
+  "Bookmark this chapter": "Dieses Kapitel mit einem Lesezeichen versehen",
+  "Bookmark this reading": "Diese Lesung mit einem Lesezeichen versehen",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Dieser Computer hat keine hebräische Stimme, daher werden Hebräisch und Syrisch mit Ihrer englischen Stimme gelesen.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Dieser Computer hat keine griechische Stimme, daher wird Griechisch mit Ihrer englischen Stimme gelesen.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Dieser Computer hat keine italienische Stimme, daher wird Latein mit Ihrer englischen Stimme gelesen.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Oder laden Sie eine natürliche Stimme unter Natürliche Offline-Stimmen in Einstellungen › Hören herunter.",
 };
 
 export default de;

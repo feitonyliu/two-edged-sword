@@ -1229,8 +1229,6 @@ const id: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Karena ia dan {names} ada di pustaka Anda, bandingkan di sini.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Bersama ejaan, oleh Harper, di PC ini: garis bawah biru, dan klik untuk penjelasannya.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Bersama ejaan, oleh macOS: garis bawah biru, dan klik untuk penjelasannya.",
   "Word Study": "Kajian Kata",
   "Word or Strong's number": "Kata atau nomor Strong's",
   "Word study": "Kajian kata",
@@ -1669,6 +1667,18 @@ const id: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} dari {source}",
   "Background before I read {ref}": "Latar belakang sebelum saya membaca {ref}",
   "What to look for in {ref}": "Apa yang perlu diperhatikan dalam {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Bersama ejaan, oleh Harper, di Mac ini: garis bawah biru, dan klik untuk penjelasannya.",
+  "Bookmark this chapter": "Tandai pasal ini",
+  "Bookmark this reading": "Tandai bacaan ini",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Komputer ini tidak memiliki suara Ibrani, jadi bahasa Ibrani dan Suryani dibacakan dengan suara Inggris Anda.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Komputer ini tidak memiliki suara Yunani, jadi bahasa Yunani dibacakan dengan suara Inggris Anda.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Komputer ini tidak memiliki suara Italia, jadi bahasa Latin dibacakan dengan suara Inggris Anda.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Atau unduh suara alami di bagian Suara offline alami pada Pengaturan › Mendengar.",
 };
 
 export default id;

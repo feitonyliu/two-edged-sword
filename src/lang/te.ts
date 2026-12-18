@@ -1202,7 +1202,6 @@ const te: Record<keyof typeof en, Entry> = {
     "నా లైబ్రరీలో శోధించు ఆన్ ఉంటే, భాగం గురించిన చాట్ దానికి ముడిపెట్టిన మీ దినచర్య ప్రవేశాలను కూడా ఉపయోగించగలదు: మీ ప్రార్థనలు, గమనికలు, ప్రసంగాలు. మీ ప్రశ్నలతో పాటు అవి AI (Anthropic, OpenAI లేదా Google) కి వెళ్తాయి.",
   "With it and {names} in your library, compare them here.": "మీ లైబ్రరీలో అది, {names} ఉన్నందున వాటిని ఇక్కడ పోల్చండి.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.": "సపెలింగ్‌తో కలిపి, ఈ PCలో Harper ద్వారా: నీలి రేఖ, క్లిక్ చేస్తే వివరణ.",
-  "With spelling, by macOS: a blue underline, and a click explains it.": "సపెలింగ్‌తో కలిపి, macOS ద్వారా: నీలి రేఖ, క్లిక్ చేస్తే వివరణ.",
   "Word Study": "పద అధ్యయనం",
   "Word or Strong's number": "పదం లేదా Strong's సంఖ్య",
   "Word study": "పద అధ్యయనం",
@@ -1627,6 +1626,18 @@ const te: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{source} నుండి {n}",
   "Background before I read {ref}": "{ref} చదివే ముందు నేపథ్యం",
   "What to look for in {ref}": "{ref}లో దేనిని గమనించాలి",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "సపెలింగ్‌తో కలిపి, ఈ Macలో Harper ద్వారా: నీలి రేఖ, క్లిక్ చేస్తే వివరణ.",
+  "Bookmark this chapter": "ఈ అధ్యాయానికి బుక్‌మార్క్ పెట్టండి",
+  "Bookmark this reading": "ఈ పాఠానికి బుక్‌మార్క్ పెట్టండి",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "ఈ కంప్యూటర్‌లో హీబ్రూ స్వరం లేదు, కాబట్టి హీబ్రూ, సిరియాక్ మీ ఇంగ్లీషు స్వరంలో చదవబడతాయి.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "ఈ కంప్యూటర్‌లో గ్రీకు స్వరం లేదు, కాబట్టి గ్రీకు మీ ఇంగ్లీషు స్వరంలో చదవబడుతుంది.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "ఈ కంప్యూటర్‌లో ఇటాలియన్ స్వరం లేదు, కాబట్టి లాటిన్ మీ ఇంగ్లీషు స్వరంలో చదవబడుతుంది.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "లేదా సెట్టింగ్‌లు › వినడం లోని సహజమైన ఆఫ్‌లైన్ వాయిస్‌లు కింద ఒక సహజ స్వరాన్ని డౌన్‌లోడ్ చేయండి.",
 };
 
 export default te;

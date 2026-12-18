@@ -416,7 +416,7 @@ export function SettingsScreen() {
               label={t("Check grammar")}
               hint={
                 isMac
-                  ? t("With spelling, by macOS: a blue underline, and a click explains it.")
+                  ? t("With spelling, by Harper, on this Mac: a blue underline, and a click explains it.")
                   : t("With spelling, by Harper, on this PC: a blue underline, and a click explains it.")
               }
             >

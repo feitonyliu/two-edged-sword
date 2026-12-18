@@ -1238,8 +1238,6 @@ const tl: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Nasa inyong aklatan ito kasama ng {names}; ihambing sila rito.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Kasama ang spelling, ng Harper, sa PC na ito: asul na salungguhit, at may paliwanag sa i-click.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Kasama ang spelling, ng macOS: asul na salungguhit, at may paliwanag sa i-click.",
   "Word Study": "Pag-aaral ng Salita",
   "Word or Strong's number": "Salita o numero ng Strong's",
   "Word study": "Pag-aaral ng salita",
@@ -1683,6 +1681,18 @@ const tl: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} mula sa {source}",
   "Background before I read {ref}": "Konteksto bago ko basahin ang {ref}",
   "What to look for in {ref}": "Ano ang dapat pansinin sa {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Kasama ang spelling, ng Harper, sa Mac na ito: asul na salungguhit, at may paliwanag sa i-click.",
+  "Bookmark this chapter": "I-bookmark ang kabanatang ito",
+  "Bookmark this reading": "I-bookmark ang pagbabasang ito",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Walang boses na Hebreo ang computer na ito, kaya ang Hebreo at Siriaco ay binabasa sa iyong boses na Ingles.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Walang boses na Griyego ang computer na ito, kaya ang Griyego ay binabasa sa iyong boses na Ingles.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Walang boses na Italyano ang computer na ito, kaya ang Latin ay binabasa sa iyong boses na Ingles.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "O mag-download ng natural na boses sa Mga natural na boses (offline) sa Mga Setting › Pakikinig.",
 };
 
 export default tl;

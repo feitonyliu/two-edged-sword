@@ -1239,8 +1239,6 @@ const el: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Με αυτήν και {names} στη βιβλιοθήκη σας, συγκρίνετέ τις εδώ.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Με ορθογραφία, από το Harper σε αυτόν τον υπολογιστή: μια μπλε υπογράμμιση, και ένα κλικ εξηγεί το πρόβλημα.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Με ορθογραφία, από το macOS: μια μπλε υπογράμμιση, και ένα κλικ εξηγεί το πρόβλημα.",
   "Word Study": "Μελέτη λέξης",
   "Word or Strong's number": "Λέξη ή αριθμός Strong's",
   "Word study": "Μελέτη λέξης",
@@ -1682,6 +1680,18 @@ const el: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} από {source}",
   "Background before I read {ref}": "Πλαίσιο πριν διαβάσω {ref}",
   "What to look for in {ref}": "Τι να προσέξω στο {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Με ορθογραφία, από το Harper σε αυτό το Mac: μια μπλε υπογράμμιση, και ένα κλικ εξηγεί το πρόβλημα.",
+  "Bookmark this chapter": "Προσθήκη σελιδοδείκτη σε αυτό το κεφάλαιο",
+  "Bookmark this reading": "Προσθήκη σελιδοδείκτη σε αυτήν την ανάγνωση",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Αυτός ο υπολογιστής δεν έχει εβραϊκή φωνή, οπότε τα εβραϊκά και τα συριακά διαβάζονται με την αγγλική φωνή σας.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Αυτός ο υπολογιστής δεν έχει ελληνική φωνή, οπότε τα ελληνικά διαβάζονται με την αγγλική φωνή σας.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Αυτός ο υπολογιστής δεν έχει ιταλική φωνή, οπότε τα λατινικά διαβάζονται με την αγγλική φωνή σας.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Ή κατεβάστε μια φυσική φωνή από τις Φυσικές φωνές εκτός σύνδεσης στις Ρυθμίσεις › Ακρόαση.",
 };
 
 export default el;

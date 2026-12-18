@@ -559,7 +559,7 @@ const kn: Record<keyof typeof en, Entry> = {
   "Listen to this entry (⌘P)": "ಈ ಪ್ರವೇಶವನ್ನು ಕೇಳಿ (⌘P)",
   "Listen to {book} {chapter} in {bible}": "{bible} ನಲ್ಲಿ {book} {chapter} ಅನ್ನು ಕೇಳಿ",
   "Listen: then click the page where reading should start (⌘P)": "ಕೇಳಿ: ನಂತರ ಓದುವಿಕೆ ಪ್ರಾರಂಭವಾಗಬೇಕಾದ ಪುಟವನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ (⌘P)",
-  Listening: "ಕೇಳಲಾಗುತ್ತಿದೆ",
+  Listening: "ಆಲಿಸುವಿಕೆ",
   "Loading {title}": "{title} ಲೋಡ್ ಆಗುತ್ತಿದೆ",
   "Loading {title}…": "{title} ಲೋಡ್ ಆಗುತ್ತಿದೆ…",
   "Loading…": "ಲೋಡ್ ಆಗುತ್ತಿದೆ…",
@@ -1211,7 +1211,6 @@ const kn: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "ಅದು ಮತ್ತು ನಿಮ್ಮ ಪುಸ್ತಕಾಲಯದಲ್ಲಿ {names} ಇದ್ದರೆ, ಇಲ್ಲಿ ಅವುಗಳನ್ನು ಹೋಲಿಸಿ.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "ಈ PC ಯಲ್ಲಿ Harper ನಿಂದ ಸ್ಪೆಲ್ಲಿಂಗ್‌ನೊಂದಿಗೆ: ನೀಲಿ ಅಂಡರ್‌ಲೈನ್, ಮತ್ತು ಕ್ಲಿಕ್ ಮಾಡಿದರೆ ಅದು ವಿವರಿಸುತ್ತದೆ.",
-  "With spelling, by macOS: a blue underline, and a click explains it.": "macOS ನಲ್ಲಿ ಸ್ಪೆಲ್ಲಿಂಗ್: ನೀಲಿ ರೇಖೆ, ಮತ್ತು ಕ್ಲಿಕ್ ಮಾಡಿದರೆ ವಿವರಣೆ ಸಿಗುತ್ತದೆ.",
   "Word Study": "ಪದ ಅಧ್ಯಯನ",
   "Word or Strong's number": "ಪದ ಅಥವಾ Strong's ಸಂಖ್ಯೆ",
   "Word study": "ಪದ ಅಧ್ಯಯನ",
@@ -1638,6 +1637,18 @@ const kn: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{source} ನಿಂದ {n}",
   "Background before I read {ref}": "{ref} ಓದುವ ಮೊದಲು ಹಿನ್ನೆಲೆ",
   "What to look for in {ref}": "{ref} ನಲ್ಲಿ ಯಾವುದನ್ನು ಗಮನಿಸಬೇಕು",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "ಈ Mac ನಲ್ಲಿ Harper ನಿಂದ ಸ್ಪೆಲ್ಲಿಂಗ್‌ನೊಂದಿಗೆ: ನೀಲಿ ಅಂಡರ್‌ಲೈನ್, ಮತ್ತು ಕ್ಲಿಕ್ ಮಾಡಿದರೆ ಅದು ವಿವರಿಸುತ್ತದೆ.",
+  "Bookmark this chapter": "ಈ ಅಧ್ಯಾಯವನ್ನು ಬುಕ್‌ಮಾರ್ಕ್ ಮಾಡಿ",
+  "Bookmark this reading": "ಈ ಓದನ್ನು ಬುಕ್‌ಮಾರ್ಕ್ ಮಾಡಿ",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "ಈ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಹೀಬ್ರೂ ಧ್ವನಿ ಇಲ್ಲ, ಆದ್ದರಿಂದ ಹೀಬ್ರೂ ಮತ್ತು ಸಿರಿಯಾಕ್ ಅನ್ನು ನಿಮ್ಮ ಇಂಗ್ಲಿಷ್ ಧ್ವನಿಯಲ್ಲಿ ಓದಲಾಗುತ್ತದೆ.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "ಈ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಗ್ರೀಕ್ ಧ್ವನಿ ಇಲ್ಲ, ಆದ್ದರಿಂದ ಗ್ರೀಕ್ ಅನ್ನು ನಿಮ್ಮ ಇಂಗ್ಲಿಷ್ ಧ್ವನಿಯಲ್ಲಿ ಓದಲಾಗುತ್ತದೆ.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "ಈ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಇಟಾಲಿಯನ್ ಧ್ವನಿ ಇಲ್ಲ, ಆದ್ದರಿಂದ ಲ್ಯಾಟಿನ್ ಅನ್ನು ನಿಮ್ಮ ಇಂಗ್ಲಿಷ್ ಧ್ವನಿಯಲ್ಲಿ ಓದಲಾಗುತ್ತದೆ.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "ಅಥವಾ ಸೆಟ್ಟಿಂಗ್‌ಗಳು › ಆಲಿಸುವಿಕೆ ನಲ್ಲಿರುವ ಸಹಜ ಆಫ್‌ಲೈನ್ ಧ್ವನಿಗಳು ಅಡಿಯಲ್ಲಿ ಒಂದು ಸಹಜ ಧ್ವನಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.",
 };
 
 export default kn;

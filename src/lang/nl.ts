@@ -1232,8 +1232,6 @@ const nl: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Met deze en {names} in uw bibliotheek kunt u ze hier vergelijken.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Met spellingcontrole door Harper op deze pc: een blauwe onderstreping, en een klik legt het uit.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Met spellingcontrole door macOS: een blauwe onderstreping, en een klik legt het uit.",
   "Word Study": "Woordstudie",
   "Word or Strong's number": "Woord of Strong's-nummer",
   "Word study": "Woordstudie",
@@ -1674,6 +1672,18 @@ const nl: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} uit {source}",
   "Background before I read {ref}": "Achtergrond voordat ik {ref} lees",
   "What to look for in {ref}": "Waar ik op moet letten in {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Met spellingcontrole door Harper op deze Mac: een blauwe onderstreping, en een klik legt het uit.",
+  "Bookmark this chapter": "Dit hoofdstuk als bladwijzer",
+  "Bookmark this reading": "Deze lezing als bladwijzer",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Deze computer heeft geen Hebreeuwse stem, dus Hebreeuws en Syrisch worden voorgelezen met uw Engelse stem.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Deze computer heeft geen Griekse stem, dus Grieks wordt voorgelezen met uw Engelse stem.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Deze computer heeft geen Italiaanse stem, dus Latijn wordt voorgelezen met uw Engelse stem.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Of download een natuurlijke stem onder Natuurlijke offline stemmen in Instellingen › Luisteren.",
 };
 
 export default nl;

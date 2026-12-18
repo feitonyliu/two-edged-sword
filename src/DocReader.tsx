@@ -234,7 +234,7 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
     <button
       type="button"
       className={`ibtn ${chapterMarked ? "on" : ""}`}
-      title={chapterMarked ? `Remove the bookmark on this ${unit}` : `Bookmark this ${unit}`}
+      title={chapterMarked ? t("Remove the bookmark") : unit === "reading" ? t("Bookmark this reading") : t("Bookmark this chapter")}
       aria-pressed={chapterMarked}
       onClick={() => app.toggleDocBookmark({ module: doc.module, title: doc.title, kind, para: 0 })}
     >

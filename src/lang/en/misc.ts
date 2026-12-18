@@ -167,6 +167,8 @@ const misc: Dict = {
   "Asking about paragraph {n}": "Asking about paragraph {n}",
   Bookmark: "Bookmark",
   "Bookmark this paragraph": "Bookmark this paragraph",
+  "Bookmark this chapter": "Bookmark this chapter",
+  "Bookmark this reading": "Bookmark this reading",
   Bookmarked: "Bookmarked",
   "Click an image to see it full screen": "Click an image to see it full screen",
   "Click the paragraph (not a word) to select it · ⇧-click for a range":

@@ -1200,7 +1200,6 @@ const syc: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "ܡܥ ܗܘ ܘ{names} ܒܐܘܨܪܟ، ܩܪܒ ܐܢܘܢ ܗܢܐ.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "ܥܡ ܡܟܬܒܢܘܬܐ܆ ܡܢ ܗܐܪܦܪ܆ ܥܠ ܗܢܐ ܡܟܘܢܒܘܬܐ: ܚܘܛ ܟܢܟܐ ܡܛܡܪܐ܆ ܘܢܩܘܕܐ ܡܦܫܩ ܠܗ.",
-  "With spelling, by macOS: a blue underline, and a click explains it.": "ܒܐܘܪܝܐ ܕܡܐܟ ܐܘܣ: ܚܘܛ ܟܢܟܐ ܘܩܠܝܕ ܡܦܫܩ ܠܗ.",
   "Word Study": "ܒܘܪܘܬ ܡܠܬܐ",
   "Word or Strong's number": "ܡܠܬܐ ܐܘ ܡܢܝܢܐ ܕܣܛܪܘܢܓ",
   "Word study": "ܒܘܪܘܬ ܡܠܬܐ",
@@ -1625,6 +1624,18 @@ const syc: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} ܡܢ {source}",
   "Background before I read {ref}": "ܥܠܬܐ ܩܕܡ ܕܐܩܪܐ {ref}",
   "What to look for in {ref}": "ܡܢܐ ܐܚܙܐ ܒ{ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "ܥܡ ܡܟܬܒܢܘܬܐ܆ ܡܢ ܗܐܪܦܪ܆ ܥܠ ܗܢܐ Mac: ܚܘܛ ܟܢܟܐ ܡܛܡܪܐ܆ ܘܢܩܘܕܐ ܡܦܫܩ ܠܗ.",
+  "Bookmark this chapter": "ܣܝܡ ܣܝܡܢܐ ܥܠ ܦܪܩܐ ܗܢܐ",
+  "Bookmark this reading": "ܣܝܡ ܣܝܡܢܐ ܥܠ ܩܪܝܢܐ ܗܢܐ",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "ܠܝܬ ܠܗ ܠܡܟܘܢܒܘܬܐ ܗܕܐ ܩܠܐ ܥܒܪܝܐ܆ ܡܛܠ ܗܢܐ ܥܒܪܝܐ ܘܣܘܪܝܝܐ ܡܬܩܪܝܢ ܒܩܠܟ ܐܢܓܠܝܐ.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "ܠܝܬ ܠܗ ܠܡܟܘܢܒܘܬܐ ܗܕܐ ܩܠܐ ܝܘܢܝܐ܆ ܡܛܠ ܗܢܐ ܝܘܢܝܐ ܡܬܩܪܐ ܒܩܠܟ ܐܢܓܠܝܐ.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "ܠܝܬ ܠܗ ܠܡܟܘܢܒܘܬܐ ܗܕܐ ܩܠܐ ܐܝܛܠܝܐ܆ ܡܛܠ ܗܢܐ ܠܛܝܢܝܐ ܡܬܩܪܐ ܒܩܠܟ ܐܢܓܠܝܐ.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "ܐܘ ܐܚܬ ܚܕ ܩܠܐ ܛܒܝܥܝܐ ܬܚܝܬ ܩܠܝܢ ܛܒܝܥܝܐ ܠܐ ܡܫܬܡܫܒܐ ܒܣܕܪܐ › ܫܡܥ.",
 };
 
 export default syc;

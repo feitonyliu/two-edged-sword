@@ -564,7 +564,7 @@ const vi: Record<keyof typeof en, Entry> = {
   "Listen to this entry (⌘P)": "Nghe mục này (⌘P)",
   "Listen to {book} {chapter} in {bible}": "Nghe {book} {chapter} bằng {bible}",
   "Listen: then click the page where reading should start (⌘P)": "Nghe: sau đó nhấp vào trang cần bắt đầu đọc (⌘P)",
-  Listening: "Đang nghe",
+  Listening: "Nghe",
   "Loading {title}": "Đang tải {title}",
   "Loading {title}…": "Đang tải {title}…",
   "Loading…": "Đang tải…",
@@ -1227,8 +1227,6 @@ const vi: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Khi bản đó và {names} có trong thư viện của bạn, hãy so sánh chúng ở đây.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Có kiểm tra chính tả, do Harper trên PC này: gạch chân màu xanh lam, và nhấp vào sẽ giải thích lỗi.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Có kiểm tra chính tả do macOS: gạch chân màu xanh lam, và nhấp vào sẽ giải thích lỗi.",
   "Word Study": "Nghiên cứu từ",
   "Word or Strong's number": "Một từ hoặc số Strong's",
   "Word study": "Nghiên cứu từ",
@@ -1666,6 +1664,18 @@ const vi: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} từ {source}",
   "Background before I read {ref}": "Bối cảnh trước khi đọc {ref}",
   "What to look for in {ref}": "Cần chú ý điều gì trong {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Có kiểm tra chính tả, do Harper trên Mac này: gạch chân màu xanh lam, và nhấp vào sẽ giải thích lỗi.",
+  "Bookmark this chapter": "Đánh dấu chương này",
+  "Bookmark this reading": "Đánh dấu phần đọc này",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Máy tính này không có giọng đọc tiếng Hê-bơ-rơ, nên tiếng Hê-bơ-rơ và tiếng Syriac được đọc bằng giọng đọc tiếng Anh của bạn.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Máy tính này không có giọng đọc tiếng Hy Lạp, nên tiếng Hy Lạp được đọc bằng giọng đọc tiếng Anh của bạn.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Máy tính này không có giọng đọc tiếng Ý, nên tiếng Latinh được đọc bằng giọng đọc tiếng Anh của bạn.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Hoặc tải xuống một giọng đọc tự nhiên trong Giọng nói tự nhiên ngoại tuyến ở Cài đặt › Nghe.",
 };
 
 export default vi;

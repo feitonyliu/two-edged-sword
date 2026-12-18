@@ -561,7 +561,7 @@ const ta: Record<keyof typeof en, Entry> = {
   "Listen to this entry (⌘P)": "இந்த நுழைவைக் கேட்க (⌘P)",
   "Listen to {book} {chapter} in {bible}": "{bible} இல் {book} {chapter} கேட்க",
   "Listen: then click the page where reading should start (⌘P)": "கேட்கவும்: பிறகு வாசிப்பு தொடங்க வேண்டிய பக்கத்தைச் சொடுக்கவும் (⌘P)",
-  Listening: "கேட்கிறது",
+  Listening: "கேட்டல்",
   "Loading {title}": "{title} ஏற்றுகிறது",
   "Loading {title}…": "{title} ஏற்றுகிறது…",
   "Loading…": "ஏற்றுகிறது…",
@@ -1219,8 +1219,6 @@ const ta: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "உங்கள் நூலகத்தில் அதுவும் {names} உம் இருப்பதால், இங்கே அவற்றை ஒப்பிடுங்கள்.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "எழுத்துப்பிழையுடன் சேர்த்து, Harper மூலம் இந்த PC-யில்: நீல அடிக்கோடு; சொடுக்கினால் விளக்கம்.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "எழுத்துப்பிழையுடன் சேர்த்து, macOS மூலம்: நீல அடிக்கோடு; சொடுக்கினால் விளக்கம்.",
   "Word Study": "சொல் ஆய்வு",
   "Word or Strong's number": "சொல் அல்லது Strong's எண்",
   "Word study": "சொல் ஆய்வு",
@@ -1657,6 +1655,18 @@ const ta: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{source} இலிருந்து {n}",
   "Background before I read {ref}": "{ref} வாசிக்கும் முன் பின்னணி",
   "What to look for in {ref}": "{ref} இல் எதைக் கவனிக்க வேண்டும்",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "எழுத்துப்பிழையுடன் சேர்த்து, Harper மூலம் இந்த Mac-இல்: நீல அடிக்கோடு; சொடுக்கினால் விளக்கம்.",
+  "Bookmark this chapter": "இந்த அதிகாரத்துக்குப் புத்தகக்குறி",
+  "Bookmark this reading": "இந்த வாசிப்புக்குப் புத்தகக்குறி",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "இந்தக் கணினியில் எபிரேயக் குரல் இல்லை, எனவே எபிரேயமும் சிரியாக்கும் உங்கள் ஆங்கிலக் குரலில் வாசிக்கப்படும்.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "இந்தக் கணினியில் கிரேக்கக் குரல் இல்லை, எனவே கிரேக்கம் உங்கள் ஆங்கிலக் குரலில் வாசிக்கப்படும்.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "இந்தக் கணினியில் இத்தாலியக் குரல் இல்லை, எனவே லத்தீன் உங்கள் ஆங்கிலக் குரலில் வாசிக்கப்படும்.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "அல்லது அமைப்புகள் › கேட்டல் என்பதில் உள்ள இயற்கையான ஆஃப்லைன் குரல்கள் பகுதியில் ஓர் இயற்கையான குரலைப் பதிவிறக்குங்கள்.",
 };
 
 export default ta;

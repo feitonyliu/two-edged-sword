@@ -1229,8 +1229,6 @@ const hr: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Ako su u tvojoj knjižnici i {names}, usporedi ih ovdje.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Zajedno s pravopisom, provjerava ga Harper na ovom računalu: plavo podcrtavanje, a klik daje objašnjenje.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Zajedno s pravopisom, provjerava ga macOS: plavo podcrtavanje, a klik daje objašnjenje.",
   "Word Study": "Preučavanje riječi",
   "Word or Strong's number": "Riječ ili Strongov broj",
   "Word study": "Preučavanje riječi",
@@ -1676,6 +1674,18 @@ const hr: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} iz: {source}",
   "Background before I read {ref}": "Pozadina prije nego pročitam {ref}",
   "What to look for in {ref}": "Na što obratiti pozornost u {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Zajedno s pravopisom, provjerava ga Harper na ovom Macu: plavo podcrtavanje, a klik daje objašnjenje.",
+  "Bookmark this chapter": "Dodaj knjižnu oznaku na ovo poglavlje",
+  "Bookmark this reading": "Dodaj knjižnu oznaku na ovo čitanje",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Ovo računalo nema hebrejski glas, pa se hebrejski i sirijski čitaju tvojim engleskim glasom.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Ovo računalo nema grčki glas, pa se grčki čita tvojim engleskim glasom.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Ovo računalo nema talijanski glas, pa se latinski čita tvojim engleskim glasom.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Ili preuzmi prirodni glas pod Prirodni offline glasovi u Postavke › Slušanje.",
 };
 
 export default hr;

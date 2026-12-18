@@ -1229,8 +1229,6 @@ const sq: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Me të dhe {names} në librarinë tuaj, krahasojini këto.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Me kontrollin e drejtshkrimit, nga Harper, në këtë PC: një vizë poshtë blu, dhe një klikim e shpjegon.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Me kontrollin e drejtshkrimit, nga macOS: një vizë poshtë blu, dhe një klikim e shpjegon.",
   "Word Study": "Studim fjale",
   "Word or Strong's number": "Fjalë ose numër i Strong's",
   "Word study": "Studim fjale",
@@ -1667,6 +1665,18 @@ const sq: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} nga {source}",
   "Background before I read {ref}": "Konteksti para se të lexoj {ref}",
   "What to look for in {ref}": "Çfarë të vërej te {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Me kontrollin e drejtshkrimit, nga Harper, në këtë Mac: një vizë poshtë blu, dhe një klikim e shpjegon.",
+  "Bookmark this chapter": "Vëj faqerues këtë kapitull",
+  "Bookmark this reading": "Vëj faqerues këtë lexim",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Ky kompjuter nuk ka zë për hebraishten, ndaj hebraishtja dhe sirishtja lexohen me zërin tënd në anglisht.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Ky kompjuter nuk ka zë për greqishten, ndaj greqishtja lexohet me zërin tënd në anglisht.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Ky kompjuter nuk ka zë për italishten, ndaj latinishtja lexohet me zërin tënd në anglisht.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Ose shkarko një zë natyral te Zëra natyralë pa internet, në Cilësimet › Dëgjimi.",
 };
 
 export default sq;

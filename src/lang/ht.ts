@@ -558,7 +558,7 @@ const ht: Record<keyof typeof en, Entry> = {
   "Listen to this entry (⌘P)": "Koute antre sa a (⌘P)",
   "Listen to {book} {chapter} in {bible}": "Koute {book} {chapter} nan {bible}",
   "Listen: then click the page where reading should start (⌘P)": "Koute: epi klike paj kote lekti dwe kòmanse (⌘P)",
-  Listening: "Ap koute",
+  Listening: "Koute",
   "Loading {title}": "Ap chaje {title}",
   "Loading {title}…": "Ap chaje {title}…",
   "Loading…": "Ap chaje…",
@@ -1215,8 +1215,6 @@ const ht: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Ak li menm ak {names} nan bibliyotèk ou, konpare yo la a.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Ak òtograf, pa Harper, sou PC sa a: yon liy ble anba, epi yon klik eksplike li.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Ak òtograf, pa macOS: yon liy ble anba, epi yon klik eksplike li.",
   "Word Study": "Etid Mo",
   "Word or Strong's number": "Mo oswa nimewo Strong",
   "Word study": "Etid mo",
@@ -1646,6 +1644,18 @@ const ht: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} soti nan {source}",
   "Background before I read {ref}": "Kontèks anvan m li {ref}",
   "What to look for in {ref}": "Sa pou m chèche nan {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Ak òtograf, pa Harper, sou Mac sa a: yon liy ble anba, epi yon klik eksplike li.",
+  "Bookmark this chapter": "Make chapit sa a",
+  "Bookmark this reading": "Make lekti sa a",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Òdinatè sa a pa gen vwa ebre, kidonk ebre ak siryak li ak vwa anglè ou.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Òdinatè sa a pa gen vwa grèk, kidonk grèk li ak vwa anglè ou.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Òdinatè sa a pa gen vwa italyen, kidonk latin li ak vwa anglè ou.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Oswa telechaje yon vwa natirèl anba Vwa natirèl san entènèt nan Paramèt › Koute.",
 };
 
 export default ht;

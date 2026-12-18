@@ -1228,8 +1228,6 @@ const tr: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "O ve {names} kütüphanenizde olduğunda, burada karşılaştırın.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Yazımla birlikte, bu bilgisayarda Harper tarafından: mavi bir alt çizgi ve tıklayınca açıklaması.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Yazımla birlikte, macOS tarafından: mavi bir alt çizgi ve tıklayınca açıklaması.",
   "Word Study": "Kelime Çalışması",
   "Word or Strong's number": "Kelime veya Strong numarası",
   "Word study": "Kelime çalışması",
@@ -1667,6 +1665,18 @@ const tr: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{source} kaynağından {n}",
   "Background before I read {ref}": "{ref} okumadan önce arka plan",
   "What to look for in {ref}": "{ref} bölümünde nelere dikkat etmeli",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Yazımla birlikte, bu Mac'te Harper tarafından: mavi bir alt çizgi ve tıklayınca açıklaması.",
+  "Bookmark this chapter": "Bu bölümü yer imine ekle",
+  "Bookmark this reading": "Bu okumayı yer imine ekle",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Bu bilgisayarda İbranice ses yok, bu yüzden İbranice ve Süryanice İngilizce sesinizle okunur.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Bu bilgisayarda Yunanca ses yok, bu yüzden Yunanca İngilizce sesinizle okunur.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Bu bilgisayarda İtalyanca ses yok, bu yüzden Latince İngilizce sesinizle okunur.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Ya da Ayarlar › Dinleme içindeki Doğal çevrimdışı sesler bölümünden doğal bir ses indirin.",
 };
 
 export default tr;

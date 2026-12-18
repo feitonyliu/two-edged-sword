@@ -1230,8 +1230,6 @@ const sw: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Ukiwa nayo na {names} katika maktaba yako, zilinganishe hapa.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Pamoja na kielelezi, kwa Harper, kwenye kompyuta hii: mstari wa bluu chini, na kubofya hufafanua hitilafu.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Pamoja na kielelezi, kwa macOS: mstari wa bluu chini, na kubofya hufafanua hitilafu.",
   "Word Study": "Uchunguzi wa Neno",
   "Word or Strong's number": "Neno au nambari ya Strong",
   "Word study": "Uchunguzi wa neno",
@@ -1668,6 +1666,18 @@ const sw: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} kutoka {source}",
   "Background before I read {ref}": "Historia kabla sijasoma {ref}",
   "What to look for in {ref}": "Cha kutazama katika {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Pamoja na kielelezi, kwa Harper, kwenye Mac hii: mstari wa bluu chini, na kubofya hufafanua hitilafu.",
+  "Bookmark this chapter": "Weka alama ya ukurasa kwa sura hii",
+  "Bookmark this reading": "Weka alama ya ukurasa kwa somo hili",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Kompyuta hii haina sauti ya Kiebrania, kwa hivyo Kiebrania na Kisuryani vinasomwa kwa sauti yako ya Kiingereza.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Kompyuta hii haina sauti ya Kigiriki, kwa hivyo Kigiriki kinasomwa kwa sauti yako ya Kiingereza.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Kompyuta hii haina sauti ya Kitaliani, kwa hivyo Kilatini kinasomwa kwa sauti yako ya Kiingereza.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Au pakua sauti asilia chini ya Sauti asilia za nje ya mtandao katika Mipangilio › Kusikiliza.",
 };
 
 export default sw;

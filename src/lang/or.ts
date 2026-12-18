@@ -560,7 +560,7 @@ const or: Record<keyof typeof en, Entry> = {
   "Listen to this entry (⌘P)": "ଏହି ପ୍ରବେଶ ଶୁଣନ୍ତୁ (⌘P)",
   "Listen to {book} {chapter} in {bible}": "{bible} ରେ {book} {chapter} ଶୁଣନ୍ତୁ",
   "Listen: then click the page where reading should start (⌘P)": "ଶୁଣନ୍ତୁ: ତାପରେ ପଠନ ଆରମ୍ଭ ହେବା ଉଚିତ ପୃଷ୍ଠାରେ କ୍ଲିକ୍ କରନ୍ତୁ (⌘P)",
-  Listening: "ଶୁଣାଯାଉଛି",
+  Listening: "ଶୁଣିବା",
   "Loading {title}": "{title} ଲୋଡ୍ ହେଉଛି",
   "Loading {title}…": "{title} ଲୋଡ୍ ହେଉଛି…",
   "Loading…": "ଲୋଡ୍ ହେଉଛି…",
@@ -1215,7 +1215,6 @@ const or: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "ଏହା ଏବଂ {names} ଆପଣଙ୍କ ପାଠାଗାରରେ ଥିଲେ, ଏଠାରେ ସେଗୁଡ଼ିକୁ ତୁଳନା କରନ୍ତୁ।",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "ବନାନୀ ଯାଞ୍ଚ, Harper ଦ୍ୱାରା, ଏହି PC ରେ: ଏକ ନୀଳ ରେଖା, ଏବଂ ଏକ କ୍ଲିକ୍ ଏହାକୁ ବୁଝାଏ।",
-  "With spelling, by macOS: a blue underline, and a click explains it.": "ବନାନୀ ଯାଞ୍ଚ, macOS ଦ୍ୱାରା: ଏକ ନୀଳ ରେଖା, ଏବଂ ଏକ କ୍ଲିକ୍ ଏହାକୁ ବୁଝାଏ।",
   "Word Study": "ଶବ୍ଦ ଅଧ୍ୟୟନ",
   "Word or Strong's number": "ଶବ୍ଦ କିମ୍ବା Strong's ନମ୍ବର",
   "Word study": "ଶବ୍ଦ ଅଧ୍ୟୟନ",
@@ -1640,6 +1639,18 @@ const or: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{source} ରୁ {n}",
   "Background before I read {ref}": "{ref} ପଢ଼ିବା ପୂର୍ବରୁ ପୃଷ୍ଠଭୂମି",
   "What to look for in {ref}": "{ref} ରେ କ'ଣ ଲକ୍ଷ୍ୟ କରିବି",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "ବନାନୀ ଯାଞ୍ଚ, Harper ଦ୍ୱାରା, ଏହି Mac ରେ: ଏକ ନୀଳ ରେଖା, ଏବଂ ଏକ କ୍ଲିକ୍ ଏହାକୁ ବୁଝାଏ।",
+  "Bookmark this chapter": "ଏହି ଅଧ୍ୟାୟ ବୁକମାର୍କ କରନ୍ତୁ",
+  "Bookmark this reading": "ଏହି ପଠନ ବୁକମାର୍କ କରନ୍ତୁ",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "ଏହି କମ୍ପ୍ୟୁଟରରେ ହିବ୍ରୁ ସ୍ୱର ନାହିଁ, ତେଣୁ ହିବ୍ରୁ ଓ ସିରିଆକ୍ ଆପଣଙ୍କ ଇଂରାଜୀ ସ୍ୱରରେ ପଢ଼ାଯାଏ।",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "ଏହି କମ୍ପ୍ୟୁଟରରେ ଗ୍ରୀକ୍ ସ୍ୱର ନାହିଁ, ତେଣୁ ଗ୍ରୀକ୍ ଆପଣଙ୍କ ଇଂରାଜୀ ସ୍ୱରରେ ପଢ଼ାଯାଏ।",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "ଏହି କମ୍ପ୍ୟୁଟରରେ ଇତାଲୀୟ ସ୍ୱର ନାହିଁ, ତେଣୁ ଲାଟିନ୍ ଆପଣଙ୍କ ଇଂରାଜୀ ସ୍ୱରରେ ପଢ଼ାଯାଏ।",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "କିମ୍ବା ସେଟିଂସ୍ › ଶୁଣିବା ରେ ପ୍ରାକୃତିକ ଅଫ୍‌ଲାଇନ୍ ସ୍ୱର ତଳେ ଏକ ପ୍ରାକୃତିକ ସ୍ୱର ଡାଉନଲୋଡ୍ କରନ୍ତୁ।",
 };
 
 export default or;

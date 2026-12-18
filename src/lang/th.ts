@@ -1198,7 +1198,6 @@ const th: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "เมื่ ออยู่ในคลังของคุณพรอมกับ {names} เปรียบเทียบมนีที่นี่",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "ตรวจการสะกดดวย Harper บน PC นี้: ขีดเสนใต้สีฟา และคลิกเพื่ออธิบาย",
-  "With spelling, by macOS: a blue underline, and a click explains it.": "ตรวจการสะกดดวย macOS: ขีดเสนใต้สีฟา และคลิกเพื่ออธิบาย",
   "Word Study": "ศึกษาคำ",
   "Word or Strong's number": "คำหรือหมายเลข Strong's",
   "Word study": "ศึกษาคำ",
@@ -1622,6 +1621,18 @@ const th: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} จาก{source}",
   "Background before I read {ref}": "ภูมิหลังก่อนอ่าน {ref}",
   "What to look for in {ref}": "สิ่งที่ควรสังเกตใน {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "ตรวจการสะกดดวย Harper บน Mac นี้: ขีดเสนใต้สีฟา และคลิกเพื่ออธิบาย",
+  "Bookmark this chapter": "ที่คั่นหน้าบทนี้",
+  "Bookmark this reading": "ที่คั่นหน้าการอ่านนี้",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "คอมพิวเตอร์เครื่องนี้ไม่มีเสียงภาษาฮีบรู จึงอ่านภาษาฮีบรูและภาษาซีเรียคด้วยเสียงภาษาอังกฤษของคุณ",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "คอมพิวเตอร์เครื่องนี้ไม่มีเสียงภาษากรีก จึงอ่านภาษากรีกด้วยเสียงภาษาอังกฤษของคุณ",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "คอมพิวเตอร์เครื่องนี้ไม่มีเสียงภาษาอิตาลี จึงอ่านภาษาละตินด้วยเสียงภาษาอังกฤษของคุณ",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "หรือดาวน์โหลดเสียงธรรมชาติได้ที่ เสียงธรรมชาติแบบออฟไลน์ ใน การตั้งค่า › การฟัง",
 };
 
 export default th;

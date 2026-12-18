@@ -1240,8 +1240,6 @@ const ru: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Если они вместе с {names} есть в твоей библиотеке, сравни их здесь.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Вместе с орфографией, средством Harper на этом компьютере: синее подчёркивание, а по нажатию — пояснение.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Вместе с орфографией, средствами macOS: синее подчёркивание, а по нажатию — пояснение.",
   "Word Study": "Разбор слова",
   "Word or Strong's number": "Слово или номер по Стронгу",
   "Word study": "Разбор слова",
@@ -1716,6 +1714,18 @@ const ru: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} из: {source}",
   "Background before I read {ref}": "Контекст перед чтением {ref}",
   "What to look for in {ref}": "На что обратить внимание в {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Вместе с орфографией, средством Harper на этом Mac: синее подчёркивание, а по нажатию — пояснение.",
+  "Bookmark this chapter": "Добавить эту главу в закладки",
+  "Bookmark this reading": "Добавить это чтение в закладки",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "На этом компьютере нет голоса для иврита, поэтому иврит и сирийский читаются твоим английским голосом.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "На этом компьютере нет греческого голоса, поэтому греческий читается твоим английским голосом.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "На этом компьютере нет итальянского голоса, поэтому латынь читается твоим английским голосом.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Или скачай естественный голос в разделе «Естественные офлайн-голоса»: Настройки › Прослушивание.",
 };
 
 export default ru;

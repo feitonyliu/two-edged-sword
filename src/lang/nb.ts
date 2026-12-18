@@ -1224,8 +1224,6 @@ const nb: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Har du den og {names} i biblioteket, kan du sammenligne dem her.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Sammen med stavekontroll, fra Harper, på denne PC-en: blå understrek, og et klikk forklarer.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Sammen med stavekontroll, fra macOS: blå understrek, og et klikk forklarer.",
   "Word Study": "Ordstudium",
   "Word or Strong's number": "Ord eller Strong-nummer",
   "Word study": "Ordstudium",
@@ -1661,6 +1659,18 @@ const nb: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} fra {source}",
   "Background before I read {ref}": "Bakgrunn før jeg leser {ref}",
   "What to look for in {ref}": "Hva jeg bør se etter i {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Sammen med stavekontroll, fra Harper, på denne Macen: blå understrek, og et klikk forklarer.",
+  "Bookmark this chapter": "Bokmerk dette kapitlet",
+  "Bookmark this reading": "Bokmerk denne lesingen",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Denne datamaskinen har ingen hebraisk stemme, så hebraisk og syrisk leses med den engelske stemmen din.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Denne datamaskinen har ingen gresk stemme, så gresk leses med den engelske stemmen din.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Denne datamaskinen har ingen italiensk stemme, så latin leses med den engelske stemmen din.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Eller last ned en naturlig stemme under Naturlige offline-stemmer i Innstillinger › Opplesing.",
 };
 
 export default nb;

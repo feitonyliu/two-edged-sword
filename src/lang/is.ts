@@ -1223,8 +1223,6 @@ const is: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Þegar hún og {names} eru í safninu þínu, berðu þær saman hér.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Með stafsetningu, af Harper, á þessari tölvu: blá undirlíning, og smellur skýrir frá.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Með stafsetningu, af macOS: blá undirlíning, og smellur skýrir frá.",
   "Word Study": "Orðarannsókn",
   "Word or Strong's number": "Orð eða Strong-tala",
   "Word study": "Orðarannsókn",
@@ -1658,6 +1656,18 @@ const is: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} úr {source}",
   "Background before I read {ref}": "Bakgrunnur áður en ég les {ref}",
   "What to look for in {ref}": "Hverju á að taka eftir í {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Með stafsetningu, af Harper, á þessum Mac: blá undirlíning, og smellur skýrir frá.",
+  "Bookmark this chapter": "Setja bókamerki við þennan kafla",
+  "Bookmark this reading": "Setja bókamerki við þessa lesningu",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Þessi tölva hefur enga hebreska talsrödd, svo hebreska og sýrlenska eru lesnar með enskri talsrödd þinni.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Þessi tölva hefur enga gríska talsrödd, svo gríska er lesin með enskri talsrödd þinni.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Þessi tölva hefur enga ítalska talsrödd, svo latína er lesin með enskri talsrödd þinni.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Eða sæktu náttúrulega talsrödd undir Náttúruleg rödd án nett í Stillingar › Hlustun.",
 };
 
 export default is;

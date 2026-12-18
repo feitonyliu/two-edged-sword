@@ -1204,7 +1204,6 @@ const gu: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "તે અને {names} તમારા પુસ્તાકલયમાં હોવાથી, તેને અહીં સરખાવો.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "વર્તની સાથે, Harper દ્વારા, આ PC પર: વાદળી રેખા, અને ક્લિક કરવાથી સમજાશે.",
-  "With spelling, by macOS: a blue underline, and a click explains it.": "વર્તની સાથે, macOS દ્વારા: વાદળી રેખા, અને ક્લિક કરવાથી સમજાશે.",
   "Word Study": "શબ્દ અભ્યાસ",
   "Word or Strong's number": "શબ્દ કે Strong's નંબર",
   "Word study": "શબ્દ અભ્યાસ",
@@ -1631,6 +1630,18 @@ const gu: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{source} માંથી {n}",
   "Background before I read {ref}": "{ref} વાંચતા પહેલાં પૃષ્ઠભૂમિ",
   "What to look for in {ref}": "{ref} માં શું ધ્યાન આપવું",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "વર્તની સાથે, Harper દ્વારા, આ Mac પર: વાદળી રેખા, અને ક્લિક કરવાથી સમજાશે.",
+  "Bookmark this chapter": "આ પ્રકરણ બુકમાર્ક કરો",
+  "Bookmark this reading": "આ વાંચન બુકમાર્ક કરો",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "આ કમ્પ્યુટરમાં હિબ્રુ અવાજ નથી, તેથી હિબ્રુ અને સુરિયયાઈ તમારા અંગ્રેજી અવાજમાં વંચાય છે.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "આ કમ્પ્યુટરમાં ગ્રીક અવાજ નથી, તેથી ગ્રીક તમારા અંગ્રેજી અવાજમાં વંચાય છે.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "આ કમ્પ્યુટરમાં ઇટાલિયન અવાજ નથી, તેથી લાતિન તમારા અંગ્રેજી અવાજમાં વંચાય છે.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "અથવા સેટિંગ્સ › સાંભળવું માં કુદરતી ઓફલાઇન અવાજો હેઠળ એક કુદરતી અવાજ ડાઉનલોડ કરો.",
 };
 
 export default gu;

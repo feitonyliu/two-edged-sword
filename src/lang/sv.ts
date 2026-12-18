@@ -564,7 +564,7 @@ const sv: Record<keyof typeof en, Entry> = {
   "Listen to this entry (⌘P)": "Lyssna på den här anteckningen (⌘P)",
   "Listen to {book} {chapter} in {bible}": "Lyssna på {book} {chapter} i {bible}",
   "Listen: then click the page where reading should start (⌘P)": "Lyssna: klicka sedan på sidan där läsningen ska börja (⌘P)",
-  Listening: "Lyssnar",
+  Listening: "Lyssna",
   "Loading {title}": "Laddar {title}",
   "Loading {title}…": "Laddar {title}…",
   "Loading…": "Laddar…",
@@ -1223,8 +1223,6 @@ const sv: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Med den och {names} i ditt bibliotek kan du jämföra dem här.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Med stavningskontroll från Harper på den här datorn: en blå understrykning, och ett klick förklarar den.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Med stavningskontroll från macOS: en blå understrykning, och ett klick förklarar den.",
   "Word Study": "Ordstudium",
   "Word or Strong's number": "Ord eller Strong-nummer",
   "Word study": "Ordstudium",
@@ -1662,6 +1660,18 @@ const sv: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} från {source}",
   "Background before I read {ref}": "Bakgrund innan jag läser {ref}",
   "What to look for in {ref}": "Vad jag ska lägga märke till i {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Med stavningskontroll från Harper på den här Macen: en blå understrykning, och ett klick förklarar den.",
+  "Bookmark this chapter": "Bokmärk det här kapitlet",
+  "Bookmark this reading": "Bokmärk den här läsningen",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Den här datorn har ingen hebreisk röst, så hebreiska och syriska läses med din engelska röst.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Den här datorn har ingen grekisk röst, så grekiska läses med din engelska röst.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Den här datorn har ingen italiensk röst, så latin läses med din engelska röst.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Eller ladda ner en naturlig röst under Naturliga offline-röster i Inställningar › Lyssna.",
 };
 
 export default sv;

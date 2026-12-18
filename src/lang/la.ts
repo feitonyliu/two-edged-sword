@@ -1222,8 +1222,6 @@ const la: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Cum eo et {names} in bibliotheca tua, hic confere.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Cum orthographia, a Harper, in hoc computatrali: linea sub caerulea, et tude ut explicetur.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Cum orthographia, a macOS: linea sub caerulea, et tude ut explicetur.",
   "Word Study": "Studium verbi",
   "Word or Strong's number": "Verbum aut numerus Strong",
   "Word study": "Studium verbi",
@@ -1660,6 +1658,18 @@ const la: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} ex {source}",
   "Background before I read {ref}": "Quae ante {ref} legendum scire oporteat",
   "What to look for in {ref}": "Quid in {ref} animadvertendum sit",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Cum orthographia, a Harper, in hoc Mac: linea sub caerulea, et tude ut explicetur.",
+  "Bookmark this chapter": "Pone indicem super hoc caput",
+  "Bookmark this reading": "Pone indicem super hanc lectionem",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Hoc computatrale vocem hebraicam non habet, itaque lingua hebraica et syriaca voce tua anglica leguntur.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Hoc computatrale vocem graecam non habet, itaque lingua graeca voce tua anglica legitur.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Hoc computatrale vocem italicam non habet, itaque lingua latina voce tua anglica legitur.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Aut vocem naturalem demitte sub Voces naturales sine internet in Optiones › Auditus.",
 };
 
 export default la;

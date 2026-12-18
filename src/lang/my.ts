@@ -559,7 +559,7 @@ const my: Record<keyof typeof en, Entry> = {
   "Listen to this entry (⌘P)": "ဤဝင်ရောက်မှုကို နားထောင်ရန် (⌘P)",
   "Listen to {book} {chapter} in {bible}": "{bible} တွင် {book} {chapter} ကို နားထောင်ရန်",
   "Listen: then click the page where reading should start (⌘P)": "နားထောင်ရန်- ထို့နောက် ဖတ်ရှုမှုစတင်ရမည့် စာမျက်နှာကို နှိပ်ပါ (⌘P)",
-  Listening: "နားထောင်နေသည်",
+  Listening: "နားထောင်ခြင်း",
   "Loading {title}": "{title} ကို တင်နေသည်",
   "Loading {title}…": "{title} ကို တင်နေသည်…",
   "Loading…": "တင်နေသည်…",
@@ -1210,8 +1210,6 @@ const my: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "၎င်းနှင့် {names} သည် သင့်စာကြည့်တိုက်တွင် ရှိပါက၊ ဤနေရာတွင် နှိုင်းယှဉ်ကြည့်ပါ။",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "ဤကွန်ပျူတာတွင် Harper ၏ အသုံးအနှုန်းစစ်ဆေးခြင်းနှင့်အတူ- အပြာရောင် မျဉ်းအောက်၊ နှိပ်လိုက်ပါက ရှင်းပြသည်။",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "macOS ၏ စာလုံးပေါင်းစစ်ဆေးမှုဖြင့် - အပြာရောင် မျဉ်းကွေးဖြင့် အောက်ခြေတွင် ပြသပြီး နှိပ်၍ ရှင်းလင်းချက်ကို ဖတ်နိုင်သည်။",
   "Word Study": "စကားလုံး လေ့လာမှု",
   "Word or Strong's number": "စကားလုံး သို့မဟုတ် Strong's နံပါတ်",
   "Word study": "စကားလုံး လေ့လာမှု",
@@ -1639,6 +1637,16 @@ const my: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{source} မှ {n}",
   "Background before I read {ref}": "{ref} ကို မဖတ်မီ နောက်ခံ",
   "What to look for in {ref}": "{ref} တွင် ဘာကို သတိထားရမည်",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "ဤ Mac တွင် Harper ၏ အသုံးအနှုန်းစစ်ဆေးခြင်းနှင့်အတူ- အပြာရောင် မျဉ်းအောက်၊ နှိပ်လိုက်ပါက ရှင်းပြသည်။",
+  "Bookmark this chapter": "ဤအခန်းကို မှတ်သားပါ",
+  "Bookmark this reading": "ဤဖတ်ရှုခြင်းကို မှတ်သားပါ",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "ဤကွန်ပျူတာတွင် ဟေဗြဲအသံ မရှိသောကြောင့် ဟေဗြဲနှင့် ဆီးရီးယားကို သင်၏ အင်္ဂလိပ်အသံဖြင့် ဖတ်ပါသည်။",
+  "This computer has no Greek voice, so Greek is read in your English voice.": "ဤကွန်ပျူတာတွင် ဂရိအသံ မရှိသောကြောင့် ဂရိကို သင်၏ အင်္ဂလိပ်အသံဖြင့် ဖတ်ပါသည်။",
+  "This computer has no Italian voice, so Latin is read in your English voice.": "ဤကွန်ပျူတာတွင် အီတလီအသံ မရှိသောကြောင့် လာတင်ကို သင်၏ အင်္ဂလိပ်အသံဖြင့် ဖတ်ပါသည်။",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "သို့မဟုတ် ဆက်တင်များ › နားထောင်ခြင်း ရှိ အသံသဘာဝ (အွန်လိုင်းမလို) အောက်တွင် သဘာဝအသံတစ်ခုကို ဒေါင်းလုဒ်လုပ်ပါ။",
 };
 
 export default my;

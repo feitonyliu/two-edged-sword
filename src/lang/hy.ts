@@ -1232,8 +1232,6 @@ const hy: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Դրա և քո գրադարանի {names}-ի հետ համեմատիր դրանք այստեղ։",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Ուղղագրությամբ՝ Harper-ի կողմից, այս համակարգչում. կապույտ ընդգծում, և սեղմումը բացատրում է։",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Ուղղագրությամբ՝ macOS-ի կողմից. կապույտ ընդգծում, և սեղմումը բացատրում է։",
   "Word Study": "Բառի ուսումնասիրություն",
   "Word or Strong's number": "Բառ կամ Strong's համար",
   "Word study": "Բառի ուսումնասիրություն",
@@ -1672,6 +1670,18 @@ const hy: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n}՝ {source}-ից",
   "Background before I read {ref}": "Ֆոն՝ նախքան {ref}-ը կարդալը",
   "What to look for in {ref}": "Ինչին ուշադրություն դարձնել {ref}-ում",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Ուղղագրությամբ՝ Harper-ի կողմից, այս Mac-ում. կապույտ ընդգծում, և սեղմումը բացատրում է։",
+  "Bookmark this chapter": "Էջանշե՛ք այս գլուխը",
+  "Bookmark this reading": "Էջանշե՛ք այս ընթերցումը",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Այս համակարգիչը եբրայերեն ձայն չունի, ուստի եբրայերենն ու ասորերենը կարդացվում են ձեր անգլերեն ձայնով։",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Այս համակարգիչը հունարեն ձայն չունի, ուստի հունարենը կարդացվում է ձեր անգլերեն ձայնով։",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Այս համակարգիչը իտալերեն ձայն չունի, ուստի լատիներենը կարդացվում է ձեր անգլերեն ձայնով։",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Կամ ներբեռնեք բնական ձայն Կարգավորումներ › Լսում բաժնի «Բնական առցանց չե ձայներ» մասում։",
 };
 
 export default hy;

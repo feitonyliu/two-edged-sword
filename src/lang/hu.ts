@@ -1236,8 +1236,6 @@ const hu: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Ha a könyvtárában van ez és {names}, itt hasonlíthatja össze őket.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "A Harper helyesírás-ellenőrzőjével ezen a számítógépen: kék aláhúzás, és kattintással megjelenik a magyarázat.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "A macOS helyesírás-ellenőrzőjével: kék aláhúzás, és kattintással megjelenik a magyarázat.",
   "Word Study": "Szótanulmány",
   "Word or Strong's number": "Szó vagy Strong's-szám",
   "Word study": "Szótanulmány",
@@ -1672,6 +1670,18 @@ const hu: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} innen: {source}",
   "Background before I read {ref}": "Háttér, mielőtt elolvasom: {ref}",
   "What to look for in {ref}": "Mire figyeljek itt: {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "A Harper helyesírás-ellenőrzőjével ezen a Macen: kék aláhúzás, és kattintással megjelenik a magyarázat.",
+  "Bookmark this chapter": "Fejezet könyvjelzőzése",
+  "Bookmark this reading": "Olvasmány könyvjelzőzése",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Ezen a számítógépen nincs héber hang, ezért a héber és a szír szöveget az angol hangja olvassa fel.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Ezen a számítógépen nincs görög hang, ezért a görög szöveget az angol hangja olvassa fel.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Ezen a számítógépen nincs olasz hang, ezért a latin szöveget az angol hangja olvassa fel.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Vagy töltsön le egy természetes hangot a Beállítások › Hallgatás részen, a Természetes offline hangok alatt.",
 };
 
 export default hu;

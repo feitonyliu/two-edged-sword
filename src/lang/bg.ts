@@ -1231,8 +1231,6 @@ const bg: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "С него и {names} във вашата библиотека ги сравнете тук.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Заедно с правописа, от Harper, на този компютър: синьо подчертаване, а клик обяснява.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Заедно с правописа, от macOS: синьо подчертаване, а клик обяснява.",
   "Word Study": "Изследване на дума",
   "Word or Strong's number": "Дума или номер на Strong",
   "Word study": "Изследване на дума",
@@ -1667,6 +1665,18 @@ const bg: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} от {source}",
   "Background before I read {ref}": "Контекст, преди да прочета {ref}",
   "What to look for in {ref}": "На какво да обърна внимание в {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Заедно с правописа, от Harper, на този Mac: синьо подчертаване, а клик обяснява.",
+  "Bookmark this chapter": "Добави тази глава в отметките",
+  "Bookmark this reading": "Добави това четиво в отметките",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Този компютър няма глас за иврит, затова ивритът и сирийският се четат с вашия английски глас.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Този компютър няма гръцки глас, затова гръцкият се чете с вашия английски глас.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Този компютър няма италиански глас, затова латинският се чете с вашия английски глас.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Или изтеглете естествен глас от „Естествени офлайн гласове“ в Настройки › Слушане.",
 };
 
 export default bg;

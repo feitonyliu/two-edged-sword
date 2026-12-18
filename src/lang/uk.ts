@@ -1240,8 +1240,6 @@ const uk: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Якщо він і {names} є у вашій бібліотеці, порівняйте їх тут.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Разом з орфографією, засобами Harper на цьому комп'ютері: синє підкреслення, клік пояснює помилку.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Разом з орфографією, засобами macOS: синє підкреслення, клік пояснює помилку.",
   "Word Study": "Вивчення слів",
   "Word or Strong's number": "Слово або номер Strong's",
   "Word study": "Вивчення слів",
@@ -1715,6 +1713,18 @@ const uk: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} з: {source}",
   "Background before I read {ref}": "Контекст перед читанням {ref}",
   "What to look for in {ref}": "На що звернути увагу в {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Разом з орфографією, засобами Harper на цьому Mac: синє підкреслення, клік пояснює помилку.",
+  "Bookmark this chapter": "Додати цей розділ до закладок",
+  "Bookmark this reading": "Додати це читання до закладок",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "На цьому комп'ютері немає голосу для івриту, тому іврит і сирійську читає ваш англійський голос.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "На цьому комп'ютері немає грецького голосу, тому грецьку читає ваш англійський голос.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "На цьому комп'ютері немає італійського голосу, тому латину читає ваш англійський голос.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Або завантажте природний голос у розділі «Природні офлайн-голоси»: Налаштування › Прослуховування.",
 };
 
 export default uk;

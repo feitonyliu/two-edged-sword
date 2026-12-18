@@ -286,6 +286,15 @@ const reader: Dict = {
   "{n} with nothing here": "{n} with nothing here",
   "{state} (⌘P)": "{state} (⌘P)",
   "“{q}” in the original languages": "“{q}” in the original languages",
+  // speech.tsx: no voice for a language
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "This computer has no Greek voice, so Greek is read in your English voice.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "This computer has no Italian voice, so Latin is read in your English voice.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Or download a natural one under Natural offline voices in Settings › Listening.",
 };
 
 export default reader;

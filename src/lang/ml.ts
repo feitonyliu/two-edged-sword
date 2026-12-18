@@ -561,7 +561,7 @@ const ml: Record<keyof typeof en, Entry> = {
   "Listen to this entry (⌘P)": "ഈ എൻട്രി ശ്രവിക്കുക (⌘P)",
   "Listen to {book} {chapter} in {bible}": "{bible}-ൽ {book} {chapter} ശ്രവിക്കുക",
   "Listen: then click the page where reading should start (⌘P)": "ശ്രവിക്കുക: പിന്നെ വായന തുടങ്ങേണ്ട പേജിൽ ക്ലിക്ക് ചെയ്യുക (⌘P)",
-  Listening: "സ്രവണങ്ങൾ",
+  Listening: "ശ്രവണം",
   "Loading {title}": "{title} ലോഡ് ചെയ്യുന്നു",
   "Loading {title}…": "{title} ലോഡ് ചെയ്യുന്നു…",
   "Loading…": "ലോഡ് ചെയ്യുന…",
@@ -1221,7 +1221,6 @@ const ml: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "നിങ്ങളുടെ ലൈബ്രിയില് ഇതുമ് {names}-ഉമ് ഉള്ലതുകൊണ്ടു ഇവ ഇവിട താരതമ്യം ചെയ്യുക.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "സ്പെലിങുമ് കൂടി ഈ കമ്പ്യൂട്ടറിലെ Harper വഴി: നീല അണ്ഡര്ലൈന്; ക്ളിക്കിനാല് വിശദീകരണം.",
-  "With spelling, by macOS: a blue underline, and a click explains it.": "സ്പെലിങുമ് കൂടി macOS വഴി: നീല അണ്ഡര്ലൈന്; ക്ളിക്കിനാല് വിശദീകരണം.",
   "Word Study": "പദപഠനം",
   "Word or Strong's number": "പദമൊ Strong's നമ്പരൊ",
   "Word study": "പദപഠനം",
@@ -1657,6 +1656,18 @@ const ml: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{source}-ൽ നിന്ന് {n}",
   "Background before I read {ref}": "{ref} വായിക്കുന്നതിനുമുമ്പ് പശ്ചാത്തലം",
   "What to look for in {ref}": "{ref}-ൽ എന്ത് ശ്രദ്ധിക്കണം",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "സ്പെലിങുമ് കൂടി ഈ Mac-ലെ Harper വഴി: നീല അണ്ഡര്ലൈന്; ക്ളിക്കിനാല് വിശദീകരണം.",
+  "Bookmark this chapter": "ഈ അധ്യായം ബുക്ക്മാർക്ക് ചെയ്യുക",
+  "Bookmark this reading": "ഈ വായന ബുക്ക്മാർക്ക് ചെയ്യുക",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "ഈ കമ്പ്യൂട്ടറിൽ ഹീബ്രു ശബ്ദമില്ല, അതിനാൽ ഹീബ്രുവും സിറിയക്കും നിങ്ങളുടെ ഇംഗ്ലീഷ് ശബ്ദത്തിൽ വായിക്കുന്നു.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "ഈ കമ്പ്യൂട്ടറിൽ ഗ്രീക്ക് ശബ്ദമില്ല, അതിനാൽ ഗ്രീക്ക് നിങ്ങളുടെ ഇംഗ്ലീഷ് ശബ്ദത്തിൽ വായിക്കുന്നു.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "ഈ കമ്പ്യൂട്ടറിൽ ഇറ്റാലിയൻ ശബ്ദമില്ല, അതിനാൽ ലാറ്റിൻ നിങ്ങളുടെ ഇംഗ്ലീഷ് ശബ്ദത്തിൽ വായിക്കുന്നു.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "അല്ലെങ്കിൽ ക്രമീകരണങ്ങൾ › ശ്രവണം എന്നതിലെ സ്വാഭാവിക ഓഫ്‌ലൈൻ ശബ്ദങ്ങൾ എന്നതിൽ നിന്ന് ഒരു സ്വാഭാവിക ശബ്ദം ഡൗൺലോഡ് ചെയ്യുക.",
 };
 
 export default ml;

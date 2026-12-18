@@ -1225,8 +1225,6 @@ const et: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Kui see ja {names} on sinu kogus, saad neid siin võrrelda.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Koos õigekirjaga, kontrollib Harper selles arvutis: sinine alljoon, klõps annab selgituse.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Koos õigekirjaga, kontrollib macOS: sinine alljoon, klõps annab selgituse.",
   "Word Study": "Sõnauuring",
   "Word or Strong's number": "Sõna või Strong'i number",
   "Word study": "Sõnauuring",
@@ -1662,6 +1660,18 @@ const et: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} kohast {source}",
   "Background before I read {ref}": "Taust enne, kui loen {ref}",
   "What to look for in {ref}": "Millele {ref} juures tähelepanu pöörata",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Koos õigekirjaga, kontrollib Harper selles Macis: sinine alljoon, klõps annab selgituse.",
+  "Bookmark this chapter": "Lisa see peatükk järjehoidjatesse",
+  "Bookmark this reading": "Lisa see lugemine järjehoidjatesse",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Selles arvutis pole heebrea häält, seega loetakse heebrea ja ülemsüüria keelt sinu inglise häälega.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Selles arvutis pole kreeka häält, seega loetakse kreeka keelt sinu inglise häälega.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Selles arvutis pole itaalia häält, seega loetakse ladina keelt sinu inglise häälega.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Või laadi loomulik hääl alla jaotisest Looduslikud võrguühenduseta hääled: Seaded › Kuulamine.",
 };
 
 export default et;

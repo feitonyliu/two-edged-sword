@@ -567,7 +567,7 @@ const ar: Record<keyof typeof en, Entry> = {
   "Listen to this entry (⌘P)": "استمع إلى هذه التدوينة (⌘P)",
   "Listen to {book} {chapter} in {bible}": "استمع إلى {book} {chapter} بـ{bible}",
   "Listen: then click the page where reading should start (⌘P)": "استماع: ثم انقر الموضع في الصفحة حيث تبدأ القراءة (⌘P)",
-  Listening: "جارٍ الاستماع",
+  Listening: "الاستماع",
   "Loading {title}": "جارٍ تحميل {title}",
   "Loading {title}…": "جارٍ تحميل {title}…",
   "Loading…": "جارٍ التحميل…",
@@ -1235,7 +1235,6 @@ const ar: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "بوجودها و{names} في مكتبتك، قارن بينهما هنا.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "مع التدقيق الإملائي من Harper على هذا الحاسوب: خط أزرق تحت الخطأ، ونقرة تشرحه.",
-  "With spelling, by macOS: a blue underline, and a click explains it.": "مع التدقيق الإملائي من macOS: خط أزرق تحت الخطأ، ونقرة تشرحه.",
   "Word Study": "دراسة الكلمة",
   "Word or Strong's number": "كلمة أو رقم Strong",
   "Word study": "دراسة الكلمة",
@@ -1740,6 +1739,18 @@ const ar: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} من {source}",
   "Background before I read {ref}": "خلفية قبل أن أقرأ {ref}",
   "What to look for in {ref}": "ما الذي أبحث عنه في {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "مع التدقيق الإملائي من Harper على جهاز Mac هذا: خط أزرق تحت الخطأ، ونقرة تشرحه.",
+  "Bookmark this chapter": "وسم هذا الإصحاح",
+  "Bookmark this reading": "وسم هذه القراءة",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "لا يوجد على هذا الحاسوب صوت عبري، لذا تُقرأ العبرية والسريانية بصوتك الإنجليزي.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "لا يوجد على هذا الحاسوب صوت يوناني، لذا تُقرأ اليونانية بصوتك الإنجليزي.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "لا يوجد على هذا الحاسوب صوت إيطالي، لذا تُقرأ اللاتينية بصوتك الإنجليزي.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "أو نزّل صوتًا طبيعيًا من «أصوات طبيعية بدون اتصال» في الإعدادات › الاستماع.",
 };
 
 export default ar;

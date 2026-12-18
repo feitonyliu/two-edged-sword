@@ -1241,8 +1241,6 @@ const it: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Avendola nella tua libreria insieme a {names}, puoi confrontarle qui.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Insieme all'ortografia, da Harper, su questo PC: una sottolineatura blu, e un clic spiega il problema.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Insieme all'ortografia, da macOS: una sottolineatura blu, e un clic spiega il problema.",
   "Word Study": "Studio della parola",
   "Word or Strong's number": "Parola o numero di Strong",
   "Word study": "Studio della parola",
@@ -1689,6 +1687,18 @@ const it: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} da {source}",
   "Background before I read {ref}": "Il contesto prima di leggere {ref}",
   "What to look for in {ref}": "Cosa notare in {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Insieme all'ortografia, da Harper, su questo Mac: una sottolineatura blu, e un clic spiega il problema.",
+  "Bookmark this chapter": "Aggiungi ai segnalibri questo capitolo",
+  "Bookmark this reading": "Aggiungi ai segnalibri questa lettura",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Questo computer non ha una voce ebraica, quindi l'ebraico e il siriaco vengono letti con la tua voce inglese.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Questo computer non ha una voce greca, quindi il greco viene letto con la tua voce inglese.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Questo computer non ha una voce italiana, quindi il latino viene letto con la tua voce inglese.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Oppure scaricane una naturale in Voci naturali offline, in Impostazioni › Ascolto.",
 };
 
 export default it;

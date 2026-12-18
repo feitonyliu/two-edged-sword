@@ -570,7 +570,7 @@ const fr: Record<keyof typeof en, Entry> = {
   "Listen to this entry (⌘P)": "Écouter cette entrée (⌘P)",
   "Listen to {book} {chapter} in {bible}": "Écouter {book} {chapter} dans {bible}",
   "Listen: then click the page where reading should start (⌘P)": "Écouter : cliquez ensuite sur la page où la lecture doit commencer (⌘P)",
-  Listening: "À l'écoute",
+  Listening: "Écoute",
   "Loading {title}": "Chargement de {title}",
   "Loading {title}…": "Chargement de {title}…",
   "Loading…": "Chargement…",
@@ -1239,8 +1239,6 @@ const fr: Record<keyof typeof en, Entry> = {
   "With it and {names} in your library, compare them here.": "Avec lui et {names} dans votre bibliothèque, comparez-les ici.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Orthographe gérée par Harper sur ce PC : un soulignement bleu, et un clic pour expliquer l'erreur.",
-  "With spelling, by macOS: a blue underline, and a click explains it.":
-    "Orthographe gérée par macOS : un soulignement bleu, et un clic pour expliquer l'erreur.",
   "Word Study": "Étude de mots",
   "Word or Strong's number": "Mot ou numéro Strong's",
   "Word study": "Étude de mots",
@@ -1680,6 +1678,18 @@ const fr: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{n} depuis {source}",
   "Background before I read {ref}": "Le contexte avant de lire {ref}",
   "What to look for in {ref}": "Ce qu'il faut remarquer dans {ref}",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "Orthographe gérée par Harper sur ce Mac : un soulignement bleu, et un clic pour expliquer l'erreur.",
+  "Bookmark this chapter": "Mettre ce chapitre en favori",
+  "Bookmark this reading": "Mettre cette lecture en favori",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "Cet ordinateur n'a pas de voix hébraïque : l'hébreu et le syriaque sont donc lus avec votre voix anglaise.",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "Cet ordinateur n'a pas de voix grecque : le grec est donc lu avec votre voix anglaise.",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "Cet ordinateur n'a pas de voix italienne : le latin est donc lu avec votre voix anglaise.",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "Ou téléchargez-en une naturelle sous Voix naturelles hors ligne dans Réglages › Écoute.",
 };
 
 export default fr;
