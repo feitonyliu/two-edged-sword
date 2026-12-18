@@ -8,6 +8,7 @@
 import { announcement, announces } from "../../src/passage";
 import { addPluginListener, invoke } from "@tauri-apps/api/core";
 import { useSyncExternalStore } from "react";
+import { t } from "../../src/i18n";
 import { fmtRef, stepChapter } from "../../src/bible";
 import { isLatin, LISTEN_SPEEDS, scriptOf, SLEEP_MINUTES, speakable, speechText, spokenChapter } from "../../src/spoken";
 import { bibleSizes } from "../../src/sizes";
@@ -355,7 +356,7 @@ export const sample = (voice: string | null) =>
   call("speak", {
     items: [{ id: -1, text: "In the beginning was the Word, and the Word was with God, and the Word was God." }],
     rate: state.speed,
-    title: "Sample",
+    title: t("Sample"),
     voice,
   }).catch(() => {});
 

@@ -5,6 +5,7 @@
 // column on a phone, two on a tablet held upright, three sideways. A verse on a point opens in Read.
 
 import { READ_START } from "../../src/reading";
+import { t } from "../../src/i18n";
 import { PrayerBoard } from "../../src/PrayerBoard";
 import type { Ref } from "../../src/bible";
 import { NavButtons } from "./NavButtons";
@@ -20,7 +21,7 @@ export function PrayerScreen({ onVerse }: { onVerse: (r: Ref) => void }) {
     <>
       <header className="topbar">
         <NavButtons />
-        <h1 className="bartitle">Prayer</h1>
+        <h1 className="bartitle">{t("Prayer")}</h1>
       </header>
       <div className="results wide">
         <PrayerBoard list={list} onChange={prayerStore.set} onOpenVerse={onVerse} touch chapter={readChapter} />

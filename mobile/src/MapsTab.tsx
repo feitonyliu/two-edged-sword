@@ -4,8 +4,10 @@
 import { mapHint } from "../../src/study";
 import { listen } from "@tauri-apps/api/event";
 import { useEffect, useMemo, useState } from "react";
-import { book, fmtRef, Ref } from "../../src/bible";
-import { pagePictures, Place, placeNote, placesIn, rankMaps, refInBook, refsByBook } from "../../src/places";
+import { Ref } from "../../src/bible";
+import { bookName, fmtRefUI } from "../../src/booknames";
+import { pn, t } from "../../src/i18n";
+import { pagePictures, Place, placesIn, rankMaps, refInBook, refsByBook } from "../../src/places";
 import { api, Module, Offer, saved } from "./api";
 import { bookTitles } from "./DocView";
 import { downloadsBase } from "./Library";
@@ -53,7 +55,8 @@ export function PlaceVerses({ place, onGo }: { place: Place; onGo?: (r: Ref) => 
   return (
     <>
       <p className="label">
-        {place.name} · {placeNote(place)}
+        {place.name} · {place.sure ? "" : `${t("Site uncertain")} · `}
+        {pn(place.refs.length, "{n} verse", "{n} verses")}
       </p>
       <div className="prose" style={{ fontSize: 14 }}>
         {refsByBook(place.refs).map((rs) => (
@@ -62,7 +65,7 @@ export function PlaceVerses({ place, onGo }: { place: Place; onGo?: (r: Ref) => 
               <span key={i}>
                 {i > 0 && ", "}
                 <a className="ref" onClick={() => onGo?.(r)}>
-                  {refInBook(r, i === 0)}
+                  {refInBook(r, i === 0, fmtRefUI)}
                 </a>
               </span>
             ))}
@@ -130,11 +133,11 @@ export function MapsTab({
   );
 
   if (!books.length) return <GetMaps onChanged={onChanged} />;
-  if (!maps) return <p className="empty">Opening the maps…</p>;
+  if (!maps) return <p className="empty">{t("Opening the maps…")}</p>;
 
   const list = all ? maps : ranked;
   const page = maps.find((p) => `${p.module}|${p.title}` === chosen) ?? ranked[0] ?? maps[0];
-  if (!page) return <p className="empty">The maps book has no maps.</p>;
+  if (!page) return <p className="empty">{t("The maps book has no maps.")}</p>;
   const here = placesIn(page.places, at);
 
   return (
@@ -153,10 +156,10 @@ export function MapsTab({
           </button>
         ))}
         <button className="chip" onClick={() => setAll(!all)}>
-          {all ? "Fewer" : `All ${maps.length} maps`}
+          {all ? t("Fewer") : pn(maps.length, "All {n} map", "All {n} maps")}
         </button>
       </div>
-      {!ranked.length && !all && <p className="m">No map is suggested for {book(at.book).name}; here's the first.</p>}
+      {!ranked.length && !all && <p className="m">{t("No map is suggested for {book}; here's the first.", { book: bookName(at.book) })}</p>}
       {/* Every picture of the map, each with its own places ringed. */}
       {page.pictures.map((pic, i) => {
         const ring = (place ? [place] : here).filter((s) => pic.places.includes(s));
@@ -167,9 +170,11 @@ export function MapsTab({
         );
       })}
       <p className="m" style={{ margin: "6px 0 12px" }}>
-        Tap the map to zoom in, then tap a dot to see its verses.
+        {t("Tap the map to zoom in, then tap a dot to see its verses.")}
       </p>
-      <p className="label">{here.length ? `Places in ${fmtRef(at)}` : `No place on this map is in ${fmtRef(at)}`}</p>
+      <p className="label">
+        {here.length ? t("Places in {ref}", { ref: fmtRefUI(at) }) : t("No place on this map is in {ref}", { ref: fmtRefUI(at) })}
+      </p>
       {here.length > 0 && (
         <div className="chips wrap" style={{ marginBottom: 12 }}>
           {here.map((s) => (
@@ -197,7 +202,7 @@ function GetMaps({ onChanged }: { onChanged: () => void }) {
       un.then((f) => f());
     };
   }, [offer?.file]); // eslint-disable-line react-hooks/exhaustive-deps
-  if (!offer) return <p className="empty">Maps come from the Library: open it once while online, then come back.</p>;
+  if (!offer) return <p className="empty">{t("Maps come from the Library: open it once while online, then come back.")}</p>;
   const get = () => {
     setErr(null);
     setGoing({ done: 0, total: offer.size });
@@ -213,7 +218,9 @@ function GetMaps({ onChanged }: { onChanged: () => void }) {
     <div className="card" style={{ marginTop: 4 }}>
       <p style={{ margin: "0 0 4px", fontWeight: 600 }}>{offer.title}</p>
       <p className="m" style={{ margin: "0 0 12px" }}>
-        Maps of the Bible's lands, with the places in each verse marked. {(offer.gz / 1e6).toFixed(0)} MB to download.
+        {t("Maps of the Bible's lands, with the places in each verse marked. {size} MB to download.", {
+          size: (offer.gz / 1e6).toFixed(0),
+        })}
       </p>
       {going ? (
         <span className="progress">
@@ -221,12 +228,12 @@ function GetMaps({ onChanged }: { onChanged: () => void }) {
         </span>
       ) : (
         <button className="primary" style={{ width: "100%" }} onClick={get}>
-          Download the maps
+          {t("Download the maps")}
         </button>
       )}
       {err && (
         <p className="m" style={{ color: "var(--red)", marginTop: 8 }}>
-          Couldn't download: {err}
+          {t("Couldn't download: {error}", { error: err })}
         </p>
       )}
     </div>

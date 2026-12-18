@@ -5,6 +5,7 @@
 // asks, so every screen answers the same.
 
 import { useEffect, useState } from "react";
+import { t } from "../../src/i18n";
 
 const UA = navigator.userAgent;
 /** An iPad calls itself a Mac, with touch. */
@@ -27,10 +28,10 @@ export const deviceWord: "phone" | "tablet" = PHONE ? "phone" : "tablet";
 export const deviceName = () =>
   IPAD ? "iPad" : /iPhone|iPod/.test(UA) ? "iPhone" : ANDROID ? `Android ${deviceWord}` : PHONE ? "Phone" : "Tablet";
 
-/** Where the system keeps its voices, for "add one in …". */
-export const VOICES_AT = ANDROID
-  ? "Settings › Text-to-speech output › Google › Install voice data"
-  : "Settings › Accessibility › Spoken Content › Voices";
+/** Where the system keeps its voices, for "add one in …": in the interface's language, as the system's own
+ *  settings are likely in it too. */
+export const voicesAt = () =>
+  ANDROID ? t("Settings › Text-to-speech output › Google › Install voice data") : t("Settings › Accessibility › Spoken Content › Voices");
 
 const WIDE = "(orientation: landscape) and (min-width: 900px)";
 

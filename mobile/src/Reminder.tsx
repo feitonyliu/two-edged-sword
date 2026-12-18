@@ -4,6 +4,7 @@
 import { invoke } from "@tauri-apps/api/core";
 import { useState } from "react";
 import { save, saved } from "./api";
+import { t } from "../../src/i18n";
 import { addDays, current, psalmLabel, readOn, REMINDER, today, todayIfOngoing } from "./plansShared";
 import { plansStore, usePlans } from "./plansStore";
 
@@ -16,7 +17,9 @@ interface Setting {
 const get = () => saved<Setting>("reminder", { on: false, time: REMINDER.time });
 
 /** Schedules the next week's reminders, as the desktop's, in its words (plans.ts REMINDER): at the chosen
- *  time, unless the day's reading is already done. Called when the setting changes, when the app opens and when a day is marked. */
+ *  time, unless the day's reading is already done. Called when the setting changes, when the app opens, when a
+ *  day is marked and when the language changes (Settings.tsx setPrefs): the words are in the interface's
+ *  language as it is when they're scheduled. */
 export function syncReminders(): Promise<void> {
   const s = get();
   const list: { id: number; at: number; tz: number; title: string; body: string }[] = [];
@@ -36,8 +39,8 @@ export function syncReminders(): Promise<void> {
         id: 1000 + i,
         at: at.getTime(),
         tz: -at.getTimezoneOffset(),
-        title: REMINDER.title,
-        body: REMINDER.body(reading ? psalmLabel(reading) : undefined),
+        title: t(REMINDER.title),
+        body: reading ? t("Today: {reading}", { reading: psalmLabel(reading) }) : t("Time for your Quiet Time."),
       });
     }
   }
@@ -58,13 +61,13 @@ export function Reminder() {
   return (
     <div className="card flush">
       <label className="row switch" style={{ justifyContent: "space-between" }}>
-        <span className="grow">Daily reminder</span>
+        <span className="grow">{t("Daily reminder")}</span>
         <input type="checkbox" checked={s.on} onChange={(e) => change({ ...s, on: e.target.checked })} />
         <span className="knob" aria-hidden="true" />
       </label>
       {s.on && (
         <label className="row">
-          <span className="grow">At</span>
+          <span className="grow">{t("At")}</span>
           <input type="time" className="time" value={s.time} onChange={(e) => e.target.value && change({ ...s, time: e.target.value })} />
         </label>
       )}
@@ -72,8 +75,8 @@ export function Reminder() {
         {err
           ? err
           : !plan
-            ? "Reminds you of your plan's reading. Choose a plan first."
-            : "A notification with the day's reading, unless you've read it already."}
+            ? t("Reminds you of your plan's reading. Choose a plan first.")
+            : t("A notification with the day's reading, unless you've read it already.")}
       </p>
     </div>
   );

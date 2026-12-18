@@ -1,6 +1,7 @@
 // Copyright © 2026 Wayne Davies. Free software under the GNU General Public License, version 3 or later.
 // SPDX-License-Identifier: GPL-3.0-or-later. See LICENSE in the project root.
 
+import { t } from "../../src/i18n";
 import { useHistory } from "./history";
 import { Icon } from "./icons";
 import { MenuButton } from "./Menu";
@@ -11,10 +12,10 @@ export function NavButtons() {
   return (
     <>
       <MenuButton />
-      <button className="nav" aria-label="Back" disabled={!h.canBack()} onClick={() => h.go(-1)}>
+      <button className="nav flip-x" aria-label={t("Back")} disabled={!h.canBack()} onClick={() => h.go(-1)}>
         <Icon name="back" size={22} />
       </button>
-      <button className="nav" aria-label="Forward" disabled={!h.canForward()} onClick={() => h.go(1)}>
+      <button className="nav flip-x" aria-label={t("Forward")} disabled={!h.canForward()} onClick={() => h.go(1)}>
         <Icon name="forward" size={22} />
       </button>
     </>

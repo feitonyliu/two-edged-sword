@@ -6,6 +6,7 @@
 
 import { useSyncExternalStore } from "react";
 import { Icon as DeskIcon, Wordmark } from "../../src/icons";
+import { t } from "../../src/i18n";
 import { PHONE_SCREENS } from "../../src/screens";
 import type { Tab } from "./history";
 import { phoneProblem, syncLine, useSync, useSyncLevel, useSyncTap } from "./phoneSync";
@@ -31,7 +32,7 @@ const useOpen = () =>
 export function MenuButton() {
   const level = useSyncLevel();
   return (
-    <button className="nav menubtn" aria-label="Menu" aria-haspopup="menu" onClick={() => setOpen(true)}>
+    <button className="nav menubtn" aria-label={t("Menu")} aria-haspopup="menu" onClick={() => setOpen(true)}>
       <svg
         width="26"
         height="26"
@@ -45,7 +46,7 @@ export function MenuButton() {
         <path d="M4 6.5h16M4 12h16M4 17.5h16" />
       </svg>
       {level !== "ok" && (
-        <span className={`syncdot sync-${level}`} aria-label={level === "red" ? "Sync needs you" : "Sync isn't working"} />
+        <span className={`syncdot sync-${level}`} aria-label={level === "red" ? t("Sync needs you") : t("Sync isn't working")} />
       )}
     </button>
   );
@@ -68,7 +69,7 @@ export function MenuDrawer({ tab, onPick }: { tab: Tab; onPick: (t: Tab) => void
   return (
     <>
       <div className="scrim menuscrim" onClick={() => setOpen(false)} />
-      <nav className="menu" aria-label="Screens">
+      <nav className="menu" aria-label={t("Screens")}>
         <div className="brand">
           <Wordmark />
         </div>
@@ -80,7 +81,7 @@ export function MenuDrawer({ tab, onPick }: { tab: Tab; onPick: (t: Tab) => void
             onClick={() => pick(s.id)}
           >
             <DeskIcon name={s.icon} size={20} />
-            {s.label}
+            {t(s.label)}
           </button>
         ))}
         <div className="grow" />
@@ -91,13 +92,13 @@ export function MenuDrawer({ tab, onPick }: { tab: Tab; onPick: (t: Tab) => void
               <span className={`dot sync-${level}`} aria-hidden="true" />
               <span className="what">
                 <span className="t">
-                  {tap.going ? "Syncing…" : level === "ok" ? `Synced with ${sync.paired.name}` : "Sync isn't right"}
+                  {tap.going ? t("Syncing…") : level === "ok" ? t("Synced with {name}", { name: sync.paired.name }) : t("Sync isn't right")}
                 </span>
                 <span className="s">{level === "ok" ? syncLine(sync) : phoneProblem(sync)}</span>
               </span>
               {sync.needsPairing ? (
                 <button className="secondary" onClick={toSync}>
-                  Pair again
+                  {t("Pair again")}
                 </button>
               ) : (
                 <button className="secondary" disabled={tap.going} onClick={tap.sync}>
@@ -108,10 +109,10 @@ export function MenuDrawer({ tab, onPick }: { tab: Tab; onPick: (t: Tab) => void
           ) : (
             <>
               <span className="what">
-                <span className="s">Not syncing with a computer</span>
+                <span className="s">{t("Not syncing with a computer")}</span>
               </span>
               <button className="secondary" onClick={toSync}>
-                Set up
+                {t("Set up")}
               </button>
             </>
           )}

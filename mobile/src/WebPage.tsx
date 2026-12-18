@@ -17,6 +17,7 @@ import { player, usePlayer } from "./player";
 import { MiniPlayer } from "./MiniPlayer";
 import { inverts, useWeb, webStore } from "./webStore";
 import { type OnlineDevotional, zoomed } from "./plansShared";
+import { t } from "../../src/i18n";
 
 /** The page open, if one is: which devotional, its address today, and (from Quiet time with audio) what
  *  to do once it's been read, the page then reading by itself from where its reading starts. */
@@ -59,7 +60,7 @@ export const closeWebDevotional = () => put(null);
 
 // The page's paragraphs to read come escaped for HTML (the desktop reads them as such), so are
 // unescaped to be said.
-const unescape = (t: string) => t.replace(/&lt;/g, "<").replace(/&amp;/g, "&");
+const unescape = (s: string) => s.replace(/&lt;/g, "<").replace(/&amp;/g, "&");
 
 /** Over everything while it's open. */
 export function WebPageHost() {
@@ -131,20 +132,30 @@ function WebPage({ o }: { o: Open }) {
   return (
     <div className="webpage" role="dialog" aria-label={site.title}>
       <header className="topbar">
-        <button className="ibtn" aria-label="Back" onClick={close}>
+        <button className="ibtn" aria-label={t("Back")} onClick={close}>
           <Icon name="back" />
         </button>
         <h1 className="bartitle">{site.title}</h1>
-        <button className={`ibtn ${picking || reading ? "on" : ""}`} aria-label="Listen" aria-pressed={picking || reading} onClick={listen}>
+        <button
+          className={`ibtn ${picking || reading ? "on" : ""}`}
+          aria-label={t("Listen")}
+          aria-pressed={picking || reading}
+          onClick={listen}
+        >
           <Icon name={reading && !ps.paused ? "pause" : "speaker"} />
         </button>
-        <button className={`ibtn ${sizing ? "on" : ""}`} aria-label="Text size" aria-pressed={sizing} onClick={() => setSizing(!sizing)}>
+        <button
+          className={`ibtn ${sizing ? "on" : ""}`}
+          aria-label={t("Text size")}
+          aria-pressed={sizing}
+          onClick={() => setSizing(!sizing)}
+        >
           <Icon name="textsize" />
         </button>
         {dark && (
           <button
             className={`ibtn ${invert ? "on" : ""}`}
-            aria-label="Dark page"
+            aria-label={t("Dark page")}
             aria-pressed={invert}
             onClick={() => webStore.setInvert(site.id, !inverts(web, site.id))}
           >
@@ -153,7 +164,7 @@ function WebPage({ o }: { o: Open }) {
         )}
         <button
           className="ibtn"
-          aria-label="Reload"
+          aria-label={t("Reload")}
           onClick={() => {
             setLoaded(false);
             setReload((n) => n + 1);
@@ -162,9 +173,9 @@ function WebPage({ o }: { o: Open }) {
           <Icon name="refresh" />
         </button>
       </header>
-      {picking && <div className="webpage-hint">Tap where you want the reading to start</div>}
+      {picking && <div className="webpage-hint">{t("Tap where you want the reading to start")}</div>}
       {sizing && (
-        <div className="webpage-size" role="group" aria-label="Text size">
+        <div className="webpage-size" role="group" aria-label={t("Text size")}>
           <button className="secondary" onClick={() => webStore.setZoom(site.id, zoomed(zoom, -1))}>
             A−
           </button>
@@ -199,7 +210,7 @@ function WebPage({ o }: { o: Open }) {
         {!loaded && (
           <div className="webpage-loading" role="status" style={{ background: dark ? "#000" : "var(--bg)" }}>
             <span className="spin" />
-            <span>Loading {site.title}…</span>
+            <span>{t("Loading {title}…", { title: site.title })}</span>
           </div>
         )}
       </div>

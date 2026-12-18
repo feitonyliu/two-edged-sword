@@ -9,7 +9,8 @@
 import { invoke } from "@tauri-apps/api/core";
 import { Fragment, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { artworkFor, lineOpacity, lineScale, Lyrics, lyricsFor, restDots, sungLine } from "../../src/lyrics";
-import { readTime, WORDS } from "./plansShared";
+import { readTime } from "./plansShared";
+import { t } from "../../src/i18n";
 import { Visions } from "../../src/Visions";
 import { Flames } from "../../src/Flames";
 import type { DayPicks } from "../../src/sync";
@@ -85,15 +86,15 @@ export function WorshipPage({
   const [now, setNow] = useState<MusicNow | null>(null);
   // Music's position when last asked, and when, so the time runs on between asks.
   const heard = useRef({ pos: 0, t: 0, playing: false });
-  const [t, setT] = useState(0);
+  const [pos, setPos] = useState(0);
   const [attempt, setAttempt] = useState(0);
   // Time to read why the songs were chosen first, as on the computer, then they play; Play songs starts them now.
   const [started, setStarted] = useState(false);
   const [countdown, setCountdown] = useState(() => readTime([intro, ...songs.map((x) => x.why)].join(" ")));
   useEffect(() => {
     if (started) return;
-    const t = window.setInterval(() => setCountdown((n) => n - 1), 1000);
-    return () => window.clearInterval(t);
+    const tm = window.setInterval(() => setCountdown((n) => n - 1), 1000);
+    return () => window.clearInterval(tm);
   }, [started]);
   useEffect(() => {
     if (!started && countdown <= 0) setStarted(true);
@@ -145,7 +146,7 @@ export function WorshipPage({
     }, 1000);
     const tick = window.setInterval(() => {
       const h = heard.current;
-      setT(h.playing ? h.pos + (performance.now() - h.t) / 1000 : h.pos);
+      setPos(h.playing ? h.pos + (performance.now() - h.t) / 1000 : h.pos);
     }, 200);
     return () => {
       gone = true;
@@ -179,7 +180,7 @@ export function WorshipPage({
   const why = chosen && chosen.name === name ? chosen.why : songs.find((x) => x.name === name)?.why;
 
   // The line being sung and any rest, worked out as the desktop's are (lyrics.ts).
-  const { cur, lit, rest } = sungLine(lyrics, t, now?.state === "playing", now?.length ?? 0);
+  const { cur, lit, rest } = sungLine(lyrics, pos, now?.state === "playing", now?.length ?? 0);
   const scroller = useRef<HTMLDivElement>(null);
   const target = rest ? "[data-rest]" : lit >= 0 ? `[data-line="${lit}"]` : null;
   useEffect(() => {
@@ -197,7 +198,8 @@ export function WorshipPage({
   const wordsAt = () => {
     const p = page.current?.getBoundingClientRect();
     const box = scroller.current;
-    if (!p || !box) return null;
+    // No lyrics shown (a message in their place): nothing to keep beside, so the pictures have the whole page.
+    if (!p || !box || !box.querySelector("[data-line]")) return null;
     let left = Infinity;
     let right = -Infinity;
     const r = document.createRange();
@@ -258,7 +260,7 @@ export function WorshipPage({
         <div>
           <span className="label">
             {label}
-            {on && count > 1 ? ` · ${Math.max(0, now!.index) + 1} of ${count}` : ""}
+            {on && count > 1 ? ` · ${t("{n} of {total}", { n: Math.max(0, now!.index) + 1, total: count })}` : ""}
           </span>
           <h1>{name || label}</h1>
           {artist && <span className="m">{artist}</span>}
@@ -278,46 +280,49 @@ export function WorshipPage({
             <div className="worship-start">
               <button className="primary" onClick={() => setStarted(true)}>
                 <Icon name="play" size={16} />
-                Play songs
+                {t("Play songs")}
               </button>
-              <span className="m">Starting in {countdown}s</span>
+              <span className="m">{t("Starting in {n}s", { n: countdown })}</span>
             </div>
           </div>
         ) : count === null ? (
           <p className="m worship-wait">
             <span className="spin" />
-            Starting in {MUSIC_APP}…
+            {t("Starting in {app}…", { app: MUSIC_APP })}
           </p>
         ) : count === 0 && why0 === "access" ? (
           <>
             <p className="m">
-              To start songs in Apple Music, Two-edged Sword needs notification access. It uses it only to start and follow the songs; it
-              doesn't read your notifications.
+              {t(
+                "To start songs in Apple Music, Two-edged Sword needs notification access. It uses it only to start and follow the songs; it doesn't read your notifications.",
+              )}
             </p>
             <button className="secondary worship-play" onClick={() => invoke("plugin:tes-native|ask_music_access").catch(() => {})}>
-              Turn on notification access…
+              {t("Turn on notification access…")}
             </button>
           </>
         ) : count === 0 ? (
           <p className="m">
             {why0 === "app"
-              ? "Apple Music didn't start. Check it's installed and signed in."
+              ? t("Apple Music didn't start. Check it's installed and signed in.")
               : why0 === "none"
-                ? "These songs weren't found in Apple Music."
-                : "These songs couldn't be played here. Allow Two-edged Sword to use Apple Music in Settings, and check they're in your library or that you have Apple Music."}
+                ? t("These songs weren't found in Apple Music.")
+                : t(
+                    "These songs couldn't be played here. Allow Two-edged Sword to use Apple Music in Settings, and check they're in your library or that you have Apple Music.",
+                  )}
           </p>
         ) : !name ? (
           <p className="m worship-wait">
             <span className="spin" />
-            Starting in {MUSIC_APP}…
+            {t("Starting in {app}…", { app: MUSIC_APP })}
           </p>
         ) : lyrics === undefined ? (
-          <p className="m">Finding the words…</p>
+          <p className="m">{t("Finding the words…")}</p>
         ) : lyrics === null ? (
-          <p className="m">{WORDS.noLyrics}.</p>
+          <p className="m">{t("No lyrics found for this song.")}</p>
         ) : (
           <div className={`worship-lines${lyrics.timed ? " timed" : ""}`}>
-            {rest?.after === -1 && <Rest {...rest} t={t} />}
+            {rest?.after === -1 && <Rest {...rest} t={pos} />}
             {lyrics.lines.map((l, i) => (
               <Fragment key={i}>
                 <div
@@ -337,12 +342,12 @@ export function WorshipPage({
                 >
                   {l.text}
                 </div>
-                {rest?.after === i && <Rest {...rest} t={t} />}
+                {rest?.after === i && <Rest {...rest} t={pos} />}
               </Fragment>
             ))}
             <p className="m worship-source">
-              {lyrics.source === "lrclib" ? "Lyrics from LRCLIB" : "Lyrics saved with the song"}
-              {lyrics.timed ? "" : " · not timed"}
+              {lyrics.source === "lrclib" ? t("Lyrics from LRCLIB") : t("Lyrics saved with the song")}
+              {lyrics.timed ? "" : ` ${t("· not timed")}`}
             </p>
           </div>
         )}

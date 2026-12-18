@@ -8,6 +8,7 @@
 
 import { type CSSProperties, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { fmtRef, parseRef, Ref } from "../../src/bible";
+import { getLang, intlLocale, pn, t } from "../../src/i18n";
 import { MdFormat, mdFormat, mdToHtml } from "../../src/md";
 import { Icon } from "./icons";
 import { Entry, entriesOn, journal, nowLocal, useJournal, useJournalError } from "./journal";
@@ -16,6 +17,7 @@ import {
   entryListDate,
   entryLongDate,
   entryMatches,
+  entryMonth,
   entryParas,
   entryPreview,
   entrySpoken,
@@ -116,6 +118,12 @@ const FORMATS: { kind: MdFormat; label: string; face: string; style?: CSSPropert
   { kind: "quote", label: "Quote", face: "”", style: { fontFamily: "var(--read)", fontSize: 22, lineHeight: 1 } },
   { kind: "list", label: "Bulleted list", face: "•" },
 ];
+
+/** Text put into HTML. */
+const escapeHtml = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+/** The interface language's locale for an entry's dates; none in English, which words them as every device does (entries.ts). */
+const dateLocale = () => (getLang() === "en" ? undefined : intlLocale());
 
 /** A text box as tall as its text, so the page scrolls rather than the box. */
 function grow(el: HTMLTextAreaElement | null) {
@@ -224,8 +232,8 @@ function JournalEdit({
     () => (editing && tagging.trim() ? tagOptions(tagging, [], tagCounts(all), entry.tags) : []),
     [editing, tagging, all, entry.tags],
   );
-  const addTag = (t: string) => {
-    if (t) change({ tags: withLink(entry.tags, t) });
+  const addTag = (tag: string) => {
+    if (tag) change({ tags: withLink(entry.tags, tag) });
     setTagging("");
   };
   const words = entryWords(entry.body);
@@ -297,16 +305,16 @@ function JournalEdit({
   return (
     <>
       <div className="scrim" onClick={onClose} />
-      <section className="jedit" aria-label="Journal entry">
+      <section className="jedit" aria-label={t("Journal entry")}>
         <div className="shead">
           <span className="m" style={{ flex: 1 }}>
-            {words ? JOURNAL_TEXT.words(words) : ""}
+            {words ? pn(words, "{n} word", "{n} words") : ""}
           </span>
           {!editing && entry.body.trim() && (
             <button
               className={`ibtn ${listening && !pl.paused ? "on" : ""}`}
               style={{ marginRight: 8 }}
-              aria-label={listening ? (pl.paused ? "Play" : "Pause") : "Listen to this entry"}
+              aria-label={listening ? (pl.paused ? t("Play") : t("Pause")) : t("Listen to this entry")}
               onClick={listen}
             >
               <Icon name="speaker" size={22} />
@@ -321,11 +329,11 @@ function JournalEdit({
                 setEditing(true);
               }}
             >
-              Edit
+              {t("Edit")}
             </button>
           )}
           <button className="done" onClick={onClose}>
-            Done
+            {t("Done")}
           </button>
         </div>
         <div className="jbody" style={{ paddingBottom: `calc(${keyboard ? `${keyboard}px` : "var(--bottom)"} + 16px)` }}>
@@ -334,20 +342,20 @@ function JournalEdit({
               {journalError}
             </p>
           )}
-          <span className="label jdate">{entryLongDate(entry.created)}</span>
+          <span className="label jdate">{entryLongDate(entry.created, dateLocale())}</span>
           {editing ? (
             <input
               className="jtitle"
-              placeholder={JOURNAL_TEXT.title}
-              aria-label={JOURNAL_TEXT.title}
+              placeholder={t(JOURNAL_TEXT.title)}
+              aria-label={t(JOURNAL_TEXT.title)}
               value={entry.title}
               onChange={(e) => change({ title: e.target.value })}
             />
           ) : (
-            <h2 className="jtitle">{entry.title || JOURNAL_TEXT.untitled}</h2>
+            <h2 className="jtitle">{entry.title || t(JOURNAL_TEXT.untitled)}</h2>
           )}
           <div className="jverses">
-            <span className="m">{entry.verses.length ? JOURNAL_TEXT.linked : JOURNAL_TEXT.notLinked}</span>
+            <span className="m">{entry.verses.length ? t(JOURNAL_TEXT.linked) : t(JOURNAL_TEXT.notLinked)}</span>
             {entry.verses.map((v) => (
               <span key={v} className="jverse">
                 <button className="go" style={editing ? undefined : { paddingRight: 12 }} onClick={() => go(v)}>
@@ -356,7 +364,7 @@ function JournalEdit({
                 {editing && (
                   <button
                     className="x"
-                    aria-label={JOURNAL_TEXT.unlink(v)}
+                    aria-label={t("Unlink {ref}", { ref: v })}
                     onClick={() => change({ verses: entry.verses.filter((x) => x !== v) })}
                   >
                     ✕
@@ -367,8 +375,8 @@ function JournalEdit({
             {editing && (
               <span className={`jadd ${addErr ? "bad" : ""}`}>
                 <input
-                  placeholder="Add a verse"
-                  aria-label="Add a verse, like John 3:16"
+                  placeholder={t("Add a verse")}
+                  aria-label={t("Add a verse, like John 3:16")}
                   value={adding}
                   enterKeyHint="done"
                   onChange={(e) => {
@@ -378,7 +386,7 @@ function JournalEdit({
                   onKeyDown={(e) => e.key === "Enter" && addVerse()}
                 />
                 {adding.trim() && (
-                  <button aria-label="Add" onClick={addVerse}>
+                  <button aria-label={t("Add")} onClick={addVerse}>
                     +
                   </button>
                 )}
@@ -387,30 +395,30 @@ function JournalEdit({
           </div>
           {(editing || entry.tags.length > 0) && (
             <div className="jverses">
-              {entry.tags.map((t) =>
+              {entry.tags.map((tag) =>
                 editing ? (
                   <button
-                    key={t}
+                    key={tag}
                     className="jtag"
-                    aria-label={`${JOURNAL_TEXT.removeTag} ${t}`}
-                    onClick={() => change({ tags: entry.tags.filter((x) => x !== t) })}
+                    aria-label={t("Remove {name}", { name: `#${tag}` })}
+                    onClick={() => change({ tags: entry.tags.filter((x) => x !== tag) })}
                   >
-                    #{t}
+                    #{tag}
                     <span className="x" aria-hidden="true">
                       ✕
                     </span>
                   </button>
                 ) : (
-                  <span key={t} className="jtag">
-                    #{t}
+                  <span key={tag} className="jtag">
+                    #{tag}
                   </span>
                 ),
               )}
               {editing && (
                 <span className="jadd">
                   <input
-                    placeholder="Add a tag"
-                    aria-label="Add a tag"
+                    placeholder={t("Add a tag")}
+                    aria-label={t("Add a tag")}
                     value={tagging}
                     enterKeyHint="done"
                     autoCapitalize="none"
@@ -419,7 +427,7 @@ function JournalEdit({
                     onKeyDown={(e) => e.key === "Enter" && addTag(tagOf(tagging))}
                   />
                   {tagging.trim() && (
-                    <button aria-label="Add" onClick={() => addTag(tagOf(tagging))}>
+                    <button aria-label={t("Add")} onClick={() => addTag(tagOf(tagging))}>
                       +
                     </button>
                   )}
@@ -428,20 +436,20 @@ function JournalEdit({
             </div>
           )}
           {offered.length > 0 && (
-            <div className="chips wrap" style={{ margin: 0 }} role="group" aria-label="Tags">
+            <div className="chips wrap" style={{ margin: 0 }} role="group" aria-label={t("Tags")}>
               {offered.map((o) => (
                 <button key={o.tag} className="chip" onClick={() => addTag(o.tag)}>
-                  {o.add ? `New tag #${o.tag}` : `#${o.tag}`}
+                  {o.add ? t("New tag #{tag}", { tag: o.tag }) : `#${o.tag}`}
                 </button>
               ))}
             </div>
           )}
           {editing && (
-            <div className="jbar" role="toolbar" aria-label="Formatting">
+            <div className="jbar" role="toolbar" aria-label={t("Formatting")}>
               {FORMATS.map((f) => (
                 <button
                   key={f.kind}
-                  aria-label={f.label}
+                  aria-label={t(f.label)}
                   style={f.style}
                   // The text keeps the focus (and the keyboard stays up) while a button is tapped.
                   onPointerDown={(e) => e.preventDefault()}
@@ -456,8 +464,8 @@ function JournalEdit({
             <textarea
               ref={body}
               className="jtext"
-              placeholder={JOURNAL_TEXT.write}
-              aria-label="Entry"
+              placeholder={t(JOURNAL_TEXT.write)}
+              aria-label={t("Entry")}
               value={entry.body}
               onChange={(e) => {
                 change({ body: e.target.value });
@@ -485,7 +493,7 @@ function JournalEdit({
                 className="prose jprose"
                 // The desktop's own Markdown (md.ts): its highlights, headings, quotes and lists, and verse
                 // references as links.
-                dangerouslySetInnerHTML={{ __html: html || "<p class='m'>Nothing written yet.</p>" }}
+                dangerouslySetInnerHTML={{ __html: html || `<p class='m'>${escapeHtml(t("Nothing written yet."))}</p>` }}
                 onClick={(e) => {
                   const a = (e.target as HTMLElement).closest("a.ref") as HTMLElement | null;
                   if (!a?.dataset.ref) return;
@@ -503,7 +511,7 @@ function JournalEdit({
             (deleting ? (
               <div className="actions" style={{ marginTop: 8 }}>
                 <button className="secondary" onClick={() => setDeleting(false)}>
-                  Keep
+                  {t("Keep")}
                 </button>
                 <button
                   className="primary danger"
@@ -515,12 +523,12 @@ function JournalEdit({
                     onClose();
                   }}
                 >
-                  Delete entry
+                  {t("Delete entry")}
                 </button>
               </div>
             ) : (
               <button className="fold jdel" onClick={() => setDeleting(true)}>
-                Delete this entry
+                {t("Delete this entry")}
               </button>
             ))}
         </div>
@@ -542,9 +550,9 @@ function EntryRow({ e, onOpen }: { e: Entry; onOpen: () => void }) {
   return (
     <button className="row jrow" onClick={onOpen}>
       <span className="grow" style={{ display: "flex", flexDirection: "column", minWidth: 0, gap: 2 }}>
-        <span className="t">{e.title || JOURNAL_TEXT.untitled}</span>
+        <span className="t">{e.title || t(JOURNAL_TEXT.untitled)}</span>
         <span className="m">
-          {entryListDate(e.created)}
+          {entryListDate(e.created, dateLocale())}
           {e.verses.length ? ` · ${e.verses.join(", ")}` : ""}
         </span>
         {peek && <span className="p">{peek}</span>}
@@ -565,7 +573,7 @@ export function VerseNotes(
   const onClose = p.onClose;
   const makeNew = () => (p.onNew ? p.onNew() : "at" in p && newEntry(p.at));
   return (
-    <div className="notestrip" role="group" aria-label={`Journal entries on ${name}`}>
+    <div className="notestrip" role="group" aria-label={t("Journal entries on {name}", { name })}>
       <div className="list">
         {es.map((e) => (
           <EntryRow
@@ -586,7 +594,7 @@ export function VerseNotes(
         }}
       >
         <Icon name="plus" size={18} />
-        <span className="grow">New entry on {name}</span>
+        <span className="grow">{t("New entry on {name}", { name })}</span>
       </button>
     </div>
   );
@@ -622,8 +630,8 @@ export function JournalList() {
         <label className="filter" style={{ flex: 1, margin: 0 }}>
           <Icon name="search" size={15} />
           <input
-            placeholder={JOURNAL_TEXT.filter}
-            aria-label={JOURNAL_TEXT.filterLabel}
+            placeholder={t(JOURNAL_TEXT.filter)}
+            aria-label={t(JOURNAL_TEXT.filterLabel)}
             value={q}
             onChange={(e) => {
               setQ(e.target.value);
@@ -632,40 +640,41 @@ export function JournalList() {
           />
         </label>
         <button className="primary" style={{ flex: "none", padding: "0 16px" }} onClick={() => newEntry()}>
-          New
+          {t("New")}
         </button>
       </div>
       {tags.length > 0 && (
-        <div className="chips" style={{ marginBottom: 12 }} role="group" aria-label="Tags">
+        <div className="chips" style={{ marginBottom: 12 }} role="group" aria-label={t("Tags")}>
           <button className={`chip ${!chosen ? "on" : ""}`} aria-pressed={!chosen} onClick={() => setTag(null)}>
-            {JOURNAL_TEXT.allTags}
+            {t(JOURNAL_TEXT.allTags)}
           </button>
-          {tags.map((t) => (
+          {tags.map((tg) => (
             <button
-              key={t}
-              className={`chip ${chosen === t ? "on" : ""}`}
-              aria-pressed={chosen === t}
+              key={tg}
+              className={`chip ${chosen === tg ? "on" : ""}`}
+              aria-pressed={chosen === tg}
               onClick={() => {
-                setTag(chosen === t ? null : t);
+                setTag(chosen === tg ? null : tg);
                 setMax(PAGE);
               }}
             >
-              #{t}
+              #{tg}
             </button>
           ))}
         </div>
       )}
       {!all.length ? (
         <p className="empty">
-          No entries yet. Tap the note button under a verse to write one, or New here. Entries from the journal on your computer come over
-          when you sync.
+          {t(
+            "No entries yet. Tap the note button under a verse to write one, or New here. Entries from the journal on your computer come over when you sync.",
+          )}
         </p>
       ) : !shown.length ? (
-        <p className="empty">{JOURNAL_TEXT.noMatch}</p>
+        <p className="empty">{t(JOURNAL_TEXT.noMatch)}</p>
       ) : (
         months.map((m, i) => (
           <div key={i} className="jmonth">
-            <p className="label">{m.month}</p>
+            <p className="label">{dateLocale() ? entryMonth(m.entries[0].created, dateLocale()) : m.month}</p>
             <div className="card flush jlist">
               {m.entries.map((e) => (
                 <EntryRow key={e.id} e={e} onOpen={() => openEntry(e.id)} />
@@ -677,10 +686,10 @@ export function JournalList() {
       {shown.length > max && (
         <>
           <p className="m" style={{ textAlign: "center", margin: "0 0 8px" }}>
-            The newest {max} of {shown.length} shown.
+            {pn(shown.length, "The newest {max} of {n} shown.", "The newest {max} of {n} shown.", { max })}
           </p>
           <button className="secondary" style={{ width: "100%" }} onClick={() => setMax(max + PAGE)}>
-            Show more
+            {t("Show more")}
           </button>
         </>
       )}

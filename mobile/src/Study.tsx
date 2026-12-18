@@ -1,17 +1,7 @@
 // Copyright © 2026 Wayne Davies. Free software under the GNU General Public License, version 3 or later.
 // SPDX-License-Identifier: GPL-3.0-or-later. See LICENSE in the project root.
 
-import {
-  COMMENTARY_ORDER,
-  commentariesHere,
-  commentaryShown,
-  nothingHere,
-  noXrefs,
-  orderModules,
-  short,
-  xrefCount,
-  xrefModules,
-} from "../../src/study";
+import { COMMENTARY_ORDER, commentariesHere, commentaryShown, orderModules, short, xrefCount, xrefModules } from "../../src/study";
 import { ReactNode, TouchEvent, useEffect, useRef, useState } from "react";
 import { book, fmtRef, Ref } from "../../src/bible";
 import { tapWord } from "./WordSheet";
@@ -23,11 +13,11 @@ import { MapsTab, Spot } from "./MapsTab";
 import { DictionaryPanel } from "./Dictionary";
 import { Picker } from "./Picker";
 import type { Module } from "./api";
+import { getLang, isRtl, pn, t } from "../../src/i18n";
 
 // Cross-references (study.ts xrefModules) have their own tab rather than being among the commentaries.
 
 type Tab = "commentary" | "xrefs" | "dict" | "maps";
-const refCount = (n: number) => (n === 1 ? "1 reference" : `${n} references`);
 type At = { book: number; chapter: number; verse: number };
 
 function useCommentary(module: string, at: Required<Pick<Ref, "book" | "chapter" | "verse">>) {
@@ -178,8 +168,10 @@ export function Study({
     const dy = e.changedTouches[0].clientY - t0.current.y;
     t0.current = null;
     if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 2) return;
-    if (dx < 0 && at.verse < count) onVerse(at.verse + 1);
-    if (dx > 0 && at.verse > 1) onVerse(at.verse - 1);
+    // Right to left, the next verse is a swipe to the right (as in Read).
+    const on = isRtl(getLang()) ? -dx : dx;
+    if (on < 0 && at.verse < count) onVerse(at.verse + 1);
+    if (on > 0 && at.verse > 1) onVerse(at.verse - 1);
   };
   // Drag the handle down to close.
   const g0 = useRef<number | null>(null);
@@ -190,22 +182,30 @@ export function Study({
   };
 
   const go = (r: Ref) => onGo(r);
+  const refs = commentary ? xrefCount(commentary.verse.map((e) => e.html).join("")) : 0;
   const body = () => {
-    if (commentary === undefined) return <p className="empty">Opening…</p>;
-    if (commentary === null) return <p className="empty">This module couldn't be read.</p>;
+    if (commentary === undefined) return <p className="empty">{t("Opening…")}</p>;
+    if (commentary === null) return <p className="empty">{t("This module couldn't be read.")}</p>;
     if (tab === "xrefs") {
-      if (!commentary.verse.length) return <p className="empty">{noXrefs(curX?.title)}</p>;
+      if (!commentary.verse.length)
+        return (
+          <p className="empty">
+            {curX?.title
+              ? t("None in {module} for this verse.", { module: curX.title })
+              : t("None in your cross-references for this verse.")}
+          </p>
+        );
       return commentary.verse.map((e, i) => (
         <div key={i} className="entry">
           <p className="label">
-            {curX?.title ?? "Cross-references"} · {span(e, at.book)}
+            {curX?.title ?? t("Cross-references")} · {span(e, at.book)}
           </p>
           <div className="prose">{renderHtml(e.html, { onRef: go })}</div>
         </div>
       ));
     }
     const title = current?.title ?? module;
-    const words = tapWord(`${title} on ${fmtRef(noteAt)}`);
+    const words = tapWord(t("{commentary} on {ref}", { commentary: title, ref: fmtRef(noteAt) }));
     const opts = {
       onRef: go,
       onStrongs: onWordStudy,
@@ -221,7 +221,7 @@ export function Study({
       <>
         {away && (
           <div className="away">
-            <span>Following a note, away from {fmtRef(at)}</span>
+            <span>{t("Following a note, away from {ref}", { ref: fmtRef(at) })}</span>
             <button
               className="mini accent"
               onClick={() => {
@@ -229,7 +229,7 @@ export function Study({
                 setTrail((t) => t.slice(0, -1));
               }}
             >
-              {trail.length > 1 ? "Back" : `Back to ${at.chapter}:${at.verse}`}
+              {trail.length > 1 ? t("Back") : t("Back to {chapter}:{verse}", { chapter: at.chapter, verse: at.verse })}
             </button>
           </div>
         )}
@@ -241,7 +241,7 @@ export function Study({
                 aria-pressed={intro === "chapter"}
                 onClick={() => setIntro(intro === "chapter" ? "verse" : "chapter")}
               >
-                Chapter intro
+                {t("Chapter intro")}
               </button>
             )}
             {commentary.book && (
@@ -250,7 +250,7 @@ export function Study({
                 aria-pressed={intro === "book"}
                 onClick={() => setIntro(intro === "book" ? "verse" : "book")}
               >
-                Book intro
+                {t("Book intro")}
               </button>
             )}
           </div>
@@ -278,8 +278,10 @@ export function Study({
         ) : (
           <p className="empty">
             {withNotes.length || !coverage.length
-              ? `${current?.title ?? "This commentary"} has nothing on this verse.`
-              : `No commentary in your library covers ${fmtRef(noteAt)}.`}
+              ? current?.title
+                ? t("{title} has nothing on this verse.", { title: current.title })
+                : t("This commentary has nothing on this verse.")
+              : t("No commentary in your library covers {ref}.", { ref: fmtRef(noteAt) })}
           </p>
         )}
       </>
@@ -289,7 +291,12 @@ export function Study({
   return (
     <>
       {!docked && !screen && <div className="scrim" onClick={onClose} />}
-      <section className={screen ? "dock screen" : docked ? "dock" : "sheet tall"} aria-label="Study" onTouchStart={start} onTouchEnd={end}>
+      <section
+        className={screen ? "dock screen" : docked ? "dock" : "sheet tall"}
+        aria-label={t("Study")}
+        onTouchStart={start}
+        onTouchEnd={end}
+      >
         {!docked && !screen && (
           <div className="grab" onTouchStart={gStart} onTouchEnd={gEnd} onClick={onClose}>
             <span />
@@ -305,29 +312,29 @@ export function Study({
               {/* On a phone the bookmark is in the row of buttons below. */}
               {!screen && <BookmarkButton at={at} bible={bible} />}
               <span className="m" style={{ flex: 1 }}>
-                {docked ? "Tap a verse to study it" : "Swipe for the next verse"}
+                {docked ? t("Tap a verse to study it") : t("Swipe for the next verse")}
               </span>
             </>
           )}
           {!docked && !screen && (
             <button className="done" onClick={onClose}>
-              Done
+              {t("Done")}
             </button>
           )}
         </div>
         {tray && <div className="docktray">{tray}</div>}
         <div className="seg" role="tablist">
           <button role="tab" aria-selected={tab === "commentary"} onClick={() => setTab("commentary")}>
-            Commentary
+            {t("Commentary")}
           </button>
           <button role="tab" aria-selected={tab === "xrefs"} onClick={() => setTab("xrefs")}>
-            Cross-refs
+            {t("Cross-refs")}
           </button>
           <button role="tab" aria-selected={tab === "dict"} onClick={() => setTab("dict")}>
-            Dictionary
+            {t("Dictionary")}
           </button>
           <button role="tab" aria-selected={tab === "maps"} onClick={() => setTab("maps")}>
-            Maps
+            {t("Maps")}
           </button>
         </div>
         {tab === "commentary" && (
@@ -337,13 +344,14 @@ export function Study({
               <Icon name="down" size={14} />
             </button>
             <span className="m">
-              {withNotes.length} with notes here{without > 0 && ` · ${nothingHere(without)}`}
+              {pn(withNotes.length, "{n} with notes here", "{n} with notes here")}
+              {without > 0 && ` · ${pn(without, "{n} with nothing here", "{n} with nothing here")}`}
             </span>
           </div>
         )}
         {tab === "xrefs" && xrefs.length > 0 && (
           // A pill each, named as the desktop names them, with how many references the verse has; the one chosen is kept.
-          <div className="chooser" role="radiogroup" aria-label="Cross-references from">
+          <div className="chooser" role="radiogroup" aria-label={t("Cross-references from")}>
             {xrefs.length > 1 &&
               xrefs.map((c) => (
                 <button
@@ -356,7 +364,7 @@ export function Study({
                   {short(c) || c.title}
                 </button>
               ))}
-            {commentary && <span className="m">{refCount(xrefCount(commentary.verse.map((e) => e.html).join("")))}</span>}
+            {commentary && <span className="m">{pn(refs, "{n} reference", "{n} references")}</span>}
           </div>
         )}
         <div className="sbody">
@@ -371,7 +379,7 @@ export function Study({
       </section>
       {picking && (
         <Picker
-          heading="Commentaries"
+          heading={t("Commentaries")}
           noun="commentaries"
           starsKey="stars"
           starred={["jfb"]}
@@ -382,14 +390,14 @@ export function Study({
             has: !!c.range,
             note: c.range
               ? c.range[1] === c.range[3] && c.range[0] === c.range[2]
-                ? `v. ${c.range[1]}`
-                : `vv. ${c.range[1]}–${c.range[3]}`
+                ? t("v. {verse}", { verse: c.range[1] })
+                : t("vv. {from}–{to}", { from: c.range[1], to: c.range[3] })
               : undefined,
           }))}
           module={current?.id ?? module}
-          hasLabel={`Notes on ${fmtRef(noteAt)}`}
-          noneLabel="Nothing on this verse"
-          emptyLabel="None of your commentaries has notes here."
+          hasLabel={t("Notes on {ref}", { ref: fmtRef(noteAt) })}
+          noneLabel={t("Nothing on this verse")}
+          emptyLabel={t("None of your commentaries has notes here.")}
           onPick={(id) => {
             setModule(id);
             setForced(true);
@@ -411,7 +419,7 @@ function BookmarkButton({ at, bible }: { at: { book: number; chapter: number; ve
   return (
     <button
       className={`bmk ${on ? "on" : ""}`}
-      aria-label={on ? `Remove the bookmark on ${fmtRef(at)}` : `Bookmark ${fmtRef(at)}`}
+      aria-label={on ? t("Remove the bookmark on {ref}", { ref: fmtRef(at) }) : t("Bookmark {ref}", { ref: fmtRef(at) })}
       aria-pressed={on}
       onClick={() => b.toggle(mark)}
     >

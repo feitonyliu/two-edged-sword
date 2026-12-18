@@ -17,7 +17,11 @@ import misc from "./en/misc.ts";
 import reader from "./en/reader.ts";
 import settings from "./en/settings.ts";
 import worship from "./en/worship.ts";
+import phoneRead from "./en/phoneRead.ts";
+import phoneStudy from "./en/phoneStudy.ts";
+import phoneApp from "./en/phoneApp.ts";
+import phoneQuiet from "./en/phoneQuiet.ts";
 
-const en: Dict = Object.assign({}, chrome, settings, reader, journal, worship, misc, kjv);
+const en: Dict = Object.assign({}, chrome, settings, reader, journal, worship, misc, kjv, phoneRead, phoneStudy, phoneApp, phoneQuiet);
 
 export default en;

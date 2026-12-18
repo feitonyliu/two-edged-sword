@@ -1,4 +1,15 @@
+attr	mobile/src/QuietSteps.tsx	https://…
 attr	src/QuietSteps.tsx	https://…
+jsx	mobile/src/Dictionary.tsx	new Map
+jsx	mobile/src/GoTo.tsx	x.n
+jsx	mobile/src/KjvHistory.tsx	saved
+jsx	mobile/src/Library.tsx	document.querySelector
+jsx	mobile/src/QuietSteps.tsx	onChange(n
+jsx	mobile/src/Read.tsx	b
+jsx	mobile/src/Read.tsx	document.querySelector
+jsx	mobile/src/Read.tsx	saved
+jsx	mobile/src/Reminder.tsx	saved
+jsx	mobile/src/Search.tsx	m.hits.length &&
 jsx	src/Ask.tsx	Promise
 jsx	src/DocReader.tsx	Array.from(h.matchAll(/
 jsx	src/DocReader.tsx	esc

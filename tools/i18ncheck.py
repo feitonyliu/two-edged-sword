@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 # Copyright © 2026 Wayne Davies. Free software under the GNU General Public License, version 3 or later.
 # SPDX-License-Identifier: GPL-3.0-or-later. See LICENSE in the project root.
-"""Checks the interface translations (src/i18n.ts, src/lang/).
+"""Checks the interface translations (src/i18n.ts, src/lang/), on the desktop and the phone app (mobile/src/).
 
-1. User-facing strings in src/*.tsx go through t()/pn(): bare "…" in aria-label/title/placeholder,
+1. User-facing strings in src/*.tsx and mobile/src/*.tsx go through t()/pn(): bare "…" in aria-label/title/placeholder,
    toast("…"), and JSX text nodes are flagged unless listed in tools/i18n-baseline.txt.
 2. Every t()/pn() literal exists in src/lang/en.ts (the source of truth); keys in en.ts that no
    longer appear in code are reported as dead (a warning, not a failure) unless tools/
    i18n-dynamic.txt lists them (keys translated through a variable, t(langOf(b))).
-3. styles.css keeps to logical properties: new physical left/right declarations outside the
+3. styles.css (both apps') keeps to logical properties: new physical left/right declarations outside the
    baseline fail, so RTL can't regress (tools/i18ncheck.py --rebaseline only when converting).
 4. t()/pn() is never called at module top level — a constant built with t() freezes English.
 
@@ -22,6 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
+MOBILE = ROOT / "mobile" / "src"
 BASELINE = ROOT / "tools" / "i18n-baseline.txt"
 ALLOWLIST = ROOT / "tools" / "i18n-allowlist.txt"
 DYNAMIC = ROOT / "tools" / "i18n-dynamic.txt"
@@ -49,7 +50,7 @@ def unescape(s: str) -> str:
 
 
 def tsx_files():
-    return sorted(p for p in SRC.rglob("*.tsx") if "node_modules" not in str(p))
+    return sorted(p for d in (SRC, MOBILE) for p in d.rglob("*.tsx") if "node_modules" not in str(p))
 
 
 def violations():
@@ -72,20 +73,21 @@ def violations():
                 out.append(("text", rel, line.strip()))
             if MODULE_T.match(line) and "=>" not in line and "function" not in line:
                 out.append(("module", rel, stripped[:100]))
-    css = (SRC / "styles.css").read_text(encoding="utf-8")
-    for line in css.splitlines():
-        if line.strip().startswith("/*") or "--" in line.split(":")[0]:
-            continue
-        m = PHYSICAL.search(line)
-        if m:
-            out.append(("css", "src/styles.css", (m[1] or "text-align").strip() + ": " + line.strip()[:80]))
+    for sheet in (SRC / "styles.css", MOBILE / "styles.css"):
+        rel = sheet.relative_to(ROOT).as_posix()
+        for line in sheet.read_text(encoding="utf-8").splitlines():
+            if line.strip().startswith("/*") or "--" in line.split(":")[0]:
+                continue
+            m = PHYSICAL.search(line)
+            if m:
+                out.append(("css", rel, (m[1] or "text-align").strip() + ": " + line.strip()[:80]))
     return [v for v in out if not any(a in v[2] for a in ALLOWED)]
 
 
 def literals():
-    """Every t()/pn() first-argument literal in src/, unescaped."""
+    """Every t()/pn() first-argument literal in src/ and mobile/src/, unescaped."""
     found = set()
-    for f in list(SRC.rglob("*.tsx")) + list(SRC.rglob("*.ts")):
+    for f in [f for d in (SRC, MOBILE) for f in list(d.rglob("*.tsx")) + list(d.rglob("*.ts"))]:
         if "node_modules" in str(f) or f.name == "en.ts":
             continue
         text = f.read_text(encoding="utf-8")

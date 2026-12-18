@@ -11,7 +11,7 @@
 import { Fragment, ReactNode, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import "./prayer.css";
 import { fmtRef, parseRef, Ref } from "./bible";
-import { pn, t } from "./i18n";
+import { getLang, isRtl, pn, t } from "./i18n";
 import { Icon } from "./icons";
 import { plainText } from "./esword";
 import {
@@ -1266,8 +1266,9 @@ export function PrayThrough({
   const cat = p && list.cats.find((c) => c.id === p.cat);
   const end = i >= ids.length;
   const step = (d: number) => setI((n) => Math.max(0, Math.min(ids.length, n + d)));
-  /** A swipe across: left for the next point, right for the one before. Mostly sideways, and far enough
-   *  that a tap or a scroll isn't taken for one. */
+  /** A swipe across: left for the next point, right for the one before (mirrored right to left, where the
+   *  next is to the left). Mostly sideways, and far enough that a tap or a scroll isn't taken for one. */
+  const mir = isRtl(getLang()) ? -1 : 1;
   const swipe = useRef<{ x: number; y: number } | null>(null);
   const swipeStart = (e: React.TouchEvent) => {
     const t = e.touches[0];
@@ -1281,15 +1282,15 @@ export function PrayThrough({
     const dx = t.clientX - s0.x;
     const dy = t.clientY - s0.y;
     if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
-    if (dx < 0 && i < ids.length) step(1);
-    else if (dx > 0 && i > 0) step(-1);
+    if (dx * mir < 0 && i < ids.length) step(1);
+    else if (dx * mir > 0 && i > 0) step(-1);
   };
   useEffect(() => {
     const key = (e: KeyboardEvent) => {
       if ((e.target as HTMLElement).closest?.("input, textarea")) return;
       if (e.key === "Escape") onClose();
-      else if (e.key === "ArrowRight") step(1);
-      else if (e.key === "ArrowLeft") step(-1);
+      else if (e.key === "ArrowRight") step(mir);
+      else if (e.key === "ArrowLeft") step(-mir);
       else return;
       e.preventDefault();
       e.stopPropagation();

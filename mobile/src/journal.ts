@@ -9,6 +9,7 @@
 import { invoke } from "@tauri-apps/api/core";
 import { useSyncExternalStore } from "react";
 import { mentionsPassage, Ref } from "../../src/bible";
+import { t } from "../../src/i18n";
 import { entryKey, validValue, type Entry } from "../../src/sync";
 
 export type { Entry };
@@ -16,8 +17,9 @@ export type { Entry };
 let all: Entry[] = [];
 let loaded = false;
 let ready: Promise<void> | null = null;
-/** Why the journal couldn't be read or saved, for the screens to say. */
-let error: string | null = null;
+/** Why the journal couldn't be read or saved, for the screens to say: worded in the interface's language
+ *  as it's shown (journal.error). `save`: a failed write, cleared by the next one that works. */
+let error: { say: () => string; save?: boolean } | null = null;
 /** Changes made before the journal was read: made on it once it is. */
 let early: ((es: Entry[]) => Entry[])[] = [];
 const watchers = new Set<() => void>();
@@ -36,14 +38,15 @@ const writeNow = (): Promise<void> => {
   const run = chain.then(() => invoke<void>("journal_write", { text: JSON.stringify(all) }));
   chain = run.then(
     () => {
-      if (error?.startsWith("Couldn't save")) {
+      if (error?.save) {
         error = null;
         notify();
       }
     },
     (e) => {
       log(`journal: ${e}`);
-      error = `Couldn't save the journal: ${String(e).replace(/^Error: /, "")}`;
+      const why = String(e).replace(/^Error: /, "");
+      error = { say: () => t("Couldn't save the journal: {error}", { error: why }), save: true };
       notify();
     },
   );
@@ -105,18 +108,21 @@ export const journal = {
           const kept = await invoke<string>("journal_set_aside").catch((e2) => {
             // Not moved: nothing is written over it. Tried again on the next load.
             ready = null;
-            error = `The journal couldn't be read: ${String(e2).replace(/^Error: /, "")}`;
+            const why = String(e2).replace(/^Error: /, "");
+            error = { say: () => t("The journal couldn't be read: {error}", { error: why }) };
             notify();
             throw e;
           });
-          error = `The journal couldn't be read, so a new one was started. The old file was kept as ${kept}.`;
+          error = {
+            say: () => t("The journal couldn't be read, so a new one was started. The old file was kept as {file}.", { file: kept }),
+          };
           loadedWith([]);
         });
     return ready;
   },
   loaded: () => loaded,
-  /** Why the journal couldn't be read or saved; null when all is well. */
-  error: () => error,
+  /** Why the journal couldn't be read or saved, in the interface's language; null when all is well. */
+  error: () => (error ? error.say() : null),
   get: () => all,
   find: (id: string) => all.find((e) => e.id === id),
   /** Adds or replaces an entry. */

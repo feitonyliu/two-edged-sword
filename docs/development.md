@@ -270,8 +270,9 @@ The interface language is a setting (Settings › Appearance › Language, `sett
   `tools/kjv_strings.ts` lists and `tools/lang_test.ts` checks. Its sources' names stay English, like
   module names. Change a note there and change its key in every dictionary.
 - `tools/screenshots.py` scenes take `{"settings": {"language": "ar"}}` to shoot a translated screen.
-- Not translated: the phone app (`mobile/`) and its guide,
-  the macOS native menu items, and speech voices other than English, Hebrew, Greek and Latin.
+- The phone app (`mobile/src/`) uses the same `t()`/`pn()` and dictionaries: its own strings are in `src/lang/en/phone*.ts`, and `tools/i18ncheck.py` checks `mobile/src/` and its stylesheet too. Its language is Settings › Language on the phone (`Prefs.language`, the device's language by default, `deviceLang` in `mobile/src/Settings.tsx`). The phone guide's translations are `mobile/docs/<lang>/guide.md`, checked by `make help` as the desktop guides are. Swipes that step through a sequence mirror in right-to-left languages.
+- `dictcheck.py missing <locale>` prints the keys a dictionary lacks, as JSON to translate; `dictcheck.py merge <locale> <json>` adds them without touching the rest.
+- Not translated: the macOS native menu items, and speech voices other than English, Hebrew, Greek and Latin.
 - Rust-owned strings the app shows (tray reminders, update notices) go through
   `src-tauri/src/i18n.rs`'s `tr()`; JS tells Rust the language with the `set_language` command.
 - Every language but English is marked "not yet checked" in the language menu until someone who

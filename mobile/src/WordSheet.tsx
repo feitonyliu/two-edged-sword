@@ -11,6 +11,7 @@ import { studyTarget, WORD_LIMITS, WORDS } from "../../src/words";
 import { api, Module, TopicHit } from "./api";
 import { wordAtPoint } from "../../src/wordAt";
 import { Icon } from "./icons";
+import { pn, t } from "../../src/i18n";
 
 /** Says an original-language word through the native plugin, apart from Listen (which carries on): a Hebrew
  *  or Greek voice when the phone has one, otherwise its pronunciation ("ray-sheeth'") in English, as the
@@ -51,7 +52,7 @@ export function SayButton({ word, num, pron, size = 20 }: { word: string; num: s
   return (
     <button
       className={`say ${state}`}
-      aria-label={`Say ${word}`}
+      aria-label={t("Pronounce {word}", { word })}
       aria-busy={state !== "idle"}
       onClick={() => {
         setState("waiting");
@@ -140,7 +141,7 @@ function LexEntry({ num, entry, word, onStrongs }: { num: string; entry: Lex; wo
       <div className="prose">{renderHtml(entry.rest, { inlineNums: true, onStrongs })}</div>
       {entry.renderings.length > 0 ? (
         <p className="m renderings">
-          {WORDS.renderings}{" "}
+          {t(WORDS.renderings)}{" "}
           {entry.renderings.slice(0, WORD_LIMITS.lookupRenderings).map(([w, n], i) => (
             <span key={w}>
               {i > 0 && " · "}
@@ -149,7 +150,7 @@ function LexEntry({ num, entry, word, onStrongs }: { num: string; entry: Lex; wo
           ))}
         </p>
       ) : (
-        entry.total !== undefined && <p className="m">{entry.total} times in the KJV</p>
+        entry.total !== undefined && <p className="m">{pn(entry.total, "{n} time in the KJV", "{n} times in the KJV")}</p>
       )}
     </>
   );
@@ -161,7 +162,7 @@ function Dictionaries({ topics, onOpen }: { topics: TopicHit[]; onOpen: (module:
   return (
     <>
       <p className="label" style={{ marginTop: 14 }}>
-        {WORDS.dictionaries}
+        {t(WORDS.dictionaries)}
       </p>
       <div className="card flush">
         {topics.map((t) => (
@@ -207,7 +208,7 @@ export function WordSheet({
   onClose: () => void;
 }) {
   const h = useHost();
-  const t = tokens[index];
+  const tok = tokens[index];
   const words = taggedWords(tokens);
   const at_ = words.indexOf(index);
   const prev = at_ > 0 ? words[at_ - 1] : undefined;
@@ -217,22 +218,22 @@ export function WordSheet({
   // A word with no number of its own: guessed as every device guesses (lexicon.ts), the same verse of
   // the KJV first. undefined while looking.
   const [guess, setGuess] = useState<Guess | undefined>(undefined);
-  const own = t?.strongs ?? [];
+  const own = tok?.strongs ?? [];
   const nums = own.length ? own : (guess?.nums ?? []);
   const shown = follow ?? num ?? nums[0];
   useEffect(() => {
     let live = true;
     const none: Guess = { nums: [], from: "usage" };
-    setGuess(own.length || !guessFrom || !t ? none : undefined);
-    if (own.length || !guessFrom || !t) return;
-    guessWord(t.text, (hw) => api.strongsForWord(guessFrom, hw), { book: at.book, verse: guessVerse }).then((g) => live && setGuess(g));
+    setGuess(own.length || !guessFrom || !tok ? none : undefined);
+    if (own.length || !guessFrom || !tok) return;
+    guessWord(tok.text, (hw) => api.strongsForWord(guessFrom, hw), { book: at.book, verse: guessVerse }).then((g) => live && setGuess(g));
     return () => {
       live = false;
     };
-  }, [index, guessFrom, t?.text, guessVerse?.length, at.book]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [index, guessFrom, tok?.text, guessVerse?.length, at.book]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => setFollow(null), [index, num]);
   const entry = useEntry(shown, guess === undefined);
-  const { head, topics } = useTopics(t?.text);
+  const { head, topics } = useTopics(tok?.text);
   const guessed = !own.length && !follow && !num;
   // Its number is known when it is its own, was tapped or followed, or is the same verse's in the KJV.
   const known = !guessed || guess?.from === "verse";
@@ -241,31 +242,35 @@ export function WordSheet({
   return (
     <>
       <div className="scrim clear" onClick={onClose} />
-      <section className="sheet word" aria-label="Word">
+      <section className="sheet word" aria-label={t("Word")}>
         <div className="grab" onClick={onClose}>
           <span />
         </div>
         <div className="shead">
           <h2 style={{ flex: 1, minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
-            “{t?.text}”{" "}
+            “{tok?.text}”{" "}
             <span className="m" style={{ fontWeight: 400, fontSize: 14 }}>
               {fmtRef(at)}
             </span>
           </h2>
           <button className="done" onClick={onClose}>
-            Done
+            {t("Done")}
           </button>
         </div>
         <div className="wordnav">
           <button
             disabled={prev === undefined}
             onClick={() => prev !== undefined && onIndex(prev)}
-            aria-label={`Previous word: ${word(prev)}`}
+            aria-label={t("Previous word: {word}", { word: word(prev) })}
           >
             ‹ {word(prev)}
           </button>
           <span className="spacer" />
-          <button disabled={next === undefined} onClick={() => next !== undefined && onIndex(next)} aria-label={`Next word: ${word(next)}`}>
+          <button
+            disabled={next === undefined}
+            onClick={() => next !== undefined && onIndex(next)}
+            aria-label={t("Next word: {word}", { word: word(next) })}
+          >
             {word(next)} ›
           </button>
         </div>
@@ -280,22 +285,24 @@ export function WordSheet({
         )}
         <div className="sbody">
           {entry === undefined ? (
-            <p className="empty">Opening…</p>
+            <p className="empty">{t("Opening…")}</p>
           ) : !shown ? (
-            <p className="empty">{WORDS.none(t?.text ?? "")}</p>
+            <p className="empty">{t("No Greek or Hebrew word found for “{word}”.", { word: tok?.text ?? "" })}</p>
           ) : !entry ? (
-            <p className="empty">{WORDS.noEntry(shown)}</p>
+            <p className="empty">{t("No entry for {num}.", { num: shown })}</p>
           ) : (
             <>
               {guessed && (
                 <p className="m" style={{ margin: "0 0 8px" }}>
-                  {guess?.from === "verse" ? WORDS.fromVerse(t?.text ?? "") : WORDS.guessed(t?.text ?? "")}
+                  {guess?.from === "verse"
+                    ? t("This Bible has no Strong's numbers. “{word}” in this verse of the KJV:", { word: tok?.text ?? "" })
+                    : t("The Greek and Hebrew words the KJV most often translates “{word}”:", { word: (tok?.text ?? "").toLowerCase() })}
                 </p>
               )}
-              <LexEntry num={shown} entry={entry} word={t?.text ?? ""} onStrongs={setFollow} />
+              <LexEntry num={shown} entry={entry} word={tok?.text ?? ""} onStrongs={setFollow} />
               {follow && (
                 <button className="fold" onClick={() => setFollow(null)}>
-                  ‹ Back to {num ?? nums[0]}
+                  ‹ {t("Back to {num}", { num: num ?? nums[0] })}
                 </button>
               )}
             </>
@@ -303,22 +310,22 @@ export function WordSheet({
           {h && <Dictionaries topics={topics} onOpen={(m, topic) => (onClose(), h.onDictionary(m, topic))} />}
           {/* The desktop's buttons (Search, Word study, Dictionary), and the verse's study pane. */}
           <div className="actions">
-            {t && (
-              <button className="primary" onClick={() => onWordStudy(studyTarget(t.text, entry ? shown : undefined, known))}>
-                {WORDS.wordStudy}
+            {tok && (
+              <button className="primary" onClick={() => onWordStudy(studyTarget(tok.text, entry ? shown : undefined, known))}>
+                {t(WORDS.wordStudy)}
               </button>
             )}
             <button className="secondary" onClick={onStudy}>
-              {WORDS.studyVerse}
+              {t(WORDS.studyVerse)}
             </button>
           </div>
-          {h && t && (
+          {h && tok && (
             <div className="actions more">
-              <button className="secondary" onClick={() => (onClose(), h.onSearch(t.text))}>
-                {WORDS.search}
+              <button className="secondary" onClick={() => (onClose(), h.onSearch(tok.text))}>
+                {t(WORDS.search)}
               </button>
               <button className="secondary" onClick={() => (onClose(), h.onLookUp(head))}>
-                {WORDS.dictionary}
+                {t(WORDS.dictionary)}
               </button>
             </div>
           )}
@@ -441,7 +448,7 @@ function TextWordSheet({
   return (
     <>
       <div className="scrim clear" onClick={onClose} />
-      <section className="sheet word" aria-label={`Look up: ${word}`}>
+      <section className="sheet word" aria-label={t("Look up: {word}", { word })}>
         <div className="grab" onClick={onClose}>
           <span />
         </div>
@@ -453,7 +460,7 @@ function TextWordSheet({
             </span>
           </h2>
           <button className="done" onClick={onClose}>
-            Done
+            {t("Done")}
           </button>
         </div>
         {(guess?.nums.length ?? 0) > 1 && (
@@ -467,13 +474,13 @@ function TextWordSheet({
         )}
         <div className="sbody">
           {entry === undefined ? (
-            <p className="empty">Opening…</p>
+            <p className="empty">{t("Opening…")}</p>
           ) : !shown || !entry ? (
-            <p className="empty">{WORDS.none(word)}</p>
+            <p className="empty">{t("No Greek or Hebrew word found for “{word}”.", { word })}</p>
           ) : (
             <>
               <p className="m" style={{ margin: "0 0 8px" }}>
-                {WORDS.guessed(word)}
+                {t("The Greek and Hebrew words the KJV most often translates “{word}”:", { word: word.toLowerCase() })}
               </p>
               <LexEntry num={shown} entry={entry} word={word} onStrongs={setPick} />
             </>
@@ -482,13 +489,13 @@ function TextWordSheet({
           {/* The desktop's three: a word that isn't a Bible's looks up the Greek and Hebrew words behind it. */}
           <div className="actions">
             <button className="primary" onClick={() => onWordStudy(studyTarget(word, undefined, false))}>
-              {WORDS.wordStudy}
+              {t(WORDS.wordStudy)}
             </button>
             <button className="secondary" onClick={() => onSearch(word)}>
-              {WORDS.search}
+              {t(WORDS.search)}
             </button>
             <button className="secondary" onClick={() => onLookUp(head)}>
-              {WORDS.dictionary}
+              {t(WORDS.dictionary)}
             </button>
           </div>
         </div>

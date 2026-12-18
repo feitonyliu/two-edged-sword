@@ -256,8 +256,7 @@ const bn: Record<keyof typeof en, Entry> = {
     "সেটিংস পড়া যায়নি, তাই দৈনন্দিন লেখার ফোল্ডার জানা নেই। অ্যাপ পুনরায় চালু না করা পর্যন্ত দৈনন্দিন লেখা দেখানো বা সংরক্ষিত হবে না।",
   "Couldn't read the Bible's chapters: {reason}": "বাইবেলের অধ্যায়গুলো পড়া যায়নি: {reason}",
   "Couldn't read the journal: {error}": "দৈনন্দিন লেখা পড়া যায়নি: {error}",
-  "Couldn't read your saved data — changes this session won't be saved":
-    "আপনার সংরক্ষিত তথ্য পড়া যায়নি — এই সেশনের পরিবর্তন সংরক্ষিত হবে না",
+  "Couldn't read your saved data — changes this session won't be saved": "আপনার সংরক্ষিত তথ্য পড়া যায়নি — এই সেশনের পরিবর্তন সংরক্ষিত হবে না",
   "Couldn't rescan the library: {error}": "লাইব্রেরি আবার স্ক্যান করা যায়নি: {error}",
   "Couldn't rescan: {error}": "আবার স্ক্যান করা যায়নি: {error}",
   "Couldn't save it: {error}": "সংরক্ষণ করা যায়নি: {error}",
@@ -606,8 +605,7 @@ const bn: Record<keyof typeof en, Entry> = {
     "আরও কণ্ঠস্বর: Windows Settings › Time & language › Speech › Add voices.",
   "Move the rest later": "বাকিগুলো পিছিয়ে দিন",
   "Move the rest later…": "বাকিগুলো পিছিয়ে দিন…",
-  "Move {name}, step {n} of {total}: drag, or use the arrow keys":
-    "{name} সরান, {total}-এর ধাপ {n}: ড্র্যাগ করুন বা অ্যারো কী ব্যবহার করুন",
+  "Move {name}, step {n} of {total}: drag, or use the arrow keys": "{name} সরান, {total}-এর ধাপ {n}: ড্র্যাগ করুন বা অ্যারো কী ব্যবহার করুন",
   "Move {name}: arrow keys": "{name} সরান: অ্যারো কী",
   "Move {title} down": "{title} নিচে সরান",
   "Move {title} up": "{title} উপরে সরান",
@@ -653,8 +651,7 @@ const bn: Record<keyof typeof en, Entry> = {
   "No Greek or Hebrew word found for “{word}”.": "“{word}”-এর জন্য কোনো গ্রিক বা হিব্রু শব্দ পাওয়া গেল না।",
   "No chats yet.": "এখনও কোনো চ্যাট নেই।",
   "No commentary in your library covers {ref}.": "আপনার লাইব্রেরির কোনো ভাষ্যে {ref} নেই।",
-  "No entries yet. Start one with New entry, or press N on a verse.":
-    "এখনও কোনো লেখা নেই। 'নতুন লেখা' দিয়ে শুরু করুন, বা কোনো আয়াতে N চাপুন।",
+  "No entries yet. Start one with New entry, or press N on a verse.": "এখনও কোনো লেখা নেই। 'নতুন লেখা' দিয়ে শুরু করুন, বা কোনো আয়াতে N চাপুন।",
   "No entry for {num}.": "{num}-এর কোনো ভুক্তি নেই।",
   "No lyrics found for this song (LRCLIB is busy; try again in a moment).":
     "এই গানের কোনো কথা পাওয়া যায়নি (LRCLIB ব্যস্ত; একটু পরে আবার চেষ্টা করুন)।",
@@ -911,8 +908,7 @@ const bn: Record<keyof typeof en, Entry> = {
   "Saved as PDF": "PDF হিসেবে সংরক্ষিত",
   "Saved to {file} · {time}": "{file}-এ সংরক্ষিত · {time}",
   Screens: "স্ক্রিন",
-  "Scroll to zoom · drag to pan · double-click to fit · Esc to close":
-    "জুম করতে স্ক্রল · সরাতে ড্র্যাগ · মানিয়ে নিতে ডাবল-ক্লিক · বন্ধ করতে Esc",
+  "Scroll to zoom · drag to pan · double-click to fit · Esc to close": "জুম করতে স্ক্রল · সরাতে ড্র্যাগ · মানিয়ে নিতে ডাবল-ক্লিক · বন্ধ করতে Esc",
   Search: "খুঁজুন",
   "Search chats": "চ্যাটে খুঁজুন",
   "Search everything for “{q}”": "সবকিছুতে “{q}” খুঁজুন",
@@ -1001,7 +997,10 @@ const bn: Record<keyof typeof en, Entry> = {
   "Stops at the end of {book} {chapter}": "{book} {chapter}-এর শেষে থামবে",
   "Stops at the end of {book} {chapter}.": "{book} {chapter}-এর শেষে থামবে।",
   "Stops in {label}": "{label} পরে থামবে",
-  "Stops in {n} minute, at the end of the verse it is reading.": { one: "{n} মিনিট পরে থামবে, যে আয়াত পড়া হচ্ছে তার শেষে।", other: "{n} মিনিট পরে থামবে, যে আয়াত পড়া হচ্ছে তার শেষে।" },
+  "Stops in {n} minute, at the end of the verse it is reading.": {
+    one: "{n} মিনিট পরে থামবে, যে আয়াত পড়া হচ্ছে তার শেষে।",
+    other: "{n} মিনিট পরে থামবে, যে আয়াত পড়া হচ্ছে তার শেষে।",
+  },
   "Stops in {n} minute": { one: "{n} মিনিট পর থামবে", other: "{n} মিনিট পর থামবে" },
   Streak: "টানা দিন",
   "Strong's numbers": "Strong's নম্বর",
@@ -1038,8 +1037,7 @@ const bn: Record<keyof typeof en, Entry> = {
   "That code was entered wrongly too many times, so it no longer works. Show a new one to try again.":
     "কোডটি বার বার ভুল লেখায় এটি আর কাজ করে না। আবার চেষ্টা করতে নতুন কোড দেখান।",
   "That isn't a reference I recognise.": "এটি আমার চেনা কোনো উদ্ধৃতি নয়।",
-  "That isn't a verse the app knows. Try “Phil 4:6” or “Psalm 23”.":
-    "এটি অ্যাপের চেনা কোনো আয়াত নয়। “Phil 4:6” বা “Psalm 23” দিয়ে দেখুন।",
+  "That isn't a verse the app knows. Try “Phil 4:6” or “Psalm 23”.": "এটি অ্যাপের চেনা কোনো আয়াত নয়। “Phil 4:6” বা “Psalm 23” দিয়ে দেখুন।",
   "That's {n} entries. Print up to {max} at a time: narrow it by tag, filter or dates.":
     "এটি {n}টি লেখা। একবারে সর্বোচ্চ {max}টি প্রিন্ট করা যায়: ট্যাগ, ফিল্টার বা তারিখ দিয়ে সংকুচিত করুন।",
   "The AI assistant picks songs from your Music library to suit the day's reading. Each Worship step gets different songs. They start by themselves after a countdown, which leaves time to read why each was chosen.":
@@ -1048,27 +1046,24 @@ const bn: Record<keyof typeof en, Entry> = {
     "AI সহকারী আপনার Music লাইব্রেরির উপাসনার গান থেকে এগুলো বেছে নেয়।",
   "The English Bibles since the King James": "King James-এর পরের ইংরেজি বাইবেলসমূহ",
   "The Gospels, a chapter a day": "সুসমাচার, দিনে এক অধ্যায়",
-  "The Greek and Hebrew words the KJV most often translates “{word}”:": "যে গ্রিক ও হিব্রু শব্দগুলোকে KJV সবচেয়ে বেশি “{word}” হিসেবে অনুবাদ করে:",
+  "The Greek and Hebrew words the KJV most often translates “{word}”:":
+    "যে গ্রিক ও হিব্রু শব্দগুলোকে KJV সবচেয়ে বেশি “{word}” হিসেবে অনুবাদ করে:",
   "The address must start with https://": "ঠিকানা https:// দিয়ে শুরু হতে হবে",
   "The assistant is writing the overview…": "সহকারী সারসংক্ষেপ লিখছে…",
-  "The blessing closes: no AI assistant is set up to choose a verse.":
-    "আশীর্বাদ শেষ হচ্ছে: আয়াত বেছে নেওয়ার জন্য কোনো AI সহকারী সাজানো নেই।",
+  "The blessing closes: no AI assistant is set up to choose a verse.": "আশীর্বাদ শেষ হচ্ছে: আয়াত বেছে নেওয়ার জন্য কোনো AI সহকারী সাজানো নেই।",
   "The blessing closes: the assistant's choice couldn't be read.": "আশীর্বাদ শেষ হচ্ছে: সহকারীর বেছে নেওয়া আয়াত পড়া যায়নি।",
   "The blessing closes: {error}": "আশীর্বাদ শেষ হচ্ছে: {error}",
   "The blessing closes: {ref} isn't in this Bible.": "আশীর্বাদ শেষ হচ্ছে: {ref} এই বাইবেলে নেই।",
   "The computer couldn't read its journal, so nothing was synced.": "কম্পিউটার নিজের দৈনন্দিন লেখা পড়তে পারেনি, তাই কিছুই সিঙ্ক হয়নি।",
-  "The computer couldn't read its saved data, so nothing was synced.":
-    "কম্পিউটার নিজের সংরক্ষিত তথ্য পড়তে পারেনি, তাই কিছুই সিঙ্ক হয়নি।",
-  "The computer couldn't read its sync records, so nothing was synced.":
-    "কম্পিউটার নিজের সিঙ্ক রেকর্ড পড়তে পারেনি, তাই কিছুই সিঙ্ক হয়নি।",
+  "The computer couldn't read its saved data, so nothing was synced.": "কম্পিউটার নিজের সংরক্ষিত তথ্য পড়তে পারেনি, তাই কিছুই সিঙ্ক হয়নি।",
+  "The computer couldn't read its sync records, so nothing was synced.": "কম্পিউটার নিজের সিঙ্ক রেকর্ড পড়তে পারেনি, তাই কিছুই সিঙ্ক হয়নি।",
   "The computer couldn't read what the phone sent.": "কম্পিউটার ফোনের পাঠানো তথ্য পড়তে পারেনি।",
   "The computer couldn't save its journal, so the sync wasn't finished: {error}":
     "কম্পিউটার নিজের দৈনন্দিন লেখা সংরক্ষণ করতে পারেনি, তাই সিঙ্ক শেষ হয়নি: {error}",
   "The computer couldn't sync.": "কম্পিউটার সিঙ্ক করতে পারেনি।",
   "The cover of {title}": "{title}-এর প্রচ্ছদ",
   "The devotional's reading for the day.": "আধ্যাত্মিক পাঠের আজকের পাঠ।",
-  "The diagram's history and your library's sources go with the question.":
-    "চিত্রটির ইতিহাস ও আপনার লাইব্রেরির উৎসগুলো প্রশ্নের সঙ্গে যাবে।",
+  "The diagram's history and your library's sources go with the question.": "চিত্রটির ইতিহাস ও আপনার লাইব্রেরির উৎসগুলো প্রশ্নের সঙ্গে যাবে।",
   "The entries from {when}.": "{when}-এর লেখাগুলো।",
   "The interface language; Arabic and Hebrew read right to left.": "ইন্টারফেসের ভাষা; আরবি ও হিব্রু ডান থেকে বামে পড়া হয়।",
   "not yet checked": "এখনও যাচাই করা হয়নি",
@@ -1080,8 +1075,7 @@ const bn: Record<keyof typeof en, Entry> = {
   "The order they appear in the study pane.": "অধ্যয়ন প্যানেলে যে ক্রমে দেখা যায় সেই ক্রম।",
   "The pairing code has run out. Show a new one to pair.": "পেয়ারিং কোডের সময় শেষ। যুক্ত করতে নতুন কোড দেখান।",
   "The same passage every day": "প্রতিদিন একই অংশ",
-  "The same, with the readings read aloud and the songs starting by themselves":
-    "একই, পাঠগুলো উচ্চস্বরে পড়া হবে আর গানগুলো নিজে থেকেই শুরু হবে",
+  "The same, with the readings read aloud and the songs starting by themselves": "একই, পাঠগুলো উচ্চস্বরে পড়া হবে আর গানগুলো নিজে থেকেই শুরু হবে",
   "The text": "মূল লেখা",
   "The text of each entry's verses": "প্রতিটি লেখায় যুক্ত আয়াতের লেখা",
   "The translators worked from printed editions, each resting on manuscript traditions. {have} of {total} are in your library, and the closest equivalent of {near} more. Hover a card for its line of descent; click a chip to read it, or a “vs” chip to compare two side by side.":
@@ -1390,141 +1384,224 @@ const bn: Record<keyof typeof en, Entry> = {
   "Manuscript traditions": "পাণ্ডুলিপির ধারা",
   "The handwritten copies behind the printed texts": "মুদ্রিত পাঠের পেছনের হাতে লেখা অনুলিপি",
   "copies c. 900–1500": "অনুলিপি আনু. 900–1500",
-  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.": "মাসোরেটদের নির্ধারিত অক্ষর, স্বরচিহ্ন ও উচ্চারণচিহ্নসহ হিব্রু পুরোনো নিয়ম। KJV-এর পুরোনো নিয়ম এটিই অনুসরণ করে।",
-  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.": "KJV-এর পুরোনো নিয়ম মুদ্রিত Rabbinic Bible-এর মাধ্যমে এর থেকে অনুবাদ করা। যেখানে KJV-এর পুরোনো নিয়ম Septuagint বা Vulgate থেকে আলাদা, সেখানে সাধারণত সে মাসোরেটিক পাঠ অনুসরণ করছে।",
+  "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
+    "মাসোরেটদের নির্ধারিত অক্ষর, স্বরচিহ্ন ও উচ্চারণচিহ্নসহ হিব্রু পুরোনো নিয়ম। KJV-এর পুরোনো নিয়ম এটিই অনুসরণ করে।",
+  "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
+    "KJV-এর পুরোনো নিয়ম মুদ্রিত Rabbinic Bible-এর মাধ্যমে এর থেকে অনুবাদ করা। যেখানে KJV-এর পুরোনো নিয়ম Septuagint বা Vulgate থেকে আলাদা, সেখানে সাধারণত সে মাসোরেটিক পাঠ অনুসরণ করছে।",
   "copies c. 400–1500": "অনুলিপি আনু. 400–1500",
-  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.": "টিকে থাকা বেশিরভাগ পাণ্ডুলিপিতে যেভাবে আছে, সেই গ্রিক নতুন নিয়ম। 1500-এর দশকের মুদ্রিত গ্রিক সংস্করণগুলো কয়েকটি পরবর্তী কালের বাইজেন্টাইন অনুলিপি থেকে তৈরি।",
-  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.": "KJV-এর নতুন নিয়ম এক ধাপ দূর থেকে এর উপর দাঁড়িয়ে: Textus Receptus ছাপা হয়েছিল কয়েকটি বাইজেন্টাইন অনুলিপি থেকে। আধুনিক সংস্করণ থেকে KJV যেসব জায়গায় আলাদা, তার বেশিরভাগই বাইজেন্টাইন পাঠ।",
+  "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
+    "টিকে থাকা বেশিরভাগ পাণ্ডুলিপিতে যেভাবে আছে, সেই গ্রিক নতুন নিয়ম। 1500-এর দশকের মুদ্রিত গ্রিক সংস্করণগুলো কয়েকটি পরবর্তী কালের বাইজেন্টাইন অনুলিপি থেকে তৈরি।",
+  "The KJV's New Testament rests on it at one remove: the Textus Receptus was printed from a few Byzantine copies. Most places where the KJV differs from modern versions are Byzantine readings.":
+    "KJV-এর নতুন নিয়ম এক ধাপ দূর থেকে এর উপর দাঁড়িয়ে: Textus Receptus ছাপা হয়েছিল কয়েকটি বাইজেন্টাইন অনুলিপি থেকে। আধুনিক সংস্করণ থেকে KJV যেসব জায়গায় আলাদা, তার বেশিরভাগই বাইজেন্টাইন পাঠ।",
   "Jerome, c. 382–405": "জেরোম, আনু. 382–405",
-  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.": "এক হাজার বছর ধরে পশ্চিমা মণ্ডলীর লাতিন বাইবেল; অনুবাদকেরা সারাক্ষণ এটি দেখেছেন।",
-  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.": "অনুবাদকেরা এটি হিব্রু ও গ্রিকের পাশে রেখে পড়েছেন, এবং এর অনেক শব্দ আগের ইংরেজি বাইবেলগুলোর মাধ্যমে KJV-তে পৌঁছেছে। Erasmus তাঁর গ্রিকের ফাঁক পূরণে এটি ব্যবহার করেন, তাই কয়েকটি Vulgate পাঠ (প্রকাশিত বাক্যের শেষ আয়াতগুলো) KJV-তে আছে।",
-  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).": "জেরোমের পাঠের একটি আধুনিক সমালোচনামূলক সংস্করণ, অনুবাদকদের জানা Clementine নয় (এতে 1 John 5:7 ও Acts 8:37 নেই)।",
+  "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
+    "এক হাজার বছর ধরে পশ্চিমা মণ্ডলীর লাতিন বাইবেল; অনুবাদকেরা সারাক্ষণ এটি দেখেছেন।",
+  "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
+    "অনুবাদকেরা এটি হিব্রু ও গ্রিকের পাশে রেখে পড়েছেন, এবং এর অনেক শব্দ আগের ইংরেজি বাইবেলগুলোর মাধ্যমে KJV-তে পৌঁছেছে। Erasmus তাঁর গ্রিকের ফাঁক পূরণে এটি ব্যবহার করেন, তাই কয়েকটি Vulgate পাঠ (প্রকাশিত বাক্যের শেষ আয়াতগুলো) KJV-তে আছে।",
+  "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
+    "জেরোমের পাঠের একটি আধুনিক সমালোচনামূলক সংস্করণ, অনুবাদকদের জানা Clementine নয় (এতে 1 John 5:7 ও Acts 8:37 নেই)।",
   "Greek, c. 250–100 BC": "গ্রিক, আনু. 250–100 BC",
-  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.": "প্রেরিতেরা যে গ্রিক পুরোনো নিয়ম উদ্ধৃত করেছেন। কঠিন হিব্রু অংশের জন্য দেখা হয়েছে।",
-  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.": "পুরোনো নিয়মের দ্বিতীয় সাক্ষী: হিব্রু অস্পষ্ট হলে অনুবাদকেরা এটি মিলিয়ে দেখেছেন। নতুন নিয়ম প্রায়ই পুরোনো নিয়মকে এর ভাষায় উদ্ধৃত করে, তাই KJV-এর উদ্ধৃতি কখনো কখনো তার নিজের পুরোনো নিয়ম থেকে আলাদা।",
+  "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
+    "প্রেরিতেরা যে গ্রিক পুরোনো নিয়ম উদ্ধৃত করেছেন। কঠিন হিব্রু অংশের জন্য দেখা হয়েছে।",
+  "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
+    "পুরোনো নিয়মের দ্বিতীয় সাক্ষী: হিব্রু অস্পষ্ট হলে অনুবাদকেরা এটি মিলিয়ে দেখেছেন। নতুন নিয়ম প্রায়ই পুরোনো নিয়মকে এর ভাষায় উদ্ধৃত করে, তাই KJV-এর উদ্ধৃতি কখনো কখনো তার নিজের পুরোনো নিয়ম থেকে আলাদা।",
   "Brenton's English translation (1844).": "Brenton-এর ইংরেজি অনুবাদ (1844)।",
   "c. 100–700": "আনু. 100–700",
-  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.": "সমাজগৃহে পড়া হিব্রুর আরামীয় ভাষ্যানুবাদ; অনুবাদকদের ব্যবহৃত Rabbinic Bible ও polyglot-গুলোতে ছাপা।",
-  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.": "বিরল হিব্রু শব্দে এবং কঠিন অংশের ইহুদি পাঠে অনুবাদকদের সাহায্য করেছে; তাঁদের কাছে এটি Rabbinic Bible ও polyglot-গুলোতে ছিল।",
+  "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
+    "সমাজগৃহে পড়া হিব্রুর আরামীয় ভাষ্যানুবাদ; অনুবাদকদের ব্যবহৃত Rabbinic Bible ও polyglot-গুলোতে ছাপা।",
+  "Helped the translators with rare Hebrew words and the Jewish reading of hard passages; they had it in the Rabbinic Bible and the polyglots.":
+    "বিরল হিব্রু শব্দে এবং কঠিন অংশের ইহুদি পাঠে অনুবাদকদের সাহায্য করেছে; তাঁদের কাছে এটি Rabbinic Bible ও polyglot-গুলোতে ছিল।",
   "c. 150–450": "আনু. 150–450",
-  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).": "একটি প্রাচীন সিরীয় অনুবাদ; এর নতুন নিয়ম Antwerp Polyglot-এ এবং Tremellius (1569) ছাপেন।",
-  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.": "নতুন নিয়মের একটি গৌণ সাক্ষী, যা অনুবাদকেরা Tremellius-এর সংস্করণে লাতিনে পড়তে পারতেন।",
+  "An early Syriac translation; its New Testament was printed in the Antwerp Polyglot and by Tremellius (1569).":
+    "একটি প্রাচীন সিরীয় অনুবাদ; এর নতুন নিয়ম Antwerp Polyglot-এ এবং Tremellius (1569) ছাপেন।",
+  "A minor witness for the New Testament, which the translators could read in Latin in Tremellius' edition.":
+    "নতুন নিয়মের একটি গৌণ সাক্ষী, যা অনুবাদকেরা Tremellius-এর সংস্করণে লাতিনে পড়তে পারতেন।",
   "Printed editions the translators used": "অনুবাদকদের ব্যবহৃত মুদ্রিত সংস্করণ",
   "On the desks of the six companies at Westminster, Oxford and Cambridge": "Westminster, Oxford ও Cambridge-এ ছয় দলের টেবিলে",
   "Bomberg, 1524–25": "Bomberg, 1524–25",
-  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.": "Targum-সহ মাসোরেটিক পাঠের Jacob ben Chayyim-এর সংস্করণ: তখনকার প্রামাণিক হিব্রু বাইবেল।",
-  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.": "অনুবাদকদের কাজ করা হিব্রু পাঠ: KJV-এর পুরোনো নিয়ম এই সংস্করণের অনুবাদ বা এর পুনর্মুদ্রণের অনুবাদ।",
+  "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
+    "Targum-সহ মাসোরেটিক পাঠের Jacob ben Chayyim-এর সংস্করণ: তখনকার প্রামাণিক হিব্রু বাইবেল।",
+  "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
+    "অনুবাদকদের কাজ করা হিব্রু পাঠ: KJV-এর পুরোনো নিয়ম এই সংস্করণের অনুবাদ বা এর পুনর্মুদ্রণের অনুবাদ।",
   "The same Masoretic text from the Leningrad and Aleppo Codices.": "Leningrad ও Aleppo Codex থেকে একই মাসোরেটিক পাঠ।",
   "Alcalá, 1514–17": "Alcalá, 1514–17",
-  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.": "হিব্রু, গ্রিক, লাতিন ও আরামীয় পাশাপাশি কলামে; প্রথম মুদ্রিত গ্রিক নতুন নিয়ম।",
-  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.": "অনুবাদকদের টেবিলের একটি রেফারেন্স সংস্করণ: এর সমান্তরাল কলামে তাঁরা কোনো অংশের হিব্রু, গ্রিক ও লাতিন পাঠ তুলনা করতে পারতেন।",
+  "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
+    "হিব্রু, গ্রিক, লাতিন ও আরামীয় পাশাপাশি কলামে; প্রথম মুদ্রিত গ্রিক নতুন নিয়ম।",
+  "One of the reference editions on the translators' desks: its parallel columns let them compare the Hebrew, Greek and Latin readings of a passage.":
+    "অনুবাদকদের টেবিলের একটি রেফারেন্স সংস্করণ: এর সমান্তরাল কলামে তাঁরা কোনো অংশের হিব্রু, গ্রিক ও লাতিন পাঠ তুলনা করতে পারতেন।",
   "Plantin, 1569–72": "Plantin, 1569–72",
   "Hebrew, Greek, Latin, the Targums and the Syriac New Testament.": "হিব্রু, গ্রিক, লাতিন, Targum এবং সিরীয় নতুন নিয়ম।",
-  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.": "হিব্রু ও গ্রিকের পাশে অনুবাদকদের সিরীয় নতুন নিয়ম ও Targum দিয়েছে, সঙ্গে শব্দে শব্দে লাতিন, যা অর্থ বুঝতে সাহায্য করেছে।",
-  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.": "প্রথম প্রকাশিত গ্রিক নতুন নিয়ম, প্রায় সাতটি পরবর্তী কালের বাইজেন্টাইন পাণ্ডুলিপি থেকে; Textus Receptus-এর মূল।",
-  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.": "KJV-এর নতুন নিয়ম যে গ্রিক পাঠ অনুসরণ করে, তার সূচনা; Acts 8:37-এর মতো পাঠ এবং প্রকাশিত বাক্যের শেষ আয়াতগুলো তাঁর মাধ্যমে KJV-তে পৌঁছেছে।",
+  "Gave the translators the Syriac New Testament and the Targums beside the Hebrew and Greek, with a word-for-word Latin that helped with the sense.":
+    "হিব্রু ও গ্রিকের পাশে অনুবাদকদের সিরীয় নতুন নিয়ম ও Targum দিয়েছে, সঙ্গে শব্দে শব্দে লাতিন, যা অর্থ বুঝতে সাহায্য করেছে।",
+  "The first published Greek New Testament, from about seven late Byzantine manuscripts; the root of the Textus Receptus.":
+    "প্রথম প্রকাশিত গ্রিক নতুন নিয়ম, প্রায় সাতটি পরবর্তী কালের বাইজেন্টাইন পাণ্ডুলিপি থেকে; Textus Receptus-এর মূল।",
+  "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
+    "KJV-এর নতুন নিয়ম যে গ্রিক পাঠ অনুসরণ করে, তার সূচনা; Acts 8:37-এর মতো পাঠ এবং প্রকাশিত বাক্যের শেষ আয়াতগুলো তাঁর মাধ্যমে KJV-তে পৌঁছেছে।",
   "Stephanus' 1550 text, built on Erasmus'.": "Erasmus-এর উপর ভিত্তি করে Stephanus-এর 1550 পাঠ।",
-  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.": "অন্য পাণ্ডুলিপির পাঠসহ Erasmus-এর পাঠের Robert Estienne-এর সংস্করণ: Textus Receptus।",
-  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.": "তাঁর 1550 সংস্করণ হলো Textus Receptus-এর সেই রূপ, যার সঙ্গে KJV-কে সবচেয়ে বেশি তুলনা করা হয়, এবং তাঁর 1551 সংস্করণ নতুন নিয়মকে KJV-এর ব্যবহৃত আয়াত-সংখ্যা দিয়েছে।",
-  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.": "Theodore Beza-র Textus Receptus সংশোধন, অনুবাদকদের প্রধান গ্রিক পাঠ।",
-  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.": "KJV যে গ্রিক পাঠ সবচেয়ে ঘনিষ্ঠভাবে অনুসরণ করে: Beza ও Stephanus আলাদা হলে KJV সাধারণত Beza-র সঙ্গে যায়।",
-  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.": "KJV-এর গ্রিকের Scrivener-কৃত 1894 পুনর্গঠন (TR+-এ ভিন্নপাঠ হিসেবে, আর INT+-এ σ হিসেবে দেখানো) যেখানে KJV Beza-কে অনুসরণ করে, সেখানে Beza-কে অনুসরণ করে।",
-  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.": "হিব্রু থেকে একটি প্রোটেস্ট্যান্ট লাতিন অনুবাদ, সঙ্গে সিরীয় নতুন নিয়মের Tremellius-কৃত লাতিন।",
-  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.": "পুরোনো নিয়মের জন্য দেখা হয়েছে, বিশেষ করে কঠিন হিব্রুর এর লাতিন; KJV-এর কিছু শব্দ এর অর্থ অনুসরণ করে।",
+  "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
+    "অন্য পাণ্ডুলিপির পাঠসহ Erasmus-এর পাঠের Robert Estienne-এর সংস্করণ: Textus Receptus।",
+  "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
+    "তাঁর 1550 সংস্করণ হলো Textus Receptus-এর সেই রূপ, যার সঙ্গে KJV-কে সবচেয়ে বেশি তুলনা করা হয়, এবং তাঁর 1551 সংস্করণ নতুন নিয়মকে KJV-এর ব্যবহৃত আয়াত-সংখ্যা দিয়েছে।",
+  "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
+    "Theodore Beza-র Textus Receptus সংশোধন, অনুবাদকদের প্রধান গ্রিক পাঠ।",
+  "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
+    "KJV যে গ্রিক পাঠ সবচেয়ে ঘনিষ্ঠভাবে অনুসরণ করে: Beza ও Stephanus আলাদা হলে KJV সাধারণত Beza-র সঙ্গে যায়।",
+  "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
+    "KJV-এর গ্রিকের Scrivener-কৃত 1894 পুনর্গঠন (TR+-এ ভিন্নপাঠ হিসেবে, আর INT+-এ σ হিসেবে দেখানো) যেখানে KJV Beza-কে অনুসরণ করে, সেখানে Beza-কে অনুসরণ করে।",
+  "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
+    "হিব্রু থেকে একটি প্রোটেস্ট্যান্ট লাতিন অনুবাদ, সঙ্গে সিরীয় নতুন নিয়মের Tremellius-কৃত লাতিন।",
+  "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
+    "পুরোনো নিয়মের জন্য দেখা হয়েছে, বিশেষ করে কঠিন হিব্রুর এর লাতিন; KJV-এর কিছু শব্দ এর অর্থ অনুসরণ করে।",
   "Rome, 1587": "Rome, 1587",
   "The Septuagint printed from Codex Vaticanus.": "Codex Vaticanus থেকে ছাপা Septuagint।",
-  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.": "তখনকার প্রামাণিক মুদ্রিত Septuagint, গ্রিক পুরোনো নিয়মকে হিব্রুর সঙ্গে তুলনা করতে ব্যবহৃত।",
-  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.": "Brenton-এর ইংরেজি (1844) Sixtine থেকে নেমে আসা একটি পাঠের অনুবাদ; Rahlfs-এর গ্রিকও (1935) মূলত Vaticanus-এর উপর দাঁড়িয়ে।",
+  "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
+    "তখনকার প্রামাণিক মুদ্রিত Septuagint, গ্রিক পুরোনো নিয়মকে হিব্রুর সঙ্গে তুলনা করতে ব্যবহৃত।",
+  "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
+    "Brenton-এর ইংরেজি (1844) Sixtine থেকে নেমে আসা একটি পাঠের অনুবাদ; Rahlfs-এর গ্রিকও (1935) মূলত Vaticanus-এর উপর দাঁড়িয়ে।",
   "The Vulgate as revised under Pope Clement VIII.": "পোপ Clement VIII-এর অধীনে সংশোধিত Vulgate।",
-  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.": "অনুবাদকদের জানা Vulgate (1592), এবং তাঁদের দেখা Rheims নতুন নিয়মের পেছনের লাতিন।",
+  "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
+    "অনুবাদকদের জানা Vulgate (1592), এবং তাঁদের দেখা Rheims নতুন নিয়মের পেছনের লাতিন।",
   "A modern critical edition of the Vulgate, not the Clementine.": "Vulgate-এর একটি আধুনিক সমালোচনামূলক সংস্করণ, Clementine নয়।",
   "English Bibles before it": "এর আগের ইংরেজি বাইবেল",
-  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”": "নিয়ম 1: Bishops' Bible অনুসরণ করুন, “যতটা কম বদলানো যায়, মূলের সত্য যতটা অনুমতি দেয়”",
+  "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
+    "নিয়ম 1: Bishops' Bible অনুসরণ করুন, “যতটা কম বদলানো যায়, মূলের সত্য যতটা অনুমতি দেয়”",
   "NT 1526, Pentateuch 1530": "নতুন নিয়ম 1526, পঞ্চপুস্তক 1530",
-  "The first English New Testament from the Greek; much of the KJV's wording is his.": "গ্রিক থেকে প্রথম ইংরেজি নতুন নিয়ম; KJV-এর শব্দের অনেকটাই তাঁর।",
-  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.": "KJV-এর প্রধান ইংরেজি উৎস: সাধারণ অনুমানে এর নতুন নিয়মের শব্দের 80%-এরও বেশি Tyndale-এর, আর Pentateuch-এরও অনেকটা।",
-  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.": "প্রথম সম্পূর্ণ মুদ্রিত ইংরেজি বাইবেল, মূলত Tyndale, লাতিন ও Luther থেকে।",
-  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.": "KJV-কে অনেক বাক্যাংশ দিয়েছে, এবং Tyndale যে পুরোনো নিয়মের পুস্তকগুলো অনুবাদ করে যেতে পারেননি সেগুলো সম্পূর্ণ করেছে।",
+  "The first English New Testament from the Greek; much of the KJV's wording is his.":
+    "গ্রিক থেকে প্রথম ইংরেজি নতুন নিয়ম; KJV-এর শব্দের অনেকটাই তাঁর।",
+  "The KJV's chief English source: by common estimates over 80% of its New Testament wording is Tyndale's, and much of its Pentateuch.":
+    "KJV-এর প্রধান ইংরেজি উৎস: সাধারণ অনুমানে এর নতুন নিয়মের শব্দের 80%-এরও বেশি Tyndale-এর, আর Pentateuch-এরও অনেকটা।",
+  "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
+    "প্রথম সম্পূর্ণ মুদ্রিত ইংরেজি বাইবেল, মূলত Tyndale, লাতিন ও Luther থেকে।",
+  "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
+    "KJV-কে অনেক বাক্যাংশ দিয়েছে, এবং Tyndale যে পুরোনো নিয়মের পুস্তকগুলো অনুবাদ করে যেতে পারেননি সেগুলো সম্পূর্ণ করেছে।",
   "Tyndale's work completed with Coverdale's, by John Rogers.": "Coverdale-এর কাজের সঙ্গে যুক্ত করে John Rogers-এর সম্পূর্ণ করা Tyndale-এর কাজ।",
-  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.": "Tyndale-এর পুরোনো নিয়মের পুস্তকগুলো (Genesis থেকে 2 Chronicles) সেই ইংরেজি বাইবেল-ধারায় বহন করেছে, যা KJV পর্যন্ত গেছে।",
+  "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
+    "Tyndale-এর পুরোনো নিয়মের পুস্তকগুলো (Genesis থেকে 2 Chronicles) সেই ইংরেজি বাইবেল-ধারায় বহন করেছে, যা KJV পর্যন্ত গেছে।",
   "The first English Bible authorised for the churches.": "মণ্ডলীগুলোর জন্য অনুমোদিত প্রথম ইংরেজি বাইবেল।",
-  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.": "সরকারি মণ্ডলী-বাইবেলের সেই ধারা শুরু করে, যা Bishops' Bible এবং পরে KJV চালিয়ে নিয়েছে।",
-  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.": "সংস্কারকদের বাইবেল, টীকাসহ; হিব্রু ও Beza-র গ্রিক থেকে। Shakespeare-এর ও Pilgrim-দের বাইবেল।",
-  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.": "KJV আংশিকভাবে এটিকে প্রতিস্থাপনের জন্যই তৈরি হয়েছিল। অনুবাদকেরা এর পাণ্ডিত্য ও শব্দচয়ন থেকে প্রচুর নিয়েছেন, কিন্তু এর টীকা বাদ দিয়েছেন।",
+  "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
+    "সরকারি মণ্ডলী-বাইবেলের সেই ধারা শুরু করে, যা Bishops' Bible এবং পরে KJV চালিয়ে নিয়েছে।",
+  "The Reformers' Bible, with notes; from the Hebrew and Beza's Greek. Shakespeare's and the Pilgrims' Bible.":
+    "সংস্কারকদের বাইবেল, টীকাসহ; হিব্রু ও Beza-র গ্রিক থেকে। Shakespeare-এর ও Pilgrim-দের বাইবেল।",
+  "The KJV was meant partly to replace it. The translators drew heavily on its scholarship and wording, but left out its notes.":
+    "KJV আংশিকভাবে এটিকে প্রতিস্থাপনের জন্যই তৈরি হয়েছিল। অনুবাদকেরা এর পাণ্ডিত্য ও শব্দচয়ন থেকে প্রচুর নিয়েছেন, কিন্তু এর টীকা বাদ দিয়েছেন।",
   "1568; 1602 edition": "1568; 1602 সংস্করণ",
-  "The official English Bible; the 1602 printing was the base text the translators revised.": "সরকারি ইংরেজি বাইবেল; 1602-এর মুদ্রণ ছিল সেই ভিত্তি-পাঠ, যা অনুবাদকেরা সংশোধন করেছেন।",
-  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.": "KJV আনুষ্ঠানিকভাবে এর একটি সংশোধন: অনুবাদকদের নিয়ম তাঁদের এটি অনুসরণ করতে এবং মূল দাবি করলেই কেবল বদলাতে বলেছিল।",
-  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.": "Vulgate থেকে ক্যাথলিক ইংরেজি নতুন নিয়ম; অনুবাদকেরা এর কিছু শব্দ ধার নিয়েছেন।",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.": "একটি ক্যাথলিক প্রতিদ্বন্দ্বী, তবু অনুবাদকেরা এটি দেখেছেন এবং এর লাতিন-জাত কিছু শব্দ নিয়েছেন।",
+  "The official English Bible; the 1602 printing was the base text the translators revised.":
+    "সরকারি ইংরেজি বাইবেল; 1602-এর মুদ্রণ ছিল সেই ভিত্তি-পাঠ, যা অনুবাদকেরা সংশোধন করেছেন।",
+  "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
+    "KJV আনুষ্ঠানিকভাবে এর একটি সংশোধন: অনুবাদকদের নিয়ম তাঁদের এটি অনুসরণ করতে এবং মূল দাবি করলেই কেবল বদলাতে বলেছিল।",
+  "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
+    "Vulgate থেকে ক্যাথলিক ইংরেজি নতুন নিয়ম; অনুবাদকেরা এর কিছু শব্দ ধার নিয়েছেন।",
+  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+    "একটি ক্যাথলিক প্রতিদ্বন্দ্বী, তবু অনুবাদকেরা এটি দেখেছেন এবং এর লাতিন-জাত কিছু শব্দ নিয়েছেন।",
   "Challoner's 1750 revision of the Douay-Rheims.": "Douay-Rheims-এর Challoner-কৃত 1750 সংশোধন।",
   "The KJV kept": "KJV যা রেখেছে",
   "Its Hebrew and Greek kept, its English brought up to date": "এর হিব্রু ও গ্রিক রাখা হয়েছে, ইংরেজি হালনাগাদ করা হয়েছে",
-  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.": "Noah Webster-এর KJV-এর হালকা সংশোধন, যে শব্দের অর্থ বদলে গেছে সেগুলোকে তাঁর সময়ের ইংরেজিতে বসানো।",
-  "Keeps the KJV's text, changing only the words that had become obscure or misleading.": "KJV-এর পাঠ রাখে, শুধু যে শব্দ দুর্বোধ্য বা বিভ্রান্তিকর হয়ে গিয়েছিল সেগুলো বদলায়।",
+  "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
+    "Noah Webster-এর KJV-এর হালকা সংশোধন, যে শব্দের অর্থ বদলে গেছে সেগুলোকে তাঁর সময়ের ইংরেজিতে বসানো।",
+  "Keeps the KJV's text, changing only the words that had become obscure or misleading.":
+    "KJV-এর পাঠ রাখে, শুধু যে শব্দ দুর্বোধ্য বা বিভ্রান্তিকর হয়ে গিয়েছিল সেগুলো বদলায়।",
   "Jay P. Green's KJV in modern English, from the same Hebrew and Greek.": "Jay P. Green-এর আধুনিক ইংরেজিতে KJV, একই হিব্রু ও গ্রিক থেকে।",
-  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.": "আধুনিক ইংরেজিতে KJV-এর ইংরেজি আনার সময় এর অন্তর্নিহিত পাঠ (Textus Receptus ও মাসোরেটিক) রাখে।",
+  "Keeps the KJV's underlying texts (the Textus Receptus and the Masoretic) while modernising its English.":
+    "আধুনিক ইংরেজিতে KJV-এর ইংরেজি আনার সময় এর অন্তর্নিহিত পাঠ (Textus Receptus ও মাসোরেটিক) রাখে।",
   "The KJV in modern English, from the same Hebrew and Greek.": "আধুনিক ইংরেজিতে KJV, একই হিব্রু ও গ্রিক থেকে।",
-  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.": "KJV-এরই একটি সংশোধন: একই হিব্রু ও গ্রিক, একই কাঠামো, অন্য পাঠের ভিন্নপাঠ মার্জিনে টীকাসহ।",
-  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.": "যে শব্দ আর বোঝা যায় না সেগুলো বদলে নেওয়া KJV, Webster-এর অভিধানের সঙ্গে মিলিয়ে দেখা; বাকি শব্দচয়ন একই।",
+  "A revision of the KJV itself: same Hebrew and Greek, same structure, with other texts' readings noted in the margin.":
+    "KJV-এরই একটি সংশোধন: একই হিব্রু ও গ্রিক, একই কাঠামো, অন্য পাঠের ভিন্নপাঠ মার্জিনে টীকাসহ।",
+  "The KJV with the words no longer understood replaced, checked against Webster's dictionary; its wording otherwise kept.":
+    "যে শব্দ আর বোঝা যায় না সেগুলো বদলে নেওয়া KJV, Webster-এর অভিধানের সঙ্গে মিলিয়ে দেখা; বাকি শব্দচয়ন একই।",
   "Keeps the KJV's text and its Textus Receptus, changing only obsolete words.": "KJV-এর পাঠ ও এর Textus Receptus রাখে, শুধু অচল শব্দ বদলায়।",
-  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.": "KJV-এর ঐতিহ্যে যাজক ও পণ্ডিতদের অনুবাদ, Textus Receptus ও মাসোরেটিক পাঠ থেকে।",
-  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.": "একটি নতুন অনুবাদ যা KJV-এর হিব্রু ও গ্রিক এবং এর আনুষ্ঠানিক শৈলীর অনেকটাই রাখে।",
+  "Translated by chaplains and scholars in the KJV's tradition, from the Textus Receptus and the Masoretic text.":
+    "KJV-এর ঐতিহ্যে যাজক ও পণ্ডিতদের অনুবাদ, Textus Receptus ও মাসোরেটিক পাঠ থেকে।",
+  "A new translation that keeps the KJV's Hebrew and Greek and much of its formal style.":
+    "একটি নতুন অনুবাদ যা KJV-এর হিব্রু ও গ্রিক এবং এর আনুষ্ঠানিক শৈলীর অনেকটাই রাখে।",
   "The revision line": "সংশোধনের ধারা",
   "Each revising the one before it, from older Greek manuscripts": "প্রতিটি তার আগেরটির সংশোধন, আরও প্রাচীন গ্রিক পাণ্ডুলিপি থেকে",
-  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).": "KJV-এর সরকারি ব্রিটিশ সংশোধন, আরও প্রাচীন গ্রিক পাণ্ডুলিপি থেকে (Westcott ও Hort-এর পাঠ)।",
-  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.": "KJV-এর প্রথম সরকারি সংশোধন। এর নতুন নিয়ম প্রাচীনতর পাণ্ডুলিপি অনুসরণ করে বহু পাঠ বদলেছে, তাই এটি Textus Receptus থেকে সরে গেছে।",
-  "The Revised Version's American edition, as literal as English allows.": "Revised Version-এর আমেরিকান সংস্করণ, ইংরেজি যতটা অনুমতি দেয় ততটা আক্ষরিক।",
-  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.": "KJV-এর সংশোধনকে আমেরিকান ব্যবহারে এনেছে, এবং RSV, NASB, WEB ও Living Bible-এর পূর্বসূরি।",
+  "The official British revision of the KJV, from older Greek manuscripts (Westcott and Hort's text).":
+    "KJV-এর সরকারি ব্রিটিশ সংশোধন, আরও প্রাচীন গ্রিক পাণ্ডুলিপি থেকে (Westcott ও Hort-এর পাঠ)।",
+  "The first official revision of the KJV. Its New Testament changed many readings to follow older manuscripts, so it departs from the Textus Receptus.":
+    "KJV-এর প্রথম সরকারি সংশোধন। এর নতুন নিয়ম প্রাচীনতর পাণ্ডুলিপি অনুসরণ করে বহু পাঠ বদলেছে, তাই এটি Textus Receptus থেকে সরে গেছে।",
+  "The Revised Version's American edition, as literal as English allows.":
+    "Revised Version-এর আমেরিকান সংস্করণ, ইংরেজি যতটা অনুমতি দেয় ততটা আক্ষরিক।",
+  "Carries the KJV's revision into American usage, and is the ancestor of the RSV, NASB, WEB and the Living Bible.":
+    "KJV-এর সংশোধনকে আমেরিকান ব্যবহারে এনেছে, এবং RSV, NASB, WEB ও Living Bible-এর পূর্বসূরি।",
   "The ASV revised into modern English.": "আধুনিক ইংরেজিতে সংশোধিত ASV।",
-  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.": "আধুনিক ইংরেজিতে KJV-এর সংশোধন-ধারা চালিয়ে যায়, ASV ও RV-এর মাধ্যমে।",
-  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.": "একটি বিভিন্ন-মণ্ডলীর কমিটির সংশোধিত RSV, Dead Sea Scrolls-এর পাঠ ও মানুষের জন্য অন্তর্ভুক্তিমূলক ভাষাসহ।",
-  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.": "RSV-এর মাধ্যমে KJV-এর সংশোধন-ধারায়; বাইবেল-গবেষণায় সবচেয়ে বেশি ব্যবহৃত বাইবেল।",
-  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.": "সংশোধিত RSV, একটি আক্ষরিক ধারায় যা ASV ও RV হয়ে KJV পর্যন্ত পৌঁছায়।",
+  "Continues the KJV's line of revisions in modern English, through the ASV and the RV.":
+    "আধুনিক ইংরেজিতে KJV-এর সংশোধন-ধারা চালিয়ে যায়, ASV ও RV-এর মাধ্যমে।",
+  "The RSV revised by an ecumenical committee, with readings from the Dead Sea Scrolls and inclusive language for people.":
+    "একটি বিভিন্ন-মণ্ডলীর কমিটির সংশোধিত RSV, Dead Sea Scrolls-এর পাঠ ও মানুষের জন্য অন্তর্ভুক্তিমূলক ভাষাসহ।",
+  "In the KJV's line of revisions through the RSV; the Bible most used in biblical scholarship.":
+    "RSV-এর মাধ্যমে KJV-এর সংশোধন-ধারায়; বাইবেল-গবেষণায় সবচেয়ে বেশি ব্যবহৃত বাইবেল।",
+  "The RSV revised, in a literal tradition reaching back through the ASV and the RV to the KJV.":
+    "সংশোধিত RSV, একটি আক্ষরিক ধারায় যা ASV ও RV হয়ে KJV পর্যন্ত পৌঁছায়।",
   "The latest step in the KJV's line of revisions: KJV, RV, ASV, RSV, ESV.": "KJV-এর সংশোধন-ধারার সর্বশেষ ধাপ: KJV, RV, ASV, RSV, ESV।",
   "From the American Standard": "American Standard থেকে",
   "Literal Bibles revised from the ASV": "ASV থেকে সংশোধিত আক্ষরিক বাইবেল",
   "The ASV revised, keeping its word-for-word method.": "সংশোধিত ASV, এর শব্দে শব্দে পদ্ধতি রেখে।",
-  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.": "ASV-এর মাধ্যমে KJV-এর ধারায়, কিন্তু Textus Receptus-এর বদলে আধুনিক সমালোচনামূলক গ্রিক পাঠ থেকে অনুবাদ করা।",
-  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.": "আধুনিক ইংরেজিতে সংশোধিত ও পাবলিক ডোমেইনে দেওয়া ASV; এর নতুন নিয়ম Majority Text অনুসরণ করে।",
-  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.": "ASV-এর মাধ্যমে KJV-এর একটি আধুনিক উত্তরসূরি, এবং KJV-এর মতোই অবাধে অনুলিপি করার যোগ্য।",
-  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.": "The Master's Seminary-তে সংশোধিত 1995-এর NASB, যা ঐশ্বরিক নাম Yahweh দিয়েছে এবং যেখানে পারে একই শব্দকে একইভাবে অনুবাদ করেছে।",
+  "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
+    "ASV-এর মাধ্যমে KJV-এর ধারায়, কিন্তু Textus Receptus-এর বদলে আধুনিক সমালোচনামূলক গ্রিক পাঠ থেকে অনুবাদ করা।",
+  "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
+    "আধুনিক ইংরেজিতে সংশোধিত ও পাবলিক ডোমেইনে দেওয়া ASV; এর নতুন নিয়ম Majority Text অনুসরণ করে।",
+  "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.":
+    "ASV-এর মাধ্যমে KJV-এর একটি আধুনিক উত্তরসূরি, এবং KJV-এর মতোই অবাধে অনুলিপি করার যোগ্য।",
+  "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
+    "The Master's Seminary-তে সংশোধিত 1995-এর NASB, যা ঐশ্বরিক নাম Yahweh দিয়েছে এবং যেখানে পারে একই শব্দকে একইভাবে অনুবাদ করেছে।",
   "In the KJV's line through the ASV and the NASB.": "ASV ও NASB-এর মাধ্যমে KJV-এর ধারায়।",
   "Literal, made afresh": "আক্ষরিক, নতুন করে করা",
   "Word-for-word translations independent of the KJV": "KJV থেকে স্বাধীন শব্দে শব্দে অনুবাদ",
-  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.": "Robert Young-এর শব্দে শব্দে অনুবাদ, হিব্রু ও গ্রিকের কালরূপ রেখে।",
-  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.": "KJV-এর সংশোধন নয়, বরং নতুন আক্ষরিক অনুবাদ, বেশিরভাগ Textus Receptus থেকে; KJV-এর কালরূপ যাচাই করতে প্রায়ই ব্যবহৃত।",
+  "Robert Young's word-for-word translation, keeping the Hebrew and Greek tenses.":
+    "Robert Young-এর শব্দে শব্দে অনুবাদ, হিব্রু ও গ্রিকের কালরূপ রেখে।",
+  "Not a revision of the KJV but a fresh literal translation, mostly from the Textus Receptus; often used to check the KJV's tenses.":
+    "KJV-এর সংশোধন নয়, বরং নতুন আক্ষরিক অনুবাদ, বেশিরভাগ Textus Receptus থেকে; KJV-এর কালরূপ যাচাই করতে প্রায়ই ব্যবহৃত।",
   "John Nelson Darby's literal translation from the best texts of his day.": "John Nelson Darby-র তাঁর সময়ের সেরা পাঠ থেকে আক্ষরিক অনুবাদ।",
-  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.": "1800-এর দশকের সমালোচনামূলক গ্রিক পাঠ থেকে KJV-নিরপেক্ষ একটি নতুন অনুবাদ।",
+  "A fresh translation, independent of the KJV, from the critical Greek texts of the 1800s.":
+    "1800-এর দশকের সমালোচনামূলক গ্রিক পাঠ থেকে KJV-নিরপেক্ষ একটি নতুন অনুবাদ।",
   "New translations": "নতুন অনুবাদ",
-  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning": "নতুন দলগুলোর করা হিব্রু ও গ্রিক থেকে, শব্দে শব্দে ও অর্থে অর্থের মাঝামাঝি",
+  "Made from the Hebrew and Greek by new teams, between word for word and meaning for meaning":
+    "নতুন দলগুলোর করা হিব্রু ও গ্রিক থেকে, শব্দে শব্দে ও অর্থে অর্থের মাঝামাঝি",
   "A translation balancing word and meaning, made by an international team.": "একটি আন্তর্জাতিক দলের করা, শব্দ ও অর্থের ভারসাম্যের অনুবাদ।",
-  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.": "আধুনিক সমালোচনামূলক পাঠ থেকে KJV-এর ধারার বাইরে একটি নতুন অনুবাদ; KJV-এর সবচেয়ে বেশি পঠিত বিকল্প।",
+  "A new translation outside the KJV's line, from the modern critical texts; the most widely read alternative to the KJV.":
+    "আধুনিক সমালোচনামূলক পাঠ থেকে KJV-এর ধারার বাইরে একটি নতুন অনুবাদ; KJV-এর সবচেয়ে বেশি পঠিত বিকল্প।",
   "The NIV in simpler words, for young and new readers.": "তরুণ ও নতুন পাঠকদের জন্য সহজ শব্দে NIV।",
   "Simplified from the NIV, so outside the KJV's line.": "NIV থেকে সরল করা, তাই KJV-এর ধারার বাইরে।",
-  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.": "Holman Bible Publishers-এর জন্য একটি নতুন অনুবাদ, যা নির্ভুলতা ও পাঠযোগ্যতা একসঙ্গে চায়।",
-  "A new translation outside the KJV's line, from the modern critical texts.": "আধুনিক সমালোচনামূলক পাঠ থেকে KJV-এর ধারার বাইরে একটি নতুন অনুবাদ।",
-  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.": "New English Translation, প্রথমে অনলাইনে প্রকাশিত, প্রায় 60,000 অনুবাদক-টীকাসহ যা এর সিদ্ধান্তগুলো ব্যাখ্যা করে।",
-  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.": "KJV-এর ধারার বাইরে একটি নতুন অনুবাদ; এর টীকা প্রায়ই বলে কোথায় ও কেন তা পুরোনো সংস্করণ থেকে আলাদা।",
+  "A new translation for Holman Bible Publishers, aiming at accuracy and readability together.":
+    "Holman Bible Publishers-এর জন্য একটি নতুন অনুবাদ, যা নির্ভুলতা ও পাঠযোগ্যতা একসঙ্গে চায়।",
+  "A new translation outside the KJV's line, from the modern critical texts.":
+    "আধুনিক সমালোচনামূলক পাঠ থেকে KJV-এর ধারার বাইরে একটি নতুন অনুবাদ।",
+  "The New English Translation, first published online, with some 60,000 translators' notes explaining its choices.":
+    "New English Translation, প্রথমে অনলাইনে প্রকাশিত, প্রায় 60,000 অনুবাদক-টীকাসহ যা এর সিদ্ধান্তগুলো ব্যাখ্যা করে।",
+  "A new translation outside the KJV's line; its notes often say where and why it differs from older versions.":
+    "KJV-এর ধারার বাইরে একটি নতুন অনুবাদ; এর টীকা প্রায়ই বলে কোথায় ও কেন তা পুরোনো সংস্করণ থেকে আলাদা।",
   "A new translation using recent manuscript finds.": "সাম্প্রতিক পাণ্ডুলিপি-আবিষ্কার কাজে লাগানো একটি নতুন অনুবাদ।",
-  "A translation of the original languages, put into the public domain in 2023.": "মূল ভাষাগুলো থেকে একটি অনুবাদ, 2023 সালে পাবলিক ডোমেইনে দেওয়া।",
-  "A new translation outside the KJV's line; its Greek is close to the modern critical text.": "KJV-এর ধারার বাইরে একটি নতুন অনুবাদ; এর গ্রিক আধুনিক সমালোচনামূলক পাঠের কাছাকাছি।",
+  "A translation of the original languages, put into the public domain in 2023.":
+    "মূল ভাষাগুলো থেকে একটি অনুবাদ, 2023 সালে পাবলিক ডোমেইনে দেওয়া।",
+  "A new translation outside the KJV's line; its Greek is close to the modern critical text.":
+    "KJV-এর ধারার বাইরে একটি নতুন অনুবাদ; এর গ্রিক আধুনিক সমালোচনামূলক পাঠের কাছাকাছি।",
   "The HCSB revised and renamed.": "সংশোধিত ও নতুন নামের HCSB।",
   "A revision of the HCSB, outside the KJV's line.": "HCSB-এর একটি সংশোধন, KJV-এর ধারার বাইরে।",
   "Plain English": "সহজ ইংরেজি",
   "Translated for meaning, in everyday words": "অর্থের জন্য অনুবাদ, দৈনন্দিন শব্দে",
-  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.": "Kenneth Taylor-এর American Standard Version-এর ভাবানুবাদ, নিজের সন্তানদের জন্য শুরু করা।",
+  "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
+    "Kenneth Taylor-এর American Standard Version-এর ভাবানুবাদ, নিজের সন্তানদের জন্য শুরু করা।",
   "A paraphrase of the ASV, so a distant descendant of the KJV's line.": "ASV-এর ভাবানুবাদ, তাই KJV-এর ধারার দূরবর্তী উত্তরসূরি।",
   "A meaning-for-meaning translation in plain, everyday English.": "সহজ, দৈনন্দিন ইংরেজিতে অর্থে অর্থে অনুবাদ।",
-  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.": "KJV-এর ঐতিহ্য থেকে সরে এসে প্রতিটি অংশের অর্থ অনুবাদ করে, শব্দে শব্দে নয়।",
-  "Plain English written to be read aloud and understood at a first hearing.": "সহজ ইংরেজি, যা জোরে পড়ার জন্য লেখা এবং প্রথম শোনাতেই বোঝা যায়।",
-  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.": "KJV-এর ধারার বাইরে; শোনা ও বোঝার জন্য লেখা, শব্দে শব্দে অধ্যয়নের জন্য নয়।",
-  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.": "প্রায় 90 জন পণ্ডিতের হিব্রু ও গ্রিক থেকে নতুন করে অনুবাদ করা Living Bible।",
-  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.": "Living Bible-এর ASV-ভাবানুবাদ থেকে বেড়ে উঠেছে, কিন্তু এটি মূল ভাষাগুলো থেকে অনুবাদ।",
-  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.": "Eugene Peterson-এর বাইবেলকে দৈনন্দিন আমেরিকান কথ্য বাগ্ধারায় রূপ দেওয়া।",
-  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.": "হিব্রু ও গ্রিক থেকে একটি ভাবানুবাদ, KJV-এর শব্দে শব্দে পদ্ধতি থেকে একটি ইংরেজি বাইবেল যতটা দূরে যেতে পারে ততটা।",
+  "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
+    "KJV-এর ঐতিহ্য থেকে সরে এসে প্রতিটি অংশের অর্থ অনুবাদ করে, শব্দে শব্দে নয়।",
+  "Plain English written to be read aloud and understood at a first hearing.":
+    "সহজ ইংরেজি, যা জোরে পড়ার জন্য লেখা এবং প্রথম শোনাতেই বোঝা যায়।",
+  "Outside the KJV's line; written to be heard and understood rather than for word-for-word study.":
+    "KJV-এর ধারার বাইরে; শোনা ও বোঝার জন্য লেখা, শব্দে শব্দে অধ্যয়নের জন্য নয়।",
+  "The Living Bible translated afresh from the Hebrew and Greek by some 90 scholars.":
+    "প্রায় 90 জন পণ্ডিতের হিব্রু ও গ্রিক থেকে নতুন করে অনুবাদ করা Living Bible।",
+  "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
+    "Living Bible-এর ASV-ভাবানুবাদ থেকে বেড়ে উঠেছে, কিন্তু এটি মূল ভাষাগুলো থেকে অনুবাদ।",
+  "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
+    "Eugene Peterson-এর বাইবেলকে দৈনন্দিন আমেরিকান কথ্য বাগ্ধারায় রূপ দেওয়া।",
+  "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
+    "হিব্রু ও গ্রিক থেকে একটি ভাবানুবাদ, KJV-এর শব্দে শব্দে পদ্ধতি থেকে একটি ইংরেজি বাইবেল যতটা দূরে যেতে পারে ততটা।",
   "1611 (text of 1769)": "1611 (1769-এর পাঠ)",
-  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.": "উপরের সংস্করণগুলো থেকে, 1604–1611 সালে ছয় দলে প্রায় 47 জন পণ্ডিতের করা।",
-  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.": "Church of England-এর Authorised Version। আজ যে পাঠ পড়া হয় তা Benjamin Blayney-র 1769-এর Oxford সংস্করণ, যা 1611-এর বানান আধুনিক করেছে এবং মুদ্রণের ভুল সংশোধন করেছে।",
+  "Made by about 47 scholars in six companies, 1604–1611, from the editions above.":
+    "উপরের সংস্করণগুলো থেকে, 1604–1611 সালে ছয় দলে প্রায় 47 জন পণ্ডিতের করা।",
+  "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
+    "Church of England-এর Authorised Version। আজ যে পাঠ পড়া হয় তা Benjamin Blayney-র 1769-এর Oxford সংস্করণ, যা 1611-এর বানান আধুনিক করেছে এবং মুদ্রণের ভুল সংশোধন করেছে।",
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, KJV যে গ্রিক অনুসরণ করে",
   "Majority Text, the Greek as most manuscripts give it": "Majority Text, বেশিরভাগ পাণ্ডুলিপিতে যেমন আছে সেই গ্রিক",
   "the modern critical text, from the oldest manuscripts": "আধুনিক সমালোচনামূলক পাঠ, প্রাচীনতম পাণ্ডুলিপি থেকে",
@@ -1532,13 +1609,18 @@ const bn: Record<keyof typeof en, Entry> = {
   "{n} from {source}": "{source} থেকে {n}টি",
   "Background before I read {ref}": "{ref} পড়ার আগে পটভূমি",
   "What to look for in {ref}": "{ref}-এ কী খেয়াল করব",
-  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.": "বানান সহ, এই Mac-এ Harper-র দ্বারা: নীল আন্ডারলাইন, আর ক্লিক করলে ব্যাখ্যা।",
+  "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
+    "বানান সহ, এই Mac-এ Harper-র দ্বারা: নীল আন্ডারলাইন, আর ক্লিক করলে ব্যাখ্যা।",
   "Bookmark this chapter": "এই অধ্যায় বুকমার্ক করুন",
   "Bookmark this reading": "এই পাঠ বুকমার্ক করুন",
-  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.": "এই কম্পিউটারে কোনো হিব্রু কণ্ঠস্বর নেই, তাই হিব্রু ও সিরিয়াক আপনার ইংরেজি কণ্ঠস্বরে পড়া হয়।",
-  "This computer has no Greek voice, so Greek is read in your English voice.": "এই কম্পিউটারে কোনো গ্রিক কণ্ঠস্বর নেই, তাই গ্রিক আপনার ইংরেজি কণ্ঠস্বরে পড়া হয়।",
-  "This computer has no Italian voice, so Latin is read in your English voice.": "এই কম্পিউটারে কোনো ইতালীয় কণ্ঠস্বর নেই, তাই ল্যাটিন আপনার ইংরেজি কণ্ঠস্বরে পড়া হয়।",
-  "Or download a natural one under Natural offline voices in Settings › Listening.": "অথবা সেটিংস › শোনা-তে প্রাকৃতিক অফলাইন কণ্ঠস্বর থেকে একটি প্রাকৃতিক কণ্ঠস্বর ডাউনলোড করুন।",
+  "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
+    "এই কম্পিউটারে কোনো হিব্রু কণ্ঠস্বর নেই, তাই হিব্রু ও সিরিয়াক আপনার ইংরেজি কণ্ঠস্বরে পড়া হয়।",
+  "This computer has no Greek voice, so Greek is read in your English voice.":
+    "এই কম্পিউটারে কোনো গ্রিক কণ্ঠস্বর নেই, তাই গ্রিক আপনার ইংরেজি কণ্ঠস্বরে পড়া হয়।",
+  "This computer has no Italian voice, so Latin is read in your English voice.":
+    "এই কম্পিউটারে কোনো ইতালীয় কণ্ঠস্বর নেই, তাই ল্যাটিন আপনার ইংরেজি কণ্ঠস্বরে পড়া হয়।",
+  "Or download a natural one under Natural offline voices in Settings › Listening.":
+    "অথবা সেটিংস › শোনা-তে প্রাকৃতিক অফলাইন কণ্ঠস্বর থেকে একটি প্রাকৃতিক কণ্ঠস্বর ডাউনলোড করুন।",
   "Delete all {n} chat?": { one: "সব {n}টি চ্যাট মুছে ফেলবেন?", other: "সব {n}টি চ্যাট মুছে ফেলবেন?" },
   "Delete the chat “{title}”?": "“{title}” চ্যাট মুছে ফেলবেন?",
   "Delete the Recent list?": "সাম্প্রতিক তালিকা মুছে ফেলবেন?",
@@ -1559,15 +1641,19 @@ const bn: Record<keyof typeof en, Entry> = {
   "About this devotional: its edition, source and terms": "এই আধ্যাত্মিক পাঠ সম্পর্কে: এর সংস্করণ, উৎস ও শর্ত",
   "Ask about this chapter, answered from the book": "এই অধ্যায় সম্পর্কে জিজ্ঞেস করুন, উত্তর বই থেকে",
   "Ask about this reading, answered from the book": "এই পাঠ সম্পর্কে জিজ্ঞেস করুন, উত্তর বই থেকে",
-  "Ask anything about {what}. The chapter goes with the question, and the model can search the rest of {book}{charts} when it needs to.": "{what} সম্পর্কে যেকিছু জিজ্ঞেস করুন। অধ্যায়টি প্রশ্নের সাথে যায়, আর দরকার হলে মডেল {book}-এর বাকি অংশ{charts} খুঁজে দেখতে পারে।",
-  "Ask anything about {what}. The reading goes with the question, and the model can search the rest of {book}{charts} when it needs to.": "{what} সম্পর্কে যেকিছু জিজ্ঞেস করুন। পাঠটি প্রশ্নের সাথে যায়, আর দরকার হলে মডেল {book}-এর বাকি অংশ{charts} খুঁজে দেখতে পারে।",
+  "Ask anything about {what}. The chapter goes with the question, and the model can search the rest of {book}{charts} when it needs to.":
+    "{what} সম্পর্কে যেকিছু জিজ্ঞেস করুন। অধ্যায়টি প্রশ্নের সাথে যায়, আর দরকার হলে মডেল {book}-এর বাকি অংশ{charts} খুঁজে দেখতে পারে।",
+  "Ask anything about {what}. The reading goes with the question, and the model can search the rest of {book}{charts} when it needs to.":
+    "{what} সম্পর্কে যেকিছু জিজ্ঞেস করুন। পাঠটি প্রশ্নের সাথে যায়, আর দরকার হলে মডেল {book}-এর বাকি অংশ{charts} খুঁজে দেখতে পারে।",
   "New note on this chapter": "এই অধ্যায় নিয়ে নতুন লেখা",
   "New note on this reading": "এই পাঠ নিয়ে নতুন লেখা",
   "Next reading (→)": "পরের পাঠ (→)",
   "Next chapter: {title} (→)": "পরের অধ্যায়: {title} (→)",
   "Next reading: {title} (→)": "পরের পাঠ: {title} (→)",
-  "No journal entries on this chapter yet. Select a paragraph and choose Note, or start one here.": "এই অধ্যায় নিয়ে এখনও কোনো দৈনন্দিন লেখা নেই। একটি অনুচ্ছেদ বেছে 'নোট' বাছুন, অথবা এখানেই শুরু করুন।",
-  "No journal entries on this reading yet. Select a paragraph and choose Note, or start one here.": "এই পাঠ নিয়ে এখনও কোনো দৈনন্দিন লেখা নেই। একটি অনুচ্ছেদ বেছে 'নোট' বাছুন, অথবা এখানেই শুরু করুন।",
+  "No journal entries on this chapter yet. Select a paragraph and choose Note, or start one here.":
+    "এই অধ্যায় নিয়ে এখনও কোনো দৈনন্দিন লেখা নেই। একটি অনুচ্ছেদ বেছে 'নোট' বাছুন, অথবা এখানেই শুরু করুন।",
+  "No journal entries on this reading yet. Select a paragraph and choose Note, or start one here.":
+    "এই পাঠ নিয়ে এখনও কোনো দৈনন্দিন লেখা নেই। একটি অনুচ্ছেদ বেছে 'নোট' বাছুন, অথবা এখানেই শুরু করুন।",
   "Previous reading (←)": "আগের পাঠ (←)",
   "Previous chapter: {title} (←)": "আগের অধ্যায়: {title} (←)",
   "Previous reading: {title} (←)": "আগের পাঠ: {title} (←)",
@@ -1580,6 +1666,368 @@ const bn: Record<keyof typeof en, Entry> = {
   "this chapter": "এই অধ্যায়",
   "this reading": "এই পাঠ",
   "whole reading": "সম্পূর্ণ পাঠ",
+  "A notification with the day's reading, unless you've read it already.": "দিনের পাঠসহ একটি বিজ্ঞপ্তি, যদি না আপনি আগেই পড়ে থাকেন।",
+  "A plan starts today, in the Bible you're reading. Starting one pauses the current plan; it keeps its place.":
+    "পরিকল্পনা আজই শুরু হয়, আপনি যে বাইবেল পড়ছেন তাতে। নতুন একটি শুরু করলে চলমান পরিকল্পনা বিরতিতে যায়; তার জায়গা ঠিক থাকে।",
+  "Add one in {place}.": "{place}-এ একটি যোগ করুন।",
+  "Added {name} and {other}.": "{name} ও {other} যোগ হয়েছে।",
+  "Added {name}.": "{name} যোগ হয়েছে।",
+  "Adding the module…": "মডিউল যোগ হচ্ছে…",
+  At: "সময়",
+  Automatic: "স্বয়ংক্রিয়",
+  "Bookmarks, highlights, the journal, the prayer list, reading plans and their steps, your devotional websites, Recent and your place in each book stay the same as in Two-edged Sword on your computer, whenever this device is on the same Wi-Fi.":
+    "বুকমার্ক, হাইলাইট, দৈনন্দিন লেখা, প্রার্থনার তালিকা, পাঠ পরিকল্পনা ও তাদের ধাপ, আপনার আধ্যাত্মিক ওয়েবসাইট, সাম্প্রতিক আর প্রতিটি বইয়ে আপনার পড়ার জায়গা আপনার কম্পিউটারের Two-edged Sword-এর মতোই থাকে, যখনই এই ডিভাইস একই Wi-Fi-তে থাকে।",
+  "Choose a reading plan below, and today's reading shows here each day.":
+    "নিচে একটি পাঠ পরিকল্পনা বাছুন, তাহলে প্রতিদিন আজকের পাঠ এখানে দেখা যাবে।",
+  "Choose a voice": "কণ্ঠস্বর বাছুন",
+  "Couldn't reach the computer at {host}. Check that Two-edged Sword is open on it and that both are on the same Wi-Fi.":
+    "{host}-এ কম্পিউটারে পৌঁছানো যায়নি। দেখুন তাতে Two-edged Sword খোলা আছে কি না এবং দুটিই একই Wi-Fi-তে আছে কি না।",
+  "Couldn't sync": "সিঙ্ক করা যায়নি",
+  Current: "চলমান",
+  "Delete plan": "পরিকল্পনা মুছুন",
+  "Delete “{name}” and its progress?": "“{name}” ও তার অগ্রগতি মুছবেন?",
+  "Download F. B. Meyer's notes in the Library first": "আগে লাইব্রেরিতে F. B. Meyer-এর নোট ডাউনলোড করুন",
+  "Finished. Well done! Choose a new plan under Quiet time.": "শেষ হয়েছে। খুব ভালো! নীরব সময়ে একটি নতুন পরিকল্পনা বাছুন।",
+  "First other chapter": "অন্য অধ্যায়ের প্রথমটি",
+  "Free software under the GNU General Public License, version 3 or later. Its Bibles, commentaries, dictionaries and books are in the public domain.":
+    "GNU General Public License, সংস্করণ 3 বা তার পরের অধীন ফ্রি সফটওয়্যার। এর বাইবেল, ভাষ্য, অভিধান ও বই পাবলিক ডোমেইনে আছে।",
+  "Hide options": "বিকল্প লুকান",
+  "It couldn't be copied.": "এটি কপি করা যায়নি।",
+  "Last synced with the computer {when}.": "কম্পিউটারের সঙ্গে শেষ সিঙ্ক {when}।",
+  "Last synced with {name} {when}.": "{name}-এর সঙ্গে শেষ সিঙ্ক {when}।",
+  "Looking for Two-edged Sword on this Wi-Fi…": "এই Wi-Fi-তে Two-edged Sword খোঁজা হচ্ছে…",
+  "Making the plan…": "পরিকল্পনা তৈরি হচ্ছে…",
+  "Mark {reading} read": "{reading} পড়া হিসেবে চিহ্নিত করুন",
+  "More voices can be added in the phone's {place}. Once downloaded they show here.":
+    "ফোনের {place}-এ আরও কণ্ঠস্বর যোগ করা যায়। ডাউনলোড হলে সেগুলো এখানে দেখা যাবে।",
+  "More voices can be added in the tablet's {place}. Once downloaded they show here.":
+    "ট্যাবলেটের {place}-এ আরও কণ্ঠস্বর যোগ করা যায়। ডাউনলোড হলে সেগুলো এখানে দেখা যাবে।",
+  "More voices, and better ones (Enhanced and Premium), are free in the iPad's {place} › English. Once downloaded they show here.":
+    "আরও কণ্ঠস্বর, আর আরও ভালোগুলো (Enhanced ও Premium), iPad-এর {place} › English-এ বিনামূল্যে পাওয়া যায়। ডাউনলোড হলে সেগুলো এখানে দেখা যাবে।",
+  "More voices, and better ones (Enhanced and Premium), are free in the iPhone's {place} › English. Once downloaded they show here.":
+    "আরও কণ্ঠস্বর, আর আরও ভালোগুলো (Enhanced ও Premium), iPhone-এর {place} › English-এ বিনামূল্যে পাওয়া যায়। ডাউনলোড হলে সেগুলো এখানে দেখা যাবে।",
+  "No computer found. Open Two-edged Sword on your computer, on the same Wi-Fi, then try again.":
+    "কোনো কম্পিউটার পাওয়া যায়নি। একই Wi-Fi-তে থাকা আপনার কম্পিউটারে Two-edged Sword খুলুন, তারপর আবার চেষ্টা করুন।",
+  "No voice for this language": "এই ভাষার কোনো কণ্ঠস্বর নেই",
+  "Not synced with the computer since it was paired.": "যুক্ত করার পর থেকে কম্পিউটারের সঙ্গে সিঙ্ক হয়নি।",
+  "Not synced with {name} since it was paired.": "যুক্ত করার পর থেকে {name}-এর সঙ্গে সিঙ্ক হয়নি।",
+  "On {name}, open Settings › Phones and tablets and click {button}. Enter it here:":
+    "{name}-এ সেটিংস › ফোন ও ট্যাবলেট খুলে {button}-এ ক্লিক করুন। সেটি এখানে লিখুন:",
+  "One can be downloaded in {place}.": "{place}-এ একটি ডাউনলোড করা যায়।",
+  "Open settings": "সেটিংস খুলুন",
+  "Options…": "বিকল্প…",
+  "Or enter the address the computer shows with its pairing code:": "অথবা পেয়ারিং কোডের সঙ্গে কম্পিউটার যে ঠিকানা দেখায় তা লিখুন:",
+  Pair: "যুক্ত করুন",
+  "Pair with your computer": "আপনার কম্পিউটারের সঙ্গে যুক্ত করুন",
+  "Pairing code": "পেয়ারিং কোড",
+  "Pairing…": "যুক্ত হচ্ছে…",
+  "Reminds you of your plan's reading. Choose a plan first.": "আপনার পরিকল্পনার পাঠ মনে করিয়ে দেয়। আগে একটি পরিকল্পনা বাছুন।",
+  Sample: "নমুনা",
+  "Settings › Accessibility › Spoken Content › Voices": "Settings › Accessibility › Spoken Content › Voices",
+  "Settings › Text-to-speech output › Google › Install voice data": "Settings › Text-to-speech output › Google › Install voice data",
+  "Start a plan": "পরিকল্পনা শুরু করুন",
+  "Start date": "শুরুর তারিখ",
+  "Stop syncing": "সিঙ্ক বন্ধ করুন",
+  Sync: "সিঙ্ক",
+  "Sync is now encrypted, so this device needs to be paired with the computer again: tap Pair again.":
+    "সিঙ্ক এখন এনক্রিপ্ট করা, তাই এই ডিভাইসটি আবার কম্পিউটারের সঙ্গে যুক্ত করতে হবে: আবার যুক্ত করুন-এ ট্যাপ করুন।",
+  "Sync now": "এখনই সিঙ্ক করুন",
+  "Synced ✓": "সিঙ্ক হয়েছে ✓",
+  "Syncing with {name}": "{name}-এর সঙ্গে সিঙ্ক হচ্ছে",
+  System: "সিস্টেম",
+  "Tap a voice to hear it.": "শুনতে একটি কণ্ঠস্বরে ট্যাপ করুন।",
+  "The best voice on this phone, in your own English where it has one": "এই ফোনের সেরা কণ্ঠস্বর, থাকলে আপনার নিজের ধরনের ইংরেজিতে",
+  "The best voice on this tablet, in your own English where it has one": "এই ট্যাবলেটের সেরা কণ্ঠস্বর, থাকলে আপনার নিজের ধরনের ইংরেজিতে",
+  "The computer no longer knows this device. Tap Pair again.": "কম্পিউটার এই ডিভাইসটিকে আর চেনে না। আবার যুক্ত করুন-এ ট্যাপ করুন।",
+  "The computer's address": "কম্পিউটারের ঠিকানা",
+  "The computer's answer couldn't be read.": "কম্পিউটারের উত্তর পড়া যায়নি।",
+  "The journal couldn't be read, so nothing was synced.": "দৈনন্দিন লেখা পড়া যায়নি, তাই কিছুই সিঙ্ক হয়নি।",
+  "The journal couldn't be saved, so the sync wasn't finished: {error}": "দৈনন্দিন লেখা সংরক্ষণ করা যায়নি, তাই সিঙ্ক শেষ হয়নি: {error}",
+  "This device's sync records couldn't be read, so nothing was synced.": "এই ডিভাইসের সিঙ্কের রেকর্ড পড়া যায়নি, তাই কিছুই সিঙ্ক হয়নি।",
+  "This iPad has no Greek voice, so Greek is read in English.": "এই iPad-এ গ্রিক কণ্ঠস্বর নেই, তাই গ্রিক ইংরেজিতে পড়া হয়।",
+  "This iPad has no Hebrew voice, so Hebrew and Syriac are read in English.":
+    "এই iPad-এ হিব্রু কণ্ঠস্বর নেই, তাই হিব্রু ও সিরিয়াক ইংরেজিতে পড়া হয়।",
+  "This iPad has no Italian voice, so Latin is read in English.": "এই iPad-এ ইতালীয় কণ্ঠস্বর নেই, তাই ল্যাটিন ইংরেজিতে পড়া হয়।",
+  "This phone has no Greek voice, so Greek is read in English.": "এই ফোনে গ্রিক কণ্ঠস্বর নেই, তাই গ্রিক ইংরেজিতে পড়া হয়।",
+  "This phone has no Hebrew voice, so Hebrew and Syriac are read in English.":
+    "এই ফোনে হিব্রু কণ্ঠস্বর নেই, তাই হিব্রু ও সিরিয়াক ইংরেজিতে পড়া হয়।",
+  "This phone has no Italian voice, so Latin is read in English.": "এই ফোনে ইতালীয় কণ্ঠস্বর নেই, তাই ল্যাটিন ইংরেজিতে পড়া হয়।",
+  "This tablet has no Greek voice, so Greek is read in English.": "এই ট্যাবলেটে গ্রিক কণ্ঠস্বর নেই, তাই গ্রিক ইংরেজিতে পড়া হয়।",
+  "This tablet has no Hebrew voice, so Hebrew and Syriac are read in English.":
+    "এই ট্যাবলেটে হিব্রু কণ্ঠস্বর নেই, তাই হিব্রু ও সিরিয়াক ইংরেজিতে পড়া হয়।",
+  "This tablet has no Italian voice, so Latin is read in English.": "এই ট্যাবলেটে ইতালীয় কণ্ঠস্বর নেই, তাই ল্যাটিন ইংরেজিতে পড়া হয়।",
+  "Time for your Quiet Time.": "আপনার নীরব সময়ের সময় হয়েছে।",
+  "Today: {reading}": "আজ: {reading}",
+  "Try again": "আবার চেষ্টা করুন",
+  "Weekdays only is for plans with an end. The first psalm and other chapter are for Psalm, Proverb and one more.":
+    "শুধু কর্মদিবস কেবল শেষ আছে এমন পরিকল্পনার জন্য। প্রথম গীত ও অন্য অধ্যায় 'গীত, হিতোপদেশ ও আরেকটি'-র জন্য।",
+  "Your changes couldn't be saved: the app's storage is full.": "আপনার পরিবর্তন সংরক্ষণ করা যায়নি: অ্যাপের স্টোরেজ পূর্ণ।",
+  "Your latest changes couldn't be kept: the app's storage on this device is full.":
+    "আপনার সাম্প্রতিক পরিবর্তন রাখা যায়নি: এই ডিভাইসে অ্যাপের স্টোরেজ পূর্ণ।",
+  "Your plans": "আপনার পরিকল্পনা",
+  "{names} can't be added under those names: rename them with letters and numbers.":
+    "{names} ওই নামে যোগ করা যায় না: অক্ষর ও সংখ্যা দিয়ে সেগুলোর নাম বদলান।",
+  "{names} couldn't be read as modules.": "{names} মডিউল হিসেবে পড়া যায়নি।",
+  "{name} can't be added under that name: rename it with letters and numbers.":
+    "{name} ওই নামে যোগ করা যায় না: অক্ষর ও সংখ্যা দিয়ে এর নাম বদলান।",
+  "{name} couldn't be read as a module.": "{name} মডিউল হিসেবে পড়া যায়নি।",
+  "{name} isn't on this Wi-Fi, or Two-edged Sword isn't open on it.": "{name} এই Wi-Fi-তে নেই, অথবা তাতে Two-edged Sword খোলা নেই।",
+  "{reading} read": "{reading} পড়া হয়েছে",
+  "Adding {n} module…": { one: "{n}টি মডিউল যোগ হচ্ছে…", other: "{n}টি মডিউল যোগ হচ্ছে…" },
+  "Added {n} module.": { one: "{n}টি মডিউল যোগ হয়েছে।", other: "{n}টি মডিউল যোগ হয়েছে।" },
+  "{n} behind · catch up…": { one: "{n} পিছিয়ে · পুষিয়ে নিন…", other: "{n} পিছিয়ে · পুষিয়ে নিন…" },
+  "{n} module on this phone.": { one: "এই ফোনে {n}টি মডিউল।", other: "এই ফোনে {n}টি মডিউল।" },
+  "{n} module on this tablet.": { one: "এই ট্যাবলেটে {n}টি মডিউল।", other: "এই ট্যাবলেটে {n}টি মডিউল।" },
+  "Quiet Time": "নীরব সময়",
+  "A verse chosen by your computer's AI assistant to gather up the day. Once it has chosen today's and it has synced, it's shown here (and read aloud with audio); until then this step is left out.":
+    "দিনটিকে গুছিয়ে নিতে আপনার কম্পিউটারের AI সহকারীর বেছে নেওয়া একটি আয়াত। আজকেরটি বাছা ও সিঙ্ক হয়ে গেলে এটি এখানে দেখানো হয় (আর অডিও চালু থাকলে জোরে পড়া হয়); ততক্ষণ এই ধাপ বাদ থাকে।",
+  "Add a verse, like John 3:16": "একটি আয়াত যোগ করুন, যেমন John 3:16",
+  "Apple Music didn't start. Check it's installed and signed in.": "Apple Music চালু হয়নি। দেখুন এটি ইনস্টল ও সাইন ইন করা আছে কি না।",
+  "Chosen on your computer": "আপনার কম্পিউটারে বাছা",
+  "Chosen on your computer, played in {app}": "আপনার কম্পিউটারে বাছা, {app}-এ বাজানো হয়",
+  "Couldn't save the journal: {error}": "দৈনন্দিন লেখা সংরক্ষণ করা যায়নি: {error}",
+  "Delete this entry": "এই লেখাটি মুছুন",
+  Edit: "সম্পাদনা",
+  "End Quiet time": "নীরব সময় শেষ করুন",
+  Entry: "লেখা",
+  "Journal entries on {name}": "{name} নিয়ে দৈনন্দিন লেখা",
+  "Journal entry": "দৈনন্দিন লেখা",
+  "Listen to this entry": "এই লেখাটি শুনুন",
+  "Move {name}": "{name} সরান",
+  New: "নতুন",
+  "New entry on {name}": "{name} নিয়ে নতুন লেখা",
+  "New tag #{tag}": "নতুন ট্যাগ #{tag}",
+  "No entries yet. Tap the note button under a verse to write one, or New here. Entries from the journal on your computer come over when you sync.":
+    "এখনও কোনো লেখা নেই। লিখতে কোনো আয়াতের নিচে নোট বোতামে ট্যাপ করুন, অথবা এখানে নতুন-এ। সিঙ্ক করলে আপনার কম্পিউটারের দৈনন্দিন লেখা এখানে চলে আসে।",
+  "Nothing written yet.": "এখনও কিছু লেখা হয়নি।",
+  "opens on its own": "নিজে থেকেই খোলে",
+  "Opens Pray through, one point at a time. Left out while your prayer list is empty.":
+    "'একটানা প্রার্থনা' খোলে, একবারে একটি বিষয়। প্রার্থনার তালিকা খালি থাকলে বাদ থাকে।",
+  "Or start from": "অথবা এখান থেকে শুরু করুন",
+  "Parts of the day no Reading step has are read after the last one.": "দিনের যে অংশ কোনো পাঠ ধাপে নেই, সেগুলো শেষ ধাপের পরে পড়া হয়।",
+  "Plays on your computer": "আপনার কম্পিউটারে বাজে",
+  "Show more": "আরও দেখান",
+  "Songs chosen from your computer's Music library by its AI assistant. Once it has chosen today's and they've synced, they play here in {app}; until then this step is left out.":
+    "আপনার কম্পিউটারের AI সহকারী তার Music লাইব্রেরি থেকে গান বাছে। আজকেরগুলো বাছা ও সিঙ্ক হয়ে গেলে সেগুলো এখানে {app}-এ বাজে; ততক্ষণ এই ধাপ বাদ থাকে।",
+  "Songs chosen from your computer's Music library by its AI assistant. They play when you go through Quiet time on your computer; here this step is left out.":
+    "আপনার কম্পিউটারের AI সহকারী তার Music লাইব্রেরি থেকে গান বাছে। কম্পিউটারে নীরব সময় পালন করলে সেগুলো বাজে; এখানে এই ধাপ বাদ থাকে।",
+  "Starting in {app}…": "{app}-এ শুরু হচ্ছে…",
+  Steps: "ধাপ",
+  Tags: "ট্যাগ",
+  "The journal couldn't be read, so a new one was started. The old file was kept as {file}.":
+    "দৈনন্দিন লেখা পড়া যায়নি, তাই নতুন একটি শুরু করা হয়েছে। পুরোনো ফাইলটি {file} নামে রাখা হয়েছে।",
+  "The journal couldn't be read: {error}": "দৈনন্দিন লেখা পড়া যায়নি: {error}",
+  "These songs couldn't be played here. Allow Two-edged Sword to use Apple Music in Settings, and check they're in your library or that you have Apple Music.":
+    "এই গানগুলো এখানে বাজানো যায়নি। Settings-এ Two-edged Sword-কে Apple Music ব্যবহারের অনুমতি দিন, আর দেখুন গানগুলো আপনার লাইব্রেরিতে আছে কি না অথবা আপনার Apple Music আছে কি না।",
+  "These songs weren't found in Apple Music.": "এই গানগুলো Apple Music-এ পাওয়া যায়নি।",
+  "To start songs in Apple Music, Two-edged Sword needs notification access. It uses it only to start and follow the songs; it doesn't read your notifications.":
+    "Apple Music-এ গান চালু করতে Two-edged Sword-এর বিজ্ঞপ্তিতে অ্যাক্সেস দরকার। এটি শুধু গান চালু ও অনুসরণ করতে তা ব্যবহার করে; আপনার বিজ্ঞপ্তি পড়ে না।",
+  "Turn on notification access…": "বিজ্ঞপ্তিতে অ্যাক্সেস চালু করুন…",
+  "Worship and Closing verse are added on your computer: they need its Music library and AI assistant.":
+    "উপাসনা ও শেষের আয়াত আপনার কম্পিউটারে যোগ করা হয়: এগুলোর জন্য তার Music লাইব্রেরি ও AI সহকারী দরকার।",
+  "The newest {max} of {n} shown.": { one: "{n}টির মধ্যে নতুনতম {max}টি দেখানো হয়েছে।", other: "{n}টির মধ্যে নতুনতম {max}টি দেখানো হয়েছে।" },
+  "All {n} map": { one: "সব {n}টি মানচিত্র", other: "সব {n}টি মানচিত্র" },
+  "Bibles to compare": "তুলনার জন্য বাইবেল",
+  "Bookmark {ref}": "{ref} বুকমার্ক করুন",
+  Chapter: "অধ্যায়",
+  "Choose a Bible": "বাইবেল বাছুন",
+  "Choose from the commentaries": "ভাষ্যগুলো থেকে বাছুন",
+  "Choose from the dictionaries": "অভিধানগুলো থেকে বাছুন",
+  "Close the place": "স্থানটি বন্ধ করুন",
+  "Compare translations": "অনুবাদ তুলনা করুন",
+  "Copy {ref}": "{ref} কপি করুন",
+  "Couldn't download: {error}": "ডাউনলোড করা যায়নি: {error}",
+  "Download the maps": "মানচিত্র ডাউনলোড করুন",
+  "End of ch.": "অধ্যায় শেষে",
+  "Filter commentaries": "ভাষ্য ফিল্টার করুন",
+  "Filter dictionaries": "অভিধান ফিল্টার করুন",
+  "Get books from the Library": "লাইব্রেরি থেকে বই নিন",
+  "Get more books from the Library": "লাইব্রেরি থেকে আরও বই নিন",
+  Go: "যান",
+  "Go to a passage": "কোনো অংশে যান",
+  "Highlight {ref}": "{ref} হাইলাইট করুন",
+  "In the journal": "দৈনন্দিন লেখায়",
+  "Journal entries on {ref}": "{ref} নিয়ে দৈনন্দিন লেখা",
+  "Listen from paragraph {n}": "অনুচ্ছেদ {n} থেকে শুনুন",
+  "Listen to this chapter": "এই অধ্যায়টি শুনুন",
+  "Listen to {ref} from verse {n}": "আয়াত {n} থেকে {ref} শুনুন",
+  "Maps come from the Library: open it once while online, then come back.":
+    "মানচিত্র লাইব্রেরি থেকে আসে: অনলাইনে থাকা অবস্থায় একবার সেটি খুলুন, তারপর ফিরে আসুন।",
+  "Maps of the Bible's lands, with the places in each verse marked. {size} MB to download.":
+    "বাইবেলের দেশগুলোর মানচিত্র, প্রতিটি আয়াতের স্থান চিহ্নিত। ডাউনলোড {size} MB।",
+  Menu: "মেনু",
+  "No books on this phone yet.": "এই ফোনে এখনও কোনো বই নেই।",
+  "No books on this tablet yet.": "এই ট্যাবলেটে এখনও কোনো বই নেই।",
+  "No map is suggested for {book}; here's the first.": "{book}-এর জন্য কোনো মানচিত্র প্রস্তাবিত নেই; এই যে প্রথমটি।",
+  "No place on this map is in {ref}": "এই মানচিত্রের কোনো স্থান {ref}-এ নেই",
+  "None yet. The bookmark button beside the study bar marks the selected verse; a book's chapter has one by its title.":
+    "এখনও নেই। অধ্যয়ন বারের পাশের বুকমার্ক বোতাম নির্বাচিত আয়াত চিহ্নিত করে; বইয়ের অধ্যায়ে শিরোনামের পাশে একটি থাকে।",
+  "Not syncing with a computer": "কোনো কম্পিউটারের সঙ্গে সিঙ্ক হচ্ছে না",
+  "Opening the maps…": "মানচিত্র খোলা হচ্ছে…",
+  "Opening…": "খোলা হচ্ছে…",
+  "Or swipe left.": "অথবা বাঁয়ে সোয়াইপ করুন।",
+  "Or swipe left. Swipe right for {ref}.": "অথবা বাঁয়ে সোয়াইপ করুন। {ref}-এর জন্য ডানে সোয়াইপ করুন।",
+  "Or swipe right.": "অথবা ডানে সোয়াইপ করুন।",
+  "Or swipe right. Swipe left for {ref}.": "অথবা ডানে সোয়াইপ করুন। {ref}-এর জন্য বাঁয়ে সোয়াইপ করুন।",
+  "Pair again": "আবার যুক্ত করুন",
+  "Pinch or double-tap to zoom · swipe down to close": "জুম করতে পিঞ্চ বা ডাবল-ট্যাপ করুন · বন্ধ করতে নিচে সোয়াইপ করুন",
+  "Places in {ref}": "{ref}-এর স্থান",
+  "Remove the bookmark on {ref}": "{ref}-এর বুকমার্ক সরান",
+  "Remove the highlight": "হাইলাইট সরান",
+  "Set up": "সাজান",
+  "Show a verse per line": "প্রতি লাইনে একটি আয়াত দেখান",
+  "Show as paragraphs": "অনুচ্ছেদ আকারে দেখান",
+  "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
+    "যে ক্রমে টিক দেন সেই ক্রমে দেখানো হয়; অন্তত একটিতে টিক থাকে। পার্থক্য প্রথমটির সঙ্গে মিলিয়ে চিহ্নিত হয়, আর প্রথমটির পার্থক্য দ্বিতীয়টির সঙ্গে।",
+  Sleep: "ঘুম",
+  "Star {title}": "{title}-এ তারা দিন",
+  "Starred ones come first.": "তারা দেওয়াগুলো আগে আসে।",
+  "Stop reading aloud": "জোরে পড়া থামান",
+  "Study {ref}": "{ref} অধ্যয়ন করুন",
+  "Swipe, or ‹ ›, for the next verse.": "পরের আয়াতের জন্য সোয়াইপ করুন, বা ‹ ›।",
+  "Sync isn't right": "সিঙ্ক ঠিক নেই",
+  "Synced with {name}": "{name}-এর সঙ্গে সিঙ্ক হয়েছে",
+  "Syncing…": "সিঙ্ক হচ্ছে…",
+  "Tap a dot for its verses · pinch to zoom · swipe down to close":
+    "আয়াত দেখতে বিন্দুতে ট্যাপ করুন · জুম করতে পিঞ্চ করুন · বন্ধ করতে নিচে সোয়াইপ করুন",
+  "Tap the map to zoom in, then tap a dot to see its verses.": "জুম করতে মানচিত্রে ট্যাপ করুন, তারপর আয়াত দেখতে একটি বিন্দুতে ট্যাপ করুন।",
+  "The Bibles in the app couldn't be set up ({error}). Free some space and open the app again.":
+    "অ্যাপের বাইবেলগুলো সাজানো যায়নি ({error})। কিছু জায়গা খালি করে অ্যাপটি আবার খুলুন।",
+  "The chapter": "অধ্যায়",
+  "The maps book has no maps.": "মানচিত্রের বইয়ে কোনো মানচিত্র নেই।",
+  "Turn the picture back": "ছবি আগের মতো ঘোরান",
+  "Turn the picture sideways": "ছবি পাশে ঘোরান",
+  "Type a reference": "একটি উদ্ধৃতি লিখুন",
+  "Type a reference, like rom 8 28": "একটি উদ্ধৃতি লিখুন, যেমন rom 8 28",
+  "Unstar {title}": "{title} থেকে তারা সরান",
+  "Write in the journal on {ref}": "{ref} নিয়ে দৈনন্দিন লেখায় লিখুন",
+  "unknown error": "অজানা ত্রুটি",
+  "{n} more": { one: "আরও {n}টি", other: "আরও {n}টি" },
+  "{n} translation": { one: "{n}টি অনুবাদ", other: "{n}টি অনুবাদ" },
+  "Add from Files": "Files থেকে যোগ করুন",
+  Added: "যোগ করা",
+  "All books": "সব বই",
+  "All words": "সব শব্দ",
+  "Any word": "যেকোনো শব্দ",
+  "Back to {num}": "{num}-এ ফিরুন",
+  "By family, oldest first; each was revised from the one it came from. {have} of {total} are in your library.":
+    "পরিবার অনুসারে, পুরোনোটি আগে; প্রতিটি যেটি থেকে এসেছে সেটি থেকে সংশোধিত। {total}টির মধ্যে {have}টি আপনার লাইব্রেরিতে আছে।",
+  "By family, oldest on the left; each line runs from a Bible to one revised from it. {have} of {total} are in your library.":
+    "পরিবার অনুসারে, পুরোনোটি বাঁয়ে; প্রতিটি রেখা একটি বাইবেল থেকে তার সংশোধিত রূপে যায়। {total}টির মধ্যে {have}টি আপনার লাইব্রেরিতে আছে।",
+  "Came from": "উৎস",
+  "Cross-references from": "ক্রস-রেফারেন্সের উৎস",
+  "Cross-refs": "ক্রস-রেফ",
+  "Dictionary: {title}. Choose another": "অভিধান: {title}। অন্যটি বাছুন",
+  "Download {title}": "{title} ডাউনলোড করুন",
+  Downloaded: "ডাউনলোড করা",
+  "Fewer books": "কম বই",
+  "Go to {ref}": "{ref}-এ যান",
+  "Has the Apocrypha": "অপোক্রিফা আছে",
+  "In this verse": "এই আয়াতে",
+  Keep: "রাখুন",
+  "Led to": "পরবর্তী",
+  "Look up another": "অন্যটি খুঁজুন",
+  "Look up “{q}” in the dictionaries": "অভিধানে “{q}” খুঁজুন",
+  "Looking for this verse's words…": "এই আয়াতের শব্দ খোঁজা হচ্ছে…",
+  "Looking up “{q}”…": "“{q}” খোঁজা হচ্ছে…",
+  "Looking…": "খোঁজা হচ্ছে…",
+  "Most verses, by book": "পুস্তক অনুসারে সবচেয়ে বেশি আয়াত",
+  "Next reading": "পরের পাঠ",
+  "Next word: {word}": "পরের শব্দ: {word}",
+  "No book has it.": "কোনো বইয়ে এটি নেই।",
+  "No commentary mentions it.": "কোনো ভাষ্যে এর উল্লেখ নেই।",
+  "No dictionaries on this phone. The Library has Easton's, ISBE, Smith's and more.":
+    "এই ফোনে কোনো অভিধান নেই। লাইব্রেরিতে Easton's, ISBE, Smith's ও আরও আছে।",
+  "No dictionaries on this tablet. The Library has Easton's, ISBE, Smith's and more.":
+    "এই ট্যাবলেটে কোনো অভিধান নেই। লাইব্রেরিতে Easton's, ISBE, Smith's ও আরও আছে।",
+  "No dictionary entry has it.": "কোনো অভিধানের ভুক্তিতে এটি নেই।",
+  "No dictionary has an entry starting “{text}”.": "কোনো অভিধানে “{text}” দিয়ে শুরু হওয়া ভুক্তি নেই।",
+  "No journal entry has it.": "কোনো দৈনন্দিন লেখায় এটি নেই।",
+  "No verses in the {bible}.": "{bible}-এ কোনো আয়াত নেই।",
+  "No word in this verse has an entry. Look one up above.": "এই আয়াতের কোনো শব্দের ভুক্তি নেই। উপরে একটি খুঁজুন।",
+  "None has an entry for this verse's words.": "এই আয়াতের শব্দগুলোর ভুক্তি কোনোটিতেই নেই।",
+  "None in your cross-references for this verse.": "এই আয়াতের জন্য আপনার ক্রস-রেফারেন্সে কিছু নেই।",
+  "None of your commentaries has notes here.": "আপনার কোনো ভাষ্যে এখানে নোট নেই।",
+  "None of your dictionaries has “{word}”.": "আপনার কোনো অভিধানে “{word}” নেই।",
+  "None yet.": "এখনও নেই।",
+  "Notes on {ref}": "{ref}-এর নোট",
+  "Nothing in this dictionary starts “{text}”.": "এই অভিধানে “{text}” দিয়ে কিছু শুরু হয় না।",
+  "Nothing in {title} starts “{text}”.": "{title}-এ “{text}” দিয়ে কিছু শুরু হয় না।",
+  "Nothing on this verse": "এই আয়াতে কিছু নেই",
+  "Offline: this is the list from last time.": "অফলাইন: এটি গতবারের তালিকা।",
+  "On this phone": "এই ফোনে",
+  "On this tablet": "এই ট্যাবলেটে",
+  "Opening {num}…": "{num} খোলা হচ্ছে…",
+  Phrase: "বাক্যাংশ",
+  "Previous word: {word}": "আগের শব্দ: {word}",
+  "Remove {title}": "{title} সরান",
+  "Remove {title}? It frees {size}, and you can download it again.":
+    "{title} সরাবেন? এতে {size} খালি হবে, আর আপনি আবার ডাউনলোড করতে পারবেন।",
+  "Revised as": "সংশোধিত রূপ",
+  "Search the Bible, every commentary, dictionary and book in your library, and your journal.":
+    "বাইবেল, আপনার লাইব্রেরির প্রতিটি ভাষ্য, অভিধান ও বই, আর আপনার দৈনন্দিন লেখায় খুঁজুন।",
+  "Search, or type a reference": "খুঁজুন, বা একটি উদ্ধৃতি লিখুন",
+  "Searching…": "খোঁজা হচ্ছে…",
+  "Stop downloading {title}": "{title} ডাউনলোড থামান",
+  Study: "অধ্যয়ন",
+  "Swipe for the next verse": "পরের আয়াতের জন্য সোয়াইপ করুন",
+  "Tap a card for its line of descent, ⓘ for what it is, a label to read it, or “vs” to compare.":
+    "বংশধারা দেখতে কার্ডে, এটি কী তা জানতে ⓘ-তে, পড়তে লেবেলে, বা তুলনা করতে “vs”-এ ট্যাপ করুন।",
+  "Tap a card for what it is and where it came from, a label to read it, or “vs” to compare.":
+    "এটি কী ও কোথা থেকে এসেছে জানতে কার্ডে, পড়তে লেবেলে, বা তুলনা করতে “vs”-এ ট্যাপ করুন।",
+  "Tap a verse to study it": "অধ্যয়ন করতে একটি আয়াতে ট্যাপ করুন",
+  "Tap a word in the text, or type one above.": "লেখার কোনো শব্দে ট্যাপ করুন, বা উপরে একটি লিখুন।",
+  "Tap where you want the reading to start": "যেখান থেকে পড়া শুরু করতে চান সেখানে ট্যাপ করুন",
+  "The downloads are in the public domain or under an open licence, built for Two-edged Sword from their original sources. A module you add yourself keeps its own terms. Each one's About (ⓘ) says which.":
+    "ডাউনলোডগুলো পাবলিক ডোমেইনে বা মুক্ত লাইসেন্সে আছে, মূল উৎস থেকে Two-edged Sword-এর জন্য তৈরি। আপনি নিজে যে মডিউল যোগ করেন তার নিজস্ব শর্ত থাকে। প্রতিটির সম্পর্কে (ⓘ) তা জানায়।",
+  "The downloads can't be reached just now.": "এই মুহূর্তে ডাউনলোডগুলোতে পৌঁছানো যাচ্ছে না।",
+  "The journal isn't searched for a Strong's number.": "Strong's নম্বরের জন্য দৈনন্দিন লেখায় খোঁজা হয় না।",
+  "The King James Version": "The King James Version",
+  "The others": "অন্যগুলো",
+  "The search failed: {error}": "খোঁজা ব্যর্থ হয়েছে: {error}",
+  "The translators worked from printed editions, each resting on manuscript traditions. {have} of {total} are in your library, and the closest equivalent of {near} more.":
+    "অনুবাদকেরা মুদ্রিত সংস্করণ থেকে কাজ করেছিলেন, যার প্রতিটি পাণ্ডুলিপির ঐতিহ্যের উপর দাঁড়িয়ে। {total}টির মধ্যে {have}টি আপনার লাইব্রেরিতে আছে, আর আরও {near}টির সবচেয়ে কাছের সমতুল্য।",
+  "This Bible has no Strong's numbers. “{word}” in this verse of the KJV:": "এই বাইবেলে Strong's নম্বর নেই। KJV-র এই আয়াতে “{word}”:",
+  "This commentary has no description.": "এই ভাষ্যের কোনো বিবরণ নেই।",
+  "This commentary has nothing on this verse.": "এই ভাষ্যে এই আয়াত নিয়ে কিছু নেই।",
+  "This dictionary has no description.": "এই অভিধানের কোনো বিবরণ নেই।",
+  "This entry couldn't be read.": "এই ভুক্তিটি পড়া যায়নি।",
+  "This lexicon has no description.": "এই শব্দকোষের কোনো বিবরণ নেই।",
+  "This module couldn't be read.": "এই মডিউলটি পড়া যায়নি।",
+  "This verse's words": "এই আয়াতের শব্দ",
+  "To download": "ডাউনলোডের জন্য",
+  "v. {verse}": "আয়াত {verse}",
+  "Verses…": "আয়াত…",
+  "vv. {from}–{to}": "আয়াত {from}–{to}",
+  "With entries starting “{text}”": "“{text}” দিয়ে শুরু হওয়া ভুক্তিসহ",
+  "With this verse's words": "এই আয়াতের শব্দসহ",
+  "With “{word}”": "“{word}” সহ",
+  Word: "শব্দ",
+  "Words, a phrase, or a Strong's number like {num}.": "শব্দ, বাক্যাংশ, অথবা {num}-এর মতো Strong's নম্বর।",
+  "Write in the journal on this chapter": "এই অধ্যায় নিয়ে দৈনন্দিন লেখায় লিখুন",
+  "Write in the journal on this reading": "এই পাঠ নিয়ে দৈনন্দিন লেখায় লিখুন",
+  "You have them all.": "আপনার কাছে সবগুলোই আছে।",
+  "{book}: verses…": "{book}: আয়াত…",
+  "{book}: {n}+ verses with {num}": "{book}: {num}-সহ {n}+ আয়াত",
+  "{download} to download · {size} on the phone": "ডাউনলোড {download} · ফোনে {size}",
+  "{num}, love, or agape": "{num}, love, বা agape",
+  "{n} MB": "{n} MB",
+  "{n}+ verses with {num}": "{num}-সহ {n}+ আয়াত",
+  "{size} used": "{size} ব্যবহৃত",
+  "{title} has nothing on this verse.": "{title}-এ এই আয়াত নিয়ে কিছু নেই।",
+  "“{word}” isn't in this dictionary.": "“{word}” এই অভিধানে নেই।",
+  "“{word}” isn't in {title}.": "“{word}” {title}-এ নেই।",
+  "All {n} book": { one: "সব {n}টি বই", other: "সব {n}টি বই" },
+  "{book}: {n} verse with {num}": { one: "{book}: {num}-সহ {n}টি আয়াত", other: "{book}: {num}-সহ {n}টি আয়াত" },
+  "{n} has this entry": { one: "{n}টিতে এই ভুক্তি আছে", other: "{n}টিতে এই ভুক্তি আছে" },
+  "{n} reference": { one: "{n}টি উদ্ধৃতি", other: "{n}টি উদ্ধৃতি" },
+  "{n} time in the KJV": { one: "KJV-তে {n} বার", other: "KJV-তে {n} বার" },
+  "{n} verse with {num}": { one: "{num}-সহ {n}টি আয়াত", other: "{num}-সহ {n}টি আয়াত" },
+  "{n} verse with {num}, first {shown} shown": {
+    one: "{num}-সহ {n}টি আয়াত, প্রথম {shown}টি দেখানো হয়েছে",
+    other: "{num}-সহ {n}টি আয়াত, প্রথম {shown}টি দেখানো হয়েছে",
+  },
+  "{n} with notes here": { one: "{n}টিতে এখানে নোট আছে", other: "{n}টিতে এখানে নোট আছে" },
 };
 
 export default bn;

@@ -4,6 +4,7 @@
 import { READ_START } from "../../src/reading";
 import { ReactNode, useEffect, useRef, useState } from "react";
 import { parseRef } from "../../src/bible";
+import { intlLocale, pn, t } from "../../src/i18n";
 import { Module, saved, scene } from "./api";
 import { Help } from "./Help";
 import { JournalList } from "./JournalEdit";
@@ -16,7 +17,6 @@ import {
   behindChoices,
   doneToday,
   firstUndone,
-  fmtLong,
   markDayRead,
   partLabel,
   Part,
@@ -58,17 +58,17 @@ export function Titled({ title, children }: { title: string; children: ReactNode
 }
 
 export const JournalScreen = () => (
-  <Titled title="Journal">
+  <Titled title={t("Journal")}>
     <JournalList />
   </Titled>
 );
 export const SettingsScreen = ({ modules }: { modules: Module[] }) => (
-  <Titled title="Settings">
+  <Titled title={t("Settings")}>
     <Settings modules={modules} />
   </Titled>
 );
 export const HelpScreen = () => (
-  <Titled title="Help">
+  <Titled title={t("Help")}>
     <Help />
   </Titled>
 );
@@ -91,18 +91,20 @@ export function PlansTab({ modules, onLibrary }: { modules: Module[]; onJump: (j
     <>
       <header className="topbar">
         <NavButtons />
-        <h1 className="bartitle">Quiet time</h1>
+        <h1 className="bartitle">{t("Quiet time")}</h1>
       </header>
       <div className="results" ref={top}>
         <p className="label" style={{ display: "flex", justifyContent: "space-between" }}>
-          <span>Today's reading</span>
-          <span style={{ textTransform: "none", letterSpacing: 0, fontWeight: 400 }}>{fmtLong(today()).replace(/ \d{4}$/, "")}</span>
+          <span>{t("Today's reading")}</span>
+          <span style={{ textTransform: "none", letterSpacing: 0, fontWeight: 400 }}>
+            {today().toLocaleDateString(intlLocale(), { weekday: "long", day: "numeric", month: "long" })}
+          </span>
         </p>
         {plan ? (
           <TodayCard plan={plan} modules={modules} />
         ) : (
           <div className="card">
-            <p style={{ margin: 0 }}>Choose a reading plan below, and today's reading shows here each day.</p>
+            <p style={{ margin: 0 }}>{t("Choose a reading plan below, and today's reading shows here each day.")}</p>
           </div>
         )}
         {plan && <StepsList plan={plan} modules={modules} />}
@@ -117,15 +119,16 @@ export function PlansTab({ modules, onLibrary }: { modules: Module[]; onJump: (j
 function TodayCard({ plan, modules }: { plan: Plan; modules: Module[] }) {
   const pl = usePlayer();
   const d = today();
-  const t = todayFor(plan);
+  const td = todayFor(plan);
   const key = progressKey(plan, d);
   const ticked = doneToday(plan, key);
   const read = readOn(plan, d);
   const seq = plan.kind === "sequence" ? plan : null;
-  const finished = !!seq && t.label === "Finished";
+  // (todayFor's label is "Finished", in the interface's language, when no day is left.)
+  const finished = !!seq && firstUndone(seq) < 0;
   const late = seq ? behind(seq) : 0;
   const [behindOpen, setBehindOpen] = useState(false);
-  const tick = (x: Part) => plansStore.update(tickParts(plan, key, [x], t.parts, d));
+  const tick = (x: Part) => plansStore.update(tickParts(plan, key, [x], td.parts, d));
   /** Quiet time in the plan's steps, read aloud, each step going on to the next by itself. */
   const listen = () => startQuiet(plan, modules, true);
   const listening = pl.on;
@@ -140,10 +143,10 @@ function TodayCard({ plan, modules }: { plan: Plan; modules: Module[] }) {
     <div className="card">
       <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: 8 }}>
         <span style={{ fontWeight: 600 }}>{plan.name}</span>
-        <span className="m">{t.progress}</span>
+        <span className="m">{td.progress}</span>
       </div>
       <div className="progress" style={{ margin: "10px 0 4px" }}>
-        <span style={{ width: `${t.pct}%` }} />
+        <span style={{ width: `${td.pct}%` }} />
       </div>
       <p className="m" style={{ margin: "6px 0 0", lineHeight: 1.5 }}>
         {streakWords(plan).line}
@@ -154,42 +157,42 @@ function TodayCard({ plan, modules }: { plan: Plan; modules: Module[] }) {
             !finished &&
             (late > 0 ? (
               <button className="chip" onClick={() => setBehindOpen(true)}>
-                {WORDS.behind(late)}
+                {pn(late, "{n} behind · catch up…", "{n} behind · catch up…")}
               </button>
             ) : (
               <span className="tag on" style={{ marginBottom: 0 }}>
-                On track
+                {t("On track")}
               </span>
             ))}
           {!plan.active && (
             <>
               <span className="tag" style={{ marginBottom: 0 }}>
-                {WORDS.paused}
+                {t(WORDS.paused)}
               </span>
               <button className="chip on" onClick={() => plansStore.set((ps) => ps.map((x) => ({ ...x, active: x.id === plan.id })))}>
-                {WORDS.resume}
+                {t(WORDS.resume)}
               </button>
             </>
           )}
         </div>
       )}
       {finished ? (
-        <p style={{ margin: "12px 0 0" }}>Finished. Well done! Choose a new plan under Quiet time.</p>
+        <p style={{ margin: "12px 0 0" }}>{t("Finished. Well done! Choose a new plan under Quiet time.")}</p>
       ) : (
         <>
           {seq && (
             <p className="label" style={{ margin: "12px 0 0" }}>
-              Next · day {firstUndone(seq) + 1}
+              {t("Next · day {n}", { n: firstUndone(seq) + 1 })}
             </p>
           )}
           <div style={{ marginTop: 8 }}>
-            {t.parts.map((x, i) => {
+            {td.parts.map((x, i) => {
               const on = dayRead || partTicked(x, ticked);
               return (
                 <div key={i} className="row" style={{ padding: 0, borderTop: "1px solid var(--line)" }}>
                   <button
                     className={`tick ${on ? "on" : ""}`}
-                    aria-label={on ? `${partLabel(x)} read` : `Mark ${partLabel(x)} read`}
+                    aria-label={on ? t("{reading} read", { reading: partLabel(x) }) : t("Mark {reading} read", { reading: partLabel(x) })}
                     onClick={() => !on && tick(x)}
                   >
                     {on && <Icon name="check" size={14} />}
@@ -218,18 +221,18 @@ function TodayCard({ plan, modules }: { plan: Plan; modules: Module[] }) {
           {dayRead && (
             <p className="m" style={{ margin: "8px 0 0", display: "flex", alignItems: "center", gap: 6 }}>
               <Icon name="check" size={14} />
-              Read today
+              {t("Read today")}
             </p>
           )}
           <div className="actions">
             <div style={{ display: "flex", flexDirection: "column", gap: 8, flex: 1 }}>
               <div style={{ display: "flex", gap: 8 }}>
                 <button className="primary" onClick={() => startQuiet(plan, modules, false)}>
-                  {ticked.length && !dayRead ? WORDS.carryOn : WORDS.read}
+                  {ticked.length && !dayRead ? t(WORDS.carryOn) : t(WORDS.read)}
                 </button>
                 <button className="secondary listenplan" onClick={() => (listening ? player.stop() : listen())}>
                   <Icon name="speaker" size={18} />
-                  {listening ? "Stop" : WORDS.readAudio}
+                  {listening ? t("Stop") : t(WORDS.readAudio)}
                 </button>
               </div>
               {/* Once today is marked, a button undoes it. A sequence plan can still mark another day
@@ -238,12 +241,12 @@ function TodayCard({ plan, modules }: { plan: Plan; modules: Module[] }) {
                 <div style={{ display: "flex", gap: 8 }}>
                   {read && (
                     <button className="secondary" onClick={() => plansStore.update(unmarkDayRead(plan, d))}>
-                      {WORDS.markUnread}
+                      {t(WORDS.markUnread)}
                     </button>
                   )}
                   {!dayRead && (
                     <button className="secondary" onClick={() => plansStore.update(markDayRead(plan, d))}>
-                      {WORDS.markRead}
+                      {t(WORDS.markRead)}
                     </button>
                   )}
                 </div>
@@ -273,7 +276,7 @@ function BehindSheet({ plan, onClose, onApply }: { plan: SequencePlan; onClose: 
   return (
     <>
       <div className="scrim" onClick={onClose} />
-      <section className="sheet" aria-label="Behind on a reading plan" style={{ padding: "16px 16px calc(var(--bottom) + 16px)" }}>
+      <section className="sheet" aria-label={t("Behind on a reading plan")} style={{ padding: "16px 16px calc(var(--bottom) + 16px)" }}>
         <p style={{ margin: 0, fontSize: 18, fontWeight: 600 }}>{title}</p>
         <p className="m" style={{ margin: "2px 0 12px" }}>
           {plan.name}
@@ -303,7 +306,7 @@ function BehindSheet({ plan, onClose, onApply }: { plan: SequencePlan; onClose: 
         ))}
         <div className="actions">
           <button className="secondary" onClick={onClose}>
-            {WORDS.notNow}
+            {t(WORDS.notNow)}
           </button>
           <button className="primary" onClick={() => (choice === "catchup" ? onClose() : onApply(applyBehind(plan, choice)))}>
             {choices.find((c) => c.id === choice)!.name}
@@ -358,20 +361,20 @@ function Plans({ modules, onLibrary, onStarted }: { modules: Module[]; onLibrary
     <>
       {plans.length > 0 && (
         <>
-          <p className="label">Your plans</p>
+          <p className="label">{t("Your plans")}</p>
           {plans.map((p) => {
-            const t = todayFor(p);
+            const td = todayFor(p);
             return (
               <div key={p.id} className={`card ${p.active ? "current" : ""}`} style={{ marginBottom: 10 }}>
                 <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
                   <span style={{ flex: 1, fontWeight: 600 }}>{p.name}</span>
-                  {p.active ? <span className="tag on">Current</span> : <span className="tag">{WORDS.paused}</span>}
+                  {p.active ? <span className="tag on">{t("Current")}</span> : <span className="tag">{t(WORDS.paused)}</span>}
                 </div>
                 <p className="m" style={{ margin: "4px 0 8px" }}>
-                  {t.progress} · {t.label}
+                  {td.progress} · {td.label}
                 </p>
                 <div className="progress">
-                  <span style={{ width: `${t.pct}%` }} />
+                  <span style={{ width: `${td.pct}%` }} />
                 </div>
                 <div className="actions">
                   {p.active ? (
@@ -379,15 +382,15 @@ function Plans({ modules, onLibrary, onStarted }: { modules: Module[]; onLibrary
                       className="secondary"
                       onClick={() => plansStore.set((ps) => ps.map((x) => (x.id === p.id ? { ...x, active: false } : x)))}
                     >
-                      {WORDS.pause}
+                      {t(WORDS.pause)}
                     </button>
                   ) : (
                     <button className="secondary" onClick={() => plansStore.set((ps) => ps.map((x) => ({ ...x, active: x.id === p.id })))}>
-                      {WORDS.resume}
+                      {t(WORDS.resume)}
                     </button>
                   )}
                   <button className="secondary danger" onClick={() => setDeleting(p)}>
-                    Delete
+                    {t("Delete")}
                   </button>
                 </div>
               </div>
@@ -397,23 +400,23 @@ function Plans({ modules, onLibrary, onStarted }: { modules: Module[]; onLibrary
       )}
 
       <p className="label" style={{ marginTop: plans.length ? 18 : 0 }}>
-        Start a plan
+        {t("Start a plan")}
       </p>
       <div className="card flush">
         {CHOICES.map((c) =>
           c.id === "meyer" && !hasMeyer ? (
             <button key={c.id} className="row" onClick={onLibrary}>
               <span className="grow" style={{ display: "flex", flexDirection: "column", padding: "8px 0" }}>
-                <span>{c.name}</span>
-                <span className="m">Download F. B. Meyer's notes in the Library first</span>
+                <span>{t(c.name)}</span>
+                <span className="m">{t("Download F. B. Meyer's notes in the Library first")}</span>
               </span>
               <span className="m">›</span>
             </button>
           ) : (
             <button key={c.id} className="row" disabled={!!busy} onClick={() => start(c.id)}>
               <span className="grow" style={{ display: "flex", flexDirection: "column", padding: "8px 0" }}>
-                <span>{c.name}</span>
-                <span className="m">{busy === c.id ? "Making the plan…" : c.meta}</span>
+                <span>{t(c.name)}</span>
+                <span className="m">{busy === c.id ? t("Making the plan…") : t(c.meta)}</span>
               </span>
               <span className="m">+</span>
             </button>
@@ -422,23 +425,23 @@ function Plans({ modules, onLibrary, onStarted }: { modules: Module[]; onLibrary
       </div>
       {err && (
         <p className="m" style={{ color: "var(--red)", marginTop: 8 }}>
-          Couldn't make the plan: {err}
+          {t("Couldn't make the plan: {reason}", { reason: err })}
         </p>
       )}
       <p className="m" style={{ marginTop: 10, lineHeight: 1.5 }}>
-        A plan starts today, in the Bible you're reading. Starting one pauses the current plan; it keeps its place.{" "}
+        {t("A plan starts today, in the Bible you're reading. Starting one pauses the current plan; it keeps its place.")}{" "}
         <button className="linkbtn" style={{ fontSize: 12, padding: 0 }} aria-expanded={options} onClick={() => setOptions(!options)}>
-          {options ? "Hide options" : "Options…"}
+          {options ? t("Hide options") : t("Options…")}
         </button>
       </p>
       {options && (
         <div className="card flush">
           <label className="row">
-            <span className="grow">Start date</span>
+            <span className="grow">{t("Start date")}</span>
             <input type="date" className="time" value={from || ymd(today())} onChange={(e) => setFrom(e.target.value)} />
           </label>
           <label className="row">
-            <span className="grow">Translation</span>
+            <span className="grow">{t("Translation")}</span>
             <select className="time" value={inBible || bibleId} onChange={(e) => setInBible(e.target.value)}>
               {bibles.map((m) => (
                 <option key={m.id} value={m.id}>
@@ -448,12 +451,12 @@ function Plans({ modules, onLibrary, onStarted }: { modules: Module[]; onLibrary
             </select>
           </label>
           <label className="row switch" style={{ justifyContent: "space-between" }}>
-            <span className="grow">Weekdays only</span>
+            <span className="grow">{t("Weekdays only")}</span>
             <input type="checkbox" checked={weekdays} onChange={(e) => setWeekdays(e.target.checked)} />
             <span className="knob" aria-hidden="true" />
           </label>
           <label className="row">
-            <span className="grow">First psalm</span>
+            <span className="grow">{t("First psalm")}</span>
             <input
               type="number"
               className="time"
@@ -466,11 +469,11 @@ function Plans({ modules, onLibrary, onStarted }: { modules: Module[]; onLibrary
             />
           </label>
           <label className="row">
-            <span className="grow">First other chapter</span>
+            <span className="grow">{t("First other chapter")}</span>
             <input
               className="time"
               style={{ width: 150, borderColor: otherOk ? undefined : "var(--red)" }}
-              aria-label="First other chapter"
+              aria-label={t("First other chapter")}
               aria-invalid={!otherOk}
               autoCapitalize="words"
               autoCorrect="off"
@@ -479,7 +482,7 @@ function Plans({ modules, onLibrary, onStarted }: { modules: Module[]; onLibrary
             />
           </label>
           <p className="m" style={{ margin: 0, padding: "0 14px 12px", lineHeight: 1.5 }}>
-            Weekdays only is for plans with an end. The first psalm and other chapter are for Psalm, Proverb and one more.
+            {t("Weekdays only is for plans with an end. The first psalm and other chapter are for Psalm, Proverb and one more.")}
           </p>
         </div>
       )}
@@ -487,11 +490,11 @@ function Plans({ modules, onLibrary, onStarted }: { modules: Module[]; onLibrary
       {deleting && (
         <>
           <div className="scrim" onClick={() => setDeleting(null)} />
-          <section className="sheet" aria-label="Delete plan" style={{ padding: "16px 16px calc(var(--bottom) + 16px)" }}>
-            <p style={{ margin: "0 0 14px", fontSize: 16 }}>Delete “{deleting.name}” and its progress?</p>
+          <section className="sheet" aria-label={t("Delete plan")} style={{ padding: "16px 16px calc(var(--bottom) + 16px)" }}>
+            <p style={{ margin: "0 0 14px", fontSize: 16 }}>{t("Delete “{name}” and its progress?", { name: deleting.name })}</p>
             <div className="actions">
               <button className="secondary" onClick={() => setDeleting(null)}>
-                Keep
+                {t("Keep")}
               </button>
               <button
                 className="primary danger"
@@ -501,7 +504,7 @@ function Plans({ modules, onLibrary, onStarted }: { modules: Module[]; onLibrary
                   setDeleting(null);
                 }}
               >
-                Delete
+                {t("Delete")}
               </button>
             </div>
           </section>
@@ -511,10 +514,10 @@ function Plans({ modules, onLibrary, onStarted }: { modules: Module[]; onLibrary
       {nextOpen && (
         <>
           <div className="scrim" onClick={() => setNextOpen(false)} />
-          <section className="sheet" aria-label="Choose your current plan" style={{ padding: "16px 16px calc(var(--bottom) + 16px)" }}>
-            <p style={{ margin: 0, fontSize: 18, fontWeight: 600 }}>{WORDS.nextPlan}</p>
+          <section className="sheet" aria-label={t("Choose your current plan")} style={{ padding: "16px 16px calc(var(--bottom) + 16px)" }}>
+            <p style={{ margin: 0, fontSize: 18, fontWeight: 600 }}>{t(WORDS.nextPlan)}</p>
             <p className="m" style={{ margin: "2px 0 12px" }}>
-              {WORDS.nextPlanNote}
+              {t(WORDS.nextPlanNote)}
             </p>
             <div className="card flush" style={{ marginBottom: 12 }}>
               {plans.map((p) => (
@@ -533,7 +536,7 @@ function Plans({ modules, onLibrary, onStarted }: { modules: Module[]; onLibrary
             </div>
             <div className="actions">
               <button className="secondary" onClick={() => setNextOpen(false)}>
-                {WORDS.notNow}
+                {t(WORDS.notNow)}
               </button>
             </div>
           </section>

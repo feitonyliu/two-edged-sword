@@ -40,6 +40,7 @@ import {
 } from "../../src/sync";
 import { save, saved, scene, type Module } from "./api";
 import { ago, DAY, lastLine, type Level } from "../../src/syncStatus";
+import { t } from "../../src/i18n";
 import { bookmarks, Mark, syncMark } from "./bookmarks";
 import { highlights, HlColor } from "./highlights";
 import { Entry, journal } from "./journal";
@@ -126,7 +127,7 @@ export function useSyncTap() {
     setTap(state.error ? "failed" : "done");
     window.setTimeout(() => setTap(""), 2500);
   };
-  const label = going ? "Syncing…" : tap === "done" ? "Synced ✓" : tap === "failed" ? "Couldn't sync" : "Sync now";
+  const label = going ? t("Syncing…") : tap === "done" ? t("Synced ✓") : tap === "failed" ? t("Couldn't sync") : t("Sync now");
   return { sync, going, label };
 }
 export function useSync() {
@@ -316,12 +317,31 @@ const url = (f: { host: string; port: number }) => `http://${f.host.includes(":"
 export function plain(e: unknown, f: { host: string }): string {
   const m = String(e).replace(/^Error: /, "");
   if (/os error|Connection|connect|timed out|Network|dns|resolve/i.test(m))
-    return `Couldn't reach the computer at ${f.host}. Check that Two-edged Sword is open on it and that both are on the same Wi-Fi.`;
+    return t("Couldn't reach the computer at {host}. Check that Two-edged Sword is open on it and that both are on the same Wi-Fi.", {
+      host: f.host,
+    });
   return m;
 }
 
-export const PAIR_AGAIN = "Sync is now encrypted, so this device needs to be paired with the computer again: tap Pair again.";
-const FORGOTTEN = "The computer no longer knows this device. Tap Pair again.";
+/** A failure of this phone's own, thrown in run(): its message stays English, as run's catch reads it
+ *  (which failures need the user, and plain's network check), and `said` is what's shown. */
+class SyncError extends Error {
+  constructor(
+    en: string,
+    readonly said: string,
+    options?: ErrorOptions,
+  ) {
+    super(en, options);
+  }
+}
+/** What's shown for a failure: `said` when it's one of this phone's own, unless plain put it in other words. */
+function shown(e: unknown, msg: string, f: { host: string }): string {
+  const p = plain(msg, f);
+  return e instanceof SyncError && p === msg ? e.said : p;
+}
+
+export const pairAgain = () => t("Sync is now encrypted, so this device needs to be paired with the computer again: tap Pair again.");
+const forgotten = () => t("The computer no longer knows this device. Tap Pair again.");
 
 /** Pairs with a computer found, with the code its Settings shows: a key is agreed with it, and kept. */
 export async function pair(f: Found, code: string, deviceName: string) {
@@ -408,11 +428,11 @@ async function run() {
   const p = state.paired;
   if (!p) return;
   if (!p.id || !p.key) {
-    set({ error: PAIR_AGAIN, needsPairing: true });
+    set({ error: pairAgain(), needsPairing: true });
     return;
   }
   if (!ledger) {
-    failed("This device's sync records couldn't be read, so nothing was synced.", true);
+    failed(t("This device's sync records couldn't be read, so nothing was synced."), true);
     return;
   }
   set({ busy: true });
@@ -420,10 +440,17 @@ async function run() {
   set({ storageFull: false });
   try {
     await journal.load().catch(() => {
-      throw new Error("The journal couldn't be read, so nothing was synced.");
+      throw new SyncError(
+        "The journal couldn't be read, so nothing was synced.",
+        t("The journal couldn't be read, so nothing was synced."),
+      );
     });
     note();
-    if (!ledger) throw new Error("This device's sync records couldn't be read, so nothing was synced.");
+    if (!ledger)
+      throw new SyncError(
+        "This device's sync records couldn't be read, so nothing was synced.",
+        t("This device's sync records couldn't be read, so nothing was synced."),
+      );
     const sentAt = Date.now();
     // The journal only goes to a computer that has said it syncs it (an older one would delete it).
     const all = payload(ledger, itemsNow(), placesNow());
@@ -449,13 +476,18 @@ async function run() {
       if (String(e).includes("not paired")) throw e;
       // Not where it was: looked for again, and only used once it has shown it's the one paired with.
       const moved = await findAgain(p);
-      if (!moved) throw new Error(`${p.name} isn't on this Wi-Fi, or Two-edged Sword isn't open on it.`, { cause: e });
+      if (!moved)
+        throw new SyncError(
+          `${p.name} isn't on this Wi-Fi, or Two-edged Sword isn't open on it.`,
+          t("{name} isn't on this Wi-Fi, or Two-edged Sword isn't open on it.", { name: p.name }),
+          { cause: e },
+        );
       reply = await call(moved, "/sync", mine);
       save("syncPaired", moved);
       set({ paired: moved });
     }
     const checked = checkPayload(reply);
-    if (!checked) throw new Error("The computer's answer couldn't be read.");
+    if (!checked) throw new SyncError("The computer's answer couldn't be read.", t("The computer's answer couldn't be read."));
     if (checked.dropped.length) invoke("log", { msg: `sync: dropped ${checked.dropped.length} malformed items` }).catch(() => {});
     const merged = checked.payload;
     // The computer's clock may be ahead: nothing it sent is later than when this sync began here.
@@ -495,10 +527,10 @@ async function run() {
     // The computer marks a failure that needs the user with "!" (its journal couldn't be saved).
     const raw = String(e).replace(/^Error: /, "");
     const msg = raw.replace(/^!/, "");
-    const forgotten = msg.includes("not paired");
+    const notPaired = msg.includes("not paired");
     const red = raw.startsWith("!") || /^(The journal couldn't be|This device's sync records)/.test(msg);
-    set({ needsPairing: forgotten });
-    failed(forgotten ? FORGOTTEN : plain(msg, p), red || forgotten);
+    set({ needsPairing: notPaired });
+    failed(notPaired ? forgotten() : shown(e, msg, p), red || notPaired);
   } finally {
     // Full before, and nothing kept failing since: still full (a sync that worked has said otherwise).
     if (fullBefore && state.error) set({ storageFull: true });
@@ -526,13 +558,19 @@ export function phoneLevel(s: SyncState, now = Date.now()): Level {
 
 /** The problem, in words, when phoneLevel isn't "ok". */
 export function phoneProblem(s: SyncState): string {
-  if (s.needsPairing) return s.error ?? PAIR_AGAIN;
-  if (s.storageFull) return "Your latest changes couldn't be kept: the app's storage on this device is full.";
+  if (s.needsPairing) return s.error ?? pairAgain();
+  if (s.storageFull) return t("Your latest changes couldn't be kept: the app's storage on this device is full.");
   if (s.red && s.error) return s.error;
   const j = journal.error();
   if (j) return j;
-  const name = s.paired?.name ?? "the computer";
-  const since = s.last ? `Last synced with ${name} ${ago(s.last)}.` : `Not synced with ${name} since it was paired.`;
+  const name = s.paired?.name;
+  const since = name
+    ? s.last
+      ? t("Last synced with {name} {when}.", { name, when: ago(s.last) })
+      : t("Not synced with {name} since it was paired.", { name })
+    : s.last
+      ? t("Last synced with the computer {when}.", { when: ago(s.last) })
+      : t("Not synced with the computer since it was paired.");
   return `${since} ${s.error ?? ""}`.trim();
 }
 
@@ -573,7 +611,7 @@ function sceneStatus(sc: string[]) {
       needsPairing: false,
       error: plain("Connection refused", paired),
     });
-  if (kind === "syncred") set({ paired, last: now - DAY, fails: 1, errAt: now - 60_000, needsPairing: true, error: PAIR_AGAIN });
+  if (kind === "syncred") set({ paired, last: now - DAY, fails: 1, errAt: now - 60_000, needsPairing: true, error: pairAgain() });
 }
 
 /** The last sync as a line for Sync settings (syncStatus.ts's lastLine). */
@@ -639,7 +677,12 @@ async function apply(m0: Payload, withJournal: boolean, withPrayer: boolean, sen
   } catch (e) {
     // Not on disk: the ledger stays as it was, so this sync's changes aren't taken for done.
     ledger = before;
-    throw new Error(`The journal couldn't be saved, so the sync wasn't finished: ${String(e).replace(/^Error: /, "")}`, { cause: e });
+    const why = String(e).replace(/^Error: /, "");
+    throw new SyncError(
+      `The journal couldn't be saved, so the sync wasn't finished: ${why}`,
+      t("The journal couldn't be saved, so the sync wasn't finished: {error}", { error: why }),
+      { cause: e },
+    );
   } finally {
     holding = false;
   }

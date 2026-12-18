@@ -7,6 +7,7 @@
 import { useEffect, useState } from "react";
 import { save, saved } from "./api";
 import { Icon } from "./icons";
+import { pn, t } from "../../src/i18n";
 
 export interface PickItem {
   id: string;
@@ -33,8 +34,8 @@ export function Picker({
 }: {
   /** "Commentaries". */
   heading: string;
-  /** "commentaries", for the filter. */
-  noun: string;
+  /** What's chosen from, for the filter and the sheet's label. */
+  noun: "commentaries" | "dictionaries";
   /** Where the stars are kept, and which are starred at first. */
   starsKey: string;
   starred: string[];
@@ -60,11 +61,17 @@ export function Picker({
   const none = items.filter((c) => !c.has && match(c)).sort(order);
   const star = (id: string) => setStars((s) => (s.includes(id) ? s.filter((x) => x !== id) : [...s, id]));
 
+  // Whole strings for each kind, so each language can word them as it must.
+  const words =
+    noun === "dictionaries"
+      ? { choose: t("Choose from the dictionaries"), filter: t("Filter dictionaries") }
+      : { choose: t("Choose from the commentaries"), filter: t("Filter commentaries") };
+
   const row = (c: PickItem) => (
     <div key={c.id} className={`row ${c.id === module ? "on" : ""}`}>
       <button
         className="star"
-        aria-label={stars.includes(c.id) ? `Unstar ${c.title}` : `Star ${c.title}`}
+        aria-label={stars.includes(c.id) ? t("Unstar {title}", { title: c.title }) : t("Star {title}", { title: c.title })}
         style={{ color: stars.includes(c.id) ? "#e3b341" : "var(--muted)" }}
         onClick={() => star(c.id)}
       >
@@ -72,7 +79,7 @@ export function Picker({
       </button>
       <button
         className="grow"
-        style={{ border: "none", background: "none", textAlign: "left", minHeight: 48, padding: 0, fontSize: 16 }}
+        style={{ border: "none", background: "none", textAlign: "start", minHeight: 48, padding: 0, fontSize: 16 }}
         onClick={() => onPick(c.id)}
       >
         {c.title}
@@ -89,19 +96,19 @@ export function Picker({
   return (
     <>
       <div className="scrim" style={{ zIndex: 12 }} onClick={onClose} />
-      <section className="sheet picker" style={{ zIndex: 13 }} aria-label={`Choose from the ${noun}`}>
+      <section className="sheet picker" style={{ zIndex: 13 }} aria-label={words.choose}>
         <div className="grab">
           <span />
         </div>
         <div className="shead">
           <h2 style={{ flex: 1 }}>{heading}</h2>
           <button className="done" onClick={onClose}>
-            Done
+            {t("Done")}
           </button>
         </div>
         <label className="filter">
           <Icon name="search" size={15} />
-          <input placeholder={`Filter ${noun}`} aria-label={`Filter ${noun}`} value={filter} onChange={(e) => setFilter(e.target.value)} />
+          <input placeholder={words.filter} aria-label={words.filter} value={filter} onChange={(e) => setFilter(e.target.value)} />
         </label>
         <div className="sbody">
           <p className="label">{hasLabel}</p>
@@ -116,11 +123,11 @@ export function Picker({
               </>
             ) : (
               <button className="fold" onClick={() => setShowAll(true)}>
-                {none.length} more ›
+                {pn(none.length, "{n} more", "{n} more")} ›
               </button>
             ))}
           <p className="m" style={{ fontSize: 12, color: "var(--muted)", marginTop: 12 }}>
-            Starred ones come first.
+            {t("Starred ones come first.")}
           </p>
         </div>
       </section>

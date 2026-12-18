@@ -3,6 +3,8 @@
 
 // Copying text, said in the middle of the screen (App.tsx's message, "tes-tell"), as nothing else shows it.
 
+import { t } from "../../src/i18n";
+
 /** Text to the clipboard, then `said` told: the web view's clipboard, or the old way where it has none. */
 export async function copyText(text: string, said: string) {
   let ok: boolean;
@@ -11,21 +13,21 @@ export async function copyText(text: string, said: string) {
     ok = true;
   } catch {
     // Some Android web views refuse the clipboard: a selected field copied, which they all allow.
-    const t = document.createElement("textarea");
-    t.value = text;
-    t.setAttribute("readonly", "");
-    t.style.position = "fixed";
-    t.style.opacity = "0";
-    document.body.appendChild(t);
-    t.select();
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
     try {
       ok = document.execCommand("copy");
     } catch {
       ok = false;
     }
-    t.remove();
+    ta.remove();
   }
-  tell(ok ? said : "It couldn't be copied.", ok);
+  tell(ok ? said : t("It couldn't be copied."), ok);
 }
 
 /** A short message in the middle of the screen, over a dimmed page (App.tsx). */

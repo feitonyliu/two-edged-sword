@@ -12,13 +12,13 @@
 import { invoke } from "@tauri-apps/api/core";
 import { useRef, useState } from "react";
 import { parseRef } from "../../src/bible";
+import { pn, t } from "../../src/i18n";
 import { prayingNow } from "../../src/prayer";
 import type { Module } from "./api";
 import { Icon, type IconName } from "./icons";
 import {
   fillDate,
   moveStep,
-  NEEDS_READING,
   newStep,
   newWebsite,
   partLabel,
@@ -31,8 +31,8 @@ import {
   QUIET_PRESETS,
   StepKind,
   stepMinutes,
-  stepName,
-  stepNote,
+  stepNote as sharedNote,
+  type StepNames,
   today,
   todayFor,
   totalMinutes,
@@ -68,6 +68,25 @@ const KINDS = Object.fromEntries(
 ) as Record<StepKind, { name: string; blurb: string; icon: IconName; colour: string; mac: boolean }>;
 const ADDABLE: StepKind[] = ["prayer", "reading", "devotional", "passage", "still"];
 
+/** A step's name in the list: plans.ts's, in the interface's language (as the desktop's src/QuietSteps.tsx names it). */
+function stepName(x: PlanStep, n: StepNames): string {
+  if (x.kind === "reading") return x.part === undefined ? t("Today's reading") : (n.parts[x.part] ?? t("Reading {n}", { n: x.part + 1 }));
+  if (x.kind === "devotional") return n.devotional(x.devotional);
+  if (x.kind === "worship" && x.style === "praise") return t("Praise");
+  return t(STEP_KINDS[x.kind].name);
+}
+
+/** The line under a step's name, for the steps it's the same for everywhere: plans.ts's, in the interface's language. */
+function stepNote(x: PlanStep, n: StepNames & { points: number; noReading: boolean }): string {
+  if ((x.kind === "worship" || x.kind === "closing") && n.noReading) return t("Needs a Reading step to choose from");
+  if (x.kind === "prayer")
+    return n.points ? pn(n.points, "Pray through {n} point", "Pray through {n} points") : t("Your prayer list is empty");
+  if (x.kind === "reading")
+    return x.part === undefined ? n.parts.join(" · ") || t("Today's chapters") : t("Today's reading {n}", { n: x.part + 1 });
+  if (x.kind === "still") return pn(x.minutes, "{n} minute of quiet", "{n} minutes of quiet");
+  return sharedNote(x, n);
+}
+
 const StepIcon = ({ kind }: { kind: StepKind }) => (
   <span className="qs-ico" style={{ background: KINDS[kind].colour }}>
     <Icon name={KINDS[kind].icon} size={18} />
@@ -88,7 +107,7 @@ export function StepsList({ plan, modules }: { plan: Plan; modules: Module[] }) 
     plansStore.update(withSteps(now, xs));
   };
   const points = prayingNow(prayer).length;
-  const devName = (id: string) => online.find((o) => o.id === id)?.title ?? modules.find((m) => m.id === id)?.title ?? "Devotional";
+  const devName = (id: string) => online.find((o) => o.id === id)?.title ?? modules.find((m) => m.id === id)?.title ?? t("Devotional");
   // Named, and noted where it's the same, as the desktop does (plans.ts).
   const names = { devotional: devName, parts };
   const name = (x: PlanStep) => stepName(x, names);
@@ -97,8 +116,9 @@ export function StepsList({ plan, modules }: { plan: Plan; modules: Module[] }) 
     // The same as the desktop's (plans.ts), but for where the songs and the verse come from.
     const shared = stepNote(x, { ...names, points, noReading });
     if (shared) return shared;
-    if (x.kind === "worship") return IOS || ANDROID ? `Chosen on your computer, played in ${MUSIC_APP}` : "Plays on your computer";
-    return x.kind === "closing" ? "Chosen on your computer" : "";
+    if (x.kind === "worship")
+      return IOS || ANDROID ? t("Chosen on your computer, played in {app}", { app: MUSIC_APP }) : t("Plays on your computer");
+    return x.kind === "closing" ? t("Chosen on your computer") : "";
   };
   const total = totalMinutes(steps, parts.length);
   const move = (id: string, to: number) => {
@@ -141,15 +161,15 @@ export function StepsList({ plan, modules }: { plan: Plan; modules: Module[] }) 
   return (
     <>
       <p className="label" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: 18 }}>
-        <span>Steps</span>
+        <span>{t("Steps")}</span>
         <button className="linkbtn" onClick={() => setEditing(!editing)}>
-          {editing ? "Done" : "Edit"}
+          {editing ? t("Done") : t("Edit")}
         </button>
       </p>
       <ol
         ref={list}
         className={`qsteps card flush ${editing ? "editing" : ""} ${dragging ? "dragging" : ""}`}
-        aria-label="Quiet time's steps"
+        aria-label={t("Quiet time's steps")}
       >
         {steps.map((x) => (
           <li
@@ -160,7 +180,7 @@ export function StepsList({ plan, modules }: { plan: Plan; modules: Module[] }) 
             {editing && (
               <button
                 className="qstep-del"
-                aria-label={`Remove ${name(x)}`}
+                aria-label={t("Remove {name}", { name: name(x) })}
                 disabled={steps.length === 1}
                 onClick={() => set(steps.filter((y) => y.id !== x.id))}
               >
@@ -171,13 +191,18 @@ export function StepsList({ plan, modules }: { plan: Plan; modules: Module[] }) 
               <StepIcon kind={x.kind} />
               <span className="qstep-text">
                 <b>{name(x)}</b>
-                <span className={note(x) === NEEDS_READING ? "warn" : ""}>{note(x)}</span>
+                <span className={(x.kind === "worship" || x.kind === "closing") && noReading ? "warn" : ""}>{note(x)}</span>
               </span>
-              <span className="m qstep-min">{stepMinutes(x, parts.length)} min</span>
+              <span className="m qstep-min">{t("{n} min", { n: stepMinutes(x, parts.length) })}</span>
               {!editing && <span className="m">›</span>}
             </button>
             {editing && (
-              <span className="qstep-grip" role="button" aria-label={`Move ${name(x)}`} onPointerDown={(e) => startDrag(e, x.id)}>
+              <span
+                className="qstep-grip"
+                role="button"
+                aria-label={t("Move {name}", { name: name(x) })}
+                onPointerDown={(e) => startDrag(e, x.id)}
+              >
                 <Icon name="grip" size={22} />
               </span>
             )}
@@ -186,40 +211,40 @@ export function StepsList({ plan, modules }: { plan: Plan; modules: Module[] }) 
       </ol>
       <button className="qsteps-add" onClick={() => setOpen("add")}>
         <Icon name="plus" size={18} />
-        Add a step
+        {t("Add a step")}
       </button>
       {/* Under the steps' minutes: about how long the whole of Quiet time takes. */}
       <p className="m qsteps-total">
-        Total time <b>{WORDS.total(total)}</b>
+        {t("Total time")} <b>{t("about {n} min", { n: total })}</b>
       </p>
 
       {open && (
         <>
           <div className="scrim" onClick={() => setOpen(null)} />
-          <section className="sheet qsheet" aria-label={open === "add" ? "Add a step" : chosen ? name(chosen) : ""}>
+          <section className="sheet qsheet" aria-label={open === "add" ? t("Add a step") : chosen ? name(chosen) : ""}>
             {open === "add" ? (
               <>
                 <div className="qsheet-head">
-                  <h2>Add a step</h2>
+                  <h2>{t("Add a step")}</h2>
                   <button className="linkbtn" onClick={() => setOpen(null)}>
-                    Cancel
+                    {t("Cancel")}
                   </button>
                 </div>
                 {ADDABLE.map((k) => (
                   <button key={k} className="qsheet-kind" onClick={() => add(k)}>
                     <StepIcon kind={k} />
                     <span className="qstep-text">
-                      <b>{KINDS[k].name}</b>
-                      <span>{KINDS[k].blurb}</span>
+                      <b>{t(KINDS[k].name)}</b>
+                      <span>{t(KINDS[k].blurb)}</span>
                     </span>
                   </button>
                 ))}
                 <p className="m" style={{ margin: "4px 4px 0" }}>
-                  Worship and Closing verse are added on your computer: they need its Music library and AI assistant.
+                  {t("Worship and Closing verse are added on your computer: they need its Music library and AI assistant.")}
                 </p>
                 {/* The desktop's ready-made orders (plans.ts), in place of the steps there are. */}
                 <p className="label" style={{ margin: "14px 4px 6px" }}>
-                  Or start from
+                  {t("Or start from")}
                 </p>
                 {QUIET_PRESETS.map((p) => (
                   <button
@@ -231,11 +256,11 @@ export function StepsList({ plan, modules }: { plan: Plan; modules: Module[] }) 
                     }}
                   >
                     <span className="qstep-text">
-                      <b>{p.name}</b>
+                      <b>{t(p.name)}</b>
                       <span>
                         {p
                           .steps()
-                          .map((x) => KINDS[x.kind].name)
+                          .map((x) => t(KINDS[x.kind].name))
                           .join(" · ")}
                       </span>
                     </span>
@@ -248,7 +273,7 @@ export function StepsList({ plan, modules }: { plan: Plan; modules: Module[] }) 
                   <StepIcon kind={chosen.kind} />
                   <h2>{name(chosen)}</h2>
                   <button className="linkbtn" onClick={() => setOpen(null)}>
-                    Done
+                    {t("Done")}
                   </button>
                 </div>
                 <StepSettings
@@ -267,7 +292,7 @@ export function StepsList({ plan, modules }: { plan: Plan; modules: Module[] }) 
                   }}
                 >
                   <Icon name="trash" size={18} />
-                  Remove this step
+                  {t("Remove this step")}
                 </button>
               </>
             ) : null}
@@ -309,34 +334,41 @@ function StepSettings({
         <p className="m qsheet-note">
           {step.kind === "worship"
             ? IOS || ANDROID
-              ? `Songs chosen from your computer's Music library by its AI assistant. Once it has chosen today's and they've synced, they play here in ${MUSIC_APP}; until then this step is left out.`
-              : "Songs chosen from your computer's Music library by its AI assistant. They play when you go through Quiet time on your computer; here this step is left out."
-            : "A verse chosen by your computer's AI assistant to gather up the day. Once it has chosen today's and it has synced, it's shown here (and read aloud with audio); until then this step is left out."}
+              ? t(
+                  "Songs chosen from your computer's Music library by its AI assistant. Once it has chosen today's and they've synced, they play here in {app}; until then this step is left out.",
+                  { app: MUSIC_APP },
+                )
+              : t(
+                  "Songs chosen from your computer's Music library by its AI assistant. They play when you go through Quiet time on your computer; here this step is left out.",
+                )
+            : t(
+                "A verse chosen by your computer's AI assistant to gather up the day. Once it has chosen today's and it has synced, it's shown here (and read aloud with audio); until then this step is left out.",
+              )}
         </p>
-        {noReading && <p className="m qsheet-note warn">Add a Reading step: this one chooses from the day's reading.</p>}
+        {noReading && <p className="m qsheet-note warn">{t("Add a Reading step: this one chooses from the day's reading.")}</p>}
       </>
     );
   if (step.kind === "prayer")
-    return <p className="m qsheet-note">Opens Pray through, one point at a time. Left out while your prayer list is empty.</p>;
+    return <p className="m qsheet-note">{t("Opens Pray through, one point at a time. Left out while your prayer list is empty.")}</p>;
   if (step.kind === "reading")
     return (
       <div className="qsheet-field">
-        <span>Read</span>
+        <span>{t("Read")}</span>
         <Seg
           value={step.part ?? -1}
-          options={[[-1, "All of today's"] as [number, string], ...parts.map((p, i) => [i, p] as [number, string])]}
+          options={[[-1, t("All of today's")] as [number, string], ...parts.map((p, i) => [i, p] as [number, string])]}
           onChange={(n) => onChange(n < 0 ? { id: step.id, kind: "reading" } : { ...step, part: n })}
         />
-        <p className="m">Parts of the day no Reading step has are read after the last one.</p>
+        <p className="m">{t("Parts of the day no Reading step has are read after the last one.")}</p>
       </div>
     );
   if (step.kind === "still")
     return (
       <div className="qsheet-field">
-        <span>Length</span>
+        <span>{t("Length")}</span>
         <Seg
           value={step.minutes}
-          options={[1, 2, 3, 5, 10].map((n) => [n, `${n} min`] as [number, string])}
+          options={[1, 2, 3, 5, 10].map((n) => [n, t("{n} min", { n })] as [number, string])}
           onChange={(n) => onChange({ ...step, minutes: n })}
         />
       </div>
@@ -358,7 +390,7 @@ function PassageChoice({ step, onChange }: { step: Extract<PlanStep, { kind: "pa
         setText("");
       }}
     >
-      <span>Passage</span>
+      <span>{t("Passage")}</span>
       <div style={{ display: "flex", gap: 8 }}>
         <input
           className="field"
@@ -366,13 +398,13 @@ function PassageChoice({ step, onChange }: { step: Extract<PlanStep, { kind: "pa
           value={text}
           onChange={(e) => setText(e.target.value)}
           placeholder={psalmLabel(partLabel(step.passage))}
-          aria-label="Passage"
+          aria-label={t("Passage")}
         />
         <button className="primary" type="submit" disabled={!ref} style={{ flex: "none" }}>
-          Change
+          {t("Change")}
         </button>
       </div>
-      {text && !ref && <p className="m">Not a passage: try Proverbs 3:5-6 or Psalm 23.</p>}
+      {text && !ref && <p className="m">{t("Not a passage: try Proverbs 3:5-6 or Psalm 23.")}</p>}
     </form>
   );
 }
@@ -400,7 +432,11 @@ function DevotionalChoice({
         </span>
       </label>
       {own && (
-        <button className="ibtn" aria-label={`Remove ${title}`} onClick={() => webStore.setSites((s) => s.filter((w) => w.id !== id))}>
+        <button
+          className="ibtn"
+          aria-label={t("Remove {name}", { name: title })}
+          onClick={() => webStore.setSites((s) => s.filter((w) => w.id !== id))}
+        >
           <Icon name="close" size={18} />
         </button>
       )}
@@ -408,13 +444,13 @@ function DevotionalChoice({
   );
   return (
     <div className="qsheet-field">
-      {local.length > 0 && <span>In your library</span>}
+      {local.length > 0 && <span>{t("In your library")}</span>}
       {local.map((m) => (
         <Opt key={m.id} id={m.id} title={m.title} />
       ))}
-      <span style={{ marginTop: 8 }}>Online</span>
+      <span style={{ marginTop: 8 }}>{t("Online")}</span>
       {online.map((o) => (
-        <Opt key={o.id} id={o.id} title={o.title} own={o.own} note={o.window ? WORDS.ownView : undefined} />
+        <Opt key={o.id} id={o.id} title={o.title} own={o.own} note={o.window ? t(WORDS.ownView) : undefined} />
       ))}
       <AddWebsite onAdd={(id) => pick(id)} />
     </div>
@@ -433,14 +469,14 @@ function AddWebsite({ onAdd }: { onAdd: (id: string) => void }) {
     return (
       <button className="secondary" style={{ marginTop: 8 }} onClick={() => setOpen(true)}>
         <Icon name="plus" size={18} />
-        Add a website…
+        {t("Add a website…")}
       </button>
     );
   const add = async () => {
     if (!title.trim() || !url.trim()) return;
     // The address rules are the desktop's (plans.ts).
     const { address, error } = webAddress(url);
-    if (error) return setErr(error);
+    if (error) return setErr(t(error));
     setBusy(true);
     setErr(null);
     try {
@@ -466,18 +502,18 @@ function AddWebsite({ onAdd }: { onAdd: (id: string) => void }) {
         add();
       }}
     >
-      <input className="field" placeholder="Name" aria-label="Name" value={title} onChange={(e) => setTitle(e.target.value)} />
+      <input className="field" placeholder={t("Name")} aria-label={t("Name")} value={title} onChange={(e) => setTitle(e.target.value)} />
       <input
         className="field"
         placeholder="https://…"
-        aria-label="Address"
+        aria-label={t("Address")}
         inputMode="url"
         autoCapitalize="off"
         autoCorrect="off"
         value={url}
         onChange={(e) => setUrl(e.target.value)}
       />
-      <p className="m">{WEB_DATE_HINT}</p>
+      <p className="m">{t(WEB_DATE_HINT)}</p>
       {err && (
         <p className="m" style={{ color: "var(--red)" }}>
           {err}
@@ -485,10 +521,10 @@ function AddWebsite({ onAdd }: { onAdd: (id: string) => void }) {
       )}
       <div style={{ display: "flex", gap: 8 }}>
         <button className="secondary" type="button" onClick={() => setOpen(false)}>
-          Cancel
+          {t("Cancel")}
         </button>
         <button className="primary" type="submit" disabled={busy || !title.trim() || !url.trim()}>
-          {busy ? "Checking…" : "Add"}
+          {busy ? t("Checking…") : t("Add")}
         </button>
       </div>
     </form>

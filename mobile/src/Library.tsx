@@ -11,8 +11,9 @@ import { ImageViewer } from "./ImageViewer";
 import { NavButtons } from "./NavButtons";
 import { Ref } from "../../src/bible";
 import { renderHtml } from "../../src/esword";
-import { LIBRARY_GROUPS, licenceOf, noDescription } from "../../src/modules";
+import { LIBRARY_GROUPS, licenceOf } from "../../src/modules";
 import { xrefModules } from "../../src/study";
+import { t } from "../../src/i18n";
 
 /** Where the downloads live: the GitHub release tagged `modules` (mobile/tools/modules_release.py). */
 const RELEASE = "https://github.com/waynetd777/two-edged-sword/releases/download/modules/";
@@ -58,17 +59,23 @@ function sections<T extends { id: string; kind: Kind; title: string; features?: 
   return out.length === 1 && group === "books" ? [{ label: "", items: out[0].items }] : out;
 }
 
-/** What a module is, in its About: "This commentary has no description." */
-const WHAT: Record<Kind, string> = {
-  bible: "Bible",
-  commentary: "commentary",
-  dictionary: "dictionary",
-  lexicon: "lexicon",
-  reference: "book",
-  devotional: "book",
-};
+/** What a module's About says when it has nothing to say: "This commentary has no description." */
+const noDescription = (kind: Kind) =>
+  kind === "bible"
+    ? t("This Bible has no description.")
+    : kind === "commentary"
+      ? t("This commentary has no description.")
+      : kind === "dictionary"
+        ? t("This dictionary has no description.")
+        : kind === "lexicon"
+          ? t("This lexicon has no description.")
+          : kind === "devotional"
+            ? t("This devotional has no description.")
+            : t("This book has no description.");
 
-const mb = (n: number) => (n >= 10e6 ? `${Math.round(n / 1e6)} MB` : `${(n / 1e6).toFixed(1)} MB`);
+const mb = (n: number) => t("{n} MB", { n: n >= 10e6 ? Math.round(n / 1e6) : (n / 1e6).toFixed(1) });
+/** A download's sizes: to download, and once it's on the device. */
+const sizes = (o: Offer) => t("{download} to download · {size} on the phone", { download: mb(o.gz), size: mb(o.size) });
 
 interface Going {
   done: number;
@@ -102,11 +109,12 @@ export function Library({
   const [going, setGoing] = useState<Record<string, Going>>({});
   const [removing, setRemoving] = useState<Module | null>(null);
   /** The About open: a module on the phone (read from it) or one to download (from the manifest). */
-  const [about, setAbout] = useState<{ title: string; abbrev: string; what: string; sub: string; html: string | null } | null>(null);
+  const [about, setAbout] = useState<{ title: string; abbrev: string; kind: Kind; sub: string; html: string | null } | null>(null);
   /** Where a module on the phone came from: the app, the downloads, or brought in (AirDrop, Files). */
-  const whence = (m: Module) => (m.source === "bundled" ? "Built in" : offers.some((o) => o.file === m.file) ? "Downloaded" : "Added");
+  const whence = (m: Module) =>
+    m.source === "bundled" ? t("Built in") : offers.some((o) => o.file === m.file) ? t("Downloaded") : t("Added");
   const showAbout = (m: Module) => {
-    setAbout({ title: m.title, abbrev: m.abbrev, what: WHAT[m.kind], sub: `${whence(m)} · ${mb(m.size)}`, html: null });
+    setAbout({ title: m.title, abbrev: m.abbrev, kind: m.kind, sub: `${whence(m)} · ${mb(m.size)}`, html: null });
     api
       .moduleInfo(m.kind, m.id)
       .then((html) => setAbout((a) => (a && a.title === m.title ? { ...a, html } : a)))
@@ -114,9 +122,8 @@ export function Library({
   };
   /** A download's About, from the manifest; its cover is fetched, and shown once it comes. */
   const showOffer = (o: Offer) => {
-    const sub = `${mb(o.gz)} to download · ${mb(o.size)} on the phone`;
     const info = o.info ?? "";
-    setAbout({ title: o.title, abbrev: o.abbrev, what: WHAT[o.kind], sub, html: info });
+    setAbout({ title: o.title, abbrev: o.abbrev, kind: o.kind, sub: sizes(o), html: info });
     if (!o.cover || !info.includes('<img src="cover">')) return;
     const type = `image/${o.cover.split(".").pop()}`;
     api
@@ -135,7 +142,7 @@ export function Library({
       .catch(() => {});
   };
   const InfoButton = ({ label, onClick }: { label: string; onClick: () => void }) => (
-    <button className="infobtn" aria-label={`About ${label}`} onClick={onClick}>
+    <button className="infobtn" aria-label={t("About {name}", { name: label })} onClick={onClick}>
       <Icon name="info" size={20} />
     </button>
   );
@@ -168,8 +175,8 @@ export function Library({
       setBase(url);
       api
         .fetchManifest(url + "manifest.json")
-        .then((t) => {
-          const m = JSON.parse(t) as { modules: Offer[] };
+        .then((text) => {
+          const m = JSON.parse(text) as { modules: Offer[] };
           setOffers(m.modules);
           save("offers", m.modules);
           setOffline(null);
@@ -231,17 +238,17 @@ export function Library({
     <>
       <header className="topbar">
         <NavButtons />
-        <h1 className="bartitle">Library</h1>
+        <h1 className="bartitle">{t("Library")}</h1>
         <span className="spacer" />
         <span className="m" style={{ paddingRight: 4 }}>
-          {mb(used)} used
+          {t("{size} used", { size: mb(used) })}
         </span>
       </header>
       <div className="results">
         <div className="seg fit" role="tablist" style={{ margin: "0 0 14px" }}>
           {GROUPS.map((x) => (
             <button key={x.id} role="tab" aria-selected={group === x.id} onClick={() => setGroup(x.id)}>
-              {x.name}
+              {t(x.name)}
             </button>
           ))}
         </div>
@@ -249,7 +256,7 @@ export function Library({
         <div className="card flush" style={{ marginBottom: 14 }}>
           <div style={{ display: "flex", alignItems: "center", padding: "8px 10px 0 14px" }}>
             <p className="label" style={{ margin: 0, flex: 1 }}>
-              On this {deviceWord}
+              {deviceWord === "phone" ? t("On this phone") : t("On this tablet")}
             </p>
             {/* A module from elsewhere (AirDropped to Downloads, iCloud Drive, a USB stick): chosen in the system's
                 picker, copied to the Inbox, and taken in by App.tsx, which says what came. */}
@@ -261,14 +268,14 @@ export function Library({
                   .catch((e) => invoke("log", { msg: `pick_modules: ${e}` }))
               }
             >
-              Add from Files
+              {t("Add from Files")}
             </button>
           </div>
           {here.length ? (
             sections(group, here).flatMap((sec) => [
               sec.label && (
                 <p key={sec.label} className="label sub">
-                  {sec.label}
+                  {t(sec.label)}
                 </p>
               ),
               ...sec.items.map((m) => (
@@ -285,11 +292,11 @@ export function Library({
                       className="mini accent"
                       onClick={() => (m.kind === "dictionary" ? onDictionary(m.id) : m.kind === "lexicon" ? onLexicon() : onRead(m.id))}
                     >
-                      {m.kind === "reference" || m.kind === "devotional" ? "Read" : "Open"}
+                      {m.kind === "reference" || m.kind === "devotional" ? t("Read") : t("Open")}
                     </button>
                   )}
                   {m.source === "app" && (
-                    <button className="round danger" aria-label={`Remove ${m.title}`} onClick={() => setRemoving(m)}>
+                    <button className="round danger" aria-label={t("Remove {title}", { title: m.title })} onClick={() => setRemoving(m)}>
                       <Icon name="trash" size={18} />
                     </button>
                   )}
@@ -298,19 +305,19 @@ export function Library({
             ])
           ) : (
             <p className="empty" style={{ padding: "0 14px 12px" }}>
-              None yet.
+              {t("None yet.")}
             </p>
           )}
         </div>
 
         <div className="card flush">
           <p className="label" style={{ padding: "12px 14px 4px", margin: 0 }}>
-            To download
+            {t("To download")}
           </p>
           {sections(group, toGet).flatMap((sec) => [
             sec.label && (
               <p key={sec.label} className="label sub">
-                {sec.label}
+                {t(sec.label)}
               </p>
             ),
             ...sec.items.map((o) => {
@@ -325,17 +332,21 @@ export function Library({
                       </span>
                     ) : (
                       <span className="m" style={d?.error ? { color: "var(--red)" } : undefined}>
-                        {d?.error ? `Couldn't download: ${d.error}` : `${mb(o.gz)} to download · ${mb(o.size)} on the phone`}
+                        {d?.error ? t("Couldn't download: {error}", { error: d.error }) : sizes(o)}
                       </span>
                     )}
                   </span>
                   <InfoButton label={o.title} onClick={() => showOffer(o)} />
                   {d && !d.error ? (
-                    <button className="mini" aria-label={`Stop downloading ${o.title}`} onClick={() => api.cancelDownload(o.file)}>
+                    <button
+                      className="mini"
+                      aria-label={t("Stop downloading {title}", { title: o.title })}
+                      onClick={() => api.cancelDownload(o.file)}
+                    >
                       ✕
                     </button>
                   ) : (
-                    <button className="round" aria-label={`Download ${o.title}`} onClick={() => get(o)}>
+                    <button className="round" aria-label={t("Download {title}", { title: o.title })} onClick={() => get(o)}>
                       <Icon name="download" size={18} />
                     </button>
                   )}
@@ -345,42 +356,43 @@ export function Library({
           ])}
           {!toGet.length && (
             <p className="empty" style={{ padding: "0 14px 12px" }}>
-              {offers.length ? "You have them all." : offline ? "The downloads can't be reached just now." : "Looking…"}
+              {offers.length ? t("You have them all.") : offline ? t("The downloads can't be reached just now.") : t("Looking…")}
             </p>
           )}
         </div>
         {offline && offers.length > 0 && (
           <p className="m" style={{ marginTop: 10 }}>
-            Offline: this is the list from last time.
+            {t("Offline: this is the list from last time.")}
           </p>
         )}
         <p className="m" style={{ marginTop: 12, lineHeight: 1.5 }}>
-          The downloads are in the public domain or under an open licence, built for Two-edged Sword from their original sources. A module
-          you add yourself keeps its own terms. Each one's About (ⓘ) says which.
+          {t(
+            "The downloads are in the public domain or under an open licence, built for Two-edged Sword from their original sources. A module you add yourself keeps its own terms. Each one's About (ⓘ) says which.",
+          )}
         </p>
       </div>
 
       {about && (
         <>
           <div className="scrim" onClick={() => setAbout(null)} />
-          <section className="sheet tall" aria-label={`About ${about.title}`}>
+          <section className="sheet tall" aria-label={t("About {name}", { name: about.title })}>
             <div className="grab" onClick={() => setAbout(null)}>
               <span />
             </div>
             <div className="shead">
               <h2 style={{ flex: 1 }}>{about.title}</h2>
               <button className="done" onClick={() => setAbout(null)}>
-                Done
+                {t("Done")}
               </button>
             </div>
             <div className="sbody">
               <p className="m" style={{ marginTop: 0 }}>
                 {/* Its terms, as its About text gives them (modules.ts), once that's read. */}
-                {about.html?.trim() ? `${licenceOf({ abbrev: about.abbrev, info: about.html })} · ` : ""}
+                {about.html?.trim() ? `${t(licenceOf({ abbrev: about.abbrev, info: about.html }))} · ` : ""}
                 {about.sub}
               </p>
               {about.html === null ? (
-                <p className="empty">Opening…</p>
+                <p className="empty">{t("Opening…")}</p>
               ) : about.html.trim() ? (
                 <div className="prose about">
                   {renderHtml(about.html, {
@@ -394,7 +406,7 @@ export function Library({
                   })}
                 </div>
               ) : (
-                <p className="empty">{noDescription(about.what)}</p>
+                <p className="empty">{noDescription(about.kind)}</p>
               )}
             </div>
           </section>
@@ -404,16 +416,16 @@ export function Library({
       {removing && (
         <>
           <div className="scrim" onClick={() => setRemoving(null)} />
-          <section className="sheet" aria-label="Remove" style={{ padding: "16px 16px calc(var(--bottom) + 16px)" }}>
+          <section className="sheet" aria-label={t("Remove")} style={{ padding: "16px 16px calc(var(--bottom) + 16px)" }}>
             <p style={{ margin: "0 0 14px", fontSize: 16 }}>
-              Remove {removing.title}? It frees {mb(removing.size)}, and you can download it again.
+              {t("Remove {title}? It frees {size}, and you can download it again.", { title: removing.title, size: mb(removing.size) })}
             </p>
             <div className="actions">
               <button className="secondary" onClick={() => setRemoving(null)}>
-                Keep
+                {t("Keep")}
               </button>
               <button className="primary danger" onClick={() => remove(removing)}>
-                Remove
+                {t("Remove")}
               </button>
             </div>
           </section>

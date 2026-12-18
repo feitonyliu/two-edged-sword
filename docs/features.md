@@ -99,7 +99,7 @@ It works the same on Windows, except:
 - Changing language also switches the default translation to that language's most-used Bible, when your library has one.
 - العربية (Arabic), עברית (Hebrew) and ܣܘܪܝܝܐ (Syriac) read right to left: the whole layout mirrors, while each Bible keeps its own direction.
 - Beyond the default Bible, the interface language changes nothing else. Bibles, commentaries and your journal stay in their own languages, and your writing is never translated.
-- The help guides show in the interface language too. The Mac's app menu and the phone app are English for now.
+- The help guides and the phone app show in the interface language too; the phone app follows the phone's own language until you choose another in its Settings. The Mac's app menu is English for now.
 
 ## Help check a translation
 

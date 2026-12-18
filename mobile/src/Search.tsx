@@ -7,27 +7,23 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { fmtRef, parseRef, Ref } from "../../src/bible";
 import { docSegments, plainText, renderHtml, tokenize } from "../../src/esword";
 import {
-  bibleCount,
   commentRef,
   DEFAULT_MODE,
   DEFAULT_WHOLE,
-  firstShown,
   journalMatches,
   journalSnippet,
   mark,
   matchPara,
-  moreShown,
-  resultsHeading,
-  SEARCH_EMPTY,
-  SEARCH_HINT,
   SEARCH_MODES,
   SEARCH_RANGES,
   SEARCH_SCOPES,
   searchDocs,
   searchRange,
+  SearchRange,
   SearchScope,
   searchTerms,
   searchTotals,
+  STRONGS_EXAMPLE,
   WHOLE_WORDS,
 } from "../../src/searching";
 import { api, Article, Module, save, saved, scene, SearchMode, SearchResults } from "./api";
@@ -35,8 +31,13 @@ import { Icon } from "./icons";
 import { useJournal } from "./journal";
 import { entryDate, openEntry } from "./JournalEdit";
 import { NavButtons } from "./NavButtons";
+import { pn, t } from "../../src/i18n";
+import { sectionName } from "../../src/booknames";
 
 type Scope = SearchScope;
+
+/** A range's name in the interface language: a section's as this language's Bibles head them, as the desktop does. */
+const rangeName = (r: SearchRange) => (["Gospels", "Letters", "Prophets", "Wisdom"].includes(r.name) ? sectionName(r.name) : t(r.name));
 
 /** Where something found should open: a verse in Read, with a commentary's notes when it came from one. */
 export interface Jump {
@@ -86,7 +87,7 @@ function Choose<T extends string>({
         <div className="shead">
           <h2 style={{ flex: 1 }}>{title}</h2>
           <button className="done" onClick={onClose}>
-            Done
+            {t("Done")}
           </button>
         </div>
         <div className="sbody">
@@ -107,6 +108,22 @@ function Choose<T extends string>({
       </section>
     </>
   );
+}
+
+/** A way of matching's name for a chip with little room. */
+function searchModeShort(mode: SearchMode) {
+  return mode === "all" ? t("All words") : mode === "any" ? t("Any word") : t("Phrase");
+}
+
+/** The Bible's count, with the Strong's number searched for, saying so when only the first are shown. */
+function bibleCount(shown: number, count: number, num: string | null) {
+  if (num)
+    return count > shown
+      ? pn(count, "{n} verse with {num}, first {shown} shown", "{n} verses with {num}, first {shown} shown", { num, shown })
+      : pn(count, "{n} verse with {num}", "{n} verses with {num}", { num });
+  return count > shown
+    ? pn(count, "{n} verse, first {shown} shown", "{n} verses, first {shown} shown", { shown })
+    : pn(count, "{n} verse", "{n} verses");
 }
 
 /** A dictionary entry found by a search, over the results. */
@@ -147,14 +164,14 @@ export function Entry({
         <div className="shead">
           <h2 style={{ flex: 1 }}>{topic}</h2>
           <button className="done" onClick={onClose}>
-            Done
+            {t("Done")}
           </button>
         </div>
         <div className="sbody">
           {a === undefined ? (
-            <p className="empty">Opening…</p>
+            <p className="empty">{t("Opening…")}</p>
           ) : !a ? (
-            <p className="empty">This entry couldn't be read.</p>
+            <p className="empty">{t("This entry couldn't be read.")}</p>
           ) : (
             <>
               <p className="label">{a.title}</p>
@@ -292,8 +309,8 @@ export function Search({
               ref={input}
               type="search"
               enterKeyHint="search"
-              placeholder="Search, or type a reference like rom 8 28"
-              aria-label="Search, or type a reference"
+              placeholder={t("Search, or type a reference like rom 8 28")}
+              aria-label={t("Search, or type a reference")}
               value={q}
               onChange={(e) => setQ(e.target.value)}
               onKeyDown={(e) => {
@@ -306,7 +323,7 @@ export function Search({
               spellCheck={false}
             />
             {q && (
-              <button className="clear" aria-label="Clear" onClick={() => (setQ(""), input.current?.focus())}>
+              <button className="clear" aria-label={t("Clear")} onClick={() => (setQ(""), input.current?.focus())}>
                 ✕
               </button>
             )}
@@ -317,13 +334,13 @@ export function Search({
             {bmod?.abbrev || bible.toUpperCase()} <Icon name="down" size={12} />
           </button>
           <button className="chip" onClick={() => setChoosing("range")}>
-            {r.name} <Icon name="down" size={12} />
+            {rangeName(r)} <Icon name="down" size={12} />
           </button>
           <button className="chip" onClick={() => setChoosing("mode")}>
-            {SEARCH_MODES.find((m) => m.id === mode)?.short} <Icon name="down" size={12} />
+            {searchModeShort(mode)} <Icon name="down" size={12} />
           </button>
           <button className={`chip ${whole ? "on" : ""}`} aria-pressed={whole} onClick={() => setWhole(!whole)}>
-            {WHOLE_WORDS}
+            {t(WHOLE_WORDS)}
           </button>
         </div>
       </header>
@@ -332,23 +349,23 @@ export function Search({
         {asRef && q.trim() !== ran && (
           <div className="list" style={{ marginBottom: 12 }}>
             <button className="row" onClick={() => onJump({ ref: asRef })}>
-              <span className="grow">Go to {fmtRef(asRef)}</span>
+              <span className="grow">{t("Go to {ref}", { ref: fmtRef(asRef) })}</span>
               <span className="m">›</span>
             </button>
           </div>
         )}
-        {busy && <p className="empty">Searching…</p>}
-        {err && <p className="empty">The search failed: {err}</p>}
+        {busy && <p className="empty">{t("Searching…")}</p>}
+        {err && <p className="empty">{t("The search failed: {error}", { error: err })}</p>}
         {!busy && !res && !asRef && (
           <p className="empty" style={{ textAlign: "center", marginTop: 40 }}>
-            {SEARCH_EMPTY}
+            {t("Search the Bible, every commentary, dictionary and book in your library, and your journal.")}
             <br />
-            {SEARCH_HINT}.
+            {t("Words, a phrase, or a Strong's number like {num}.", { num: STRONGS_EXAMPLE })}
           </p>
         )}
         {res && !busy && (
           <>
-            <div className="chips" role="tablist" aria-label="Look in" style={{ margin: "0 0 14px" }}>
+            <div className="chips" role="tablist" aria-label={t("Look in")} style={{ margin: "0 0 14px" }}>
               {SEARCH_SCOPES.map((x) => (
                 <button
                   key={x.id}
@@ -360,19 +377,19 @@ export function Search({
                     if (list.current) list.current.scrollTop = 0;
                   }}
                 >
-                  {x.name} {totals[x.id].toLocaleString()}
+                  {t(x.name)} {totals[x.id].toLocaleString()}
                 </button>
               ))}
             </div>
-            {scope === "all" && <p className="label">{resultsHeading(totals.all, ran)}</p>}
+            {scope === "all" && <p className="label">{pn(totals.all, "{n} result for “{q}”", "{n} results for “{q}”", { q: ran })}</p>}
 
             {show("bible") && (
               <div className="found">
                 {res.bible.count ? (
                   <>
                     <p className="label">
-                      {bibleCount(res.bible.hits.length, res.bible.count)}
-                      {res.strongs ? ` with ${ran.toUpperCase()}` : ""} · {res.bible.abbrev || res.bible.title}
+                      {bibleCount(res.bible.hits.length, res.bible.count, res.strongs ? ran.toUpperCase() : null)} ·{" "}
+                      {res.bible.abbrev || res.bible.title}
                     </p>
                     <div className="hits">
                       {res.bible.hits.map((h) => (
@@ -383,11 +400,16 @@ export function Search({
                       ))}
                     </div>
                     {res.bible.count > res.bible.hits.length && (
-                      <p className="more">{firstShown(res.bible.hits.length, res.bible.count, true)}</p>
+                      <p className="more">
+                        {t("First {shown} of {total} shown. Narrow the range to see others.", {
+                          shown: res.bible.hits.length,
+                          total: res.bible.count,
+                        })}
+                      </p>
                     )}
                   </>
                 ) : (
-                  <p className="empty">No verses in the {bmod?.title ?? bible}.</p>
+                  <p className="empty">{t("No verses in the {bible}.", { bible: bmod?.title ?? bible })}</p>
                 )}
               </div>
             )}
@@ -416,11 +438,15 @@ export function Search({
                         );
                       })}
                     </div>
-                    {m.count > m.hits.length && <p className="more">{firstShown(m.hits.length, m.count, true)}</p>}
+                    {m.count > m.hits.length && (
+                      <p className="more">
+                        {t("First {shown} of {total} shown. Narrow the range to see others.", { shown: m.hits.length, total: m.count })}
+                      </p>
+                    )}
                   </div>
                 ))
               ) : (
-                <p className="empty">No commentary mentions it.</p>
+                <p className="empty">{t("No commentary mentions it.")}</p>
               ))}
 
             {show("dictionary") &&
@@ -438,11 +464,11 @@ export function Search({
                         </button>
                       ))}
                     </div>
-                    {m.count > m.hits.length && <p className="more">{moreShown(m.hits.length, m.count)}</p>}
+                    {m.count > m.hits.length && <p className="more">{t("+{n} more", { n: m.count - m.hits.length })}</p>}
                   </div>
                 ))
               ) : (
-                <p className="empty">No dictionary entry has it.</p>
+                <p className="empty">{t("No dictionary entry has it.")}</p>
               ))}
 
             {show("book") &&
@@ -460,17 +486,23 @@ export function Search({
                         </button>
                       ))}
                     </div>
-                    {m.count > m.hits.length && <p className="more">{firstShown(m.hits.length, m.count)}</p>}
+                    {m.count > m.hits.length && (
+                      <p className="more">{t("First {shown} of {total} shown.", { shown: m.hits.length, total: m.count })}</p>
+                    )}
                   </div>
                 ))
               ) : (
-                <p className="empty">No book has it.</p>
+                <p className="empty">{t("No book has it.")}</p>
               ))}
 
             {show("journal") &&
               (journalHits.length ? (
                 <div className="found">
-                  {scope === "all" && <p className="label">Journal · {journalHits.length}</p>}
+                  {scope === "all" && (
+                    <p className="label">
+                      {t("Journal")} · {journalHits.length}
+                    </p>
+                  )}
                   <div className="hits">
                     {journalHits.map((e) => (
                       <button key={e.id} className="hit" onClick={() => openEntry(e.id)}>
@@ -483,7 +515,9 @@ export function Search({
                   </div>
                 </div>
               ) : (
-                <p className="empty">{res.strongs ? "The journal isn't searched for a Strong's number." : "No journal entry has it."}</p>
+                <p className="empty">
+                  {res.strongs ? t("The journal isn't searched for a Strong's number.") : t("No journal entry has it.")}
+                </p>
               ))}
           </>
         )}
@@ -491,7 +525,7 @@ export function Search({
 
       {choosing === "bible" && (
         <Choose
-          title="Bible"
+          title={t("Bible")}
           options={bibles.map((b) => ({ id: b.id, name: b.title, note: b.abbrev }))}
           value={bible}
           onPick={(id) => (setBible(id), setChoosing(null))}
@@ -500,8 +534,8 @@ export function Search({
       )}
       {choosing === "range" && (
         <Choose
-          title="Range"
-          options={SEARCH_RANGES.map((x) => ({ id: x.name, name: x.name }))}
+          title={t("Range")}
+          options={SEARCH_RANGES.map((x) => ({ id: x.name, name: rangeName(x) }))}
           value={r.name}
           onPick={(id) => (setRange(id), setChoosing(null))}
           onClose={() => setChoosing(null)}
@@ -509,8 +543,8 @@ export function Search({
       )}
       {choosing === "mode" && (
         <Choose
-          title="Match"
-          options={SEARCH_MODES}
+          title={t("Match")}
+          options={SEARCH_MODES.map((m) => ({ id: m.id, name: t(m.name) }))}
           value={mode}
           onPick={(id) => (setMode(id), setChoosing(null))}
           onClose={() => setChoosing(null)}

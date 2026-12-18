@@ -9,6 +9,7 @@
 // ticked off part by part as it's passed, under the keys every app uses (plans.ts partKeys).
 
 import { READ_START } from "../../src/reading";
+import { t } from "../../src/i18n";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { PrayThrough } from "../../src/PrayerBoard";
 import { prayingNow } from "../../src/prayer";
@@ -120,18 +121,18 @@ export function phoneSteps(plan: Plan, modules: Module[]): Step[] {
       if (o) out.push({ kind: "web", id: o.id, label: o.title });
       else if (m) out.push({ kind: "doc", module: m.id, label: m.title });
     } else if (x.kind === "prayer") {
-      if (prayingNow(prayerStore.get()).length) out.push({ kind: "prayer", label: "Prayer" });
+      if (prayingNow(prayerStore.get()).length) out.push({ kind: "prayer", label: t("Prayer") });
     } else if (x.kind === "passage")
       out.push({ kind: "reading", parts: [x.passage], every: true, label: psalmLabel(partLabel(x.passage)) });
-    else if (x.kind === "still") out.push({ kind: "still", minutes: x.minutes, label: "Be still" });
+    else if (x.kind === "still") out.push({ kind: "still", minutes: x.minutes, label: t("Be still") });
     else if (x.kind === "worship" && (IOS || ANDROID)) {
       // The songs the computer chose today, once it has and they've synced; otherwise left out.
       const p = worshipStore.of(plan.id, x.id, ymd(today()));
-      if (p) out.push({ kind: "worship", songs: p.songs, intro: p.intro, label: x.style === "praise" ? "Praise" : "Worship" });
+      if (p) out.push({ kind: "worship", songs: p.songs, intro: p.intro, label: x.style === "praise" ? t("Praise") : t("Worship") });
     } else if (x.kind === "closing") {
       // Once the computer has chosen it and it's synced; otherwise left out.
       const c = worshipStore.of(plan.id, x.id, ymd(today()))?.closing;
-      if (c) out.push({ kind: "closing", part: { b: c.b, c: c.c, v: c.v, v2: c.v2 }, why: c.why, note: c.note, label: "Closing verse" });
+      if (c) out.push({ kind: "closing", part: { b: c.b, c: c.c, v: c.v, v2: c.v2 }, why: c.why, note: c.note, label: t("Closing verse") });
     }
     // Worship elsewhere: on the computer only.
   });
@@ -214,7 +215,7 @@ function go(d: number) {
   closeWebDevotional();
   put(j >= s.steps.length ? null : { ...s, i: j, n: s.n + 1 });
   // Said in the middle of the screen, as the computer says it.
-  if (j >= s.steps.length) tell(WORDS.done, true);
+  if (j >= s.steps.length) tell(t(WORDS.done), true);
 }
 
 /** The bar, and what a step shows over the page (Pray through, Be still); opens each step as it comes. */
@@ -247,7 +248,7 @@ export function QuietHost({ onJump }: { onJump: (j: Jump) => void }) {
       // Read aloud by its card, after time to read why it was chosen (ClosingCard).
       openIn(bible, partRef(step.part));
       closingRead.current = () =>
-        player.playPlan(bible, stretches([step.part]), () => {}, `${plan?.name ?? "Quiet time"} · ${step.label}`, next);
+        player.playPlan(bible, stretches([step.part]), () => {}, `${plan?.name ?? t("Quiet time")} · ${step.label}`, next);
     } else if (step.kind === "reading") {
       const p = step.parts[0];
       openIn(bible, partRef(p));
@@ -258,7 +259,7 @@ export function QuietHost({ onJump }: { onJump: (j: Jump) => void }) {
               bible,
               stretches(step.parts),
               (k) => !step.every && tick(s, [step.parts[k]]),
-              `${plan?.name ?? "Quiet time"} · ${step.label}`,
+              `${plan?.name ?? t("Quiet time")} · ${step.label}`,
               next,
             ),
           900,
@@ -282,7 +283,7 @@ export function QuietHost({ onJump }: { onJump: (j: Jump) => void }) {
           list={prayer}
           onChange={prayerStore.set}
           touch
-          doneLabel="Go on"
+          doneLabel={t("Go on")}
           chapter={readChapter}
           onClose={() => go(1)}
         />
@@ -299,20 +300,20 @@ export function QuietHost({ onJump }: { onJump: (j: Jump) => void }) {
         />
       )}
       {step.kind === "worship" && <WorshipPage key={s.n} label={step.label} songs={step.songs} intro={step.intro} onDone={() => go(1)} />}
-      <div ref={bar} className="qbar" role="region" aria-label="Quiet time">
-        <div className="qbar-dots" aria-label={WORDS.partOf(s.i + 1, s.steps.length)}>
+      <div ref={bar} className="qbar" role="region" aria-label={t("Quiet time")}>
+        <div className="qbar-dots" aria-label={t("Part {n} of {total}", { n: s.i + 1, total: s.steps.length })}>
           {s.steps.map((_, k) => (
             <span key={k} className={k === s.i ? "on" : k < s.i ? "past" : ""} />
           ))}
         </div>
         <div className={`qbar-row${step.kind === "worship" ? " music" : ""}`}>
           <div className="qbar-side">
-            <button className="ibtn" aria-label={WORDS.previous} disabled={s.i === 0} onClick={() => go(-1)}>
+            <button className="ibtn" aria-label={t(WORDS.previous)} disabled={s.i === 0} onClick={() => go(-1)}>
               <Icon name="back" />
             </button>
             <span className="qbar-now">
               <b>{step.label}</b>
-              {s.audio && <span className="m"> · Listening</span>}
+              {s.audio && <span className="m"> · {t("Listening")}</span>}
             </span>
           </div>
           {step.kind === "worship" && (
@@ -322,13 +323,17 @@ export function QuietHost({ onJump }: { onJump: (j: Jump) => void }) {
           )}
           <div className="qbar-side end">
             {/* The bar has room for "Next" alone; what's next is said to a screen reader, as the computer's button says it. */}
-            <button className="primary qbar-next" aria-label={nextStep ? WORDS.next(nextStep.label) : WORDS.finish} onClick={() => go(1)}>
-              {nextStep ? "Next" : WORDS.finish}
+            <button
+              className="primary qbar-next"
+              aria-label={nextStep ? t("Next: {label}", { label: nextStep.label }) : t(WORDS.finish)}
+              onClick={() => go(1)}
+            >
+              {nextStep ? t("Next") : t(WORDS.finish)}
               {nextStep ? <Icon name="forward" size={16} /> : <Icon name="check" size={16} />}
             </button>
             <button
               className="ibtn"
-              aria-label={WORDS.end}
+              aria-label={t(WORDS.end)}
               onClick={() => {
                 player.stop();
                 if (step.kind === "worship") music("stop");
@@ -369,15 +374,17 @@ function ClosingCard({
       onRead();
       return;
     }
-    const t = window.setTimeout(() => setReadIn((n) => (n === null ? null : n - 1)), 1000);
-    return () => window.clearTimeout(t);
+    const tm = window.setTimeout(() => setReadIn((n) => (n === null ? null : n - 1)), 1000);
+    return () => window.clearTimeout(tm);
   }, [readIn]); // eslint-disable-line react-hooks/exhaustive-deps
   if (hidden) return null;
   return (
     <div className="closing-card" role="note">
       <div className="closing-head">
-        <span className="label">Closing verse · {label}</span>
-        <button className="ibtn" aria-label="Hide" onClick={() => setHidden(true)}>
+        <span className="label">
+          {t("Closing verse")} · {label}
+        </span>
+        <button className="ibtn" aria-label={t("Hide")} onClick={() => setHidden(true)}>
           <Icon name="close" size={16} />
         </button>
       </div>
@@ -393,9 +400,9 @@ function ClosingCard({
             }}
           >
             <Icon name="play" size={16} />
-            {WORDS.readNow}
+            {t(WORDS.readNow)}
           </button>
-          <span className="m">{WORDS.readIn(readIn)}</span>
+          <span className="m">{t("Read aloud in {n}s", { n: readIn })}</span>
         </div>
       )}
     </div>
@@ -409,10 +416,10 @@ function WorshipButtons() {
   return (
     <>
       {c.length > 0 && <SongProgress time={c.time} length={c.length} playing={c.playing} />}
-      <button className="ibtn" aria-label={c.playing ? "Pause" : "Play"} onClick={worshipToggle}>
+      <button className="ibtn" aria-label={c.playing ? t("Pause") : t("Play")} onClick={worshipToggle}>
         <Icon name={c.playing ? "pause" : "play"} />
       </button>
-      <button className="ibtn" aria-label="Next song" disabled={!c.more} onClick={worshipNext}>
+      <button className="ibtn" aria-label={t("Next song")} disabled={!c.more} onClick={worshipNext}>
         <Icon name="skip" />
       </button>
     </>
@@ -422,18 +429,18 @@ function WorshipButtons() {
 /** How far through the song is, as on the computer: asked every second, counted on here in between.
  *  Only where the bar has room for it (styles.css .song-progress). */
 function SongProgress({ time, length, playing }: { time: number; length: number; playing: boolean }) {
-  const [t, setT] = useState(time);
+  const [pos, setPos] = useState(time);
   useEffect(() => {
     const from = performance.now();
-    setT(time);
+    setPos(time);
     if (!playing) return;
-    const tick = window.setInterval(() => setT(time + (performance.now() - from) / 1000), 250);
+    const tick = window.setInterval(() => setPos(time + (performance.now() - from) / 1000), 250);
     return () => window.clearInterval(tick);
   }, [time, playing]);
-  const at = Math.floor(Math.min(Math.max(t, 0), length));
+  const at = Math.floor(Math.min(Math.max(pos, 0), length));
   const all = Math.floor(length);
   return (
-    <span className="song-progress" aria-label={`${mmss(at)} of ${mmss(all)}`}>
+    <span className="song-progress" aria-label={t("{at} of {total}", { at: mmss(at), total: mmss(all) })}>
       <span className="song-time">{mmss(at)}</span>
       <span className="song-track">
         <i style={{ width: `${(at / length) * 100}%` }} />
@@ -447,13 +454,13 @@ function SongProgress({ time, length, playing }: { time: number; length: number;
 function StillSheet({ minutes, onDone }: { minutes: number; onDone: () => void }) {
   const { left, paused, toggle } = useStill(minutes, onDone);
   return (
-    <div className="still" role="dialog" aria-label="Be still">
-      <span className="label">Be still</span>
+    <div className="still" role="dialog" aria-label={t("Be still")}>
+      <span className="label">{t("Be still")}</span>
       <div className="still-time">{mmss(left)}</div>
-      <p className="still-verse">Be still, and know that I am God. Psalm 46:10</p>
+      <p className="still-verse">{t("Be still, and know that I am God. Psalm 46:10")}</p>
       <button className="secondary" disabled={left <= 0} onClick={toggle}>
         <Icon name={paused ? "play" : "pause"} size={18} />
-        {paused ? "Carry on" : "Pause"}
+        {paused ? t("Carry on") : t("Pause")}
       </button>
     </div>
   );

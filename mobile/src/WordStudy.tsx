@@ -14,6 +14,7 @@ import { NavButtons } from "./NavButtons";
 import type { Jump } from "./Search";
 import { Entry } from "./Search";
 import { SayButton } from "./WordSheet";
+import { pn, t } from "../../src/i18n";
 
 type Named = WordNumber & { word?: string; translit?: string };
 type Related = Omit<Lex, "renderings">;
@@ -66,11 +67,14 @@ export function WordStudy({
   }, [target]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const seq = useRef(0);
-  const lookUp = async (t: string) => {
+  const lookUp = async (word: string) => {
     const n = ++seq.current;
     setFinding(true);
     try {
-      const [words, translit] = await Promise.all([sb ? api.strongsForWord(sb, t) : [], lexicon ? api.translitSearch(lexicon, t) : []]);
+      const [words, translit] = await Promise.all([
+        sb ? api.strongsForWord(sb, word) : [],
+        lexicon ? api.translitSearch(lexicon, word) : [],
+      ]);
       const named = await Promise.all(
         lookupWords(words).map(async (w) => {
           const p = lexicon ? await lexEntry(lexicon, w.num) : null;
@@ -78,10 +82,10 @@ export function WordStudy({
         }),
       );
       if (n !== seq.current) return;
-      setLookup({ q: t, words: named, translit: translit.filter((x) => !named.some((w) => w.num === x.num)) });
+      setLookup({ q: word, words: named, translit: translit.filter((x) => !named.some((w) => w.num === x.num)) });
     } catch (err) {
       // Said in the middle of the screen (App.tsx), as the desktop says it in a toast.
-      if (n === seq.current) tell(WORDS.failed(err), false);
+      if (n === seq.current) tell(t("Couldn't look that up: {error}", { error: String(err) }), false);
     } finally {
       if (n === seq.current) setFinding(false);
     }
@@ -149,8 +153,8 @@ export function WordStudy({
           <input
             type="search"
             enterKeyHint="search"
-            aria-label="A Strong's number, or an English or Greek word"
-            placeholder={`${WORD_DEFAULT}, love, or agape`}
+            aria-label={t("Word or Strong's number")}
+            placeholder={t("{num}, love, or agape", { num: WORD_DEFAULT })}
             value={q}
             onChange={(ev) => setQ(ev.target.value)}
             onKeyDown={(ev) => {
@@ -168,23 +172,23 @@ export function WordStudy({
       <div className="results" ref={scroller}>
         {showing ? (
           finding ? (
-            <p className="empty">{WORDS.lookingUp(showing.q)}</p>
+            <p className="empty">{t("Looking up “{q}”…", { q: showing.q })}</p>
           ) : (
             <>
               <div className="list" style={{ marginBottom: 14 }}>
                 <button className="row" onClick={() => onDictionary(showing.q)}>
                   <Icon name="book" size={20} />
-                  <span className="grow">Look up “{showing.q}” in the dictionaries</span>
+                  <span className="grow">{t("Look up “{q}” in the dictionaries", { q: showing.q })}</span>
                   <span className="m">›</span>
                 </button>
               </div>
               {showing.words.length > 0 && (
                 <>
                   <p className="label">
-                    {WORDS.translated(
-                      showing.q,
-                      showing.words.reduce((n, w) => n + w.count, 0),
-                    )}
+                    {t("Translated “{q}” in the KJV · {total} times", {
+                      q: showing.q,
+                      total: showing.words.reduce((n, w) => n + w.count, 0).toLocaleString(),
+                    })}
                   </p>
                   <div className="list">
                     {showing.words.map((w) => (
@@ -205,11 +209,13 @@ export function WordStudy({
                   </div>
                 </>
               )}
-              {!showing.words.length && !showing.translit.length && <p className="empty">{WORDS.noMatch(showing.q)}</p>}
+              {!showing.words.length && !showing.translit.length && (
+                <p className="empty">{t("Nothing in the KJV or the lexicon matches “{q}”.", { q: showing.q })}</p>
+              )}
               {showing.translit.length > 0 && (
                 <>
                   <p className="label" style={{ marginTop: 16 }}>
-                    {WORDS.soundsLike(showing.q)}
+                    {t("Sounds like “{q}”", { q: showing.q })}
                   </p>
                   <div className="list">
                     {showing.translit.map((w) => (
@@ -225,11 +231,11 @@ export function WordStudy({
             </>
           )
         ) : !lexicon ? (
-          <p className="empty">{WORDS.needsLexicon}</p>
+          <p className="empty">{t(WORDS.needsLexicon)}</p>
         ) : e === undefined ? (
-          <p className="empty">Opening {num}…</p>
+          <p className="empty">{t("Opening {num}…", { num })}</p>
         ) : !e ? (
-          <p className="empty">{WORDS.noEntry(num)}</p>
+          <p className="empty">{t("No entry for {num}.", { num })}</p>
         ) : (
           <div className="study">
             <div className="head">
@@ -243,8 +249,8 @@ export function WordStudy({
               <SayButton word={e.word} num={num} pron={e.pron} />
             </div>
             <div style={{ display: "flex", gap: 6, marginBottom: 12 }}>
-              <span className="tag">{num.startsWith("H") ? "Hebrew" : "Greek"}</span>
-              <span className="tag">Strong's {num}</span>
+              <span className="tag">{num.startsWith("H") ? t("Hebrew") : t("Greek")}</span>
+              <span className="tag">{t("Strong's {num}", { num })}</span>
             </div>
 
             <div className="card">
@@ -255,12 +261,12 @@ export function WordStudy({
                 <div className="counts">
                   {kjvTotal ? (
                     <span>
-                      <b>{kjvTotal}</b> times
+                      <b>{kjvTotal}</b> {t("times")}
                     </span>
                   ) : null}
                   {verseTotal > 0 && (
                     <span>
-                      <b>{verseTotal}</b> verses
+                      <b>{verseTotal}</b> {t("verses")}
                     </span>
                   )}
                 </div>
@@ -281,7 +287,7 @@ export function WordStudy({
 
             {topBooks.length > 0 && (
               <div className="card">
-                <p className="label">Most verses, by book</p>
+                <p className="label">{t("Most verses, by book")}</p>
                 <div className="bars">
                   {(allBooks ? topBooks : topBooks.slice(0, 5)).map(([b, n]) => (
                     <button key={b} className={onlyBook === b ? "on" : undefined} onClick={() => setOnlyBook(onlyBook === b ? null : b)}>
@@ -295,7 +301,7 @@ export function WordStudy({
                 </div>
                 {topBooks.length > 5 && (
                   <button className="link" style={{ marginTop: 8, fontSize: 13 }} onClick={() => setAllBooks(!allBooks)}>
-                    {allBooks ? "Fewer books" : `All ${topBooks.length} books`}
+                    {allBooks ? t("Fewer books") : pn(topBooks.length, "All {n} book", "All {n} books")}
                   </button>
                 )}
               </div>
@@ -304,7 +310,7 @@ export function WordStudy({
             {related.length > 0 && (
               <div className="card flush">
                 <p className="label" style={{ padding: "12px 14px 4px", margin: 0 }}>
-                  {WORDS.related}
+                  {t(WORDS.related)}
                 </p>
                 {related.map((r) => (
                   <button key={r.num} className="row related" onClick={() => onTarget(r.num)}>
@@ -325,7 +331,7 @@ export function WordStudy({
             {topics.length > 0 && (
               <div className="card flush">
                 <p className="label" style={{ padding: "12px 14px 4px", margin: 0 }}>
-                  {WORDS.library}
+                  {t(WORDS.library)}
                 </p>
                 {topics.map((t) => (
                   <button key={`${t.module}/${t.topic}`} className="row" onClick={() => setEntry({ module: t.module, topic: t.topic })}>
@@ -337,13 +343,10 @@ export function WordStudy({
             )}
 
             <p className="label" style={{ marginTop: 18 }}>
-              {onlyBook ? `${book(onlyBook).name}: ` : ""}
-              {verses === null
-                ? "Verses…"
-                : `${verses.length}${verses.length >= WORD_LIMITS.verses ? "+" : ""} ${verses.length === 1 ? "verse" : "verses"} with ${num}`}
+              {versesLabel(verses, num, onlyBook ? book(onlyBook).name : null)}
               {onlyBook && (
                 <button className="link" style={{ marginLeft: 8 }} onClick={() => setOnlyBook(null)}>
-                  All books
+                  {t("All books")}
                 </button>
               )}
             </p>
@@ -369,6 +372,17 @@ export function WordStudy({
   );
 }
 
+/** Over the verses list: how many verses have the number, in one book or all of them ("+" at the limit). */
+function versesLabel(verses: VerseHit[] | null, num: string, bookName: string | null) {
+  if (verses === null) return bookName ? t("{book}: verses…", { book: bookName }) : t("Verses…");
+  const n = verses.length;
+  if (n >= WORD_LIMITS.verses)
+    return bookName ? t("{book}: {n}+ verses with {num}", { book: bookName, n, num }) : t("{n}+ verses with {num}", { n, num });
+  return bookName
+    ? pn(n, "{book}: {n} verse with {num}", "{book}: {n} verses with {num}", { book: bookName, num })
+    : pn(n, "{n} verse with {num}", "{n} verses with {num}", { num });
+}
+
 /** Another lexicon's entry: a long one shows its opening until opened, cut where the desktop cuts it (words.ts). */
 function OtherLexicon({ l, onStrongs, onRef }: { l: OtherEntry; onStrongs: (n: string) => void; onRef: (r: Ref) => void }) {
   const [open, setOpen] = useState(false);
@@ -381,7 +395,7 @@ function OtherLexicon({ l, onStrongs, onRef }: { l: OtherEntry; onStrongs: (n: s
       </div>
       {long && (
         <button className="link" style={{ marginTop: 6, fontSize: 13 }} onClick={() => setOpen(!open)}>
-          {open ? WORDS.showLess : WORDS.showAll}
+          {open ? t(WORDS.showLess) : t(WORDS.showAll)}
         </button>
       )}
     </div>

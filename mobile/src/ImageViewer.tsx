@@ -5,6 +5,7 @@ import { invoke } from "@tauri-apps/api/core";
 import { TouchEvent, useEffect, useRef, useState } from "react";
 import { Ref } from "../../src/bible";
 import { PlaceVerses, Spot } from "./MapsTab";
+import { t } from "../../src/i18n";
 
 const MAX = 8;
 
@@ -28,7 +29,7 @@ export function ImageViewer({
   const [size, setSize] = useState<[number, number] | null>(null);
   const [picked, setPicked] = useState<Spot | null>(null);
   const img = useRef<HTMLImageElement>(null);
-  const [t, setT] = useState({ s: 1, x: 0, y: 0 });
+  const [view, setT] = useState({ s: 1, x: 0, y: 0 });
   const [anim, setAnim] = useState(false);
   // The phone stays upright, so a wide chart turns instead, to use the screen's height.
   const [turned, setTurned] = useState(false);
@@ -64,7 +65,17 @@ export function ImageViewer({
   const start = (e: TouchEvent) => {
     setAnim(false);
     const m = mid(e);
-    g.current = { d0: e.touches.length > 1 ? dist(e) : 0, s0: t.s, mx: m.x, my: m.y, x0: t.x, y0: t.y, tx: m.x, ty: m.y, moved: false };
+    g.current = {
+      d0: e.touches.length > 1 ? dist(e) : 0,
+      s0: view.s,
+      mx: m.x,
+      my: m.y,
+      x0: view.x,
+      y0: view.y,
+      tx: m.x,
+      ty: m.y,
+      moved: false,
+    };
   };
   const move = (e: TouchEvent) => {
     const s = g.current;
@@ -74,7 +85,7 @@ export function ImageViewer({
     if (e.touches.length > 1) {
       if (!s.d0) {
         // A second finger joined: start the pinch from here.
-        Object.assign(s, { d0: dist(e), s0: t.s, mx: m.x, my: m.y, x0: t.x, y0: t.y });
+        Object.assign(s, { d0: dist(e), s0: view.s, mx: m.x, my: m.y, x0: view.x, y0: view.y });
         return;
       }
       const scale = Math.min(MAX, Math.max(1, (s.s0 * dist(e)) / s.d0));
@@ -84,7 +95,7 @@ export function ImageViewer({
       const x = m.x - c.x - (s.mx - c.x - s.x0) * k;
       const y = m.y - c.y - (s.my - c.y - s.y0) * k;
       setT({ s: scale, x, y });
-    } else if (t.s > 1) setT({ s: t.s, x: s.x0 + m.x - s.mx, y: s.y0 + m.y - s.my });
+    } else if (view.s > 1) setT({ s: view.s, x: s.x0 + m.x - s.mx, y: s.y0 + m.y - s.my });
     else if (m.y - s.my > 0 && Math.abs(m.x - s.mx) < m.y - s.my) setDown(m.y - s.my);
   };
   const end = (e: TouchEvent) => {
@@ -96,7 +107,7 @@ export function ImageViewer({
       setAnim(true);
       setDown(0);
     }
-    if (t.s <= 1.02) {
+    if (view.s <= 1.02) {
       setAnim(true);
       setT({ s: 1, x: 0, y: 0 });
     }
@@ -106,7 +117,7 @@ export function ImageViewer({
       if (now - lastTap.current < 300) {
         lastTap.current = 0;
         setAnim(true);
-        if (t.s > 1) setT({ s: 1, x: 0, y: 0 });
+        if (view.s > 1) setT({ s: 1, x: 0, y: 0 });
         else {
           const c = centre();
           setT({ s: 3, x: (c.x - s.tx) * 2, y: (c.y - s.ty) * 2 });
@@ -134,7 +145,7 @@ export function ImageViewer({
     return best;
   };
   // A dot's radius in the picture's pixels, so it stays the same size on screen however far it's zoomed.
-  const dotR = size && img.current?.clientWidth ? (4.5 * size[0]) / (img.current.clientWidth * t.s) : 0;
+  const dotR = size && img.current?.clientWidth ? (4.5 * size[0]) / (img.current.clientWidth * view.s) : 0;
   const stop = {
     onTouchStart: (e: TouchEvent) => e.stopPropagation(),
     onTouchMove: (e: TouchEvent) => e.stopPropagation(),
@@ -152,7 +163,7 @@ export function ImageViewer({
     >
       <div
         className={["vpic", anim ? "anim" : "", turned ? "turned" : ""].join(" ")}
-        style={{ transform: `translate(${t.x}px, ${t.y + down}px) scale(${t.s})${turned ? " rotate(90deg)" : ""}` }}
+        style={{ transform: `translate(${view.x}px, ${view.y + down}px) scale(${view.s})${turned ? " rotate(90deg)" : ""}` }}
       >
         <img
           ref={img}
@@ -185,7 +196,7 @@ export function ImageViewer({
       </div>
       <button
         className="turn"
-        aria-label={turned ? "Turn the picture back" : "Turn the picture sideways"}
+        aria-label={turned ? t("Turn the picture back") : t("Turn the picture sideways")}
         onTouchStart={(e) => e.stopPropagation()}
         onTouchEnd={(e) => e.stopPropagation()}
         onClick={() => {
@@ -211,7 +222,7 @@ export function ImageViewer({
       </button>
       <button
         className="close"
-        aria-label="Close"
+        aria-label={t("Close")}
         onTouchStart={(e) => e.stopPropagation()}
         onTouchEnd={(e) => e.stopPropagation()}
         onClick={onClose}
@@ -220,17 +231,17 @@ export function ImageViewer({
       </button>
       {picked && (
         <div className="place-card" {...stop}>
-          <button className="x" aria-label="Close the place" onClick={() => setPicked(null)}>
+          <button className="x" aria-label={t("Close the place")} onClick={() => setPicked(null)}>
             ✕
           </button>
           <PlaceVerses place={picked} onGo={onGo} />
         </div>
       )}
-      {t.s === 1 && !down && !picked && (
+      {view.s === 1 && !down && !picked && (
         <p className="vhint">
           {spots?.length
-            ? "Tap a dot for its verses · pinch to zoom · swipe down to close"
-            : "Pinch or double-tap to zoom · swipe down to close"}
+            ? t("Tap a dot for its verses · pinch to zoom · swipe down to close")
+            : t("Pinch or double-tap to zoom · swipe down to close")}
         </p>
       )}
     </div>

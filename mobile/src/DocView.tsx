@@ -10,6 +10,7 @@ import { api, Article } from "./api";
 import { useBookmarks } from "./bookmarks";
 import { Icon } from "./icons";
 import { dayTitle, today } from "../../src/plans";
+import { t } from "../../src/i18n";
 
 /** Which books are devotionals (their "chapters" are days), told by Read from the module list. */
 const devotionals = new Set<string>();
@@ -100,8 +101,8 @@ export function DocView({
   const [list, setList] = useState<string[]>([]);
   const b = useBookmarks();
   /** A devotional's days are readings, a book's are chapters: the desktop's word for each. */
-  const unit = isDevotional(module) ? "reading" : "chapter";
-  const mark = { doc: { module, chapter, title, kind: isDevotional(module) ? "devotional" : "reference" } };
+  const devo = isDevotional(module);
+  const mark = { doc: { module, chapter, title, kind: devo ? "devotional" : "reference" } };
   const marked = b.has(mark);
   useEffect(() => {
     let live = true;
@@ -173,7 +174,7 @@ export function DocView({
         </h1>
         <button
           className={`bmk ${marked ? "on" : ""}`}
-          aria-label={marked ? "Remove the bookmark" : `Bookmark this ${unit}`}
+          aria-label={marked ? t("Remove the bookmark") : devo ? t("Bookmark this reading") : t("Bookmark this chapter")}
           aria-pressed={marked}
           onClick={() => b.toggle(mark)}
         >
@@ -182,16 +183,24 @@ export function DocView({
         {/* Notes on the whole chapter, as the desktop's Notes tab has them: its entries, or a new one. */}
         <button
           className={`bmk ${noted ? "on" : ""}`}
-          aria-label={noted ? `Journal entries on this ${unit}` : `Write in the journal on this ${unit}`}
+          aria-label={
+            noted
+              ? devo
+                ? t("Your journal entries on this reading")
+                : t("Your journal entries on this chapter")
+              : devo
+                ? t("Write in the journal on this reading")
+                : t("Write in the journal on this chapter")
+          }
           onClick={onNote}
         >
           <Icon name="note" size={22} />
         </button>
       </div>
       {a === undefined ? (
-        <p className="loading">Opening…</p>
+        <p className="loading">{t("Opening…")}</p>
       ) : !a ? (
-        <p className="loading">This {unit} isn’t in the book.</p>
+        <p className="loading">{devo ? t("This reading isn’t in the book.") : t("This chapter isn’t in the book.")}</p>
       ) : (
         // In paragraphs, as Listen reads it, so the one being read can be marked and followed.
         <div className="prose doc" ref={body} onClick={tapWord(`${title}, ${chapter}`)}>
@@ -242,7 +251,7 @@ export function DocView({
       {next && a && (
         <button className="next" onClick={() => onChapter(next)}>
           <span style={{ flex: 1, display: "flex", flexDirection: "column", gap: 4 }}>
-            <span className="lab">Next {unit}</span>
+            <span className="lab">{devo ? t("Next reading") : t("Next chapter")}</span>
             <span className="ref">{next}</span>
           </span>
           <span className="go" aria-hidden="true">

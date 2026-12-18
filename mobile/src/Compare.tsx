@@ -6,6 +6,7 @@ import { Fragment, useEffect, useState } from "react";
 import { Token } from "../../src/esword";
 import { api, Module, save, saved, useLibraryKey, Verse } from "./api";
 import { Icon } from "./icons";
+import { pn, t } from "../../src/i18n";
 
 /** The Bibles Compare starts with: the desktop's too (study.ts). */
 export { COMPARE_DEFAULT } from "../../src/study";
@@ -71,19 +72,19 @@ export function CompareView({
     <>
       <div className="cmpbar">
         <span className="m" style={{ flex: 1 }}>
-          {ids.length} translations ·{" "}
+          {pn(ids.length, "{n} translation", "{n} translations")} ·{" "}
           <button className="link" onClick={onEdit}>
-            Edit
+            {t("Edit")}
           </button>
         </span>
         <label className="switch">
-          {COMPARE_WORDS.diff}
+          {t(COMPARE_WORDS.diff)}
           <input type="checkbox" checked={diff} onChange={(e) => onDiff(e.target.checked)} />
           <span className="knob" aria-hidden="true" />
         </label>
         {numbered && (
           <label className="switch">
-            {COMPARE_WORDS.nums}
+            {t(COMPARE_WORDS.nums)}
             <input type="checkbox" checked={nums} onChange={(e) => setNums(e.target.checked)} />
             <span className="knob" aria-hidden="true" />
           </label>
@@ -101,14 +102,14 @@ export function CompareView({
             <div key={id} className="card">
               <p className={`abbr ${n === 0 ? "base" : ""}`}>
                 {abbrev(id)}
-                {diff && n > 0 && <span className="vs"> · {COMPARE_WORDS.vs(abbrev(ids[0]))}</span>}
+                {diff && n > 0 && <span className="vs"> · {t("vs {name}", { name: abbrev(ids[0]) })}</span>}
               </p>
               {!ts ? (
-                <p className="empty">Opening…</p>
+                <p className="empty">{t("Opening…")}</p>
               ) : !ts.length ? (
-                <p className="empty">Not in this translation.</p>
+                <p className="empty">{t("Not in this translation.")}</p>
               ) : (
-                <p className="text ctext">
+                <p className="text ctext" dir={m?.rtl ? "rtl" : "ltr"}>
                   {ts.map((t, i) => {
                     if (t.note) return null;
                     if (!t.word) return <span key={i}>{t.italic ? <i>{t.text}</i> : t.text}</span>;
@@ -137,12 +138,12 @@ export function CompareView({
                   })}
                 </p>
               )}
-              {diff && compareSame(ws, marks, n) && <p className="same">{COMPARE_WORDS.same(abbrev(ids[0]))}</p>}
+              {diff && compareSame(ws, marks, n) && <p className="same">{t("Same as {name}", { name: abbrev(ids[0]) })}</p>}
             </div>
           );
         })}
         <p className="hint" style={{ marginTop: 8 }}>
-          Swipe, or ‹ ›, for the next verse.
+          {t("Swipe, or ‹ ›, for the next verse.")}
         </p>
       </div>
     </>
@@ -170,14 +171,14 @@ export function CompareEdit({
   return (
     <>
       <div className="scrim" onClick={onClose} />
-      <section className="sheet picker" aria-label="Bibles to compare">
+      <section className="sheet picker" aria-label={t("Bibles to compare")}>
         <div className="grab" onClick={onClose}>
           <span />
         </div>
         <div className="shead">
-          <h2 style={{ flex: 1 }}>Compare</h2>
+          <h2 style={{ flex: 1 }}>{t("Compare")}</h2>
           <button className="done" onClick={onClose}>
-            Done
+            {t("Done")}
           </button>
         </div>
         <div className="sbody">
@@ -193,8 +194,9 @@ export function CompareEdit({
             ))}
           </div>
           <p className="m" style={{ marginTop: 12 }}>
-            Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against
-            the second.
+            {t(
+              "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.",
+            )}
           </p>
         </div>
       </section>

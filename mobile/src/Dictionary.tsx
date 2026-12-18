@@ -2,8 +2,8 @@
 // SPDX-License-Identifier: GPL-3.0-or-later. See LICENSE in the project root.
 
 import { deviceWord } from "./platform";
-import { DICTIONARY_ORDER, nothingHere, orderModules } from "../../src/study";
-import { dictionariesWith, dictionaryEmpty, seeTopic, topicIndex as sharedIndex, Topics } from "../../src/dictionary";
+import { DICTIONARY_ORDER, orderModules } from "../../src/study";
+import { dictionariesWith, seeTopic, topicIndex as sharedIndex, Topics } from "../../src/dictionary";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Ref } from "../../src/bible";
 import { tapWord } from "./WordSheet";
@@ -11,6 +11,7 @@ import { renderHtml } from "../../src/esword";
 import { api, Article, Module, save, saved } from "./api";
 import { Icon } from "./icons";
 import { Picker } from "./Picker";
+import { pn, t } from "../../src/i18n";
 
 // The names an entry answers to, what "See X" links to and which dictionaries have a word are the desktop's (dictionary.ts).
 const topics: Topics = (module, prefix, limit) => api.topics("dictionary", module, prefix, limit);
@@ -78,7 +79,7 @@ export function DictionaryPanel({
   /** The entries read before this one, for ‹ Back. */
   const [trail, setTrail] = useState<{ module: string; topic: string }[]>([]);
   /** A dictionary switched to that hasn't the entry being read: "Grace" isn't in Smith's. */
-  const [missing, setMissing] = useState<{ topic: string; title: string } | null>(null);
+  const [missing, setMissing] = useState<{ topic: string; title?: string } | null>(null);
   /** Shows an entry, keeping the one it came from for ‹ Back. */
   const setEntry = (e: { module: string; topic: string } | null, push = true) => {
     setMissing(null);
@@ -202,7 +203,13 @@ export function DictionaryPanel({
   }, [entry?.module, entry?.topic]); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!dicts.length)
-    return <p className="empty">No dictionaries on this {deviceWord}. The Library has Easton's, ISBE, Smith's and more.</p>;
+    return (
+      <p className="empty">
+        {deviceWord === "phone"
+          ? t("No dictionaries on this phone. The Library has Easton's, ISBE, Smith's and more.")
+          : t("No dictionaries on this tablet. The Library has Easton's, ISBE, Smith's and more.")}
+      </p>
+    );
   const open = (m: string, topic: string) => {
     setEntry({ module: m, topic });
     setQ("");
@@ -220,7 +227,7 @@ export function DictionaryPanel({
         // ‹ Back returns to the entry being read, in its own dictionary.
         if (entry) setTrail((tr) => [...tr, entry]);
         setEntryRaw(null);
-        setMissing({ topic: was.topic, title: dicts.find((d) => d.id === id)?.title ?? "this dictionary" });
+        setMissing({ topic: was.topic, title: dicts.find((d) => d.id === id)?.title });
       }
     });
   };
@@ -233,10 +240,10 @@ export function DictionaryPanel({
     if (prev) setModule(prev.module);
   };
   const backLabel = trail.length
-    ? "‹ Back"
+    ? `‹ ${t("Back")}`
     : text !== undefined && (suggest?.length ?? 0) > 0
-      ? "‹ This verse's words"
-      : "‹ Look up another";
+      ? `‹ ${t("This verse's words")}`
+      : `‹ ${t("Look up another")}`;
   const title = dicts.find((d) => d.id === entry?.module)?.title;
   const current = dicts.find((d) => d.id === module);
   const typed = q.trim();
@@ -248,8 +255,8 @@ export function DictionaryPanel({
         <Icon name="search" size={15} />
         <input
           type="search"
-          placeholder="Look up a word or name"
-          aria-label="Look up a word or name"
+          placeholder={t("Look up a word or name")}
+          aria-label={t("Look up a word or name")}
           value={q}
           onChange={(e) => setQ(e.target.value)}
           onKeyDown={(e) => e.key === "Enter" && found[0] && open(module, found[0])}
@@ -258,18 +265,22 @@ export function DictionaryPanel({
         />
       </label>
       <div className="chooser" style={{ padding: "0 0 10px" }}>
-        <button className="pill" onClick={() => setPicking(true)} aria-label={`Dictionary: ${current?.title ?? ""}. Choose another`}>
+        <button
+          className="pill"
+          onClick={() => setPicking(true)}
+          aria-label={t("Dictionary: {title}. Choose another", { title: current?.title ?? "" })}
+        >
           {current?.abbrev || current?.title || module}
           <Icon name="down" size={14} />
         </button>
         {typed
-          ? others > 0 && <span className="m">{nothingHere(others)}</span>
+          ? others > 0 && <span className="m">{pn(others, "{n} with nothing here", "{n} with nothing here")}</span>
           : (entry || missing) &&
-            dicts.length > 1 && <span className="m">{haveIt.size === 1 ? "1 has this entry" : `${haveIt.size} have this entry`}</span>}
+            dicts.length > 1 && <span className="m">{pn(haveIt.size, "{n} has this entry", "{n} have this entry")}</span>}
       </div>
       {picking && (
         <Picker
-          heading="Dictionaries"
+          heading={t("Dictionaries")}
           noun="dictionaries"
           starsKey="dictStars"
           starred={["easton"]}
@@ -277,20 +288,20 @@ export function DictionaryPanel({
           module={module}
           hasLabel={
             typed && hits
-              ? `With entries starting “${typed}”`
+              ? t("With entries starting “{text}”", { text: typed })
               : lookingAt
-                ? `With “${lookingAt}”`
+                ? t("With “{word}”", { word: lookingAt })
                 : text !== undefined
-                  ? "With this verse's words"
-                  : "Dictionaries"
+                  ? t("With this verse's words")
+                  : t("Dictionaries")
           }
-          noneLabel={(typed && hits) || lookingAt || text !== undefined ? "The others" : "Dictionaries"}
+          noneLabel={(typed && hits) || lookingAt || text !== undefined ? t("The others") : t("Dictionaries")}
           emptyLabel={
             typed && hits
-              ? `No dictionary has an entry starting “${typed}”.`
+              ? t("No dictionary has an entry starting “{text}”.", { text: typed })
               : lookingAt
-                ? `None of your dictionaries has “${lookingAt}”.`
-                : "None has an entry for this verse's words."
+                ? t("None of your dictionaries has “{word}”.", { word: lookingAt })
+                : t("None has an entry for this verse's words.")
           }
           onPick={(id) => {
             switchTo(id);
@@ -313,10 +324,12 @@ export function DictionaryPanel({
           // A dictionary with a match is moved to (above), so this is while that's found out, when none has, or after choosing one that hasn't.
           <p className="empty">
             {!hits
-              ? "Looking…"
+              ? t("Looking…")
               : hits.size
-                ? `Nothing in ${current?.title ?? "this dictionary"} starts “${typed}”.`
-                : `No dictionary has an entry starting “${typed}”.`}
+                ? current?.title
+                  ? t("Nothing in {title} starts “{text}”.", { title: current.title, text: typed })
+                  : t("Nothing in this dictionary starts “{text}”.", { text: typed })
+                : t("No dictionary has an entry starting “{text}”.", { text: typed })}
           </p>
         )
       ) : missing ? (
@@ -325,14 +338,16 @@ export function DictionaryPanel({
             {backLabel}
           </button>
           <p className="empty">
-            “{missing.topic}” isn't in {missing.title}.
+            {missing.title
+              ? t("“{word}” isn't in {title}.", { word: missing.topic, title: missing.title })
+              : t("“{word}” isn't in this dictionary.", { word: missing.topic })}
           </p>
         </>
       ) : entry ? (
         art === undefined ? (
-          <p className="empty">Opening…</p>
+          <p className="empty">{t("Opening…")}</p>
         ) : !art ? (
-          <p className="empty">This entry couldn't be read.</p>
+          <p className="empty">{t("This entry couldn't be read.")}</p>
         ) : (
           <>
             <button className="link" style={{ marginBottom: 8, fontSize: 13 }} onClick={back}>
@@ -340,7 +355,7 @@ export function DictionaryPanel({
             </button>
             <p className="label">{title}</p>
             <h3 className="entry-title">{art.topic}</h3>
-            <div className="prose" onClick={tapWord(title ?? "Dictionary")}>
+            <div className="prose" onClick={tapWord(title ?? t("Dictionary"))}>
               {renderHtml(art.html, {
                 onRef: onGo,
                 onStrongs: onWordStudy,
@@ -353,10 +368,10 @@ export function DictionaryPanel({
         )
       ) : text !== undefined ? (
         suggest === null ? (
-          <p className="empty">Looking for this verse's words…</p>
+          <p className="empty">{t("Looking for this verse's words…")}</p>
         ) : suggest.length ? (
           <>
-            <p className="label">In this verse</p>
+            <p className="label">{t("In this verse")}</p>
             <div className="chips wrap">
               {suggest.map((s) => (
                 <button key={s.word + s.module} className="chip" onClick={() => open(s.module, s.topic)}>
@@ -366,10 +381,10 @@ export function DictionaryPanel({
             </div>
           </>
         ) : (
-          <p className="empty">No word in this verse has an entry. Look one up above.</p>
+          <p className="empty">{t("No word in this verse has an entry. Look one up above.")}</p>
         )
       ) : (
-        <p className="empty">{dictionaryEmpty("Tap")}</p>
+        <p className="empty">{t("Tap a word in the text, or type one above.")}</p>
       )}
     </>
   );
@@ -392,14 +407,14 @@ export function DictionarySheet({
   return (
     <>
       <div className="scrim" onClick={onClose} />
-      <section className="sheet tall" aria-label="Dictionaries">
+      <section className="sheet tall" aria-label={t("Dictionaries")}>
         <div className="grab" onClick={onClose}>
           <span />
         </div>
         <div className="shead">
-          <h2 style={{ flex: 1 }}>Dictionaries</h2>
+          <h2 style={{ flex: 1 }}>{t("Dictionaries")}</h2>
           <button className="done" onClick={onClose}>
-            Done
+            {t("Done")}
           </button>
         </div>
         <div className="sbody">

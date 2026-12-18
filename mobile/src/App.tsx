@@ -26,18 +26,39 @@ import { MissingVoice, onMissingVoice } from "./player";
 import { WebPageHost } from "./WebPage";
 import { QuietHost, useQuietStep } from "./QuietSession";
 import { useIdle } from "../../src/idle";
-import { ANDROID, deviceWord, IPAD, VOICES_AT } from "./platform";
+import { pn, t, useT } from "../../src/i18n";
+import { ANDROID, deviceWord, IPAD, voicesAt } from "./platform";
 
-/** The voice each language is read in, and what it reads, for the message when the phone has none. */
-const VOICE: Record<string, { voice: string; what: string }> = {
-  el: { voice: "Greek", what: "Greek" },
-  he: { voice: "Hebrew", what: "Hebrew and Syriac" },
-  la: { voice: "Italian", what: "Latin" },
-};
+/** The message when the phone has no voice for a language: the voice each is read in, and what it reads,
+ *  as whole sentences for an iPad, a phone and a tablet. */
+function noVoiceLine(lang: string): string {
+  const dev = IPAD ? "iPad" : deviceWord;
+  if (lang === "el")
+    return dev === "iPad"
+      ? t("This iPad has no Greek voice, so Greek is read in English.")
+      : dev === "phone"
+        ? t("This phone has no Greek voice, so Greek is read in English.")
+        : t("This tablet has no Greek voice, so Greek is read in English.");
+  if (lang === "he")
+    return dev === "iPad"
+      ? t("This iPad has no Hebrew voice, so Hebrew and Syriac are read in English.")
+      : dev === "phone"
+        ? t("This phone has no Hebrew voice, so Hebrew and Syriac are read in English.")
+        : t("This tablet has no Hebrew voice, so Hebrew and Syriac are read in English.");
+  if (lang === "la")
+    return dev === "iPad"
+      ? t("This iPad has no Italian voice, so Latin is read in English.")
+      : dev === "phone"
+        ? t("This phone has no Italian voice, so Latin is read in English.")
+        : t("This tablet has no Italian voice, so Latin is read in English.");
+  return "";
+}
 /** What counts as use, for keeping the screen on. */
 const USE = ["pointerdown", "touchstart", "scroll", "keydown", "visibilitychange"] as const;
 
 export function App() {
+  // A language change re-renders every screen (Settings › Language sets it through applyPrefs).
+  useT();
   const [tab, setTab] = useState<Tab>("read");
   /** Something to open in Read, from another tab; n makes the same place twice count twice. */
   const [jump, setJump] = useState<(Jump & { n: number }) | null>(null);
@@ -94,7 +115,7 @@ export function App() {
 
   const takeIn = (e?: Event) => {
     const count = (e as CustomEvent<{ count?: number }> | undefined)?.detail?.count;
-    if (count) setAdding(`Adding ${count > 1 ? `${count} modules` : "the module"}…`);
+    if (count) setAdding(count > 1 ? pn(count, "Adding {n} module…", "Adding {n} modules…") : t("Adding the module…"));
     if (taking.current !== "no") {
       taking.current = "again";
       return;
@@ -105,22 +126,37 @@ export function App() {
       // Anything waiting: "Adding…" while it's taken in, however it came.
       .then(async (r) => {
         const n = await api.countWaiting(r.dir).catch(() => 0);
-        if (n) setAdding(`Adding ${n > 1 ? `${n} modules` : "the module"}…`);
+        if (n) setAdding(n > 1 ? pn(n, "Adding {n} module…", "Adding {n} modules…") : t("Adding the module…"));
         return api.importWaiting(r.dir);
       })
       .then(async ({ added, failed: bad, badName }) => {
         if (added.length) await loadModules();
-        const parts = [];
-        if (added.length) parts.push(`Added ${added.length > 2 ? `${added.length} modules` : added.join(" and ")}`);
+        // Each part a whole sentence.
+        const parts: string[] = [];
+        if (added.length)
+          parts.push(
+            added.length > 2
+              ? pn(added.length, "Added {n} module.", "Added {n} modules.")
+              : added.length === 2
+                ? t("Added {name} and {other}.", { name: added[0], other: added[1] })
+                : t("Added {name}.", { name: added[0] }),
+          );
         // A bad file left in Documents is found every time: told once.
         const failed = bad.filter((f) => !toldFailed.has(f));
         failed.forEach((f) => toldFailed.add(f));
-        if (failed.length) parts.push(`${failed.join(", ")} couldn't be read as ${failed.length > 1 ? "modules" : "a module"}`);
+        if (failed.length)
+          parts.push(
+            failed.length > 1
+              ? t("{names} couldn't be read as modules.", { names: failed.join(", ") })
+              : t("{name} couldn't be read as a module.", { name: failed[0] }),
+          );
         if (badName?.length)
           parts.push(
-            `${badName.join(", ")} can't be added under ${badName.length > 1 ? "those names" : "that name"}: rename it with letters and numbers`,
+            badName.length > 1
+              ? t("{names} can't be added under those names: rename them with letters and numbers.", { names: badName.join(", ") })
+              : t("{name} can't be added under that name: rename it with letters and numbers.", { name: badName[0] }),
           );
-        if (parts.length) tell(parts.join(". ") + ".", added.length > 0);
+        if (parts.length) tell(parts.join(" "), added.length > 0);
       })
       .catch(() => {})
       .finally(() => {
@@ -185,7 +221,7 @@ export function App() {
       // adding: the "Adding…" shown while picked modules are taken in.
       // sweeplater: looks for waiting modules again after 8s, as the app coming forward would.
       if (sc.includes("sweeplater")) setTimeout(() => window.dispatchEvent(new Event("tes-inbox")), 8000);
-      if (sc.includes("adding")) setTimeout(() => setAdding("Adding 2 modules…"), 2500);
+      if (sc.includes("adding")) setTimeout(() => setAdding(pn(2, "Adding {n} module…", "Adding {n} modules…")), 2500);
       // Debug: page=<journal|plans|settings|help|history|prayer> opens that screen.
       const pg = sc.find((x) => x.startsWith("page="))?.slice(5);
       if (pg === "journal" || pg === "plans" || pg === "settings" || pg === "help" || pg === "history" || pg === "prayer") setTab(pg);
@@ -205,7 +241,7 @@ export function App() {
     const saveFailed = () => {
       if (Date.now() - saidFull < 60_000) return;
       saidFull = Date.now();
-      tell("Your changes couldn't be saved: the app's storage is full.", false);
+      tell(t("Your changes couldn't be saved: the app's storage is full."), false);
     };
     window.addEventListener("tes-save-failed", saveFailed);
     // A message from elsewhere (clip.ts): "Copied", say.
@@ -347,15 +383,15 @@ export function App() {
         onDoc={(d) => open({ book: d.module, chapter: d.chapter, para: d.para })}
       />
       {noVoice && (
-        <div className="adding" role="alertdialog" aria-label="No voice for this language">
+        <div className="adding" role="alertdialog" aria-label={t("No voice for this language")}>
           <span className="tick bad" aria-hidden>
             !
           </span>
-          <span>
-            This {IPAD ? "iPad" : deviceWord} has no {VOICE[noVoice.lang]?.voice} voice, so {VOICE[noVoice.lang]?.what} is read in English.
-          </span>
+          <span>{noVoiceLine(noVoice.lang)}</span>
           <span className="m">
-            {ANDROID && noVoice.download ? "One can be downloaded" : "Add one"} in {VOICES_AT}.
+            {ANDROID && noVoice.download
+              ? t("One can be downloaded in {place}.", { place: voicesAt() })
+              : t("Add one in {place}.", { place: voicesAt() })}
           </span>
           <div className="btns">
             {ANDROID && (
@@ -366,11 +402,11 @@ export function App() {
                   invoke("plugin:tes-native|speech_settings").catch(() => {});
                 }}
               >
-                Open settings
+                {t("Open settings")}
               </button>
             )}
             <button className={ANDROID ? "" : "primary"} onClick={() => setNoVoice(null)}>
-              OK
+              {t("OK")}
             </button>
           </div>
         </div>
@@ -391,9 +427,9 @@ export function App() {
       <QuietHost onJump={open} />
       <MenuDrawer
         tab={tab}
-        onPick={(t) => {
-          history.push({ tab: t });
-          setTab(t);
+        onPick={(next) => {
+          history.push({ tab: next });
+          setTab(next);
         }}
       />
     </div>

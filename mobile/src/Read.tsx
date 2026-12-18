@@ -3,7 +3,9 @@
 
 import { followWord, scrollToThird } from "../../src/dom";
 import { CSSProperties, Fragment, ReactNode, TouchEvent, useEffect, useMemo, useRef, useState } from "react";
-import { book, BookSizes, fmtRef, isApocrypha, missingWhy, parseRef, Ref, stepChapter } from "../../src/bible";
+import { BookSizes, fmtRef, isApocrypha, parseRef, Ref, stepChapter } from "../../src/bible";
+import { bookName, fmtRefUI } from "../../src/booknames";
+import { getLang, isRtl, pn, t } from "../../src/i18n";
 import { alignStrongs, plainText, tokenize, Token } from "../../src/esword";
 import { api, Module, save, saved, scene, useLibraryKey, Verse } from "./api";
 import { Icon } from "./icons";
@@ -39,7 +41,7 @@ import {
   offered,
   passageMark,
   passageMarkKey,
-  passageName,
+  passageRef,
   tapRun,
   type ActionsFor,
   type Passage,
@@ -420,7 +422,8 @@ export function Read({
       // hlopen: the highlighter's colours open.
       if (sc.includes("hlopen")) setTimeout(() => setHlOpen(true), 1500);
       // Debug: Compare's › a few seconds into reading.
-      if (sc.includes("stepnext")) setTimeout(() => document.querySelector<HTMLButtonElement>('[aria-label="Next verse"]')?.click(), 7000);
+      if (sc.includes("stepnext"))
+        setTimeout(() => document.querySelector<HTMLButtonElement>(`[aria-label="${t("Next verse")}"]`)?.click(), 7000);
       // Debug: hop to the next chapter a few seconds into reading, as a swipe would.
       if (sc.includes("hop"))
         setTimeout(() => {
@@ -481,7 +484,7 @@ export function Read({
   // "Opening…", which would otherwise wait for ever.
   const [bundledError, setBundledError] = useState<string | null>(null);
   useEffect(() => {
-    const on = (e: Event) => setBundledError(String((e as CustomEvent).detail ?? "unknown error"));
+    const on = (e: Event) => setBundledError(String((e as CustomEvent).detail ?? ""));
     window.addEventListener("tes-bundled-error", on);
     return () => window.removeEventListener("tes-bundled-error", on);
   }, []);
@@ -611,8 +614,11 @@ export function Read({
   };
   const go = (to: Loc, d: 1 | -1 = 1) => slide(d, () => visit(to, 1));
   /** Slides the page out, does `act` (the next chapter), and slides the new one in. */
+  // In a right-to-left language the next page is to the left, so a swipe to the right goes on (mir flips
+  // the finger's movement into "on" < 0 < "back"; the page itself still follows the finger).
+  const mir = isRtl(getLang()) ? -1 : 1;
   const slide = (d: 1 | -1, act: () => void) => {
-    const w = page.current?.clientWidth ?? 390;
+    const w = (page.current?.clientWidth ?? 390) * mir;
     setAnim(true);
     setDx(-d * w);
     setTimeout(() => {
@@ -660,26 +666,27 @@ export function Read({
     if (s.horiz === null && Math.hypot(x, y) > 10) s.horiz = Math.abs(x) > Math.abs(y) * 1.4;
     if (!s.horiz) return;
     // Resist past the first or last chapter.
-    s.dx = (x < 0 && !next) || (x > 0 && !prev) ? x / 4 : x;
+    s.dx = (x * mir < 0 && !next) || (x * mir > 0 && !prev) ? x / 4 : x;
     setDx(s.dx);
   };
   const onEnd = () => {
     const s = touch.current;
     touch.current = null;
     if (!s?.horiz) return;
+    const on = s.dx * mir;
     const di = doc ? docList.indexOf(doc.chapter) : -1;
-    if (doc && Math.abs(s.dx) > 70 && di >= 0 && docList[di + (s.dx < 0 ? 1 : -1)]) {
-      const to = docList[di + (s.dx < 0 ? 1 : -1)];
-      slide(s.dx < 0 ? 1 : -1, () => openDoc(doc.module, to));
+    if (doc && Math.abs(on) > 70 && di >= 0 && docList[di + (on < 0 ? 1 : -1)]) {
+      const to = docList[di + (on < 0 ? 1 : -1)];
+      slide(on < 0 ? 1 : -1, () => openDoc(doc.module, to));
     } else if (doc) {
       setAnim(true);
       setDx(0);
-    } else if (comparing && Math.abs(s.dx) > 70) {
+    } else if (comparing && Math.abs(on) > 70) {
       setAnim(true);
       setDx(0);
-      stepVerse(s.dx < 0 ? 1 : -1);
-    } else if (s.dx < -70 && next) go(next, 1);
-    else if (s.dx > 70 && prev) go(prev, -1);
+      stepVerse(on < 0 ? 1 : -1);
+    } else if (on < -70 && next) go(next, 1);
+    else if (on > 70 && prev) go(prev, -1);
     else {
       setAnim(true);
       setDx(0);
@@ -834,8 +841,25 @@ export function Read({
   const passage: Passage = onPara
     ? { kind: "para", module: doc!.module, book: bookTitle, chapter: doc!.chapter, docKind: docMod?.kind, ...prun! }
     : { kind: "verse", bible, abbrev: bmod?.abbrev, book: loc.book, chapter: loc.chapter, from: sel, to: runTo };
-  const what = passageName(passage);
+  // The passage in the buttons' labels: its reference with the book named in the interface language, or a
+  // book's paragraphs as their numbers show them ("¶4–6"): a name in a whole sentence, never a word in one.
+  const what = passage.kind === "verse" ? fmtRefUI(passageRef(passage)) : paraName(passage.from, passage.to);
   const keys = hlKeys(passage);
+  /** Why the Bible shows nothing here: whole sentences, as the desktop's Read says them. */
+  const noChapter = (name: string) => {
+    const place = `${bookName(loc.book)} ${loc.chapter}`;
+    const apo = isApocrypha(loc.book, loc.chapter);
+    if (!sizes || sizes.has(loc.book))
+      return apo
+        ? t("The {name} has no {place}. It doesn't have the Apocrypha.", { name, place })
+        : t("The {name} has no {place}.", { name, place });
+    if (loc.book > 66) return t("The {name} has no {place}. It doesn't have the Apocrypha.", { name, place });
+    const all = [...sizes.keys()];
+    if (all.every((b) => b <= 39)) return t("The {name} has no {place}. It has only the Old Testament.", { name, place });
+    if (all.every((b) => b >= 40 && b <= 66)) return t("The {name} has no {place}. It has only the New Testament.", { name, place });
+    return t("The {name} has no {place}. It doesn't include {book}.", { name, place, book: bookName(loc.book) });
+  };
+
   const isMarked = bookmarks.hasKey(passageMarkKey(passage));
   const toggleMark = () => {
     const m = passageMark(passage, "");
@@ -851,15 +875,25 @@ export function Read({
       ? paraTexts.current(passage.from, passage.to)
       : verses.filter((v) => v.v >= passage.from && v.v <= passage.to).map((v) => plainText(v.text));
   const copyPassage = () => {
-    const c = copyOf(passage, texts(), prefsNow().copyNumbers);
-    void copyText(c.text, c.said);
+    const numbers = prefsNow().copyNumbers;
+    const c = copyOf(passage, texts(), numbers);
+    // What's said, in whole sentences, as the desktop says it (copyOf's own is English).
+    const said =
+      passage.kind === "para"
+        ? passage.from === passage.to
+          ? t("Copied paragraph {n}", { n: passage.from })
+          : t("Copied paragraphs {from}–{to}", { from: passage.from, to: passage.to })
+        : numbers
+          ? t("Copied {ref} with verse numbers", { ref: what })
+          : t("Copied {ref}", { ref: what });
+    void copyText(c.text, said);
   };
   // The pen with a bar beneath, as Word's: in the first one's colour, or the pen's own when it has none.
   const hlNow = hls[keys[0]];
   const hlButton = (
     <button
       className={`round listen hlbtn ${hlOpen ? "open" : ""}`}
-      aria-label={`Highlight ${what}`}
+      aria-label={t("Highlight {ref}", { ref: what })}
       aria-expanded={hlOpen}
       onClick={() => setHlOpen(!hlOpen)}
     >
@@ -872,7 +906,7 @@ export function Read({
   const bmkButton = (
     <button
       className={`round listen bmkbar ${isMarked ? "on" : ""}`}
-      aria-label={isMarked ? `Remove the bookmark on ${what}` : `Bookmark ${what}`}
+      aria-label={isMarked ? t("Remove the bookmark on {ref}", { ref: what }) : t("Bookmark {ref}", { ref: what })}
       aria-pressed={isMarked}
       onClick={toggleMark}
     >
@@ -887,7 +921,7 @@ export function Read({
   const noteButton = (
     <button
       className={`round listen notebtn ${notesOpen ? "open" : ""} ${hasNotes ? "has" : ""}`}
-      aria-label={hasNotes ? `Journal entries on ${what}` : `Write in the journal on ${what}`}
+      aria-label={hasNotes ? t("Journal entries on {ref}", { ref: what }) : t("Write in the journal on {ref}", { ref: what })}
       aria-expanded={hasNotes ? notesOpen : undefined}
       onClick={() => (hasNotes ? setNotesOpen(!notesOpen) : startNote())}
     >
@@ -895,7 +929,7 @@ export function Read({
     </button>
   );
   const copyButton = (
-    <button className="round listen copybtn" aria-label={`Copy ${what}`} onClick={copyPassage}>
+    <button className="round listen copybtn" aria-label={t("Copy {ref}", { ref: what })} onClick={copyPassage}>
       <Icon name="copy" size={22} />
     </button>
   );
@@ -922,12 +956,14 @@ export function Read({
     if (!docked) setStudy(v === "study");
   };
   const views: { id: "text" | "study" | "compare"; icon: "book" | "study" | "compare"; label: string }[] = [
-    { id: "text", icon: "book", label: "The chapter" },
-    ...(docked ? [] : [{ id: "study" as const, icon: "study" as const, label: `Study ${fmtRef({ ...loc, verse: sel })}` }]),
-    { id: "compare", icon: "compare", label: "Compare translations" },
+    { id: "text", icon: "book", label: t("The chapter") },
+    ...(docked
+      ? []
+      : [{ id: "study" as const, icon: "study" as const, label: t("Study {ref}", { ref: fmtRefUI({ ...loc, verse: sel }) }) }]),
+    { id: "compare", icon: "compare", label: t("Compare translations") },
   ];
   const viewSeg = (
-    <div className="viewseg" role="radiogroup" aria-label="Show">
+    <div className="viewseg" role="radiogroup" aria-label={t("Show")}>
       {views.map((o) => (
         <button
           key={o.id}
@@ -946,7 +982,7 @@ export function Read({
   // The highlighter's colours or the verse's journal entries: above the buttons under the text, or
   // (iPad, docked) under the buttons in the study pane.
   const popup = hlOpen ? (
-    <div className="hlstrip" role="group" aria-label={`Highlight ${what}`}>
+    <div className="hlstrip" role="group" aria-label={t("Highlight {ref}", { ref: what })}>
       {HL_COLOURS.map((c) => {
         const on = hlNow === c;
         return (
@@ -954,7 +990,7 @@ export function Read({
             key={c}
             className={`hldot ${on ? "on" : ""}`}
             style={{ background: HL_DOT[c] }}
-            aria-label={hlLabel(c)}
+            aria-label={t(hlLabel(c))}
             aria-pressed={on}
             onClick={() => {
               highlights.set(keys, on ? null : c);
@@ -966,7 +1002,7 @@ export function Read({
       {keys.some((k) => hls[k]) && (
         <button
           className="hlclear"
-          aria-label="Remove the highlight"
+          aria-label={t("Remove the highlight")}
           onClick={() => {
             highlights.set(keys, null);
             setHlOpen(false);
@@ -997,15 +1033,15 @@ export function Read({
           {doc ? (
             <span style={{ overflow: "hidden", textOverflow: "ellipsis" }}>{docMod?.abbrev || docMod?.title || doc.chapter}</span>
           ) : comparing ? (
-            PHONE || book(loc.book).name.length > 8 ? (
+            PHONE || bookName(loc.book).length > 8 ? (
               fmtRef({ ...loc, verse: sel }, "short")
             ) : (
-              fmtRef({ ...loc, verse: sel })
+              fmtRefUI({ ...loc, verse: sel })
             )
           ) : PHONE ? (
             fmtRef(loc, "short")
           ) : (
-            `${book(loc.book).name} ${loc.chapter}`
+            `${bookName(loc.book)} ${loc.chapter}`
           )}
           <Icon name="down" size={14} />
         </button>
@@ -1020,7 +1056,13 @@ export function Read({
           <>
             <button
               className={`ibtn speak ${pl.on && pl.doc ? "on" : ""}`}
-              aria-label={pl.on && pl.doc ? "Stop reading aloud" : prun ? `Listen from paragraph ${prun.from}` : "Listen to this chapter"}
+              aria-label={
+                pl.on && pl.doc
+                  ? t("Stop reading aloud")
+                  : prun
+                    ? t("Listen from paragraph {n}", { n: prun.from })
+                    : t("Listen to this chapter")
+              }
               aria-pressed={!!(pl.on && pl.doc)}
               onClick={() =>
                 pl.on && pl.doc
@@ -1034,15 +1076,15 @@ export function Read({
             >
               <Icon name="speaker" size={22} />
             </button>
-            <button className="pill" onClick={() => visit(loc, sel)} aria-label="Back to the Bible">
-              Bible
+            <button className="pill" onClick={() => visit(loc, sel)} aria-label={t("Back to the Bible")}>
+              {t("Bible")}
             </button>
           </>
         ) : (
           <>
             <button
               className={`ibtn speak ${pl.on && !pl.doc ? "on" : ""}`}
-              aria-label={pl.on && !pl.doc ? "Stop reading aloud" : `Listen to ${fmtRef(loc)} from verse ${sel}`}
+              aria-label={pl.on && !pl.doc ? t("Stop reading aloud") : t("Listen to {ref} from verse {n}", { ref: fmtRefUI(loc), n: sel })}
               aria-pressed={pl.on && !pl.doc}
               onClick={() =>
                 pl.on && !pl.doc
@@ -1061,17 +1103,17 @@ export function Read({
             </button>
             {comparing ? (
               <>
-                <button className="ibtn" aria-label="Previous verse" onClick={() => stepVerse(-1)}>
+                <button className="ibtn flip-x" aria-label={t("Previous verse")} onClick={() => stepVerse(-1)}>
                   <Icon name="back" size={20} />
                 </button>
-                <button className="ibtn" aria-label="Next verse" onClick={() => stepVerse(1)}>
+                <button className="ibtn flip-x" aria-label={t("Next verse")} onClick={() => stepVerse(1)}>
                   <Icon name="forward" size={20} />
                 </button>
               </>
             ) : (
               <button
                 className="ibtn"
-                aria-label={layout === "paragraph" ? "Show a verse per line" : "Show as paragraphs"}
+                aria-label={layout === "paragraph" ? t("Show a verse per line") : t("Show as paragraphs")}
                 onClick={() => setLayout(layout === "paragraph" ? "verse" : "paragraph")}
               >
                 <Icon name={layout === "paragraph" ? "verses" : "paragraph"} size={22} />
@@ -1141,22 +1183,24 @@ export function Read({
             ) : (
               <>
                 <h1 className="title">
-                  {book(loc.book).name} {loc.chapter}
+                  {bookName(loc.book)} {loc.chapter}
                 </h1>
                 <p className="sub">
-                  {bmod?.title ?? "Bible"}
-                  {verses.length ? ` · ${verses.length} verses` : ""}
+                  {bmod?.title ?? t("Bible")}
+                  {verses.length ? ` · ${pn(verses.length, "{n} verse", "{n} verses")}` : ""}
                 </p>
                 {!verses.length ? (
                   <p className="loading">
                     {bundledError && !bmod
-                      ? `The Bibles in the app couldn't be set up (${bundledError}). Free some space and open the app again.`
+                      ? t("The Bibles in the app couldn't be set up ({error}). Free some space and open the app again.", {
+                          error: bundledError || t("unknown error"),
+                        })
                       : versesLoaded && bmod
-                        ? `The ${bmod.title} has no ${book(loc.book).name} ${loc.chapter}.${missingWhy(sizes, loc.book, isApocrypha(loc.book, loc.chapter))}`
-                        : "Opening…"}
+                        ? noChapter(bmod.title)
+                        : t("Opening…")}
                   </p>
                 ) : layout === "verse" ? (
-                  <div className="text verses" dir={bmod?.rtl ? "rtl" : undefined}>
+                  <div className="text verses" dir={bmod?.rtl ? "rtl" : "ltr"}>
                     {verses.map((v) => (
                       <div
                         key={v.v}
@@ -1171,12 +1215,12 @@ export function Read({
                       >
                         <span className="vnum">
                           {marked(v.v) && (
-                            <span className="ribbon" aria-label="Bookmarked">
+                            <span className="ribbon" aria-label={t("Bookmarked")}>
                               <Icon name="bookmark" size={11} fill="currentColor" />
                             </span>
                           )}
                           {noted(v.v) && (
-                            <span className="ribbon" aria-label="In the journal">
+                            <span className="ribbon" aria-label={t("In the journal")}>
                               <Icon name="note" size={11} />
                             </span>
                           )}
@@ -1199,7 +1243,7 @@ export function Read({
                     ))}
                   </div>
                 ) : (
-                  <p className="text para" dir={bmod?.rtl ? "rtl" : undefined}>
+                  <p className="text para" dir={bmod?.rtl ? "rtl" : "ltr"}>
                     {verses.map((v) => (
                       <span
                         key={v.v}
@@ -1214,12 +1258,12 @@ export function Read({
                       >
                         <span className="vnum">
                           {marked(v.v) && (
-                            <span className="ribbon" aria-label="Bookmarked">
+                            <span className="ribbon" aria-label={t("Bookmarked")}>
                               <Icon name="bookmark" size={11} fill="currentColor" />
                             </span>
                           )}
                           {noted(v.v) && (
-                            <span className="ribbon" aria-label="In the journal">
+                            <span className="ribbon" aria-label={t("In the journal")}>
                               <Icon name="note" size={11} />
                             </span>
                           )}
@@ -1243,8 +1287,8 @@ export function Read({
                   <>
                     <button className="next" onClick={() => go(next, 1)}>
                       <span style={{ flex: 1, display: "flex", flexDirection: "column", gap: 4 }}>
-                        <span className="lab">Next chapter</span>
-                        <span className="ref">{fmtRef(next)}</span>
+                        <span className="lab">{t("Next chapter")}</span>
+                        <span className="ref">{fmtRefUI(next)}</span>
                         {nextVerses[0] && (
                           <span className="peek">
                             {tokenize(nextVerses[0].text)
@@ -1257,7 +1301,15 @@ export function Read({
                         ›
                       </span>
                     </button>
-                    <p className="hint">Or swipe left.{prev ? ` Swipe right for ${fmtRef(prev)}.` : ""}</p>
+                    <p className="hint">
+                      {mir < 0
+                        ? prev
+                          ? t("Or swipe right. Swipe left for {ref}.", { ref: fmtRefUI(prev) })
+                          : t("Or swipe right.")
+                        : prev
+                          ? t("Or swipe left. Swipe right for {ref}.", { ref: fmtRefUI(prev) })
+                          : t("Or swipe left.")}
+                    </p>
                   </>
                 )}
               </>
@@ -1406,14 +1458,14 @@ export function Read({
       {choosing && (
         <>
           <div className="scrim" onClick={() => setChoosing(false)} />
-          <section className="sheet picker" aria-label="Choose a Bible">
+          <section className="sheet picker" aria-label={t("Choose a Bible")}>
             <div className="grab">
               <span />
             </div>
             <div className="shead">
-              <h2 style={{ flex: 1 }}>Bibles</h2>
+              <h2 style={{ flex: 1 }}>{t("Bibles")}</h2>
               <button className="done" onClick={() => setChoosing(false)}>
-                Done
+                {t("Done")}
               </button>
             </div>
             <div className="sbody">

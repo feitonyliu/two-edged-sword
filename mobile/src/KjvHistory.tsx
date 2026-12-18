@@ -20,9 +20,9 @@ import {
   era,
   ERAS,
   FAMILIES,
-  historyIntro,
   KJV,
   LATER,
+  libraryCounts,
   lineOfDescent,
   matches,
   NT_TEXT,
@@ -36,6 +36,7 @@ import {
 import { api, Module, save, saved } from "./api";
 import { Icon } from "./icons";
 import { NavButtons } from "./NavButtons";
+import { t } from "../../src/i18n";
 
 const EVERY = [...ALL, KJV, ...LATER];
 const byId = (id: string) => EVERY.find((s) => s.id === id);
@@ -115,9 +116,9 @@ export function KjvHistory({
   /** The date, and the Greek its New Testament follows. */
   const date = (s: Source) => (
     <span className="m ks-date">
-      {s.date}
+      {t(s.date)}
       {s.nt && (
-        <span className="ks-nt" aria-label={`New Testament: ${NT_TEXT[s.nt]}`}>
+        <span className="ks-nt" aria-label={t("New Testament: {text}", { text: t(NT_TEXT[s.nt]) })}>
           {s.nt}
         </span>
       )}
@@ -139,33 +140,36 @@ export function KjvHistory({
               <button
                 key={m.id}
                 className={`ks-chip ${kind === "have" ? "ks-chip-have" : kind === "closest" ? "ks-chip-near" : "ks-chip-rel"}`}
-                aria-label={`Read ${m.title}`}
+                aria-label={t("Read {title}", { title: m.title })}
                 onClick={() => onRead(m.id)}
               >
                 {kind === "have" && i === 0 && <Icon name="check" size={13} />}
-                {i === 0 && kind === "closest" ? "Closest: " : i === 0 && kind === "rel" ? "Related: " : ""}
+                {i === 0 && kind === "closest" ? `${t("Closest")}: ` : i === 0 && kind === "rel" ? `${t("Related")}: ` : ""}
                 {i > 0 ? "+" : m.abbrev}
               </button>
             ))}
             {apo[row[0].m.id] && (
-              <span className="ks-apo" aria-label={`Apocrypha in ${row[0].m.abbrev}: ${apo[row[0].m.id].join(", ")}`}>
+              <span
+                className="ks-apo"
+                aria-label={t("Apocrypha in {bible}: {books}", { bible: row[0].m.abbrev, books: apo[row[0].m.id].join(", ") })}
+              >
                 A
               </span>
             )}
           </div>
         ))}
-        {!have.length && !near.length && <span className="ks-chip">Not in library</span>}
+        {!have.length && !near.length && <span className="ks-chip">{t("Not in library")}</span>}
         {cmp.length > 0 && (
           <div className="ks-row wrap">
             {cmp.map(({ x, m, mine }) => (
               <button
                 key={x.id}
                 className="ks-chip ks-chip-cmp"
-                aria-label={`Compare ${mine.abbrev} with ${the(x.name)}`}
+                aria-label={t("Compare {a} with {name} ({b}), side by side", { a: mine.abbrev, name: the(x.name), b: m.abbrev })}
                 onClick={() => onCompare([m.id, mine.id])}
               >
                 <Icon name="compare" size={13} />
-                vs {m.abbrev}
+                {t("vs {name}", { name: m.abbrev })}
               </button>
             ))}
           </div>
@@ -181,19 +185,19 @@ export function KjvHistory({
     const ledTo = edges.filter(([a]) => a === s.id).map(([, b]) => byId(b)!);
     return (
       <div className="ks-about">
-        <p>{s.note}</p>
-        <p className="label">{s.id === "kjv" ? "The text" : "For the KJV"}</p>
-        <p>{s.kjv}</p>
-        {near.length > 0 && s.nearNote && <p className="m">{s.nearNote}</p>}
+        <p>{t(s.note)}</p>
+        <p className="label">{s.id === "kjv" ? t("The text") : t("For the KJV")}</p>
+        <p>{t(s.kjv)}</p>
+        {near.length > 0 && s.nearNote && <p className="m">{t(s.nearNote)}</p>}
         {s.id !== "kjv" && apo[(have[0] ?? near[0])?.id ?? ""] && (
           <p className="m">
-            Apocrypha in {(have[0] ?? near[0]).abbrev}: {apo[(have[0] ?? near[0]).id].join(", ")}.
+            {t("Apocrypha in {bible}: {books}", { bible: (have[0] ?? near[0]).abbrev, books: apo[(have[0] ?? near[0]).id].join(", ") })}
           </p>
         )}
-        {compareTargets(s).length > 0 && !comparable(s, bibles).length && <p className="m">{compareHint(s)}</p>}
+        {compareTargets(s).length > 0 && !comparable(s, bibles).length && <p className="m">{compareHint(s, t)}</p>}
         {cameFrom.length > 0 && (
           <div className="ks-links">
-            <span className="label">Came from</span>
+            <span className="label">{t("Came from")}</span>
             {cameFrom.map((x) => (
               <button key={x.id} className="link" onClick={() => goTo(x.id)}>
                 {x.name}
@@ -203,7 +207,7 @@ export function KjvHistory({
         )}
         {ledTo.length > 0 && (
           <div className="ks-links">
-            <span className="label">{view === "before" ? "Led to" : "Revised as"}</span>
+            <span className="label">{view === "before" ? t("Led to") : t("Revised as")}</span>
             {ledTo.map((x) => (
               <button key={x.id} className="link" onClick={() => goTo(x.id)}>
                 {x.name}
@@ -259,7 +263,7 @@ export function KjvHistory({
           <b>{s.name}</b>
           <button
             className="ks-info"
-            aria-label={`About ${s.name}`}
+            aria-label={t("About {name}", { name: s.name })}
             onClick={(e) => {
               e.stopPropagation();
               setSel(s.id);
@@ -294,13 +298,13 @@ export function KjvHistory({
       </svg>
       {view === "before" ? (
         <>
-          {TIERS.map((t) => (
-            <section key={t.name} className="ks-tier">
+          {TIERS.map((tier) => (
+            <section key={tier.name} className="ks-tier">
               <div className="ks-tierhead">
-                <span className="label">{t.name}</span>
-                <span className="m">{t.hint}</span>
+                <span className="label">{t(tier.name)}</span>
+                <span className="m">{t(tier.hint)}</span>
               </div>
-              <div className="ks-tierrow">{t.items.map((s) => node(s))}</div>
+              <div className="ks-tierrow">{tier.items.map((s) => node(s))}</div>
             </section>
           ))}
           <div className="ks-tierrow">{node(KJV)}</div>
@@ -310,14 +314,14 @@ export function KjvHistory({
         <div className="ks-grid" style={{ gridTemplateColumns: `repeat(${ERAS.length + 1}, 150px)` }}>
           {[["1611"], ...ERAS].map(([name]) => (
             <span key={name} className="label ks-era">
-              {name}
+              {t(String(name))}
             </span>
           ))}
           <div style={{ gridColumn: 1, gridRow: 3 }}>{node(KJV, true)}</div>
           {FAMILIES.flatMap((f, i) => [
             <div key={f.name} className="ks-tierhead lane" style={{ gridColumn: "2 / -1", gridRow: 2 + i * 2 }}>
-              <span className="label">{f.name}</span>
-              <span className="m">{f.hint}</span>
+              <span className="label">{t(f.name)}</span>
+              <span className="m">{t(f.hint)}</span>
             </div>,
             ...ERAS.map((_, k) => (
               <div key={`${f.name}${k}`} className="ks-cell" style={{ gridColumn: 2 + k, gridRow: 3 + i * 2 }}>
@@ -330,12 +334,29 @@ export function KjvHistory({
     </div>
   );
   const shown = info ? byId(info) : undefined;
+  // What the screen shows and how much of it the library has, in whole sentences (kjvSources.ts libraryCounts).
+  const n = libraryCounts(bibles);
+  const intro =
+    view === "before"
+      ? t(
+          "The translators worked from printed editions, each resting on manuscript traditions. {have} of {total} are in your library, and the closest equivalent of {near} more.",
+          { have: n.have, total: ALL.length, near: n.near },
+        )
+      : wide
+        ? t("By family, oldest on the left; each line runs from a Bible to one revised from it. {have} of {total} are in your library.", {
+            have: n.later,
+            total: LATER.length,
+          })
+        : t("By family, oldest first; each was revised from the one it came from. {have} of {total} are in your library.", {
+            have: n.later,
+            total: LATER.length,
+          });
 
-  const group = (t: { name: string; hint: string; items: Source[] }, sort = false) => (
-    <section key={t.name} className="ks-group">
-      <p className="label">{t.name}</p>
-      <p className="m ks-hint">{t.hint}</p>
-      {(sort ? [...t.items].sort((a, b) => (a.year ?? 0) - (b.year ?? 0)) : t.items).map(card)}
+  const group = (g: { name: string; hint: string; items: Source[] }, sort = false) => (
+    <section key={g.name} className="ks-group">
+      <p className="label">{t(g.name)}</p>
+      <p className="m ks-hint">{t(g.hint)}</p>
+      {(sort ? [...g.items].sort((a, b) => (a.year ?? 0) - (b.year ?? 0)) : g.items).map(card)}
     </section>
   );
 
@@ -343,14 +364,14 @@ export function KjvHistory({
     <>
       <header className="topbar">
         <NavButtons />
-        <h1 className="bartitle">KJV History</h1>
+        <h1 className="bartitle">{t("KJV History")}</h1>
       </header>
       <div className={`results ks ${wide ? "wide" : ""}`} ref={list}>
-        <div className="seg fit" role="tablist" aria-label="View">
+        <div className="seg fit" role="tablist" aria-label={t("View")}>
           {(
             [
-              ["before", "Before the KJV"],
-              ["after", "After the KJV"],
+              ["before", t("Before the KJV")],
+              ["after", t("After the KJV")],
             ] as [View, string][]
           ).map(([v, label]) => (
             <button
@@ -370,38 +391,31 @@ export function KjvHistory({
           ))}
         </div>
         <h2 className="ks-title">
-          {view === "before" ? "Where the King James Version came from" : "The English Bibles since the King James"}
+          {view === "before" ? t("Where the King James Version came from") : t("The English Bibles since the King James")}
         </h2>
         <p className="m ks-intro">
-          {historyIntro(
-            view,
-            bibles,
-            undefined,
-            wide
-              ? "By family, oldest on the left; each line runs from a Bible to one revised from it."
-              : "By family, oldest first; each was revised from the one it came from.",
-          )}{" "}
+          {intro}{" "}
           {wide
-            ? "Tap a card for its line of descent, ⓘ for what it is, a label to read it, or “vs” to compare."
-            : "Tap a card for what it is and where it came from, a label to read it, or “vs” to compare."}
+            ? t("Tap a card for its line of descent, ⓘ for what it is, a label to read it, or “vs” to compare.")
+            : t("Tap a card for what it is and where it came from, a label to read it, or “vs” to compare.")}
         </p>
         <div className="ks-legend">
-          <span className="ks-chip ks-chip-have">In library</span>
+          <span className="ks-chip ks-chip-have">{t("In library")}</span>
           {view === "before" && (
             <>
-              <span className="ks-chip ks-chip-near">Closest</span>
-              <span className="ks-chip ks-chip-rel">Related</span>
+              <span className="ks-chip ks-chip-near">{t("Closest")}</span>
+              <span className="ks-chip ks-chip-rel">{t("Related")}</span>
             </>
           )}
-          <span className="ks-chip">Not in library</span>
+          <span className="ks-chip">{t("Not in library")}</span>
           {view === "before" ? (
             <span className="ks-key">
-              <span className="ks-apo">A</span> Has the Apocrypha
+              <span className="ks-apo">A</span> {t("Has the Apocrypha")}
             </span>
           ) : (
             (["TR", "MT", "CT"] as const).map((k) => (
               <span key={k} className="ks-key">
-                <span className="ks-nt">{k}</span> {{ TR: "Textus Receptus", MT: "Majority Text", CT: "Critical text" }[k]}
+                <span className="ks-nt">{k}</span> {{ TR: t("Textus Receptus"), MT: t("Majority Text"), CT: t("Critical text") }[k]}
               </span>
             ))
           )}
@@ -410,16 +424,16 @@ export function KjvHistory({
           tree
         ) : view === "before" ? (
           <>
-            {TIERS.map((t) => group(t))}
+            {TIERS.map((tier) => group(tier))}
             <section className="ks-group">
-              <p className="label">The King James Version</p>
+              <p className="label">{t("The King James Version")}</p>
               {card(KJV)}
             </section>
           </>
         ) : (
           <>
             <section className="ks-group">
-              <p className="label">The King James Version</p>
+              <p className="label">{t("The King James Version")}</p>
               {card(KJV)}
             </section>
             {FAMILIES.map((f) => group(f, true))}
@@ -429,14 +443,14 @@ export function KjvHistory({
       {wide && shown && (
         <>
           <div className="scrim" onClick={() => setInfo(null)} />
-          <section className="sheet ks-sheet" aria-label={`About ${shown.name}`}>
+          <section className="sheet ks-sheet" aria-label={t("About {name}", { name: shown.name })}>
             <div className="grab" onClick={() => setInfo(null)}>
               <span />
             </div>
             <div className="shead">
               <h2 style={{ flex: 1 }}>{shown.name}</h2>
               <button className="done" onClick={() => setInfo(null)}>
-                Done
+                {t("Done")}
               </button>
             </div>
             <div className="sbody">

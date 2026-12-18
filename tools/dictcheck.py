@@ -14,6 +14,9 @@ that pass.
                                    translate (so a new language compiles before it is filled).
   dictcheck.py assemble <locale> <json>   write a locale file from a {key: translation} JSON,
                                    falling back to English for any key the JSON omits.
+  dictcheck.py missing <locale>    print, as JSON, the English keys the locale doesn't have yet.
+  dictcheck.py merge <locale> <json>   add the JSON's translations of keys the locale lacks at the
+                                   end of its file, leaving every existing entry as it is.
 
 Rules for translators: docs/development.md › Translations.
 """
@@ -240,6 +243,48 @@ def cmd_assemble(locale: str, json_path: str) -> int:
     return 0
 
 
+def cmd_missing(locale: str) -> int:
+    have = parse_dict_body((LANG_DIR / f"{locale}.ts").read_text(encoding="utf-8"))
+    print(json.dumps({k: v for k, v in load_en().items() if k not in have}, ensure_ascii=False, indent=1))
+    return 0
+
+
+def cmd_merge(locale: str, json_path: str) -> int:
+    path = LANG_DIR / f"{locale}.ts"
+    text = path.read_text(encoding="utf-8")
+    have, en = parse_dict_body(text), load_en()
+    with open(json_path, encoding="utf-8") as fh:
+        got = json.load(fh)
+    add, bad = [], []
+    for k, v in got.items():
+        if k in have:
+            continue
+        if k not in en:
+            bad.append(f"not an English key: {k}")
+            continue
+        if isinstance(en[k], dict) != isinstance(v, dict):
+            bad.append(f"plural shape differs from English: {k}")
+            continue
+        add.append((k, v))
+    for p in problems({k: en[k] for k, _ in add}, dict(add)):
+        bad.append(p)
+    if bad:
+        print("\n".join(f"{locale}: {b}" for b in bad))
+        return 1
+    lines = []
+    for k, v in add:
+        if isinstance(v, dict):
+            forms = ", ".join(f"{c}: {ts_str(t)}" for c, t in v.items() if c in FORMS and t)
+            lines.append(f"  {ts_key(k)}: {{ {forms} }},")
+        else:
+            lines.append(f"  {ts_key(k)}: {ts_str(v)},")
+    end = text.rindex("\n};")
+    path.write_text(text[:end] + "\n" + "\n".join(lines) + text[end:] if lines else text, encoding="utf-8")
+    left = sum(1 for k in en if k not in have and k not in got)
+    print(f"{locale}: added {len(lines)} keys, {left} still missing")
+    return 0
+
+
 def main() -> int:
     if len(sys.argv) < 2:
         print(__doc__)
@@ -253,6 +298,10 @@ def main() -> int:
         (LANG_DIR / f"{sys.argv[2]}.ts").write_text(render(sys.argv[2], load_en()), encoding="utf-8")
         print(f"{sys.argv[2]}: scaffolded")
         return 0
+    if cmd == "missing":
+        return cmd_missing(sys.argv[2])
+    if cmd == "merge":
+        return cmd_merge(sys.argv[2], sys.argv[3])
     if cmd == "assemble":
         return cmd_assemble(sys.argv[2], sys.argv[3])
     print(f"unknown command {cmd}")

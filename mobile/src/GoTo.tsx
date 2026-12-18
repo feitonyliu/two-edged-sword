@@ -6,10 +6,11 @@ import { useEffect, useState } from "react";
 import { scene, type Module } from "./api";
 import { bookTitles, todayTitle } from "./DocView";
 import { Mark, useBookmarks } from "./bookmarks";
-import { fmtRef } from "../../src/bible";
 import { APOCRYPHA, apocryphaName, book, BOOKS, BookSizes, isApocrypha, parseRef, Ref } from "../../src/bible";
 import { Icon } from "./icons";
 import { paraName } from "../../src/docref";
+import { t } from "../../src/i18n";
+import { bookName, fmtRefUI } from "../../src/booknames";
 
 /** Book, then chapter, then verse; or type a reference ("rom 8 28"). */
 export function GoTo({
@@ -51,7 +52,7 @@ export function GoTo({
     scene.then((sc) => sc.includes("saved") && setSide("saved"));
   }, []);
   const open = (m: Mark) => (m.doc ? onDoc(m.doc.module, m.doc.chapter, m.doc.para) : m.ref && onGo(m.ref));
-  const label = (m: Mark) => (m.doc ? `${m.doc.chapter}${m.doc.para ? ` ${paraName(m.doc.para)}` : ""}` : m.ref ? fmtRef(m.ref) : "");
+  const label = (m: Mark) => (m.doc ? `${m.doc.chapter}${m.doc.para ? ` ${paraName(m.doc.para)}` : ""}` : m.ref ? fmtRefUI(m.ref) : "");
   const where = (m: Mark) => (m.doc ? m.doc.title : m.bible ? bibleName(m.bible) : "");
   const [bk, setBk] = useState<Module | null>(() => (openDoc ? (bookModules.find((m) => m.id === openDoc.module) ?? null) : null));
   const [chapterTitles, setChapterTitles] = useState<string[] | null>(null);
@@ -72,7 +73,7 @@ export function GoTo({
         <button
           key={i}
           className={`${i === current ? "on" : ""} ${apo?.(i) ? "apo" : ""}`}
-          aria-label={apo?.(i) ? `${i}, ${apo(i)} (Apocrypha)` : undefined}
+          aria-label={apo?.(i) ? t("{name} (Apocrypha)", { name: `${i}, ${apo(i)}` }) : undefined}
           onClick={() => on(i)}
         >
           {i}
@@ -81,7 +82,7 @@ export function GoTo({
     </div>
   );
 
-  const title = side === "books" ? (bk ? bk.title : "Go to") : c && b ? `${book(b).name} ${c}` : b ? book(b).name : "Go to";
+  const title = side === "books" ? (bk ? bk.title : t("Go to")) : c && b ? `${bookName(b)} ${c}` : b ? bookName(b) : t("Go to");
   const back = () => {
     if (side === "books") return setBk(null);
     // A book of one chapter has no chapter step to go back to.
@@ -93,31 +94,31 @@ export function GoTo({
   return (
     <>
       <div className="scrim" onClick={onClose} />
-      <section className="sheet tall" aria-label="Go to a passage">
+      <section className="sheet tall" aria-label={t("Go to a passage")}>
         <div className="grab" onClick={onClose}>
           <span />
         </div>
         <div className="shead">
           {deep ? (
-            <button className="done" onClick={back} aria-label="Back">
+            <button className="done" onClick={back} aria-label={t("Back")}>
               ‹
             </button>
           ) : null}
           <h2 style={{ flex: 1 }}>{title}</h2>
           <button className="done" onClick={onClose}>
-            Done
+            {t("Done")}
           </button>
         </div>
         {!deep && (
           <div className="seg" role="tablist" style={{ marginBottom: 10 }}>
             <button role="tab" aria-selected={side === "bible"} onClick={() => setSide("bible")}>
-              Bible
+              {t("Bible")}
             </button>
             <button role="tab" aria-selected={side === "books"} onClick={() => setSide("books")}>
-              Books
+              {t("Books")}
             </button>
             <button role="tab" aria-selected={side === "saved"} onClick={() => setSide("saved")}>
-              Bookmarked
+              {t("Bookmarked")}
             </button>
           </div>
         )}
@@ -125,8 +126,8 @@ export function GoTo({
           <label className="filter">
             <Icon name="search" size={15} />
             <input
-              placeholder="Type a reference, like rom 8 28"
-              aria-label="Type a reference"
+              placeholder={t("Type a reference, like rom 8 28")}
+              aria-label={t("Type a reference")}
               value={typed}
               onChange={(e) => setTyped(e.target.value)}
               onKeyDown={(e) => e.key === "Enter" && parsed && onGo(parsed)}
@@ -138,7 +139,7 @@ export function GoTo({
         <div className="sbody" style={{ userSelect: "none", WebkitUserSelect: "none" }}>
           {side === "saved" ? (
             <>
-              <p className="label">Bookmarks</p>
+              <p className="label">{t("Bookmarks")}</p>
               {bm.list().length ? (
                 <div className="list">
                   {bm.list().map((m) => (
@@ -148,7 +149,7 @@ export function GoTo({
                         style={{
                           border: "none",
                           background: "none",
-                          textAlign: "left",
+                          textAlign: "start",
                           minHeight: 50,
                           padding: 0,
                           display: "flex",
@@ -160,7 +161,11 @@ export function GoTo({
                         <span style={{ fontSize: 16 }}>{label(m)}</span>
                         <span className="m">{where(m)}</span>
                       </button>
-                      <button className="mini" aria-label={`Remove the bookmark on ${label(m)}`} onClick={() => bm.remove(m)}>
+                      <button
+                        className="mini"
+                        aria-label={t("Remove the bookmark on {ref}", { ref: label(m) })}
+                        onClick={() => bm.remove(m)}
+                      >
                         ✕
                       </button>
                     </div>
@@ -168,13 +173,13 @@ export function GoTo({
                 </div>
               ) : (
                 <p className="empty">
-                  None yet. The bookmark button beside the study bar marks the selected verse; a book's chapter has one by its title.
+                  {t("None yet. The bookmark button beside the study bar marks the selected verse; a book's chapter has one by its title.")}
                 </p>
               )}
               {bm.recent().length > 0 && (
                 <>
                   <p className="label" style={{ marginTop: 16 }}>
-                    Recent
+                    {t("Recent")}
                   </p>
                   <div className="list">
                     {bm.recent().map((m) => (
@@ -184,7 +189,7 @@ export function GoTo({
                         onClick={() => open(m.doc ? m : { ...m, ref: m.ref && { ...m.ref, to: undefined } })}
                       >
                         <span className="grow" style={{ display: "flex", flexDirection: "column", padding: "8px 0" }}>
-                          <span>{m.doc ? m.doc.chapter : m.ref ? fmtRef({ book: m.ref.book, chapter: m.ref.chapter }) : ""}</span>
+                          <span>{m.doc ? m.doc.chapter : m.ref ? fmtRefUI({ book: m.ref.book, chapter: m.ref.chapter }) : ""}</span>
                           <span className="m">
                             {m.doc ? m.doc.title : ""}
                             {m.doc ? " · " : ""}
@@ -210,26 +215,28 @@ export function GoTo({
                     ))}
                   </div>
                 )}
-                {!bookModules.length && <p className="empty">No books on this {deviceWord} yet.</p>}
+                {!bookModules.length && (
+                  <p className="empty">{deviceWord === "phone" ? t("No books on this phone yet.") : t("No books on this tablet yet.")}</p>
+                )}
                 <button className="fold" onClick={onLibrary}>
-                  Get {bookModules.length ? "more " : ""}books from the Library ›
+                  {bookModules.length ? t("Get more books from the Library") : t("Get books from the Library")} ›
                 </button>
               </>
             ) : chapterTitles === null ? (
-              <p className="empty">Opening…</p>
+              <p className="empty">{t("Opening…")}</p>
             ) : (
               <div className="list">
-                {chapterTitles.map((t) => {
-                  const here = openDoc?.module === bk.id ? openDoc.chapter === t : t === todayTitle();
+                {chapterTitles.map((title) => {
+                  const here = openDoc?.module === bk.id ? openDoc.chapter === title : title === todayTitle();
                   return (
                     <button
-                      key={t}
+                      key={title}
                       className={`row ${here ? "on" : ""}`}
                       ref={here ? (el) => el?.scrollIntoView({ block: "center" }) : undefined}
-                      onClick={() => onDoc(bk.id, t)}
+                      onClick={() => onDoc(bk.id, title)}
                     >
-                      <span className="grow">{t}</span>
-                      {here && <span className="m">{openDoc?.module === bk.id ? "Reading" : "Today"}</span>}
+                      <span className="grow">{title}</span>
+                      {here && <span className="m">{openDoc?.module === bk.id ? t("Reading") : t("Today")}</span>}
                     </button>
                   );
                 })}
@@ -238,11 +245,8 @@ export function GoTo({
           ) : parsed && !b ? (
             <div className="list">
               <button className="row" onClick={() => onGo(parsed)}>
-                <span className="grow">
-                  {book(parsed.book).name} {parsed.chapter}
-                  {parsed.verse ? `:${parsed.verse}` : ""}
-                </span>
-                <span className="m">Go ›</span>
+                <span className="grow">{fmtRefUI({ book: parsed.book, chapter: parsed.chapter, verse: parsed.verse })}</span>
+                <span className="m">{t("Go")} ›</span>
               </button>
             </div>
           ) : !b ? (
@@ -253,7 +257,7 @@ export function GoTo({
             ].map(([label, list]) =>
               (list as typeof books).length ? (
                 <div key={label as string} style={{ marginBottom: 16 }}>
-                  <p className={`label ${label === "Apocrypha" ? "apo" : ""}`}>{label as string}</p>
+                  <p className={`label ${label === "Apocrypha" ? "apo" : ""}`}>{t(label as string)}</p>
                   <div className="grid books">
                     {(list as typeof books).map((x) => (
                       <button
@@ -274,17 +278,17 @@ export function GoTo({
             )
           ) : !c ? (
             <>
-              <p className="label">Chapter</p>
+              <p className="label">{t("Chapter")}</p>
               {grid(chapters, setC, b === at.book ? at.chapter : undefined, (i) =>
-                b <= 66 && isApocrypha(b, i) ? (apocryphaName(b, i) ?? "Apocrypha") : undefined,
+                b <= 66 && isApocrypha(b, i) ? (apocryphaName(b, i) ?? t("Apocrypha")) : undefined,
               )}
             </>
           ) : (
             <>
-              <p className="label">Verse</p>
+              <p className="label">{t("Verse")}</p>
               {verses ? grid(verses, (i) => onGo({ book: b, chapter: c, verse: i })) : null}
               <button className="fold" onClick={() => onGo({ book: b, chapter: c })}>
-                Whole chapter ›
+                {t("Whole chapter")} ›
               </button>
             </>
           )}
