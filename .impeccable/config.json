@@ -56,6 +56,15 @@
         ],
         "createdAt": "2026-12-17T21:32:29.040Z",
         "reason": "Claude: index.html's #splash .bar is an indeterminate loading indicator shown only during start-up, not scrolling content; it stops under prefers-reduced-motion"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "src/styles.css"
+        ],
+        "createdAt": "2026-12-18T15:08:26.078Z",
+        "reason": "user confirmed: the only gradient text is the .working progress shimmer and the .lyric.now current-lyric shine, animated state indicators, not decoration"
       }
     ]
   }
