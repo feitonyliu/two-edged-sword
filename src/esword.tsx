@@ -610,6 +610,37 @@ export function wordRangeAt(el: Element, char: number): Range | null {
 }
 
 /** Plain text of e-Sword HTML (Strong's numbers dropped). */
+/** Where a numbered list's numbers would be said in `plainText(html)`: the page draws them, so the
+ *  text has none, and listening skipped them. Each is (where its item starts, "1. "), for
+ *  `speakable` to say without moving the highlight. */
+export function listNumbers(html: string): { index: number; say: string }[] {
+  if (!/<ol\b/i.test(html)) return [];
+  const body = parse(unmaskTags(unescapeHtml(html)));
+  // As plainText does, so the places match its text.
+  body.querySelectorAll("num, not").forEach((n) => n.remove());
+  body.querySelectorAll("sup").forEach((n) => {
+    if (/^[()]$/.test(n.textContent || "")) n.remove();
+  });
+  body.querySelectorAll("ol").forEach((ol) => {
+    let n = Number(ol.getAttribute("start")) || 1;
+    for (const li of Array.from(ol.children)) {
+      if (li.tagName.toLowerCase() !== "li") continue;
+      li.prepend(`\uE000${n++}\uE001`);
+    }
+  });
+  const raw = (body.textContent || "").replace(/\s+/g, " ");
+  const out: { index: number; say: string }[] = [];
+  let text = "";
+  for (let i = 0; i < raw.length; i++) {
+    if (raw[i] === "\uE000") {
+      const end = raw.indexOf("\uE001", i);
+      out.push({ index: text.length, say: `${text.trim() ? " " : ""}${raw.slice(i + 1, end)}. ` });
+      i = end;
+    } else if (!(raw[i] === " " && (text.endsWith(" ") || !text))) text += raw[i];
+  }
+  return out;
+}
+
 export function plainText(html: string): string {
   const body = parse(unmaskTags(unescapeHtml(html)));
   body.querySelectorAll("num, not").forEach((n) => n.remove());

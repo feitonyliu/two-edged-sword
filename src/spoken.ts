@@ -49,10 +49,13 @@ export function sayRef(r: Ref): string {
     .replace(/^2 /, "Second ")
     .replace(/^3 /, "Third ");
   if (!r.verse) return `${name} ${r.chapter}`;
-  if (book(r.book).chapters === 1) return `${name} ${r.verse}${r.to && r.to !== r.verse ? ` to ${r.to}` : ""}`;
-  if (r.toChapter && r.toChapter !== r.chapter) return `${name} ${r.chapter} ${r.verse} to ${r.toChapter} ${r.to}`;
-  return `${name} ${r.chapter} ${r.verse}${r.to && r.to !== r.verse ? ` to ${r.to}` : ""}`;
+  if (r.toChapter && r.toChapter !== r.chapter) return `${name} ${r.chapter} verse ${r.verse} to ${r.toChapter} verse ${r.to}`;
+  const verses = sayVerses(r.verse, r.to);
+  return book(r.book).chapters === 1 ? `${name} ${verses}` : `${name} ${r.chapter} ${verses}`;
 }
+
+/** "verse 1", or "verses 1 to 13". */
+const sayVerses = (v: number, to?: number) => (to && to !== v ? `verses ${v} to ${to}` : `verse ${v}`);
 
 // Apple's character voices, in every language: last when Automatic picks one.
 export const NOVELTY =
@@ -141,8 +144,14 @@ export function respell(t: string, m: RegExpMatchArray): string | null {
  * character of `text` it stands for, so the word highlight still lands on the page's words.
  */
 /** `neural`: for one of the app's own voices, which read from a dictionary and say "er" right:
- *  respelling it ("survant") would only send them a word they don't know. */
-export function speakable(text: string, extra: [RegExp, string][] = [], neural = false): { spoken: string; at: number[] } {
+ *  respelling it ("survant") would only send them a word they don't know. `inserts`: words said
+ *  where the text has none, such as a list's numbers (esword.tsx `listNumbers`). */
+export function speakable(
+  text: string,
+  extra: [RegExp, string][] = [],
+  neural = false,
+  inserts: { index: number; say: string }[] = [],
+): { spoken: string; at: number[] } {
   // e-Sword writes references "Psa_82:1"; the same length with a space, so positions hold.
   // An em dash as an en dash, which sounds the same: after a long clause ending in an em dash,
   // macOS's premium voices report the rest of the verse as one stretch, and the highlight stops.
@@ -163,6 +172,11 @@ export function speakable(text: string, extra: [RegExp, string][] = [], neural =
       const many = /^vv$/i.test(m[1]) || list.length > 1 || / to /.test(list[0]);
       said.push({ index: m.index, length: m[0].length, say: `${many ? "verses" : "verse"} ${list.join(", ")}` });
     }
+  // A chapter and verse with no book before it ("61:1", "4:1-13", "(see 12:3)"): "61 verse 1",
+  // "4 verses 1 to 13", not "61 colon 1".
+  for (const m of t.matchAll(/\b(\d{1,3}):(\d{1,3})(?:\s*[-\u2013]\s*(\d{1,3}))?\b/g))
+    if (!said.some((h) => m.index < h.index + h.length && h.index < m.index + m[0].length))
+      said.push({ index: m.index, length: m[0].length, say: `${m[1]} ${sayVerses(+m[2], m[3] ? +m[3] : undefined)}` });
   for (const [re, to] of [...SAY_AS, ...extra])
     for (const m of t.matchAll(re))
       if (!said.some((h) => m.index < h.index + h.length && h.index < m.index + m[0].length))
@@ -174,12 +188,14 @@ export function speakable(text: string, extra: [RegExp, string][] = [], neural =
     if (say && !said.some((h) => m.index < h.index + h.length && h.index < m.index + m[0].length))
       said.push({ index: m.index, length: m[0].length, say });
   }
-  said.sort((x, y) => x.index - y.index);
+  for (const x of inserts) said.push({ index: x.index, length: 0, say: x.say });
+  said.sort((x, y) => x.index - y.index || x.length - y.length);
   for (const h of said) {
     copy(h.index);
     const say = h.say;
     // Each spoken character of the reference points into the written one, in proportion.
-    for (let k = 0; k < say.length; k++) at.push(h.index + Math.min(h.length - 1, Math.floor((k * h.length) / say.length)));
+    // (An insert has no written text: its words point at the item it introduces.)
+    for (let k = 0; k < say.length; k++) at.push(h.index + Math.max(0, Math.min(h.length - 1, Math.floor((k * h.length) / say.length))));
     spoken += say;
     last = h.index + h.length;
   }

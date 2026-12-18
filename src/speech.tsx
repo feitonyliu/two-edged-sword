@@ -14,7 +14,7 @@ import { useKeepAwake } from "./awake";
 import { book, stepChapter } from "./bible";
 import { escHtml, speechBlocks } from "./dom";
 import { entryParas, entrySpoken } from "./entries";
-import { docSegments, plainText, titleSkip } from "./esword";
+import { docSegments, listNumbers, plainText, titleSkip } from "./esword";
 import { t } from "./i18n";
 import { bibleSizes } from "./sizes";
 import { useApp } from "./state";
@@ -425,7 +425,7 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
       // The user's pronunciations (Settings › Listening), for every voice, neural or system.
       const pron = pronPairs(settings.current.pronunciations);
       const v = voiceFor(text, latin);
-      const { spoken, at } = speakable(text, pron, v?.startsWith("neural:"));
+      const { spoken, at } = speakable(text, pron, v?.startsWith("neural:"), s.doc ? listNumbers(verse.text) : []);
       // Paused just as the verse ended: play goes on from the next one.
       utt.current = {
         id: g,
@@ -444,17 +444,17 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
       api.ttsSpeak(g, prefix + spoken, v, settings.current.rate).catch(() => {
         if (g === gen.current) stop();
       });
-      // The next two verses, made while this one plays: a neural voice takes seconds to say a
-      // verse, and without this the pause between verses is that waiting. Two, so a long verse
-      // after a short one has both their times.
+      // The next two verses (or a book's, devotional's or entry's paragraphs), made while this one
+      // plays: a neural voice takes seconds to say one, and without this the pause between them is
+      // that waiting. Two, so a long one after a short one has both their times.
       for (const nx of [vs[i + 1], vs[i + 2]]) {
-        if (!nx || s.doc || (to && nx.v > to)) break;
-        const ntext = speechText(nx.text);
+        if (!nx || (!s.doc && to && nx.v > to)) break;
+        const ntext = s.doc ? plainText(nx.text) : speechText(nx.text);
         const nv = voiceFor(ntext, latin);
-        const nspoken = speakable(ntext, pron, nv?.startsWith("neural:")).spoken;
+        const nspoken = speakable(ntext, pron, nv?.startsWith("neural:"), s.doc ? listNumbers(nx.text) : []).spoken;
         if (nspoken) {
           // Exactly what speakFrom will ask for: no heading (this verse took it), same voice.
-          const nprefix = scriptOf(ntext) || latin ? "" : settings.current.readNumbers ? `Verse ${nx.v}. ` : "";
+          const nprefix = s.doc || scriptOf(ntext) || latin ? "" : settings.current.readNumbers ? `Verse ${nx.v}. ` : "";
           api.ttsPrepare(nprefix + nspoken, nv, settings.current.rate).catch(() => {});
         }
       }
@@ -761,7 +761,7 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
       .map((x) => {
         const t = s.doc ? plainText(x.text) : speechText(x.text);
         const num = !s.doc && !latin && !scriptOf(t) && settings.current.readNumbers ? `Verse ${x.v}. ` : "";
-        return num + speakable(t, pron, true).spoken;
+        return num + speakable(t, pron, true, s.doc ? listNumbers(x.text) : []).spoken;
       })
       .join(" ")
       .trim();

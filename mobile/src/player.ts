@@ -11,7 +11,7 @@ import { useSyncExternalStore } from "react";
 import { fmtRef, stepChapter } from "../../src/bible";
 import { isLatin, LISTEN_SPEEDS, scriptOf, SLEEP_MINUTES, speakable, speechText, spokenChapter } from "../../src/spoken";
 import { bibleSizes } from "../../src/sizes";
-import { plainText } from "../../src/esword";
+import { listNumbers, plainText } from "../../src/esword";
 import { bookTitles, docHtml, docParas, isDevotional } from "./DocView";
 import { entryParas, entrySpoken } from "../../src/entries";
 import { journal } from "./journal";
@@ -243,7 +243,7 @@ async function speakDoc(d: { module: string; chapter: string; title: string }, f
   const items = paras
     .map((p) => {
       // As a book's paragraph is said, and where each spoken character is in its text on the page.
-      const { spoken, at } = speakable(plainText(p.html));
+      const { spoken, at } = speakable(plainText(p.html), [], false, listNumbers(p.html));
       pageAt.set(p.n, at);
       return { id: p.n, text: spoken };
     })
