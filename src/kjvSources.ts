@@ -743,9 +743,14 @@ export function libraryCounts(bibles: Bib[]) {
 export type Tr = (key: string, params?: Record<string, string | number>) => string;
 
 /** Under the heading: what the diagram shows and how much of it is in the library. `tr` puts the sentence in
- *  the interface language (the desktop passes its t); without it, English. */
-export function historyIntro(view: View, bibles: Bib[], tr: Tr = (k) => k): string {
+ *  the interface language (the desktop passes its t); without it, English. The phone passes `after`
+ *  instead, its own first sentence for the later Bibles, and adds its own tap hints (no hovering there). */
+export function historyIntro(view: View, bibles: Bib[], tr: Tr = (k) => k, after?: string): string {
   const n = libraryCounts(bibles);
+  if (after !== undefined)
+    return view === "before"
+      ? `The translators worked from printed editions, each resting on manuscript traditions. ${n.have} of ${ALL.length} are in your library, and the closest equivalent of ${n.near} more.`
+      : `${after} ${n.later} of ${LATER.length} are in your library.`;
   return view === "before"
     ? tr(
         "The translators worked from printed editions, each resting on manuscript traditions. {have} of {total} are in your library, and the closest equivalent of {near} more. Hover a card for its line of descent; click a chip to read it, or a “vs” chip to compare two side by side.",

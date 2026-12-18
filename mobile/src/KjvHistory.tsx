@@ -376,6 +376,7 @@ export function KjvHistory({
           {historyIntro(
             view,
             bibles,
+            undefined,
             wide
               ? "By family, oldest on the left; each line runs from a Bible to one revised from it."
               : "By family, oldest first; each was revised from the one it came from.",
