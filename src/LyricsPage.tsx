@@ -198,7 +198,10 @@ export function LyricsPage({ focus, setFocus }: { focus: boolean; setFocus: (f: 
     let left = Infinity,
       right = -Infinity;
     const r = document.createRange();
-    for (const el of scroller.current!.querySelectorAll("[data-line], [data-rest], p")) {
+    // Only the lyrics and their credit: a message in their place ("No lyrics found…") is above the
+    // pictures' verses (the ceiling), not words to keep beside, so the pictures have the whole page.
+    const marks = scroller.current!.querySelectorAll("[data-line], [data-rest], [data-credit]");
+    for (const el of scroller.current!.querySelector("[data-line]") ? marks : []) {
       r.selectNodeContents(el);
       const b = el.hasAttribute("data-rest") ? el.getBoundingClientRect() : r.getBoundingClientRect();
       if (!b.width) continue;
@@ -260,8 +263,12 @@ export function LyricsPage({ focus, setFocus }: { focus: boolean; setFocus: (f: 
               verses={verses}
               flames={lyrics === null}
               ceiling={() => {
+                // Below the heading, and below a message in the lyrics' place.
                 const el = heading.current;
-                return el ? el.getBoundingClientRect().bottom - el.parentElement!.getBoundingClientRect().top : 0;
+                if (!el) return 0;
+                const top = el.parentElement!.getBoundingClientRect().top;
+                const said = scroller.current?.querySelector(":scope > p");
+                return Math.max(el.getBoundingClientRect().bottom, said?.getBoundingClientRect().bottom ?? 0) - top;
               }}
             />
           </div>
@@ -344,7 +351,7 @@ export function LyricsPage({ focus, setFocus }: { focus: boolean; setFocus: (f: 
                   {rest?.after === i && <Rest {...rest} t={pos} focus={focus} />}
                 </Fragment>
               ))}
-              <p className="n" style={{ marginTop: 28, fontSize: 12 }}>
+              <p className="n" data-credit style={{ marginTop: 28, fontSize: 12 }}>
                 {lyrics.source === "lrclib"
                   ? t("Lyrics from LRCLIB")
                   : isMac

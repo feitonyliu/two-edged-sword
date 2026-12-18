@@ -163,7 +163,7 @@ function roomBeside(
   w: number,
   words: { left: number; right: number } | null,
   taken: [number, number][] = [],
-): Omit<Room, "verse"> & { crowded: boolean } {
+): Omit<Room, "verse"> & { crowded: boolean; free: [number, number][] } {
   const gap = 32,
     edge = w * 0.03;
   const spans = (
@@ -196,6 +196,7 @@ function roomBeside(
   const widest = (from: number[][]) => [...from].sort((p, q) => q[1] - q[0] - (p[1] - p[0]))[0];
   const room = {
     crowded: false,
+    free: free as [number, number][],
     place: (width: number) => {
       const clear = pick(free, width);
       if (clear) return clear;
@@ -283,6 +284,8 @@ export function Visions({
       placed: boolean;
       quit?: number;
       span?: [number, number];
+      /** The clear page when it was placed, for its verse to go beside it. */
+      free?: [number, number][];
       /** It was made with room for its verse: one made before the verses came shows none. */
       versed?: boolean;
       /** Where its verse is drawn, fixed when it first shows so it doesn't wander with the picture. */
@@ -346,8 +349,10 @@ export function Visions({
           d[i] = v;
           if (v > most) most = v;
         }
-        // What stands out: well above the faint glow round most pictures.
-        const enough = Math.max(6, most * 0.3);
+        // What stands out: above the faint glow round most pictures, but low enough to keep a
+        // picture's fainter parts (a throne's steps, a lamb's legs, a lily's stem), which a verse
+        // put below the bright part alone would cover.
+        const enough = Math.max(6, most * 0.15);
         for (let y = 0; y < H; y++)
           for (let x = 0; x < W; x++)
             if (d[y * W + x] >= enough) {
@@ -375,6 +380,7 @@ export function Visions({
       const keep = other?.span && !(other.v.kind === "ambient" && a.v.kind !== "ambient" && other.versed);
       const room = roomBeside(c.clientWidth, words, keep ? [other.span!] : []);
       a.span = undefined;
+      a.free = room.free;
       a.spot = undefined;
       a.places = [];
       const verse = !!live.current.verses?.has(a.v.name);
@@ -549,6 +555,7 @@ export function Visions({
           dot,
           verse: a.versed ? verses?.get(a.v.name) : undefined,
           span: a.span,
+          free: a.free,
           floor: flames ? h - FLAME_HEIGHT : h - 16,
           ceiling: (live.current.ceiling?.() ?? 0) + 16,
         };

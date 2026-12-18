@@ -32,6 +32,9 @@ export interface Frame {
   ceiling: number;
   /** The stretch of the page the picture stands in (its first `room.place`), which its verse keeps within. */
   span?: [number, number];
+  /** The page clear of the words and the other picture when it was placed: where its verse may go
+   *  beside it when there's no room above or below it in its own stretch. */
+  free?: [number, number][];
   /** Where the picture says it stands, set by `verse` for its verse. */
   box?: Box;
 }
@@ -218,8 +221,9 @@ export interface Spot {
 /**
  * Where a picture's verse goes: under the picture (`b`), or over it when there isn't room under it
  * above `f.floor` (the page's foot, or the flames'), or failing both (a picture as tall as the
- * page) beside it, level with its middle; always within the stretch the picture was placed in
- * (`f.span`), so it never runs onto the words or another picture's stretch. A picture wider than
+ * page) beside it, level with its middle, in the clear page around it (`f.free`). Above or below,
+ * it keeps within the stretch the picture was placed in (`f.span`); it never runs onto the words or
+ * another picture's stretch. A picture wider than
  * its stretch (a landscape) has its verse in the middle of the stretch.
  */
 export function spotVerse(f: Frame, b: Box): Spot | null {
@@ -249,10 +253,11 @@ export function spotVerse(f: Frame, b: Box): Spot | null {
   if (b.bottom + gap + high <= f.floor) top = b.bottom + gap;
   else if (b.top - gap - high >= f.ceiling) top = b.top - gap - high;
   else {
-    // Beside it, on the side with more room, level with its middle; or, with no room there
-    // either, as low as it can go.
-    const left = b.x - b.width / 2 - gap - s0,
-      right = s1 - (b.x + b.width / 2 + gap);
+    // Beside it, on the side with more room, level with its middle: in the clear page it stands in
+    // (`f.free`), which may reach past its own stretch. With no room there either, as low as it can go.
+    const [r0, r1] = f.free?.find(([p, q]) => p <= b.x && b.x <= q) ?? [s0, s1];
+    const left = b.x - b.width / 2 - gap - Math.min(s0, r0),
+      right = Math.max(s1, r1) - (b.x + b.width / 2 + gap);
     const room = Math.max(left, right);
     if (room >= size * 8) {
       ({ lines, wide, high } = lay(Math.min(verseWidth(f.w, f.h), room)));
