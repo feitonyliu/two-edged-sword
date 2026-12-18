@@ -46,7 +46,7 @@ Clique em um versículo para selecioná-lo, ou ⇧-clique para um intervalo. A b
 - marcá-lo como marcador
 - adicionar uma nota: uma entrada do diário sobre o versículo (N)
 - comparar, ouvir a partir daqui ou fazer perguntas sobre ele
-- copiá-lo (⌘C). O botão **#** ao lado de Copiar liga ou desliga os números dos versículos na cópia, como faz Configurações › Aparência › Copiando versículos.
+- copiá-lo (⌘C). O botão **#** ao lado de Copiar liga ou desliga os números dos versículos na cópia, como faz Configurações › Aparência › Ao copiar versículos.
 
 O botão de marca-texto na barra superior oculta e mostra todos os destaques. Para dar nomes às cores, como um tema, use Configurações › Destaques › Nomes das cores.
 

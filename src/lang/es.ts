@@ -251,7 +251,7 @@ const es: Record<keyof typeof en, Entry> = {
   "Copy with verse numbers (⌘C)": "Copiar con números de versículo (⌘C)",
   "Copy without verse numbers (⌘C)": "Copiar sin números de versículo (⌘C)",
   "Copy, with where it's from (⌘C)": "Copiar, con su procedencia (⌘C)",
-  "Copying verses": "Copiando versículos",
+  "Copying verses": "Al copiar versículos",
   "Couldn't add it to your journal: {error}": "No se pudo añadir a tu diario: {error}",
   "Couldn't find the songs in Music": "No se encontraron los cantos en Music",
   "Couldn't find the songs in your Music folder": "No se encontraron los cantos en tu carpeta de Música",

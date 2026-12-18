@@ -46,7 +46,7 @@ Haz clic en un versículo para seleccionarlo, o ⇧-clic para un rango. La barra
 - guardarlo en marcadores
 - añadir una nota: una entrada del diario sobre el versículo (N)
 - comparar, escuchar desde aquí o preguntar sobre él
-- copiarlo (⌘C). El botón **#** junto a Copiar activa o desactiva los números de versículo en la copia, como hace Ajustes › Apariencia › Copiando versículos.
+- copiarlo (⌘C). El botón **#** junto a Copiar activa o desactiva los números de versículo en la copia, como hace Ajustes › Apariencia › Al copiar versículos.
 
 El botón del resaltador de la barra superior oculta y muestra todos los resaltados. Para poner nombre a los colores, como un tema, usa Ajustes › Resaltados › Nombres de colores.
 

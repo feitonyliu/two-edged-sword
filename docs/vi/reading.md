@@ -46,7 +46,7 @@ Bấm vào một câu để chọn, hoặc ⇧-bấm để chọn một khoảng
 - đánh dấu trang câu đó
 - thêm một ghi chú: một mục nhật ký về câu đó (N)
 - so sánh, nghe từ đây, hoặc hỏi về câu đó
-- sao chép câu đó (⌘C). Nút **#** bên cạnh Sao chép bật hoặc tắt số câu trong bản sao, giống như Cài đặt › Giao diện › Đang sao chép các câu Kinh Thánh.
+- sao chép câu đó (⌘C). Nút **#** bên cạnh Sao chép bật hoặc tắt số câu trong bản sao, giống như Cài đặt › Giao diện › Khi sao chép câu Kinh Thánh.
 
 Nút bút tô sáng trên thanh trên cùng ẩn và hiện mọi chỗ đánh dấu. Để đặt tên cho các màu, chẳng hạn theo chủ đề, hãy dùng Cài đặt › Các chỗ đánh dấu › Tên màu.
 

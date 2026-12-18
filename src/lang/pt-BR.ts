@@ -251,7 +251,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "Copy with verse numbers (⌘C)": "Copiar com números de versículo (⌘C)",
   "Copy without verse numbers (⌘C)": "Copiar sem números de versículo (⌘C)",
   "Copy, with where it's from (⌘C)": "Copiar, com a origem (⌘C)",
-  "Copying verses": "Copiando versículos",
+  "Copying verses": "Ao copiar versículos",
   "Couldn't add it to your journal: {error}": "Não foi possível adicionar ao seu diário: {error}",
   "Couldn't find the songs in Music": "Não foi possível encontrar as músicas no Music",
   "Couldn't find the songs in your Music folder": "Não foi possível encontrar as músicas na sua pasta de Música",

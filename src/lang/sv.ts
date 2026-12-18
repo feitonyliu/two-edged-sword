@@ -249,7 +249,7 @@ const sv: Record<keyof typeof en, Entry> = {
   "Copy with verse numbers (⌘C)": "Kopiera med versnummer (⌘C)",
   "Copy without verse numbers (⌘C)": "Kopiera utan versnummer (⌘C)",
   "Copy, with where it's from (⌘C)": "Kopiera, med källangivelse (⌘C)",
-  "Copying verses": "Kopierar verser",
+  "Copying verses": "Vid kopiering av verser",
   "Couldn't add it to your journal: {error}": "Kunde inte lägga till den i din dagbok: {error}",
   "Couldn't find the songs in Music": "Kunde inte hitta sångerna i Music",
   "Couldn't find the songs in your Music folder": "Kunde inte hitta sångerna i din Music-mapp",

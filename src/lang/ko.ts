@@ -245,7 +245,7 @@ const ko: Record<keyof typeof en, Entry> = {
   "Copy with verse numbers (⌘C)": "구절 번호와 함께 복사 (⌘C)",
   "Copy without verse numbers (⌘C)": "구절 번호 없이 복사 (⌘C)",
   "Copy, with where it's from (⌘C)": "출처와 함께 복사 (⌘C)",
-  "Copying verses": "구절 복사 중",
+  "Copying verses": "구절 복사",
   "Couldn't add it to your journal: {error}": "일지에 추가하지 못했습니다: {error}",
   "Couldn't find the songs in Music": "Music에서 찬양을 찾지 못했습니다",
   "Couldn't find the songs in your Music folder": "Music 폴더에서 찬양을 찾지 못했습니다",

@@ -139,7 +139,7 @@ const el: Record<keyof typeof en, Entry> = {
   "Bookmark removed": "Ο σελιδοδείκτης αφαιρέθηκε",
   "Bookmark these verses": "Προσθήκη σελιδοδείκτη σε αυτούς τους στίχους",
   "Bookmark this paragraph": "Προσθήκη σελιδοδείκτη σε αυτήν την παράγραφο",
-  Bookmarked: "Προστέθηκε σελιδοδείκτης",
+  Bookmarked: "Με σελιδοδείκτη",
   Bookmarks: "Σελιδοδείκτες",
   "Bookmarks, highlights, reading plans, Recent and your place in each book sync with the phone app whenever it's on the same Wi-Fi as this computer.":
     "Οι σελιδοδείκτες, οι επισημάνσεις, τα σχέδια ανάγνωσης, τα Πρόσφατα και η θέση σας σε κάθε βιβλίο συγχρονίζονται με την εφαρμογή για κινητά όταν αυτή βρίσκεται στο ίδιο Wi-Fi με αυτόν τον υπολογιστή.",

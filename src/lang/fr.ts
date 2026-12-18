@@ -1037,7 +1037,7 @@ const fr: Record<keyof typeof en, Entry> = {
   "Sync isn't working": "La synchronisation ne fonctionne pas",
   "Sync needs you": "La synchronisation a besoin de vous",
   "Sync with phones and tablets:\n{tip}": "Synchroniser avec téléphones et tablettes:\n{tip}",
-  "Synced {when} · {sent} sent, {received} received": "Synchronisé {when} · {sent} envoyés, {received} reçus",
+  "Synced {when} · {sent} sent, {received} received": "Synchronisé {when} · envoyés : {sent}, reçus : {received}",
   Syriac: "syriaque",
   "System voice": "Voix du système",
   Tag: "Étiquette",

@@ -136,8 +136,8 @@ const vi: Record<keyof typeof en, Entry> = {
   "Book intro": "Giới thiệu sách",
   Bookmark: "Đánh dấu trang",
   "Bookmark removed": "Đã xóa dấu trang",
-  "Bookmark these verses": "Đánh dấu các câu này",
-  "Bookmark this paragraph": "Đánh dấu đoạn này",
+  "Bookmark these verses": "Thêm dấu trang cho các câu này",
+  "Bookmark this paragraph": "Thêm dấu trang cho đoạn này",
   Bookmarked: "Đã đánh dấu trang",
   Bookmarks: "Dấu trang",
   "Bookmarks, highlights, reading plans, Recent and your place in each book sync with the phone app whenever it's on the same Wi-Fi as this computer.":
@@ -248,7 +248,7 @@ const vi: Record<keyof typeof en, Entry> = {
   "Copy with verse numbers (⌘C)": "Sao chép kèm số câu (⌘C)",
   "Copy without verse numbers (⌘C)": "Sao chép không kèm số câu (⌘C)",
   "Copy, with where it's from (⌘C)": "Sao chép, kèm nguồn (⌘C)",
-  "Copying verses": "Đang sao chép các câu Kinh Thánh",
+  "Copying verses": "Khi sao chép câu Kinh Thánh",
   "Couldn't add it to your journal: {error}": "Không thêm được vào nhật ký của bạn: {error}",
   "Couldn't find the songs in Music": "Không tìm thấy các bài hát trong Music",
   "Couldn't find the songs in your Music folder": "Không tìm thấy các bài hát trong thư mục Music của bạn",
@@ -1636,8 +1636,8 @@ const vi: Record<keyof typeof en, Entry> = {
   "What to look for in {ref}": "Cần chú ý điều gì trong {ref}",
   "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
     "Có kiểm tra chính tả, do Harper trên Mac này: gạch chân màu xanh lam, và nhấp vào sẽ giải thích lỗi.",
-  "Bookmark this chapter": "Đánh dấu chương này",
-  "Bookmark this reading": "Đánh dấu phần đọc này",
+  "Bookmark this chapter": "Thêm dấu trang cho chương này",
+  "Bookmark this reading": "Thêm dấu trang cho phần đọc này",
   "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
     "Máy tính này không có giọng đọc tiếng Hê-bơ-rơ, nên tiếng Hê-bơ-rơ và tiếng Syriac được đọc bằng giọng đọc tiếng Anh của bạn.",
   "This computer has no Greek voice, so Greek is read in your English voice.":
@@ -1909,7 +1909,7 @@ const vi: Record<keyof typeof en, Entry> = {
   "No map is suggested for {book}; here's the first.": "Không có bản đồ gợi ý cho {book}; đây là bản đồ đầu tiên.",
   "No place on this map is in {ref}": "Không có địa danh nào trên bản đồ này thuộc {ref}",
   "None yet. The bookmark button beside the study bar marks the selected verse; a book's chapter has one by its title.":
-    "Chưa có. Nút dấu trang bên cạnh thanh nghiên cứu sẽ đánh dấu câu đang chọn; chương của một cuốn sách có nút này cạnh tiêu đề.",
+    "Chưa có. Nút dấu trang bên cạnh thanh nghiên cứu sẽ thêm dấu trang cho câu đang chọn; chương của một cuốn sách có nút này cạnh tiêu đề.",
   "Not syncing with a computer": "Không đồng bộ với máy tính nào",
   "Opening the maps…": "Đang mở bản đồ…",
   "Opening…": "Đang mở…",

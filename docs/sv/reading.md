@@ -46,7 +46,7 @@ Klicka på en vers för att markera den, eller ⇧-klicka för ett intervall. Ve
 - bokmärka den
 - lägga till en notering: en dagboksanteckning om versen (N)
 - jämföra, lyssna härifrån eller fråga om den
-- kopiera den (⌘C). Knappen **#** bredvid Kopiera slår på eller av versnummer i kopian, som Inställningar › Utseende › Kopierar verser gör.
+- kopiera den (⌘C). Knappen **#** bredvid Kopiera slår på eller av versnummer i kopian, som Inställningar › Utseende › Vid kopiering av verser gör.
 
 Överstrykningspennan i det övre fältet döljer och visar alla markeringar. Om du vill ge färgerna namn, till exempel ett tema, använder du Inställningar › Markeringar › Färgnamn.
 
