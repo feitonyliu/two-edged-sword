@@ -135,7 +135,9 @@ export function SyncSettings() {
                   setStep("code");
                 }}
               >
-                <span className="grow">{f.name}</span>
+                <span className="grow">
+                  <bdi>{f.name}</bdi>
+                </span>
                 <span className="m">›</span>
               </button>
             ))}
@@ -170,7 +172,11 @@ export function SyncSettings() {
         <>
           <p style={{ margin: "0 0 8px" }}>
             {rich(t("On {name}, open Settings › Phones and tablets and click {button}. Enter it here:"), {
-              name: <b>{chosen.name}</b>,
+              name: (
+                <b>
+                  <bdi>{chosen.name}</bdi>
+                </b>
+              ),
               button: <b>{t("Show a pairing code")}</b>,
             })}
           </p>

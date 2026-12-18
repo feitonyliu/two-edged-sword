@@ -12,7 +12,7 @@
 import { invoke } from "@tauri-apps/api/core";
 import { useRef, useState } from "react";
 import { parseRef } from "../../src/bible";
-import { pn, t } from "../../src/i18n";
+import { bidiIsolate, pn, t } from "../../src/i18n";
 import { prayingNow } from "../../src/prayer";
 import type { Module } from "./api";
 import { Icon, type IconName } from "./icons";
@@ -107,7 +107,12 @@ export function StepsList({ plan, modules }: { plan: Plan; modules: Module[] }) 
     plansStore.update(withSteps(now, xs));
   };
   const points = prayingNow(prayer).length;
-  const devName = (id: string) => online.find((o) => o.id === id)?.title ?? modules.find((m) => m.id === id)?.title ?? t("Devotional");
+  // A devotional's own name, isolated so it keeps its own direction inside the interface's sentences.
+  const devTitle = (id: string) => online.find((o) => o.id === id)?.title ?? modules.find((m) => m.id === id)?.title;
+  const devName = (id: string) => {
+    const n = devTitle(id);
+    return n ? bidiIsolate(n) : t("Devotional");
+  };
   // Named, and noted where it's the same, as the desktop does (plans.ts).
   const names = { devotional: devName, parts };
   const name = (x: PlanStep) => stepName(x, names);
@@ -427,7 +432,7 @@ function DevotionalChoice({
       <label>
         <input type="radio" name={`dev-${step.id}`} checked={step.devotional === id} onChange={() => pick(id)} />
         <span>
-          {title}
+          <bdi>{title}</bdi>
           {note && <span className="m"> · {note}</span>}
         </span>
       </label>
@@ -502,9 +507,17 @@ function AddWebsite({ onAdd }: { onAdd: (id: string) => void }) {
         add();
       }}
     >
-      <input className="field" placeholder={t("Name")} aria-label={t("Name")} value={title} onChange={(e) => setTitle(e.target.value)} />
       <input
         className="field"
+        dir={title ? "auto" : undefined}
+        placeholder={t("Name")}
+        aria-label={t("Name")}
+        value={title}
+        onChange={(e) => setTitle(e.target.value)}
+      />
+      <input
+        className="field"
+        dir="ltr"
         placeholder="https://…"
         aria-label={t("Address")}
         inputMode="url"

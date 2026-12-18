@@ -10,7 +10,7 @@ import { api, Article } from "./api";
 import { useBookmarks } from "./bookmarks";
 import { Icon } from "./icons";
 import { dayTitle, today } from "../../src/plans";
-import { t } from "../../src/i18n";
+import { modDir, t } from "../../src/i18n";
 
 /** Which books are devotionals (their "chapters" are days), told by Read from the module list. */
 const devotionals = new Set<string>();
@@ -53,6 +53,7 @@ export function docParas(html: string, chapter: string): { n: number; html: stri
 export function DocView({
   module,
   title,
+  rtl,
   chapter,
   onRef,
   onImage,
@@ -87,6 +88,8 @@ export function DocView({
   readingAt?: number;
   module: string;
   title: string;
+  /** Whether the book is written right to left: its text keeps its own direction, whatever the interface's. */
+  rtl?: boolean;
   chapter: string;
   onRef: (r: Ref) => void;
   onImage: (src: string) => void;
@@ -165,11 +168,11 @@ export function DocView({
 
   return (
     <>
-      <p className="sub" style={{ margin: "0 0 4px" }}>
+      <p className="sub" dir="auto" style={{ margin: "0 0 4px" }}>
         {title}
       </p>
       <div style={{ display: "flex", alignItems: "flex-start", gap: 8, marginBottom: 16 }}>
-        <h1 className="title" style={{ flex: 1 }}>
+        <h1 className="title" dir={modDir({ rtl })} style={{ flex: 1 }}>
           {chapter}
         </h1>
         <button
@@ -203,7 +206,7 @@ export function DocView({
         <p className="loading">{devo ? t("This reading isn’t in the book.") : t("This chapter isn’t in the book.")}</p>
       ) : (
         // In paragraphs, as Listen reads it, so the one being read can be marked and followed.
-        <div className="prose doc" ref={body} onClick={tapWord(`${title}, ${chapter}`)}>
+        <div className="prose doc" dir={modDir({ rtl })} ref={body} onClick={tapWord(`${title}, ${chapter}`)}>
           {said && (
             <span
               className="said saidbox"
@@ -252,7 +255,9 @@ export function DocView({
         <button className="next" onClick={() => onChapter(next)}>
           <span style={{ flex: 1, display: "flex", flexDirection: "column", gap: 4 }}>
             <span className="lab">{devo ? t("Next reading") : t("Next chapter")}</span>
-            <span className="ref">{next}</span>
+            <span className="ref" dir="auto">
+              {next}
+            </span>
           </span>
           <span className="go" aria-hidden="true">
             ›

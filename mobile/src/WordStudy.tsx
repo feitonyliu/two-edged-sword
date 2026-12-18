@@ -14,7 +14,7 @@ import { NavButtons } from "./NavButtons";
 import type { Jump } from "./Search";
 import { Entry } from "./Search";
 import { SayButton } from "./WordSheet";
-import { pn, t } from "../../src/i18n";
+import { bidiIsolate, modDir, pn, t } from "../../src/i18n";
 
 type Named = WordNumber & { word?: string; translit?: string };
 type Related = Omit<Lex, "renderings">;
@@ -39,6 +39,8 @@ export function WordStudy({
   const isNum = isStrongsNum(target);
   // The Strong's Bible, lexicon and concordance, chosen as the desktop chooses them (study.ts).
   const { strongsBible: sb, lexicon, concordance } = useMemo(() => studyModules(modules), [modules]);
+  /** A module's text in its own direction, whatever the interface's. */
+  const dirOf = (id: string | null) => modDir(modules.find((m) => m.id === id));
   const [num, setNum] = useState(isNum ? target.toUpperCase() : WORD_DEFAULT);
   const [q, setQ] = useState(target);
   const [lookup, setLookup] = useState<{ q: string; words: Named[]; translit: TranslitHit[] } | null>(null);
@@ -172,13 +174,13 @@ export function WordStudy({
       <div className="results" ref={scroller}>
         {showing ? (
           finding ? (
-            <p className="empty">{t("Looking up “{q}”…", { q: showing.q })}</p>
+            <p className="empty">{t("Looking up “{q}”…", { q: bidiIsolate(showing.q) })}</p>
           ) : (
             <>
               <div className="list" style={{ marginBottom: 14 }}>
                 <button className="row" onClick={() => onDictionary(showing.q)}>
                   <Icon name="book" size={20} />
-                  <span className="grow">{t("Look up “{q}” in the dictionaries", { q: showing.q })}</span>
+                  <span className="grow">{t("Look up “{q}” in the dictionaries", { q: bidiIsolate(showing.q) })}</span>
                   <span className="m">›</span>
                 </button>
               </div>
@@ -186,7 +188,7 @@ export function WordStudy({
                 <>
                   <p className="label">
                     {t("Translated “{q}” in the KJV · {total} times", {
-                      q: showing.q,
+                      q: bidiIsolate(showing.q),
                       total: showing.words.reduce((n, w) => n + w.count, 0).toLocaleString(),
                     })}
                   </p>
@@ -194,7 +196,7 @@ export function WordStudy({
                     {showing.words.map((w) => (
                       <button key={w.num} className="row" onClick={() => onTarget(w.num)}>
                         <span className="orig small">{w.word}</span>
-                        <span className="grow">
+                        <span className="grow" dir="auto">
                           {w.translit} <b className="count">{w.count}</b>{" "}
                           <span className="m">
                             {w.forms
@@ -210,18 +212,20 @@ export function WordStudy({
                 </>
               )}
               {!showing.words.length && !showing.translit.length && (
-                <p className="empty">{t("Nothing in the KJV or the lexicon matches “{q}”.", { q: showing.q })}</p>
+                <p className="empty">{t("Nothing in the KJV or the lexicon matches “{q}”.", { q: bidiIsolate(showing.q) })}</p>
               )}
               {showing.translit.length > 0 && (
                 <>
                   <p className="label" style={{ marginTop: 16 }}>
-                    {t("Sounds like “{q}”", { q: showing.q })}
+                    {t("Sounds like “{q}”", { q: bidiIsolate(showing.q) })}
                   </p>
                   <div className="list">
                     {showing.translit.map((w) => (
                       <button key={w.num} className="row" onClick={() => onTarget(w.num)}>
                         <span className="orig small">{w.word}</span>
-                        <span className="grow">{w.translit}</span>
+                        <span className="grow" dir="auto">
+                          {w.translit}
+                        </span>
                         <span className="m">{w.num}</span>
                       </button>
                     ))}
@@ -243,8 +247,12 @@ export function WordStudy({
                 {e.word}
               </span>
               <span style={{ display: "flex", flexDirection: "column", minWidth: 0 }}>
-                <i className="translit">{e.translit}</i>
-                <span className="m">{e.pron}</span>
+                <i className="translit" dir="auto">
+                  {e.translit}
+                </i>
+                <span className="m" dir="auto">
+                  {e.pron}
+                </span>
               </span>
               <SayButton word={e.word} num={num} pron={e.pron} />
             </div>
@@ -254,7 +262,7 @@ export function WordStudy({
             </div>
 
             <div className="card">
-              <div className="prose">
+              <div className="prose" dir={dirOf(lexicon)}>
                 {renderHtml(e.rest, { inlineNums: true, onStrongs: (n) => onTarget(n), onRef: (r) => onJump({ ref: r }) })}
               </div>
               {(kjvTotal || verseTotal > 0) && (
@@ -282,7 +290,7 @@ export function WordStudy({
             </div>
 
             {others.map((o) => (
-              <OtherLexicon key={o.id} l={o} onStrongs={onTarget} onRef={(r) => onJump({ ref: r })} />
+              <OtherLexicon key={o.id} l={o} dir={dirOf(o.id)} onStrongs={onTarget} onRef={(r) => onJump({ ref: r })} />
             ))}
 
             {topBooks.length > 0 && (
@@ -320,7 +328,9 @@ export function WordStudy({
                       </span>{" "}
                       <i className="translit">{r.translit}</i>
                       {/* Two lines of the definition, as on the desktop. */}
-                      <span className="gloss">{relatedGloss(r.rest)}</span>
+                      <span className="gloss" dir={dirOf(lexicon)}>
+                        {relatedGloss(r.rest)}
+                      </span>
                     </span>
                     <span className="m">{r.num}</span>
                   </button>
@@ -335,8 +345,10 @@ export function WordStudy({
                 </p>
                 {topics.map((t) => (
                   <button key={`${t.module}/${t.topic}`} className="row" onClick={() => setEntry({ module: t.module, topic: t.topic })}>
-                    <span className="grow">{t.topic}</span>
-                    <span className="m">{t.title}</span>
+                    <span className="grow" dir="auto">
+                      {t.topic}
+                    </span>
+                    <bdi className="m">{t.title}</bdi>
                   </button>
                 ))}
               </div>
@@ -354,7 +366,7 @@ export function WordStudy({
               {verses?.map((v) => (
                 <button key={`${v.book}.${v.chapter}.${v.verse}`} className="hit" onClick={() => onJump({ ref: v })}>
                   <span className="ref">{fmtRef(v)}</span>
-                  <span className="txt">
+                  <span className="txt" dir={dirOf(sb)}>
                     {tokenize(v.text)
                       .filter((t) => !t.note)
                       .map((t, i) => (carries(t, num) ? <mark key={i}>{t.text}</mark> : <span key={i}>{t.text}</span>))}
@@ -366,7 +378,13 @@ export function WordStudy({
         )}
       </div>
       {entry && (
-        <Entry module={entry.module} topic={entry.topic} onJump={(j) => (setEntry(null), onJump(j))} onClose={() => setEntry(null)} />
+        <Entry
+          module={entry.module}
+          topic={entry.topic}
+          rtl={modules.find((m) => m.id === entry.module)?.rtl}
+          onJump={(j) => (setEntry(null), onJump(j))}
+          onClose={() => setEntry(null)}
+        />
       )}
     </>
   );
@@ -384,13 +402,26 @@ function versesLabel(verses: VerseHit[] | null, num: string, bookName: string | 
 }
 
 /** Another lexicon's entry: a long one shows its opening until opened, cut where the desktop cuts it (words.ts). */
-function OtherLexicon({ l, onStrongs, onRef }: { l: OtherEntry; onStrongs: (n: string) => void; onRef: (r: Ref) => void }) {
+function OtherLexicon({
+  l,
+  dir,
+  onStrongs,
+  onRef,
+}: {
+  l: OtherEntry;
+  /** The lexicon's own direction, whatever the interface's. */
+  dir: "ltr" | "rtl";
+  onStrongs: (n: string) => void;
+  onRef: (r: Ref) => void;
+}) {
   const [open, setOpen] = useState(false);
   const { long, preview } = useMemo(() => lexiconPreview(l.html), [l.html]);
   return (
     <div className="card">
-      <p className="label">{l.title}</p>
-      <div className={`prose ${long && !open ? "fade" : ""}`}>
+      <p className="label">
+        <bdi>{l.title}</bdi>
+      </p>
+      <div className={`prose ${long && !open ? "fade" : ""}`} dir={dir}>
         {renderHtml(open ? l.html : preview, { inlineNums: true, onStrongs, onRef })}
       </div>
       {long && (

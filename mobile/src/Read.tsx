@@ -5,7 +5,7 @@ import { followWord, scrollToThird } from "../../src/dom";
 import { CSSProperties, Fragment, ReactNode, TouchEvent, useEffect, useMemo, useRef, useState } from "react";
 import { BookSizes, fmtRef, isApocrypha, parseRef, Ref, stepChapter } from "../../src/bible";
 import { bookName, fmtRefUI } from "../../src/booknames";
-import { getLang, isRtl, pn, t } from "../../src/i18n";
+import { bidiIsolate, getLang, isRtl, modDir, pn, t } from "../../src/i18n";
 import { alignStrongs, plainText, tokenize, Token } from "../../src/esword";
 import { api, Module, save, saved, scene, useLibraryKey, Verse } from "./api";
 import { Icon } from "./icons";
@@ -1031,7 +1031,9 @@ export function Read({
           {/* On a phone always the short name ("Mt 5"), so the bar keeps to one line; a tablet has room
               for the full one, and shortens only a long one in Compare. */}
           {doc ? (
-            <span style={{ overflow: "hidden", textOverflow: "ellipsis" }}>{docMod?.abbrev || docMod?.title || doc.chapter}</span>
+            <span dir="auto" style={{ overflow: "hidden", textOverflow: "ellipsis" }}>
+              {docMod?.abbrev || docMod?.title || doc.chapter}
+            </span>
           ) : comparing ? (
             PHONE || bookName(loc.book).length > 8 ? (
               fmtRef({ ...loc, verse: sel }, "short")
@@ -1147,6 +1149,7 @@ export function Read({
               <DocView
                 module={doc.module}
                 title={docMod?.title ?? doc.module}
+                rtl={docMod?.rtl}
                 chapter={doc.chapter}
                 onRef={(r) => goTo(r)}
                 onImage={(src) => setImage({ src })}
@@ -1186,7 +1189,7 @@ export function Read({
                   {bookName(loc.book)} {loc.chapter}
                 </h1>
                 <p className="sub">
-                  {bmod?.title ?? t("Bible")}
+                  <bdi>{bmod?.title ?? t("Bible")}</bdi>
                   {verses.length ? ` · ${pn(verses.length, "{n} verse", "{n} verses")}` : ""}
                 </p>
                 {!verses.length ? (
@@ -1196,11 +1199,11 @@ export function Read({
                           error: bundledError || t("unknown error"),
                         })
                       : versesLoaded && bmod
-                        ? noChapter(bmod.title)
+                        ? noChapter(bidiIsolate(bmod.title))
                         : t("Opening…")}
                   </p>
                 ) : layout === "verse" ? (
-                  <div className="text verses" dir={bmod?.rtl ? "rtl" : "ltr"}>
+                  <div className="text verses" dir={modDir(bmod)}>
                     {verses.map((v) => (
                       <div
                         key={v.v}
@@ -1243,7 +1246,7 @@ export function Read({
                     ))}
                   </div>
                 ) : (
-                  <p className="text para" dir={bmod?.rtl ? "rtl" : "ltr"}>
+                  <p className="text para" dir={modDir(bmod)}>
                     {verses.map((v) => (
                       <span
                         key={v.v}
@@ -1290,7 +1293,7 @@ export function Read({
                         <span className="lab">{t("Next chapter")}</span>
                         <span className="ref">{fmtRefUI(next)}</span>
                         {nextVerses[0] && (
-                          <span className="peek">
+                          <span className="peek" dir={modDir(bmod)}>
                             {tokenize(nextVerses[0].text)
                               .map((t) => t.text)
                               .join("")}
@@ -1472,8 +1475,10 @@ export function Read({
               <div className="list">
                 {bibles.map((b) => (
                   <button key={b.id} className={`row ${b.id === bible ? "on" : ""}`} onClick={() => chooseBible(b.id)}>
-                    <span className="grow">{b.title}</span>
-                    <span className="m">{b.abbrev}</span>
+                    <span className="grow" dir="auto">
+                      {b.title}
+                    </span>
+                    <bdi className="m">{b.abbrev}</bdi>
                   </button>
                 ))}
               </div>

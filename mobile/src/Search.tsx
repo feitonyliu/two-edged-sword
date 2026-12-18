@@ -31,7 +31,7 @@ import { Icon } from "./icons";
 import { useJournal } from "./journal";
 import { entryDate, openEntry } from "./JournalEdit";
 import { NavButtons } from "./NavButtons";
-import { pn, t } from "../../src/i18n";
+import { bidiIsolate, modDir, pn, t } from "../../src/i18n";
 import { sectionName } from "../../src/booknames";
 
 type Scope = SearchScope;
@@ -94,8 +94,10 @@ function Choose<T extends string>({
           <div className="list">
             {options.map((o) => (
               <button key={o.id} className={`row ${o.id === value ? "on" : ""}`} onClick={() => onPick(o.id)}>
-                <span className="grow">{o.name}</span>
-                {o.note && <span className="m">{o.note}</span>}
+                <span className="grow" dir="auto">
+                  {o.name}
+                </span>
+                {o.note && <bdi className="m">{o.note}</bdi>}
                 {o.id === value && (
                   <span style={{ color: "var(--accent)", display: "flex" }}>
                     <Icon name="check" size={18} />
@@ -130,12 +132,15 @@ function bibleCount(shown: number, count: number, num: string | null) {
 export function Entry({
   module,
   topic,
+  rtl,
   onJump,
   onStrongs,
   onClose,
 }: {
   module: string;
   topic: string;
+  /** Whether the dictionary is written right to left: its entry keeps its own direction, whatever the interface's. */
+  rtl?: boolean;
   onJump: (j: Jump) => void;
   /** A Strong's number tapped in the entry: Word Study opens on it. */
   onStrongs?: (num: string) => void;
@@ -162,7 +167,9 @@ export function Entry({
           <span />
         </div>
         <div className="shead">
-          <h2 style={{ flex: 1 }}>{topic}</h2>
+          <h2 dir="auto" style={{ flex: 1, textAlign: "start" }}>
+            {topic}
+          </h2>
           <button className="done" onClick={onClose}>
             {t("Done")}
           </button>
@@ -174,8 +181,12 @@ export function Entry({
             <p className="empty">{t("This entry couldn't be read.")}</p>
           ) : (
             <>
-              <p className="label">{a.title}</p>
-              <div className="prose">{renderHtml(a.html, { onRef: (r) => onJump({ ref: r }), onStrongs })}</div>
+              <p className="label">
+                <bdi>{a.title}</bdi>
+              </p>
+              <div className="prose" dir={modDir({ rtl })}>
+                {renderHtml(a.html, { onRef: (r) => onJump({ ref: r }), onStrongs })}
+              </div>
             </>
           )}
         </div>
@@ -311,6 +322,7 @@ export function Search({
               enterKeyHint="search"
               placeholder={t("Search, or type a reference like rom 8 28")}
               aria-label={t("Search, or type a reference")}
+              dir={q ? "auto" : undefined}
               value={q}
               onChange={(e) => setQ(e.target.value)}
               onKeyDown={(e) => {
@@ -331,7 +343,7 @@ export function Search({
         </div>
         <div className="chips">
           <button className="chip on" onClick={() => setChoosing("bible")}>
-            {bmod?.abbrev || bible.toUpperCase()} <Icon name="down" size={12} />
+            <bdi>{bmod?.abbrev || bible.toUpperCase()}</bdi> <Icon name="down" size={12} />
           </button>
           <button className="chip" onClick={() => setChoosing("range")}>
             {rangeName(r)} <Icon name="down" size={12} />
@@ -381,7 +393,9 @@ export function Search({
                 </button>
               ))}
             </div>
-            {scope === "all" && <p className="label">{pn(totals.all, "{n} result for “{q}”", "{n} results for “{q}”", { q: ran })}</p>}
+            {scope === "all" && (
+              <p className="label">{pn(totals.all, "{n} result for “{q}”", "{n} results for “{q}”", { q: bidiIsolate(ran) })}</p>
+            )}
 
             {show("bible") && (
               <div className="found">
@@ -389,13 +403,15 @@ export function Search({
                   <>
                     <p className="label">
                       {bibleCount(res.bible.hits.length, res.bible.count, res.strongs ? ran.toUpperCase() : null)} ·{" "}
-                      {res.bible.abbrev || res.bible.title}
+                      <bdi>{res.bible.abbrev || res.bible.title}</bdi>
                     </p>
                     <div className="hits">
                       {res.bible.hits.map((h) => (
                         <button key={`${h.book}.${h.chapter}.${h.verse}`} className="hit" onClick={() => onJump({ ref: h })}>
                           <span className="ref">{fmtRef(h)}</span>
-                          <span className="txt">{mark(plain(h.text), terms, whole)}</span>
+                          <span className="txt" dir={modDir(bmod)}>
+                            {mark(plain(h.text), terms, whole)}
+                          </span>
                         </button>
                       ))}
                     </div>
@@ -409,7 +425,7 @@ export function Search({
                     )}
                   </>
                 ) : (
-                  <p className="empty">{t("No verses in the {bible}.", { bible: bmod?.title ?? bible })}</p>
+                  <p className="empty">{t("No verses in the {bible}.", { bible: bidiIsolate(bmod?.title ?? bible) })}</p>
                 )}
               </div>
             )}
@@ -419,7 +435,7 @@ export function Search({
                 res.commentaries.map((m) => (
                   <div key={m.module} className="found">
                     <p className="label">
-                      {m.title} · {m.count}
+                      <bdi>{m.title}</bdi> · {m.count}
                     </p>
                     <div className="hits">
                       {m.hits.map((h, i) => {
@@ -433,7 +449,9 @@ export function Search({
                             }
                           >
                             <span className="ref">{fmtRef(ref)}</span>
-                            <span className="txt small">{mark(h.snippet, terms, whole)}</span>
+                            <span className="txt small" dir="auto">
+                              {mark(h.snippet, terms, whole)}
+                            </span>
                           </button>
                         );
                       })}
@@ -454,12 +472,14 @@ export function Search({
                 res.dictionaries.map((m) => (
                   <div key={m.module} className="found">
                     <p className="label">
-                      {m.title} · {m.count}
+                      <bdi>{m.title}</bdi> · {m.count}
                     </p>
                     <div className="list">
                       {m.hits.map((t) => (
                         <button key={t} className="row" onClick={() => setEntry({ module: m.module, topic: t })}>
-                          <span className="grow">{mark(t, terms, whole)}</span>
+                          <span className="grow" dir="auto">
+                            {mark(t, terms, whole)}
+                          </span>
                           <span className="m">›</span>
                         </button>
                       ))}
@@ -476,13 +496,17 @@ export function Search({
                 docs.map((m) => (
                   <div key={m.module} className="found">
                     <p className="label">
-                      {m.title} · {m.count}
+                      <bdi>{m.title}</bdi> · {m.count}
                     </p>
                     <div className="hits">
                       {m.hits.map((h, i) => (
                         <button key={i} className="hit" onClick={() => openBook(m.module, m.doc, h.title)}>
-                          <span className="ref">{h.title}</span>
-                          <span className="txt small">{mark(h.snippet, terms, whole)}</span>
+                          <span className="ref" dir="auto">
+                            {h.title}
+                          </span>
+                          <span className="txt small" dir="auto">
+                            {mark(h.snippet, terms, whole)}
+                          </span>
                         </button>
                       ))}
                     </div>
@@ -507,7 +531,7 @@ export function Search({
                     {journalHits.map((e) => (
                       <button key={e.id} className="hit" onClick={() => openEntry(e.id)}>
                         <span className="ref">{entryDate(e.created)}</span>
-                        <span className="txt small">
+                        <span className="txt small" dir="auto">
                           <b>{e.title}.</b> {mark(journalSnippet(e.body), terms, whole)}
                         </span>
                       </button>
@@ -554,6 +578,7 @@ export function Search({
         <Entry
           module={entry.module}
           topic={entry.topic}
+          rtl={modules.find((m) => m.id === entry.module)?.rtl}
           onJump={(j) => (setEntry(null), onJump(j))}
           onStrongs={(n) => (setEntry(null), onWordStudy(n))}
           onClose={() => setEntry(null)}

@@ -5,7 +5,7 @@ import { READ_FONTS, READ_SIZE, READ_START, type ReadFont } from "../../src/read
 import { READ_SAMPLE } from "../../src/reading";
 import { WEBSITE } from "../../src/website";
 import { isDark } from "../../src/dom";
-import { LANGS, type Lang, pn, setLang, t, tIn, unchecked } from "../../src/i18n";
+import { bidiIsolate, LANGS, type Lang, pn, setLang, t, tIn, unchecked } from "../../src/i18n";
 import { getVersion } from "@tauri-apps/api/app";
 import { invoke } from "@tauri-apps/api/core";
 import { useEffect, useState, useSyncExternalStore } from "react";
@@ -155,8 +155,7 @@ export function Settings({ modules }: { modules: Module[] }) {
             {LANGS.map((l) => (
               <option key={l.id} value={l.id}>
                 {/* the endonym, so a lost user still finds their own language */}
-                {l.label}
-                {unchecked(l.id) ? ` · ${tIn(l.id, "not yet checked")}` : ""}
+                {bidiIsolate(`${l.label}${unchecked(l.id) ? ` · ${tIn(l.id, "not yet checked")}` : ""}`)}
               </option>
             ))}
           </select>
@@ -201,7 +200,12 @@ export function Settings({ modules }: { modules: Module[] }) {
               A
             </span>
           </span>
-          <span className={p.red ? "red" : undefined} style={{ fontFamily: "var(--read)", fontSize: "var(--read-size)", lineHeight: 1.5 }}>
+          {/* An English verse, so left to right whatever the interface's language. */}
+          <span
+            dir="ltr"
+            className={p.red ? "red" : undefined}
+            style={{ fontFamily: "var(--read)", fontSize: "var(--read-size)", lineHeight: 1.5 }}
+          >
             {READ_SAMPLE}
           </span>
         </div>
@@ -236,7 +240,7 @@ export function Settings({ modules }: { modules: Module[] }) {
       <SyncSettings />
 
       <p className="label" style={{ marginTop: 18 }}>
-        {t("About")}
+        {t("About {name}", { name: "Two-edged Sword" })}
       </p>
       <About modules={modules.length} />
     </>
@@ -358,9 +362,9 @@ function ListenSettings() {
                 {list?.map((v) => (
                   <button key={v.id} className={`row ${voice === v.id ? "on" : ""}`} onClick={() => pick(v.id)}>
                     <span className="grow" style={{ display: "flex", flexDirection: "column", padding: "8px 0" }}>
-                      <span>{v.name}</span>
+                      <bdi>{v.name}</bdi>
                       <span className="m">
-                        {v.language}
+                        <bdi>{v.language}</bdi>
                         {v.quality === "premium" ? ` ${t("(Premium)")}` : v.quality === "enhanced" ? ` ${t("(Enhanced)")}` : ""}
                       </span>
                     </span>

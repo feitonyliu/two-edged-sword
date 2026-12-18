@@ -9,7 +9,7 @@ import { Mark, useBookmarks } from "./bookmarks";
 import { APOCRYPHA, apocryphaName, book, BOOKS, BookSizes, isApocrypha, parseRef, Ref } from "../../src/bible";
 import { Icon } from "./icons";
 import { paraName } from "../../src/docref";
-import { t } from "../../src/i18n";
+import { modDir, t } from "../../src/i18n";
 import { bookName, fmtRefUI } from "../../src/booknames";
 
 /** Book, then chapter, then verse; or type a reference ("rom 8 28"). */
@@ -104,7 +104,9 @@ export function GoTo({
               ‹
             </button>
           ) : null}
-          <h2 style={{ flex: 1 }}>{title}</h2>
+          <h2 style={{ flex: 1 }}>
+            <bdi>{title}</bdi>
+          </h2>
           <button className="done" onClick={onClose}>
             {t("Done")}
           </button>
@@ -128,6 +130,7 @@ export function GoTo({
             <input
               placeholder={t("Type a reference, like rom 8 28")}
               aria-label={t("Type a reference")}
+              dir={typed ? "auto" : undefined}
               value={typed}
               onChange={(e) => setTyped(e.target.value)}
               onKeyDown={(e) => e.key === "Enter" && parsed && onGo(parsed)}
@@ -158,8 +161,12 @@ export function GoTo({
                         }}
                         onClick={() => open(m)}
                       >
-                        <span style={{ fontSize: 16 }}>{label(m)}</span>
-                        <span className="m">{where(m)}</span>
+                        <span style={{ fontSize: 16 }} dir={m.doc ? "auto" : undefined}>
+                          {label(m)}
+                        </span>
+                        <span className="m" dir={m.doc ? "auto" : undefined}>
+                          <bdi>{where(m)}</bdi>
+                        </span>
                       </button>
                       <button
                         className="mini"
@@ -189,9 +196,11 @@ export function GoTo({
                         onClick={() => open(m.doc ? m : { ...m, ref: m.ref && { ...m.ref, to: undefined } })}
                       >
                         <span className="grow" style={{ display: "flex", flexDirection: "column", padding: "8px 0" }}>
-                          <span>{m.doc ? m.doc.chapter : m.ref ? fmtRefUI({ book: m.ref.book, chapter: m.ref.chapter }) : ""}</span>
+                          <span dir={m.doc ? "auto" : undefined}>
+                            {m.doc ? m.doc.chapter : m.ref ? fmtRefUI({ book: m.ref.book, chapter: m.ref.chapter }) : ""}
+                          </span>
                           <span className="m">
-                            {m.doc ? m.doc.title : ""}
+                            {m.doc ? <bdi>{m.doc.title}</bdi> : ""}
                             {m.doc ? " · " : ""}
                             {new Date(m.at).toLocaleDateString(undefined, { weekday: "short", day: "numeric", month: "short" })}
                           </span>
@@ -209,7 +218,9 @@ export function GoTo({
                   <div className="list">
                     {bookModules.map((m) => (
                       <button key={m.id} className="row" onClick={() => setBk(m)}>
-                        <span className="grow">{m.title}</span>
+                        <span className="grow" dir="auto">
+                          {m.title}
+                        </span>
                         <span className="m">›</span>
                       </button>
                     ))}
@@ -235,7 +246,9 @@ export function GoTo({
                       ref={here ? (el) => el?.scrollIntoView({ block: "center" }) : undefined}
                       onClick={() => onDoc(bk.id, title)}
                     >
-                      <span className="grow">{title}</span>
+                      <span className="grow" dir={modDir(bk)}>
+                        {title}
+                      </span>
                       {here && <span className="m">{openDoc?.module === bk.id ? t("Reading") : t("Today")}</span>}
                     </button>
                   );

@@ -55,7 +55,7 @@ export function PlaceVerses({ place, onGo }: { place: Place; onGo?: (r: Ref) => 
   return (
     <>
       <p className="label">
-        {place.name} · {place.sure ? "" : `${t("Site uncertain")} · `}
+        <bdi>{place.name}</bdi> · {place.sure ? "" : `${t("Site uncertain")} · `}
         {pn(place.refs.length, "{n} verse", "{n} verses")}
       </p>
       <div className="prose" style={{ fontSize: 14 }}>
@@ -152,7 +152,7 @@ export function MapsTab({
               setPlace(null);
             }}
           >
-            {p.title.replace(/^\d+\.\s*/, "")}
+            <bdi>{p.title.replace(/^\d+\.\s*/, "")}</bdi>
           </button>
         ))}
         <button className="chip" onClick={() => setAll(!all)}>
@@ -179,7 +179,7 @@ export function MapsTab({
         <div className="chips wrap" style={{ marginBottom: 12 }}>
           {here.map((s) => (
             <button key={s.name + s.x} className={`chip ${place === s ? "on" : ""}`} onClick={() => setPlace(place === s ? null : s)}>
-              {s.name}
+              <bdi>{s.name}</bdi>
             </button>
           ))}
         </div>
@@ -216,7 +216,9 @@ function GetMaps({ onChanged }: { onChanged: () => void }) {
   };
   return (
     <div className="card" style={{ marginTop: 4 }}>
-      <p style={{ margin: "0 0 4px", fontWeight: 600 }}>{offer.title}</p>
+      <p dir="auto" style={{ margin: "0 0 4px", fontWeight: 600 }}>
+        {offer.title}
+      </p>
       <p className="m" style={{ margin: "0 0 12px" }}>
         {t("Maps of the Bible's lands, with the places in each verse marked. {size} MB to download.", {
           size: (offer.gz / 1e6).toFixed(0),

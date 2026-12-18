@@ -2404,6 +2404,16 @@ button.jtag .x {
 .jprose {
   font: 17px/1.6 var(--read);
 }
+/* Each paragraph takes its direction from its own words, whatever the interface's language (as the
+   desktop's journal): English in a Hebrew interface reads left to right, its full stop at the end. */
+.jprose :is(p, li, h1, h2, h3, h4, blockquote) {
+  unicode-bidi: plaintext;
+}
+/* Prayer (src/PrayerBoard.tsx, shared with the desktop): your points, their notes, the categories' names,
+   what's typed and the verses' words take their direction from their own words, whatever the interface's. */
+.pr :is(.pr-title, .pr-note, .pr-name button, .pr-praybody > h2, .pr-praynote, .pr-input, .pr-scripture p) {
+  unicode-bidi: plaintext;
+}
 .jprose h3 {
   font-size: 18px;
   margin: 18px 0 6px;

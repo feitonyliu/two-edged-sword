@@ -13,7 +13,7 @@ import { MapsTab, Spot } from "./MapsTab";
 import { DictionaryPanel } from "./Dictionary";
 import { Picker } from "./Picker";
 import type { Module } from "./api";
-import { getLang, isRtl, pn, t } from "../../src/i18n";
+import { bidiIsolate, getLang, isRtl, modDir, pn, t } from "../../src/i18n";
 
 // Cross-references (study.ts xrefModules) have their own tab rather than being among the commentaries.
 
@@ -182,6 +182,8 @@ export function Study({
   };
 
   const go = (r: Ref) => onGo(r);
+  /** A module's text in its own direction, whatever the interface's. */
+  const dirOf = (id: string | undefined) => modDir(modules.find((m) => m.id === id));
   const refs = commentary ? xrefCount(commentary.verse.map((e) => e.html).join("")) : 0;
   const body = () => {
     if (commentary === undefined) return <p className="empty">{t("Opening…")}</p>;
@@ -191,16 +193,18 @@ export function Study({
         return (
           <p className="empty">
             {curX?.title
-              ? t("None in {module} for this verse.", { module: curX.title })
+              ? t("None in {module} for this verse.", { module: bidiIsolate(curX.title) })
               : t("None in your cross-references for this verse.")}
           </p>
         );
       return commentary.verse.map((e, i) => (
         <div key={i} className="entry">
           <p className="label">
-            {curX?.title ?? t("Cross-references")} · {span(e, at.book)}
+            <bdi>{curX?.title ?? t("Cross-references")}</bdi> · {span(e, at.book)}
           </p>
-          <div className="prose">{renderHtml(e.html, { onRef: go })}</div>
+          <div className="prose" dir={dirOf(curX?.id)}>
+            {renderHtml(e.html, { onRef: go })}
+          </div>
         </div>
       ));
     }
@@ -258,9 +262,9 @@ export function Study({
         {shown ? (
           <div className="entry">
             <p className="label">
-              {title} · {intro === "chapter" ? `${book(noteAt.book).name} ${noteAt.chapter}` : book(noteAt.book).name}
+              <bdi>{title}</bdi> · {intro === "chapter" ? `${book(noteAt.book).name} ${noteAt.chapter}` : book(noteAt.book).name}
             </p>
-            <div className="prose" onClick={words}>
+            <div className="prose" dir={dirOf(current?.id ?? module)} onClick={words}>
               {renderHtml(shown, opts)}
             </div>
           </div>
@@ -268,9 +272,9 @@ export function Study({
           commentary.verse.map((e, i) => (
             <div key={i} className="entry">
               <p className="label">
-                {title} · {span(e, noteAt.book)}
+                <bdi>{title}</bdi> · {span(e, noteAt.book)}
               </p>
-              <div className="prose" onClick={words}>
+              <div className="prose" dir={dirOf(current?.id ?? module)} onClick={words}>
                 {renderHtml(e.html, opts)}
               </div>
             </div>
@@ -279,7 +283,7 @@ export function Study({
           <p className="empty">
             {withNotes.length || !coverage.length
               ? current?.title
-                ? t("{title} has nothing on this verse.", { title: current.title })
+                ? t("{title} has nothing on this verse.", { title: bidiIsolate(current.title) })
                 : t("This commentary has nothing on this verse.")
               : t("No commentary in your library covers {ref}.", { ref: fmtRef(noteAt) })}
           </p>
@@ -340,7 +344,7 @@ export function Study({
         {tab === "commentary" && (
           <div className="chooser">
             <button className="pill" onClick={() => setPicking(true)}>
-              {current ? short(current) || current.title : module}
+              <bdi>{current ? short(current) || current.title : module}</bdi>
               <Icon name="down" size={14} />
             </button>
             <span className="m">
@@ -361,7 +365,7 @@ export function Study({
                   className={`pill ${c.id === curX?.id ? "on" : ""}`}
                   onClick={() => setXref(c.id)}
                 >
-                  {short(c) || c.title}
+                  <bdi>{short(c) || c.title}</bdi>
                 </button>
               ))}
             {commentary && <span className="m">{pn(refs, "{n} reference", "{n} references")}</span>}

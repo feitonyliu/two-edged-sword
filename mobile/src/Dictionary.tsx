@@ -11,7 +11,7 @@ import { renderHtml } from "../../src/esword";
 import { api, Article, Module, save, saved } from "./api";
 import { Icon } from "./icons";
 import { Picker } from "./Picker";
-import { pn, t } from "../../src/i18n";
+import { bidiIsolate, modDir, pn, t } from "../../src/i18n";
 
 // The names an entry answers to, what "See X" links to and which dictionaries have a word are the desktop's (dictionary.ts).
 const topics: Topics = (module, prefix, limit) => api.topics("dictionary", module, prefix, limit);
@@ -244,7 +244,8 @@ export function DictionaryPanel({
     : text !== undefined && (suggest?.length ?? 0) > 0
       ? `‹ ${t("This verse's words")}`
       : `‹ ${t("Look up another")}`;
-  const title = dicts.find((d) => d.id === entry?.module)?.title;
+  const entryMod = dicts.find((d) => d.id === entry?.module);
+  const title = entryMod?.title;
   const current = dicts.find((d) => d.id === module);
   const typed = q.trim();
   const others = typed && hits ? dicts.length - hits.size : 0;
@@ -255,6 +256,7 @@ export function DictionaryPanel({
         <Icon name="search" size={15} />
         <input
           type="search"
+          dir={q ? "auto" : undefined}
           placeholder={t("Look up a word or name")}
           aria-label={t("Look up a word or name")}
           value={q}
@@ -270,7 +272,7 @@ export function DictionaryPanel({
           onClick={() => setPicking(true)}
           aria-label={t("Dictionary: {title}. Choose another", { title: current?.title ?? "" })}
         >
-          {current?.abbrev || current?.title || module}
+          <bdi>{current?.abbrev || current?.title || module}</bdi>
           <Icon name="down" size={14} />
         </button>
         {typed
@@ -288,9 +290,9 @@ export function DictionaryPanel({
           module={module}
           hasLabel={
             typed && hits
-              ? t("With entries starting “{text}”", { text: typed })
+              ? t("With entries starting “{text}”", { text: bidiIsolate(typed) })
               : lookingAt
-                ? t("With “{word}”", { word: lookingAt })
+                ? t("With “{word}”", { word: bidiIsolate(lookingAt) })
                 : text !== undefined
                   ? t("With this verse's words")
                   : t("Dictionaries")
@@ -298,9 +300,9 @@ export function DictionaryPanel({
           noneLabel={(typed && hits) || lookingAt || text !== undefined ? t("The others") : t("Dictionaries")}
           emptyLabel={
             typed && hits
-              ? t("No dictionary has an entry starting “{text}”.", { text: typed })
+              ? t("No dictionary has an entry starting “{text}”.", { text: bidiIsolate(typed) })
               : lookingAt
-                ? t("None of your dictionaries has “{word}”.", { word: lookingAt })
+                ? t("None of your dictionaries has “{word}”.", { word: bidiIsolate(lookingAt) })
                 : t("None has an entry for this verse's words.")
           }
           onPick={(id) => {
@@ -316,7 +318,9 @@ export function DictionaryPanel({
           <div className="list">
             {found.map((t) => (
               <button key={t} className="row" onClick={() => open(module, t)}>
-                <span className="grow">{t}</span>
+                <span className="grow" dir={modDir(current)}>
+                  {t}
+                </span>
               </button>
             ))}
           </div>
@@ -327,9 +331,9 @@ export function DictionaryPanel({
               ? t("Looking…")
               : hits.size
                 ? current?.title
-                  ? t("Nothing in {title} starts “{text}”.", { title: current.title, text: typed })
-                  : t("Nothing in this dictionary starts “{text}”.", { text: typed })
-                : t("No dictionary has an entry starting “{text}”.", { text: typed })}
+                  ? t("Nothing in {title} starts “{text}”.", { title: bidiIsolate(current.title), text: bidiIsolate(typed) })
+                  : t("Nothing in this dictionary starts “{text}”.", { text: bidiIsolate(typed) })
+                : t("No dictionary has an entry starting “{text}”.", { text: bidiIsolate(typed) })}
           </p>
         )
       ) : missing ? (
@@ -339,8 +343,8 @@ export function DictionaryPanel({
           </button>
           <p className="empty">
             {missing.title
-              ? t("“{word}” isn't in {title}.", { word: missing.topic, title: missing.title })
-              : t("“{word}” isn't in this dictionary.", { word: missing.topic })}
+              ? t("“{word}” isn't in {title}.", { word: bidiIsolate(missing.topic), title: bidiIsolate(missing.title) })
+              : t("“{word}” isn't in this dictionary.", { word: bidiIsolate(missing.topic) })}
           </p>
         </>
       ) : entry ? (
@@ -353,9 +357,13 @@ export function DictionaryPanel({
             <button className="link" style={{ marginBottom: 8, fontSize: 13 }} onClick={back}>
               {backLabel}
             </button>
-            <p className="label">{title}</p>
-            <h3 className="entry-title">{art.topic}</h3>
-            <div className="prose" onClick={tapWord(title ?? t("Dictionary"))}>
+            <p className="label">
+              <bdi>{title}</bdi>
+            </p>
+            <h3 className="entry-title" dir={modDir(entryMod)}>
+              {art.topic}
+            </h3>
+            <div className="prose" dir={modDir(entryMod)} onClick={tapWord(title ?? t("Dictionary"))}>
               {renderHtml(art.html, {
                 onRef: onGo,
                 onStrongs: onWordStudy,
@@ -375,7 +383,7 @@ export function DictionaryPanel({
             <div className="chips wrap">
               {suggest.map((s) => (
                 <button key={s.word + s.module} className="chip" onClick={() => open(s.module, s.topic)}>
-                  {s.topic}
+                  <bdi>{s.topic}</bdi>
                 </button>
               ))}
             </div>

@@ -80,6 +80,7 @@ export function Picker({
       <button
         className="grow"
         style={{ border: "none", background: "none", textAlign: "start", minHeight: 48, padding: 0, fontSize: 16 }}
+        dir="auto"
         onClick={() => onPick(c.id)}
       >
         {c.title}
@@ -108,7 +109,13 @@ export function Picker({
         </div>
         <label className="filter">
           <Icon name="search" size={15} />
-          <input placeholder={words.filter} aria-label={words.filter} value={filter} onChange={(e) => setFilter(e.target.value)} />
+          <input
+            placeholder={words.filter}
+            aria-label={words.filter}
+            dir={filter ? "auto" : undefined}
+            value={filter}
+            onChange={(e) => setFilter(e.target.value)}
+          />
         </label>
         <div className="sbody">
           <p className="label">{hasLabel}</p>

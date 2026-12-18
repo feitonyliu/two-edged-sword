@@ -10,7 +10,7 @@ import { invoke } from "@tauri-apps/api/core";
 import { Fragment, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { artworkFor, lineOpacity, lineScale, Lyrics, lyricsFor, restDots, sungLine } from "../../src/lyrics";
 import { readTime } from "./plansShared";
-import { t } from "../../src/i18n";
+import { getLang, isRtl, t, textDir } from "../../src/i18n";
 import { Visions } from "../../src/Visions";
 import { Flames } from "../../src/Flames";
 import type { DayPicks } from "../../src/sync";
@@ -262,17 +262,30 @@ export function WorshipPage({
             {label}
             {on && count > 1 ? ` · ${t("{n} of {total}", { n: Math.max(0, now!.index) + 1, total: count })}` : ""}
           </span>
-          <h1>{name || label}</h1>
-          {artist && <span className="m">{artist}</span>}
+          <h1 dir={name ? "auto" : undefined}>{name || label}</h1>
+          {artist && (
+            <span className="m" dir="auto">
+              {artist}
+            </span>
+          )}
         </div>
       </header>
-      {why && <p className="worship-why">{why}</p>}
-      {!on && intro && <p className="worship-why">{intro}</p>}
+      {/* The assistant's words, a song's name and its lyrics read in their own direction, whatever the interface's. */}
+      {why && (
+        <p className="worship-why" dir="auto">
+          {why}
+        </p>
+      )}
+      {!on && intro && (
+        <p className="worship-why" dir="auto">
+          {intro}
+        </p>
+      )}
       <div className="worship-words" ref={scroller}>
         {!started ? (
           <div className="worship-ahead">
             {songs.map((x, k) => (
-              <div key={k}>
+              <div key={k} dir={textDir(`${x.name} ${x.why ?? ""}`)}>
                 <b>{x.name}</b> <span className="m">— {x.artist}</span>
                 {x.why && <p>{x.why}</p>}
               </div>
@@ -321,7 +334,7 @@ export function WorshipPage({
         ) : lyrics === null ? (
           <p className="m">{t("No lyrics found for this song.")}</p>
         ) : (
-          <div className={`worship-lines${lyrics.timed ? " timed" : ""}`}>
+          <div className={`worship-lines${lyrics.timed ? " timed" : ""}`} dir={textDir(lyrics.lines.map((l) => l.text).join(" "))}>
             {rest?.after === -1 && <Rest {...rest} t={pos} />}
             {lyrics.lines.map((l, i) => (
               <Fragment key={i}>
@@ -345,7 +358,7 @@ export function WorshipPage({
                 {rest?.after === i && <Rest {...rest} t={pos} />}
               </Fragment>
             ))}
-            <p className="m worship-source">
+            <p className="m worship-source" dir={isRtl(getLang()) ? "rtl" : "ltr"}>
               {lyrics.source === "lrclib" ? t("Lyrics from LRCLIB") : t("Lyrics saved with the song")}
               {lyrics.timed ? "" : ` ${t("· not timed")}`}
             </p>

@@ -4,7 +4,7 @@
 import { READ_START } from "../../src/reading";
 import { ReactNode, useEffect, useRef, useState } from "react";
 import { parseRef } from "../../src/bible";
-import { intlLocale, pn, t } from "../../src/i18n";
+import { bidiIsolate, intlLocale, pn, t } from "../../src/i18n";
 import { Module, saved, scene } from "./api";
 import { Help } from "./Help";
 import { JournalList } from "./JournalEdit";
@@ -142,7 +142,9 @@ function TodayCard({ plan, modules }: { plan: Plan; modules: Module[] }) {
   return (
     <div className="card">
       <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: 8 }}>
-        <span style={{ fontWeight: 600 }}>{plan.name}</span>
+        <span style={{ fontWeight: 600 }}>
+          <bdi>{plan.name}</bdi>
+        </span>
         <span className="m">{td.progress}</span>
       </div>
       <div className="progress" style={{ margin: "10px 0 4px" }}>
@@ -202,7 +204,7 @@ function TodayCard({ plan, modules }: { plan: Plan; modules: Module[] }) {
                     style={{
                       border: "none",
                       background: "none",
-                      textAlign: "left",
+                      textAlign: "start",
                       minHeight: 48,
                       fontSize: 17,
                       fontFamily: "var(--read)",
@@ -279,7 +281,7 @@ function BehindSheet({ plan, onClose, onApply }: { plan: SequencePlan; onClose: 
       <section className="sheet" aria-label={t("Behind on a reading plan")} style={{ padding: "16px 16px calc(var(--bottom) + 16px)" }}>
         <p style={{ margin: 0, fontSize: 18, fontWeight: 600 }}>{title}</p>
         <p className="m" style={{ margin: "2px 0 12px" }}>
-          {plan.name}
+          <bdi>{plan.name}</bdi>
           {missed}
         </p>
         {choices.map((c) => (
@@ -292,7 +294,7 @@ function BehindSheet({ plan, onClose, onApply }: { plan: SequencePlan; onClose: 
               flexDirection: "column",
               gap: 2,
               width: "100%",
-              textAlign: "left",
+              textAlign: "start",
               marginBottom: 8,
               background: choice === c.id ? "var(--accentsoft)" : undefined,
             }}
@@ -367,7 +369,9 @@ function Plans({ modules, onLibrary, onStarted }: { modules: Module[]; onLibrary
             return (
               <div key={p.id} className={`card ${p.active ? "current" : ""}`} style={{ marginBottom: 10 }}>
                 <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-                  <span style={{ flex: 1, fontWeight: 600 }}>{p.name}</span>
+                  <span style={{ flex: 1, fontWeight: 600 }}>
+                    <bdi>{p.name}</bdi>
+                  </span>
                   {p.active ? <span className="tag on">{t("Current")}</span> : <span className="tag">{t(WORDS.paused)}</span>}
                 </div>
                 <p className="m" style={{ margin: "4px 0 8px" }}>
@@ -445,7 +449,7 @@ function Plans({ modules, onLibrary, onStarted }: { modules: Module[]; onLibrary
             <select className="time" value={inBible || bibleId} onChange={(e) => setInBible(e.target.value)}>
               {bibles.map((m) => (
                 <option key={m.id} value={m.id}>
-                  {m.abbrev || m.title}
+                  {bidiIsolate(m.abbrev || m.title)}
                 </option>
               ))}
             </select>
@@ -530,7 +534,9 @@ function Plans({ modules, onLibrary, onStarted }: { modules: Module[]; onLibrary
                   }}
                 >
                   <Icon name="play" size={16} />
-                  <span className="grow">{p.name}</span>
+                  <span className="grow">
+                    <bdi>{p.name}</bdi>
+                  </span>
                 </button>
               ))}
             </div>

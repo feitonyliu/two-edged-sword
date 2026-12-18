@@ -135,7 +135,9 @@ function WebPage({ o }: { o: Open }) {
         <button className="ibtn" aria-label={t("Back")} onClick={close}>
           <Icon name="back" />
         </button>
-        <h1 className="bartitle">{site.title}</h1>
+        <h1 className="bartitle">
+          <bdi>{site.title}</bdi>
+        </h1>
         <button
           className={`ibtn ${picking || reading ? "on" : ""}`}
           aria-label={t("Listen")}

@@ -36,7 +36,7 @@ import {
 import { api, Module, save, saved } from "./api";
 import { Icon } from "./icons";
 import { NavButtons } from "./NavButtons";
-import { t } from "../../src/i18n";
+import { bidiIsolate, t } from "../../src/i18n";
 
 const EVERY = [...ALL, KJV, ...LATER];
 const byId = (id: string) => EVERY.find((s) => s.id === id);
@@ -113,10 +113,11 @@ export function KjvHistory({
   // The chosen card's ancestors and descendants.
   const lit = sel ? lineOfDescent(edges, sel) : new Set<string>();
 
-  /** The date, and the Greek its New Testament follows. */
+  /** The date, and the Greek its New Testament follows. Its years kept left to right in a right-to-left
+   *  language ("c. 900–1500", not 1500–900), the words round them in the language's own order. */
   const date = (s: Source) => (
     <span className="m ks-date">
-      {t(s.date)}
+      {t(s.date).replace(/\d+(?:\s*[–-]\s*\d+)+/g, (y) => `\u2066${y}\u2069`)}
       {s.nt && (
         <span className="ks-nt" aria-label={t("New Testament: {text}", { text: t(NT_TEXT[s.nt]) })}>
           {s.nt}
@@ -145,7 +146,7 @@ export function KjvHistory({
               >
                 {kind === "have" && i === 0 && <Icon name="check" size={13} />}
                 {i === 0 && kind === "closest" ? `${t("Closest")}: ` : i === 0 && kind === "rel" ? `${t("Related")}: ` : ""}
-                {i > 0 ? "+" : m.abbrev}
+                {i > 0 ? "+" : <bdi>{m.abbrev}</bdi>}
               </button>
             ))}
             {apo[row[0].m.id] && (
@@ -169,7 +170,7 @@ export function KjvHistory({
                 onClick={() => onCompare([m.id, mine.id])}
               >
                 <Icon name="compare" size={13} />
-                {t("vs {name}", { name: m.abbrev })}
+                {t("vs {name}", { name: bidiIsolate(m.abbrev) })}
               </button>
             ))}
           </div>
@@ -200,7 +201,7 @@ export function KjvHistory({
             <span className="label">{t("Came from")}</span>
             {cameFrom.map((x) => (
               <button key={x.id} className="link" onClick={() => goTo(x.id)}>
-                {x.name}
+                <bdi>{x.name}</bdi>
               </button>
             ))}
           </div>
@@ -210,7 +211,7 @@ export function KjvHistory({
             <span className="label">{view === "before" ? t("Led to") : t("Revised as")}</span>
             {ledTo.map((x) => (
               <button key={x.id} className="link" onClick={() => goTo(x.id)}>
-                {x.name}
+                <bdi>{x.name}</bdi>
               </button>
             ))}
           </div>
@@ -227,7 +228,9 @@ export function KjvHistory({
       <div key={s.id} id={`ks-${s.id}`} className={`ks-card ks-${status} ${s.id === "kjv" ? "ks-main" : ""}`}>
         <button className="ks-head" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : s.id)}>
           <span className="grow">
-            <b>{s.name}</b>
+            <b>
+              <bdi>{s.name}</bdi>
+            </b>
             {date(s)}
           </span>
           <span className={`ks-more ${isOpen ? "on" : ""}`} aria-hidden="true">
@@ -260,7 +263,9 @@ export function KjvHistory({
         }}
       >
         <div className="ks-nodehead">
-          <b>{s.name}</b>
+          <b>
+            <bdi>{s.name}</bdi>
+          </b>
           <button
             className="ks-info"
             aria-label={t("About {name}", { name: s.name })}
@@ -448,7 +453,9 @@ export function KjvHistory({
               <span />
             </div>
             <div className="shead">
-              <h2 style={{ flex: 1 }}>{shown.name}</h2>
+              <h2 style={{ flex: 1 }}>
+                <bdi>{shown.name}</bdi>
+              </h2>
               <button className="done" onClick={() => setInfo(null)}>
                 {t("Done")}
               </button>

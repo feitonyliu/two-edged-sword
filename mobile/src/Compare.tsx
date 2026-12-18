@@ -6,7 +6,7 @@ import { Fragment, useEffect, useState } from "react";
 import { Token } from "../../src/esword";
 import { api, Module, save, saved, useLibraryKey, Verse } from "./api";
 import { Icon } from "./icons";
-import { pn, t } from "../../src/i18n";
+import { bidiIsolate, modDir, pn, t } from "../../src/i18n";
 
 /** The Bibles Compare starts with: the desktop's too (study.ts). */
 export { COMPARE_DEFAULT } from "../../src/study";
@@ -101,15 +101,15 @@ export function CompareView({
           return (
             <div key={id} className="card">
               <p className={`abbr ${n === 0 ? "base" : ""}`}>
-                {abbrev(id)}
-                {diff && n > 0 && <span className="vs"> · {t("vs {name}", { name: abbrev(ids[0]) })}</span>}
+                <bdi>{abbrev(id)}</bdi>
+                {diff && n > 0 && <span className="vs"> · {t("vs {name}", { name: bidiIsolate(abbrev(ids[0])) })}</span>}
               </p>
               {!ts ? (
                 <p className="empty">{t("Opening…")}</p>
               ) : !ts.length ? (
                 <p className="empty">{t("Not in this translation.")}</p>
               ) : (
-                <p className="text ctext" dir={m?.rtl ? "rtl" : "ltr"}>
+                <p className="text ctext" dir={modDir(m)}>
                   {ts.map((t, i) => {
                     if (t.note) return null;
                     if (!t.word) return <span key={i}>{t.italic ? <i>{t.text}</i> : t.text}</span>;
@@ -138,7 +138,7 @@ export function CompareView({
                   })}
                 </p>
               )}
-              {diff && compareSame(ws, marks, n) && <p className="same">{t("Same as {name}", { name: abbrev(ids[0]) })}</p>}
+              {diff && compareSame(ws, marks, n) && <p className="same">{t("Same as {name}", { name: bidiIsolate(abbrev(ids[0])) })}</p>}
             </div>
           );
         })}
@@ -185,8 +185,10 @@ export function CompareEdit({
           <div className="list">
             {bibles.map((b) => (
               <button key={b.id} className={`row ${ids.includes(b.id) ? "on" : ""}`} onClick={() => toggle(b.id)}>
-                <span className="grow">{b.title}</span>
-                <span className="m">{b.abbrev}</span>
+                <span className="grow" dir="auto">
+                  {b.title}
+                </span>
+                <bdi className="m">{b.abbrev}</bdi>
                 <span style={{ width: 18, color: "var(--accent)", display: "flex" }}>
                   {ids.includes(b.id) && <Icon name="check" size={18} />}
                 </span>

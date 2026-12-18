@@ -8,7 +8,7 @@
 
 import { type CSSProperties, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { fmtRef, parseRef, Ref } from "../../src/bible";
-import { getLang, intlLocale, pn, t } from "../../src/i18n";
+import { bidiIsolate, getLang, intlLocale, pn, t, textDir } from "../../src/i18n";
 import { MdFormat, mdFormat, mdToHtml } from "../../src/md";
 import { Icon } from "./icons";
 import { Entry, entriesOn, journal, nowLocal, useJournal, useJournalError } from "./journal";
@@ -346,25 +346,28 @@ function JournalEdit({
           {editing ? (
             <input
               className="jtitle"
+              dir={entry.title ? "auto" : undefined}
               placeholder={t(JOURNAL_TEXT.title)}
               aria-label={t(JOURNAL_TEXT.title)}
               value={entry.title}
               onChange={(e) => change({ title: e.target.value })}
             />
           ) : (
-            <h2 className="jtitle">{entry.title || t(JOURNAL_TEXT.untitled)}</h2>
+            <h2 className="jtitle" dir="auto">
+              {entry.title || t(JOURNAL_TEXT.untitled)}
+            </h2>
           )}
           <div className="jverses">
             <span className="m">{entry.verses.length ? t(JOURNAL_TEXT.linked) : t(JOURNAL_TEXT.notLinked)}</span>
             {entry.verses.map((v) => (
               <span key={v} className="jverse">
                 <button className="go" style={editing ? undefined : { paddingRight: 12 }} onClick={() => go(v)}>
-                  {v}
+                  <bdi>{v}</bdi>
                 </button>
                 {editing && (
                   <button
                     className="x"
-                    aria-label={t("Unlink {ref}", { ref: v })}
+                    aria-label={t("Unlink {ref}", { ref: bidiIsolate(v) })}
                     onClick={() => change({ verses: entry.verses.filter((x) => x !== v) })}
                   >
                     ✕
@@ -403,14 +406,14 @@ function JournalEdit({
                     aria-label={t("Remove {name}", { name: `#${tag}` })}
                     onClick={() => change({ tags: entry.tags.filter((x) => x !== tag) })}
                   >
-                    #{tag}
+                    <bdi>#{tag}</bdi>
                     <span className="x" aria-hidden="true">
                       ✕
                     </span>
                   </button>
                 ) : (
                   <span key={tag} className="jtag">
-                    #{tag}
+                    <bdi>#{tag}</bdi>
                   </span>
                 ),
               )}
@@ -419,6 +422,7 @@ function JournalEdit({
                   <input
                     placeholder={t("Add a tag")}
                     aria-label={t("Add a tag")}
+                    dir={tagging ? "auto" : undefined}
                     value={tagging}
                     enterKeyHint="done"
                     autoCapitalize="none"
@@ -439,7 +443,7 @@ function JournalEdit({
             <div className="chips wrap" style={{ margin: 0 }} role="group" aria-label={t("Tags")}>
               {offered.map((o) => (
                 <button key={o.tag} className="chip" onClick={() => addTag(o.tag)}>
-                  {o.add ? t("New tag #{tag}", { tag: o.tag }) : `#${o.tag}`}
+                  {o.add ? t("New tag #{tag}", { tag: bidiIsolate(o.tag) }) : <bdi>#{o.tag}</bdi>}
                 </button>
               ))}
             </div>
@@ -464,6 +468,7 @@ function JournalEdit({
             <textarea
               ref={body}
               className="jtext"
+              dir={entry.body ? "auto" : undefined}
               placeholder={t(JOURNAL_TEXT.write)}
               aria-label={t("Entry")}
               value={entry.body}
@@ -491,6 +496,8 @@ function JournalEdit({
               <div
                 ref={prose}
                 className="prose jprose"
+                // The entry's own direction (each paragraph its own, styles.css), whatever the interface's.
+                dir={textDir(`${entry.title} ${entry.body}`)}
                 // The desktop's own Markdown (md.ts): its highlights, headings, quotes and lists, and verse
                 // references as links.
                 dangerouslySetInnerHTML={{ __html: html || `<p class='m'>${escapeHtml(t("Nothing written yet."))}</p>` }}
@@ -549,11 +556,21 @@ function EntryRow({ e, onOpen }: { e: Entry; onOpen: () => void }) {
   const peek = entryPreview(e);
   return (
     <button className="row jrow" onClick={onOpen}>
-      <span className="grow" style={{ display: "flex", flexDirection: "column", minWidth: 0, gap: 2 }}>
+      {/* Laid out in the direction of the entry's own words, whatever the interface's. */}
+      <span
+        className="grow"
+        dir={textDir(`${e.title} ${peek}`)}
+        style={{ display: "flex", flexDirection: "column", minWidth: 0, gap: 2, textAlign: "start" }}
+      >
         <span className="t">{e.title || t(JOURNAL_TEXT.untitled)}</span>
         <span className="m">
-          {entryListDate(e.created, dateLocale())}
-          {e.verses.length ? ` · ${e.verses.join(", ")}` : ""}
+          <bdi>{entryListDate(e.created, dateLocale())}</bdi>
+          {e.verses.length ? (
+            <>
+              {" · "}
+              <bdi>{e.verses.join(", ")}</bdi>
+            </>
+          ) : null}
         </span>
         {peek && <span className="p">{peek}</span>}
       </span>
@@ -573,7 +590,7 @@ export function VerseNotes(
   const onClose = p.onClose;
   const makeNew = () => (p.onNew ? p.onNew() : "at" in p && newEntry(p.at));
   return (
-    <div className="notestrip" role="group" aria-label={t("Journal entries on {name}", { name })}>
+    <div className="notestrip" role="group" aria-label={t("Journal entries on {name}", { name: bidiIsolate(name) })}>
       <div className="list">
         {es.map((e) => (
           <EntryRow
@@ -594,7 +611,7 @@ export function VerseNotes(
         }}
       >
         <Icon name="plus" size={18} />
-        <span className="grow">{t("New entry on {name}", { name })}</span>
+        <span className="grow">{t("New entry on {name}", { name: bidiIsolate(name) })}</span>
       </button>
     </div>
   );
@@ -630,6 +647,7 @@ export function JournalList() {
         <label className="filter" style={{ flex: 1, margin: 0 }}>
           <Icon name="search" size={15} />
           <input
+            dir={q ? "auto" : undefined}
             placeholder={t(JOURNAL_TEXT.filter)}
             aria-label={t(JOURNAL_TEXT.filterLabel)}
             value={q}
@@ -658,7 +676,7 @@ export function JournalList() {
                 setMax(PAGE);
               }}
             >
-              #{tg}
+              <bdi>#{tg}</bdi>
             </button>
           ))}
         </div>

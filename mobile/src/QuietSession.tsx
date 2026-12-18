@@ -312,7 +312,9 @@ export function QuietHost({ onJump }: { onJump: (j: Jump) => void }) {
               <Icon name="back" />
             </button>
             <span className="qbar-now">
-              <b>{step.label}</b>
+              <b>
+                <bdi>{step.label}</bdi>
+              </b>
               {s.audio && <span className="m"> · {t("Listening")}</span>}
             </span>
           </div>
@@ -388,8 +390,13 @@ function ClosingCard({
           <Icon name="close" size={16} />
         </button>
       </div>
-      {why && <p>{why}</p>}
-      {note && <p className="m">{note}</p>}
+      {/* The assistant's words, in their own direction whatever the interface's. */}
+      {why && <p dir="auto">{why}</p>}
+      {note && (
+        <p className="m" dir="auto">
+          {note}
+        </p>
+      )}
       {readIn !== null && (
         <div className="closing-start">
           <button
@@ -445,7 +452,9 @@ function SongProgress({ time, length, playing }: { time: number; length: number;
       <span className="song-track">
         <i style={{ width: `${(at / length) * 100}%` }} />
       </span>
-      <span className="song-time">−{mmss(all - at)}</span>
+      <span className="song-time">
+        <bdi dir="ltr">−{mmss(all - at)}</bdi>
+      </span>
     </span>
   );
 }

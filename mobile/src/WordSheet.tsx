@@ -11,7 +11,7 @@ import { studyTarget, WORD_LIMITS, WORDS } from "../../src/words";
 import { api, Module, TopicHit } from "./api";
 import { wordAtPoint } from "../../src/wordAt";
 import { Icon } from "./icons";
-import { pn, t } from "../../src/i18n";
+import { bidiIsolate, modDir, pn, t } from "../../src/i18n";
 
 /** Says an original-language word through the native plugin, apart from Listen (which carries on): a Hebrew
  *  or Greek voice when the phone has one, otherwise its pronunciation ("ray-sheeth'") in English, as the
@@ -124,6 +124,12 @@ function useTopics(word: string | undefined) {
 
 /** An entry: the word, how it's said, what it means, and how the KJV translates it (`word`'s own rendering marked). */
 function LexEntry({ num, entry, word, onStrongs }: { num: string; entry: Lex; word: string; onStrongs: (num: string) => void }) {
+  // The lexicon's text in its own direction, whatever the interface's.
+  const modules = useHost()?.modules;
+  const dir = useMemo(() => {
+    const id = studyModules(modules ?? []).lexicon;
+    return modDir(modules?.find((m) => m.id === id));
+  }, [modules]);
   return (
     <>
       <div className="head">
@@ -131,21 +137,29 @@ function LexEntry({ num, entry, word, onStrongs }: { num: string; entry: Lex; wo
           {entry.word}
         </span>
         <span style={{ display: "flex", flexDirection: "column" }}>
-          <i className="translit">{entry.translit}</i>
-          <span className="m">{entry.pron}</span>
+          <i className="translit" dir="auto">
+            {entry.translit}
+          </i>
+          <span className="m" dir="auto">
+            {entry.pron}
+          </span>
         </span>
         <SayButton word={entry.word} num={num} pron={entry.pron} />
         <span className="spacer" />
         <span className="tag">{num}</span>
       </div>
-      <div className="prose">{renderHtml(entry.rest, { inlineNums: true, onStrongs })}</div>
+      <div className="prose" dir={dir}>
+        {renderHtml(entry.rest, { inlineNums: true, onStrongs })}
+      </div>
       {entry.renderings.length > 0 ? (
         <p className="m renderings">
           {t(WORDS.renderings)}{" "}
           {entry.renderings.slice(0, WORD_LIMITS.lookupRenderings).map(([w, n], i) => (
             <span key={w}>
               {i > 0 && " · "}
-              <b className={w.toLowerCase() === word.toLowerCase() ? "on" : undefined}>{w}</b> {n}
+              <bdi>
+                <b className={w.toLowerCase() === word.toLowerCase() ? "on" : undefined}>{w}</b> {n}
+              </bdi>
             </span>
           ))}
         </p>
@@ -168,7 +182,10 @@ function Dictionaries({ topics, onOpen }: { topics: TopicHit[]; onOpen: (module:
         {topics.map((t) => (
           <button key={`${t.module}|${t.topic}`} className="row" onClick={() => onOpen(t.module, t.topic)}>
             <span className="grow">
-              {t.topic} <span className="m">· {t.title}</span>
+              <bdi>{t.topic}</bdi>{" "}
+              <span className="m">
+                · <bdi>{t.title}</bdi>
+              </span>
             </span>
             <span className="m">›</span>
           </button>
@@ -248,7 +265,7 @@ export function WordSheet({
         </div>
         <div className="shead">
           <h2 style={{ flex: 1, minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
-            “{tok?.text}”{" "}
+            <bdi>“{tok?.text}”</bdi>{" "}
             <span className="m" style={{ fontWeight: 400, fontSize: 14 }}>
               {fmtRef(at)}
             </span>
@@ -263,7 +280,7 @@ export function WordSheet({
             onClick={() => prev !== undefined && onIndex(prev)}
             aria-label={t("Previous word: {word}", { word: word(prev) })}
           >
-            ‹ {word(prev)}
+            ‹ <bdi>{word(prev)}</bdi>
           </button>
           <span className="spacer" />
           <button
@@ -271,7 +288,7 @@ export function WordSheet({
             onClick={() => next !== undefined && onIndex(next)}
             aria-label={t("Next word: {word}", { word: word(next) })}
           >
-            {word(next)} ›
+            <bdi>{word(next)}</bdi> ›
           </button>
         </div>
         {nums.length > 1 && !follow && (
@@ -287,7 +304,7 @@ export function WordSheet({
           {entry === undefined ? (
             <p className="empty">{t("Opening…")}</p>
           ) : !shown ? (
-            <p className="empty">{t("No Greek or Hebrew word found for “{word}”.", { word: tok?.text ?? "" })}</p>
+            <p className="empty">{t("No Greek or Hebrew word found for “{word}”.", { word: bidiIsolate(tok?.text ?? "") })}</p>
           ) : !entry ? (
             <p className="empty">{t("No entry for {num}.", { num: shown })}</p>
           ) : (
@@ -295,8 +312,10 @@ export function WordSheet({
               {guessed && (
                 <p className="m" style={{ margin: "0 0 8px" }}>
                   {guess?.from === "verse"
-                    ? t("This Bible has no Strong's numbers. “{word}” in this verse of the KJV:", { word: tok?.text ?? "" })
-                    : t("The Greek and Hebrew words the KJV most often translates “{word}”:", { word: (tok?.text ?? "").toLowerCase() })}
+                    ? t("This Bible has no Strong's numbers. “{word}” in this verse of the KJV:", { word: bidiIsolate(tok?.text ?? "") })
+                    : t("The Greek and Hebrew words the KJV most often translates “{word}”:", {
+                        word: bidiIsolate((tok?.text ?? "").toLowerCase()),
+                      })}
                 </p>
               )}
               <LexEntry num={shown} entry={entry} word={tok?.text ?? ""} onStrongs={setFollow} />
@@ -454,9 +473,9 @@ function TextWordSheet({
         </div>
         <div className="shead">
           <h2 style={{ flex: 1, minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
-            “{word}”{" "}
+            <bdi>“{word}”</bdi>{" "}
             <span className="m" style={{ fontWeight: 400, fontSize: 14 }}>
-              {context}
+              <bdi>{context}</bdi>
             </span>
           </h2>
           <button className="done" onClick={onClose}>
@@ -476,11 +495,11 @@ function TextWordSheet({
           {entry === undefined ? (
             <p className="empty">{t("Opening…")}</p>
           ) : !shown || !entry ? (
-            <p className="empty">{t("No Greek or Hebrew word found for “{word}”.", { word })}</p>
+            <p className="empty">{t("No Greek or Hebrew word found for “{word}”.", { word: bidiIsolate(word) })}</p>
           ) : (
             <>
               <p className="m" style={{ margin: "0 0 8px" }}>
-                {t("The Greek and Hebrew words the KJV most often translates “{word}”:", { word: word.toLowerCase() })}
+                {t("The Greek and Hebrew words the KJV most often translates “{word}”:", { word: bidiIsolate(word.toLowerCase()) })}
               </p>
               <LexEntry num={shown} entry={entry} word={word} onStrongs={setPick} />
             </>

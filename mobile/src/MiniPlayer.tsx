@@ -20,7 +20,7 @@ export function MiniPlayer() {
         <Icon name={pl.paused ? "play" : "pause"} size={20} />
       </button>
       <span style={{ flex: 1, display: "flex", flexDirection: "column", minWidth: 0 }}>
-        <span className="t">
+        <span className="t" dir={pl.doc ? "auto" : undefined}>
           {pl.doc ? pl.doc.chapter || pl.doc.title : fmtRef({ book: pl.book, chapter: pl.chapter, verse: pl.verse })}
         </span>
         <span className="s">{pl.paused ? t("Paused") : t("Listening")}</span>

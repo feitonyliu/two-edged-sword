@@ -13,7 +13,7 @@ import { Ref } from "../../src/bible";
 import { renderHtml } from "../../src/esword";
 import { LIBRARY_GROUPS, licenceOf } from "../../src/modules";
 import { xrefModules } from "../../src/study";
-import { t } from "../../src/i18n";
+import { bidiIsolate, t } from "../../src/i18n";
 
 /** Where the downloads live: the GitHub release tagged `modules` (mobile/tools/modules_release.py). */
 const RELEASE = "https://github.com/waynetd777/two-edged-sword/releases/download/modules/";
@@ -281,7 +281,7 @@ export function Library({
               ...sec.items.map((m) => (
                 <div key={m.file} className="row">
                   <span className="grow" style={{ display: "flex", flexDirection: "column", padding: "8px 0" }}>
-                    <span>{m.title}</span>
+                    <span dir="auto">{m.title}</span>
                     <span className="m">
                       {whence(m)} · {mb(m.size)}
                     </span>
@@ -325,7 +325,7 @@ export function Library({
               return (
                 <div key={o.file} className="row">
                   <span className="grow" style={{ display: "flex", flexDirection: "column", gap: 4, padding: "8px 0", minWidth: 0 }}>
-                    <span>{o.title}</span>
+                    <span dir="auto">{o.title}</span>
                     {d && !d.error ? (
                       <span className="progress">
                         <span style={{ width: `${Math.min(100, (d.done / Math.max(1, d.total)) * 100)}%` }} />
@@ -380,7 +380,9 @@ export function Library({
               <span />
             </div>
             <div className="shead">
-              <h2 style={{ flex: 1 }}>{about.title}</h2>
+              <h2 dir="auto" style={{ flex: 1, textAlign: "start" }}>
+                {about.title}
+              </h2>
               <button className="done" onClick={() => setAbout(null)}>
                 {t("Done")}
               </button>
@@ -394,7 +396,8 @@ export function Library({
               {about.html === null ? (
                 <p className="empty">{t("Opening…")}</p>
               ) : about.html.trim() ? (
-                <div className="prose about">
+                // Laid out in the direction of the module's own words, whatever the interface's (as the desktop's About).
+                <div className="prose about" dir="auto">
                   {renderHtml(about.html, {
                     onImage: setImage,
                     onRef: onGo
@@ -418,7 +421,10 @@ export function Library({
           <div className="scrim" onClick={() => setRemoving(null)} />
           <section className="sheet" aria-label={t("Remove")} style={{ padding: "16px 16px calc(var(--bottom) + 16px)" }}>
             <p style={{ margin: "0 0 14px", fontSize: 16 }}>
-              {t("Remove {title}? It frees {size}, and you can download it again.", { title: removing.title, size: mb(removing.size) })}
+              {t("Remove {title}? It frees {size}, and you can download it again.", {
+                title: bidiIsolate(removing.title),
+                size: mb(removing.size),
+              })}
             </p>
             <div className="actions">
               <button className="secondary" onClick={() => setRemoving(null)}>
