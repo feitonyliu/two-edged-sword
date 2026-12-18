@@ -146,10 +146,10 @@ Non legge i formati di e-Sword per Windows (`.bblx`, `.cmtx` e così via), né E
 
 Poi premi **Riscansiona**.
 
-Su un telefono o tablet, apri ☰ › Library:
+Su un telefono o tablet, apri ☰ › Libreria:
 
-- **To download** elenca altri moduli: tocca il pulsante di download accanto a uno.
-- **Add from Files** aggiunge un file di modulo che hai sul dispositivo.
+- **Da scaricare** elenca altri moduli: tocca il pulsante di download accanto a uno.
+- **Aggiungi da File** aggiunge un file di modulo che hai sul dispositivo.
 - Il cestino accanto a un modulo che hai scaricato o aggiunto lo rimuove.
 
 ## Creare moduli

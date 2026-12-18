@@ -146,10 +146,10 @@ Nu citește formatele e-Sword pentru Windows (`.bblx`, `.cmtx` și așa mai depa
 
 Apoi apăsați **Rescanare**.
 
-Pe telefon sau tabletă, deschideți ☰ › Library:
+Pe telefon sau tabletă, deschideți ☰ › Bibliotecă:
 
-- **To download** enumeră alte module: atingeți butonul de descărcare de lângă unul.
-- **Add from Files** adaugă un fișier de modul pe care îl aveți pe dispozitiv.
+- **De descărcat** enumeră alte module: atingeți butonul de descărcare de lângă unul.
+- **Adaugă din Fișiere** adaugă un fișier de modul pe care îl aveți pe dispozitiv.
 - Coșul de lângă un modul descărcat sau adăugat îl elimină.
 
 ## Construirea modulelor

@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Funkcie
 
@@ -99,7 +99,7 @@ Vo Windows to funguje rovnako, okrem tohto:
 - Zmena jazyka prepne aj predvolený preklad na najpoužívanejšiu Bibliu daného jazyka, ak ju tvoja knižnica má.
 - العربية (arabčina), עברית (hebrejčina) a ܣܘܪܝܝܐ (sýrčina) sa čítajú sprava doľava: celé rozloženie sa zrkadlovo otočí, pričom každá Biblia si zachová vlastný smer.
 - Okrem predvolenej Biblie jazyk rozhrania nemení nič iné. Biblie, komentáre a tvoj denník zostávajú vo svojich jazykoch a to, čo píšeš, sa nikdy neprekladá.
-- Príručky pomocníka sa tiež zobrazujú v jazyku rozhrania. Menu aplikácie na Macu a aplikácia pre telefón sú zatiaľ v angličtine.
+- Príručky pomocníka a aplikácia pre telefón sa tiež zobrazujú v jazyku rozhrania; aplikácia pre telefón sa riadi jazykom telefónu, kým si v jej Nastaveniach nevyberieš iný. Menu aplikácie na Macu je zatiaľ v angličtine.
 
 ## Pomôž skontrolovať preklad
 
@@ -140,7 +140,7 @@ Dnešné piesne uctievania a záverečný verš, vybrané tu, sa pošlú do tele
 Ako spárovať telefón alebo tablet:
 
 1. V [Nastavenia › Telefóny a tablety](app:settings#phones-and-tablets) klikni na **Zobraziť párovací kód**.
-2. V aplikácii pre telefón choď do ☰ › Settings › Sync, ťukni na **Pair with your computer** a zadaj kód.
+2. V aplikácii pre telefón choď do ☰ › Nastavenia › Synchronizácia, ťukni na **Spárovať s počítačom** a zadaj kód.
 
 - Kód platí 2 minúty, kým sú Nastavenia otvorené. Po piatich nesprávnych zadaniach prestane fungovať: zobraz nový.
 - Kým nie je spárované žiadne zariadenie ani sa nezobrazuje kód, tento počítač telefóny vôbec nepočúva.

@@ -146,10 +146,10 @@ Haisomi miundo ya e-Sword ya Windows (`.bblx`, `.cmtx` na kadhalika), EPUB wala 
 
 Kisha bonyeza **Chunguza upya**.
 
-Kwenye simu au kompyuta kibao, fungua ☰ › Library:
+Kwenye simu au kompyuta kibao, fungua ☰ › Maktaba:
 
-- **To download** huorodhesha moduli zaidi: gusa kitufe cha kupakua kando ya moja.
-- **Add from Files** huongeza faili ya moduli uliyonayo kwenye kifaa.
+- **Za kupakua** huorodhesha moduli zaidi: gusa kitufe cha kupakua kando ya moja.
+- **Ongeza kutoka Faili** huongeza faili ya moduli uliyonayo kwenye kifaa.
 - Pipa kando ya moduli uliyopakua au kuongeza huiondoa.
 
 ## Kujenga moduli

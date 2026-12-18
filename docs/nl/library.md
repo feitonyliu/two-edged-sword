@@ -146,10 +146,10 @@ De app leest de formaten van e-Sword voor Windows (`.bblx`, `.cmtx` enzovoort), 
 
 Druk daarna op **Opnieuw scannen**.
 
-Open op een telefoon of tablet ☰ › Library (de telefoonapp is Engels):
+Open op een telefoon of tablet ☰ › Bibliotheek:
 
-- **To download** toont meer modules: tik op de downloadknop naast een module.
-- **Add from Files** voegt een modulebestand toe dat u op het apparaat hebt.
+- **Te downloaden** toont meer modules: tik op de downloadknop naast een module.
+- **Toevoegen uit Bestanden** voegt een modulebestand toe dat u op het apparaat hebt.
 - De prullenbak naast een module die u hebt gedownload of toegevoegd, verwijdert die.
 
 ## Modules bouwen

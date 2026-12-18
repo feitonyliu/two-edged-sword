@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Vipengele
 
@@ -99,7 +99,7 @@ Inafanya kazi vivyo hivyo kwenye Windows, isipokuwa:
 - Kubadilisha lugha pia hubadilisha tafsiri chaguo-msingi kuwa Biblia inayotumiwa zaidi katika lugha hiyo, ikiwa maktaba yako ina mojawapo.
 - العربية (Kiarabu), עברית (Kiebrania) na ܣܘܪܝܝܐ (Kisiria) husomwa kutoka kulia kwenda kushoto: mpangilio wote hugeuzwa, huku kila Biblia ikibaki na mwelekeo wake.
 - Mbali na Biblia chaguo-msingi, lugha ya kiolesura haibadilishi kitu kingine. Biblia, fafanuzi na shajara yako hubaki katika lugha zao, na maandishi yako hayatafsiriwi kamwe.
-- Miongozo ya msaada pia huonyeshwa katika lugha ya kiolesura. Menyu ya programu ya Mac na programu ya simu ni za Kiingereza kwa sasa.
+- Miongozo ya msaada na programu ya simu pia huonyeshwa katika lugha ya kiolesura; programu ya simu hufuata lugha ya simu yenyewe hadi uchague nyingine katika Mipangilio yake. Menyu ya programu ya Mac ni ya Kiingereza kwa sasa.
 
 ## Saidia kukagua tafsiri
 
@@ -140,7 +140,7 @@ Nyimbo za ibada za leo na mstari wa kufunga, vilivyochaguliwa hapa, hutumwa kwen
 Kuunganisha simu au kompyuta kibao:
 
 1. Katika [Mipangilio › Simu na kompyuta kibao](app:settings#phones-and-tablets), bofya **Onyesha msimbo wa kuunganisha**.
-2. Katika programu ya simu, nenda ☰ › Settings › Sync, gusa **Pair with your computer**, na uweke msimbo.
+2. Katika programu ya simu, nenda ☰ › Mipangilio › Usawazishaji, gusa **Unganisha na kompyuta yako**, na uweke msimbo.
 
 - Msimbo hufanya kazi kwa dakika 2, Mipangilio ikiwa imefunguliwa. Ukikosewa mara tano, huacha kufanya kazi: onyesha mpya.
 - Hadi kifaa kiunganishwe au msimbo uonyeshwe, kompyuta hii haisikilizi simu hata kidogo.

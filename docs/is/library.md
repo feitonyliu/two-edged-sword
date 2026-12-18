@@ -146,10 +146,10 @@ Safnskjárinn gefur landakortum og tímalínum sitt eigið spjald, og ritum Talm
 
 Ýttu síðan á **Skanna aftur**.
 
-Í síma eða spjaldtölvu, opnaðu ☰ › Library:
+Í síma eða spjaldtölvu, opnaðu ☰ › Safn:
 
-- **To download** sýnir fleiri einingar: ýttu á niðurhalshnappinn við hlið einnar.
-- **Add from Files** bætir við einingaskrá sem þú átt á tækinu.
+- **Til að sækja** sýnir fleiri einingar: ýttu á niðurhalshnappinn við hlið einnar.
+- **Bæta við úr skrám** bætir við einingaskrá sem þú átt á tækinu.
 - Ruslafatan við hlið einingar sem þú sóttir eða bættir við fjarlægir hana.
 
 ## Að smíða einingar

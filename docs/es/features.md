@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Funciones
 
@@ -99,7 +99,7 @@ Funciona igual en Windows, salvo por esto:
 - Al cambiar de idioma, la traducción predeterminada también pasa a ser la Biblia más usada en ese idioma, si tu biblioteca tiene una.
 - العربية (árabe), עברית (hebreo) y ܣܘܪܝܝܐ (siríaco) se leen de derecha a izquierda: todo el diseño se invierte, mientras que cada Biblia conserva su propia dirección.
 - Aparte de la Biblia predeterminada, el idioma de la interfaz no cambia nada más. Las Biblias, los comentarios y tu diario se quedan en sus propios idiomas, y lo que escribes nunca se traduce.
-- Las guías de ayuda también aparecen en el idioma de la interfaz. El menú de la app en el Mac y la app del teléfono están en inglés por ahora.
+- Las guías de ayuda y la app del teléfono también aparecen en el idioma de la interfaz; la app del teléfono sigue el idioma del propio teléfono hasta que elijas otro en sus Ajustes. El menú de la app en el Mac está en inglés por ahora.
 
 ## Ayuda a revisar una traducción
 
@@ -140,7 +140,7 @@ Los cantos de adoración y el versículo final de hoy, elegidos aquí, se envía
 Para emparejar un teléfono o una tableta:
 
 1. En [Ajustes › Teléfonos y tabletas](app:settings#phones-and-tablets), haz clic en **Mostrar un código de emparejamiento**.
-2. En la app del teléfono, ve a ☰ › Settings › Sync, toca **Pair with your computer** e introduce el código.
+2. En la app del teléfono, ve a ☰ › Ajustes › Sincronización, toca **Emparejar con tu equipo** e introduce el código.
 
 - El código funciona durante 2 minutos, mientras Ajustes esté abierto. Si se introduce mal cinco veces, deja de funcionar: muestra uno nuevo.
 - Mientras no haya un dispositivo emparejado ni un código a la vista, este equipo no escucha a ningún teléfono.

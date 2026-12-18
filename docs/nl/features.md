@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Functies
 
@@ -99,7 +99,7 @@ Op Windows werkt alles hetzelfde, behalve:
 - Een andere taal kiezen zet ook de standaardvertaling op de meest gebruikte bijbel in die taal, als uw bibliotheek er een heeft.
 - العربية (Arabisch), עברית (Hebreeuws) en ܣܘܪܝܝܐ (Syrisch) lezen van rechts naar links: de hele indeling wordt gespiegeld, terwijl elke bijbel zijn eigen richting houdt.
 - Behalve de standaardbijbel verandert de interfacetaal niets. Bijbels, commentaren en uw dagboek blijven in hun eigen taal, en wat u schrijft wordt nooit vertaald.
-- Ook de helphandleidingen verschijnen in de interfacetaal. Het appmenu van de Mac en de telefoonapp zijn voorlopig Engels.
+- Ook de helphandleidingen en de telefoonapp verschijnen in de interfacetaal; de telefoonapp volgt de taal van de telefoon zelf, totdat u in de Instellingen van de app een andere kiest. Het appmenu van de Mac is voorlopig Engels.
 
 ## Help een vertaling na te kijken
 
@@ -140,7 +140,7 @@ De aanbiddingsliederen en het afsluitende vers van vandaag, hier gekozen, worden
 Zo koppelt u een telefoon of tablet:
 
 1. Klik in [Instellingen › Telefoons en tablets](app:settings#phones-and-tablets) op **Toon een koppelcode**.
-2. Ga in de telefoonapp naar ☰ › Settings › Sync, tik op **Pair with your computer** en voer de code in (de telefoonapp is Engels).
+2. Ga in de telefoonapp naar ☰ › Instellingen › Synchronisatie, tik op **Koppelen met uw computer** en voer de code in.
 
 - De code werkt 2 minuten, zolang Instellingen geopend is. Na vijf keer een verkeerde invoer werkt hij niet meer: toon dan een nieuwe.
 - Zolang er geen apparaat gekoppeld is en er geen code wordt getoond, luistert deze computer helemaal niet naar telefoons.

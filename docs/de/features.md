@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Funktionen
 
@@ -99,7 +99,7 @@ Unter Windows funktioniert alles gleich, mit diesen Ausnahmen:
 - Ein Sprachwechsel stellt auch die Standardübersetzung auf die meistgenutzte Bibel dieser Sprache um, wenn Ihre Bibliothek eine hat.
 - العربية (Arabisch), עברית (Hebräisch) und ܣܘܪܝܝܐ (Syrisch) werden von rechts nach links gelesen: Das ganze Layout wird gespiegelt, während jede Bibel ihre eigene Richtung behält.
 - Außer der Standardbibel ändert die Sprache der Oberfläche nichts. Bibeln, Kommentare und Ihr Tagebuch bleiben in ihren eigenen Sprachen, und was Sie schreiben, wird nie übersetzt.
-- Auch die Hilfe erscheint in der Sprache der Oberfläche. Das App-Menü auf dem Mac und die Handy-App sind vorerst englisch.
+- Auch die Hilfe und die Handy-App erscheinen in der Sprache der Oberfläche; die Handy-App folgt der Sprache des Telefons, bis Sie in ihren Einstellungen eine andere wählen. Das App-Menü auf dem Mac ist vorerst englisch.
 
 ## Bei einer Übersetzung helfen
 
@@ -140,7 +140,7 @@ Die heutigen Anbetungslieder und der Schlussvers, hier ausgewählt, werden zum A
 So koppeln Sie ein Handy oder Tablet:
 
 1. Klicken Sie unter [Einstellungen › Handys und Tablets](app:settings#phones-and-tablets) auf **Kopplungscode anzeigen**.
-2. Gehen Sie in der Handy-App zu ☰ › Settings › Sync, tippen Sie auf **Pair with your computer** und geben Sie den Code ein (die Handy-App ist englisch).
+2. Gehen Sie in der Handy-App zu ☰ › Einstellungen › Sync, tippen Sie auf **Mit Ihrem Computer koppeln** und geben Sie den Code ein.
 
 - Der Code gilt 2 Minuten lang, solange die Einstellungen geöffnet sind. Wird er fünfmal falsch eingegeben, funktioniert er nicht mehr: Lassen Sie einen neuen anzeigen.
 - Solange kein Gerät gekoppelt ist und kein Code angezeigt wird, horcht dieser Computer gar nicht auf Handys.

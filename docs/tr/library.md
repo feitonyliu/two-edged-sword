@@ -146,10 +146,10 @@ Windows için e-Sword'un biçimlerini (`.bblx`, `.cmtx` vb.), EPUB'u veya SWORD 
 
 Ardından **Yeniden tara**'ya basın.
 
-Telefonda veya tablette ☰ › Library'yi açın:
+Telefonda veya tablette ☰ › Kütüphane'yi açın:
 
-- **To download** daha fazla modül listeler: birinin yanındaki indirme düğmesine dokunun.
-- **Add from Files** cihazda bulunan bir modül dosyasını ekler.
+- **İndirilecekler** daha fazla modül listeler: birinin yanındaki indirme düğmesine dokunun.
+- **Dosyalar'dan ekle** cihazda bulunan bir modül dosyasını ekler.
 - İndirdiğiniz veya eklediğiniz bir modülün yanındaki çöp kutusu onu kaldırır.
 
 ## Modül oluşturma

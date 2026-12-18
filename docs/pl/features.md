@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Funkcje
 
@@ -99,7 +99,7 @@ W systemie Windows działa tak samo, z wyjątkiem:
 - Zmiana języka przełącza też domyślny przekład na najpopularniejszą Biblię w tym języku, jeśli masz ją w bibliotece.
 - العربية (arabski), עברית (hebrajski) i ܣܘܪܝܝܐ (syryjski) czyta się od prawej do lewej: cały układ jest odwracany, a każda Biblia zachowuje własny kierunek.
 - Poza domyślną Biblią język interfejsu niczego więcej nie zmienia. Biblie, komentarze i Twój dziennik pozostają w swoich językach, a to, co piszesz, nigdy nie jest tłumaczone.
-- Przewodniki pomocy także są pokazywane w języku interfejsu. Menu aplikacji na Macu i aplikacja na telefon są na razie po angielsku.
+- Przewodniki pomocy i aplikacja na telefon także są pokazywane w języku interfejsu; aplikacja na telefon używa języka telefonu, dopóki nie wybierzesz innego w jej Ustawieniach. Menu aplikacji na Macu jest na razie po angielsku.
 
 ## Pomóż sprawdzić tłumaczenie
 
@@ -140,7 +140,7 @@ Dzisiejsze pieśni uwielbienia i werset kończący, wybrane tutaj, są wysyłane
 Aby sparować telefon lub tablet:
 
 1. W [Ustawienia › Telefony i tablety](app:settings#phones-and-tablets) kliknij **Pokaż kod parowania**.
-2. W aplikacji na telefon przejdź do ☰ › Settings › Sync, stuknij **Pair with your computer** i wpisz kod.
+2. W aplikacji na telefon przejdź do ☰ › Ustawienia › Synchronizacja, stuknij **Sparuj z komputerem** i wpisz kod.
 
 - Kod działa przez 2 minuty, dopóki Ustawienia są otwarte. Po pięciu błędnych próbach przestaje działać: pokaż nowy.
 - Dopóki żadne urządzenie nie jest sparowane ani nie jest wyświetlany kod, ten komputer w ogóle nie nasłuchuje telefonów.

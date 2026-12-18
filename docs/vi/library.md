@@ -146,10 +146,10 @@ Màn hình Thư viện dành cho bản đồ và niên biểu một thẻ riêng
 
 Sau đó nhấn **Quét lại**.
 
-Trên điện thoại hoặc máy tính bảng, mở ☰ › Library:
+Trên điện thoại hoặc máy tính bảng, mở ☰ › Thư viện:
 
-- **To download** liệt kê thêm các mô-đun: chạm vào nút tải về bên cạnh một mô-đun.
-- **Add from Files** thêm một tệp mô-đun bạn có trên thiết bị.
+- **Để tải xuống** liệt kê thêm các mô-đun: chạm vào nút tải về bên cạnh một mô-đun.
+- **Thêm từ Tệp** thêm một tệp mô-đun bạn có trên thiết bị.
 - Biểu tượng thùng rác bên cạnh một mô-đun bạn đã tải về hoặc đã thêm sẽ xóa mô-đun đó.
 
 ## Tạo mô-đun

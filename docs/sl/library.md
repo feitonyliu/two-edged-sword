@@ -146,10 +146,10 @@ Ne bere formatov e-Sword za Windows (`.bblx`, `.cmtx` in podobno), EPUB ali modu
 
 Nato pritisnite **Ponovno preglej**.
 
-Na telefonu ali tablici odprite ☰ › Library:
+Na telefonu ali tablici odprite ☰ › Knjižnica:
 
-- **To download** našteje več modulov: tapnite gumb za prenos ob enem.
-- **Add from Files** doda datoteko modula, ki jo imate na napravi.
+- **Za prenos** našteje več modulov: tapnite gumb za prenos ob enem.
+- **Dodaj iz Datotek** doda datoteko modula, ki jo imate na napravi.
 - Koš ob modulu, ki ste ga prenesli ali dodali, ga odstrani.
 
 ## Izdelava modulov

@@ -146,10 +146,10 @@ Nečte formáty e-Sword pro Windows (`.bblx`, `.cmtx` atd.), EPUB ani moduly SWO
 
 Pak stiskněte **Znovu prohledat**.
 
-Na telefonu nebo tabletu otevřete ☰ › Library:
+Na telefonu nebo tabletu otevřete ☰ › Knihovna:
 
-- **To download** nabízí další moduly: klepněte na tlačítko stažení vedle jednoho z nich.
-- **Add from Files** přidá soubor modulu, který máte v zařízení.
+- **Ke stažení** nabízí další moduly: klepněte na tlačítko stažení vedle jednoho z nich.
+- **Přidat ze Souborů** přidá soubor modulu, který máte v zařízení.
 - Koš vedle modulu, který jste stáhli nebo přidali, ho odebere.
 
 ## Vytváření modulů

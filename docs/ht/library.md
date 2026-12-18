@@ -146,10 +146,10 @@ Li pa li fòma e-Sword pou Windows yo (`.bblx`, `.cmtx` elatriye), EPUB oswa mod
 
 Apre sa, peze **Reskan**.
 
-Sou yon telefòn oswa yon tablèt, louvri ☰ › Library:
+Sou yon telefòn oswa yon tablèt, louvri ☰ › Bibliyotèk:
 
-- **To download** bay lis lòt modil: tape sou bouton telechajman ki bò kote youn.
-- **Add from Files** ajoute yon fichye modil ou genyen sou aparèy la.
+- **Pou telechaje** bay lis lòt modil: tape sou bouton telechajman ki bò kote youn.
+- **Ajoute apati Files** ajoute yon fichye modil ou genyen sou aparèy la.
 - Pànye fatra bò kote yon modil ou telechaje oswa ajoute retire l.
 
 ## Fabrike modil

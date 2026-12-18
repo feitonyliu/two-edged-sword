@@ -146,10 +146,10 @@ Ele não lê os formatos do e-Sword para Windows (`.bblx`, `.cmtx` etc.), EPUB n
 
 Depois pressione **Reescanear**.
 
-Em um celular ou tablet, abra ☰ › Library:
+Em um celular ou tablet, abra ☰ › Biblioteca:
 
-- **To download** lista mais módulos: toque no botão de download ao lado de um.
-- **Add from Files** adiciona um arquivo de módulo que você tem no aparelho.
+- **Para baixar** lista mais módulos: toque no botão de download ao lado de um.
+- **Adicionar de Arquivos** adiciona um arquivo de módulo que você tem no aparelho.
 - A lixeira ao lado de um módulo que você baixou ou adicionou o remove.
 
 ## Criar módulos

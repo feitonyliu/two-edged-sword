@@ -146,10 +146,10 @@ Hindi nito binabasa ang mga format ng e-Sword para sa Windows (`.bblx`, `.cmtx` 
 
 Pagkatapos ay pindutin ang **I-scan muli**.
 
-Sa telepono o tablet, buksan ang ☰ › Library:
+Sa telepono o tablet, buksan ang ☰ › Aklatan:
 
-- Naglilista ang **To download** ng higit pang module: i-tap ang download button sa tabi ng isa.
-- Nagdadagdag ang **Add from Files** ng file ng module na nasa device ninyo.
+- Naglilista ang **Ida-download** ng higit pang module: i-tap ang download button sa tabi ng isa.
+- Nagdadagdag ang **Magdagdag mula sa Files** ng file ng module na nasa device ninyo.
 - Inaalis ng basurahan sa tabi ng module na na-download o idinagdag ninyo ito.
 
 ## Pagbuo ng mga module

@@ -146,10 +146,10 @@ Formas e-Sword pro Windows (`.bblx`, `.cmtx` et cetera), EPUB aut modulos SWORD 
 
 Deinde preme **Iterum recognosce**.
 
-In telephono aut tabula, aperi ☰ › Library:
+In telephono aut tabula, aperi ☰ › Bibliotheca:
 
-- **To download** plures modulos enumerat: tange globulum depromendi iuxta unum.
-- **Add from Files** fasciculum moduli addit quem in instrumento habes.
+- **Depromenda** plures modulos enumerat: tange globulum depromendi iuxta unum.
+- **Adde ex Files** fasciculum moduli addit quem in instrumento habes.
 - Cista iuxta modulum quem deprompsisti aut addidisti eum removet.
 
 ## Moduli struendi

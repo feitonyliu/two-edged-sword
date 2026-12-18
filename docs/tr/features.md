@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Özellikler
 
@@ -99,7 +99,7 @@ Windows'ta da aynı şekilde çalışır; şunlar dışında:
 - Dili değiştirmek, kütüphanenizde varsa varsayılan çeviriyi de o dilde en çok kullanılan Kutsal Kitaba çevirir.
 - العربية (Arapça), עברית (İbranice) ve ܣܘܪܝܝܐ (Süryanice) sağdan sola okunur: tüm düzen ayna gibi döner, her Kutsal Kitap ise kendi yönünü korur.
 - Varsayılan Kutsal Kitap dışında arayüz dili başka hiçbir şeyi değiştirmez. Kutsal Kitaplar, yorumlar ve günlüğünüz kendi dillerinde kalır; yazdıklarınız asla çevrilmez.
-- Yardım kılavuzları da arayüz dilinde görünür. Mac'in uygulama menüsü ve telefon uygulaması şimdilik İngilizcedir.
+- Yardım kılavuzları ve telefon uygulaması da arayüz dilinde görünür; telefon uygulaması, siz onun Ayarlar bölümünde başka bir dil seçene kadar telefonun kendi dilini izler. Mac'in uygulama menüsü şimdilik İngilizcedir.
 
 ## Bir çeviriyi denetlemeye yardım edin
 
@@ -140,7 +140,7 @@ Burada seçilen bugünün ibadet şarkıları ve kapanış ayeti, çalınmak ve 
 Bir telefon veya tablet eşleştirmek için:
 
 1. [Ayarlar › Telefonlar ve tabletler](app:settings#phones-and-tablets) bölümünde **Bir eşleştirme kodu göster**'e tıklayın.
-2. Telefon uygulamasında ☰ › Settings › Sync'e gidin, **Pair with your computer**'a dokunun ve kodu girin.
+2. Telefon uygulamasında ☰ › Ayarlar › Eşitle'ye gidin, **Bilgisayarınızla eşleştirin**'e dokunun ve kodu girin.
 
 - Kod, Ayarlar açıkken 2 dakika geçerlidir. Beş kez yanlış girilirse çalışmaz olur: yeni bir kod gösterin.
 - Bir cihaz eşleştirilene veya bir kod gösterilene kadar bu bilgisayar telefonları hiç dinlemez.

@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Karakteristika
 
@@ -99,7 +99,7 @@ Punon njësoj në Windows, përveç:
 - Ndërrimi i gjuhës e ndërron edhe përkthimin e parazgjedhur me Biblën më të përdorur të asaj gjuhe, kur libraria juaj ka një të tillë.
 - العربية (arabisht), עברית (hebraisht) dhe ܣܘܪܝܝܐ (sirisht) lexohen nga e djathta në të majtë: e gjithë paraqitja pasqyrohet, ndërsa çdo Bibël ruan drejtimin e vet.
 - Përveç Biblës së parazgjedhur, gjuha e ndërfaqes nuk ndryshon asgjë tjetër. Biblat, komentet dhe ditari juaj mbeten në gjuhët e tyre, dhe ajo që shkruani nuk përkthehet kurrë.
-- Udhëzuesit e ndihmës shfaqen edhe ata në gjuhën e ndërfaqes. Menuja e aplikacionit në Mac dhe aplikacioni për telefon janë në anglisht për tani.
+- Udhëzuesit e ndihmës dhe aplikacioni për telefon shfaqen edhe ata në gjuhën e ndërfaqes; aplikacioni për telefon ndjek gjuhën e vetë telefonit derisa të zgjidhni një tjetër te Cilësimet e tij. Menuja e aplikacionit në Mac është në anglisht për tani.
 
 ## Ndihmoni të kontrollohet një përkthim
 
@@ -140,7 +140,7 @@ Këngët e adhurimit dhe vargu i mbylljes së ditës, të zgjedhura këtu, i dë
 Për të palësuar një telefon ose tablet:
 
 1. Te [Cilësimet › Telefonat dhe tabletët](app:settings#phones-and-tablets), klikoni **Shfaq një kod palësimi**.
-2. Në aplikacionin e telefonit, shkoni te ☰ › Settings › Sync, prekni **Pair with your computer** dhe shkruani kodin.
+2. Në aplikacionin e telefonit, shkoni te ☰ › Cilësimet › Sinkronizimi, prekni **Palësoni me kompjuterin tuaj** dhe shkruani kodin.
 
 - Kodi vlen për 2 minuta, derisa Cilësimet të jenë të hapura. Nëse shkruhet gabim pesë herë, nuk punon më: shfaqni një të ri.
 - Derisa të palësohet një pajisje ose të shfaqet një kod, ky kompjuter nuk pret fare telefona.

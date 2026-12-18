@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Fitur
 
@@ -99,7 +99,7 @@ Di Windows semuanya berfungsi sama, kecuali:
 - Mengganti bahasa juga mengganti terjemahan bawaan ke Alkitab yang paling banyak dipakai dalam bahasa itu, jika ada di pustaka Anda.
 - العربية (Arab), עברית (Ibrani), dan ܣܘܪܝܝܐ (Suryani) dibaca dari kanan ke kiri: seluruh tata letak dicerminkan, sementara setiap Alkitab tetap memakai arahnya sendiri.
 - Selain Alkitab bawaan, bahasa antarmuka tidak mengubah apa pun. Alkitab, komentar, dan jurnal Anda tetap dalam bahasanya masing-masing, dan tulisan Anda tidak pernah diterjemahkan.
-- Panduan bantuan juga ditampilkan dalam bahasa antarmuka. Menu aplikasi di Mac dan aplikasi ponsel untuk sementara masih berbahasa Inggris.
+- Panduan bantuan dan aplikasi ponsel juga ditampilkan dalam bahasa antarmuka; aplikasi ponsel mengikuti bahasa ponsel itu sendiri sampai Anda memilih bahasa lain di Pengaturan-nya. Menu aplikasi di Mac untuk sementara masih berbahasa Inggris.
 
 ## Bantu memeriksa terjemahan
 
@@ -140,7 +140,7 @@ Lagu penyembahan dan ayat penutup hari ini, yang dipilih di sini, dikirim ke pon
 Untuk memasangkan ponsel atau tablet:
 
 1. Di [Pengaturan › Ponsel dan tablet](app:settings#phones-and-tablets), klik **Tampilkan kode pemasangan**.
-2. Di aplikasi ponsel, buka ☰ › Settings › Sync, ketuk **Pair with your computer**, lalu masukkan kodenya.
+2. Di aplikasi ponsel, buka ☰ › Pengaturan › Sinkronisasi, ketuk **Pasangkan dengan komputer Anda**, lalu masukkan kodenya.
 
 - Kode berlaku 2 menit, selama Pengaturan terbuka. Jika salah dimasukkan lima kali, kode tidak berlaku lagi: tampilkan kode baru.
 - Sampai ada perangkat yang dipasangkan atau kode sedang ditampilkan, komputer ini sama sekali tidak menunggu ponsel.

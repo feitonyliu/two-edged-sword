@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Funkcije
 
@@ -99,7 +99,7 @@ V sistemu Windows deluje enako, razen:
 - Ob menjavi jezika se privzeti prevod preklopi na najbolj razširjeno Biblijo v tem jeziku, če jo vaša knjižnica ima.
 - العربية (arabščina), עברית (hebrejščina) in ܣܘܪܝܝܐ (sirščina) se berejo od desne proti levi: zrcali se celotna postavitev, vsaka Biblija pa ohrani svojo smer.
 - Razen privzete Biblije jezik vmesnika ne spremeni ničesar drugega. Biblije, komentarji in vaš dnevnik ostanejo v svojih jezikih, vaše pisanje pa se nikoli ne prevaja.
-- Tudi vodniki pomoči so prikazani v jeziku vmesnika. Meni aplikacije na Macu in aplikacija za telefon sta zaenkrat v angleščini.
+- Tudi vodniki pomoči in aplikacija za telefon so prikazani v jeziku vmesnika; aplikacija za telefon sledi jeziku telefona, dokler v njenih Nastavitvah ne izberete drugega. Meni aplikacije na Macu je zaenkrat v angleščini.
 
 ## Pomagajte preveriti prevod
 
@@ -140,7 +140,7 @@ Današnje pesmi za čaščenje in zaključni verz, izbrani tukaj, se pošljejo n
 Seznanjanje telefona ali tablice:
 
 1. V [Nastavitvah › Telefoni in tablice](app:settings#phones-and-tablets) kliknite **Prikaži kodo za seznanjanje**.
-2. V aplikaciji za telefon pojdite na ☰ › Settings › Sync, tapnite **Pair with your computer** in vnesite kodo.
+2. V aplikaciji za telefon pojdite na ☰ › Nastavitve › Sinhronizacija, tapnite **Seznani z računalnikom** in vnesite kodo.
 
 - Koda deluje 2 minuti, medtem ko so Nastavitve odprte. Če jo petkrat vnesete napačno, preneha delovati: prikažite novo.
 - Dokler naprava ni seznanjena ali koda ni prikazana, ta računalnik telefonov sploh ne posluša.

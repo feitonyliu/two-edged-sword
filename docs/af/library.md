@@ -146,10 +146,10 @@ Dit lees nie e-Sword vir Windows se formate nie (`.bblx`, `.cmtx` ensovoorts), e
 
 Druk dan **Herskandeer**.
 
-Op 'n foon of tablet, maak ☰ › Library oop:
+Op 'n foon of tablet, maak ☰ › Biblioteek oop:
 
-- **To download** lys meer modules: tik die aflaaiknoppie langs een.
-- **Add from Files** voeg 'n modulelêer by wat jy op die toestel het.
+- **Om af te laai** lys meer modules: tik die aflaaiknoppie langs een.
+- **Voeg by uit Lêers** voeg 'n modulelêer by wat jy op die toestel het.
 - Die asblik langs 'n module wat jy afgelaai of bygevoeg het, verwyder dit.
 
 ## Modules bou

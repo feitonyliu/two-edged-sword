@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Kenmerke
 
@@ -99,7 +99,7 @@ Dit werk op Windows dieselfde, behalwe:
 - As jy die taal verander, wissel die verstekvertaling ook na daardie taal se mees gebruikte Bybel, as jou biblioteek een het.
 - العربية (Arabies), עברית (Hebreeus) en ܣܘܪܝܝܐ (Siries) lees van regs na links: die hele uitleg word gespieël, terwyl elke Bybel sy eie rigting behou.
 - Behalwe die verstek-Bybel verander die koppelvlaktaal niks anders nie. Bybels, kommentare en jou joernaal bly in hul eie tale, en wat jy skryf word nooit vertaal nie.
-- Die hulpgidse verskyn ook in die koppelvlaktaal. Die Mac se programkieslys en die foonprogram is vir eers in Engels.
+- Die hulpgidse en die foonprogram verskyn ook in die koppelvlaktaal; die foonprogram volg die foon se eie taal totdat jy 'n ander in sy Instellings kies. Die Mac se programkieslys is vir eers in Engels.
 
 ## Help om 'n vertaling na te gaan
 
@@ -140,7 +140,7 @@ Vandag se aanbiddingsliedere en slotvers, hier gekies, word na die foon gestuur 
 Om 'n foon of tablet te koppel:
 
 1. Klik in [Instellings › Fone en tablette](app:settings#phones-and-tablets) op **Wys 'n koppelingskode**.
-2. Gaan in die foonprogram na ☰ › Settings › Sync, tik **Pair with your computer**, en voer die kode in.
+2. Gaan in die foonprogram na ☰ › Instellings › Sinkronisasie, tik **Koppel met jou rekenaar**, en voer die kode in.
 
 - Die kode werk 2 minute lank, solank Instellings oop is. As dit vyf keer verkeerd ingevoer word, werk dit nie meer nie: wys 'n nuwe een.
 - Totdat 'n toestel gekoppel is of 'n kode gewys word, luister hierdie rekenaar glad nie vir fone nie.

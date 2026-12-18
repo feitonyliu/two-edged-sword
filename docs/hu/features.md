@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Funkciók
 
@@ -99,7 +99,7 @@ Windowson ugyanígy működik, kivéve:
 - A nyelvváltás az alapértelmezett fordítást is az adott nyelv leggyakrabban használt Bibliájára állítja, ha a könyvtárában van ilyen.
 - Az العربية (arab), az עברית (héber) és a ܣܘܪܝܝܐ (szír) jobbról balra olvasandó: az egész elrendezés tükröződik, miközben minden Biblia megtartja a saját írásirányát.
 - Az alapértelmezett Biblián kívül a felület nyelve semmi mást nem változtat meg. A Bibliák, a kommentárok és a naplója a saját nyelvükön maradnak, és amit Ön ír, azt soha nem fordítja le.
-- A súgó útmutatói is a felület nyelvén jelennek meg. A Mac alkalmazásmenüje és a telefonos alkalmazás egyelőre angol.
+- A súgó útmutatói és a telefonos alkalmazás is a felület nyelvén jelennek meg; a telefonos alkalmazás a telefon saját nyelvét követi, amíg a Beállításaiban másikat nem választ. A Mac alkalmazásmenüje egyelőre angol.
 
 ## Segítsen ellenőrizni egy fordítást
 
@@ -140,7 +140,7 @@ A mai dicsőítő énekeket és záró igét, amelyeket itt választ ki, az alka
 Telefon vagy táblagép párosítása:
 
 1. A [Beállítások › Telefonok és táblagépek](app:settings#phones-and-tablets) alatt kattintson a **Párosító kód megjelenítése** gombra.
-2. A telefonos alkalmazásban lépjen a ☰ › Beállítások › Szinkronizálás menüpontra, koppintson a **Párosítás a számítógéppel** gombra, és írja be a kódot.
+2. A telefonos alkalmazásban lépjen a ☰ › Beállítások › Szinkronizálás menüpontra, koppintson a **Párosítás a számítógépével** gombra, és írja be a kódot.
 
 - A kód 2 percig működik, amíg a Beállítások nyitva van. Ha ötször hibásan írják be, nem működik tovább: kérjen újat.
 - Amíg nincs párosított eszköz, és kód sem látható, ez a számítógép egyáltalán nem figyel a telefonokra.

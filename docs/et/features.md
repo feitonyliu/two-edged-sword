@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Võimalused
 
@@ -99,7 +99,7 @@ Windowsis töötab kõik samamoodi, välja arvatud:
 - Keele vahetamine vahetab ka vaikimisi tõlke selle keele enim kasutatud Piibli vastu, kui see sinu kogus on.
 - العربية (araabia), עברית (heebrea) ja ܣܘܪܝܝܐ (süüria) loetakse paremalt vasakule: kogu paigutus peegeldub, kuid iga Piibel säilitab oma suuna.
 - Peale vaikimisi Piibli ei muuda liidese keel midagi muud. Piiblid, kommentaarid ja sinu päevik jäävad oma keelde ning sinu kirjutatut ei tõlgita kunagi.
-- Ka abijuhendid on liidese keeles. Maci rakenduse menüü ja telefonirakendus on praegu inglise keeles.
+- Ka abijuhendid ja telefonirakendus on liidese keeles; telefonirakendus järgib telefoni enda keelt, kuni valid selle Seadetes mõne teise. Maci rakenduse menüü on praegu inglise keeles.
 
 ## Aita tõlget kontrollida
 
@@ -140,7 +140,7 @@ Tänased ülistuslaulud ja lõpusalm, mis siin valitakse, saadetakse telefoni, e
 Telefoni või tahvelarvuti sidumiseks:
 
 1. Klõpsa jaotises [Seaded › Telefonid ja tahvelarvutid](app:settings#phones-and-tablets) nuppu **Näita paariskoodi**.
-2. Mine telefonirakenduses ☰ › Settings › Sync, puuduta **Pair with your computer** ja sisesta kood.
+2. Mine telefonirakenduses ☰ › Seaded › Sünkroonimine, puuduta **Sea oma arvutiga paari** ja sisesta kood.
 
 - Kood töötab 2 minutit, niikaua kui Seaded on avatud. Kui see viis korda valesti sisestatakse, lakkab see töötamast: näita uut.
 - Kuni ükski seade pole seotud ega koodi näidata, ei kuula see arvuti telefone üldse.

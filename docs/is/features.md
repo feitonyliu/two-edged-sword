@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Eiginleikar
 
@@ -99,7 +99,7 @@ Forritið er ekki kóðaundirritað. Ef Windows segist hafa varið tölvuna þí
 - Þegar skipt er um tungumál skiptir sjálfgefna þýðingin líka yfir í mest notuðu Biblíu þess tungumáls, ef safnið þitt hefur hana.
 - العربية (arabíska), עברית (hebreska) og ܣܘܪܝܝܐ (sýrlenska) eru lesnar frá hægri til vinstri: öll uppsetningin speglast, en hver Biblía heldur sinni eigin stefnu.
 - Fyrir utan sjálfgefnu Biblíuna breytir tungumál viðmótsins engu öðru. Biblíur, skýringarrit og dagbókin þín haldast á sínum eigin tungumálum, og það sem þú skrifar er aldrei þýtt.
-- Hjálparleiðarvísarnir birtast líka á tungumáli viðmótsins. Forritsvalmynd Mac og símaforritið eru á ensku enn sem komið er.
+- Hjálparleiðarvísarnir og símaforritið birtast líka á tungumáli viðmótsins; símaforritið fylgir tungumáli símans þar til þú velur annað í Stillingum þess. Forritsvalmynd Mac er á ensku enn sem komið er.
 
 ## Hjálpaðu til við að yfirfara þýðingu
 
@@ -140,7 +140,7 @@ Tilbeiðslulög dagsins og lokavers, valin hér, eru send í símann til að spi
 Til að para síma eða spjaldtölvu:
 
 1. Í [Stillingar › Símar og spjaldtölvur](app:settings#phones-and-tablets), smelltu á **Sýna parunarkóða**.
-2. Í símaforritinu, farðu í ☰ › Settings › Sync, ýttu á **Pair with your computer** og sláðu inn kóðann.
+2. Í símaforritinu, farðu í ☰ › Stillingar › Samstilling, ýttu á **Para við tölvuna þína** og sláðu inn kóðann.
 
 - Kóðinn virkar í 2 mínútur, á meðan Stillingar eru opnar. Ef hann er sleginn rangt inn fimm sinnum hættir hann að virka: sýndu nýjan.
 - Þar til tæki hefur verið parað eða kóði er sýndur hlustar þessi tölva alls ekki eftir símum.

@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Značajke
 
@@ -99,7 +99,7 @@ Na Windowsima radi jednako, osim ovoga:
 - Promjena jezika prebacuje i zadani prijevod na najkorišteniju Bibliju tog jezika, ako je tvoja knjižnica ima.
 - العربية (arapski), עברית (hebrejski) i ܣܘܪܝܝܐ (sirski) čitaju se zdesna nalijevo: cijeli se raspored zrcali, a svaka Biblija zadržava vlastiti smjer.
 - Osim zadane Biblije, jezik sučelja ne mijenja ništa drugo. Biblije, komentari i tvoj dnevnik ostaju na svojim jezicima, a ono što pišeš nikad se ne prevodi.
-- I vodiči pomoći prikazuju se na jeziku sučelja. Izbornik aplikacije na Macu i aplikacija na telefonu zasad su na engleskom.
+- Vodiči pomoći i aplikacija na telefonu također se prikazuju na jeziku sučelja; aplikacija na telefonu slijedi jezik samog telefona dok u njezinim Postavkama ne odabereš drugi. Izbornik aplikacije na Macu zasad je na engleskom.
 
 ## Pomozi provjeriti prijevod
 
@@ -140,7 +140,7 @@ Današnje pjesme za štovanje i završni redak, odabrani ovdje, šalju se na tel
 Za uparivanje telefona ili tableta:
 
 1. U [Postavke › Telefoni i tableti](app:settings#phones-and-tablets) klikni **Prikaži kôd za uparivanje**.
-2. U aplikaciji na telefonu idi na ☰ › Settings › Sync, dodirni **Pair with your computer** (Upari s računalom) i upiši kôd.
+2. U aplikaciji na telefonu idi na ☰ › Postavke › Sinkronizacija, dodirni **Upari sa svojim računalom** i upiši kôd.
 
 - Kôd radi 2 minute, dok su Postavke otvorene. Ako se pet puta pogrešno upiše, prestaje raditi: prikaži novi.
 - Dok uređaj nije uparen ili se ne prikazuje kôd, ovo računalo uopće ne osluškuje telefone.

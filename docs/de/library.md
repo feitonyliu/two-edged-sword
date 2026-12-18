@@ -146,10 +146,10 @@ Die Formate von e-Sword für Windows (`.bblx`, `.cmtx` usw.), EPUB und SWORD-Mod
 
 Drücken Sie dann **Neu einlesen**.
 
-Auf einem Handy oder Tablet öffnen Sie ☰ › Library (die Handy-App ist englisch):
+Auf einem Handy oder Tablet öffnen Sie ☰ › Bibliothek:
 
-- **To download** listet weitere Module auf: Tippen Sie auf die Download-Schaltfläche neben einem.
-- **Add from Files** fügt eine Moduldatei hinzu, die Sie auf dem Gerät haben.
+- **Zum Herunterladen** listet weitere Module auf: Tippen Sie auf die Download-Schaltfläche neben einem.
+- **Aus Dateien hinzufügen** fügt eine Moduldatei hinzu, die Sie auf dem Gerät haben.
 - Der Papierkorb neben einem Modul, das Sie heruntergeladen oder hinzugefügt haben, entfernt es.
 
 ## Module erstellen

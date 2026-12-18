@@ -146,10 +146,10 @@ Aplikasi tidak membaca format e-Sword untuk Windows (`.bblx`, `.cmtx`, dan seter
 
 Lalu tekan **Pindai ulang**.
 
-Di ponsel atau tablet, buka ☰ › Library:
+Di ponsel atau tablet, buka ☰ › Pustaka:
 
-- **To download** mendaftarkan lebih banyak modul: ketuk tombol unduh di samping salah satunya.
-- **Add from Files** menambahkan file modul yang ada di perangkat.
+- **Untuk diunduh** mendaftarkan lebih banyak modul: ketuk tombol unduh di samping salah satunya.
+- **Tambah dari Files** menambahkan file modul yang ada di perangkat.
 - Ikon tempat sampah di samping modul yang Anda unduh atau tambahkan menghapusnya.
 
 ## Membuat modul

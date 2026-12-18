@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Funktioner
 
@@ -99,7 +99,7 @@ Det virker på samme måde på Windows, bortset fra:
 - Når du skifter sprog, skifter standardoversættelsen også til sprogets mest brugte bibel, hvis dit bibliotek har en.
 - العربية (arabisk), עברית (hebraisk) og ܣܘܪܝܝܐ (syrisk) læses fra højre mod venstre: hele layoutet spejles, mens hver bibel beholder sin egen retning.
 - Ud over standardbiblen ændrer brugerfladens sprog intet andet. Bibler, kommentarer og din dagbog forbliver på deres egne sprog, og det, du skriver, bliver aldrig oversat.
-- Hjælpevejledningerne vises også på brugerfladens sprog. Macens appmenu og telefonappen er på engelsk indtil videre.
+- Hjælpevejledningerne og telefonappen vises også på brugerfladens sprog; telefonappen følger telefonens eget sprog, indtil du vælger et andet i dens Indstillinger. Macens appmenu er på engelsk indtil videre.
 
 ## Hjælp med at tjekke en oversættelse
 
@@ -140,7 +140,7 @@ Dagens tilbedelsessange og afsluttende vers, valgt her, sendes til telefonen, s�
 Sådan parrer du en telefon eller tablet:
 
 1. I [Indstillinger › Telefoner og tablets](app:settings#phones-and-tablets) klikker du på **Vis en parringskode**.
-2. I telefonappen går du til ☰ › Settings › Sync, trykker på **Pair with your computer** og indtaster koden.
+2. I telefonappen går du til ☰ › Indstillinger › Synkronisering, trykker på **Kobl sammen med din computer** og indtaster koden.
 
 - Koden virker i 2 minutter, mens Indstillinger er åben. Indtastes den forkert fem gange, holder den op med at virke: vis en ny.
 - Indtil en enhed er parret, eller en kode vises, lytter denne computer slet ikke efter telefoner.

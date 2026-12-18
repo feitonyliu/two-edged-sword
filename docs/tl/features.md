@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Mga Feature
 
@@ -99,7 +99,7 @@ Pareho itong gumagana sa Windows, maliban sa:
 - Kapag nagpalit ng wika, napapalitan din ang default na salin ng pinakaginagamit na Bibliya sa wikang iyon, kung mayroon nito ang inyong aklatan.
 - Ang العربية (Arabe), עברית (Hebreo) at ܣܘܪܝܝܐ (Siriaco) ay binabasa mula kanan pakaliwa: nababaligtad ang buong layout, habang pinananatili ng bawat Bibliya ang sarili nitong direksyon.
 - Maliban sa default na Bibliya, wala nang ibang binabago ang wika ng interface. Nananatili sa sarili nilang wika ang mga Bibliya, komentaryo at ang inyong journal, at hindi kailanman isinasalin ang inyong isinusulat.
-- Ipinapakita rin sa wika ng interface ang mga gabay ng tulong. Nasa Ingles muna ang app menu ng Mac at ang phone app.
+- Ipinapakita rin sa wika ng interface ang mga gabay ng tulong at ang phone app; sinusunod ng phone app ang sariling wika ng telepono hanggang pumili kayo ng iba sa Mga Setting nito. Nasa Ingles muna ang app menu ng Mac.
 
 ## Tumulong suriin ang isang salin
 
@@ -140,7 +140,7 @@ Ang mga kanta ng pagsamba at panghuling talata ngayong araw, na pinili dito, ay 
 Para mag-pair ng telepono o tablet:
 
 1. Sa [Mga Setting › Mga telepono at tablet](app:settings#phones-and-tablets), i-click ang **Magpakita ng pairing code**.
-2. Sa phone app, pumunta sa ☰ › Settings › Sync, i-tap ang **Pair with your computer**, at ipasok ang code.
+2. Sa phone app, pumunta sa ☰ › Mga Setting › Sync, i-tap ang **I-pair sa inyong computer**, at ipasok ang code.
 
 - Gumagana ang code sa loob ng 2 minuto, habang bukas ang Mga Setting. Kapag limang beses na maling naipasok, hihinto ito sa paggana: magpakita ng bago.
 - Hangga't walang naka-pair na device o walang ipinapakitang code, hindi talaga nakikinig ang computer na ito para sa mga telepono.

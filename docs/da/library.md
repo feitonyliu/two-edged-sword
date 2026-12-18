@@ -146,10 +146,10 @@ Den læser ikke e-Sword til Windows' formater (`.bblx`, `.cmtx` osv.), EPUB elle
 
 Tryk derefter på **Skan igen**.
 
-På en telefon eller tablet åbner du ☰ › Library (telefonappen er på engelsk):
+På en telefon eller tablet åbner du ☰ › Bibliotek:
 
-- **To download** viser flere moduler: tryk på downloadknappen ved et af dem.
-- **Add from Files** tilføjer en modulfil, du har på enheden.
+- **Til download** viser flere moduler: tryk på downloadknappen ved et af dem.
+- **Tilføj fra Filer** tilføjer en modulfil, du har på enheden.
 - Skraldespanden ved et modul, du har downloadet eller tilføjet, fjerner det.
 
 ## Byg moduler

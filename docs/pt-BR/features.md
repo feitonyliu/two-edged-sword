@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Recursos
 
@@ -99,7 +99,7 @@ Funciona do mesmo jeito no Windows, exceto:
 - Mudar o idioma também muda a tradução padrão para a Bíblia mais usada nesse idioma, quando a sua biblioteca tem uma.
 - العربية (árabe), עברית (hebraico) e ܣܘܪܝܝܐ (siríaco) são lidos da direita para a esquerda: todo o layout é espelhado, enquanto cada Bíblia mantém a própria direção.
 - Além da Bíblia padrão, o idioma da interface não muda mais nada. Bíblias, comentários e o seu diário continuam nos próprios idiomas, e o que você escreve nunca é traduzido.
-- Os guias de ajuda também aparecem no idioma da interface. O menu do app no Mac e o app do celular estão em inglês por enquanto.
+- Os guias de ajuda e o app do celular também aparecem no idioma da interface; o app do celular segue o idioma do próprio celular até você escolher outro nas Configurações dele. O menu do app no Mac está em inglês por enquanto.
 
 ## Ajude a revisar uma tradução
 
@@ -140,7 +140,7 @@ As músicas de adoração e o versículo final do dia, escolhidos aqui, são env
 Para parear um celular ou tablet:
 
 1. Em [Configurações › Celulares e tablets](app:settings#phones-and-tablets), clique em **Mostrar um código de pareamento**.
-2. No app do celular, vá a ☰ › Settings › Sync, toque em **Pair with your computer** e digite o código.
+2. No app do celular, vá a ☰ › Configurações › Sincronização, toque em **Parear com o seu computador** e digite o código.
 
 - O código funciona por 2 minutos, enquanto as Configurações estiverem abertas. Se for digitado errado cinco vezes, ele deixa de funcionar: mostre um novo.
 - Enquanto nenhum aparelho estiver pareado nem houver um código na tela, este computador não fica escutando celulares.

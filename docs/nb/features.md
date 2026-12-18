@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Funksjoner
 
@@ -99,7 +99,7 @@ Appen fungerer likt på Windows, bortsett fra:
 - Bytter du språk, bytter også standardoversettelsen til den mest brukte bibelen på det språket, når biblioteket ditt har en.
 - العربية (arabisk), עברית (hebraisk) og ܣܘܪܝܝܐ (syrisk) leses fra høyre til venstre: hele oppsettet speilvendes, mens hver bibel beholder sin egen retning.
 - Utover standardbibelen endrer grensesnittspråket ingenting annet. Bibler, kommentarer og dagboken din forblir på sine egne språk, og det du skriver, blir aldri oversatt.
-- Hjelpeveiledningene vises også på grensesnittspråket. Appmenyen på Mac og telefonappen er på engelsk foreløpig.
+- Hjelpeveiledningene og telefonappen vises også på grensesnittspråket; telefonappen følger telefonens eget språk til du velger et annet i Innstillinger i appen. Appmenyen på Mac er på engelsk foreløpig.
 
 ## Hjelp til med å sjekke en oversettelse
 
@@ -140,7 +140,7 @@ Dagens tilbedelsessanger og avsluttende vers, valgt her, sendes til telefonen fo
 Slik kobler du til en telefon eller et nettbrett:
 
 1. I [Innstillinger › Telefoner og nettbrett](app:settings#phones-and-tablets) klikker du **Vis en koblingskode**.
-2. I telefonappen går du til ☰ › Settings › Sync, trykker **Pair with your computer** og skriver inn koden.
+2. I telefonappen går du til ☰ › Innstillinger › Synkronisering, trykker **Koble til datamaskinen din** og skriver inn koden.
 
 - Koden er gyldig i 2 minutter, så lenge Innstillinger er åpent. Skrives den feil fem ganger, slutter den å virke: vis en ny.
 - Før en enhet er koblet til eller en kode vises, lytter ikke denne datamaskinen etter telefoner i det hele tatt.

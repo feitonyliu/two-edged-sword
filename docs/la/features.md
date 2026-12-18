@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Facultates
 
@@ -99,7 +99,7 @@ In Windows eodem modo operatur, nisi quod:
 - Lingua mutata etiam translationem praefinitam ad Bibliam in ea lingua maxime usitatam mutat, si bibliotheca tua unam habet.
 - العربية (Arabica), עברית (Hebraica) et ܣܘܪܝܝܐ (Syriaca) a dextra ad sinistram leguntur: tota dispositio invertitur, dum quaeque Biblia suam directionem servat.
 - Praeter Bibliam praefinitam, lingua interfaciei nihil aliud mutat. Bibliae, commentarii et ephemeris tua in suis linguis manent, et scripta tua numquam vertuntur.
-- Duces auxilii quoque lingua interfaciei ostenduntur. Menu applicationis in Mac et applicatio telephonica nunc Anglice sunt.
+- Duces auxilii et applicatio telephonica quoque lingua interfaciei ostenduntur; applicatio telephonica linguam telephoni ipsius sequitur donec aliam in Optionibus eius eligis. Menu applicationis in Mac nunc Anglice est.
 
 ## Adiuva translationem recognoscere
 
@@ -140,7 +140,7 @@ Cantica adorationis hodierna et versus claudens, hic electa, ad telephonum mittu
 Ut telephonum aut tabulam copules:
 
 1. In [Optiones › Telephona et tabulae](app:settings#phones-and-tablets), preme **Ostende codicem copulae**.
-2. In applicatione telephonica, vade ad ☰ › Settings › Sync, tange **Pair with your computer**, et codicem inscribe.
+2. In applicatione telephonica, vade ad ☰ › Optiones › Synchronia, tange **Copula cum computatrali tuo**, et codicem inscribe.
 
 - Codex per 2 minuta valet, dum Optiones apertae sunt. Si quinquies perperam inscribitur, valere desinit: novum ostende.
 - Donec instrumentum copulatum est aut codex ostenditur, hoc computatrale telephona omnino non auscultat.

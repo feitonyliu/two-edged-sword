@@ -146,10 +146,10 @@ Nuk lexon formatet e e-Sword për Windows (`.bblx`, `.cmtx` e kështu me radhë)
 
 Pastaj shtypni **Riskano**.
 
-Në telefon ose tablet, hapni ☰ › Library:
+Në telefon ose tablet, hapni ☰ › Libraria:
 
-- **To download** rendit më shumë module: prekni butonin e shkarkimit pranë njërit.
-- **Add from Files** shton një skedar moduli që keni në pajisje.
+- **Për t'u shkarkuar** rendit më shumë module: prekni butonin e shkarkimit pranë njërit.
+- **Shto nga Files** shton një skedar moduli që keni në pajisje.
 - Koshi pranë një moduli që keni shkarkuar ose shtuar e heq atë.
 
 ## Ndërtimi i moduleve

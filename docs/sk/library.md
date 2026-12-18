@@ -146,10 +146,10 @@ Nečíta formáty e-Sword pre Windows (`.bblx`, `.cmtx` a podobne), EPUB ani mod
 
 Potom stlač **Znova naskenovať**.
 
-V telefóne alebo tablete otvor ☰ › Library:
+V telefóne alebo tablete otvor ☰ › Knižnica:
 
-- **To download** uvádza ďalšie moduly: ťukni na tlačidlo stiahnutia vedľa niektorého.
-- **Add from Files** pridá súbor modulu, ktorý máš v zariadení.
+- **Na stiahnutie** uvádza ďalšie moduly: ťukni na tlačidlo stiahnutia vedľa niektorého.
+- **Pridať zo Súborov** pridá súbor modulu, ktorý máš v zariadení.
 - Kôš vedľa modulu, ktorý si stiahol alebo pridal, ho odstráni.
 
 ## Vytváranie modulov

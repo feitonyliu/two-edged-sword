@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Fonctionnalités
 
@@ -99,7 +99,7 @@ Tout fonctionne de la même façon sous Windows, sauf :
 - Changer de langue fait aussi passer la traduction par défaut à la Bible la plus utilisée dans cette langue, si votre bibliothèque en contient une.
 - العربية (arabe), עברית (hébreu) et ܣܘܪܝܝܐ (syriaque) se lisent de droite à gauche : toute la mise en page s'inverse, tandis que chaque Bible garde son propre sens.
 - En dehors de la Bible par défaut, la langue de l'interface ne change rien d'autre. Les Bibles, les commentaires et votre journal restent dans leur propre langue, et ce que vous écrivez n'est jamais traduit.
-- Les guides d'aide s'affichent eux aussi dans la langue de l'interface. Le menu de l'application sur Mac et l'application pour téléphone sont en anglais pour l'instant.
+- Les guides d'aide et l'application pour téléphone s'affichent eux aussi dans la langue de l'interface ; l'application pour téléphone suit la langue du téléphone jusqu'à ce que vous en choisissiez une autre dans ses Réglages. Le menu de l'application sur Mac est en anglais pour l'instant.
 
 ## Aider à vérifier une traduction
 
@@ -140,7 +140,7 @@ Les chants d'adoration et le verset de clôture du jour, choisis ici, sont envoy
 Pour associer un téléphone ou une tablette :
 
 1. Dans [Réglages › Téléphones et tablettes](app:settings#phones-and-tablets), cliquez sur **Afficher un code d'association**.
-2. Dans l'application du téléphone, allez dans ☰ › Settings › Sync, touchez **Pair with your computer** et saisissez le code.
+2. Dans l'application du téléphone, allez dans ☰ › Réglages › Synchronisation, touchez **Associer à votre ordinateur** et saisissez le code.
 
 - Le code fonctionne pendant 2 minutes, tant que les Réglages sont ouverts. Après cinq saisies erronées, il ne fonctionne plus : affichez-en un nouveau.
 - Tant qu'aucun appareil n'est associé et qu'aucun code n'est affiché, cet ordinateur n'écoute pas du tout les téléphones.

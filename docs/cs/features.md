@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Funkce
 
@@ -99,7 +99,7 @@ Ve Windows vše funguje stejně, až na tyto rozdíly:
 - Změna jazyka přepne i výchozí překlad na nejpoužívanější Bibli daného jazyka, pokud ji ve své knihovně máte.
 - العربية (arabština), עברית (hebrejština) a ܣܘܪܝܝܐ (syrština) se čtou zprava doleva: celé rozvržení se zrcadlově otočí, každá Bible si však ponechá svůj směr.
 - Kromě výchozí Bible jazyk rozhraní nic jiného nemění. Bible, komentáře i váš deník zůstávají ve svých jazycích a to, co píšete, se nikdy nepřekládá.
-- Průvodci nápovědy se také zobrazují v jazyce rozhraní. Nabídka aplikace na Macu a aplikace pro telefon jsou zatím anglicky.
+- Průvodci nápovědy i aplikace pro telefon se také zobrazují v jazyce rozhraní; aplikace pro telefon se řídí jazykem telefonu, dokud v jejím Nastavení nevyberete jiný. Nabídka aplikace na Macu je zatím anglicky.
 
 ## Pomozte zkontrolovat překlad
 
@@ -140,7 +140,7 @@ Dnešní písně uctívání a závěrečný verš, vybrané zde, se posílají 
 Spárování telefonu nebo tabletu:
 
 1. V [Nastavení › Telefony a tablety](app:settings#phones-and-tablets) klikněte na **Zobrazit párovací kód**.
-2. V aplikaci pro telefon přejděte do ☰ › Settings › Sync, klepněte na **Pair with your computer** a zadejte kód.
+2. V aplikaci pro telefon přejděte do ☰ › Nastavení › Synchronizace, klepněte na **Spárovat s počítačem** a zadejte kód.
 
 - Kód platí 2 minuty, dokud je Nastavení otevřené. Po pěti chybných zadáních přestane fungovat: zobrazte nový.
 - Dokud není žádné zařízení spárované nebo se nezobrazuje kód, tento počítač telefonům vůbec nenaslouchá.

@@ -146,10 +146,10 @@ Nie czyta formatów e-Sword dla Windows (`.bblx`, `.cmtx` itd.), EPUB ani moduł
 
 Potem naciśnij **Skanuj ponownie**.
 
-Na telefonie lub tablecie otwórz ☰ › Library:
+Na telefonie lub tablecie otwórz ☰ › Biblioteka:
 
-- **To download** wymienia więcej modułów: stuknij przycisk pobierania obok jednego z nich.
-- **Add from Files** dodaje plik modułu, który masz na urządzeniu.
+- **Do pobrania** wymienia więcej modułów: stuknij przycisk pobierania obok jednego z nich.
+- **Dodaj z Plików** dodaje plik modułu, który masz na urządzeniu.
 - Kosz obok pobranego lub dodanego modułu go usuwa.
 
 ## Budowanie modułów

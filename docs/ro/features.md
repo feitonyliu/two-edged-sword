@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Funcții
 
@@ -99,7 +99,7 @@ Funcționează la fel pe Windows, cu excepția:
 - Schimbarea limbii comută și traducerea implicită la Biblia cea mai folosită în acea limbă, dacă biblioteca dumneavoastră are una.
 - العربية (araba), עברית (ebraica) și ܣܘܪܝܝܐ (siriaca) se citesc de la dreapta la stânga: tot aspectul se oglindește, iar fiecare Biblie își păstrează propria direcție.
 - În afară de Biblia implicită, limba interfeței nu schimbă nimic altceva. Bibliile, comentariile și jurnalul rămân în limbile lor, iar ce scrieți nu este niciodată tradus.
-- Ghidurile de ajutor apar și ele în limba interfeței. Meniul aplicației pe Mac și aplicația pentru telefon sunt deocamdată în engleză.
+- Ghidurile de ajutor și aplicația pentru telefon apar și ele în limba interfeței; aplicația pentru telefon urmează limba telefonului până când alegeți alta în Setările ei. Meniul aplicației pe Mac este deocamdată în engleză.
 
 ## Ajutați la verificarea unei traduceri
 
@@ -140,7 +140,7 @@ Cântecele de închinare și versetul de încheiere de azi, alese aici, sunt tri
 Pentru a asocia un telefon sau o tabletă:
 
 1. În [Setări › Telefoane și tablete](app:settings#phones-and-tablets), faceți clic pe **Arată un cod de asociere**.
-2. În aplicația pentru telefon, mergeți la ☰ › Settings › Sync, atingeți **Pair with your computer** și introduceți codul.
+2. În aplicația pentru telefon, mergeți la ☰ › Setări › Sincronizare, atingeți **Asociați cu calculatorul** și introduceți codul.
 
 - Codul funcționează 2 minute, cât timp Setările sunt deschise. Dacă este introdus greșit de cinci ori, nu mai funcționează: afișați unul nou.
 - Până când un dispozitiv este asociat sau un cod este afișat, acest computer nu ascultă deloc după telefoane.

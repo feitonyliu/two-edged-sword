@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Funzionalità
 
@@ -99,7 +99,7 @@ Su Windows funziona allo stesso modo, tranne che:
 - Cambiare lingua imposta anche come traduzione predefinita la Bibbia più usata in quella lingua, se la tua libreria ne ha una.
 - العربية (arabo), עברית (ebraico) e ܣܘܪܝܝܐ (siriaco) si leggono da destra a sinistra: tutto il layout si rispecchia, mentre ogni Bibbia mantiene la propria direzione.
 - Oltre alla Bibbia predefinita, la lingua dell'interfaccia non cambia nient'altro. Le Bibbie, i commenti e il diario restano nelle loro lingue, e ciò che scrivi non viene mai tradotto.
-- Anche le guide appaiono nella lingua dell'interfaccia. Il menu dell'app su Mac e l'app per telefono per ora sono in inglese.
+- Anche le guide e l'app per telefono appaiono nella lingua dell'interfaccia; l'app per telefono segue la lingua del telefono finché non ne scegli un'altra nelle sue Impostazioni. Il menu dell'app su Mac per ora è in inglese.
 
 ## Aiuta a controllare una traduzione
 
@@ -140,7 +140,7 @@ I canti di adorazione e il versetto finale di oggi, scelti qui, vengono inviati 
 Per abbinare un telefono o un tablet:
 
 1. In [Impostazioni › Telefoni e tablet](app:settings#phones-and-tablets), fai clic su **Mostra un codice di abbinamento**.
-2. Nell'app per telefono, vai in ☰ › Settings › Sync, tocca **Pair with your computer** e inserisci il codice.
+2. Nell'app per telefono, vai in ☰ › Impostazioni › Sincronizzazione, tocca **Abbina al tuo computer** e inserisci il codice.
 
 - Il codice vale 2 minuti, finché le Impostazioni restano aperte. Se viene inserito male cinque volte smette di funzionare: mostrane uno nuovo.
 - Finché nessun dispositivo è abbinato e nessun codice è visualizzato, questo computer non si mette affatto in ascolto dei telefoni.

@@ -146,10 +146,10 @@ See ei loe Windowsi e-Swordi vorminguid (`.bblx`, `.cmtx` jne), EPUB-i ega SWORD
 
 Seejärel vajuta **Skaneeri uuesti**.
 
-Telefonis või tahvelarvutis ava ☰ › Library:
+Telefonis või tahvelarvutis ava ☰ › Raamatukogu:
 
-- **To download** loetleb rohkem mooduleid: puuduta mooduli kõrval olevat allalaadimisnuppu.
-- **Add from Files** lisab moodulifaili, mis on sul seadmes.
+- **Allalaadimiseks** loetleb rohkem mooduleid: puuduta mooduli kõrval olevat allalaadimisnuppu.
+- **Lisa failidest** lisab moodulifaili, mis on sul seadmes.
 - Allalaaditud või lisatud mooduli kõrval olev prügikast eemaldab selle.
 
 ## Moodulite koostamine

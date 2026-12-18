@@ -146,10 +146,10 @@ No lee los formatos de e-Sword para Windows (`.bblx`, `.cmtx`, etc.), EPUB ni m�
 
 Después pulsa **Volver a escanear**.
 
-En un teléfono o tableta, abre ☰ › Library:
+En un teléfono o tableta, abre ☰ › Biblioteca:
 
-- **To download** enumera más módulos: toca el botón de descarga junto a uno.
-- **Add from Files** añade un archivo de módulo que tengas en el dispositivo.
+- **Para descargar** enumera más módulos: toca el botón de descarga junto a uno.
+- **Añadir desde Archivos** añade un archivo de módulo que tengas en el dispositivo.
 - La papelera junto a un módulo que descargaste o añadiste lo quita.
 
 ## Crear módulos

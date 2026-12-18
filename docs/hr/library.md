@@ -146,10 +146,10 @@ Ne čita formate e-Sworda za Windows (`.bblx`, `.cmtx` i tako dalje), EPUB ni SW
 
 Zatim pritisni **Ponovno skeniraj**.
 
-Na telefonu ili tabletu otvori ☰ › Library:
+Na telefonu ili tabletu otvori ☰ › Knjižnica:
 
-- **To download** (Za preuzimanje) navodi još modula: dodirni gumb za preuzimanje pokraj jednog.
-- **Add from Files** (Dodaj iz Datoteka) dodaje datoteku modula koju imaš na uređaju.
+- **Za preuzimanje** (Za preuzimanje) navodi još modula: dodirni gumb za preuzimanje pokraj jednog.
+- **Dodaj iz Datoteka** (Dodaj iz Datoteka) dodaje datoteku modula koju imaš na uređaju.
 - Kanta pokraj modula koji si preuzeo ili dodao uklanja ga.
 
 ## Izrada modula

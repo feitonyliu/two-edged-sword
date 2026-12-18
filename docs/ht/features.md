@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Fonksyonalite
 
@@ -99,7 +99,7 @@ Li mache menm jan sou Windows, eksepte:
 - Lè ou chanje lang, tradiksyon default la chanje tou pou Bib yo plis itilize nan lang sa a, si bibliyotèk ou genyen l.
 - العربية (arab), עברית (ebre) ak ܣܘܪܝܝܐ (siryak) li de dwat a goch: tout paj la vire nan glas, men chak Bib kenbe pwòp direksyon li.
 - Apa Bib default la, lang entèfas la pa chanje anyen lòt. Bib, kòmantè ak jounal ou rete nan pwòp lang yo, e yo pa janm tradwi sa ou ekri.
-- Gid èd yo parèt nan lang entèfas la tou. Meni aplikasyon Mac la ak aplikasyon telefòn nan an angle pou kounye a.
+- Gid èd yo ak aplikasyon telefòn nan parèt nan lang entèfas la tou; aplikasyon telefòn nan swiv pwòp lang telefòn nan jiskaske ou chwazi yon lòt nan Paramèt li. Meni aplikasyon Mac la an angle pou kounye a.
 
 ## Ede verifye yon tradiksyon
 
@@ -140,7 +140,7 @@ Chante adorasyon ak vèsè fèmti jodi a, ki chwazi isit la, ale sou telefòn na
 Pou konekte yon telefòn oswa yon tablèt:
 
 1. Nan [Paramèt › Telefòn ak tablèt](app:settings#phones-and-tablets), klike sou **Montre yon kòd pè**.
-2. Nan aplikasyon telefòn nan, ale nan ☰ › Settings › Sync, tape sou **Pair with your computer**, epi antre kòd la.
+2. Nan aplikasyon telefòn nan, ale nan ☰ › Paramèt › Senkronizasyon, tape sou **Pè ak òdinatè ou**, epi antre kòd la.
 
 - Kòd la mache pandan 2 minit, toutotan Paramèt louvri. Si yo antre l mal senk fwa, li sispann mache: montre yon lòt.
 - Toutotan pa gen okenn aparèy ki konekte oswa okenn kòd ki parèt, òdinatè sa a pa koute telefòn ditou.

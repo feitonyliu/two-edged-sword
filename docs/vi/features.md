@@ -1,4 +1,4 @@
-<!-- source: features.md f4dde5d962b0 -->
+<!-- source: features.md 0b09581db77f -->
 
 # Tính năng
 
@@ -99,7 +99,7 @@ Nếu lỡ từ chối điều gì, bạn có thể cho phép lại trong System
 - Đổi ngôn ngữ cũng chuyển bản dịch mặc định sang bản Kinh Thánh được dùng nhiều nhất của ngôn ngữ đó, nếu thư viện của bạn có.
 - العربية (tiếng Ả Rập), עברית (tiếng Hê-bơ-rơ) và ܣܘܪܝܝܐ (tiếng Syriac) được đọc từ phải sang trái: toàn bộ bố cục được lật ngược, còn mỗi bản Kinh Thánh vẫn giữ chiều viết riêng.
 - Ngoài bản Kinh Thánh mặc định, ngôn ngữ giao diện không thay đổi gì khác. Kinh Thánh, sách chú giải và nhật ký của bạn vẫn giữ ngôn ngữ của chúng, và bài viết của bạn không bao giờ bị dịch.
-- Các hướng dẫn trợ giúp cũng hiển thị theo ngôn ngữ giao diện. Menu ứng dụng trên máy Mac và ứng dụng điện thoại hiện vẫn bằng tiếng Anh.
+- Các hướng dẫn trợ giúp và ứng dụng điện thoại cũng hiển thị theo ngôn ngữ giao diện; ứng dụng điện thoại theo ngôn ngữ của điện thoại cho đến khi bạn chọn ngôn ngữ khác trong Cài đặt của ứng dụng. Menu ứng dụng trên máy Mac hiện vẫn bằng tiếng Anh.
 
 ## Giúp kiểm tra một bản dịch
 
@@ -140,7 +140,7 @@ Các bài hát thờ phượng và câu kết của hôm nay, được chọn �
 Để ghép nối điện thoại hoặc máy tính bảng:
 
 1. Trong [Cài đặt › Điện thoại và máy tính bảng](app:settings#phones-and-tablets), bấm **Hiển thị mã ghép nối**.
-2. Trong ứng dụng điện thoại, vào ☰ › Settings › Sync, chạm **Pair with your computer**, rồi nhập mã.
+2. Trong ứng dụng điện thoại, vào ☰ › Cài đặt › Đồng bộ, chạm **Ghép nối với máy tính của bạn**, rồi nhập mã.
 
 - Mã có hiệu lực trong 2 phút, khi Cài đặt đang mở. Nếu nhập sai năm lần, mã sẽ ngừng hoạt động: hãy hiển thị mã mới.
 - Cho đến khi một thiết bị được ghép nối hoặc đang có mã hiển thị, máy tính này hoàn toàn không lắng nghe điện thoại.
