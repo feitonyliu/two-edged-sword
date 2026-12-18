@@ -578,7 +578,7 @@ const bg: Record<keyof typeof en, Entry> = {
   "Lyrics saved with the song in Music": "Текст, запазен с песента в Music",
   "Lyrics · {artist}": "Текст · {artist}",
   Macedonian: "македонски",
-  "Majority Text": "Большинствен текст",
+  "Majority Text": "Текст на мнозинството",
   "Make a category for each part of your life, then add the people and needs you pray for under it.":
     "Създайте категория за всяка област от живота си и добавете под нея хората и нуждите, за които се молите.",
   "Make a plan": "Създай план",
@@ -1564,7 +1564,7 @@ const bg: Record<keyof typeof en, Entry> = {
   "In the KJV's line through the ASV, but translated from the modern critical Greek text rather than the Textus Receptus.":
     "В редицата на KJV през ASV, но преведена от съвременния критичен гръцки текст, а не от Textus Receptus.",
   "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
-    "ASV, ревизирана на съвременен английски и предоставена като обществено достояние; Новият ѝ Завет следва Majority Text.",
+    "ASV, ревизирана на съвременен английски и предоставена като обществено достояние; Новият ѝ Завет следва Текста на мнозинството.",
   "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.":
     "Съвременен потомък на KJV през ASV, свободен за копиране, както е KJV.",
   "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
@@ -1630,7 +1630,7 @@ const bg: Record<keyof typeof en, Entry> = {
   "The Authorised Version of the Church of England. The text read today is Benjamin Blayney's Oxford edition of 1769, which modernised the 1611's spelling and corrected its printing errors.":
     "Authorised Version на Англиканската църква. Текстът, който се чете днес, е оксфордското издание на Benjamin Blayney от 1769 г., което осъвременява правописа на изданието от 1611 г. и поправя печатните му грешки.",
   "Textus Receptus, the Greek the KJV follows": "Textus Receptus, гръцкият текст, който KJV следва",
-  "Majority Text, the Greek as most manuscripts give it": "Majority Text, гръцкият текст, както го дават повечето ръкописи",
+  "Majority Text, the Greek as most manuscripts give it": "Текстът на мнозинството, гръцкият текст, както го дават повечето ръкописи",
   "the modern critical text, from the oldest manuscripts": "съвременният критичен текст, по най-старите ръкописи",
   "2010 on": "от 2010",
   "{n} from {source}": "{n} от {source}",
