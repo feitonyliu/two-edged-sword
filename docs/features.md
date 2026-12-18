@@ -178,4 +178,4 @@ The app's fonts are under the SIL Open Font License.
 
 Thanks to Rick Meyers for e-Sword ([Thanks to e-Sword](library.md#thanks-to-e-sword)).
 
-Thanks to Tony Liu ([feitonyliu](https://github.com/feitonyliu)) for the app's translations into 55 languages and its natural offline voices in ten languages, Hebrew and Greek among them.
+Thanks to Tony Liu ([feitonyliu](https://github.com/feitonyliu)) for the app's translations into 55 languages and its natural offline voices in ten languages.
