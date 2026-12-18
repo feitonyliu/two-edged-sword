@@ -444,10 +444,11 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
       api.ttsSpeak(g, prefix + spoken, v, settings.current.rate).catch(() => {
         if (g === gen.current) stop();
       });
-      // The next two verses (or a book's, devotional's or entry's paragraphs), made while this one
+      // The next four verses (or a book's, devotional's or entry's paragraphs), made while this one
       // plays: a neural voice takes seconds to say one, and without this the pause between them is
-      // that waiting. Two, so a long one after a short one has both their times.
-      for (const nx of [vs[i + 1], vs[i + 2]]) {
+      // that waiting. Four, as at a faster speed it makes speech barely faster than it plays, and
+      // a long paragraph after short ones needs the lead they built.
+      for (const nx of vs.slice(i + 1, i + 5)) {
         if (!nx || (!s.doc && to && nx.v > to)) break;
         const ntext = s.doc ? plainText(nx.text) : speechText(nx.text);
         const nv = voiceFor(ntext, latin);

@@ -1007,15 +1007,16 @@ pub fn neural_remove(app: AppHandle, id: String) {
 /// clause's mark and the space that follows (a comma only once the piece is long enough not to
 /// sound clipped). As (start, end) byte ranges covering the whole text, each with the pause that
 /// follows it in seconds.
-fn pieces(text: &str) -> Vec<(usize, usize, f32)> {
+fn pieces(text: &str, clauses: bool) -> Vec<(usize, usize, f32)> {
     let mut out = Vec::new();
     let mut start = 0;
     let mut chars = text.char_indices().peekable();
     while let Some((i, c)) = chars.next() {
         let end = i + c.len_utf8();
         let next_space = chars.peek().is_some_and(|&(_, n)| n.is_whitespace());
-        let full = matches!(c, '.' | '!' | '?' | ';' | ':' | '·' | '׃' | '։' | '。' | '；' | '：' | '？' | '！');
-        let comma = matches!(c, ',' | '،' | '，') && text[start..end].chars().count() >= 24;
+        let sentence = matches!(c, '.' | '!' | '?' | '׃' | '։' | '。' | '？' | '！');
+        let full = sentence || (clauses && matches!(c, ';' | ':' | '·' | '；' | '：'));
+        let comma = clauses && matches!(c, ',' | '،' | '，') && text[start..end].chars().count() >= 24;
         let has_words = text[start..end].chars().any(char::is_alphanumeric); // not a lone "..."
         if (full || comma) && next_space && has_words && text[end..].trim().chars().count() >= 12 {
             out.push((start, end, if full { 0.28 } else { 0.14 }));
@@ -1043,10 +1044,11 @@ struct Slot {
 }
 
 impl Slot {
-    /// `cut`: in clause-sized pieces, for a verse wanted before it could be made whole; else whole,
-    /// as a voice says a clause made alone as if it ended a sentence.
-    fn new(app: AppHandle, model: &'static Model, text: String, sid: i32, rate: f64, cut: bool) -> Arc<Slot> {
-        let cuts = if cut { pieces(&text) } else { vec![(0, text.len(), 0.0)] };
+    /// `clauses`: in clause-sized pieces, for a verse wanted before it could be made whole; else in
+    /// sentences, where the voice pauses anyway (a clause made alone it says as if it ended one),
+    /// so a long paragraph can still start before all of it is made.
+    fn new(app: AppHandle, model: &'static Model, text: String, sid: i32, rate: f64, clauses: bool) -> Arc<Slot> {
+        let cuts = pieces(&text, clauses);
         Arc::new(Slot {
             app,
             model,
@@ -1073,7 +1075,7 @@ impl Slot {
 /// at a time, so a verse being read never waits behind the next one's pieces.
 static QUEUE: Mutex<std::collections::VecDeque<Arc<Slot>>> = Mutex::new(std::collections::VecDeque::new());
 static QUEUED: std::sync::Condvar = std::sync::Condvar::new();
-/// The verses asked for ahead (the next two), and the verse being read.
+/// The verses asked for ahead (the next four), and the verse being read.
 static NEXT: Mutex<Vec<Arc<Slot>>> = Mutex::new(Vec::new());
 static READING: Mutex<Option<Arc<Slot>>> = Mutex::new(None);
 
@@ -1320,8 +1322,8 @@ pub fn neural_warm(app: AppHandle, voice: String) {
 }
 
 /// Make a coming verse now, while the current one plays, so `neural_speak` finds it ready. The
-/// page asks for the next two right after starting this one: a long verse after a short one then
-/// has both their times to be made. It's queued behind the verse being
+/// page asks for the next four right after starting this one: at a faster speed Kokoro makes speech
+/// barely faster than it plays, so the maker needs the lead a deep queue builds up. It's queued behind the verse being
 /// read, so it never takes the engine from that one's pieces.
 #[tauri::command]
 pub fn neural_prepare(app: AppHandle, text: String, voice: String, rate: f64) {
@@ -1330,8 +1332,8 @@ pub fn neural_prepare(app: AppHandle, text: String, voice: String, rate: f64) {
     if next.iter().any(|s| s.is(&text, sid, rate)) {
         return; // already asked for
     }
-    // Two ahead at most: an older one left over is no longer wanted.
-    while next.len() >= 2 {
+    // Four ahead at most: an older one left over is no longer wanted.
+    while next.len() >= 4 {
         next.remove(0).cancel();
     }
     // Cut only while the verse being read is still being made (just after play was pressed): then
@@ -1448,7 +1450,7 @@ mod tests {
 
     #[test]
     fn pieces_cut_at_clauses() {
-        let said = |t: &str| pieces(t).iter().map(|&(a, b, _)| t[a..b].to_string()).collect::<Vec<_>>();
+        let said = |t: &str| pieces(t, true).iter().map(|&(a, b, _)| t[a..b].to_string()).collect::<Vec<_>>();
         // A sentence's end and a long enough clause's comma cut; a short one doesn't.
         assert_eq!(
             said("And God said, Let there be light: and there was light. And God saw the light, that it was good."),
@@ -1456,7 +1458,7 @@ mod tests {
         );
         // Every byte is in exactly one piece, and the last has no pause after it.
         let t = "Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν· καὶ θεὸς ἦν ὁ λόγος.";
-        let p = pieces(t);
+        let p = pieces(t, true);
         assert_eq!(p.first().unwrap().0, 0);
         assert_eq!(p.last().unwrap().1, t.len());
         assert!(p.windows(2).all(|w| w[0].1 == w[1].0));
@@ -1465,6 +1467,10 @@ mod tests {
         assert_eq!(said("Jesus wept."), ["Jesus wept."]);
         assert_eq!(said("He said: Go."), ["He said: Go."]);
         assert_eq!(said("... and the rest of it follows here."), ["... and the rest of it follows here."]);
+        // Made ahead: only at sentences.
+        let t = "And God said, Let there be light: and there was light. And God saw the light.";
+        let s: Vec<_> = pieces(t, false).iter().map(|&(a, b, _)| &t[a..b]).collect();
+        assert_eq!(s, ["And God said, Let there be light: and there was light.", " And God saw the light."]);
     }
     use std::io::{BufRead, BufReader, Write};
     use std::net::TcpListener;
