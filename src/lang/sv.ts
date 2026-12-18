@@ -88,7 +88,7 @@ const sv: Record<keyof typeof en, Entry> = {
   Armenian: "Armeniska",
   Artist: "Artista",
   "As the site made it: click to invert it to look dark": "Som sajten gjorde den: klicka för att invertera den så att den ser mörk ut",
-  Ask: "Ask",
+  Ask: "Fråga",
   "Ask a follow-up…": "Ställ en följdfråga…",
   "Ask about Two-edged Sword": "Fråga om Two-edged Sword",
   "Ask about the KJV's history and sources": "Fråga om KJV:s historia och källor",
@@ -168,8 +168,8 @@ const sv: Record<keyof typeof en, Entry> = {
   "Change them on the Compare screen.": "Ändra dem på skärmen Jämför.",
   "Change…": "Ändra…",
   "Chapter intro": "Kapitelinledning",
-  "Drag to resize the module list": "Drag to resize the module list",
-  "Drag to resize the study pane": "Drag to resize the study pane",
+  "Drag to resize the module list": "Dra för att ändra storlek på modullistan",
+  "Drag to resize the study pane": "Dra för att ändra storlek på studiepanelen",
   Chats: "Chattar",
   "Check for Updates…": "Sök efter uppdateringar…",
   "Check grammar": "Kontrollera grammatiken",
@@ -564,7 +564,7 @@ const sv: Record<keyof typeof en, Entry> = {
   "Listen to this entry (⌘P)": "Lyssna på den här anteckningen (⌘P)",
   "Listen to {book} {chapter} in {bible}": "Lyssna på {book} {chapter} i {bible}",
   "Listen: then click the page where reading should start (⌘P)": "Lyssna: klicka sedan på sidan där läsningen ska börja (⌘P)",
-  Listening: "Lyssna",
+  Listening: "Uppläsning",
   "Loading {title}": "Laddar {title}",
   "Loading {title}…": "Laddar {title}…",
   "Loading…": "Laddar…",
@@ -830,7 +830,7 @@ const sv: Record<keyof typeof en, Entry> = {
   Pronunciations: "Uttal",
   "Psalm {n}": "Psaltaren {n}",
   "Psalm, Proverb and one more": "Psaltare, ordspråk och ett till",
-  "Public domain": "Public domain",
+  "Public domain": "Fri från upphovsrätt",
   Punjabi: "Punjabi",
   Purple: "Lila",
   "Put this in simpler words": "Skriv om detta enklare",
@@ -1671,7 +1671,7 @@ const sv: Record<keyof typeof en, Entry> = {
   "This computer has no Italian voice, so Latin is read in your English voice.":
     "Den här datorn har ingen italiensk röst, så latin läses med din engelska röst.",
   "Or download a natural one under Natural offline voices in Settings › Listening.":
-    "Eller ladda ner en naturlig röst under Naturliga offline-röster i Inställningar › Lyssna.",
+    "Eller ladda ner en naturlig röst under Naturliga offline-röster i Inställningar › Uppläsning.",
 };
 
 export default sv;

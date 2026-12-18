@@ -168,8 +168,8 @@ const vi: Record<keyof typeof en, Entry> = {
   "Change them on the Compare screen.": "Thay đổi chúng trên màn hình So sánh.",
   "Change…": "Thay đổi…",
   "Chapter intro": "Giới thiệu chương",
-  "Drag to resize the module list": "Drag to resize the module list",
-  "Drag to resize the study pane": "Drag to resize the study pane",
+  "Drag to resize the module list": "Kéo để đổi kích thước danh sách module",
+  "Drag to resize the study pane": "Kéo để đổi kích thước khung nghiên cứu",
   Chats: "Các cuộc trò chuyện",
   "Check for Updates…": "Kiểm tra bản cập nhật…",
   "Check grammar": "Kiểm tra ngữ pháp",
@@ -417,7 +417,7 @@ const vi: Record<keyof typeof en, Entry> = {
   "From {source}": "Từ {source}",
   Georgian: "tiếng Gruzia",
   German: "tiếng Đức",
-  "Getting started": "Bắt đầu",
+  "Getting started": "Bắt đầu sử dụng",
   "Getting started walks you through the app a step at a time, beginning with how to find your way around.":
     "Trang Bắt đầu hướng dẫn bạn lần lượt từng bước, bắt đầu với cách làm quen ứng dụng.",
   "Give me a short prayer drawn from this": "Xin cho tôi một lời cầu nguyện ngắn rút ra từ điều này",
@@ -855,7 +855,7 @@ const vi: Record<keyof typeof en, Entry> = {
   "Read the Bible beside the study pane": "Đọc Kinh Thánh bên cạnh khung nghiên cứu",
   "Read through the Bible, a part of it, or a Psalm, a Proverb and one more chapter every day.":
     "Đọc trọn Kinh Thánh, một phần Kinh Thánh, hoặc một Thi Thiên, một Châm Ngôn và một chương nữa mỗi ngày.",
-  "Read today": "Đọc hôm nay",
+  "Read today": "Đã đọc hôm nay",
   "Read today to keep it going": "Hãy đọc hôm nay để duy trì",
   "Read today's readings and devotionals aloud, one after another":
     "Đọc to các phần đọc và bài suy nguyện hôm nay, lần lượt hết phần này đến phần khác",
@@ -1286,7 +1286,7 @@ const vi: Record<keyof typeof en, Entry> = {
   "e.g. jn 3 8 or Rom 8:28-30": "vd: jn 3 8 hoặc Rom 8:28-30",
   "end of ch.": "cuối chương",
   "find a picture": "tìm một hình ảnh",
-  "getting started": "bắt đầu",
+  "getting started": "bắt đầu sử dụng",
   "green and teal": "xanh lá và xanh mòng két",
   help: "trợ giúp",
   in: "trong",

@@ -168,7 +168,7 @@ const sr: Record<keyof typeof en, Entry> = {
   "Change…": "Промени…",
   "Chapter intro": "Увод у поглавље",
   "Drag to resize the module list": "Превуците да промените величину списка модула",
-  "Drag to resize the study pane": "Превуците да промените величину окна за проучавање",
+  "Drag to resize the study pane": "Превуците да промените величину оквира за проучавање",
   Chats: "Ћаскања",
   "Check for Updates…": "Провери ажурирања…",
   "Check grammar": "Провери граматику",
@@ -525,7 +525,7 @@ const sr: Record<keyof typeof en, Entry> = {
   Jul: "јул",
   Jun: "јун",
   "KJV History": "Историја KJV-а",
-  "KJV history": "историја KJV-а",
+  "KJV history": "Историја KJV-а",
   "KJV translates it": "KJV га преводи као",
   Kannada: "канада",
   "Keep my current plan too": "Задржи и мој тренутни план",
@@ -804,7 +804,7 @@ const sr: Record<keyof typeof en, Entry> = {
     "Песме хвале се веселе и славе Бога; песме поклонјења су спорије и тише. Асистент их разликује на основу тога шта зна о свакој песми.",
   "Pray again": "Моли се поново",
   "Pray for…": "Молите се за…",
-  "Pray through": "Премолите",
+  "Pray through": "Моли се редом",
   "Pray through your prayer list": "Премолите своју листу за молитву",
   "Pray through {n} point": { one: "Премолите {n} тачку", few: "Премолите {n} тачке", other: "Премолите {n} тачака" },
   Prayer: "Молитва",
@@ -1028,7 +1028,7 @@ const sr: Record<keyof typeof en, Entry> = {
   Streak: "Низ",
   "Strong's numbers": "Strong-ови бројеви",
   "Strong's {num}": "Strong-ов {num}",
-  "Stuck? Ask for a prompt to start": "Главорез? Затражите смерницу за почетак",
+  "Stuck? Ask for a prompt to start": "Не знате одакле да почнете? Затражите подстицај за почетак",
   "Study pane": "Оквир за проучавање",
   "Study pane (⌘\\)": "Оквир за проучавање (⌘\\)",
   "Study pane: notes, dictionaries and Ask (⌘\\)": "Оквир за проучавање: белешке, речници и Питајте (⌘\\)",
@@ -1457,7 +1457,7 @@ const sr: Record<keyof typeof en, Entry> = {
     "Грчки Стари завет, који су цитирали апостоли. Консултован за тешка хебрејска места.",
   "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
     "Други сведок Старог завета: преводиоци су га проверавали где је хебрејски био нејасан. Нови завет често цитира Стари по његовом изразу, па се цитати у KJV-у понекад разликују од његовог сопственог Старог завета.",
-  "Brenton's English translation (1844).": "Brentonov енглески превод (1844).",
+  "Brenton's English translation (1844).": "Brenton-ов енглески превод (1844).",
   "c. 100–700": "око 100–700",
   "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
     "Арамејске парафразе хебрејског текста које су читане у синагоги; штампане у рабинским Библијама и полиглотама које су преводиоци користили.",
@@ -1489,7 +1489,7 @@ const sr: Record<keyof typeof en, Entry> = {
     "Први објављени грчки Нови завет, по око седам касних византијских рукописа; корен Textus Receptus.",
   "The start of the Greek text the KJV's New Testament follows; readings such as Acts 8:37 and the last verses of Revelation reached the KJV through him.":
     "Почетак грчког текста који следи Нови завет KJV-а; читања као што су Дела 8,37 и последњи стихови Откривења доспела су у KJV преко њега.",
-  "Stephanus' 1550 text, built on Erasmus'.": "Stephanusov текст из 1550, изграђен на Erasmusovom.",
+  "Stephanus' 1550 text, built on Erasmus'.": "Stephanus-ов текст из 1550, изграђен на Erasmus-овом.",
   "Robert Estienne's edition of Erasmus' text with readings from other manuscripts: the Textus Receptus.":
     "Издање Erasmusovog текста које је приредио Robert Estienne, са читањима из других рукописа: Textus Receptus.",
   "His 1550 edition is the form of the Textus Receptus the KJV is most often compared with, and his 1551 edition gave the New Testament the verse numbers the KJV uses.":
@@ -1497,7 +1497,7 @@ const sr: Record<keyof typeof en, Entry> = {
   "Theodore Beza's revisions of the Textus Receptus, the translators' main Greek text.":
     "Ревизије Textus Receptus које је урадио Theodore Beza, главни грчки текст преводилаца.",
   "The Greek text the KJV follows most closely: where Beza differs from Stephanus, the KJV usually goes with Beza.":
-    "Грчки текст који KJV следи најближе: где се Beza разликује од Stephanusa, KJV углавном иде за Bezom.",
+    "Грчки текст који KJV следи најближе: где се Beza разликује од Stephanus-а, KJV углавном иде за Beza-ом.",
   "Scrivener's 1894 reconstruction of the KJV's Greek (shown as variants in TR+, and σ in INT+) follows Beza where the KJV does.":
     "Scrivenerova реконструкција грчког текста KJV-а из 1894 (приказана као варијанте у TR+ и као σ у INT+) следи Bezu тамо где га следи KJV.",
   "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
@@ -1526,7 +1526,7 @@ const sr: Record<keyof typeof en, Entry> = {
     "Прва потпуна штампана енглеска Библија, углавном по Tyndaleu, латинском тексту и Lutheru.",
   "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
     "Дала је KJV-у многе изразе и довршила књиге Старог завета које Tyndale није дочекао да преведе.",
-  "Tyndale's work completed with Coverdale's, by John Rogers.": "Tyndaleovo дело употпуњено Coverdaleovim, од John Rogersa.",
+  "Tyndale's work completed with Coverdale's, by John Rogers.": "Tyndale-ово дело употпуњено Coverdale-овим, од John Rogers-а.",
   "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
     "Увела је Tyndaleove књиге Старог завета (од Постања до 2. Дневника) у низ енглеских Библија који води ка KJV-у.",
   "The first English Bible authorised for the churches.": "Прва енглеска Библија одобрена за цркве.",
@@ -1545,7 +1545,7 @@ const sr: Record<keyof typeof en, Entry> = {
     "Католички енглески Нови завет по Vulgate; преводиоци су позајмили неке његове речи.",
   "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
     "Католички ривал, ипак су га преводиоци консултовали и преузели неке његове речи латинског порекла.",
-  "Challoner's 1750 revision of the Douay-Rheims.": "Challonerova ревизија Douay-Rheims из 1750.",
+  "Challoner's 1750 revision of the Douay-Rheims.": "Challoner-ова ревизија Douay-Rheims из 1750.",
   "The KJV kept": "KJV сачувана",
   "Its Hebrew and Greek kept, its English brought up to date": "Њен хебрејски и грчки сачувани, њен енглески осавремењен",
   "Noah Webster's light revision of the KJV, putting words that had changed their meaning into the English of his day.":
@@ -1637,7 +1637,7 @@ const sr: Record<keyof typeof en, Entry> = {
   "Plain English": "Једноставан енглески",
   "Translated for meaning, in everyday words": "Преведено по смислу, свакодневним речима",
   "Kenneth Taylor's paraphrase of the American Standard Version, begun for his own children.":
-    "Kenneth Taylorova парафраза American Standard Version, започета за његову сопствену децу.",
+    "Kenneth Taylor-ова парафраза American Standard Version, започета за његову сопствену децу.",
   "A paraphrase of the ASV, so a distant descendant of the KJV's line.": "Парафраза ASV, дакле далеки потомак низа KJV-а.",
   "A meaning-for-meaning translation in plain, everyday English.": "Превод „смисао по смисао“ на једноставном, свакодневном енглеском.",
   "Breaks with the KJV tradition, translating the meaning of each passage rather than word for word.":
@@ -1651,7 +1651,7 @@ const sr: Record<keyof typeof en, Entry> = {
   "Grew from the Living Bible's paraphrase of the ASV, but is a translation from the original languages.":
     "Израсла је из парафразе ASV у Living Bible, али је превод с изворних језика.",
   "Eugene Peterson's rendering of the Bible into the idiom of everyday American speech.":
-    "Eugene Petersonovo преношење Библије у идиом свакодневног америчког говора.",
+    "Eugene Peterson-ово преношење Библије у идиом свакодневног америчког говора.",
   "A paraphrase from the Hebrew and Greek, as far from the KJV's word-for-word method as an English Bible goes.":
     "Парафраза с хебрејског и грчког, колико год је енглеска Библија могла бити далеко од KJV-овог метода реч по реч.",
   "1611 (text of 1769)": "1611 (текст из 1769)",

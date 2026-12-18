@@ -164,8 +164,8 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "Change them on the Compare screen.": "在「比較」畫面變更它們。",
   "Change…": "變更…",
   "Chapter intro": "章簡介",
-  "Drag to resize the module list": "Drag to resize the module list",
-  "Drag to resize the study pane": "Drag to resize the study pane",
+  "Drag to resize the module list": "拖曳以調整模組清單大小",
+  "Drag to resize the study pane": "拖曳以調整研經面板大小",
   Chats: "對話",
   "Check for Updates…": "檢查更新…",
   "Check grammar": "檢查文法",
@@ -586,8 +586,8 @@ const zhHant: Record<keyof typeof en, Entry> = {
   },
   "Mark “{title}” answered": "標記「{title}」為已蒙應允",
   "Marked answered.": "已標記為蒙應允。",
-  "Marked as read": "標記為已讀",
-  "Marked as unread": "標記為未讀",
+  "Marked as read": "已標記為已讀",
+  "Marked as unread": "已標記為未讀",
   Match: "符合",
   "Match case": "區分大小寫",
   "Match {os}": "配合 {os}",
@@ -839,7 +839,7 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "Read the Bible beside the study pane": "在研經面板旁閱讀聖經",
   "Read through the Bible, a part of it, or a Psalm, a Proverb and one more chapter every day.":
     "通讀整本聖經、其中一部分，或每天一篇詩篇、一则箴言及另一章。",
-  "Read today": "今日閱讀",
+  "Read today": "今日已讀",
   "Read today to keep it going": "今日閱讀以延續進度",
   "Read today's readings and devotionals aloud, one after another": "依次朗讀今日的閱讀與靈修",
   "Read verse numbers": "朗讀節號",
@@ -1269,7 +1269,7 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "no artwork": "無封面圖",
   "no bpm": "無節拍",
   "of the last 7 days": "過去 7 天",
-  "of the last 7 weekdays": "過去 7 天",
+  "of the last 7 weekdays": "過去 7 個平日",
   "of {n} day": { one: "共 {n} 天", other: "共 {n} 天" },
   "orange and blue": "橘色與藍色",
   passing: "平行",
@@ -1552,7 +1552,7 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "The ASV revised into modern English and put into the public domain; its New Testament follows the Majority Text.":
     "把 ASV 修訂成現代英文並歸入公有領域；它的新約依從 Majority Text。",
   "A modern descendant of the KJV through the ASV, and free to copy as the KJV is.":
-    "通過 ASV 而來的 KJV 的現代後裔，並且和 KJV 一樣可自由復制。",
+    "通過 ASV 而來的 KJV 的現代後裔，並且和 KJV 一樣可自由複製。",
   "The NASB of 1995 revised at The Master's Seminary, giving the divine name as Yahweh and translating a word alike wherever it can.":
     "1995 年的 NASB 在 The Master's Seminary 修訂，把神的名字譯為 Yahweh，並盡可能把同一個詞譯成同一個詞。",
   "In the KJV's line through the ASV and the NASB.": "通過 ASV 和 NASB 屬於 KJV 的系列。",
