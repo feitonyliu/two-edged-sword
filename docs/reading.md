@@ -12,25 +12,18 @@
 
 Read shows the chapter beside a study pane, which follows the verse you select.
 
-The screensaver and lock don't come on while the app's window is in front showing [Read](app:read) or
-[Compare](app:compare), at any time during Quiet time, or while anything is being read aloud. On Read and Compare this stops after 10 minutes without using the mouse or keyboard.
+The screensaver and lock don't come on while [Read](app:read) or [Compare](app:compare) is in front, during Quiet time, or while anything is read aloud. On Read and Compare this stops after 10 minutes without using the mouse or keyboard.
 
 ### The study pane
 
-- **Commentary**: a button for each commentary on the verse, in the order you set in the [Library](app:library#commentaries);
-  click one to read it. Below are cross-references, with a button each for the Treasury of Scripture Knowledge and
-  OpenBible.info (links that readers voted helpful).
+- **Commentary**: a button for each commentary on the verse, in the order you set in the [Library](app:library#commentaries); click one to read it. Below are cross-references, with a button each for the Treasury of Scripture Knowledge and OpenBible.info (links that readers voted helpful).
 - **Dictionary**: type a word to look it up in all your dictionaries.
 - **Notes**: your journal entries on the verse.
-- **Maps** for the verse (those marking its places first, then its chapter's, then maps for the book): the built-in Bible Maps (fifteen, from the patriarchs to the seven churches, with two plans of
-  Jerusalem) and any map books of your own. Click a map to enlarge, zoom and move it.
-  On Bible Maps, click a place's dot or name to list its verses. Hover a verse to read it; click it to open it.
+- **Maps** for the verse, from the built-in Bible Maps and any map books of your own. Click a map to enlarge, zoom and move it. On Bible Maps, click a place's dot or name to list its verses. Hover a verse to read it; click it to open it.
 - **Ask**: questions about the verse or chapter ([Ask](ask.md)).
-- **ⓘ About**: the Bible you're reading: its edition, where it comes from and its terms (public domain, open licence,
-  non-commercial or personal use), with its cover. Click the cover to see it full screen.
+- **ⓘ About**: the Bible you're reading: its edition, where it comes from and its terms, with its cover. Click the cover to see it full screen.
 
-Drag the grip at the pane's edge to make it wider or narrower; drag the line under the commentary or dictionary
-buttons to give the text more room than the buttons. Both are remembered.
+Drag the grip at the pane's edge to make it wider or narrower. Drag the line under the commentary or dictionary buttons to give the text more room.
 
 <a href="images/index.md#reading"><picture><source media="(prefers-color-scheme: dark)" srcset="images/maps-place-dark.png"><img alt="John 4 beside the Maps tab, Capernaum clicked: its verses in each Gospel" src="images/maps-place-light.png"></picture></a>
 
@@ -38,16 +31,14 @@ buttons to give the text more room than the buttons. Both are remembered.
 
 ### Look up a word
 
-Click any word for its Greek or Hebrew, how the KJV translates it, and dictionary articles. The
-speaker button beside the word says it aloud. This works in commentaries, dictionaries and books too.
+Click any word for its Greek or Hebrew, how the KJV translates it, and dictionary articles. The speaker button beside the word says it aloud. This works in commentaries, dictionaries and books too.
 
-- **In a Bible without Strong's numbers**, the word is found in the same verse of the KJV. When it
-  isn't there, you see the words the KJV most often translates it from.
+- **In a Bible without Strong's numbers**, the word is found in the same verse of the KJV. When it isn't there, you see the words the KJV most often translates it from.
 - **Anywhere else**, you see the Greek and Hebrew words the KJV most often translates it from.
 - **Search** finds the word in the Bible.
-- **Word study** opens the word's number in [Word Study](study.md#word-study). For a guessed word it
-  lists the Greek and Hebrew words to choose from.
+- **Word study** opens the word's number in [Word Study](study.md#word-study). For a guessed word it lists the Greek and Hebrew words to choose from.
 - **Dictionary** looks the word up in your dictionaries.
+- **Ask** asks the assistant what the word means here ([Ask](ask.md)).
 
 <a href="images/index.md#reading"><picture><source media="(prefers-color-scheme: dark)" srcset="images/read-dictionary-dark.png"><img alt="Psalm 23 beside the Dictionary tab, open at Easton's article on Shepherd" src="images/read-dictionary-light.png"></picture></a>
 
@@ -59,25 +50,22 @@ Click a verse to select it, or ⇧-click for a range. The toolbar above it can:
 - bookmark it
 - add a note: a journal entry on the verse (N)
 - compare, listen from here, or ask about it
-- copy it (⌘C)
+- copy it (⌘C). The **#** button beside Copy turns verse numbers in the copy on or off, as Settings › Appearance › Copying verses does.
 
-The highlighter button in the top bar hides and shows all highlights.
+The highlighter button in the top bar hides and shows all highlights. To give the colours names, such as a theme, use Settings › Highlights › Colour names.
 
 ### Move around
 
 - ← and → turn the page. The passage picker asks for the book, then the chapter, then the verse.
 - Hover a reference or Strong's number for a preview.
-- ⌘. turns on focus mode: the text fills most of the window, justified. The pointer hides when you stop moving it. Esc leaves it.
-- With Settings › Appearance › Show verses as **Paragraphs**, the chapter is justified outside focus mode too.
+- ⌘. turns on focus mode: the text fills most of the window. Esc leaves it.
 - ⌘+ and ⌘− make the text bigger or smaller, as the **Aa** slider does, in focus mode too.
 
 ### Choose a translation
 
-The Bible you pick lasts until you close the window; then your default (Settings › Bibles) comes
-back. Up to three favourite translations (Settings › Bibles) get one-click buttons in the top bar.
+The Bible you pick lasts until you close the window; then your default (Settings › Bibles) comes back. Up to three favourite translations (Settings › Bibles) get one-click buttons in the top bar.
 
-A ≠ beside a verse marks where the translation differs from the KJV
-([Translations and manuscripts](manuscripts.md)).
+A ≠ beside a verse marks where the translation differs from the KJV ([Translations and manuscripts](manuscripts.md)). It is hidden in focus mode.
 
 ### A Bible's own notes
 
@@ -90,23 +78,17 @@ The marks are hidden in focus mode.
 
 ### The Apocrypha
 
-Bibles that have them (the Douay-Rheims, the Vulgates, the Bishops' Bible and the Septuagints) show
-an Apocrypha section in the passage picker, between the Testaments. Apocrypha chapters are marked
-in yellow wherever they appear.
+Bibles that have them (the Douay-Rheims, the Vulgates, the Bishops' Bible and the Septuagints) show an Apocrypha section in the passage picker, between the Testaments. Apocrypha chapters are marked in yellow wherever they appear.
 
 ## Books and devotionals
 
 <a href="images/index.md#reading"><picture><source media="(prefers-color-scheme: dark)" srcset="images/books-dark.png"><img alt="Foxe's Book of Martyrs with a paragraph selected and highlighted" src="images/books-light.png"></picture></a>
 
-The **Books** menu, beside the Bible picker, opens a reference book or devotional. Chapters are
-down the side; a devotional opens on today's reading. The app comes with a shelf of books (the
-[Library guide](library.md#built-in-modules) lists them). Click a Bible reference in a book to open it.
+The **Books** menu, beside the Bible picker, opens a reference book or devotional. Chapters are down the side; a devotional opens on today's reading. In a long book, type in the box above the chapters to filter them. The app comes with a shelf of books (the [Library guide](library.md#built-in-modules) lists them). Click a Bible reference in a book to open it.
 
 Paragraphs work like verses: click one to highlight it, bookmark it, add a note, listen from there, ask about it or copy it. To bookmark the whole chapter, click the bookmark beside its title.
-The study pane has your notes on the chapter, the dictionaries and Ask. **ⓘ** shows what the book is: its cover,
-edition, source and terms. Click the cover to see it full screen.
 
-In the dark theme, a drawing with no background of its own is shown on a light card so its ink stays visible.
+The study pane has your notes on the chapter, the dictionaries and Ask. **ⓘ** shows what the book is: its cover, edition, source and terms. Click the cover to see it full screen.
 
 Click a picture or chart to see it enlarged. There:
 
@@ -120,12 +102,11 @@ On a map in Bible Maps, click a place's dot or name to list its verses, as in th
 
 <a href="images/index.md#reading"><picture><source media="(prefers-color-scheme: dark)" srcset="images/listen-dark.png"><img alt="Listening to 1 John 1, the word being spoken highlighted" src="images/listen-light.png"></picture></a>
 
-**Listen** (Space or ⌘P) reads the chapter aloud, highlighting each word, and carries on into the next chapter. The verse being read stays a third of the way down the page, and in a long verse or paragraph the page moves on as the words go down it. The same goes for books, devotionals and journal entries, and in Compare for the first column. In a book, Listen starts at the paragraph you've selected. The player sets the speed (0.5× to
-2×) and a sleep timer.
+**Listen** (Space or ⌘P) reads the chapter aloud, highlighting each word, and carries on into the next chapter. The same goes for books, devotionals and journal entries, and in Compare for the first column. In a book, Listen starts at the paragraph you've selected. The player sets the speed (0.75× to 2×) and a sleep timer.
 
 | Keys | Does |
 |---|---|
-| Space or ⌘P | Play and pause |
+| Space, ⌘P or F8 | Play and pause |
 | F7 and F9 | Previous or next chapter |
 | Esc | Close the player |
 
@@ -140,10 +121,7 @@ On a Mac the app uses the voices installed on it. The **Premium** ones sound far
 2. Under English, download a voice marked (Premium), such as Zoe or Ava (US), or Jamie (UK).
 3. Choose it in the player's voice menu or in Settings › Listening.
 
-Hebrew, Greek and Latin Bibles are read in a Hebrew, Greek or Italian voice. Better ones download
-the same way. The Syriac Peshitta is read in the Hebrew voice, as no computer has a Syriac one: its letters
-match Hebrew's one for one.
-If the computer has no voice for one of them, it's read in your English voice, and the app says so the first time.
+Hebrew, Greek and Latin Bibles are read in a Hebrew, Greek or Italian voice. Better ones download the same way.
 <!-- /mac -->
 
 <!-- windows -->
@@ -159,79 +137,44 @@ On Windows the app uses Windows' voices. To add more, including Hebrew, Greek an
    | Italian (for Latin Bibles) | Elsa, Cosimo |
    | English | others, such as Hazel or George (UK) |
 
-3. Windows 11 also has **natural** voices, far better sounding: Windows Settings › Time & language ›
-   Speech & writing › get the online voices. They stream from the internet, so the app lists them
-   under **Natural (needs internet)** and everything installed on the computer under **Built-in (offline)**.
+3. Windows 11 also has **natural** voices, far better sounding: Windows Settings › Time & language › Speech & writing › get the online voices. They stream from the internet, so the app lists them under **Natural (needs internet)** and everything installed on the computer under **Built-in (offline)**.
 4. Restart the app, then choose them in Settings › Listening.
+<!-- /windows -->
 
 The Syriac Peshitta is read in the Hebrew voice. A language with no voice is read in your English voice, and the app says so the first time.
-<!-- /windows -->
 
 ### Natural voices without the internet
 
-**Kokoro** is a set of natural voices the app runs on the computer itself, for English, Chinese,
-Spanish, French, Italian, Japanese, Portuguese and Hindi:
+Settings › Listening › **Natural offline voices** downloads natural voices the app runs on the computer itself. Each downloads once; Settings shows its size.
 
-1. Open Settings › Listening and download it under **Natural offline voices** (about 126 MB, once).
-2. Choose one in the player's voice menu or in Settings › Listening, under **Neural (offline)**.
-   Until you choose, English is read in Kokoro's **Fable ♂**.
+- **Kokoro**: English, Chinese, Spanish, French, Italian, Japanese, Portuguese and Hindi. Until you choose a voice, English is read in Kokoro's **Fable ♂**.
+- **Greek (Pocket)**: eight Greek voices. They read at their own pace, so the speed control doesn't change them.
+- **Hebrew (BlueTTS)**: fifteen Hebrew voices.
 
-**Greek (Pocket)** is eight natural Greek voices under the same heading (about 400 MB, once). It
-reads polytonic and monotonic Greek and ranks ahead of the computer's own Greek voices. It reads
-at its own natural pace, so the speed control does not change it.
-
-**Hebrew (BlueTTS)** is fifteen natural Hebrew voices under the same heading (about 450 MB, once).
-It reads the unpointed text Bibles show, and ranks ahead of the computer's own Hebrew voices.
+Choose one in the player's voice menu or in Settings › Listening, under **Neural (offline)**. These voices must not be used to impersonate a real person.
 
 The speaker beside a Hebrew or Greek word uses the voice chosen for that language in Settings › Listening.
 
-### Where the natural voices come from
-
-Each one downloads from its makers' own release, and the app checks every file before using it.
-
-| Voices | Made by | Licence |
-|---|---|---|
-| Kokoro | hexgrad (Kokoro-82M), packaged by sherpa-onnx | Apache-2.0; its eSpeak NG data GPL-3.0 |
-| Hebrew (BlueTTS) | Maxim Melichov (BlueV3) | MIT; the audio decoder BigScience OpenRAIL-M |
-| Hebrew vowel pointing | RenikudPlus (Melichov, Kolani, Alper) | Apache-2.0 |
-| Hebrew voices | built from LibriTTS-R speakers | CC BY 4.0 |
-| Greek (Pocket) | Myned AI, from Kyutai's Pocket TTS; ONNX by MaTsaou | CC BY 4.0 |
-| Greek voices | built from Mozilla Common Voice recordings | CC0 |
-
-The OpenRAIL-M and Pocket TTS terms forbid using these voices to impersonate a real person, or passing off what they say as a real recording.
-
 ### A word said your way
 
-If a voice says a name wrong, write it the way it should say it in Settings › Listening, under
-**Pronunciations**: one "word = how to say it" per line, e.g. `Sanhedrin = san-HED-rin`. Every
-voice obeys it — the app's own and the computer's.
+If a voice says a name wrong, write it the way it should say it in Settings › Listening, under **Pronunciations**: one "word = how to say it" per line, e.g. `Sanhedrin = san-HED-rin`. Every voice obeys it.
 
 ### Save the reading as audio
 
-While listening, the player's **Export audio** button writes the chapter being read to a WAV file.
-It appears for the app's own neural voices; the computer's own voices speak through the system,
-which gives back no audio.
+While listening, the player's **Export audio** button writes the chapter being read to a WAV file. It appears only for the app's own natural offline voices.
 
 ## Songs for the chapter
 
 <a href="images/index.md#reading"><picture><source media="(prefers-color-scheme: dark)" srcset="images/chapter-songs-dark.png"><img alt="Songs for Romans 8: what the chapter is about and why each song relates to it" src="images/chapter-songs-light.png"></picture></a>
 
-The ♫ button in the top bar has the AI assistant choose worship songs from your Music library to
-suit the chapter you're reading, in the Bible or in a book or devotional.
+The ♫ button in the top bar has the AI assistant choose worship songs from your Music library to suit the chapter you're reading, in the Bible or in a book or devotional.
 
 1. Click ♫ and choose how many songs.
 2. Click **Choose songs**. A card says what the chapter is about and why each song suits it.
-3. Click **Play songs** to play them in Music. Their words show in the reading column, as in
-   [Worship music](quiet-time.md#worship-music). Reading aloud stops and its player closes.
-   While a song plays, its name and a pause button sit in the top bar on every screen: the way
-   back to pause it, or to the words with their Pause and Next song.
+3. Click **Play songs** to play them in Music. Their words show in the reading column, as in [Worship music](quiet-time.md#worship-music). Reading aloud stops. While a song plays, its name and a pause button sit in the top bar on every screen. Click the name to go back to the words.
 
 - **Choose again** picks different songs.
-- **Browse all songs** lists the whole library instead of leaving the choosing to the assistant:
-  sort by song, artist, year or type, narrow by type, decade or a word, and click a song to play it.
-- Quiet time leaves out songs it played in the last 14 days. Songs played from here don't count
-  towards that.
-- A song chosen for one chapter isn't chosen for another until the app is next opened.
+- **Browse all songs** lists the whole library: sort it, narrow it by type, decade or a word, and click a song to play it.
 - Without an assistant set up, songs are picked at random.
 <!-- windows -->
 - On Windows the songs come from your Music folder: see [Worship music](quiet-time.md#worship-music).

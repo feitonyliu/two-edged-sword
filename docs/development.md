@@ -168,8 +168,12 @@ GitHub runs these; alerts are under the repository's Security tab:
 | Settings, bookmarks, highlights, plans, chats | `~/Library/Application Support/Two-edged Sword/*.json` |
 | Search index | `~/Library/Application Support/Two-edged Sword/search-index.sqlite` |
 | Library material written out for Ask | `~/Library/Application Support/Two-edged Sword/ask/` and `books/` |
+| Ask's chats, and each chat's working files | `chats.json`; `ask/studies/<chat>/` and `ask/journal/<chat>/`, removed after 60 days unused (`src-tauri/src/study.rs`) |
+| The AI tools' own history of questions | `~/.claude/`, `~/.codex/`, `~/.gemini/antigravity-cli/`, `~/.copilot/` |
 | Differences from the KJV | Shipped: `src-tauri/variances/`. Built on this Mac (read first): `~/Library/Application Support/Two-edged Sword/variances-<module>.json`, with working files in `variances-work/` |
 | Downloads cached by `tools/` | `~/Library/Caches/Two-edged Sword/` |
+
+Each AI tool may only read and search. Claude Code, Antigravity and Copilot are kept to the chat's own folder, though an allow rule in the user's Claude Code settings could widen that. Codex runs in its read-only sandbox and is told to stay in the chat's folder, which nothing enforces.
 
 ## Signing and Full Disk Access
 
@@ -275,8 +279,7 @@ where the file goes. Nothing is unpacked or used until its SHA-256 matches.
   states. Their licence and source go in that release's notes.
 - To change a model, download the new files, take each one's `shasum -a 256` and size, and update
   its `Part`s. Never point a `Part` at a personal fork.
-- Licences and credits for users are in `docs/reading.md` › Where the natural voices come from.
-  Keep that table in step with the `Part`s.
+- Licences and credits for users are in `docs/features.md` › Licence and credits. Keep that row in step with the `Part`s. Makers: Kokoro-82M by hexgrad, packaged by sherpa-onnx; BlueV3 by Maxim Melichov; RenikudPlus by Melichov, Kolani and Alper; the Greek model by Myned AI, ONNX by MaTsaou.
 
 ## Writing the docs
 

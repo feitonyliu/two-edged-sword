@@ -1,13 +1,9 @@
 # Features
 
-A Bible study app for macOS and Windows, for reading Bibles, commentaries, dictionaries and books
-beside your own notes. It comes with a library of Bibles, commentaries, dictionaries and books, so it works with nothing else installed: the
-[Library guide](library.md#built-in-modules) lists them. It also reads modules in e-Sword X's formats: ones you add
-yourself, and on a Mac e-Sword X's library if you have it. It never changes them: your journal, highlights and plans
-are kept separately.
+A Bible study app for macOS and Windows, for reading Bibles, commentaries, dictionaries and books beside your own notes. It comes with a library of them, so it works with nothing else installed: the [Library guide](library.md#built-in-modules) lists them. It also reads modules in e-Sword X's formats: ones you add yourself, and on a Mac e-Sword X's library if you have it. It never changes them: your journal, highlights and plans are kept separately.
 
 <!-- github -->
-**Contents:** [First run](#first-run) · [Updates](#updates) · [On Windows](#on-windows) · [Getting around](#getting-around) · [Settings](#settings) · [Licence and credits](#licence-and-credits)
+**Contents:** [First run](#first-run) · [Updates](#updates) · [On Windows](#on-windows) · [Getting around](#getting-around) · [Languages](#languages) · [Help check a translation](#help-check-a-translation) · [Settings](#settings) · [Sync with your phone](#sync-with-your-phone) · [Licence and credits](#licence-and-credits)
 <!-- /github -->
 
 | Page | What's in it |
@@ -44,20 +40,16 @@ Something refused by mistake can be allowed in System Settings › Privacy & Sec
 <!-- /mac -->
 
 <!-- windows -->
-The app isn't code-signed. If Windows says it protected your PC when you run the installer, click
-**More info**, then **Run anyway**. It installs for your account only, needs no administrator
-password and asks for no other permissions.
+The app isn't code-signed. If Windows says it protected your PC when you run the installer, click **More info**, then **Run anyway**. It installs for your account only, needs no administrator password and asks for no other permissions.
 <!-- /windows -->
 
 ## Updates
 
 - The app checks for a new version once a day, and soon after it opens.
-- When there is one, it says what's new the next time its window is in front, and offers
-  **Install and Restart**, **Later** (asked again the next day) or **Skip This Version**. Esc is Later.
+- When there is one, it says what's new the next time its window is in front, and offers **Install and Restart**, **Later** (asked again the next day) or **Skip This Version**. Esc is Later.
 - Installing shows the download's progress, saves your work and restarts the app.
 - **Check for Updates…** checks straight away. It's at the foot of Settings, and in the <!-- mac -->app menu<!-- /mac --><!-- github --> on a Mac or the <!-- /github --><!-- windows -->notification-area menu<!-- /windows --><!-- github --> on Windows<!-- /github -->.<!-- windows --> An update installs with a progress window and reopens the app.<!-- /windows -->
 - An update waits while Ask is answering or the search index is being built.
-
 
 <!-- windows -->
 ## On Windows
@@ -89,31 +81,24 @@ It works the same on Windows, except:
 | ⌘P | Play or pause reading aloud ([Listen](reading.md#listen)) |
 | ? or ⌘? | Help for the screen you're on |
 
-- **Back and forward** (top left) remember screens, passages, words and searches.
-- The **sidebar** lists your bookmarks and recent chapters. Hover over one for a preview; × removes it.
-  A recent chapter keeps the language and Bible it was read in: its name shows in that language, and
-  clicking it switches back to both.
+- **Back and forward** are at the top left.
+- The **sidebar** lists your bookmarks and recent chapters. Hover over one for a preview; × removes it. A recent chapter opens in the Bible it was read in.
 - Hover over any control to see what it does.
-- The **Help** menu has this help (⌘?) and **Two-edged Sword Website**. **About Two-edged Sword**, in the
-  app menu, shows the version, with the website under it.
-- The **?** at the top right opens the help beside the screen, at the part for that screen.
-  Type to search every page. Under the search box, **Getting started** and **All topics** open the
-  walk-throughs and other guides, and **Ask about Two-edged Sword** asks the assistant instead.
-  Esc closes it.
+- The **?** at the top right opens the help beside the screen, at the part for that screen. Type to search every guide. **Getting started** and **All topics** open the other guides. **Ask about Two-edged Sword**, at the foot, asks the assistant instead. Esc closes it.
+<!-- mac -->
+- The **Help** menu also has **Two-edged Sword Website**. **About Two-edged Sword**, in the app menu, shows the version.
+<!-- /mac -->
 
 <a href="images/index.md#features"><picture><source media="(prefers-color-scheme: dark)" srcset="images/help-dark.png"><img alt="The help beside Read, open at the Read section of the Reading guide" src="images/help-light.png"></picture></a>
 
 ## Languages
 
-- **Language**, in [Settings](app:settings#appearance), switches the interface between English and fifty-five other
-  languages — every language a Bible in your library is written in. Each is listed in its own script — Español, 简体中文, العربية, עברית — so you always find yours.
-- All of them are fully translated, but most haven't yet been read through by someone who speaks the language, so
-  some wording may be odd or wrong. The menu marks those "not yet checked".
+- **Language**, in [Settings](app:settings#appearance), switches the interface between English and fifty-five other languages. Each is listed in its own script: Español, 简体中文, العربية, עברית.
+- All of them are fully translated, but most haven't yet been read through by someone who speaks the language, so some wording may be odd or wrong. The menu marks those "not yet checked".
 - Book names in the sidebar, the reader and the pickers show in the interface language: 創世記 in Japanese, Бытие in Russian.
 - Changing language also switches the default translation to that language's most-used Bible, when your library has one.
 - العربية (Arabic), עברית (Hebrew) and ܣܘܪܝܝܐ (Syriac) read right to left: the whole layout mirrors, while each Bible keeps its own direction.
-- Beyond the default Bible the interface language changes nothing else. Bibles, commentaries and journals show in their own languages whatever
-  the interface speaks, and your writing is never translated.
+- Beyond the default Bible, the interface language changes nothing else. Bibles, commentaries and your journal stay in their own languages, and your writing is never translated.
 - The help guides, the Mac's app menu and the phone app are English for now.
 
 ## Help check a translation
@@ -121,26 +106,23 @@ It works the same on Windows, except:
 If you speak one of the languages, you can help others read the app in it.
 
 - Read through the app in your language and note anything wrong, unclear or unnatural.
-- Send the corrections in a [GitHub issue](https://github.com/waynetd777/two-edged-sword/issues/new): say the
-  language, where the text appears, what it says and what it should say. A list or a screenshot is fine.
-- If you know GitHub, you can change the dictionary yourself, `src/lang/<code>.ts` (`de.ts` for German), in a pull request.
+- Send the corrections in a [GitHub issue](https://github.com/waynetd777/two-edged-sword/issues/new): say the language, where the text appears, what it says and what it should say. A list or a screenshot is fine.
+- If you know GitHub, you can send the change as a pull request instead.
 - Once someone has read a whole language through, its "not yet checked" mark comes off, with their name if they'd like.
 
 ## Settings
 
-- **[Appearance](app:settings#appearance)**: theme, [language](#languages), font and size, words of Jesus in red, verse or paragraph layout.
-- **[Bibles](app:settings#bibles)**: the default translation, up to three favourites, and the [Compare](app:compare) columns.
+Settings' sections, in order:
+
+- **[Appearance](app:settings#appearance)**: theme, [language](#languages), reading font and size, words of Jesus in red, English under each word in the Greek and Hebrew Bibles, whether copied verses include their numbers, and one verse per line or paragraphs.
+- **[Bibles](app:settings#bibles)**: the default translation, up to three favourites, the [Compare](app:compare) columns, and how many modules are read.
 - **[Highlights](app:settings#highlights)**: a name for each of the eight colours, such as the theme you mark with it ("Promises").
-- **[Listening](app:settings#listening)**: voices, speed, whether to highlight each word as it's read and carry on into the next
-  chapter or journal entry, and the pictures shown while a song plays, with a verse beneath each and the Bible it's from.
+- **[Listening](app:settings#listening)**: the voice, the natural offline voices to download, the Hebrew, Greek and Latin voices, pronunciations, speed, and while reading aloud: highlight each word, carry on into the next chapter or journal entry, read verse numbers. Also the pictures shown while a song plays, with a verse beneath each and the Bible it's from.
 - **[Journal](app:settings#journal)**: where entries are saved, notes beside verses, and grammar checking.
+- **[AI assistant](app:settings#ai-assistant)**: which tools are installed, the default model, what Ask may read and send, whether it suggests a next question, and your chats ([Ask](ask.md)).
 - **[Quiet time](app:settings#quiet-time)**: the daily reminder, and what to do when you fall behind.
-- **[AI assistant](app:settings#ai-assistant)**: which tools are installed, the default model, what Ask may read and send, and
-  whether it suggests a next question ([Ask](ask.md)).
-- **[Phones and tablets](app:settings#phones-and-tablets)**: for the phone app ([Sync with your phone](#sync-with-your-phone)):
-  pairing, and the devices paired, with when each last synced.
-- At the bottom: the app's version and build number, its licence, and **Website**, which opens
-  [two-edged-sword.davies.co.za](https://two-edged-sword.davies.co.za/).
+- **[Phones and tablets](app:settings#phones-and-tablets)**: pairing a phone, and the devices paired, with when each last synced ([Sync with your phone](#sync-with-your-phone)).
+- At the bottom: the app's version, its licence, **Website** and **Check for Updates…**.
 
 ## Sync with your phone
 
@@ -160,32 +142,19 @@ To pair a phone or tablet:
 1. In [Settings › Phones and tablets](app:settings#phones-and-tablets), click **Show a pairing code**.
 2. In the phone app, go to ☰ › Settings › Sync, tap **Pair with your computer**, and enter the code.
 
-The code works for 2 minutes, while Settings is open. Entered wrongly five times, it stops working: show a new one.
-Until a device is paired or a code is showing, this computer doesn't listen for phones at all.
-Sync is encrypted, so nothing sent over the Wi-Fi can be read by anyone else on it.
+- The code works for 2 minutes, while Settings is open. Entered wrongly five times, it stops working: show a new one.
+- Until a device is paired or a code is showing, this computer doesn't listen for phones at all.
+- Sync is encrypted, so nobody else on the Wi-Fi can read it.
 
-After that it syncs by itself whenever the phone app is open on the same Wi-Fi as this computer, with
-Two-edged Sword running here. A change made on a phone reaches your other phones through this computer.
-If the same thing was changed in two places, the later change wins. A journal entry changed in two places
-is kept twice: this computer's, and the phone's as a copy titled "(from iPhone)".
-Before a sync changes the journal's files, a copy of them is kept in the app's data folder
-(`journal-backups`, the last 14), and once a day a copy of the bookmarks, highlights and plans
-(`backups`). A sync never removes more than 10 bookmarks, highlights, journal entries or a plan's
-ticked days at once: if a device seems to have lost them, they're sent back to it instead.
-Something is removed by sync only when it was deleted in the app. A journal entry deleted in another notes
-app, or a journal file that's missing for a while, isn't removed from your phones: it comes back.
-If the journal's folder changes in Settings, the phones' entries are saved into the new folder.
+After that, it syncs by itself whenever the phone app is open on the same Wi-Fi as this computer, with Two-edged Sword running here.
 
-Settings › Phones and tablets shows each device's last sync: "Synced 2 min ago · 3 sent, 1 received", or why it failed.
-When something isn't right, a dot shows on **Settings** in the sidebar. Its tooltip says which device; clicking it opens Phones and tablets.
+- A change made on a phone reaches your other phones through this computer.
+- If the same thing was changed in two places, the later change wins. A journal entry changed in two places is kept twice: this computer's, and the phone's as a copy titled "(from iPhone)".
+- Something is removed by sync only when it was deleted in the app. A journal entry deleted in another notes app comes back.
+- Before a sync changes the journal's files, it keeps a copy of them.
+- If the journal's folder changes in Settings, the phones' entries are saved into the new folder.
 
-| Dot | Means |
-| --- | --- |
-| Amber | A device's last sync failed, or it hasn't synced for over a week. |
-| Red | It needs you: the journal couldn't be saved here, or the journal, saved data or sync's records couldn't be read. |
-
-The phone app's own dot is slower to turn amber: several failed syncs, and none that worked for over a day.
-The phone is the one that calls, so its syncs fail whenever this computer is off.
+Settings › Phones and tablets shows each device's last sync: "Synced 2 min ago · 3 sent, 1 received", or why it failed. When something isn't right, a dot shows on **Settings** in the sidebar. Amber means a device's last sync failed or it hasn't synced for over a week; red means it needs you. Its tooltip says which device; clicking it opens Phones and tablets.
 
 ## Licence and credits
 
@@ -200,12 +169,11 @@ The Bibles and books keep their own terms:
 
 | What | Terms |
 |---|---|
-| The built-in modules | Public domain, most of them: eBible.org and the CrossWire Bible Society (the KJV, the TSK), eBible.org (the ASV, WEB, YLT, Darby, Webster and Brenton), berean.bible (the BSB), CrossWire (Tyndale, Geneva, Douay-Rheims, the Peshitta), the Clementine Vulgate Project, Open Scriptures (Strong's), CrossWire, the Christian Classics Ethereal Library and Wikisource (the commentaries and dictionaries), the Christian Classics Ethereal Library again for Josephus, Edersheim, The Pilgrim's Progress, Brother Lawrence, Bounds and In His Steps, CrossWire again for Scofield (from Wikisource), Keil & Delitzsch (from Wikisource) and the Treasury of David (from the Spurgeon Archive), Project Gutenberg (Fox's Book of Martyrs, Strong's Systematic Theology), and the Internet Archive's scans (Larkin's books). The covers are drawn for the app, in fonts from Google Fonts (SIL Open Font License). Openly licensed: OpenBible.info's places, cross-references and the places on the maps (CC BY), STEPBible's word-by-word English (CC BY), GLAUx's Septuagint word forms in LXX-Brenton+ (CC BY-SA), Ginsburg's Hebrew Bible (Apache 2.0 and GPL 3), Miqra according to the Masorah from Hebrew Wikisource (CC BY-SA). Non-commercial only: Vulg-C+, whose tagging comes from a model trained on the PROIEL treebank (CC BY-NC-SA), and Targum+ and Ps-Jon+, whose English partly comes from a digitisation of Jastrow's dictionary (CC BY-NC); leave all three out of any build that's sold |
+| The built-in modules | Public domain, most of them. Each module's ⓘ on the Library screen says where it's from. The covers are drawn for the app, in fonts from Google Fonts (SIL Open Font License). Openly licensed: OpenBible.info's places, cross-references and the places on the maps (CC BY), STEPBible's word-by-word English (CC BY), GLAUx's Septuagint word forms in LXX-Brenton+ (CC BY-SA), Ginsburg's Hebrew Bible (Apache 2.0 and GPL 3), Miqra according to the Masorah from Hebrew Wikisource (CC BY-SA). Non-commercial only: Vulg-C+, whose tagging comes from a model trained on the PROIEL treebank (CC BY-NC-SA), and Targum+ and Ps-Jon+, whose English partly comes from a digitisation of Jastrow's dictionary (CC BY-NC); leave all three out of any build that's sold |
 | Modules built from the source code's scripts | As each script says: most public domain or CC BY (STEPBible, Open Scriptures), a few for personal study |
 | e-Sword X's modules | e-Sword's licence: read where e-Sword keeps them, never copied |
+| The natural offline voices | Kokoro: Apache 2.0 (its eSpeak NG data GPL 3). Hebrew (BlueTTS): MIT, its audio decoder BigScience OpenRAIL-M, vowel pointing by RenikudPlus (Apache 2.0), voices from LibriTTS-R (CC BY 4.0). Greek (Pocket): CC BY 4.0, from Kyutai's Pocket TTS, voices from Mozilla Common Voice (CC0). They must not be used to impersonate a real person, or to pass off what they say as a real recording |
 
-The app is built with Tauri, React and SQLite (MIT, Apache 2.0 and public domain), and its
-fonts (Literata, Source Serif 4, EB Garamond, Inter, Atkinson Hyperlegible Next and Cinzel
-Decorative) are under the SIL Open Font License.
+The app's fonts are under the SIL Open Font License.
 
 Thanks to Rick Meyers for e-Sword ([Thanks to e-Sword](library.md#thanks-to-e-sword)).
