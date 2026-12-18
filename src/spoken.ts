@@ -140,7 +140,9 @@ export function respell(t: string, m: RegExpMatchArray): string | null {
  * The text to speak, with its references said in full, and for each character of it the
  * character of `text` it stands for, so the word highlight still lands on the page's words.
  */
-export function speakable(text: string, extra: [RegExp, string][] = []): { spoken: string; at: number[] } {
+/** `neural`: for one of the app's own voices, which read from a dictionary and say "er" right:
+ *  respelling it ("survant") would only send them a word they don't know. */
+export function speakable(text: string, extra: [RegExp, string][] = [], neural = false): { spoken: string; at: number[] } {
   // e-Sword writes references "Psa_82:1"; the same length with a space, so positions hold.
   // An em dash as an en dash, which sounds the same: after a long clause ending in an em dash,
   // macOS's premium voices report the rest of the verse as one stretch, and the highlight stops.
@@ -167,6 +169,7 @@ export function speakable(text: string, extra: [RegExp, string][] = []): { spoke
         said.push({ index: m.index, length: m[0].length, say: to });
   // Words the voice says the wrong way, respelled the same length so positions hold.
   for (const m of t.matchAll(HETERONYMS)) {
+    if (neural && !/^(read|lead)$/i.test(m[0])) continue;
     const say = respell(t, m);
     if (say && !said.some((h) => m.index < h.index + h.length && h.index < m.index + m[0].length))
       said.push({ index: m.index, length: m[0].length, say });

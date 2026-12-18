@@ -424,7 +424,8 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
       const prefix = scriptOf(text) || latin ? "" : heading + (settings.current.readNumbers && !s.doc ? `Verse ${verse.v}. ` : "");
       // The user's pronunciations (Settings › Listening), for every voice, neural or system.
       const pron = pronPairs(settings.current.pronunciations);
-      const { spoken, at } = speakable(text, pron);
+      const v = voiceFor(text, latin);
+      const { spoken, at } = speakable(text, pron, v?.startsWith("neural:"));
       // Paused just as the verse ended: play goes on from the next one.
       utt.current = {
         id: g,
@@ -439,21 +440,22 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
       };
       held.current = false;
       setState((p) => ({ ...p, verse: verse.v, char: -1, len: text.length }));
-      const v = voiceFor(text, latin);
       setVoiceUsed(v);
       api.ttsSpeak(g, prefix + spoken, v, settings.current.rate).catch(() => {
         if (g === gen.current) stop();
       });
-      // The next verse, made while this one plays: a neural voice takes seconds to say a verse,
-      // and without this the pause between verses is that waiting.
-      const nx = vs[i + 1];
-      if (nx && !s.doc && (!to || nx.v <= to)) {
+      // The next two verses, made while this one plays: a neural voice takes seconds to say a
+      // verse, and without this the pause between verses is that waiting. Two, so a long verse
+      // after a short one has both their times.
+      for (const nx of [vs[i + 1], vs[i + 2]]) {
+        if (!nx || s.doc || (to && nx.v > to)) break;
         const ntext = speechText(nx.text);
-        const nspoken = speakable(ntext, pron).spoken;
+        const nv = voiceFor(ntext, latin);
+        const nspoken = speakable(ntext, pron, nv?.startsWith("neural:")).spoken;
         if (nspoken) {
-          // Exactly what speakFrom(i + 1) will ask for: no heading (this verse took it), same voice.
+          // Exactly what speakFrom will ask for: no heading (this verse took it), same voice.
           const nprefix = scriptOf(ntext) || latin ? "" : settings.current.readNumbers ? `Verse ${nx.v}. ` : "";
-          api.ttsPrepare(nprefix + nspoken, voiceFor(ntext, latin), settings.current.rate).catch(() => {});
+          api.ttsPrepare(nprefix + nspoken, nv, settings.current.rate).catch(() => {});
         }
       }
     },
@@ -759,7 +761,7 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
       .map((x) => {
         const t = s.doc ? plainText(x.text) : speechText(x.text);
         const num = !s.doc && !latin && !scriptOf(t) && settings.current.readNumbers ? `Verse ${x.v}. ` : "";
-        return num + speakable(t, pron).spoken;
+        return num + speakable(t, pron, true).spoken;
       })
       .join(" ")
       .trim();

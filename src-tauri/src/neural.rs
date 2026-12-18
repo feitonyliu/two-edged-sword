@@ -536,6 +536,7 @@ fn generate(
     sid: i32,
     rate: f64,
 ) -> Option<(Vec<f32>, u32)> {
+    let text = &for_kokoro(text);
     let voice = phonemize_lang(model, sid);
     let english = matches!(voice, Some("en-us") | Some("en"));
     let (said, codepoints) = match voice {
@@ -557,6 +558,58 @@ fn generate(
     let audio = tts.generate_with_config(&said, &gen_config, None::<fn(&[f32], f32) -> bool>)?;
     let rate = audio.sample_rate().max(1) as u32;
     Some((trim(audio.samples().to_vec(), rate), rate))
+}
+
+/// What Kokoro is given: a dash between words ("morning—the first day") as a comma: Kokoro's lexicon has no word
+/// "morning—the", so the verse went to espeak, which dropped words; and a spaced dash it passes
+/// over without a pause. A dash between numbers (a range) is left. And no quotation marks: a word
+/// with one stuck to it (`"Go`) isn't in its lexicon either, and was skipped. An apostrophe
+/// inside or after a word ("don't", "brothers'") stays.
+fn for_kokoro(text: &str) -> String {
+    let mut prev = ' ';
+    let unquoted: String = text
+        .chars()
+        .filter(|&c| {
+            let quote = matches!(c, '"' | '\u{201C}' | '\u{201D}' | '\u{201E}' | '\u{00AB}' | '\u{00BB}')
+                || (matches!(c, '\'' | '\u{2018}') && !prev.is_alphanumeric());
+            prev = c;
+            !quote
+        })
+        .collect();
+    // An ellipsis ("…", "...", or the NIV's &#133;, which is U+0085) is left out: Kokoro reads it
+    // strangely.
+    // "&" is said "and": it's no word in the lexicon, and was skipped.
+    let plain = unquoted.replace("...", " ").replace(['\u{2026}', '\u{0085}'], " ").replace('&', " and ");
+    let mut squeezed = String::with_capacity(plain.len());
+    for c in plain.chars() {
+        if !(c == ' ' && squeezed.ends_with(' ')) {
+            squeezed.push(c);
+        }
+    }
+    dashes_as_commas(squeezed.trim())
+}
+
+fn dashes_as_commas(text: &str) -> String {
+    let chars: Vec<char> = text.chars().collect();
+    let mut out = String::with_capacity(text.len() + 8);
+    for (i, &c) in chars.iter().enumerate() {
+        if matches!(c, '\u{2013}' | '\u{2014}' | '\u{2015}') {
+            let before = chars[..i].iter().rev().find(|c| !c.is_whitespace());
+            let after = chars[i + 1..].iter().find(|c| !c.is_whitespace());
+            if !(before.is_some_and(|c| c.is_ascii_digit()) && after.is_some_and(|c| c.is_ascii_digit())) {
+                while out.ends_with(' ') {
+                    out.pop();
+                }
+                out.push_str(", ");
+                continue;
+            }
+        }
+        if c == ' ' && out.ends_with(", ") {
+            continue;
+        }
+        out.push(c);
+    }
+    out
 }
 
 /// Load the model into the cache unless it is already there. True when it is ready to speak.
@@ -944,7 +997,8 @@ fn pieces(text: &str) -> Vec<(usize, usize, f32)> {
         let next_space = chars.peek().is_some_and(|&(_, n)| n.is_whitespace());
         let full = matches!(c, '.' | '!' | '?' | ';' | ':' | '·' | '׃' | '։' | '。' | '；' | '：' | '？' | '！');
         let comma = matches!(c, ',' | '،' | '，') && text[start..end].chars().count() >= 24;
-        if (full || comma) && next_space && text[end..].trim().chars().count() >= 12 {
+        let has_words = text[start..end].chars().any(char::is_alphanumeric); // not a lone "..."
+        if (full || comma) && next_space && has_words && text[end..].trim().chars().count() >= 12 {
             out.push((start, end, if full { 0.28 } else { 0.14 }));
             start = end;
         }
@@ -1000,8 +1054,8 @@ impl Slot {
 /// at a time, so a verse being read never waits behind the next one's pieces.
 static QUEUE: Mutex<std::collections::VecDeque<Arc<Slot>>> = Mutex::new(std::collections::VecDeque::new());
 static QUEUED: std::sync::Condvar = std::sync::Condvar::new();
-/// The next verse, asked for ahead, and the verse being read.
-static NEXT: Mutex<Option<Arc<Slot>>> = Mutex::new(None);
+/// The verses asked for ahead (the next two), and the verse being read.
+static NEXT: Mutex<Vec<Arc<Slot>>> = Mutex::new(Vec::new());
 static READING: Mutex<Option<Arc<Slot>>> = Mutex::new(None);
 
 fn lock<T>(m: &Mutex<T>) -> std::sync::MutexGuard<'_, T> {
@@ -1026,7 +1080,13 @@ fn enqueue(slot: Arc<Slot>, front: bool) {
                 if slot.cancelled.load(Ordering::SeqCst) {
                     break;
                 }
-                let audio = synth(&slot.app, slot.model, &slot.text[a..b], slot.sid, slot.rate as f64);
+                let part = &slot.text[a..b];
+                // Nothing to say (a lone "…"): silence, not a failure that would end the verse.
+                let audio = if part.chars().any(char::is_alphanumeric) {
+                    synth(&slot.app, slot.model, part, slot.sid, slot.rate as f64)
+                } else {
+                    Some((Vec::new(), lock(&slot.made).1.max(1)))
+                };
                 let mut m = lock(&slot.made);
                 match audio {
                     Some((samples, sr)) => {
@@ -1062,10 +1122,11 @@ fn cancel_all() {
     for s in lock(&QUEUE).drain(..) {
         s.cancel();
     }
-    for m in [&NEXT, &READING] {
-        if let Some(s) = lock(m).take() {
-            s.cancel();
-        }
+    for s in lock(&NEXT).drain(..) {
+        s.cancel();
+    }
+    if let Some(s) = lock(&READING).take() {
+        s.cancel();
     }
 }
 
@@ -1077,11 +1138,16 @@ pub fn neural_speak(app: AppHandle, id: u64, text: String, voice: String, rate: 
     PAUSED.store(false, Ordering::SeqCst);
     // The verse asked for ahead, if this is it (usually made, or being made, by now); else make
     // it first, before anything queued. Whatever else was asked for is no longer wanted.
-    let ahead = lock(&NEXT).take();
+    let ahead = {
+        let mut next = lock(&NEXT);
+        let at = next.iter().position(|s| s.is(&text, sid, rate));
+        at.map(|i| next.remove(i))
+    };
     let slot = match ahead {
-        Some(s) if s.is(&text, sid, rate) => s,
-        other => {
-            if let Some(o) = other {
+        Some(s) => s,
+        None => {
+            // Somewhere else: what was asked for ahead won't be read.
+            for o in lock(&NEXT).drain(..) {
                 o.cancel();
             }
             let s = Slot::new(app.clone(), model, text.clone(), sid, rate, true);
@@ -1153,7 +1219,7 @@ pub fn neural_speak(app: AppHandle, id: u64, text: String, voice: String, rate: 
         *lock(&SINK) = Some(Arc::new(sink));
         let sink = lock(&SINK).clone().expect("just set");
         let more = std::cell::Cell::new(cuts.len() > 1); // pieces still to come
-        // Join on whatever pieces are ready; false once there will be no more.
+                                                         // Join on whatever pieces are ready; false once there will be no more.
         let pump = |timed: &mut Vec<(usize, usize, f64, f64)>| {
             while more.get() {
                 match piece(timed.len(), false) {
@@ -1231,23 +1297,25 @@ pub fn neural_warm(app: AppHandle, voice: String) {
 }
 
 /// Make a coming verse now, while the current one plays, so `neural_speak` finds it ready. The
-/// page asks for the next verse right after starting this one. It's queued behind the verse being
+/// page asks for the next two right after starting this one: a long verse after a short one then
+/// has both their times to be made. It's queued behind the verse being
 /// read, so it never takes the engine from that one's pieces.
 #[tauri::command]
 pub fn neural_prepare(app: AppHandle, text: String, voice: String, rate: f64) {
     let Some((model, sid)) = parse_voice(&voice) else { return };
     let mut next = lock(&NEXT);
-    if next.as_ref().is_some_and(|s| s.is(&text, sid, rate)) {
+    if next.iter().any(|s| s.is(&text, sid, rate)) {
         return; // already asked for
     }
-    if let Some(old) = next.take() {
-        old.cancel();
+    // Two ahead at most: an older one left over is no longer wanted.
+    while next.len() >= 2 {
+        next.remove(0).cancel();
     }
     // Cut only while the verse being read is still being made (just after play was pressed): then
     // this one must start soon after that one's last piece. Otherwise there's a whole verse's time.
     let busy = lock(&READING).as_ref().is_some_and(|r| !lock(&r.made).2);
     let s = Slot::new(app, model, text, sid, rate, busy);
-    *next = Some(s.clone());
+    next.push(s.clone());
     drop(next);
     enqueue(s, false);
 }
@@ -1327,6 +1395,17 @@ mod tests {
     use super::*;
 
     #[test]
+    fn dashes_become_commas() {
+        assert_eq!(dashes_as_commas("morning\u{2014}the first day"), "morning, the first day");
+        assert_eq!(dashes_as_commas("morning \u{2013} the first day"), "morning, the first day");
+        assert_eq!(dashes_as_commas("verses 3\u{2013}5"), "verses 3\u{2013}5");
+        assert_eq!(for_kokoro("He said, \u{201C}Go, \u{2018}don't\u{2019} stay.\u{201D}"), "He said, Go, don't\u{2019} stay.");
+        assert_eq!(for_kokoro("said, \"Go\""), "said, Go");
+        assert_eq!(for_kokoro("and \u{2026} the rest... he said"), "and the rest he said");
+        assert_eq!(for_kokoro("Moses & Aaron, A&B"), "Moses and Aaron, A and B");
+    }
+
+    #[test]
     fn shown_names() {
         assert_eq!(shown_name("af_heart"), "Heart ♀");
         assert_eq!(shown_name("bm_george"), "George ♂");
@@ -1352,6 +1431,7 @@ mod tests {
         // A short verse is one piece, and so is a tail too short to stand alone.
         assert_eq!(said("Jesus wept."), ["Jesus wept."]);
         assert_eq!(said("He said: Go."), ["He said: Go."]);
+        assert_eq!(said("... and the rest of it follows here."), ["... and the rest of it follows here."]);
     }
     use std::io::{BufRead, BufReader, Write};
     use std::net::TcpListener;
