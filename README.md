@@ -168,6 +168,9 @@ To Rick Meyers, whose free e-Sword has put God's word into the hands of millions
 app reads e-Sword X's formats and library, and owes that to his work
 ([e-sword.net](https://www.e-sword.net)).
 
+To Tony Liu ([feitonyliu](https://github.com/feitonyliu)), who translated the app into 55 languages
+and gave it natural offline voices in Hebrew and Greek.
+
 ## Licence
 
 Two-edged Sword is free software under the [GNU General Public License](LICENSE), version 3 or
