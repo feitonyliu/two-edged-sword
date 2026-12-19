@@ -1852,6 +1852,8 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "Set up": "設定",
   "Show a verse per line": "每行顯示一節",
   "Show as paragraphs": "以段落顯示",
+  "Show as a printed page": "顯示為印刷頁面",
+  "Show each paragraph numbered": "每段編號顯示",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "依您勾選的順序顯示；至少須勾選一本。差異以第一本為準標出，第一本則以第二本為準。",
   Sleep: "睡眠",

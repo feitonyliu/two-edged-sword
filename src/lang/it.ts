@@ -1958,6 +1958,8 @@ const it: Record<keyof typeof en, Entry> = {
   "Set up": "Configura",
   "Show a verse per line": "Mostra un versetto per riga",
   "Show as paragraphs": "Mostra in paragrafi",
+  "Show as a printed page": "Mostra come pagina stampata",
+  "Show each paragraph numbered": "Mostra ogni paragrafo numerato",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Mostrate nell'ordine in cui le spunti; almeno una resta spuntata. Le differenze sono segnate rispetto alla prima, e quelle della prima rispetto alla seconda.",
   Sleep: "Timer",

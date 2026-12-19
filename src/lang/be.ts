@@ -2038,6 +2038,8 @@ const be: Record<keyof typeof en, Entry> = {
   "Set up": "Наладзіць",
   "Show a verse per line": "Паказваць верш у радку",
   "Show as paragraphs": "Паказваць абзацамі",
+  "Show as a printed page": "Паказваць як друкаваную старонку",
+  "Show each paragraph numbered": "Паказваць кожны абзац з нумарам",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Паказваюцца ў тым парадку, у якім вы іх адзначаеце; хоць адна застаецца адзначанай. Адрозненні пазначаюцца адносна першай, а ў першай — адносна другой.",
   Sleep: "Сон",

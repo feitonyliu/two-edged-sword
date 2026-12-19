@@ -1926,6 +1926,8 @@ const hu: Record<keyof typeof en, Entry> = {
   "Set up": "Beállítás",
   "Show a verse per line": "Soronként egy ige",
   "Show as paragraphs": "Megjelenítés bekezdésekként",
+  "Show as a printed page": "Megjelenítés nyomtatott oldalként",
+  "Show each paragraph numbered": "Minden bekezdés számozva",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "A bejelölés sorrendjében jelennek meg; legalább egy bejelölve marad. Az eltérések az elsőhöz képest vannak jelölve, az elsőé pedig a másodikhoz képest.",
   Sleep: "Elalvás",

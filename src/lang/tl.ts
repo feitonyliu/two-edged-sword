@@ -1946,6 +1946,8 @@ const tl: Record<keyof typeof en, Entry> = {
   "Set up": "I-set up",
   "Show a verse per line": "Isang talata bawat linya",
   "Show as paragraphs": "Ipakita bilang mga parapo",
+  "Show as a printed page": "Ipakita bilang nakalimbag na pahina",
+  "Show each paragraph numbered": "Ipakita ang bawat parapo nang may bilang",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Ipinapakita ayon sa pagkakasunod ng inyong pag-tsek; kahit isa ay nananatiling naka-tsek. Minamarkahan ang mga pagkakaiba laban sa una, at ang sa una laban sa ikalawa.",
   Sleep: "Sleep",

@@ -1886,6 +1886,8 @@ const ht: Record<keyof typeof en, Entry> = {
   "Set up": "Konfigire",
   "Show a verse per line": "Montre yon vèsè pa liy",
   "Show as paragraphs": "Montre an paragraf",
+  "Show as a printed page": "Montre tankou yon paj enprime",
+  "Show each paragraph numbered": "Montre chak paragraf ak nimewo li",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Yo parèt nan lòd ou tcheke yo; omwen youn rete tcheke. Diferans yo make konpare ak premye a, epi pa premye a konpare ak dezyèm nan.",
   Sleep: "Dòmi",

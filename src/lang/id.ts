@@ -1922,6 +1922,8 @@ const id: Record<keyof typeof en, Entry> = {
   "Set up": "Siapkan",
   "Show a verse per line": "Tampilkan satu ayat per baris",
   "Show as paragraphs": "Tampilkan sebagai paragraf",
+  "Show as a printed page": "Tampilkan sebagai halaman cetak",
+  "Show each paragraph numbered": "Tampilkan setiap paragraf bernomor",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Ditampilkan sesuai urutan Anda mencentangnya; setidaknya satu tetap dicentang. Perbedaan ditandai terhadap yang pertama, dan perbedaan yang pertama terhadap yang kedua.",
   Sleep: "Timer",

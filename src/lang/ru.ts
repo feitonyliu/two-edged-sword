@@ -2034,6 +2034,8 @@ const ru: Record<keyof typeof en, Entry> = {
   "Set up": "Настроить",
   "Show a verse per line": "Каждый стих с новой строки",
   "Show as paragraphs": "Показывать абзацами",
+  "Show as a printed page": "Показывать как печатную страницу",
+  "Show each paragraph numbered": "Показывать каждый абзац с номером",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Показываются в том порядке, в каком ты их отмечаешь; хотя бы одна остаётся отмеченной. Отличия отмечаются относительно первой, а у первой — относительно второй.",
   Sleep: "Сон",

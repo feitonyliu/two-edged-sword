@@ -1860,6 +1860,8 @@ const am: Record<keyof typeof en, Entry> = {
   "Set up": "አዘጋጅ",
   "Show a verse per line": "በአንድ መስመር አንድ ጥቅስ አሳይ",
   "Show as paragraphs": "በአንቀጾች አሳይ",
+  "Show as a printed page": "እንደ ታተመ ገጽ አሳይ",
+  "Show each paragraph numbered": "እያንዳንዱን አንቀጽ በቁጥር አሳይ",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "ምልክት ባደረጉባቸው ቅደም ተከተል ይታያሉ፤ ቢያንስ አንዱ ምልክት እንደተደረገበት ይቆያል። ልዩነቶች ከመጀመሪያው ጋር ተነጻጽረው፣ የመጀመሪያውም ከሁለተኛው ጋር ተነጻጽሮ ምልክት ይደረግባቸዋል።",
   Sleep: "ሰዓት ቆጣሪ",

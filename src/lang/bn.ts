@@ -1877,6 +1877,8 @@ const bn: Record<keyof typeof en, Entry> = {
   "Set up": "সাজান",
   "Show a verse per line": "প্রতি লাইনে একটি আয়াত দেখান",
   "Show as paragraphs": "অনুচ্ছেদ আকারে দেখান",
+  "Show as a printed page": "ছাপা পৃষ্ঠার মতো দেখান",
+  "Show each paragraph numbered": "প্রতিটি অনুচ্ছেদ নম্বরসহ দেখান",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "যে ক্রমে টিক দেন সেই ক্রমে দেখানো হয়; অন্তত একটিতে টিক থাকে। পার্থক্য প্রথমটির সঙ্গে মিলিয়ে চিহ্নিত হয়, আর প্রথমটির পার্থক্য দ্বিতীয়টির সঙ্গে।",
   Sleep: "ঘুম",

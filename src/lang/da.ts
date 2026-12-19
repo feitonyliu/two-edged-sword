@@ -1910,6 +1910,8 @@ const da: Record<keyof typeof en, Entry> = {
   "Set up": "Konfigurer",
   "Show a verse per line": "Vis ét vers per linje",
   "Show as paragraphs": "Vis som afsnit",
+  "Show as a printed page": "Vis som en trykt side",
+  "Show each paragraph numbered": "Vis hvert afsnit nummereret",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Vises i den rækkefølge, du markerer dem; mindst én forbliver markeret. Forskelle markeres i forhold til den første, og den førstes i forhold til den anden.",
   Sleep: "Sleep",

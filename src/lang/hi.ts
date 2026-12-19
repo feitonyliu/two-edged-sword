@@ -1873,6 +1873,8 @@ const hi: Record<keyof typeof en, Entry> = {
   "Set up": "सेट करें",
   "Show a verse per line": "हर पंक्ति में एक पद दिखाएँ",
   "Show as paragraphs": "अनुच्छेदों में दिखाएँ",
+  "Show as a printed page": "छपे पृष्ठ की तरह दिखाएँ",
+  "Show each paragraph numbered": "हर अनुच्छेद क्रमांक सहित दिखाएँ",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "उसी क्रम में दिखती हैं जिसमें आप उन पर टिक करते हैं; कम से कम एक पर टिक रहता है। अंतर पहली के मुक़ाबले चिह्नित होते हैं, और पहली के अंतर दूसरी के मुक़ाबले।",
   Sleep: "स्लीप",

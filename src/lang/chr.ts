@@ -1841,6 +1841,8 @@ const chr: Record<keyof typeof en, Entry> = {
   "Set up": "ᎯᏛᏅᎢᏍᏓ",
   "Show a verse per line": "ᏌᏉ ᎤᏪᎵ ᏌᏉ ᎦᏅᏅ ᎬᏂᎨᏒ ᏂᎬᏁᎸ",
   "Show as paragraphs": "ᎧᏃᎮᏛ ᎾᏍᎩᏯ ᎬᏂᎨᏒ ᏂᎬᏁᎸ",
+  "Show as a printed page": "ᎪᏪᎵ ᎦᎶᏪᏗ ᎾᏍᎩᏯ ᎬᏂᎨᏒ ᏂᎬᏁᎸ",
+  "Show each paragraph numbered": "ᏂᎦᏓ ᎧᏃᎮᏛ ᏗᏎᏍᏗ ᎬᏂᎨᏒ ᏂᎬᏁᎸ",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "ᎬᏂᎨᏒ ᏂᎬᏁᎭ ᏕᏣᏰᎸᏅ ᎾᏍᎩᏯ; ᏌᏉ ᎤᏍᏗᎩᏛ ᎤᏰᎸᏛ ᎨᏐ. ᏧᏓᎴᏅᏛ ᏗᏰᎸᎯ ᎢᎬᏱᏱ ᏗᏟᎶᏛ, ᎢᎬᏱᏱᏃ ᏔᎵᏁ ᏗᏟᎶᏛ.",
   Sleep: "ᎦᎵᏍᏗ",

@@ -1910,6 +1910,8 @@ const et: Record<keyof typeof en, Entry> = {
   "Set up": "Seadista",
   "Show a verse per line": "Näita iga salmi eraldi real",
   "Show as paragraphs": "Näita lõikudena",
+  "Show as a printed page": "Näita trükitud lehena",
+  "Show each paragraph numbered": "Näita iga lõiku nummerdatult",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Näidatakse märkimise järjekorras; vähemalt üks jääb märgituks. Erinevused märgitakse esimese suhtes ja esimese omad teise suhtes.",
   Sleep: "Uni",

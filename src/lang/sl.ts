@@ -2036,6 +2036,8 @@ const sl: Record<keyof typeof en, Entry> = {
   "Set up": "Nastavi",
   "Show a verse per line": "Pokaži en verz na vrstico",
   "Show as paragraphs": "Pokaži kot odstavke",
+  "Show as a printed page": "Pokaži kot natisnjeno stran",
+  "Show each paragraph numbered": "Pokaži vsak odstavek oštevilčen",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Prikazane so v vrstnem redu, kot jih označite; vsaj ena ostane označena. Razlike so označene glede na prvo, razlike prve pa glede na drugo.",
   Sleep: "Spanje",

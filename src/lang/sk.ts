@@ -2016,6 +2016,8 @@ const sk: Record<keyof typeof en, Entry> = {
   "Set up": "Nastaviť",
   "Show a verse per line": "Zobraziť verš na riadok",
   "Show as paragraphs": "Zobraziť v odsekoch",
+  "Show as a printed page": "Zobraziť ako tlačenú stranu",
+  "Show each paragraph numbered": "Zobraziť každý odsek s číslom",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Zobrazujú sa v poradí, v akom ich zaškrtneš; aspoň jedna zostane zaškrtnutá. Rozdiely sa vyznačujú oproti prvej a pri prvej oproti druhej.",
   Sleep: "Časovač",

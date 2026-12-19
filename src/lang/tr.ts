@@ -1914,6 +1914,8 @@ const tr: Record<keyof typeof en, Entry> = {
   "Set up": "Kur",
   "Show a verse per line": "Her satırda bir ayet göster",
   "Show as paragraphs": "Paragraf olarak göster",
+  "Show as a printed page": "Basılı sayfa olarak göster",
+  "Show each paragraph numbered": "Her paragrafı numaralı göster",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "İşaretlediğiniz sırayla gösterilir; en az biri işaretli kalır. Farklar ilkine göre, ilkinin farkları da ikinciye göre işaretlenir.",
   Sleep: "Uyku",

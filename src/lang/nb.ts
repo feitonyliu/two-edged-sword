@@ -1911,6 +1911,8 @@ const nb: Record<keyof typeof en, Entry> = {
   "Set up": "Sett opp",
   "Show a verse per line": "Vis ett vers per linje",
   "Show as paragraphs": "Vis som avsnitt",
+  "Show as a printed page": "Vis som en trykt side",
+  "Show each paragraph numbered": "Vis hvert avsnitt nummerert",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Vises i den rekkefølgen du krysser av; minst én forblir avkrysset. Forskjeller merkes mot den første, og den førstes mot den andre.",
   Sleep: "Sleep",

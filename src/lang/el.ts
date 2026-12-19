@@ -1943,6 +1943,8 @@ const el: Record<keyof typeof en, Entry> = {
   "Set up": "Ρύθμιση",
   "Show a verse per line": "Ένας στίχος ανά γραμμή",
   "Show as paragraphs": "Προβολή σε παραγράφους",
+  "Show as a printed page": "Προβολή ως τυπωμένη σελίδα",
+  "Show each paragraph numbered": "Προβολή κάθε παραγράφου με αριθμό",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Εμφανίζονται με τη σειρά που τις επιλέγετε· τουλάχιστον μία μένει επιλεγμένη. Οι διαφορές σημειώνονται σε σχέση με την πρώτη, και της πρώτης σε σχέση με τη δεύτερη.",
   Sleep: "Ύπνος",

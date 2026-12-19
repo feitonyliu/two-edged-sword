@@ -1878,6 +1878,8 @@ const or: Record<keyof typeof en, Entry> = {
   "Set up": "ସେଟ୍ ଅପ୍",
   "Show a verse per line": "ପ୍ରତି ଧାଡ଼ିରେ ଗୋଟିଏ ପଦ ଦେଖାନ୍ତୁ",
   "Show as paragraphs": "ଅନୁଚ୍ଛେଦ ଭାବରେ ଦେଖାନ୍ତୁ",
+  "Show as a printed page": "ଛପା ପୃଷ୍ଠା ଭଳି ଦେଖାନ୍ତୁ",
+  "Show each paragraph numbered": "ପ୍ରତ୍ୟେକ ଅନୁଚ୍ଛେଦ ନମ୍ବର ସହ ଦେଖାନ୍ତୁ",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "ଆପଣ ଟିକ୍ କରିଥିବା କ୍ରମରେ ଦେଖାଯାଏ; ଅତି କମରେ ଗୋଟିଏ ଟିକ୍ ହୋଇ ରହେ। ପାର୍ଥକ୍ୟଗୁଡ଼ିକ ପ୍ରଥମଟି ତୁଳନାରେ ଚିହ୍ନିତ ହୁଏ, ଏବଂ ପ୍ରଥମଟିର ପାର୍ଥକ୍ୟ ଦ୍ୱିତୀୟଟି ତୁଳନାରେ।",
   Sleep: "ସ୍ଲିପ୍",

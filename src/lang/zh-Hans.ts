@@ -1851,6 +1851,8 @@ const zhHans: Record<keyof typeof en, Entry> = {
   "Set up": "设置",
   "Show a verse per line": "每节经文单独一行",
   "Show as paragraphs": "按段落显示",
+  "Show as a printed page": "显示为印刷页面",
+  "Show each paragraph numbered": "每段编号显示",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "按您勾选的顺序显示；至少保留一个勾选。差异以第一个为准标出，第一个的差异则以第二个为准。",
   Sleep: "睡眠",

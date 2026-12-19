@@ -1881,6 +1881,8 @@ const ko: Record<keyof typeof en, Entry> = {
   "Set up": "설정하기",
   "Show a verse per line": "한 줄에 한 구절씩 표시",
   "Show as paragraphs": "문단으로 표시",
+  "Show as a printed page": "인쇄된 페이지처럼 표시",
+  "Show each paragraph numbered": "문단마다 번호를 붙여 표시",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "선택한 순서대로 표시되며, 하나 이상은 항상 선택되어 있습니다. 차이는 첫 번째 번역본을 기준으로, 첫 번째 번역본의 차이는 두 번째를 기준으로 표시됩니다.",
   Sleep: "취침",

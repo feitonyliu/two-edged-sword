@@ -58,6 +58,8 @@ const phoneRead: Dict = {
   "Set up": "Set up",
   "Show a verse per line": "Show a verse per line",
   "Show as paragraphs": "Show as paragraphs",
+  "Show as a printed page": "Show as a printed page",
+  "Show each paragraph numbered": "Show each paragraph numbered",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.",
   Sleep: "Sleep",

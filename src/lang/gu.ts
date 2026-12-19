@@ -1868,6 +1868,8 @@ const gu: Record<keyof typeof en, Entry> = {
   "Set up": "સેટ અપ કરો",
   "Show a verse per line": "દરેક લીટીએ એક કલમ બતાવો",
   "Show as paragraphs": "પેરા તરીકે બતાવો",
+  "Show as a printed page": "છપાયેલા પાના તરીકે બતાવો",
+  "Show each paragraph numbered": "દરેક પેરા ક્રમાંક સાથે બતાવો",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "તમે ટિક કરો તે ક્રમમાં બતાવાય છે; ઓછામાં ઓછું એક ટિક રહે છે. તફાવતો પહેલા સામે ચિહ્નિત થાય છે, અને પહેલાના બીજા સામે.",
   Sleep: "સ્લીપ",

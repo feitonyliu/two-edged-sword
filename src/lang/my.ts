@@ -1871,6 +1871,8 @@ const my: Record<keyof typeof en, Entry> = {
   "Set up": "သတ်မှတ်ရန်",
   "Show a verse per line": "တစ်ကြောင်းလျှင် ကျမ်းပိုဒ်တစ်ပိုဒ် ပြရန်",
   "Show as paragraphs": "စာပိုဒ်များအဖြစ် ပြရန်",
+  "Show as a printed page": "ပုံနှိပ်စာမျက်နှာအဖြစ် ပြရန်",
+  "Show each paragraph numbered": "စာပိုဒ်တိုင်းကို နံပါတ်တပ်၍ ပြရန်",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "သင် အမှန်ခြစ်သည့် အစဉ်အတိုင်း ပြသည်; အနည်းဆုံး တစ်ခု အမှန်ခြစ်ထားရမည်။ ကွာခြားချက်များကို ပထမတစ်ခုနှင့် နှိုင်းယှဉ်၍ မှတ်ပြီး ပထမတစ်ခု၏ ကွာခြားချက်များကို ဒုတိယတစ်ခုနှင့် နှိုင်းယှဉ်၍ မှတ်သည်။",
   Sleep: "အိပ်ချိန်",

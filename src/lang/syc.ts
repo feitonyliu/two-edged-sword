@@ -1865,6 +1865,8 @@ const syc: Record<keyof typeof en, Entry> = {
   "Set up": "ܛܝܒ",
   "Show a verse per line": "ܚܘܝ ܦܣܘܩܐ ܒܟܠ ܣܪܛܐ",
   "Show as paragraphs": "ܚܘܝ ܐܝܟ ܦܣ̈ܩܐ",
+  "Show as a printed page": "ܚܘܝ ܐܝܟ ܦܬܐ ܟܬܝܒܬܐ",
+  "Show each paragraph numbered": "ܚܘܝ ܟܠ ܦܣܩܐ ܥܡ ܡܢܝܢܗ",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "ܡܬܚܙܝܢ ܒܛܟܣܐ ܕܪܫܡܬ ܐܢܘܢ؛ ܚܕ ܠܟܠ ܗܘܢܐ ܦܐܫ ܪܫܝܡ. ܫܘܚ̈ܠܦܐ ܡܬܪܫܡܝܢ ܠܘܩܒܠ ܩܕܡܝܐ، ܘܕܩܕܡܝܐ ܠܘܩܒܠ ܬܪܝܢܐ.",
   Sleep: "ܫܢܬܐ",

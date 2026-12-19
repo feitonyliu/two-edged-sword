@@ -1910,6 +1910,8 @@ const sv: Record<keyof typeof en, Entry> = {
   "Set up": "Ställ in",
   "Show a verse per line": "Visa en vers per rad",
   "Show as paragraphs": "Visa som stycken",
+  "Show as a printed page": "Visa som en tryckt sida",
+  "Show each paragraph numbered": "Visa varje stycke numrerat",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Visas i den ordning du bockar för dem; minst en förblir förbockad. Skillnader markeras mot den första, och den förstas mot den andra.",
   Sleep: "Sleeptimer",

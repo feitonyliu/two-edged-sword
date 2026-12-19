@@ -1937,6 +1937,8 @@ const fr: Record<keyof typeof en, Entry> = {
   "Set up": "Configurer",
   "Show a verse per line": "Afficher un verset par ligne",
   "Show as paragraphs": "Afficher en paragraphes",
+  "Show as a printed page": "Afficher comme une page imprimée",
+  "Show each paragraph numbered": "Afficher chaque paragraphe numéroté",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Affichées dans l'ordre où vous les cochez ; au moins une reste cochée. Les différences sont marquées par rapport à la première, et celles de la première par rapport à la deuxième.",
   Sleep: "Minuteur",

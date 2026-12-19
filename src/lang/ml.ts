@@ -1897,6 +1897,8 @@ const ml: Record<keyof typeof en, Entry> = {
   "Set up": "സജ്ജീകരിക്കുക",
   "Show a verse per line": "ഓരോ വരിയിലും ഒരു വചനം കാണിക്കുക",
   "Show as paragraphs": "ഖണ്ഡികകളായി കാണിക്കുക",
+  "Show as a printed page": "അച്ചടിച്ച പേജ് പോലെ കാണിക്കുക",
+  "Show each paragraph numbered": "ഓരോ ഖണ്ഡികയും നമ്പറോടെ കാണിക്കുക",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "നിങ്ങൾ ടിക്ക് ചെയ്യുന്ന ക്രമത്തിൽ കാണിക്കും; ഒരെണ്ണമെങ്കിലും ടിക്ക് ചെയ്തിരിക്കും. വ്യത്യാസങ്ങൾ ആദ്യത്തേതുമായി താരതമ്യം ചെയ്തും, ആദ്യത്തേതിന്റേത് രണ്ടാമത്തേതുമായി താരതമ്യം ചെയ്തും അടയാളപ്പെടുത്തുന്നു.",
   Sleep: "ഉറക്കം",

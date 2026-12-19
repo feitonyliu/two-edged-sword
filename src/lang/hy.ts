@@ -1922,6 +1922,8 @@ const hy: Record<keyof typeof en, Entry> = {
   "Set up": "Կարգավորել",
   "Show a verse per line": "Ցուցադրել մեկ համար յուրաքանչյուր տողում",
   "Show as paragraphs": "Ցուցադրել պարբերություններով",
+  "Show as a printed page": "Ցուցադրել որպես տպագիր էջ",
+  "Show each paragraph numbered": "Ցուցադրել յուրաքանչյուր պարբերությունը համարով",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Ցուցադրվում են այն հերթականությամբ, որով նշում եք դրանք. առնվազն մեկը մնում է նշված։ Տարբերությունները նշվում են առաջինի համեմատ, իսկ առաջինինը՝ երկրորդի համեմատ։",
   Sleep: "Քուն",

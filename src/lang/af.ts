@@ -1920,6 +1920,8 @@ const af: Record<keyof typeof en, Entry> = {
   "Set up": "Stel op",
   "Show a verse per line": "Wys een vers per reël",
   "Show as paragraphs": "Wys as paragrawe",
+  "Show as a printed page": "Wys as 'n gedrukte bladsy",
+  "Show each paragraph numbered": "Wys elke paragraaf genommer",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Gewys in die volgorde waarin jy hulle merk; ten minste een bly gemerk. Verskille word teenoor die eerste gemerk, en dié van die eerste teenoor die tweede.",
   Sleep: "Slaap",

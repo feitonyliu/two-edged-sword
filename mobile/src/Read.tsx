@@ -233,6 +233,8 @@ export function Read({
   const [bible, setBible] = useState<string>(() => saved("bible", READ_START.bible));
   const [loc, setLoc] = useState<Loc>(() => saved("loc", READ_START.place));
   const [layout, setLayout] = useState<Layout>(() => saved("layout", "verse"));
+  // A book's paragraphs: numbered rows ("verse"), or running on as a printed page ("paragraph").
+  const [docLayout, setDocLayout] = useState<Layout>(() => saved("docLayout", "verse"));
   const [sel, setSel] = useState<number>(() => saved("verse", 1));
   const [study, setStudy] = useState(false);
   const [choosing, setChoosing] = useState(false);
@@ -497,6 +499,7 @@ export function Read({
   }, [modules.map((m) => m.id).join("|"), bible]); // eslint-disable-line react-hooks/exhaustive-deps -- the ids, not the array made anew each render
   useEffect(() => save("loc", loc), [loc]);
   useEffect(() => save("layout", layout), [layout]);
+  useEffect(() => save("docLayout", docLayout), [docLayout]);
   useEffect(() => save("verse", sel), [sel]);
   useEffect(() => {
     // Only the Bible still chosen: a slow answer for the one before it is dropped.
@@ -1078,6 +1081,13 @@ export function Read({
             >
               <Icon name="speaker" size={22} />
             </button>
+            <button
+              className="ibtn"
+              aria-label={docLayout === "paragraph" ? t("Show each paragraph numbered") : t("Show as a printed page")}
+              onClick={() => setDocLayout(docLayout === "paragraph" ? "verse" : "paragraph")}
+            >
+              <Icon name={docLayout === "paragraph" ? "verses" : "paragraph"} size={22} />
+            </button>
             <button className="pill" onClick={() => visit(loc, sel)} aria-label={t("Back to the Bible")}>
               {t("Bible")}
             </button>
@@ -1151,6 +1161,7 @@ export function Read({
                 title={docMod?.title ?? doc.module}
                 rtl={docMod?.rtl}
                 chapter={doc.chapter}
+                flow={docLayout === "paragraph"}
                 onRef={(r) => goTo(r)}
                 onImage={(src) => setImage({ src })}
                 onChapter={(c) => openDoc(doc.module, c)}

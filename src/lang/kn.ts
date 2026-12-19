@@ -1878,6 +1878,8 @@ const kn: Record<keyof typeof en, Entry> = {
   "Set up": "ಹೊಂದಿಸಿ",
   "Show a verse per line": "ಪ್ರತಿ ಸಾಲಿಗೆ ಒಂದು ವಚನ ತೋರಿಸಿ",
   "Show as paragraphs": "ಅನುಚ್ಛೇದಗಳಾಗಿ ತೋರಿಸಿ",
+  "Show as a printed page": "ಮುದ್ರಿತ ಪುಟದಂತೆ ತೋರಿಸಿ",
+  "Show each paragraph numbered": "ಪ್ರತಿ ಅನುಚ್ಛೇದವನ್ನು ಸಂಖ್ಯೆಯೊಂದಿಗೆ ತೋರಿಸಿ",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "ನೀವು ಗುರುತು ಹಾಕುವ ಕ್ರಮದಲ್ಲಿ ತೋರಿಸಲಾಗುತ್ತದೆ; ಕನಿಷ್ಠ ಒಂದಕ್ಕೆ ಗುರುತು ಉಳಿಯುತ್ತದೆ. ವ್ಯತ್ಯಾಸಗಳನ್ನು ಮೊದಲನೆಯದಕ್ಕೆ ಹೋಲಿಸಿ, ಮತ್ತು ಮೊದಲನೆಯದರ ವ್ಯತ್ಯಾಸಗಳನ್ನು ಎರಡನೆಯದಕ್ಕೆ ಹೋಲಿಸಿ ಗುರುತಿಸಲಾಗುತ್ತದೆ.",
   Sleep: "ನಿದ್ರೆ",

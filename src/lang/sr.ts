@@ -1938,6 +1938,8 @@ const sr: Record<keyof typeof en, Entry> = {
   "Set up": "Подесите",
   "Show a verse per line": "Прикажите стих по реду",
   "Show as paragraphs": "Прикажите као пасусе",
+  "Show as a printed page": "Прикажите као штампану страну",
+  "Show each paragraph numbered": "Прикажите сваки пасус са бројем",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Приказују се редом којим их означите; бар једна остаје означена. Разлике се означавају у односу на прву, а прве у односу на другу.",
   Sleep: "Спавање",

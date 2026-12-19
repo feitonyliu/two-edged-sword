@@ -1929,6 +1929,8 @@ const es: Record<keyof typeof en, Entry> = {
   "Set up": "Configurar",
   "Show a verse per line": "Mostrar un versículo por línea",
   "Show as paragraphs": "Mostrar como párrafos",
+  "Show as a printed page": "Mostrar como página impresa",
+  "Show each paragraph numbered": "Mostrar cada párrafo numerado",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Se muestran en el orden en que las marcas; al menos una queda marcada. Las diferencias se marcan respecto a la primera, y las de la primera respecto a la segunda.",
   Sleep: "Apagado",

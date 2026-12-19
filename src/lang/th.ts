@@ -1856,6 +1856,8 @@ const th: Record<keyof typeof en, Entry> = {
   "Set up": "ตั้งค่า",
   "Show a verse per line": "แสดงข้อละบรรทัด",
   "Show as paragraphs": "แสดงเป็นย่อหน้า",
+  "Show as a printed page": "แสดงแบบหน้าพิมพ์",
+  "Show each paragraph numbered": "แสดงแต่ละย่อหน้าพร้อมหมายเลข",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "แสดงตามลำดับที่คุณติ๊ก ต้องติ๊กไว้อย่างน้อยหนึ่งฉบับ ความต่างจะทำเครื่องหมายเทียบกับฉบับแรก และของฉบับแรกเทียบกับฉบับที่สอง",
   Sleep: "ตั้งเวลาปิด",

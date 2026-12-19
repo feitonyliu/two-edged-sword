@@ -1912,6 +1912,8 @@ const sq: Record<keyof typeof en, Entry> = {
   "Set up": "Konfiguro",
   "Show a verse per line": "Shfaq një varg për rresht",
   "Show as paragraphs": "Shfaq si paragrafë",
+  "Show as a printed page": "Shfaq si faqe të shtypur",
+  "Show each paragraph numbered": "Shfaq çdo paragraf me numër",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Shfaqen sipas radhës që i shënoni; të paktën një mbetet i shënuar. Ndryshimet shënohen kundrejt të parit, dhe ato të parit kundrejt të dytit.",
   Sleep: "Gjumi",

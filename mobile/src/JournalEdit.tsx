@@ -306,7 +306,8 @@ function JournalEdit({
     <>
       <div className="scrim" onClick={onClose} />
       <section className="jedit" aria-label={t("Journal entry")}>
-        <div className="shead">
+        {/* Centred, not on the text's baseline: the speaker is an icon, which has none of its own. */}
+        <div className="shead" style={{ alignItems: "center" }}>
           <span className="m" style={{ flex: 1 }}>
             {words ? pn(words, "{n} word", "{n} words") : ""}
           </span>

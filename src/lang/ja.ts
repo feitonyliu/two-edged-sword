@@ -1894,6 +1894,8 @@ const ja: Record<keyof typeof en, Entry> = {
   "Set up": "設定する",
   "Show a verse per line": "1行に1節ずつ表示",
   "Show as paragraphs": "段落で表示",
+  "Show as a printed page": "印刷されたページのように表示",
+  "Show each paragraph numbered": "段落ごとに番号を付けて表示",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "チェックした順に表示されます。少なくとも1つはチェックされたままです。違いは最初の聖書と比べて示され、最初の聖書の違いは2番目と比べて示されます。",
   Sleep: "スリープ",

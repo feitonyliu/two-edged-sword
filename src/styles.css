@@ -1123,6 +1123,47 @@ body:has(.viewer) .popover {
 .dseg {
   transition: background 0.2s;
 }
+/* Its text runs on under its number rather than leaving a column beside it: the number floats at the
+   start of the first line, the markers keep a strip of their own at the end. */
+.v.dseg {
+  display: flow-root;
+  padding-inline-end: 40px;
+}
+.dseg > .dsegn {
+  float: inline-start;
+  margin-inline-end: 8px;
+}
+.dseg > .gut {
+  position: absolute;
+  top: 6px;
+  inset-inline-end: 10px;
+  width: 20px;
+}
+/* By paragraph: the page as printed, each number small and raised at its paragraph's start. */
+.flow .v.dseg {
+  padding-inline: 0 24px;
+}
+.flow .v.dseg:not(.sel):hover {
+  background: none;
+  box-shadow: none;
+}
+.flow .dseg > .dsegn {
+  font: 600 11px/1 var(--ui);
+  margin: 0.35em 4px 0 0;
+}
+.flow .dseg > .dsegn span {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+.flow .dseg > .gut {
+  inset-inline-end: 0;
+}
+.flow .dseg + .dseg {
+  margin-top: 0.7em;
+}
 .dsegtext {
   min-width: 0;
 }

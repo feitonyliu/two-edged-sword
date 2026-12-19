@@ -1895,6 +1895,8 @@ const ta: Record<keyof typeof en, Entry> = {
   "Set up": "அமை",
   "Show a verse per line": "ஒரு வரிக்கு ஒரு வசனம் காட்டு",
   "Show as paragraphs": "பத்திகளாகக் காட்டு",
+  "Show as a printed page": "அச்சிட்ட பக்கமாகக் காட்டு",
+  "Show each paragraph numbered": "ஒவ்வொரு பத்தியையும் எண்ணுடன் காட்டு",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "நீங்கள் டிக் செய்யும் வரிசையில் காட்டப்படும்; குறைந்தது ஒன்று டிக் செய்யப்பட்டே இருக்கும். வேறுபாடுகள் முதலாவதுடன் ஒப்பிட்டும், முதலாவதின் வேறுபாடுகள் இரண்டாவதுடன் ஒப்பிட்டும் குறிக்கப்படும்.",
   Sleep: "உறக்கம்",

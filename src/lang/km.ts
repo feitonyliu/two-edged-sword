@@ -1878,6 +1878,8 @@ const km: Record<keyof typeof en, Entry> = {
   "Set up": "រៀបចំ",
   "Show a verse per line": "បង្ហាញខគម្ពីរមួយក្នុងមួយបន្ទាត់",
   "Show as paragraphs": "បង្ហាញជាកថាខណ្ឌ",
+  "Show as a printed page": "បង្ហាញដូចទំព័របោះពុម្ព",
+  "Show each paragraph numbered": "បង្ហាញកថាខណ្ឌនីមួយៗជាមួយលេខ",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "បង្ហាញតាមលំដាប់ដែលអ្នកធីកពួកវា; យ៉ាងហោចណាស់មួយនៅតែត្រូវបានធីក។ ភាពខុសគ្នាត្រូវបានសម្គាល់ធៀបនឹងព្រះគម្ពីរទីមួយ ហើយព្រះគម្ពីរទីមួយធៀបនឹងទីពីរ។",
   Sleep: "គេង",

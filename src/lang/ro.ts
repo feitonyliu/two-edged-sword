@@ -1971,6 +1971,8 @@ const ro: Record<keyof typeof en, Entry> = {
   "Set up": "Configurează",
   "Show a verse per line": "Arată un verset pe rând",
   "Show as paragraphs": "Arată ca paragrafe",
+  "Show as a printed page": "Arată ca pagină tipărită",
+  "Show each paragraph numbered": "Arată fiecare paragraf numerotat",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Afișate în ordinea în care le bifați; cel puțin una rămâne bifată. Diferențele sunt marcate față de prima, iar ale primei față de a doua.",
   Sleep: "Oprire",

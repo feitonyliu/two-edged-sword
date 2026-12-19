@@ -1931,6 +1931,8 @@ const nl: Record<keyof typeof en, Entry> = {
   "Set up": "Instellen",
   "Show a verse per line": "Eén vers per regel tonen",
   "Show as paragraphs": "Als alinea's tonen",
+  "Show as a printed page": "Als gedrukte pagina tonen",
+  "Show each paragraph numbered": "Elke alinea genummerd tonen",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Getoond in de volgorde waarin u ze aanvinkt; er blijft er minstens één aangevinkt. Verschillen worden gemarkeerd ten opzichte van de eerste, en die van de eerste ten opzichte van de tweede.",
   Sleep: "Slaap",

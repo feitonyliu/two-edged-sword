@@ -1943,6 +1943,8 @@ const de: Record<keyof typeof en, Entry> = {
   "Set up": "Einrichten",
   "Show a verse per line": "Einen Vers pro Zeile anzeigen",
   "Show as paragraphs": "Als Absätze anzeigen",
+  "Show as a printed page": "Als gedruckte Seite anzeigen",
+  "Show each paragraph numbered": "Jeden Absatz nummeriert anzeigen",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Angezeigt in der Reihenfolge, in der Sie sie ankreuzen; mindestens eine bleibt angekreuzt. Unterschiede werden gegenüber der ersten markiert, die der ersten gegenüber der zweiten.",
   Sleep: "Timer",

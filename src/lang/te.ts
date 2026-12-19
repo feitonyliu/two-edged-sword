@@ -1860,6 +1860,8 @@ const te: Record<keyof typeof en, Entry> = {
   "Set up": "అమర్చండి",
   "Show a verse per line": "ఒక్కో పంక్తికి ఒక వచనం చూపించండి",
   "Show as paragraphs": "పేరాలుగా చూపించండి",
+  "Show as a printed page": "ముద్రించిన పేజీలా చూపించండి",
+  "Show each paragraph numbered": "ప్రతి పేరాను సంఖ్యతో చూపించండి",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "మీరు టిక్ చేసిన క్రమంలో చూపబడతాయి; కనీసం ఒకటి టిక్ చేసి ఉంటుంది. తేడాలు మొదటిదానితో పోల్చి, మొదటిదాని తేడాలు రెండవదానితో పోల్చి గుర్తించబడతాయి.",
   Sleep: "నిద్ర",

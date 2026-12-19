@@ -21,7 +21,7 @@ import { SearchField, Topbar } from "./Shell";
 import { HlColor, hlName, useApp } from "./state";
 import { AboutTab, DictionaryTab, useRefPreview } from "./StudyPane";
 import { followWord } from "./dom";
-import { ClearButton, copyText, Popover, scrollToThird, SearchList, SideNav, wordAt, wordHover } from "./ui";
+import { ClearButton, copyText, Popover, scrollToThird, SearchList, Seg, SideNav, wordAt, wordHover } from "./ui";
 import { dayTitle, today as readingDay } from "./plans";
 import { useAssistant } from "./assistant";
 import { shortcut } from "./keys";
@@ -643,17 +643,28 @@ export function DocReader({ focus, setFocus, openPalette }: { focus: boolean; se
                     <bdi>{mod?.title}</bdi>
                     {titles.length ? ` · ${t("{n} of {total}", { n: i + 1, total: titles.length })}` : ""}
                   </div>
-                  <div style={{ display: "flex", alignItems: "center", gap: 6, marginTop: 6 }}>
+                  <div style={{ display: "flex", alignItems: "center", flexWrap: "wrap", gap: "6px", marginTop: 6 }}>
                     <h1 data-quiet-anchor style={{ margin: 0, font: "500 30px/1.15 var(--display)" }}>
                       {doc.title}
                     </h1>
                     {chapterMark}
+                    {/* As the Bible's: a paragraph per numbered row, or running on as a printed page. */}
+                    <span style={{ marginInlineStart: "auto" }}>
+                      <Seg
+                        value={app.settings.docLayout}
+                        options={[
+                          ["paragraph", t("Paragraph")],
+                          ["verse", t("Verse")],
+                        ]}
+                        onChange={(v) => app.set({ docLayout: v })}
+                      />
+                    </span>
                   </div>
                 </div>
               )}
               {art ? (
                 <div
-                  className={`es prose selectable docbody clickwords ${focus ? "focusjust" : ""}`}
+                  className={`es prose selectable docbody clickwords ${focus || app.settings.docLayout === "paragraph" ? "focusjust" : ""} ${app.settings.docLayout === "paragraph" || focus ? "flow" : ""}`}
                   dir={modDir(mod)}
                   {...wordHover}
                   onClick={(e) => {

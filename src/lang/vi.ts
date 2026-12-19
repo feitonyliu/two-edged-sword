@@ -1925,6 +1925,8 @@ const vi: Record<keyof typeof en, Entry> = {
   "Set up": "Thiết lập",
   "Show a verse per line": "Mỗi câu một dòng",
   "Show as paragraphs": "Hiển thị theo đoạn văn",
+  "Show as a printed page": "Hiển thị như trang in",
+  "Show each paragraph numbered": "Hiển thị từng đoạn có đánh số",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Hiển thị theo thứ tự bạn chọn; luôn có ít nhất một bản được chọn. Các điểm khác biệt được đánh dấu so với bản đầu tiên, còn của bản đầu tiên thì so với bản thứ hai.",
   Sleep: "Hẹn giờ",

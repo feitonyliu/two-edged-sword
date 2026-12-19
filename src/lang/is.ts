@@ -1910,6 +1910,8 @@ const is: Record<keyof typeof en, Entry> = {
   "Set up": "Setja upp",
   "Show a verse per line": "Sýna eitt vers í línu",
   "Show as paragraphs": "Sýna sem málsgreinar",
+  "Show as a printed page": "Sýna sem prentaða síðu",
+  "Show each paragraph numbered": "Sýna hverja málsgrein númeraða",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Sýndar í þeirri röð sem þú hakar við þær; a.m.k. ein er alltaf valin. Munur er merktur miðað við þá fyrstu, og munur þeirrar fyrstu miðað við aðra.",
   Sleep: "Svefn",

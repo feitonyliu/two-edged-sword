@@ -1912,6 +1912,8 @@ const la: Record<keyof typeof en, Entry> = {
   "Set up": "Institue",
   "Show a verse per line": "Ostende versum in singulis lineis",
   "Show as paragraphs": "Ostende ut paragraphos",
+  "Show as a printed page": "Ostende ut paginam impressam",
+  "Show each paragraph numbered": "Ostende singulos paragraphos numeratos",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Ostenduntur ordine quo eas notas; una saltem notata manet. Differentiae contra primam notantur, et primae contra secundam.",
   Sleep: "Somnus",

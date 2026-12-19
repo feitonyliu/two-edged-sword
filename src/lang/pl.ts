@@ -2053,6 +2053,8 @@ const pl: Record<keyof typeof en, Entry> = {
   "Set up": "Skonfiguruj",
   "Show a verse per line": "Pokaż werset w wierszu",
   "Show as paragraphs": "Pokaż jako akapity",
+  "Show as a printed page": "Pokaż jako stronę drukowaną",
+  "Show each paragraph numbered": "Pokaż każdy akapit z numerem",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Pokazywane w kolejności zaznaczania; co najmniej jeden pozostaje zaznaczony. Różnice są oznaczane względem pierwszego, a różnice pierwszego względem drugiego.",
   Sleep: "Uśpienie",

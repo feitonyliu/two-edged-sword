@@ -1928,6 +1928,8 @@ const sw: Record<keyof typeof en, Entry> = {
   "Set up": "Weka",
   "Show a verse per line": "Onyesha mstari mmoja kwa kila mstari wa maandishi",
   "Show as paragraphs": "Onyesha kama aya",
+  "Show as a printed page": "Onyesha kama ukurasa uliochapishwa",
+  "Show each paragraph numbered": "Onyesha kila aya ikiwa na namba",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Huonyeshwa kwa mpangilio unavyozitia alama; angalau moja hubaki na alama. Tofauti huwekwa alama dhidi ya ya kwanza, na za ya kwanza dhidi ya ya pili.",
   Sleep: "Usingizi",

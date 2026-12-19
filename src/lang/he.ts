@@ -1891,6 +1891,8 @@ const he: Record<keyof typeof en, Entry> = {
   "Set up": "הגדרה",
   "Show a verse per line": "הצגת פסוק בכל שורה",
   "Show as paragraphs": "הצגה כפסקאות",
+  "Show as a printed page": "הצגה כדף מודפס",
+  "Show each paragraph numbered": "הצגת כל פסקה ממוספרת",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "מוצגים בסדר שבו סימנת אותם; לפחות אחד נשאר מסומן. ההבדלים מסומנים ביחס לראשון, וההבדלים של הראשון ביחס לשני.",
   Sleep: "שינה",

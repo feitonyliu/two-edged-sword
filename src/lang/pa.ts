@@ -1873,6 +1873,8 @@ const pa: Record<keyof typeof en, Entry> = {
   "Set up": "ਸੈੱਟ ਕਰੋ",
   "Show a verse per line": "ਹਰ ਲਾਈਨ ਵਿੱਚ ਇੱਕ ਆਇਤ ਦਿਖਾਓ",
   "Show as paragraphs": "ਪੈਰਿਆਂ ਵਜੋਂ ਦਿਖਾਓ",
+  "Show as a printed page": "ਛਪੇ ਪੰਨੇ ਵਾਂਗ ਦਿਖਾਓ",
+  "Show each paragraph numbered": "ਹਰ ਪੈਰਾ ਨੰਬਰ ਨਾਲ ਦਿਖਾਓ",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "ਉਸ ਕ੍ਰਮ ਵਿੱਚ ਦਿਖਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ ਜਿਸ ਵਿੱਚ ਤੁਸੀਂ ਉਨ੍ਹਾਂ ਉੱਤੇ ਨਿਸ਼ਾਨ ਲਗਾਉਂਦੇ ਹੋ; ਘੱਟੋ-ਘੱਟ ਇੱਕ ਉੱਤੇ ਨਿਸ਼ਾਨ ਰਹਿੰਦਾ ਹੈ। ਅੰਤਰ ਪਹਿਲੀ ਦੇ ਮੁਕਾਬਲੇ ਚਿੰਨ੍ਹਿਤ ਕੀਤੇ ਜਾਂਦੇ ਹਨ, ਅਤੇ ਪਹਿਲੀ ਦੇ ਅੰਤਰ ਦੂਜੀ ਦੇ ਮੁਕਾਬਲੇ।",
   Sleep: "ਸਲੀਪ",

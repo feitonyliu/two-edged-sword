@@ -83,6 +83,8 @@ export interface Settings {
   /** Modules ("commentary:wesley") read from e-Sword X where the app has its own copy too: the app's, otherwise. */
   eswordCopies: string[];
   layout: "verse" | "paragraph";
+  /** A book's paragraphs: each a numbered row ("verse"), or running on as a printed page ("paragraph"). */
+  docLayout: "verse" | "paragraph";
   bible: string;
   compare: string[];
   /** KJV History: where the KJV came from, or the English Bibles since. */
@@ -176,6 +178,7 @@ const DEFAULTS: Settings = {
   readEsword: true,
   eswordCopies: [],
   layout: "verse",
+  docLayout: "verse",
   bible: READ_START.bible,
   compare: COMPARE_DEFAULT,
   historyView: "before",

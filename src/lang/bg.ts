@@ -1919,6 +1919,8 @@ const bg: Record<keyof typeof en, Entry> = {
   "Set up": "Настрой",
   "Show a verse per line": "Покажи по един стих на ред",
   "Show as paragraphs": "Покажи като параграфи",
+  "Show as a printed page": "Покажи като печатна страница",
+  "Show each paragraph numbered": "Покажи всеки параграф с номер",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Показват се в реда, в който ги отметнете; поне един остава отметнат. Разликите се маркират спрямо първия, а тези на първия — спрямо втория.",
   Sleep: "Сън",

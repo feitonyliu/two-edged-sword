@@ -2027,6 +2027,8 @@ const uk: Record<keyof typeof en, Entry> = {
   "Set up": "Налаштувати",
   "Show a verse per line": "Показувати вірш на рядок",
   "Show as paragraphs": "Показувати абзацами",
+  "Show as a printed page": "Показувати як друковану сторінку",
+  "Show each paragraph numbered": "Показувати кожен абзац із номером",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Показуються в порядку, у якому ви їх позначаєте; хоча б одна залишається позначеною. Відмінності позначено щодо першої, а відмінності першої — щодо другої.",
   Sleep: "Сон",

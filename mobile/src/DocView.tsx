@@ -55,6 +55,7 @@ export function DocView({
   title,
   rtl,
   chapter,
+  flow,
   onRef,
   onImage,
   onChapter,
@@ -69,6 +70,8 @@ export function DocView({
   marks,
   goPara,
 }: {
+  /** The paragraphs as a printed page: small raised numbers, no rows (the Bible's paragraph layout). */
+  flow?: boolean;
   /** A paragraph to bring into view and choose once the chapter is in (a bookmark on it); `k` tells
    *  one ask from the next. */
   goPara?: { n: number; k: number } | null;
@@ -206,7 +209,7 @@ export function DocView({
         <p className="loading">{devo ? t("This reading isn’t in the book.") : t("This chapter isn’t in the book.")}</p>
       ) : (
         // In paragraphs, as Listen reads it, so the one being read can be marked and followed.
-        <div className="prose doc" dir={modDir({ rtl })} ref={body} onClick={tapWord(`${title}, ${chapter}`)}>
+        <div className={`prose doc ${flow ? "flow" : ""}`} dir={modDir({ rtl })} ref={body} onClick={tapWord(`${title}, ${chapter}`)}>
           {said && (
             <span
               className="said saidbox"

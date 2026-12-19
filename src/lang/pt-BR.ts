@@ -1922,6 +1922,8 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "Set up": "Configurar",
   "Show a verse per line": "Mostrar um versículo por linha",
   "Show as paragraphs": "Mostrar em parágrafos",
+  "Show as a printed page": "Mostrar como página impressa",
+  "Show each paragraph numbered": "Mostrar cada parágrafo numerado",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Mostradas na ordem em que você as marca; pelo menos uma fica marcada. As diferenças são marcadas em relação à primeira, e as da primeira em relação à segunda.",
   Sleep: "Timer",

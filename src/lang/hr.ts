@@ -1947,6 +1947,8 @@ const hr: Record<keyof typeof en, Entry> = {
   "Set up": "Postavi",
   "Show a verse per line": "Prikaži jedan redak po crti",
   "Show as paragraphs": "Prikaži kao odlomke",
+  "Show as a printed page": "Prikaži kao tiskanu stranicu",
+  "Show each paragraph numbered": "Prikaži svaki odlomak s brojem",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "Prikazuju se redom kojim ih označiš; barem jedan ostaje označen. Razlike se označavaju u odnosu na prvi, a prvoga u odnosu na drugi.",
   Sleep: "Spavanje",

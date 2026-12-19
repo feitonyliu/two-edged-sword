@@ -2066,6 +2066,8 @@ const ar: Record<keyof typeof en, Entry> = {
   "Set up": "تهيئة",
   "Show a verse per line": "إظهار كل آية في سطر",
   "Show as paragraphs": "إظهار كفقرات",
+  "Show as a printed page": "إظهار كصفحة مطبوعة",
+  "Show each paragraph numbered": "إظهار كل فقرة مرقّمة",
   "Shown in the order you tick them; at least one stays ticked. Differences are marked against the first, and the first's against the second.":
     "تظهر بالترتيب الذي تعلّمها به؛ ويبقى واحد على الأقل معلَّمًا. تُعلَّم الاختلافات مقارنةً بالأولى، واختلافات الأولى مقارنةً بالثانية.",
   Sleep: "النوم",
