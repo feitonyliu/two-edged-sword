@@ -728,8 +728,20 @@ reference, and images inline as `data:` URLs.
 | `make ios-phone TEAM=<team id> DEVICE=<udid>` | A release build on an iPhone or iPad (free personal team; the team id is kept out of the repo) |
 | `make ios-register DEVICE=<udid> TEAM=<team id>` | Add a new iPhone or iPad to the team's profile |
 | `make android-phone DEVICE=<serial>` | A release build signed with this Mac's debug key, over USB |
+| `make ios-testflight` | An App Store build, uploaded to TestFlight (see Releasing the phone app) |
+| `make android-release` | The website's APK, `target/Two-edged-Sword.apk`, signed with the release key |
+| `make android-publish` | Puts that APK on the GitHub release `android`, which the website links to |
 | `make modules-release`, `modules-publish`, `modules-manifest` | The downloads: the GitHub release `modules` (`tools/modules_release.py`) |
 | `make icons` | The app icons |
+
+**Releasing the phone app**
+
+The phone app's version is the desktop's: `mobile/src-tauri/tauri.conf.json` reads it from the root `package.json`, so build after a desktop release to match it. It ships two ways, each from `mobile/`:
+
+- **iPhone and iPad, through TestFlight.** `make ios-testflight` builds for App Store Connect and uploads with an App Store Connect API key: the `.p8` in `~/.appstoreconnect/private_keys/`, its key and issuer ids in the keychain items `asc-key-id` and `asc-issuer-id`, and the team id in `tes-apple-team-id`. Each upload's build number is the date and time. Xcode's export fails with Homebrew's rsync, so the target puts `/usr/bin` first. In App Store Connect › TestFlight, add the build to the external group "Public" and submit it for beta review (about a day); the group's public link is the one on the website and in the README. Every new build of an approved version goes to the group without another full review.
+- **Android, from the website.** `make android-release` builds the APK and signs it with the release keystore, `~/.tauri/tes-android-release.jks` (alias `tes`, password in the keychain item `tes-android-keystore`); `make android-publish` uploads it to the `android` release, marked never-latest so the desktop's download links aren't moved. Play Protect blocks it unless paused first (the website's steps say how). An update signed with any other key won't install over it, so never lose the keystore. A test build from `make android-phone` is signed with the debug key and has to be uninstalled before the release installs.
+
+**Keys to keep.** Losing this Mac shouldn't lose a release key. Keepr backs up `~/.tauri` hourly (the Android keystore, the updater key, and `apple/`: the Developer ID certificate as a `.p12` and the App Store Connect `.p8`, which Apple won't let you download again); the passwords (keystore, `.p12`, the notarytool app-specific password) are in the password manager. On a new Mac: open the `.p12` into the login keychain, copy the `.p8` back to `~/.appstoreconnect/private_keys/`, recreate the keychain items above with `security add-generic-password -a "$USER" -s <name> -w <value>`, and the notarytool profile with `xcrun notarytool store-credentials apple-notary --apple-id <Apple ID> --team-id <team id>`.
 
 **Debug scenes**: a debug build reads `TES_SCENE` (from `SIMCTL_CHILD_TES_SCENE` in the Simulator), comma-separated: `study`, `goto`, `word`, `compare`, `wide`, `library`, `about`, `more`, `page=settings`, `at=john 3:16`, `hlopen`, `pair=…` and more (the list is at `scene` in `lib.rs`, and each screen's own `sc.includes(...)`). The app's `log` command writes to `debug.log` in its data folder in a debug build, readable from the Simulator's container.
 
