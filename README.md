@@ -105,6 +105,8 @@ app's Library afterwards.
 
 - **Read** a chapter beside every commentary on the verse, cross-references, dictionaries and
   your notes. Click any word for its Greek or Hebrew.
+- **On your phone and tablet, too**: iPhone, iPad and Android, with the same Bibles and books, synced with the computer
+  over your home network. → [Download](#download)
 - **Highlight** in eight colours, each standing for a theme you name.
 - **Books and devotionals** from your library: highlight, bookmark, note, listen to or ask about any paragraph, as you would a verse.
 - **Listen** to anything read aloud, each word highlighted as it's spoken.
