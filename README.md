@@ -43,7 +43,7 @@ For iOS or iPadOS 16 or later. Install Apple's free [TestFlight](https://apps.ap
 
 ### Android
 
-For Android 9 or later. On your phone or tablet, download [Two-edged-Sword.apk](https://github.com/waynetd777/two-edged-sword/releases/download/android/Two-edged-Sword.apk) and open it. Android asks once to allow installing apps from your browser; allow it, then tap **Install**. For a new version, download it again: it installs over the old one.
+For Android 9 or later. Google Play Protect blocks apps that aren't from the Play Store, so first pause it: in the Play Store, tap your profile picture › **Play Protect** › **Pause**. Then, on your phone or tablet, download [Two-edged-Sword.apk](https://github.com/waynetd777/two-edged-sword/releases/download/android/Two-edged-Sword.apk) and open it. Android asks once to allow installing apps from your browser; allow it, then tap **Install**. Turn Play Protect back on afterwards: it checks the app and leaves it be. For a new version, do the same again: it installs over the old one.
 
 ## What's included
 
