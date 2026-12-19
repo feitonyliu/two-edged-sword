@@ -35,8 +35,6 @@ A few things differ on Windows: see [On Windows](docs/features.md#on-windows).
 
 The app checks for updates once a day and offers to install them. **Check for Updates…** checks now: at the foot of Settings, and in the app menu on a Mac or the notification-area menu on Windows.
 
-<a href="docs/images/index.md#the-readme"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/read-dark.png"><img alt="Reading 1 John 1 with the study pane open on the commentaries" src="docs/images/read-light.png"></picture></a>
-
 ### iPhone and iPad
 
 For iOS or iPadOS 16 or later. Install Apple's free [TestFlight](https://apps.apple.com/app/testflight/id899247664) app, then open [the Two-edged Sword TestFlight link](https://testflight.apple.com/join/t4ZHhV5Y) on your iPhone or iPad and tap **Accept** and **Install**.
@@ -44,6 +42,8 @@ For iOS or iPadOS 16 or later. Install Apple's free [TestFlight](https://apps.ap
 ### Android
 
 For Android 9 or later. Google Play Protect blocks apps that aren't from the Play Store, so first pause it: in the Play Store, tap your profile picture › the settings cog › **Play Protect** › **Pause**. Then, on your phone or tablet, download [Two-edged-Sword.apk](https://github.com/waynetd777/two-edged-sword/releases/download/android/Two-edged-Sword.apk) and open it. Android asks once to allow installing apps from your browser; allow it, then tap **Install**. Turn Play Protect back on afterwards: it checks the app and leaves it be. For a new version, do the same again: it installs over the old one.
+
+<a href="docs/images/index.md#the-readme"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/read-dark.png"><img alt="Reading 1 John 1 with the study pane open on the commentaries" src="docs/images/read-light.png"></picture></a>
 
 ## What's included
 
