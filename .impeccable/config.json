@@ -37,7 +37,7 @@
           "site/index.html"
         ],
         "createdAt": "2026-11-16T22:31:16.745Z",
-        "reason": "Claude, audit 2026-11-17: .feature and .download sections have 80-150px vertical padding; the detector reads the full-bleed band, not its inset content"
+        "reason": "Claude, audit 2026-11-17: .feature and .download sections have 56-96px vertical padding (trimmed 2026-12-19); the detector reads the full-bleed band, not its inset content"
       },
       {
         "rule": "gradient-text",
@@ -67,5 +67,6 @@
         "reason": "user confirmed: the only gradient text is the .working progress shimmer and the .lyric.now current-lyric shine, animated state indicators, not decoration"
       }
     ]
-  }
+  },
+  "buildPath": "code"
 }
