@@ -10,6 +10,8 @@ See it on the [Two-edged Sword website](https://two-edged-sword.davies.co.za/), 
 
 **Contents:** [Download](#download) · [What's included](#whats-included) · [What it does](#what-it-does) · [Quick start](#quick-start) · [Thanks](#thanks) · [Licence](#licence) · [Documentation](#documentation)
 
+<a href="docs/images/index.md#the-readme"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/read-dark.png"><img alt="Reading 1 John 1 with the study pane open on the commentaries" src="docs/images/read-light.png"></picture></a>
+
 ## Download
 
 ### Mac
@@ -42,8 +44,6 @@ For iOS or iPadOS 16 or later. Install Apple's free [TestFlight](https://apps.ap
 ### Android
 
 For Android 9 or later. Google Play Protect blocks apps that aren't from the Play Store, so first pause it: in the Play Store, tap your profile picture › the settings cog › **Play Protect** › **Pause**. Then, on your phone or tablet, download [Two-edged-Sword.apk](https://github.com/waynetd777/two-edged-sword/releases/download/android/Two-edged-Sword.apk) and open it. Android asks once to allow installing apps from your browser; allow it, then tap **Install**. Turn Play Protect back on afterwards: it checks the app and leaves it be. For a new version, do the same again: it installs over the old one.
-
-<a href="docs/images/index.md#the-readme"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/read-dark.png"><img alt="Reading 1 John 1 with the study pane open on the commentaries" src="docs/images/read-light.png"></picture></a>
 
 ## What's included
 
