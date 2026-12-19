@@ -18,10 +18,9 @@ For a Mac with Apple silicon (M1 or later) and macOS 13 or later.
 
 1. Download [Two-edged-Sword.dmg](https://github.com/waynetd777/two-edged-sword/releases/latest/download/Two-edged-Sword.dmg) from the [latest release](https://github.com/waynetd777/two-edged-sword/releases/latest).
 2. Open it and drag **Two-edged Sword** onto **Applications**.
-3. Open Two-edged Sword from Applications. macOS says it can't check the app for malicious software, because it isn't notarised by Apple. Click **Done**.
-4. Open System Settings › Privacy & Security, scroll down and click **Open Anyway** beside Two-edged Sword, then **Open Anyway** again and enter your password.
+3. Open Two-edged Sword from Applications. It's notarised by Apple, so it opens like any other Mac app.
 
-It opens normally after that. The first time you use some features, macOS asks for permission: see [First run](docs/features.md#first-run).
+The first time you use some features, macOS asks for permission: see [First run](docs/features.md#first-run).
 
 ### Windows
 
