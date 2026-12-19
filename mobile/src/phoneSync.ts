@@ -122,7 +122,7 @@ export function useSyncTap() {
     if (tap === "going") return;
     setTap("going");
     const shown = new Promise((r) => window.setTimeout(r, 700));
-    await syncNow().catch(() => {});
+    await syncNow(true).catch(() => {});
     await shown;
     setTap(state.error ? "failed" : "done");
     window.setTimeout(() => setTap(""), 2500);
@@ -292,7 +292,14 @@ export function startSync() {
     if (was) changed();
   });
   window.addEventListener("tes-docat", changed);
-  document.addEventListener("visibilitychange", () => document.visibilityState === "visible" && syncNow().catch(() => {}));
+  // Coming forward syncs, but not again within half a minute: a system dialog over the app (a
+  // permission, a picker) sends it back and forth without anyone leaving it.
+  let forward = 0;
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState !== "visible" || Date.now() - forward < 30_000) return;
+    forward = Date.now();
+    syncNow().catch(() => {});
+  });
   // While it's open, every five minutes too, for changes made on the computer.
   window.setInterval(() => document.visibilityState === "visible" && syncNow().catch(() => {}), 5 * 60_000);
   syncNow().catch(() => {});
@@ -301,14 +308,16 @@ export function startSync() {
 // ---------- the computer ----------
 
 /** Computers on this Wi-Fi with the app open, found over Bonjour for a few seconds. */
-const discoverOnce = () =>
-  invoke<Found[] | { list: Found[] }>("plugin:tes-native|discover")
+const discoverOnce = (ask: boolean) =>
+  invoke<Found[] | { list: Found[] }>("plugin:tes-native|discover", { ask })
     .then((r) => (Array.isArray(r) ? r : (r?.list ?? [])))
     .catch(() => [] as Found[]);
-/** Looked for twice if need be: the first search can be lost to the "local network" permission prompt. */
-export const discover = async () => {
-  const f = await discoverOnce();
-  return f.length ? f : discoverOnce();
+/** Looked for twice if need be: the first search can be lost to the "local network" permission prompt.
+ *  `ask` (pairing, or Sync pressed) lets Android 17 ask for that permission; an automatic sync never puts
+ *  up a prompt or Android's device picker. */
+export const discover = async (ask = true) => {
+  const f = await discoverOnce(ask);
+  return f.length ? f : discoverOnce(ask);
 };
 
 const url = (f: { host: string; port: number }) => `http://${f.host.includes(":") ? `[${f.host}]` : f.host}:${f.port}`;
@@ -363,7 +372,7 @@ export async function pair(f: Found, code: string, deviceName: string) {
   save("syncFails", 0);
   save("syncFail", null);
   set({ paired, error: null, needsPairing: false, fails: 0, red: false, errAt: 0, pairedAt: Date.now() });
-  await syncNow();
+  await syncNow(true);
 }
 
 export function unpair() {
@@ -379,13 +388,14 @@ let running: Promise<void> | null = null;
 /** Asked for while one was under way: one more after it. */
 let again = false;
 /** One sync with the paired computer; found again (by name) if it has moved on the network. */
-export function syncNow(): Promise<void> {
+/** `asked` when someone pressed for it: the computer may then be looked for with a prompt. */
+export function syncNow(asked = false): Promise<void> {
   if (!state.paired || sceneOnly) return Promise.resolve();
   if (running) {
     again = true;
     return running;
   }
-  running = run().finally(() => {
+  running = run(asked).finally(() => {
     running = null;
     if (again) {
       again = false;
@@ -408,8 +418,8 @@ const call = <T>(at: Paired, path: "/hello" | "/sync", body: unknown) =>
 
 /** The computer paired with, looked for again: one found over Bonjour (by its name first) that proves it
  *  has this pairing's key, before anything else is sent to it. */
-async function findAgain(p: Paired): Promise<Paired | null> {
-  const found = await discover();
+async function findAgain(p: Paired, ask: boolean): Promise<Paired | null> {
+  const found = await discover(ask);
   for (const f of [...found.filter((x) => x.name === p.name), ...found.filter((x) => x.name !== p.name)]) {
     const at = { ...p, host: f.host, port: f.port };
     try {
@@ -424,7 +434,7 @@ async function findAgain(p: Paired): Promise<Paired | null> {
   return null;
 }
 
-async function run() {
+async function run(asked: boolean) {
   const p = state.paired;
   if (!p) return;
   if (!p.id || !p.key) {
@@ -475,7 +485,7 @@ async function run() {
     } catch (e) {
       if (String(e).includes("not paired")) throw e;
       // Not where it was: looked for again, and only used once it has shown it's the one paired with.
-      const moved = await findAgain(p);
+      const moved = await findAgain(p, asked);
       if (!moved)
         throw new SyncError(
           `${p.name} isn't on this Wi-Fi, or Two-edged Sword isn't open on it.`,

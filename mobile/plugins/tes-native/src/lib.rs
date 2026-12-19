@@ -216,15 +216,21 @@ async fn inbox_dir<R: Runtime>(app: AppHandle<R>) -> Result<serde_json::Value, S
 /// Computers with the desktop app open on this Wi-Fi, found over Bonjour (`_tes-sync._tcp`) for a few
 /// seconds: each one's name, address and port.
 #[command]
-async fn discover<R: Runtime>(app: AppHandle<R>) -> Result<serde_json::Value, String> {
+/// `ask` (pairing, or Sync pressed) lets Android 17 ask for its local network permission; without it an
+/// automatic sync finds nothing rather than putting up Android's device picker.
+async fn discover<R: Runtime>(app: AppHandle<R>, ask: Option<bool>) -> Result<serde_json::Value, String> {
     #[cfg(mobile)]
     {
         use tauri::Manager;
-        return app.state::<Native<R>>().0.run_mobile_plugin::<serde_json::Value>("discover", ()).map_err(|e| e.to_string());
+        return app
+            .state::<Native<R>>()
+            .0
+            .run_mobile_plugin::<serde_json::Value>("discover", serde_json::json!({ "ask": ask.unwrap_or(true) }))
+            .map_err(|e| e.to_string());
     }
     #[cfg(not(mobile))]
     {
-        let _ = app;
+        let _ = (app, ask);
         Ok(serde_json::json!([]))
     }
 }

@@ -1,4 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Sync: finding and reaching the computer over the home network (Android 17 and later). -->
+    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK" />
     <!-- Android 11 on: an app sees the text-to-speech engines only if it says it looks for them. -->
     <queries>
         <intent>

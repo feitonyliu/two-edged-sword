@@ -51,6 +51,8 @@ import androidx.webkit.WebViewFeature
 import app.tauri.annotation.ActivityCallback
 import app.tauri.annotation.Command
 import app.tauri.annotation.InvokeArg
+import app.tauri.annotation.Permission
+import app.tauri.annotation.PermissionCallback
 import app.tauri.annotation.TauriPlugin
 import app.tauri.plugin.Invoke
 import app.tauri.plugin.JSArray
@@ -59,6 +61,11 @@ import app.tauri.plugin.Plugin
 import org.json.JSONObject
 import java.io.File
 import java.util.Locale
+
+@InvokeArg
+class DiscoverArgs {
+  var ask: Boolean = true
+}
 
 @InvokeArg
 class RotationArgs {
@@ -127,7 +134,7 @@ class WebArgs {
  * is open (allowRotation), reading aloud with Android's own text-to-speech (speak and the rest, with "speech"
  * events for each word), and the system bars' sizes for the page, which Android's web view reports as 0.
  */
-@TauriPlugin
+@TauriPlugin(permissions = [Permission(strings = ["android.permission.ACCESS_LOCAL_NETWORK"], alias = "localNetwork")])
 class TesNativePlugin(private val activity: Activity) : Plugin(activity) {
   /** The status and gesture bars' heights in CSS pixels (pager-system's lesson). */
   private class Insets {
@@ -331,8 +338,31 @@ class TesNativePlugin(private val activity: Activity) : Plugin(activity) {
 
   /** Computers with the desktop app open on this Wi-Fi (`_tes-sync._tcp`), found over Bonjour for three
    *  seconds, then each resolved in turn (older Androids resolve one at a time): name, address, port. */
+  // From Android 17 the search needs the local network permission: without it Android shows its own device
+  // picker for each search, which took the app to the background and, coming back, started another. It's
+  // asked for only with ask (pairing, or Sync pressed); an automatic sync without it finds nothing, quietly.
   @Command
   fun discover(invoke: Invoke) {
+    val ask = invoke.parseArgs(DiscoverArgs::class.java).ask
+    val perm = "android.permission.ACCESS_LOCAL_NETWORK"
+    when {
+      android.os.Build.VERSION.SDK_INT < 37 ||
+        activity.checkSelfPermission(perm) == android.content.pm.PackageManager.PERMISSION_GRANTED -> search(invoke)
+      ask -> requestPermissionForAlias("localNetwork", invoke, "localNetworkAnswered")
+      else -> invoke.resolve(JSObject().apply { put("list", JSArray()) })
+    }
+  }
+
+  @PermissionCallback
+  private fun localNetworkAnswered(invoke: Invoke) {
+    if (getPermissionState("localNetwork") == app.tauri.PermissionState.GRANTED) {
+      search(invoke)
+    } else {
+      invoke.resolve(JSObject().apply { put("list", JSArray()) })
+    }
+  }
+
+  private fun search(invoke: Invoke) {
     val nsd = activity.getSystemService(Context.NSD_SERVICE) as NsdManager
     val seen = mutableListOf<NsdServiceInfo>()
     val listener = object : NsdManager.DiscoveryListener {
