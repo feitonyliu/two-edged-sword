@@ -94,6 +94,35 @@ against its size, never over an existing file — and the rest are pointed at th
 e-Sword X form (Bible Support, e-Sword X's Download window, CCEL, CrossWire). Press **Rescan** in the
 app's Library afterwards.
 
+## Natural voices
+
+Three voice packs let the app [read aloud](docs/reading.md#natural-voices-without-the-internet) in
+natural voices that run on the computer itself, with nothing sent to the internet. Settings ›
+Listening downloads each; the computer's own voices need no download.
+
+| Voice | Size | Where it comes from |
+|---|---|---|
+| **Kokoro** — English, Chinese, Spanish, French, Italian, Japanese, Portuguese and Hindi | 132 MB | [sherpa-onnx's releases](https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models) |
+| **Hebrew (BlueTTS)** — fifteen voices, reading the unpointed text | 521 MB | Hugging Face [`notmax123/BlueV3-onnx`](https://huggingface.co/notmax123/BlueV3-onnx) at a fixed commit, with the Renikud model from the app's [`voice-models-1` release](https://github.com/waynetd777/two-edged-sword/releases/tag/voice-models-1) |
+| **Greek (Pocket)** — eight voices, polytonic and monotonic | 465 MB | Hugging Face [`MaTsaou/pocket-tts-greek-onnx`](https://huggingface.co/MaTsaou/pocket-tts-greek-onnx) at a fixed commit, with the eight voice states from the same release |
+
+Every file is pinned by SHA-256 and checked before it is used; [Development › Natural offline
+voices](docs/development.md#natural-offline-voices) lists each source, revision and licence. Each
+pack installs once into a `neural` folder beside your Modules — `%APPDATA%\Two-edged Sword\neural`
+on Windows, `~/Library/Application Support/Two-edged Sword/neural` on a Mac — and works offline
+afterwards. `tools/get-models.py` fetches them from the command line instead, reading the same
+pinned list the app uses and resuming an interrupted download where it stopped:
+
+```
+python3 tools/get-models.py --list          # the three packs, their sizes and where they go
+python3 tools/get-models.py --all           # or --model hebrew for one of them
+```
+
+Everything else needs no download: song words come from [LRCLIB](https://lrclib.net) as a song
+plays, updates from the app's own [latest release](https://github.com/waynetd777/two-edged-sword/releases/latest),
+and the [assistant](docs/ask.md) works through a Claude Code, Codex, Antigravity or GitHub Copilot
+already on the computer.
+
 ## What it does
 
 - **Read** a chapter beside every commentary on the verse, cross-references, dictionaries and
