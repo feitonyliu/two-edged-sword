@@ -1,6 +1,6 @@
 # Two-edged Sword
 
-A Bible study app for macOS and Windows, for reading Bibles, commentaries, dictionaries and books
+A Bible study app for macOS, Windows, iPhone, iPad and Android, for reading Bibles, commentaries, dictionaries and books
 beside your own notes. It comes with a library of Bibles, commentaries, dictionaries and books, so it works with nothing else installed
 ([what's included](#whats-included)), and also reads modules in e-Sword X's formats: your own, and on a Mac
 e-Sword X's library if you have it. It never changes them: your journal, highlights and plans are kept separately.
@@ -18,10 +18,9 @@ For a Mac with Apple silicon (M1 or later) and macOS 13 or later.
 
 1. Download [Two-edged-Sword.dmg](https://github.com/waynetd777/two-edged-sword/releases/latest/download/Two-edged-Sword.dmg) from the [latest release](https://github.com/waynetd777/two-edged-sword/releases/latest).
 2. Open it and drag **Two-edged Sword** onto **Applications**.
-3. Open Two-edged Sword from Applications. macOS says it can't check the app for malicious software, because it isn't notarised by Apple. Click **Done**.
-4. Open System Settings › Privacy & Security, scroll down and click **Open Anyway** beside Two-edged Sword, then **Open Anyway** again and enter your password.
+3. Open Two-edged Sword from Applications. It's notarised by Apple, so it opens like any other Mac app.
 
-It opens normally after that. The first time you use some features, macOS asks for permission: see [First run](docs/features.md#first-run).
+The first time you use some features, macOS asks for permission: see [First run](docs/features.md#first-run).
 
 ### Windows
 
@@ -37,6 +36,14 @@ A few things differ on Windows: see [On Windows](docs/features.md#on-windows).
 The app checks for updates once a day and offers to install them. **Check for Updates…** checks now: at the foot of Settings, and in the app menu on a Mac or the notification-area menu on Windows.
 
 <a href="docs/images/index.md#the-readme"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/read-dark.png"><img alt="Reading 1 John 1 with the study pane open on the commentaries" src="docs/images/read-light.png"></picture></a>
+
+### iPhone and iPad
+
+For iOS or iPadOS 16 or later. Install Apple's free [TestFlight](https://apps.apple.com/app/testflight/id899247664) app, then open [the Two-edged Sword TestFlight link](https://testflight.apple.com/join/t4ZHhV5Y) on your iPhone or iPad and tap **Accept** and **Install**.
+
+### Android
+
+For Android 9 or later. On your phone or tablet, download [Two-edged-Sword.apk](https://github.com/waynetd777/two-edged-sword/releases/download/android/Two-edged-Sword.apk) and open it. Android asks once to allow installing apps from your browser; allow it, then tap **Install**. For a new version, download it again: it installs over the old one.
 
 ## What's included
 

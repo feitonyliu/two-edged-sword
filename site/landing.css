@@ -113,6 +113,7 @@ footer p:not(.links) a {
    rounding of their own. */
 a:focus-visible,
 button:focus-visible,
+summary:focus-visible,
 li:focus-visible {
   outline: 2px solid var(--blue);
   outline-offset: 3px;
@@ -178,8 +179,17 @@ p {
   gap: 26px;
   color: var(--muted);
 }
+.top nav a,
+.top .brand {
+  white-space: nowrap;
+}
 .top nav a:hover {
   color: var(--text);
+}
+@media (max-width: 960px) {
+  .top nav {
+    gap: 16px;
+  }
 }
 .top .pill {
   color: var(--text);
@@ -191,7 +201,7 @@ p {
   background: var(--blue);
   color: #0d1117;
 }
-@media (max-width: 720px) {
+@media (max-width: 800px) {
   .top nav a:not(.pill) {
     display: none;
   }
@@ -200,7 +210,7 @@ p {
 /* Hero */
 .hero {
   text-align: center;
-  padding: clamp(56px, 9vw, 110px) 24px 0;
+  padding: clamp(56px, 9vw, 110px) 24px clamp(56px, 7vw, 96px);
   overflow: hidden;
 }
 .verse-ref {
@@ -449,7 +459,7 @@ p {
 
 /* Sections */
 .feature {
-  padding: clamp(80px, 11vw, 150px) 0;
+  padding: clamp(56px, 7vw, 96px) 0;
 }
 .band {
   background: var(--band);
@@ -864,7 +874,7 @@ a.card:hover .mini {
 /* Download */
 .download {
   text-align: center;
-  padding: clamp(80px, 11vw, 150px) 0;
+  padding: clamp(56px, 7vw, 96px) 0;
 }
 .big-icon {
   border-radius: 22px;
@@ -899,6 +909,84 @@ a.card:hover .mini {
 }
 .firstrun-os + .firstrun {
   margin-top: 4px;
+}
+/* The download buttons in two labelled pairs, side by side on wide screens. */
+.dl-groups {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 28px clamp(32px, 6vw, 72px);
+  margin-top: 40px;
+}
+.dl-label {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.dl-group .actions {
+  margin-top: 14px;
+}
+.dl-req {
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--faint);
+}
+/* Each platform's install steps, folded until opened. */
+.firstrun-d {
+  max-width: 560px;
+  margin: 14px auto 0;
+  text-align: left;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 14px;
+}
+.firstrun-d:first-of-type {
+  margin-top: 40px;
+}
+.firstrun-d summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  font-size: 17px;
+  list-style: none;
+  border-radius: 6px;
+  transition: color 0.2s var(--ease);
+}
+.firstrun-d summary::-webkit-details-marker {
+  display: none;
+}
+.firstrun-d summary::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-right: 1.5px solid var(--faint);
+  border-bottom: 1.5px solid var(--faint);
+  transform: rotate(-45deg);
+  transition: transform 0.25s var(--ease);
+}
+.firstrun-d[open] summary::before {
+  transform: rotate(45deg) translate(-2px, -2px);
+}
+.firstrun-d summary:hover {
+  color: var(--blue);
+}
+.firstrun-d .firstrun {
+  margin-top: 8px;
+}
+.firstrun-d:last-of-type {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 14px;
+}
+.download .after-steps {
+  margin-top: 40px;
+  font-size: 17px;
+}
+.dl-code {
+  margin-top: 26px;
+  font-size: 15px;
+  color: var(--muted);
 }
 
 footer {
@@ -984,4 +1072,48 @@ footer .small {
     animation: none;
     transform: scaleX(1);
   }
+}
+
+/* The phone app: two iPhone screenshots side by side (#phone), each in a drawn iPhone: a dark bezel with a
+   titanium rim, and the Dynamic Island over the screenshot's own status bar. Sized in container units so the
+   frame scales with the picture. */
+.phones {
+  display: flex;
+  justify-content: center;
+  gap: clamp(16px, 4vw, 48px);
+}
+.phone {
+  container-type: inline-size;
+  margin: 0;
+  width: min(300px, 42vw);
+}
+.phone .device {
+  padding: 3.6cqw;
+  border-radius: 15cqw;
+  background: #0a0b0d;
+  box-shadow:
+    0 0 0 0.7cqw #4a4f57,
+    0 0 0 1.4cqw #1b1d21,
+    0 24px 60px rgba(0, 0, 0, 0.55);
+}
+.phone .screen {
+  position: relative;
+  overflow: hidden;
+  border-radius: 11.5cqw;
+}
+.phone .screen::before {
+  content: "";
+  position: absolute;
+  top: 3cqw;
+  left: 50%;
+  width: 30.5%;
+  height: 8.8cqw;
+  transform: translateX(-50%);
+  border-radius: 99px;
+  background: #000;
+}
+.phone img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
