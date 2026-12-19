@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # ᏂᎦᎥ ᎢᏯᏛᏁᏗ
 
@@ -24,10 +24,7 @@
 ## ᎢᎬᏱᏱ ᎢᏳ
 
 <!-- mac -->
-Apple ᎥᏝ ᏳᏓᏅᏖᎸ ᎯᎠ ᎠᏛᏗᏍᏙᏗ, ᎾᏍᎩᏃ macOS ᎠᏲᏍᏗᏍᎪ ᎢᎬᏱᏱ ᎢᏳ ᏣᏍᏚᎢᎲ. ᎯᏍᏚᎢᎭ ᎯᎠ ᏂᏨᏁᎸᎭ:
-
-1. ᏌᏉ ᎢᏳ ᎯᏍᏚᎢᎭ ᎠᎴ ᎯᏍᏚᎲᎦ ᎠᏓᏅᏓᏗᏍᏙᏗ.
-2. System Settings › Privacy & Security ᎮᎾ ᎠᎴ **Open Anyway** ᎯᏂ, Two-edged Sword ᎾᎥ.
+Apple ᏚᏓᏅᏖᎸ ᎯᎠ ᎠᏛᏗᏍᏙᏗ, ᎾᏍᎩᏃ ᏣᏍᏚᎢᎲ ᎾᏍᎩᏯ ᏂᎦᎥ ᏅᏩᎾᏓᎴ Mac ᎠᏛᏗᏍᏙᏗ.
 
 ᎣᏂᏃ, macOS ᏌᏉ ᎢᏳ ᎠᏛᏛᎲᏍᎪ ᏂᎦᎥ ᎯᎠ ᎠᏛᏗᏍᏙᏗ ᏧᏬᏗᏍᎪ:
 

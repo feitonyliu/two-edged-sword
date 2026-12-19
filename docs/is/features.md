@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # Eiginleikar
 
@@ -24,10 +24,7 @@ Biblíuforrit fyrir macOS og Windows, til að lesa Biblíur, skýringarrit, orð
 ## Fyrsta ræsing
 
 <!-- mac -->
-Forritið er ekki vottað (notarised) af Apple, svo macOS lokar á það í fyrsta skipti sem það er opnað. Til að opna það:
-
-1. Opnaðu það einu sinni og lokaðu viðvöruninni.
-2. Farðu í System Settings › Privacy & Security og smelltu á **Open Anyway** við hlið Two-edged Sword.
+Forritið er vottað (notarised) af Apple, svo það opnast eins og hvert annað Mac-forrit.
 
 Eftir það spyr macOS einu sinni um hvert það sem forritið notar:
 

@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # Recursos
 
@@ -24,10 +24,7 @@ Um app de estudo bíblico para macOS e Windows, para ler Bíblias, comentários,
 ## Primeira execução
 
 <!-- mac -->
-O app não é autenticado (notarizado) pela Apple, por isso o macOS o bloqueia na primeira vez que ele é aberto. Para abri-lo:
-
-1. Abra-o uma vez e feche o aviso.
-2. Vá a Ajustes do Sistema › Privacidade e Segurança e clique em **Abrir Mesmo Assim** ao lado de Two-edged Sword.
+O app é autenticado (notarizado) pela Apple, por isso abre como qualquer outro app para Mac.
 
 Depois disso, o macOS pede permissão uma vez para cada coisa que o app usa:
 

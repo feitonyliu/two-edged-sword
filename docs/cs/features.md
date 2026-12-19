@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # Funkce
 
@@ -24,10 +24,7 @@ Aplikace pro studium Bible pro macOS a Windows, ve které čtete Bible, komentá
 ## První spuštění
 
 <!-- mac -->
-Aplikace není notarizovaná společností Apple, a proto ji macOS při prvním otevření zablokuje. Otevřete ji takto:
-
-1. Jednou ji otevřete a varování zavřete.
-2. Přejděte do Nastavení systému › Soukromí a zabezpečení a vedle Two-edged Sword klikněte na **Přesto otevřít**.
+Aplikace je notarizovaná společností Apple, a proto se otevírá jako každá jiná aplikace pro Mac.
 
 Potom se macOS jednou zeptá na každou věc, kterou aplikace používá:
 

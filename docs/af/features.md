@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # Kenmerke
 
@@ -24,10 +24,7 @@
 ## Eerste keer
 
 <!-- mac -->
-Die program is nie deur Apple genotariseer nie, dus blokkeer macOS dit die eerste keer dat dit oopgemaak word. Om dit oop te maak:
-
-1. Maak dit een keer oop en sluit die waarskuwing.
-2. Gaan na System Settings › Privacy & Security en klik **Open Anyway** langs Two-edged Sword.
+Die program is deur Apple genotariseer, dus maak dit oop soos enige ander Mac-program.
 
 Daarna vra macOS een keer vir elke ding wat die program gebruik:
 

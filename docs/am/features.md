@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # ባሕርያት
 
@@ -24,10 +24,7 @@
 ## የመጀመሪያ አጠቃቀም
 
 <!-- mac -->
-መተግበሪያው በApple notarise አልተደረገም፤ ስለዚህ macOS ለመጀመሪያ ጊዜ ሲከፈት ያግደዋል። ለመክፈት፦
-
-1. አንድ ጊዜ ይክፈቱትና ማስጠንቀቂያውን ይዝጉ።
-2. ወደ System Settings › Privacy & Security ይሂዱና ከTwo-edged Sword አጠገብ ያለውን **Open Anyway** ጠቅ ያድርጉ።
+መተግበሪያው በApple notarise ተደርጓል፤ ስለዚህ እንደ ማንኛውም ሌላ የMac መተግበሪያ ይከፈታል።
 
 ከዚያ በኋላ macOS መተግበሪያው ለሚጠቀመው ለእያንዳንዱ ነገር አንድ ጊዜ ይጠይቃል፦
 

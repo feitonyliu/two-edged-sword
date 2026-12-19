@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # Značajke
 
@@ -24,10 +24,7 @@ Aplikacija za proučavanje Biblije za macOS i Windows, za čitanje Biblija, kome
 ## Prvo pokretanje
 
 <!-- mac -->
-Aplikaciju Apple nije ovjerio (notarizirao), pa je macOS blokira kad je prvi put otvoriš. Da je otvoriš:
-
-1. Otvori je jednom i zatvori upozorenje.
-2. Idi na Postavke sustava › Privatnost i sigurnost i klikni **Open Anyway** (Ipak otvori) pokraj Two-edged Sword.
+Aplikaciju je Apple ovjerio (notarizirao), pa se otvara kao svaka druga aplikacija za Mac.
 
 Nakon toga macOS jednom pita za svaku stvar koju aplikacija koristi:
 

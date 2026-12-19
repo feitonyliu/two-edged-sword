@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # Özellikler
 
@@ -24,10 +24,7 @@ macOS ve Windows için bir Kutsal Kitap çalışma uygulaması: Kutsal Kitaplar�
 ## İlk açılış
 
 <!-- mac -->
-Uygulama Apple tarafından onaylanmamıştır (notarised), bu yüzden macOS onu ilk açılışta engeller. Açmak için:
-
-1. Bir kez açın ve uyarıyı kapatın.
-2. Sistem Ayarları › Gizlilik ve Güvenlik'e gidin ve Two-edged Sword'un yanındaki **Yine de Aç** düğmesine tıklayın.
+Uygulama Apple tarafından onaylanmıştır (notarised), bu yüzden diğer Mac uygulamaları gibi açılır.
 
 Bundan sonra macOS, uygulamanın kullandığı her şey için bir kez izin ister:
 

@@ -98,7 +98,8 @@ To publish a release, run `make release NOTES="What's new"` (`tools/release.py`)
 start without notes or with uncommitted changes. Then it:
 
 1. bumps the version and builds the app;
-2. makes the DMG and the update files (the notes go in the update offer);
+2. makes the DMG, has Apple notarise it and staples the ticket to the DMG and the app
+   (`tools/dmg/notarise.py`), then makes the update files (the notes go in the update offer);
 3. commits the bump as `Two-edged Sword <version>` and pushes;
 4. creates the GitHub release with `Two-edged-Sword.dmg`, `Two-edged-Sword.app.tar.gz` and
    `latest.json`;
@@ -175,14 +176,23 @@ GitHub runs these; alerts are under the repository's Security tab:
 
 Each AI tool may only read and search. Claude Code, Antigravity and Copilot are kept to the chat's own folder, though an allow rule in the user's Claude Code settings could widen that. Codex runs in its read-only sandbox and is told to stay in the chat's folder, which nothing enforces.
 
-## Signing and Full Disk Access
+## Signing, notarising and Full Disk Access
 
-Unsigned builds make macOS ask for access to e-Sword's data after every rebuild. To stop that:
+Releases are signed with a Developer ID Application certificate and notarised, so Gatekeeper opens
+them without a warning. Unsigned builds also make macOS ask for access to e-Sword's data after every
+rebuild; a stable signature stops that. Once per Mac that releases:
 
-1. Create a self-signed certificate (`signing.local.example` says how).
-2. Copy `signing.local.example` to `signing.local` (untracked) and put the certificate's name in
-   it.
-3. Give the installed app Full Disk Access once (System Settings › Privacy & Security).
+1. Get a Developer ID Application certificate into the login keychain (developer.apple.com ›
+   Certificates; only the team's Account Holder can make one).
+2. Make an app-specific password at account.apple.com and store it as a notarytool profile:
+   `xcrun notarytool store-credentials apple-notary --apple-id <Apple ID> --team-id <Team ID>`.
+3. Copy `signing.local.example` to `signing.local` (untracked) and set `APPLE_SIGNING_IDENTITY` to
+   the certificate's full name and `NOTARY_PROFILE` to the profile.
+4. Give the installed app Full Disk Access once (System Settings › Privacy & Security).
+
+`make app` and `make install-app` sign but don't notarise: an app built on this Mac isn't
+quarantined. `make dmg` notarises (a few minutes); without both settings it says so and ships the DMG
+unnotarised. A self-signed certificate still works for local builds.
 
 ## Open at Login
 

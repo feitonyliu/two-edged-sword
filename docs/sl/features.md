@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # Funkcije
 
@@ -24,10 +24,7 @@ Aplikacija za preučevanje Svetega pisma za macOS in Windows, v kateri berete Bi
 ## Prvi zagon
 
 <!-- mac -->
-Aplikacija ni overjena pri Applu, zato jo macOS ob prvem odpiranju blokira. Odprete jo takole:
-
-1. Enkrat jo odprite in zaprite opozorilo.
-2. Pojdite v Sistemske nastavitve › Zasebnost in varnost in ob Two-edged Sword kliknite **Vseeno odpri**.
+Aplikacija je overjena pri Applu, zato se odpre kot vsaka druga aplikacija za Mac.
 
 Nato macOS za vsako stvar, ki jo aplikacija uporablja, enkrat vpraša za dovoljenje:
 

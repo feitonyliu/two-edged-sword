@@ -10,6 +10,8 @@ APP      := src-tauri/target/release/bundle/macos/Two-edged Sword.app
 SIGN_ID  := $(APPLE_SIGNING_IDENTITY)
 # "-" is an ad-hoc signature: an empty identity makes the bundler fail instead.
 export APPLE_SIGNING_IDENTITY := $(if $(SIGN_ID),$(SIGN_ID),-)
+# The notarytool keychain profile make dmg notarises with (tools/dmg/notarise.py), also from signing.local.
+export NOTARY_PROFILE
 
 .PHONY: check lint fmt test app install-app dmg release dev icons screenshots tutorials sign-check help core visions site og
 
@@ -82,15 +84,17 @@ app:
 	@echo "version $$(python3 tools/bump_version.py), build $(BUILD)"
 	TES_BUILD=$(BUILD) $(RELEASE_ENV) RUSTFLAGS="$(RELEASE_RUSTFLAGS)" npm run tauri build -- --config '{"bundle":{"macOS":{"bundleVersion":"$(BUILD)"}}}'
 	@if [ -n "$(SIGN_ID)" ]; then \
-	  codesign -dv --verbose=2 "$(APP)" 2>&1 | grep -E "^Authority=$(SIGN_ID)" >/dev/null \
+	  codesign -dv --verbose=2 "$(APP)" 2>&1 | grep -Fx "Authority=$(SIGN_ID)" >/dev/null \
 	    && echo "signed with $(SIGN_ID)" \
 	    || { echo "WARNING: app is not signed with $(SIGN_ID)"; exit 1; }; \
 	else echo "note: no signing.local, so the app is signed ad hoc"; fi
 
 ## Pack the built app into the release DMG (src-tauri/target/release/bundle/dmg/), laid out like other Mac installers,
-## with the signed update package and latest.json the app's updater reads (tools/update_files.py; NOTES="…" is what's new).
+## notarised and stapled with a Developer ID identity (tools/dmg/notarise.py), with the signed update package and latest.json
+## the app's updater reads (tools/update_files.py; NOTES="…" is what's new).
 dmg:
 	@python3 tools/dmg/make_dmg.py
+	@python3 tools/dmg/notarise.py
 	@python3 tools/update_files.py --notes "$$NOTES"
 
 ## Publish a release: make release NOTES="What's new" bumps the version, builds the app and the DMG, commits the bump, pushes,

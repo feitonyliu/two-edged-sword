@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # Tính năng
 
@@ -24,10 +24,7 @@ Một ứng dụng học Kinh Thánh cho macOS và Windows, để đọc Kinh Th
 ## Lần chạy đầu tiên
 
 <!-- mac -->
-Ứng dụng chưa được Apple công chứng (notarise), nên macOS chặn nó trong lần mở đầu tiên. Để mở ứng dụng:
-
-1. Mở ứng dụng một lần rồi đóng cảnh báo.
-2. Vào System Settings › Privacy & Security và bấm **Open Anyway** bên cạnh Two-edged Sword.
+Ứng dụng đã được Apple công chứng (notarise), nên mở như mọi ứng dụng Mac khác.
 
 Sau đó, macOS hỏi một lần cho mỗi thứ ứng dụng sử dụng:
 

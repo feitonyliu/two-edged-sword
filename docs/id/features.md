@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # Fitur
 
@@ -24,10 +24,7 @@ Aplikasi pendalaman Alkitab untuk macOS dan Windows, untuk membaca Alkitab, kome
 ## Pertama kali dibuka
 
 <!-- mac -->
-Aplikasi ini tidak dinotarisasi oleh Apple, jadi macOS memblokirnya saat pertama kali dibuka. Untuk membukanya:
-
-1. Buka sekali, lalu tutup peringatannya.
-2. Buka Pengaturan Sistem › Privasi & Keamanan, lalu klik **Tetap Buka** di samping Two-edged Sword.
+Aplikasi ini dinotarisasi oleh Apple, jadi terbuka seperti aplikasi Mac lainnya.
 
 Setelah itu, macOS meminta izin sekali untuk setiap hal yang dipakai aplikasi:
 

@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # Functies
 
@@ -24,10 +24,7 @@ Een app voor bijbelstudie op macOS en Windows, om bijbels, commentaren, woordenb
 ## Eerste keer starten
 
 <!-- mac -->
-De app is niet door Apple genotariseerd, dus macOS blokkeert hem de eerste keer dat u hem opent. Zo opent u hem:
-
-1. Open de app een keer en sluit de waarschuwing.
-2. Ga naar Systeeminstellingen › Privacy en beveiliging en klik op **Open toch** naast Two-edged Sword.
+De app is door Apple genotariseerd, dus hij opent zoals elke andere Mac-app.
 
 Daarna vraagt macOS één keer toestemming voor elk ding dat de app gebruikt:
 

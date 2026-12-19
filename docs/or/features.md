@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # ବୈଶିଷ୍ଟ୍ୟ
 
@@ -24,10 +24,7 @@ macOS ଏବଂ Windows ପାଇଁ ଏକ ବାଇବଲ ଅଧ୍ୟୟନ �
 ## ପ୍ରଥମ ଥର
 
 <!-- mac -->
-ଆପ୍‌ଟି Apple ଦ୍ୱାରା notarise ହୋଇନାହିଁ, ତେଣୁ ପ୍ରଥମ ଥର ଖୋଲିଲେ macOS ଏହାକୁ ଅଟକାଏ। ଏହାକୁ ଖୋଲିବା ପାଇଁ:
-
-1. ଥରେ ଖୋଲନ୍ତୁ ଏବଂ ଚେତାବନୀ ବନ୍ଦ କରନ୍ତୁ।
-2. System Settings › Privacy & Security କୁ ଯାଆନ୍ତୁ ଏବଂ Two-edged Sword ପାଖରେ **Open Anyway** କ୍ଲିକ୍ କରନ୍ତୁ।
+ଆପ୍‌ଟି Apple ଦ୍ୱାରା notarise ହୋଇଛି, ତେଣୁ ଏହା ଅନ୍ୟ ଯେକୌଣସି Mac ଆପ୍ ପରି ଖୋଲେ।
 
 ତା'ପରେ, ଆପ୍ ବ୍ୟବହାର କରୁଥିବା ପ୍ରତ୍ୟେକ ଜିନିଷ ପାଇଁ macOS ଥରେ ପଚାରେ:
 

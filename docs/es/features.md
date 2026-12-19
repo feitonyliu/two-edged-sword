@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # Funciones
 
@@ -24,10 +24,7 @@ Una app de estudio bíblico para macOS y Windows, para leer Biblias, comentarios
 ## Primer inicio
 
 <!-- mac -->
-La app no está notarizada por Apple, así que macOS la bloquea la primera vez que se abre. Para abrirla:
-
-1. Ábrela una vez y cierra el aviso.
-2. Ve a Ajustes del Sistema › Privacidad y seguridad y haz clic en **Abrir igualmente** junto a Two-edged Sword.
+La app está notarizada por Apple, así que se abre como cualquier otra app de Mac.
 
 Después, macOS pide permiso una vez para cada cosa que usa la app:
 

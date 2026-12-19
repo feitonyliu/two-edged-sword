@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # Mga Feature
 
@@ -24,10 +24,7 @@ Isang app para sa pag-aaral ng Bibliya sa macOS at Windows, para basahin ang mga
 ## Unang pagbukas
 
 <!-- mac -->
-Hindi notarised ng Apple ang app, kaya hinaharangan ito ng macOS sa unang pagbukas. Para buksan ito:
-
-1. Buksan ito nang isang beses at isara ang babala.
-2. Pumunta sa System Settings › Privacy & Security at i-click ang **Open Anyway** sa tabi ng Two-edged Sword.
+Notarised ng Apple ang app, kaya bumubukas ito tulad ng anumang ibang Mac app.
 
 Pagkatapos noon, isang beses na nagtatanong ang macOS para sa bawat bagay na ginagamit ng app:
 

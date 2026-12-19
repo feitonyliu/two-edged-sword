@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # Karakteristika
 
@@ -24,10 +24,7 @@ Një aplikacion për studimin e Biblës, për macOS dhe Windows, për të lexuar
 ## Hapja e parë
 
 <!-- mac -->
-Aplikacioni nuk është noterizuar nga Apple, ndaj macOS e bllokon herën e parë që hapet. Për ta hapur:
-
-1. Hapeni një herë dhe mbyllni paralajmërimin.
-2. Shkoni te System Settings › Privacy & Security dhe klikoni **Open Anyway** pranë Two-edged Sword.
+Aplikacioni është noterizuar nga Apple, ndaj hapet si çdo aplikacion tjetër për Mac.
 
 Pas kësaj, macOS pyet një herë për secilën gjë që përdor aplikacioni:
 

@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # Vipengele
 
@@ -24,10 +24,7 @@ Programu ya kujifunza Biblia kwa macOS na Windows, ya kusoma Biblia, fafanuzi, k
 ## Mara ya kwanza
 
 <!-- mac -->
-Programu haijathibitishwa (notarised) na Apple, kwa hiyo macOS huizuia mara ya kwanza inapofunguliwa. Ili kuifungua:
-
-1. Ifungue mara moja na ufunge onyo.
-2. Nenda System Settings › Privacy & Security na ubofye **Open Anyway** kando ya Two-edged Sword.
+Programu imethibitishwa (notarised) na Apple, kwa hiyo inafunguka kama programu nyingine yoyote ya Mac.
 
 Baada ya hapo, macOS huuliza mara moja kwa kila kitu programu inachotumia:
 

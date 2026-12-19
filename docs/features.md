@@ -22,10 +22,7 @@ A Bible study app for macOS and Windows, for reading Bibles, commentaries, dicti
 ## First run
 
 <!-- mac -->
-The app isn't notarised by Apple, so macOS blocks it the first time it's opened. To open it:
-
-1. Open it once and close the warning.
-2. Go to System Settings › Privacy & Security and click **Open Anyway** beside Two-edged Sword.
+The app is notarised by Apple, so it opens like any other Mac app.
 
 After that, macOS asks once for each thing the app uses:
 

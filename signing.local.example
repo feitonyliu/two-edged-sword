@@ -1,6 +1,9 @@
-# Copy to signing.local (untracked) and set the name of the self-signed certificate in your
-# login keychain that `make app` should sign the bundle with. Creating one: Keychain Access →
-# Certificate Assistant → Create a Certificate, type "Code Signing", self-signed.
+# Copy to signing.local (untracked). make app signs the bundle with APPLE_SIGNING_IDENTITY, and
+# make dmg has Apple notarise the DMG with the notarytool keychain profile in NOTARY_PROFILE
+# (tools/dmg/notarise.py). docs/development.md › Signing, notarising and Full Disk Access says how to
+# make both. For local builds only, a self-signed "Code Signing" certificate made in Keychain Access
+# (Certificate Assistant → Create a Certificate) will do, without NOTARY_PROFILE.
 #
 # A stable signature keeps macOS's permission to read the e-Sword X library across rebuilds.
-APPLE_SIGNING_IDENTITY = Two-edged Sword Dev
+APPLE_SIGNING_IDENTITY = Developer ID Application: Your Name (TEAMID1234)
+NOTARY_PROFILE = apple-notary

@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # Facultates
 
@@ -24,10 +24,7 @@ Applicatio ad Bibliam studendam pro macOS et Windows: in ea Biblias, commentario
 ## Primus usus
 
 <!-- mac -->
-Applicatio ab Apple non est notarizata, itaque macOS eam primo aditu prohibet. Ut eam aperias:
-
-1. Semel eam aperi et monitum claude.
-2. Vade ad System Settings › Privacy & Security et preme **Open Anyway** iuxta Two-edged Sword.
+Applicatio ab Apple notarizata est, itaque ut quaevis alia applicatio Mac aperitur.
 
 Postea macOS semel de unaquaque re quam applicatio adhibet rogat:
 

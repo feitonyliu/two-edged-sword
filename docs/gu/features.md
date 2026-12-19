@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # વૈશિષ્ટ્યો
 
@@ -24,10 +24,7 @@ macOS અને Windows માટેની બાઇબલ અભ્યાસ �
 ## પહેલી વાર શરૂ કરવું
 
 <!-- mac -->
-એપ Apple દ્વારા notarise થયેલી નથી, એટલે પહેલી વાર ખોલતાં macOS તેને રોકે છે. તેને ખોલવા:
-
-1. તેને એક વાર ખોલો અને ચેતવણી બંધ કરો.
-2. System Settings › Privacy & Security માં જાઓ અને Two-edged Sword ની બાજુમાં **Open Anyway** પર ક્લિક કરો.
+એપ Apple દ્વારા notarise થયેલી છે, એટલે તે બીજી કોઈ પણ Mac એપની જેમ ખૂલે છે.
 
 ત્યાર પછી, એપ જે દરેક વસ્તુ વાપરે છે તે માટે macOS એક વાર પૂછે છે:
 

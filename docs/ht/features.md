@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # Fonksyonalite
 
@@ -24,10 +24,7 @@ Yon aplikasyon pou etidye Bib la sou macOS ak Windows, pou li Bib, kòmantè, di
 ## Premye fwa
 
 <!-- mac -->
-Apple pa notarize aplikasyon an, kidonk macOS bloke l premye fwa ou louvri l. Pou louvri l:
-
-1. Louvri l yon fwa epi fèmen avètisman an.
-2. Ale nan System Settings › Privacy & Security epi klike sou **Open Anyway** bò kote Two-edged Sword.
+Apple notarize aplikasyon an, kidonk li louvri tankou nenpòt lòt aplikasyon Mac.
 
 Apre sa, macOS mande yon sèl fwa pou chak bagay aplikasyon an itilize:
 

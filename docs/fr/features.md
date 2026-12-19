@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # Fonctionnalités
 
@@ -24,10 +24,7 @@ Une application d'étude biblique pour macOS et Windows, pour lire des Bibles, d
 ## Premier lancement
 
 <!-- mac -->
-L'application n'est pas notariée par Apple, si bien que macOS la bloque à sa première ouverture. Pour l'ouvrir :
-
-1. Ouvrez-la une fois et fermez l'avertissement.
-2. Allez dans Réglages Système › Confidentialité et sécurité et cliquez sur **Ouvrir quand même** à côté de Two-edged Sword.
+L'application est notariée par Apple, si bien qu'elle s'ouvre comme n'importe quelle autre application Mac.
 
 Ensuite, macOS demande une seule fois l'autorisation pour chaque chose que l'application utilise :
 

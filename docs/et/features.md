@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # Võimalused
 
@@ -24,10 +24,7 @@ Piibliuurimise rakendus macOS-ile ja Windowsile, et lugeda Piibleid, kommentaare
 ## Esimene käivitus
 
 <!-- mac -->
-Apple pole rakendust notariseerinud, seega blokeerib macOS selle esimesel avamisel. Avamiseks:
-
-1. Ava see korra ja sulge hoiatus.
-2. Mine Süsteemiseaded › Privaatsus ja turvalisus ning klõpsa Two-edged Swordi kõrval **Ava ikkagi**.
+Apple on rakenduse notariseerinud, seega avaneb see nagu iga teine Maci rakendus.
 
 Pärast seda küsib macOS iga asja kohta, mida rakendus kasutab, ühe korra:
 

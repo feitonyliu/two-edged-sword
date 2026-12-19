@@ -1,4 +1,4 @@
-<!-- source: features.md 175e0fff69f9 -->
+<!-- source: features.md 61f4ca095cda -->
 
 # Funkciók
 
@@ -24,10 +24,7 @@ Bibliatanulmányozó alkalmazás macOS-re és Windowsra: Bibliák, kommentárok,
 ## Első indítás
 
 <!-- mac -->
-Az alkalmazást az Apple nem hitelesítette, ezért a macOS az első megnyitáskor letiltja. A megnyitáshoz:
-
-1. Nyissa meg egyszer, és zárja be a figyelmeztetést.
-2. Lépjen a Rendszerbeállítások › Adatvédelem és biztonság menüpontra, és kattintson a Two-edged Sword melletti **Megnyitás mindenképp** gombra.
+Az alkalmazást az Apple hitelesítette, ezért úgy nyílik meg, mint bármely más Mac-alkalmazás.
 
 Ezután a macOS mindenhez egyszer engedélyt kér, amit az alkalmazás használ:
 

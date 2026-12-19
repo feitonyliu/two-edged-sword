@@ -38,12 +38,12 @@ BUMPED = [
     "src-tauri/Cargo.lock",
 ]
 DRY_RUN = os.environ.get("DRY_RUN", "") not in ("", "0")
-# Under each release's notes, for someone downloading it: the first-run warnings and how past them
-# (docs/features.md › First run). Not in the update offer, which only people already past them see.
+# Under each release's notes, for someone downloading it: how to install, and the Windows first-run
+# warning and how past it (docs/features.md › First run). Not in the update offer, which only people already past them see.
 FIRST_RUN = """
 ### Installing
 
-**Mac** (Apple silicon, macOS 13 or later): open `Two-edged-Sword.dmg` and drag the app onto Applications. The first time you open it, macOS says it can't check the app, as it isn't notarised by Apple: click **Done**, then in System Settings › Privacy & Security click **Open Anyway**.
+**Mac** (Apple silicon, macOS 13 or later): open `Two-edged-Sword.dmg` and drag the app onto Applications. It's signed and notarised by Apple, so it opens like any other Mac app.
 
 **Windows** (10 or 11, 64-bit): run `Two-edged-Sword_x64-setup.exe`. If Windows says it protected your PC, click **More info**, then **Run anyway**: the app isn't code-signed. It installs for you alone, with no administrator password.
 
