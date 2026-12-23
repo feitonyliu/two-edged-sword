@@ -2077,6 +2077,9 @@ const ptBR: Record<keyof typeof en, Entry> = {
   },
   "{n} with notes here": { one: "{n} com notas aqui", other: "{n} com notas aqui" },
   "Study this verse": "Estudar este versículo",
+  "macOS is blocking access to e-Sword X": "O macOS está bloqueando o acesso ao e-Sword X",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Feche e reabra o Two-edged Sword e escolha Permitir se o macOS perguntar. Se não perguntar, ative o Two-edged Sword em Ajustes do Sistema › Privacidade e Segurança › Acesso Total ao Disco e reabra-o.",
 };
 
 export default ptBR;

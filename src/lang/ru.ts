@@ -2201,6 +2201,9 @@ const ru: Record<keyof typeof en, Entry> = {
   },
   "{n} with notes here": { one: "Заметки здесь: {n}", few: "Заметки здесь: {n}", many: "Заметки здесь: {n}", other: "Заметки здесь: {n}" },
   "Study this verse": "Исследовать этот стих",
+  "macOS is blocking access to e-Sword X": "macOS блокирует доступ к e-Sword X",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Заверши Two-edged Sword и открой снова; если macOS спросит, выбери «Разрешить». Если не спросит, включи Two-edged Sword в разделе «Системные настройки» › «Конфиденциальность и безопасность» › «Доступ к диску», затем открой снова.",
 };
 
 export default ru;

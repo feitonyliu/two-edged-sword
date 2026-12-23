@@ -2098,6 +2098,9 @@ const tl: Record<keyof typeof en, Entry> = {
   },
   "{n} with notes here": { one: "{n} na may tala rito", other: "{n} na may tala rito" },
   "Study this verse": "Pag-aralan ang talatang ito",
+  "macOS is blocking access to e-Sword X": "Hinaharangan ng macOS ang access sa e-Sword X",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Isara at buksan muli ang Two-edged Sword, at piliin ang Allow kung magtanong ang macOS. Kung hindi ito magtanong, i-on ang Two-edged Sword sa System Settings › Privacy & Security › Full Disk Access, saka ito buksan muli.",
 };
 
 export default tl;

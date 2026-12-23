@@ -2131,6 +2131,9 @@ const ro: Record<keyof typeof en, Entry> = {
   },
   "{n} with notes here": { one: "{n} are note aici", few: "{n} au note aici", other: "{n} au note aici" },
   "Study this verse": "Studiază acest verset",
+  "macOS is blocking access to e-Sword X": "macOS blochează accesul la e-Sword X",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Închide și redeschide Two-edged Sword și alege Permiteți dacă macOS întreabă. Dacă nu întreabă, activează Two-edged Sword în System Settings › Privacy & Security › Full Disk Access, apoi redeschide-l.",
 };
 
 export default ro;

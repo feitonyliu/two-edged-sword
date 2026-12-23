@@ -1993,6 +1993,9 @@ const chr: Record<keyof typeof en, Entry> = {
   },
   "{n} with notes here": { one: "{n} ᎠᏓᏅᏖᏗ ᎠᏂ ᎤᏪᎧ", other: "{n} ᎠᏓᏅᏖᏗ ᎠᏂ ᎤᏂᏰᎧ" },
   "Study this verse": "ᎯᎠ ᎤᏪᎵ ᎯᏕᎶᏆ",
+  "macOS is blocking access to e-Sword X": "macOS is blocking access to e-Sword X",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.",
 };
 
 export default chr;

@@ -2006,6 +2006,9 @@ const th: Record<keyof typeof en, Entry> = {
   "{n} with notes here": { one: "{n} เล่มมีบันทึกที่นี่", other: "{n} เล่มมีบันทึกที่นี่" },
   "Your changes couldn't be saved: the app's storage is full.": "บันทึกการเปลี่ยนแปลงของคุณไม่ได้: พื้นที่เก็บข้อมูลของแอปเต็ม",
   "Study this verse": "ศึกษาข้อนี้",
+  "macOS is blocking access to e-Sword X": "macOS กำลังบล็อกการเข้าถึง e-Sword X",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    'ปิด Two-edged Sword แล้วเปิดใหม่ และเลือก "อนุญาต" หาก macOS ถาม หากไม่ถาม ให้เปิดสวิตช์ Two-edged Sword ใน System Settings › Privacy & Security › Full Disk Access แล้วเปิดแอปใหม่',
 };
 
 export default th;

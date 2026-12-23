@@ -2230,6 +2230,9 @@ const pl: Record<keyof typeof en, Entry> = {
     other: "{n} z notatkami tutaj",
   },
   "Study this verse": "Studiuj ten werset",
+  "macOS is blocking access to e-Sword X": "macOS blokuje dostęp do e-Sword X",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Zamknij Two-edged Sword i otwórz ponownie, a jeśli macOS zapyta, wybierz Pozwól. Jeśli nie zapyta, włącz Two-edged Sword w Ustawienia systemowe › Prywatność i ochrona › Pełny dostęp do dysku, a potem otwórz ponownie.",
 };
 
 export default pl;

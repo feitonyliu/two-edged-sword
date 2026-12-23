@@ -2085,6 +2085,9 @@ const es: Record<keyof typeof en, Entry> = {
   "Your changes couldn't be saved: the app's storage is full.":
     "No se pudieron guardar tus cambios: el almacenamiento de la app está lleno.",
   "Study this verse": "Estudiar este versículo",
+  "macOS is blocking access to e-Sword X": "macOS está bloqueando el acceso a e-Sword X",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Cierra Two-edged Sword y vuelve a abrirlo, y elige Permitir si macOS lo pregunta. Si no lo pregunta, activa Two-edged Sword en Ajustes del Sistema › Privacidad y seguridad › Acceso total al disco y vuelve a abrirlo.",
 };
 
 export default es;

@@ -2032,6 +2032,9 @@ const or: Record<keyof typeof en, Entry> = {
   },
   "{n} with notes here": { one: "ଏଠାରେ ଟିପ୍ପଣୀ ଥିବା {n}", other: "ଏଠାରେ ଟିପ୍ପଣୀ ଥିବା {n}" },
   "Study this verse": "ଏହି ପଦ ଅଧ୍ୟୟନ କରନ୍ତୁ",
+  "macOS is blocking access to e-Sword X": "macOS e-Sword X କୁ ପ୍ରବେଶ ରୋକୁଛି",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Two-edged Sword ବନ୍ଦ କରି ପୁଣି ଖୋଲନ୍ତୁ, ଏବଂ macOS ପଚାରିଲେ Allow ବାଛନ୍ତୁ। ଯଦି ନ ପଚାରେ, System Settings › Privacy & Security › Full Disk Access ରେ Two-edged Sword ଚାଲୁ କରନ୍ତୁ, ତାପରେ ଏହାକୁ ପୁଣି ଖୋଲନ୍ତୁ।",
 };
 
 export default or;

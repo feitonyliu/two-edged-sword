@@ -139,6 +139,9 @@ pub enum Source {
 pub struct Library {
     /// The folders read, in order, whether or not each exists.
     pub dirs: Vec<(Source, PathBuf)>,
+    /// The folders that are there but the system wouldn't let the app read: macOS keeps other apps'
+    /// data from it until the user allows it.
+    pub blocked: Vec<Source>,
     pub modules: Vec<ModuleInfo>,
     /// Idle connections per module. A query takes one out (or opens another) and puts it back,
     /// so a long export or index build on one module never holds up reading another, or the same one.
@@ -215,9 +218,18 @@ impl Library {
     /// library when that has it too.
     pub fn scan_choosing(dirs: Vec<(Source, PathBuf)>, esword_copies: &HashSet<String>) -> Library {
         let mut modules: Vec<ModuleInfo> = Vec::new();
+        let mut blocked = Vec::new();
         for (source, dir) in &dirs {
-            // A folder that isn't there (no e-Sword, nothing built yet) has nothing to add.
-            let Ok(rd) = std::fs::read_dir(dir) else { continue };
+            let rd = match std::fs::read_dir(dir) {
+                Ok(rd) => rd,
+                Err(e) => {
+                    // A folder that isn't there (no e-Sword, nothing built yet) has nothing to add.
+                    if e.kind() == std::io::ErrorKind::PermissionDenied {
+                        blocked.push(*source);
+                    }
+                    continue;
+                }
+            };
             let mut entries: Vec<_> = rd.flatten().map(|e| e.path()).collect();
             entries.sort();
             for path in entries {
@@ -269,7 +281,7 @@ impl Library {
             }
         }
         modules.sort_by_key(|m| m.title.to_lowercase());
-        Library { dirs, modules, conns: Mutex::new(HashMap::new()) }
+        Library { dirs, blocked, modules, conns: Mutex::new(HashMap::new()) }
     }
 
     pub fn module(&self, kind: Kind, id: &str) -> Result<&ModuleInfo, String> {
@@ -740,6 +752,21 @@ mod tests {
         assert_eq!((theirs.modules.len(), theirs.modules[0].title.as_str(), theirs.modules[0].source), (1, "e-Sword", Source::Esword));
         assert_eq!(theirs.modules[0].copies, vec![Source::Bundled, Source::Esword]);
         let _ = std::fs::remove_dir_all(&root);
+    }
+
+    /// A folder the system won't let the app read is reported; one that isn't there is not.
+    #[cfg(unix)]
+    #[test]
+    fn a_blocked_folder_is_reported() {
+        use std::os::unix::fs::PermissionsExt;
+        let root = std::env::temp_dir().join(format!("tes-blocked-{}", std::process::id()));
+        let esword = root.join("esword");
+        std::fs::create_dir_all(&esword).unwrap();
+        std::fs::set_permissions(&esword, std::fs::Permissions::from_mode(0o000)).unwrap();
+        let lib = Library::scan(vec![(Source::App, root.join("absent")), (Source::Esword, esword.clone())]);
+        std::fs::set_permissions(&esword, std::fs::Permissions::from_mode(0o700)).unwrap();
+        let _ = std::fs::remove_dir_all(&root);
+        assert_eq!(lib.blocked, vec![Source::Esword]);
     }
 
     #[test]

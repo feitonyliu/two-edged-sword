@@ -133,6 +133,9 @@ const misc: Dict = {
   "Nothing in the library matches “{q}”.": "Nothing in the library matches “{q}”.",
   "Nothing is copied or changed either way.": "Nothing is copied or changed either way.",
   "Read e-Sword X": "Read e-Sword X",
+  "macOS is blocking access to e-Sword X": "macOS is blocking access to e-Sword X",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.",
   "Read-only: nothing is copied or changed. Modules added to your folder appear after a rescan.":
     "Read-only: nothing is copied or changed. Modules added to your folder appear after a rescan.",
   "Read-only: nothing is copied or changed. Modules added to your folder or in e-Sword appear after a rescan.":

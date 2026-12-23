@@ -2008,6 +2008,9 @@ const am: Record<keyof typeof en, Entry> = {
   },
   "{n} with notes here": { one: "እዚህ ማስታወሻ ያለው {n}", other: "እዚህ ማስታወሻ ያላቸው {n}" },
   "Study this verse": "ይህን ጥቅስ አጥና",
+  "macOS is blocking access to e-Sword X": "macOS ወደ e-Sword X መድረስን እየከለከለ ነው",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Two-edged Sword ዝጋና እንደገና ክፈት፤ macOS ከጠየቀ Allow የሚለውን ምረጥ። ካልጠየቀ፣ በ System Settings › Privacy & Security › Full Disk Access ውስጥ Two-edged Sword አብራ፤ ከዚያ እንደገና ክፈተው።",
 };
 
 export default am;

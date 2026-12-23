@@ -2067,6 +2067,9 @@ const sq: Record<keyof typeof en, Entry> = {
   },
   "{n} with notes here": { one: "{n} me shënime këtu", other: "{n} me shënime këtu" },
   "Study this verse": "Studio këtë varg",
+  "macOS is blocking access to e-Sword X": "macOS po bllokon hyrjen te e-Sword X",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Mbylle dhe rihape Two-edged Sword, dhe zgjidh Allow nëse macOS pyet. Nëse nuk pyet, aktivizo Two-edged Sword te System Settings › Privacy & Security › Full Disk Access, pastaj rihape.",
 };
 
 export default sq;

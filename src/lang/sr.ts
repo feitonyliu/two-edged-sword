@@ -2097,6 +2097,9 @@ const sr: Record<keyof typeof en, Entry> = {
   },
   "{n} with notes here": { one: "{n} са белешкама овде", few: "{n} са белешкама овде", other: "{n} са белешкама овде" },
   "Study this verse": "Проучите овај стих",
+  "macOS is blocking access to e-Sword X": "macOS блокира приступ за e-Sword X",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Затвори и поново отвори Two-edged Sword и изабери Allow ако macOS пита. Ако не пита, укључи Two-edged Sword у System Settings › Privacy & Security › Full Disk Access, па га поново отвори.",
 };
 
 export default sr;

@@ -59,7 +59,7 @@ export type LibrarySource = "app" | "esword" | "bundled";
 
 export interface LibraryInfo {
   /** The folders read, in order; the first to have a module wins, unless e-Sword's copy is chosen (Settings › eswordCopies). */
-  dirs: { source: LibrarySource; path: string; found: boolean }[];
+  dirs: { source: LibrarySource; path: string; found: boolean; /** There, but macOS won't let the app read it. */ blocked: boolean }[];
   modules: ModuleInfo[];
 }
 

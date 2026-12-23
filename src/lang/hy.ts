@@ -2078,6 +2078,9 @@ const hy: Record<keyof typeof en, Entry> = {
   },
   "{n} with notes here": { one: "{n}-ն այստեղ նշումներ ունի", other: "{n}-ն այստեղ նշումներ ունեն" },
   "Study this verse": "Ուսումնասիրել այս համարը",
+  "macOS is blocking access to e-Sword X": "macOS-ն արգելափակում է e-Sword X-ի հասանելիությունը",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Փակիր և նորից բացիր Two-edged Sword-ը և ընտրիր Allow, եթե macOS-ը հարցնի։ Եթե չհարցնի, միացրու Two-edged Sword-ը System Settings › Privacy & Security › Full Disk Access բաժնում, ապա նորից բացիր այն։",
 };
 
 export default hy;

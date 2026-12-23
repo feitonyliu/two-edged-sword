@@ -2075,6 +2075,9 @@ const bg: Record<keyof typeof en, Entry> = {
   },
   "{n} with notes here": { one: "{n} с бележки тук", other: "{n} с бележки тук" },
   "Study this verse": "Изследване на стиха",
+  "macOS is blocking access to e-Sword X": "macOS блокира достъпа до e-Sword X",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Затвори и отвори отново Two-edged Sword и избери Allow, ако macOS попита. Ако не попита, включи Two-edged Sword в System Settings › Privacy & Security › Full Disk Access и го отвори отново.",
 };
 
 export default bg;

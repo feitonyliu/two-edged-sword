@@ -2031,6 +2031,9 @@ const kn: Record<keyof typeof en, Entry> = {
   },
   "{n} with notes here": { one: "ಇಲ್ಲಿ ಟಿಪ್ಪಣಿಗಳಿರುವ {n}", other: "ಇಲ್ಲಿ ಟಿಪ್ಪಣಿಗಳಿರುವ {n}" },
   "Study this verse": "ಈ ವಚನವನ್ನು ಅಧ್ಯಯನ ಮಾಡಿ",
+  "macOS is blocking access to e-Sword X": "macOS e-Sword X ಗೆ ಪ್ರವೇಶವನ್ನು ತಡೆಯುತ್ತಿದೆ",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Two-edged Sword ಮುಚ್ಚಿ ಮತ್ತೆ ತೆರೆಯಿರಿ, ಮತ್ತು macOS ಕೇಳಿದರೆ Allow ಆಯ್ಕೆಮಾಡಿ. ಕೇಳದಿದ್ದರೆ, System Settings › Privacy & Security › Full Disk Access ನಲ್ಲಿ Two-edged Sword ಆನ್ ಮಾಡಿ, ನಂತರ ಅದನ್ನು ಮತ್ತೆ ತೆರೆಯಿರಿ.",
 };
 
 export default kn;

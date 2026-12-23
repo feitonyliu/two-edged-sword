@@ -186,6 +186,8 @@ export function LibraryScreen() {
       setBusy(false);
     }
   };
+  // macOS keeps e-Sword X's folder from the app: until the user allows it, and again if the app's signature changes.
+  const blocked = isMac && !!app.lib?.dirs.some((d) => d.source === "esword" && d.blocked);
   const none = !!q && !ms.some((m) => !app.xrefs.includes(m.id) && matches(m, q));
   // Modules the app has and e-Sword X has too: the user picks the copy read, the app's unless they choose e-Sword's.
   const both = ms.filter((m) => m.copies.includes("esword") && m.copies.length > 1 && (!q || matches(m, q)));
@@ -289,6 +291,16 @@ export function LibraryScreen() {
             {busy ? t("Rescanning…") : t("Rescan")}
           </button>
         </div>
+        {blocked && (
+          <div className="card" role="status" style={{ padding: "14px 16px", display: "flex", flexDirection: "column", gap: 2 }}>
+            <b style={{ color: "var(--bad)" }}>{t("macOS is blocking access to e-Sword X")}</b>
+            <span className="hint" style={{ fontSize: 12.5 }}>
+              {t(
+                "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.",
+              )}
+            </span>
+          </div>
+        )}
         {both.length > 0 && (
           <div className="card" data-help="copies" style={{ padding: "14px 16px", display: "flex", flexDirection: "column", gap: 4 }}>
             <div style={{ display: "flex", justifyContent: "space-between", paddingBottom: 4 }}>

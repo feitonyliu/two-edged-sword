@@ -2051,6 +2051,9 @@ const ml: Record<keyof typeof en, Entry> = {
   },
   "{n} with notes here": { one: "{n} എണ്ണത്തിൽ ഇവിടെ കുറിപ്പുകളുണ്ട്", other: "{n} എണ്ണത്തിൽ ഇവിടെ കുറിപ്പുകളുണ്ട്" },
   "Study this verse": "ഈ വചനം പഠിക്കുക",
+  "macOS is blocking access to e-Sword X": "macOS e-Sword X-ലേക്കുള്ള പ്രവേശനം തടയുന്നു",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Two-edged Sword അടച്ച് വീണ്ടും തുറക്കുക, macOS ചോദിച്ചാൽ Allow തിരഞ്ഞെടുക്കുക. ചോദിച്ചില്ലെങ്കിൽ, System Settings › Privacy & Security › Full Disk Access-ൽ Two-edged Sword ഓണാക്കുക, പിന്നെ വീണ്ടും തുറക്കുക.",
 };
 
 export default ml;

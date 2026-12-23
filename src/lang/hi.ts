@@ -2026,6 +2026,9 @@ const hi: Record<keyof typeof en, Entry> = {
   },
   "{n} with notes here": { one: "{n} में यहाँ नोट्स हैं", other: "{n} में यहाँ नोट्स हैं" },
   "Study this verse": "इस पद का अध्ययन करें",
+  "macOS is blocking access to e-Sword X": "macOS e-Sword X तक पहुँच रोक रहा है",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Two-edged Sword बंद करके फिर खोलें, और macOS पूछे तो Allow चुनें। अगर न पूछे, तो System Settings › Privacy & Security › Full Disk Access में Two-edged Sword चालू करें, फिर उसे दोबारा खोलें।",
 };
 
 export default hi;

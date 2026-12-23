@@ -2077,6 +2077,9 @@ const id: Record<keyof typeof en, Entry> = {
   },
   "{n} with notes here": { one: "{n} punya catatan di sini", other: "{n} punya catatan di sini" },
   "Study this verse": "Kaji ayat ini",
+  "macOS is blocking access to e-Sword X": "macOS memblokir akses ke e-Sword X",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Tutup lalu buka kembali Two-edged Sword, dan pilih Izinkan jika macOS bertanya. Jika tidak bertanya, nyalakan Two-edged Sword di Pengaturan Sistem › Privasi & Keamanan › Akses Disk Penuh, lalu buka kembali.",
 };
 
 export default id;

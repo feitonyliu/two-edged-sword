@@ -2080,6 +2080,9 @@ const vi: Record<keyof typeof en, Entry> = {
   },
   "{n} with notes here": { one: "{n} sách có ghi chú ở đây", other: "{n} sách có ghi chú ở đây" },
   "Study this verse": "Nghiên cứu câu này",
+  "macOS is blocking access to e-Sword X": "macOS đang chặn quyền truy cập e-Sword X",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Thoát rồi mở lại Two-edged Sword, và chọn Cho phép nếu macOS hỏi. Nếu không hỏi, hãy bật Two-edged Sword trong Cài đặt hệ thống › Quyền riêng tư & Bảo mật › Quyền truy cập đĩa đầy đủ, rồi mở lại.",
 };
 
 export default vi;

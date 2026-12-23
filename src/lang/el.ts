@@ -2099,6 +2099,9 @@ const el: Record<keyof typeof en, Entry> = {
   },
   "{n} with notes here": { one: "{n} με σημειώσεις εδώ", other: "{n} με σημειώσεις εδώ" },
   "Study this verse": "Μελέτη στίχου",
+  "macOS is blocking access to e-Sword X": "Το macOS εμποδίζει την πρόσβαση στο e-Sword X",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Κλείσε και άνοιξε ξανά το Two-edged Sword και διάλεξε «Να επιτρέπεται» αν ρωτήσει το macOS. Αν δεν ρωτήσει, ενεργοποίησε το Two-edged Sword στις Ρυθμίσεις συστήματος › Απόρρητο και ασφάλεια › Πλήρης πρόσβαση στον δίσκο και άνοιξέ το ξανά.",
 };
 
 export default el;

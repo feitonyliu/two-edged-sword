@@ -106,6 +106,8 @@ struct LibraryDir {
     source: library::Source,
     path: String,
     found: bool,
+    /// It is there, but the system wouldn't let the app read it.
+    blocked: bool,
 }
 
 impl LibraryInfo {
@@ -113,7 +115,12 @@ impl LibraryInfo {
         let dirs = lib
             .dirs
             .iter()
-            .map(|(source, p)| LibraryDir { source: *source, path: p.to_string_lossy().to_string(), found: p.is_dir() })
+            .map(|(source, p)| LibraryDir {
+                source: *source,
+                path: p.to_string_lossy().to_string(),
+                found: p.is_dir(),
+                blocked: lib.blocked.contains(source),
+            })
             .collect();
         LibraryInfo { dirs, modules: lib.modules.clone() }
     }

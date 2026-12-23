@@ -2087,6 +2087,9 @@ const nl: Record<keyof typeof en, Entry> = {
   },
   "{n} with notes here": { one: "{n} met notities hier", other: "{n} met notities hier" },
   "Study this verse": "Dit vers bestuderen",
+  "macOS is blocking access to e-Sword X": "macOS blokkeert de toegang tot e-Sword X",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Sluit Two-edged Sword en open het opnieuw, en kies Sta toe als macOS erom vraagt. Vraagt het niets, zet Two-edged Sword dan aan in Systeeminstellingen › Privacy en beveiliging › Volledige schijftoegang en open het opnieuw.",
 };
 
 export default nl;

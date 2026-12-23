@@ -2018,6 +2018,9 @@ const syc: Record<keyof typeof en, Entry> = {
   },
   "{n} with notes here": { one: "{n} ܥܡ ܥܘܗ̈ܕܢܐ ܗܪܟܐ", other: "{n} ܥܡ ܥܘܗ̈ܕܢܐ ܗܪܟܐ" },
   "Study this verse": "ܒܚܘܢ ܗܢܐ ܦܣܘܩܐ",
+  "macOS is blocking access to e-Sword X": "macOS is blocking access to e-Sword X",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.",
 };
 
 export default syc;

@@ -2082,6 +2082,9 @@ const hu: Record<keyof typeof en, Entry> = {
   },
   "{n} with notes here": { one: "{n} tartalmaz itt jegyzetet", other: "{n} tartalmaz itt jegyzetet" },
   "Study this verse": "Ige tanulmányozása",
+  "macOS is blocking access to e-Sword X": "A macOS letiltja az e-Sword X elérését",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "Lépj ki a Two-edged Sword alkalmazásból, nyisd meg újra, és válaszd az Engedélyezés gombot, ha a macOS kérdezi. Ha nem kérdezi, kapcsold be a Two-edged Sword alkalmazást itt: Rendszerbeállítások › Adatvédelem és biztonság › Teljes lemezhozzáférés, majd nyisd meg újra.",
 };
 
 export default hu;

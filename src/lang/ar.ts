@@ -2258,6 +2258,9 @@ const ar: Record<keyof typeof en, Entry> = {
     other: "{n} فيها ملاحظات هنا",
   },
   "Study this verse": "دراسة هذه الآية",
+  "macOS is blocking access to e-Sword X": "يمنع macOS الوصول إلى e-Sword X",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "أغلق Two-edged Sword وافتحه من جديد، واختر «السماح» إذا سألك macOS. وإن لم يسأل، فعّل Two-edged Sword في إعدادات النظام › الخصوصية والأمن › الوصول الكامل إلى القرص، ثم افتحه من جديد.",
 };
 
 export default ar;

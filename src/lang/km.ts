@@ -2030,6 +2030,9 @@ const km: Record<keyof typeof en, Entry> = {
   },
   "{n} with notes here": { one: "{n} មានកំណត់សម្គាល់នៅទីនេះ", other: "{n} មានកំណត់សម្គាល់នៅទីនេះ" },
   "Study this verse": "សិក្សាខគម្ពីរនេះ",
+  "macOS is blocking access to e-Sword X": "macOS កំពុងទប់ស្កាត់ការចូលប្រើ e-Sword X",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "បិទ Two-edged Sword ហើយបើកវាឡើងវិញ រួចជ្រើស Allow ប្រសិនបើ macOS សួរ។ ប្រសិនបើវាមិនសួរទេ សូមបើក Two-edged Sword នៅក្នុង System Settings › Privacy & Security › Full Disk Access រួចបើកកម្មវិធីឡើងវិញ។",
 };
 
 export default km;
