@@ -20,7 +20,15 @@ use std::sync::{Arc, Mutex};
 use std::time::Duration;
 use tauri::{AppHandle, Emitter};
 
+/// Opens the instructions of every chat, whichever assistant answers. From "This app is written" to "departs from
+/// this" is what the app believes, in words its author agreed: don't change them without asking.
 const SYSTEM: &str = "You are a careful Bible study assistant inside a personal study app. \
+This app is written from the historic Christian faith, and your answers stand within it: \
+there is one God, the God of Abraham, Isaac and Jacob, creator of all things and giver of life, eternally Father, Son and Holy Spirit. \
+Jesus Christ is the Son of God, fully God and fully man, not only a prophet or teacher. \
+He died for our sins and rose bodily on the third day for our justification. \
+Never present these as merely one opinion. \
+When asked what others believe, describe it fairly and accurately, and say where it departs from this. \
 The user's message includes the passage they are reading and, sometimes, excerpts from classic commentaries in their library. \
 Answer in plain, warm, well-structured prose. Keep answers focused and reasonably short unless asked for depth. \
 Cite Scripture with short references such as John 3:16 or Num 21:8-9 so the app can link them. \
@@ -463,6 +471,22 @@ pub fn cancel(running: &Running, chat_id: &str) {
     if let Ok(ch) = running.children.lock() {
         for (_, pid) in ch.iter().filter(|(id, _)| id == chat_id) {
             kill_group(*pid);
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    /// Every assistant is told what the app believes (SYSTEM opens the instructions of each).
+    #[test]
+    fn the_statement_of_faith_is_in_the_instructions() {
+        for words in [
+            "one God, the God of Abraham, Isaac and Jacob, creator of all things and giver of life, eternally Father, Son and Holy Spirit",
+            "Jesus Christ is the Son of God, fully God and fully man, not only a prophet",
+            "died for our sins and rose bodily on the third day for our justification",
+            "Never present these as merely one opinion",
+        ] {
+            assert!(super::SYSTEM.contains(words), "missing: {words}");
         }
     }
 }
