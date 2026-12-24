@@ -158,7 +158,7 @@ already on the computer.
     <td align="center"><a href="docs/reading.md#listen"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/listen-dark.png"><img alt="Listening to 1 John 1, the word being spoken highlighted" src="docs/images/listen-light.png"></picture></a><br><sub><a href="docs/reading.md#listen">Listen, word by word</a></sub></td>
   </tr>
   <tr>
-    <td align="center"><a href="docs/manuscripts.md#differences-from-the-kjv"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/differences-dark.png"><img alt="Colossians 1:14 in the ASV, marked as omitting “through his blood”, with the reason" src="docs/images/differences-light.png"></picture></a><br><sub><a href="docs/manuscripts.md#differences-from-the-kjv">Differences from the KJV</a></sub></td>
+    <td align="center"><a href="docs/manuscripts.md#differences-from-the-kjv"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/differences-dark.png"><img alt="Colossians 1:14 in the ASV, marked as not having “through his blood”, with the reason" src="docs/images/differences-light.png"></picture></a><br><sub><a href="docs/manuscripts.md#differences-from-the-kjv">Differences from the KJV</a></sub></td>
     <td align="center"><a href="docs/manuscripts.md#greek-and-hebrew"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/interlinear-dark.png"><img alt="Luke 17 in the Greek Textus Receptus, word by word, with Scrivener's readings" src="docs/images/interlinear-light.png"></picture></a><br><sub><a href="docs/manuscripts.md#greek-and-hebrew">Greek word by word</a></sub></td>
   </tr>
   <tr>

@@ -2,7 +2,7 @@
 
 # Fragen
 
-Fragen beantwortet Fragen zu allem, was Sie gerade ansehen: eine Bibelstelle, ein Wort, Suchergebnisse, einen Tagebucheintrag oder ein Buch. Die Antworten stützen sich auf Ihre eigenen Kommentare, Lexika und Wörterbücher und nennen ihre Quellen.
+Fragen beantwortet Fragen zu allem, was Sie gerade ansehen: eine Bibelstelle, ein Wort, Suchergebnisse, einen Tagebucheintrag oder ein Buch. Die Antworten stützen sich auf Ihre eigenen Kommentare, Lexika und Wörterbücher und nennen ihre Quellen. Die Antworten gehen von einem pfingstlichen Verständnis des historischen christlichen Glaubens aus und stellen andere Sichtweisen fair dar.
 
 - Chats bleiben auf Ihrem Computer: Sie finden sie unter **Letzte** in jedem Fragen-Feld. Wenn Sie einen öffnen, kehren Sie dorthin zurück, wo er begonnen hat.
 - **Zum Tagebuch hinzufügen** unter einer Antwort speichert sie als neuen Tagebucheintrag.

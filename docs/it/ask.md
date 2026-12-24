@@ -2,7 +2,7 @@
 
 # Chiedi
 
-Chiedi risponde a domande su qualunque cosa tu stia guardando: un passo, una parola, risultati di ricerca, una voce di diario o un libro. Risponde basandosi sui tuoi commenti, lessici e dizionari, e cita le sue fonti.
+Chiedi risponde a domande su qualunque cosa tu stia guardando: un passo, una parola, risultati di ricerca, una voce di diario o un libro. Risponde basandosi sui tuoi commenti, lessici e dizionari, e cita le sue fonti. Risponde secondo una comprensione pentecostale della fede cristiana storica e descrive con equità le altre posizioni.
 
 - Le chat restano sul tuo computer: le trovi sotto **Recenti** in qualsiasi pannello di Chiedi. Aprirne una ti riporta dove era iniziata.
 - **Aggiungi al diario**, sotto una risposta, la salva come nuova voce di diario.

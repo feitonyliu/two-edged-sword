@@ -2,7 +2,7 @@
 
 # Mande
 
-Mande reponn kesyon sou nenpòt sa w ap gade: yon pasaj, yon mo, rezilta rechèch, yon antre jounal oswa yon liv. Li reponn apati pwòp kòmantè, leksik ak diksyonè ou yo, epi li nonmen sous li yo.
+Mande reponn kesyon sou nenpòt sa w ap gade: yon pasaj, yon mo, rezilta rechèch, yon antre jounal oswa yon liv. Li reponn apati pwòp kòmantè, leksik ak diksyonè ou yo, epi li nonmen sous li yo. Li reponn apati yon konpreyansyon pannkotis sou lafwa kretyen istorik la, epi li dekri lòt pozisyon yo san patipri.
 
 - Konvèsasyon yo rete sou òdinatè ou: jwenn yo anba **Resan** sou nenpòt panèl Mande. Lè ou louvri youn, li mennen w tounen kote li te kòmanse a.
 - **Ajoute nan jounal**, anba yon repons, anrejistre l kòm yon nouvo antre jounal.

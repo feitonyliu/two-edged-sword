@@ -430,7 +430,7 @@ const hi: Record<keyof typeof en, Entry> = {
   Grey: "ग्रे",
   Group: "समूह",
   Gujarati: "गुजराती",
-  Haitian: "हैशियन",
+  "Haitian Creole": "हैशियन",
   "Has the Apocrypha (hover for which)": "अपोक्रिफा है (कौन-से, होवर करें)",
   Heading: "शीर्षक",
   Hebrew: "हिब्रू",
@@ -685,7 +685,7 @@ const hi: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "नोट: इन पदों पर दैनिकी प्रविष्टि (N)",
   "Note: a journal entry quoting this, linked to it": "नोट: इस का उद्धरण देने वाली दैनिकी प्रविष्टि, इस से जुड़ी हुई",
   Notes: "नोट्स",
-  "Nothing answered yet": "अब तक कुछ उत्तरित नहीं",
+  "No answers marked yet": "अब तक कुछ उत्तरित नहीं",
   "Nothing here.": "यहाँ कुछ नहीं।",
   "Nothing in the KJV or the lexicon matches “{q}”.": "KJV या शब्दकोश में “{q}” से कुछ मेल नहीं खाता।",
   "Nothing in the help matches “{q}”. Ask can look further.": "सहायता में “{q}” से कुछ मेल नहीं खाता। 'पूछें' और आगे खोज सकता है।",
@@ -1189,8 +1189,8 @@ const hi: Record<keyof typeof en, Entry> = {
   "Whole journal": "पूरी दैनिकी",
   "Whole words only": "केवल पूरे शब्द",
   Window: "विंडो",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "'मेरा पुस्तकालय खोजें' चालू होने पर, किसी प्रसंग पर चैट उससे जुड़ी आपकी दैनिकी प्रविष्टियों — आपकी प्रार्थनाएँ, टिप्पणियाँ और उपदेश — का भी उपयोग कर सकती है। वे आपके प्रश्नों के साथ AI (Anthropic, OpenAI या Google) को जाती हैं।",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "'मेरा पुस्तकालय खोजें' चालू होने पर, किसी प्रसंग पर चैट उससे जुड़ी आपकी दैनिकी प्रविष्टियों — आपकी प्रार्थनाएँ, टिप्पणियाँ और उपदेश — का भी उपयोग कर सकती है। वे आपके प्रश्नों के साथ AI (Anthropic, OpenAI, GitHub या Google) को जाती हैं।",
   "With it and {names} in your library, compare them here.": "यह और {names} आपके पुस्तकालय में हैं; यहाँ इनकी तुलना करें।",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "स्पेलिंग सहित, Harper से, इस PC पर: नीली रेखा, और क्लिक करने पर कारण।",
@@ -1488,8 +1488,8 @@ const hi: Record<keyof typeof en, Entry> = {
     "KJV औपचारिक रूप से इसका संशोधन है: अनुवादकों के नियमों ने उन्हें इसका अनुसरण करने और केवल वहीं बदलने को कहा जहाँ मूल की माँग हो।",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Vulgate से कैथोलिक अंग्रेज़ी नया नियम; अनुवादकों ने इसके कुछ शब्द उधार लिए।",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "एक कैथोलिक प्रतिद्वंद्वी, फिर भी अनुवादकों ने इससे परामर्श लिया और इसके लातीनी-मूल के कुछ शब्द लिए।",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "एक कैथोलिक अनुवाद, फिर भी अनुवादकों ने इससे परामर्श लिया और इसके लातीनी-मूल के कुछ शब्द लिए।",
   "Challoner's 1750 revision of the Douay-Rheims.": "Douay-Rheims का Challoner का 1750 का संशोधन।",
   "The KJV kept": "KJV जैसा रखा गया",
   "Its Hebrew and Greek kept, its English brought up to date": "इसकी इब्रानी और यूनानी रखी गई, इसकी अंग्रेज़ी को अद्यतन किया गया",

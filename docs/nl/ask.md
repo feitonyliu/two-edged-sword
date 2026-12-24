@@ -2,7 +2,7 @@
 
 # Vragen
 
-Vragen beantwoordt vragen over alles wat u bekijkt: een passage, een woord, zoekresultaten, een dagboekitem of een boek. Het antwoord komt uit uw eigen commentaren, lexicons en woordenboeken, met de bronnen erbij.
+Vragen beantwoordt vragen over alles wat u bekijkt: een passage, een woord, zoekresultaten, een dagboekitem of een boek. Het antwoord komt uit uw eigen commentaren, lexicons en woordenboeken, met de bronnen erbij. Het antwoordt vanuit een pinksterverstaan van het historische christelijke geloof en beschrijft andere opvattingen eerlijk.
 
 - Chats blijven op uw computer: u vindt ze onder **Onlangs** op elk paneel van Vragen. Een chat openen brengt u terug naar waar hij begon.
 - **Toevoegen aan dagboek**, onder een antwoord, bewaart het als nieuw dagboekitem.

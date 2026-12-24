@@ -440,7 +440,7 @@ const ro: Record<keyof typeof en, Entry> = {
   Grey: "Gri",
   Group: "Grup",
   Gujarati: "gujarati",
-  Haitian: "haitiană",
+  "Haitian Creole": "haitiană",
   "Has the Apocrypha (hover for which)": "Are Apocrifele (treceți cu mouse-ul pentru care)",
   Heading: "Titlu",
   Hebrew: "ebraică",
@@ -702,7 +702,7 @@ const ro: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Notă: o intrare de jurnal pentru aceste versete (N)",
   "Note: a journal entry quoting this, linked to it": "Notă: o intrare de jurnal care citează aceasta, legată de ea",
   Notes: "Note",
-  "Nothing answered yet": "Încă niciun răspuns",
+  "No answers marked yet": "Încă niciun răspuns",
   "Nothing here.": "Nimic aici.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "Nimic în KJV sau în lexicon nu se potrivește cu „{q}”.",
   "Nothing in the help matches “{q}”. Ask can look further.":
@@ -1223,8 +1223,8 @@ const ro: Record<keyof typeof en, Entry> = {
   "Whole journal": "Tot jurnalul",
   "Whole words only": "Numai cuvinte întregi",
   Window: "Fereastră",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "Cu „Caută în biblioteca mea” pornit, o conversație despre un pasaj se poate sprijini și pe intrările dumneavoastră de jurnal legate de el: rugăciuni, note și predici. Ele merg la AI (Anthropic, OpenAI sau Google) împreună cu întrebările dumneavoastră.",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "Cu „Caută în biblioteca mea” pornit, o conversație despre un pasaj se poate sprijini și pe intrările dumneavoastră de jurnal legate de el: rugăciuni, note și predici. Ele merg la AI (Anthropic, OpenAI, GitHub sau Google) împreună cu întrebările dumneavoastră.",
   "With it and {names} in your library, compare them here.": "O aveți în bibliotecă, împreună cu {names}: comparați-le aici.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Cu verificarea ortografiei Harper, pe acest PC: un subliniat albastru, și un click îl explică.",
@@ -1545,8 +1545,8 @@ const ro: Record<keyof typeof en, Entry> = {
     "KJV este formal o revizuire a ei: regulile traducătorilor le cereau să o urmeze și să o schimbe doar acolo unde originalul o cerea.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Noul Testament englezesc catolic după Vulgate; traducătorii au împrumutat o parte din cuvintele lui.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "Un rival catolic, dar traducătorii l-au consultat și au luat o parte din cuvintele lui de origine latină.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "O traducere catolică, dar traducătorii au consultat-o și au luat o parte din cuvintele ei de origine latină.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Revizuirea din 1750 a lui Challoner după Douay-Rheims.",
   "The KJV kept": "KJV păstrată",
   "Its Hebrew and Greek kept, its English brought up to date": "Ebraica și greaca păstrate, engleza adusă la zi",

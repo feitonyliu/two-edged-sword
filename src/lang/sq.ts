@@ -437,7 +437,7 @@ const sq: Record<keyof typeof en, Entry> = {
   Grey: "Gri",
   Group: "Grupo",
   Gujarati: "gudxharatisht",
-  Haitian: "haitianisht",
+  "Haitian Creole": "haitianisht",
   "Has the Apocrypha (hover for which)": "Ka Apokrifet (vendos kursorin për cilat)",
   Heading: "Titull",
   Hebrew: "hebraisht",
@@ -696,7 +696,7 @@ const sq: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Shënim: një hyrje në ditar për këto vargje (N)",
   "Note: a journal entry quoting this, linked to it": "Shënim: një hyrje në ditar që citon këtë, e lidhur me të",
   Notes: "Shënimet",
-  "Nothing answered yet": "Asgjë e përgjigjur ende",
+  "No answers marked yet": "Asgjë e përgjigjur ende",
   "Nothing here.": "Asgjë këtu.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "Asgjë në KJV ose në leksikon nuk përputhet me “{q}”.",
   "Nothing in the help matches “{q}”. Ask can look further.": "Asgjë në ndihmë nuk përputhet me “{q}”. Pyet mund të kërkojë më tej.",
@@ -1211,8 +1211,8 @@ const sq: Record<keyof typeof en, Entry> = {
   "Whole journal": "Gjithë ditarin",
   "Whole words only": "Vetëm fjalë të plota",
   Window: "Dritare",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "Me Kërko në bibliotekën time aktivizuar, një bisedë për një pjesë biblike mund të përdorë edhe hyrjet tuaja në ditar të lidhura me të: lutjet, shënimet dhe predikimet tuaja. Ato dërgohen te AI (Anthropic, OpenAI ose Google) bashkë me pyetjet tuaja.",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "Me Kërko në bibliotekën time aktivizuar, një bisedë për një pjesë biblike mund të përdorë edhe hyrjet tuaja në ditar të lidhura me të: lutjet, shënimet dhe predikimet tuaja. Ato dërgohen te AI (Anthropic, OpenAI, GitHub ose Google) bashkë me pyetjet tuaja.",
   "With it and {names} in your library, compare them here.": "Me të dhe {names} në bibliotekën tuaj, krahasojini këto.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Me kontrollin e drejtshkrimit, nga Harper, në këtë PC: një vizë poshtë blu, dhe një klikim e shpjegon.",
@@ -1511,8 +1511,8 @@ const sq: Record<keyof typeof en, Entry> = {
     "KJV është zyrtarisht një rishikim i saj: rregullat e përkthyesve u thoshin ta ndiqnin dhe ta ndryshonin vetëm aty ku e kërkonte origjinali.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Dhiata e Re katolike angleze nga Vulgate; përkthyesit morën disa nga fjalët e saj.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "Një rivale katolike, megjithatë përkthyesit e konsultuan dhe morën disa nga fjalët e saj me origjinë latine.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "Një përkthim katolik, megjithatë përkthyesit e konsultuan dhe morën disa nga fjalët e tij me origjinë latine.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Rishikimi i Challoner i vitit 1750 i Douay-Rheims.",
   "The KJV kept": "KJV e ruajtur",
   "Its Hebrew and Greek kept, its English brought up to date":

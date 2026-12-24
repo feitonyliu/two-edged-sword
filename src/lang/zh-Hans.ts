@@ -425,7 +425,7 @@ const zhHans: Record<keyof typeof en, Entry> = {
   Grey: "灰色",
   Group: "分组",
   Gujarati: "古吉拉特语",
-  Haitian: "海地克里奥尔语",
+  "Haitian Creole": "海地克里奥尔语",
   "Has the Apocrypha (hover for which)": "包含次经（悬停可查看具体书卷）",
   Heading: "小标题",
   Hebrew: "希伯来文",
@@ -678,7 +678,7 @@ const zhHans: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "笔记：关于这些经文的日记条目（N）",
   "Note: a journal entry quoting this, linked to it": "笔记：一条引用了此内容并与之链接的日记",
   Notes: "笔记",
-  "Nothing answered yet": "尚无蒙应允的事项",
+  "No answers marked yet": "尚无蒙应允的事项",
   "Nothing here.": "此处暂无内容。",
   "Nothing in the KJV or the lexicon matches “{q}”.": "KJV 或原文词典中没有与“{q}”匹配的内容。",
   "Nothing in the help matches “{q}”. Ask can look further.": "帮助中没有与“{q}”匹配的内容。“询问”可以查找得更深。",
@@ -1178,8 +1178,8 @@ const zhHans: Record<keyof typeof en, Entry> = {
   "Whole journal": "整本日记",
   "Whole words only": "全字匹配",
   Window: "窗口",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "开启“搜索我的图书馆”后，关于一段经文的对话还可以引用与之链接的日记条目：您的祷告、笔记和讲章。它们会与您的问题一起发送给 AI（Anthropic、OpenAI 或 Google）。",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "开启“搜索我的图书馆”后，关于一段经文的对话还可以引用与之链接的日记条目：您的祷告、笔记和讲章。它们会与您的问题一起发送给 AI（Anthropic、OpenAI、GitHub 或 Google）。",
   "With it and {names} in your library, compare them here.": "如果您的图书馆中有它和 {names}，可在此对比。",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "使用这台电脑上 Harper 的拼写检查：以蓝色下划线标记，点击即可查看说明。",
@@ -1477,8 +1477,8 @@ const zhHans: Record<keyof typeof en, Entry> = {
     "KJV 在形式上是它的修订本：译者们的规则要求他们依从它，只有原文需要时才改动。",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "据 Vulgate 译出的天主教英文新约；译者们借用了其中一些词语。",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "天主教的对手译本，但译者们仍参考它，并采用了其中一些源于拉丁文的词语。",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "天主教译本，但译者们仍参考它，并采用了其中一些源于拉丁文的词语。",
   "Challoner's 1750 revision of the Douay-Rheims.": "Challoner 于 1750 年对 Douay-Rheims 的修订。",
   "The KJV kept": "KJV 的保留",
   "Its Hebrew and Greek kept, its English brought up to date": "保留它的希伯来文和希腊文，英文则更新为现代用语",

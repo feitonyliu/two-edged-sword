@@ -439,7 +439,7 @@ const sl: Record<keyof typeof en, Entry> = {
   Grey: "Siva",
   Group: "Skupina",
   Gujarati: "gudžaratščina",
-  Haitian: "haitijska kreolščina",
+  "Haitian Creole": "haitijska kreolščina",
   "Has the Apocrypha (hover for which)": "Vsebuje apokife (miška pokaže katere)",
   Heading: "Naslov",
   Hebrew: "hebrejščina",
@@ -706,7 +706,7 @@ const sl: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Opomba: dnevniški vnos o teh vrsticah (N)",
   "Note: a journal entry quoting this, linked to it": "Opomba: dnevniški vnos, ki to navaja in je nanj povezan",
   Notes: "Opombe",
-  "Nothing answered yet": "Še nobene uslišane molitve",
+  "No answers marked yet": "Še nobene uslišane molitve",
   "Nothing here.": "Tukaj ni ničesar.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "V KJV ali leksikonu ni nobenega zadetka za “{q}”.",
   "Nothing in the help matches “{q}”. Ask can look further.": "V pomoči ni nobenega zadetka za “{q}”. Vprašaj lahko pogleda širše.",
@@ -1232,8 +1232,8 @@ const sl: Record<keyof typeof en, Entry> = {
   "Whole journal": "Ves dnevnik",
   "Whole words only": "Samo cele besede",
   Window: "Okno",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "Če je vklopljeno Iskanje po moji knjižnici, lahko pogovor o odlomku upošteva tudi vaše dnevniške vnose, povezane z njim: vaše molitve, opombe in pridige. Skupaj z vašimi vprašanji grejo k AI (Anthropic, OpenAI ali Google).",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "Če je vklopljeno Iskanje po moji knjižnici, lahko pogovor o odlomku upošteva tudi vaše dnevniške vnose, povezane z njim: vaše molitve, opombe in pridige. Skupaj z vašimi vprašanji grejo k AI (Anthropic, OpenAI, GitHub ali Google).",
   "With it and {names} in your library, compare them here.": "Če sta ta in {names} v vaši knjižnici, ju primerjajte tukaj.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Črkovanje opravi Harper na tem računalniku: modra podčrtana črta, klik pa razloži, za kaj gre.",
@@ -1600,8 +1600,8 @@ const sl: Record<keyof typeof en, Entry> = {
     "KJV je formalno njena revizija: pravila prevajalcev so jim velevala slediti ji in jo spreminjati le tam, kjer je to zahteval izvirnik.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Katoliška angleška Nova zaveza po Vulgate; prevajalci so si izposodili nekaj njenih besed.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "Katoliška tekmica, vendar so jo prevajalci upoštevali in prevzeli nekaj njenih besed latinskega izvora.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "Katoliški prevod, vendar so ga prevajalci upoštevali in prevzeli nekaj njegovih besed latinskega izvora.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Challonerjeva revizija Douay-Rheims iz leta 1750.",
   "The KJV kept": "KJV ohranjena",
   "Its Hebrew and Greek kept, its English brought up to date": "Njena hebrejščina in grščina ohranjeni, njena angleščina posodobljena",

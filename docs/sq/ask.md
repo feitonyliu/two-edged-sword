@@ -2,7 +2,7 @@
 
 # Pyet
 
-Pyet u përgjigjet pyetjeve për çfarëdo që po shikoni: një pjesë, një fjalë, rezultate kërkimi, një hyrje ditari ose një libër. Përgjigjet nga komentet, leksikonet dhe fjalorët tuaj, dhe i emërton burimet.
+Pyet u përgjigjet pyetjeve për çfarëdo që po shikoni: një pjesë, një fjalë, rezultate kërkimi, një hyrje ditari ose një libër. Përgjigjet nga komentet, leksikonet dhe fjalorët tuaj, dhe i emërton burimet. Përgjigjet nga një kuptim pentakostal i besimit të krishterë historik dhe i përshkruan me drejtësi pikëpamjet e tjera.
 
 - Bisedat mbeten në kompjuterin tuaj: i gjeni nën **Të fundit** në çdo panel Pyet. Kur hapni njërën, ju çon aty ku nisi.
 - **Shto në ditar**, nën një përgjigje, e ruan atë si hyrje të re ditari.

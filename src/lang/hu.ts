@@ -440,7 +440,7 @@ const hu: Record<keyof typeof en, Entry> = {
   Grey: "Szürke",
   Group: "Csoportosítás",
   Gujarati: "gudzsarát",
-  Haitian: "haiti",
+  "Haitian Creole": "haiti",
   "Has the Apocrypha (hover for which)": "Tartalmazza az Apokrifeket (mutassa az egérrel, melyeket)",
   Heading: "Címsor",
   Hebrew: "héber",
@@ -701,7 +701,7 @@ const hu: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Jegyzet: naplóbejegyzés ezekről az igékről (N)",
   "Note: a journal entry quoting this, linked to it": "Jegyzet: idéző naplóbejegyzés, összekapcsolva ezzel",
   Notes: "Jegyzetek",
-  "Nothing answered yet": "Még nincs meghallgatott ima",
+  "No answers marked yet": "Még nincs meghallgatott ima",
   "Nothing here.": "Itt nincs semmi.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "Sem a KJV-ben, sem a lexikonban nincs találat erre: „{q}”.",
   "Nothing in the help matches “{q}”. Ask can look further.": "A súgóban nincs találat erre: „{q}”. A Kérdezés tovább kereshet.",
@@ -1218,8 +1218,8 @@ const hu: Record<keyof typeof en, Entry> = {
   "Whole journal": "Teljes napló",
   "Whole words only": "Csak teljes szavak",
   Window: "Ablak",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "Ha a Könyvtáram átkutatása be van kapcsolva, egy igeszakaszról folytatott csevegés a hozzá kapcsolódó naplóbejegyzéseit is felhasználhatja: imáit, jegyzeteit és khotzait. Ezek a kérdéseivel együtt eljutnak az AI-hoz (Anthropic, OpenAI vagy Google).",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "Ha a Könyvtáram átkutatása be van kapcsolva, egy igeszakaszról folytatott csevegés a hozzá kapcsolódó naplóbejegyzéseit is felhasználhatja: imáit, jegyzeteit és khotzait. Ezek a kérdéseivel együtt eljutnak az AI-hoz (Anthropic, OpenAI, GitHub vagy Google).",
   "With it and {names} in your library, compare them here.": "Ha a könyvtárában van ez és {names}, itt hasonlíthatja össze őket.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "A Harper helyesírás-ellenőrzőjével ezen a számítógépen: kék aláhúzás, és kattintással megjelenik a magyarázat.",
@@ -1519,8 +1519,8 @@ const hu: Record<keyof typeof en, Entry> = {
     "A KJV formálisan ennek átdolgozása: a fordítók szabályai szerint ezt kellett követniük, és csak ott változtathattak rajta, ahol az eredeti megkívánta.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "A katolikus angol Újszövetség a Vulgatából; a fordítók kölcsönvettek néhány szavát.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "Katolikus vetélytárs, a fordítók mégis tanulmányozták, és átvettek néhány latin eredetű szavát.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "Katolikus fordítás, a fordítók mégis tanulmányozták, és átvettek néhány latin eredetű szavát.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Challoner 1750-es átdolgozása a Douay-Rheimsből.",
   "The KJV kept": "A megőrzött KJV",
   "Its Hebrew and Greek kept, its English brought up to date": "Héber és görög alapja megőrizve, angolja korszerűsítve",

@@ -444,7 +444,7 @@ const de: Record<keyof typeof en, Entry> = {
   Grey: "Grau",
   Group: "Gruppe",
   Gujarati: "Gujarati",
-  Haitian: "Haitianisch",
+  "Haitian Creole": "Haitianisch",
   "Has the Apocrypha (hover for which)": "Enthält Apokryphen (Maus darüber, um zu sehen, welche)",
   Heading: "Überschrift",
   Hebrew: "Hebräisch",
@@ -708,7 +708,7 @@ const de: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Notiz: ein Tagebucheintrag zu diesen Versen (N)",
   "Note: a journal entry quoting this, linked to it": "Notiz: ein Tagebucheintrag, der dies zitiert, damit verknüpft",
   Notes: "Notizen",
-  "Nothing answered yet": "Noch nichts erhört",
+  "No answers marked yet": "Noch nichts erhört",
   "Nothing here.": "Nichts vorhanden.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "Weder die KJV noch das Lexikon passen zu „{q}“.",
   "Nothing in the help matches “{q}”. Ask can look further.": "Nichts in der Hilfe passt zu „{q}“. Ask kann weiter suchen.",
@@ -1225,8 +1225,8 @@ const de: Record<keyof typeof en, Entry> = {
   "Whole journal": "Ganzes Tagebuch",
   "Whole words only": "Nur ganze Wörter",
   Window: "Fenster",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "Ist „Meine Bibliothek durchsuchen“ eingeschaltet, kann ein Chat über eine Stelle auch Ihre damit verknüpften Tagebucheinträge einbeziehen: Ihre Gebete, Notizen und Predigten. Sie gehen zusammen mit Ihren Fragen an die AI (Anthropic, OpenAI oder Google).",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "Ist „Meine Bibliothek durchsuchen“ eingeschaltet, kann ein Chat über eine Stelle auch Ihre damit verknüpften Tagebucheinträge einbeziehen: Ihre Gebete, Notizen und Predigten. Sie gehen zusammen mit Ihren Fragen an die AI (Anthropic, OpenAI, GitHub oder Google).",
   "With it and {names} in your library, compare them here.": "Wenn es und {names} in Ihrer Bibliothek sind, vergleichen Sie sie hier.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Mit der Rechtschreibprüfung von Harper auf diesem PC: ein blauer Strich, und ein Klick erklärt ihn.",
@@ -1530,8 +1530,8 @@ const de: Record<keyof typeof en, Entry> = {
     "Die KJV ist förmlich eine Überarbeitung von ihr: Die Regeln der Übersetzer wiesen sie an, ihr zu folgen und sie nur dort zu ändern, wo der Urtext es verlangte.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Das katholische englische Neue Testament aus der Vulgata; die Übersetzer übernahmen einige seiner Wörter.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "Ein katholischer Rivale, doch die Übersetzer zogen es zu Rate und übernahmen einige seiner vom Lateinischen abgeleiteten Wörter.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "Eine katholische Übersetzung, doch die Übersetzer zogen sie zu Rate und übernahmen einige ihrer vom Lateinischen abgeleiteten Wörter.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Challoners Überarbeitung des Douay-Rheims von 1750.",
   "The KJV kept": "Die KJV bewahrt",
   "Its Hebrew and Greek kept, its English brought up to date":

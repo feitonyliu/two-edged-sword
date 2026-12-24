@@ -442,7 +442,7 @@ const tl: Record<keyof typeof en, Entry> = {
   Grey: "Abo",
   Group: "Pangkat",
   Gujarati: "Gujarati",
-  Haitian: "Haitiano",
+  "Haitian Creole": "Haitiano",
   "Has the Apocrypha (hover for which)": "May Apokripa (mag-hover para kung alin)",
   Heading: "Header",
   Hebrew: "Hebreo",
@@ -705,7 +705,7 @@ const tl: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Tala: isang entry sa journal tungkol sa mga talata na ito (N)",
   "Note: a journal entry quoting this, linked to it": "Tala: isang entry sa journal na nagsisipi nito, nakakaugnay dito",
   Notes: "Mga Tala",
-  "Nothing answered yet": "Wala pang sinagot",
+  "No answers marked yet": "Wala pang sinagot",
   "Nothing here.": "Walang laman rito.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "Walang tumutugma sa KJV o sa leksikon na “{q}”.",
   "Nothing in the help matches “{q}”. Ask can look further.": "Walang tumutugma sa tulong na “{q}”. Maaaring humanap pa ang Magtanong.",
@@ -1221,8 +1221,8 @@ const tl: Record<keyof typeof en, Entry> = {
   "Whole journal": "Buong journal",
   "Whole words only": "Buong mga salita lamang",
   Window: "Bintana",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "Kapag naka-on ang Hanapin sa aking aklatan, maaari ring gamitin ng chat tungkol sa mga talata ang inyong mga entry sa journal na nakakaugnay dito: ang inyong mga panalangin, tala at mga prédika. Ipinapadala ang mga ito sa AI (Anthropic, OpenAI o Google) kasama ng inyong mga tanong.",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "Kapag naka-on ang Hanapin sa aking aklatan, maaari ring gamitin ng chat tungkol sa mga talata ang inyong mga entry sa journal na nakakaugnay dito: ang inyong mga panalangin, tala at mga prédika. Ipinapadala ang mga ito sa AI (Anthropic, OpenAI, GitHub o Google) kasama ng inyong mga tanong.",
   "With it and {names} in your library, compare them here.": "Nasa inyong aklatan ito kasama ng {names}; ihambing sila rito.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Kasama ang spelling, ng Harper, sa PC na ito: asul na salungguhit, at may paliwanag sa i-click.",
@@ -1525,8 +1525,8 @@ const tl: Record<keyof typeof en, Entry> = {
     "Pormal na rebisyon nito ang KJV: sinabi ng mga tuntunin ng mga tagasalin na sundin ito at baguhin lamang kung kailangan ng orihinal.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Ang Bagong Tipan sa Ingles ng mga Katoliko mula sa Vulgate; humiram ang mga tagasalin ng ilang salita nito.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "Katolikong karibal, ngunit sinangguni pa rin ito ng mga tagasalin at kinuha ang ilan sa mga salita nitong hango sa Latin.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "Isang salin ng mga Katoliko, ngunit sinangguni pa rin ito ng mga tagasalin at kinuha ang ilan sa mga salita nitong hango sa Latin.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Ang rebisyon ni Challoner noong 1750 sa Douay-Rheims.",
   "The KJV kept": "Ang pinanatili ng KJV",
   "Its Hebrew and Greek kept, its English brought up to date": "Pinanatili ang Hebreo at Griyego nito, ginawang makabago ang Ingles nito",

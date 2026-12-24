@@ -299,7 +299,7 @@ fn differences(lib: &Library, root: &Path, req: &Request, from: i64, to: i64, di
             .collect();
         let all: String = records.iter().map(line).collect();
         if !listed {
-            index.push_str("\ndifferences/ — reviewed places where a translation's meaning differs from the KJV (omitted verses and phrases, changed names of God and Christ, doctrinal words), with the manuscript reason. Only reviewed books are covered; a translation with no file has not been compared:\n");
+            index.push_str("\ndifferences/ — reviewed places where a translation's meaning differs from the KJV (verses and phrases one has and the other doesn't, different names of God and Christ, doctrinal words), with the manuscript reason. Only reviewed books are covered; a translation with no file has not been compared:\n");
             listed = true;
         }
         let file = format!("{}.txt", file_name(&format!("{} vs {base}", m.abbrev)));

@@ -1729,7 +1729,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"There is one God\" becomes \"he is one\"",
-   "note": "\"God\" is in the Byzantine majority and the Textus Receptus but not in Sinaiticus, Vaticanus and others. The referent is still God, as verse 29 shows."
+   "note": "\"God\" is in the Textus Receptus and some other manuscripts but not in Sinaiticus, Vaticanus or the Byzantine majority. The referent is still God, as verse 29 shows."
   },
   {
    "book": 41,
@@ -1756,7 +1756,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"Jesus\" and \"eat\" in \"Take, eat\"",
-   "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
+   "note": "\"Jesus\" is in Sinaiticus, the Byzantine majority and the Textus Receptus but not in Vaticanus; \"eat\" is in the Byzantine majority and the Textus Receptus but not in either. The referent is still plain from context."
   },
   {
    "book": 41,

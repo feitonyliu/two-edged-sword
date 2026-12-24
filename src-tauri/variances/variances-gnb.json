@@ -4870,7 +4870,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"And the Lord said\"",
-   "note": "The introduction is in the Textus Receptus and many manuscripts but not in P75, Sinaiticus or Vaticanus; Jesus is still plainly the speaker."
+   "note": "The introduction is in the Textus Receptus and many manuscripts but not in P75 or Vaticanus; Jesus is still plainly the speaker."
   },
   {
    "book": 42,
@@ -4933,7 +4933,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"praising\" and the closing \"Amen\"",
-   "note": "The Textus Receptus reads \"praising and blessing\" and \"Amen\"; P75, Sinaiticus and Vaticanus have \"blessing\" alone and no Amen."
+   "note": "The Textus Receptus reads \"praising and blessing\" and \"Amen\"; P75, Sinaiticus and Vaticanus have \"blessing\" alone, and P75 and Sinaiticus no Amen."
   },
   {
    "book": 43,
@@ -5617,7 +5617,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"our Lord\" after \"Christ Jesus\"",
-   "note": "The Textus Receptus and Byzantine text add \"our Lord\"; P46, Alexandrinus and Vaticanus lack it. Christ's lordship is stated in 6:23."
+   "note": "\"Our Lord\" is in Sinaiticus, the Byzantine text and the Textus Receptus but not in P46, Alexandrinus or Vaticanus. Christ's lordship is stated in 6:23."
   },
   {
    "book": 45,
@@ -6166,7 +6166,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"our Lord Jesus Christ\" becomes \"our Lord Jesus\"",
-   "note": "\"Christ\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Alexandrinus or Vaticanus."
+   "note": "\"Christ\" is in the Textus Receptus but not in Sinaiticus, Alexandrinus, Vaticanus or the Byzantine text."
   },
   {
    "book": 52,

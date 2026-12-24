@@ -430,7 +430,7 @@ const he: Record<keyof typeof en, Entry> = {
   Grey: "אפור",
   Group: "קבוצה",
   Gujarati: "גוג׳ראטית",
-  Haitian: "האיטית",
+  "Haitian Creole": "האיטית",
   "Has the Apocrypha (hover for which)": "מכיל ספרים חיצונים (העבר את העכבר כדי לראות אילו)",
   Heading: "כותרת",
   Hebrew: "עברית",
@@ -686,7 +686,7 @@ const he: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "הערה: רשומת יומן על הפסוקים האלה (N)",
   "Note: a journal entry quoting this, linked to it": "הערה: רשומת יומן המצטטת זאת, מקושרת אליה",
   Notes: "הערות",
-  "Nothing answered yet": "עדיין לא נענה דבר",
+  "No answers marked yet": "עדיין לא נענה דבר",
   "Nothing here.": "אין כאן כלום.",
   "Nothing in the KJV or the lexicon matches “{q}”.": 'שום דבר ב־KJV או בלקסיקון אינו תואם את "{q}".',
   "Nothing in the help matches “{q}”. Ask can look further.": 'שום דבר בעזרה אינו תואם את "{q}". ״שאל״ יכול לחפש רחוק יותר.',
@@ -1190,8 +1190,8 @@ const he: Record<keyof typeof en, Entry> = {
   "Whole journal": "היומן כולו",
   "Whole words only": "מילים שלמות בלבד",
   Window: "חלון",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "כש״חיפוש בספרייה שלי״ דולק, שיחה על קטע יכולה להישען גם על רשומות היומן שלך המקושרות אליו: תפילותיך, הערותיך ודרשותיך. הן נשלחות ל־AI (Anthropic, OpenAI או Google) יחד עם שאלותיך.",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "כש״חיפוש בספרייה שלי״ דולק, שיחה על קטע יכולה להישען גם על רשומות היומן שלך המקושרות אליו: תפילותיך, הערותיך ודרשותיך. הן נשלחות ל־AI (Anthropic, OpenAI, GitHub או Google) יחד עם שאלותיך.",
   "With it and {names} in your library, compare them here.": "כשהוא ו־{names} בספרייה שלך, אפשר להשוות ביניהם כאן.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "בדיקת איות של Harper במחשב זה: קו תחתי כחול, ולחיצה מסבירה.",
@@ -1494,8 +1494,8 @@ const he: Record<keyof typeof en, Entry> = {
     "ה־KJV הוא רשמית עיבוד שלו: כללי המתרגמים הורו להם ללכת אחריו ולשנותו רק במקום שהמקור דרש.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "הברית החדשה האנגלית הקתולית מן ה־Vulgate; המתרגמים שאלו כמה ממילותיה.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "יריב קתולי, ובכל זאת המתרגמים עיינו בו ולקחו כמה ממילותיו שמקורן בלטינית.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "תרגום קתולי, ובכל זאת המתרגמים עיינו בו ולקחו כמה ממילותיו שמקורן בלטינית.",
   "Challoner's 1750 revision of the Douay-Rheims.": "עיבודו של Challoner משנת 1750 ל־Douay-Rheims.",
   "The KJV kept": "ה־KJV נשמר",
   "Its Hebrew and Greek kept, its English brought up to date": "העברית והיוונית שלו נשמרו, האנגלית שלו עודכנה",

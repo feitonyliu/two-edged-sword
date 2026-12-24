@@ -430,7 +430,7 @@ const ja: Record<keyof typeof en, Entry> = {
   Grey: "灰色",
   Group: "グループ",
   Gujarati: "グジャラート語",
-  Haitian: "ハイチ語",
+  "Haitian Creole": "ハイチ語",
   "Has the Apocrypha (hover for which)": "外典を含む（マウスを重ねると表示）",
   Heading: "見出し",
   Hebrew: "ヘブライ語",
@@ -687,7 +687,7 @@ const ja: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "メモ：これらの節に関するジャーナルの項目 (N)",
   "Note: a journal entry quoting this, linked to it": "メモ：これを引用し、これにリンクされたジャーナルの項目",
   Notes: "メモ",
-  "Nothing answered yet": "まだ答えられた課題はありません",
+  "No answers marked yet": "まだ答えられた課題はありません",
   "Nothing here.": "ここには何もありません。",
   "Nothing in the KJV or the lexicon matches “{q}”.": "KJVにもレキシコンにも“{q}”と一致するものはありません。",
   "Nothing in the help matches “{q}”. Ask can look further.": "ヘルプに“{q}”と一致するものはありません。「質問」でさらに調べられます。",
@@ -1196,8 +1196,8 @@ const ja: Record<keyof typeof en, Entry> = {
   "Whole journal": "ジャーナル全体",
   "Whole words only": "単語単位のみ",
   Window: "ウィンドウ",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "「ライブラリを検索」をオンにすると、箇所についてのチャットは、それらにリンクされたジャーナルの項目（祈り、メモ、説教）も参照できます。これらは質問とともにAI（Anthropic、OpenAI、Google）に送信されます。",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "「ライブラリを検索」をオンにすると、箇所についてのチャットは、それらにリンクされたジャーナルの項目（祈り、メモ、説教）も参照できます。これらは質問とともにAI（Anthropic、OpenAI、GitHub、Google）に送信されます。",
   "With it and {names} in your library, compare them here.": "それとお手元のライブラリの{names}で、ここで比較できます。",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "このPCのHarperによるスペルチェック付き：青い下線が表示され、クリックすると説明されます。",
@@ -1496,8 +1496,8 @@ const ja: Record<keyof typeof en, Entry> = {
     "KJVは形式上はこの改訂版です。翻訳者たちの規則は、これに従い、原文が求める場合にのみ変更するよう定めていました。",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Vulgateからのカトリックの英語新約聖書。翻訳者たちはその言葉のいくつかを借りました。",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "カトリックの対抗版でしたが、翻訳者たちはこれを参照し、ラテン語に由来する言葉のいくつかを取り入れました。",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "カトリックの翻訳ですが、翻訳者たちはこれを参照し、ラテン語に由来する言葉のいくつかを取り入れました。",
   "Challoner's 1750 revision of the Douay-Rheims.": "Douay-RheimsのChallonerによる1750年の改訂。",
   "The KJV kept": "KJVが保ったもの",
   "Its Hebrew and Greek kept, its English brought up to date": "ヘブライ語とギリシア語はそのままに、英語を現代に合わせた",

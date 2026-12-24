@@ -2,7 +2,7 @@
 
 # Zapytaj
 
-Zapytaj odpowiada na pytania o to, na co właśnie patrzysz: fragment, słowo, wyniki wyszukiwania, wpis w dzienniku lub książkę. Odpowiada na podstawie Twoich własnych komentarzy, leksykonów i słowników i podaje swoje źródła.
+Zapytaj odpowiada na pytania o to, na co właśnie patrzysz: fragment, słowo, wyniki wyszukiwania, wpis w dzienniku lub książkę. Odpowiada na podstawie Twoich własnych komentarzy, leksykonów i słowników i podaje swoje źródła. Odpowiada z zielonoświątkowego rozumienia historycznej wiary chrześcijańskiej i uczciwie opisuje inne poglądy.
 
 - Rozmowy zostają na Twoim komputerze: znajdziesz je w menu **Ostatnie** na każdym panelu Zapytaj. Otwarcie rozmowy przenosi Cię tam, gdzie się zaczęła.
 - **Dodaj do dziennika** pod odpowiedzią zapisuje ją jako nowy wpis w dzienniku.

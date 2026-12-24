@@ -2,7 +2,7 @@
 
 # Întreabă
 
-Întreabă răspunde la întrebări despre orice priviți: un pasaj, un cuvânt, rezultate de căutare, o intrare de jurnal sau o carte. Răspunde din propriile comentarii, lexicoane și dicționare și își numește sursele.
+Întreabă răspunde la întrebări despre orice priviți: un pasaj, un cuvânt, rezultate de căutare, o intrare de jurnal sau o carte. Răspunde din propriile comentarii, lexicoane și dicționare și își numește sursele. Răspunde dintr-o înțelegere penticostală a credinței creștine istorice și descrie corect alte puncte de vedere.
 
 - Conversațiile rămân pe computerul dumneavoastră: le găsiți la **Recente** pe orice panou Întreabă. Deschiderea uneia vă duce înapoi acolo unde a început.
 - **Adaugă în jurnal**, sub un răspuns, îl salvează ca intrare nouă de jurnal.

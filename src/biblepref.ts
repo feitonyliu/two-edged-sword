@@ -22,7 +22,7 @@ const LANG_OF: Record<Lang, string> = {
   id: "Indonesian",
   it: "Italian",
   sw: "Swahili",
-  ht: "Haitian",
+  ht: "Haitian Creole",
   la: "Latin",
   hu: "Hungarian",
   nl: "Dutch",

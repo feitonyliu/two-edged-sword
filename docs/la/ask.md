@@ -2,7 +2,7 @@
 
 # Interroga
 
-Interroga quaestionibus respondet de eo quod inspicis: loco, verbo, eventibus quaerendi, annotatione ephemeridis aut libro. Ex commentariis, lexicis et dictionariis tuis respondet, et fontes suos nominat.
+Interroga quaestionibus respondet de eo quod inspicis: loco, verbo, eventibus quaerendi, annotatione ephemeridis aut libro. Ex commentariis, lexicis et dictionariis tuis respondet, et fontes suos nominat. Respondet secundum intellectum Pentecostalem fidei Christianae historicae, et alias sententias aeque describit.
 
 - Colloquia in computatrali tuo manent: ea invenies sub **Recentia** in qualibet tabula Interroga. Unum aperiendo eo redis ubi coepit.
 - **Adde ephemeridi**, sub responso, id ut novam annotationem ephemeridis servat.

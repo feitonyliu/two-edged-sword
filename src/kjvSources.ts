@@ -253,7 +253,7 @@ export const TIERS: { name: string; hint: string; items: Source[] }[] = [
         name: "Rheims New Testament",
         date: "1582",
         note: "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.",
-        kjv: "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.",
+        kjv: "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.",
         from: ["vul"],
         have: /^Rheims New Testament \(1582\)$/i,
         near: /Douay|Rheims/i,

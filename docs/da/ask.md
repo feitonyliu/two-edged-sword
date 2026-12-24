@@ -2,7 +2,7 @@
 
 # Spørg
 
-Spørg besvarer spørgsmål om det, du kigger på: et skriftsted, et ord, søgeresultater, et dagbogsindlæg eller en bog. Den svarer ud fra dine egne kommentarer, leksika og ordbøger og nævner sine kilder.
+Spørg besvarer spørgsmål om det, du kigger på: et skriftsted, et ord, søgeresultater, et dagbogsindlæg eller en bog. Den svarer ud fra dine egne kommentarer, leksika og ordbøger og nævner sine kilder. Den svarer ud fra en pentekostal forståelse af den historiske kristne tro og beskriver andre synspunkter retfærdigt.
 
 - Chats bliver på din computer: find dem under **Seneste** i ethvert Spørg-panel. Åbner du en, kommer du tilbage til, hvor den begyndte.
 - **Føj til dagbog**, under et svar, gemmer det som et nyt dagbogsindlæg.

@@ -438,7 +438,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
   Grey: "Cinza",
   Group: "Grupo",
   Gujarati: "gujarati",
-  Haitian: "haitiano",
+  "Haitian Creole": "haitiano",
   "Has the Apocrypha (hover for which)": "Tem os Apócrifos (passe o cursor para ver quais)",
   Heading: "Título",
   Hebrew: "hebraico",
@@ -697,7 +697,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Nota: uma entrada do diário sobre estes versículos (N)",
   "Note: a journal entry quoting this, linked to it": "Nota: uma entrada do diário que cita isto, vinculada a ele",
   Notes: "Notas",
-  "Nothing answered yet": "Nada respondido ainda",
+  "No answers marked yet": "Nada respondido ainda",
   "Nothing here.": "Nada aqui.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "Nada na KJV ou no léxico corresponde a “{q}”.",
   "Nothing in the help matches “{q}”. Ask can look further.": "Nada na ajuda corresponde a “{q}”. O Perguntas pode procurar mais.",
@@ -1211,8 +1211,8 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "Whole journal": "Diário inteiro",
   "Whole words only": "Somente palavras inteiras",
   Window: "Janela",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "Com “Pesquisar minha biblioteca” ativado, uma conversa sobre uma passagem também pode usar suas entradas do diário vinculadas a ela: suas orações, notas e sermões. Elas vão para a IA (Anthropic, OpenAI ou Google) junto com suas perguntas.",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "Com “Pesquisar minha biblioteca” ativado, uma conversa sobre uma passagem também pode usar suas entradas do diário vinculadas a ela: suas orações, notas e sermões. Elas vão para a IA (Anthropic, OpenAI, GitHub ou Google) junto com suas perguntas.",
   "With it and {names} in your library, compare them here.": "Se você a tiver aqui e a {names} na sua biblioteca, compare-as aqui.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Com ortografia, pela Harper, neste PC: um sublinhado azul, e um clique explica o problema.",
@@ -1514,8 +1514,8 @@ const ptBR: Record<keyof typeof en, Entry> = {
     "A KJV é formalmente uma revisão dela: as regras dos tradutores mandavam segui-la e alterá-la apenas onde o original exigisse.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "O Novo Testamento inglês católico a partir da Vulgata; os tradutores tomaram emprestadas algumas de suas palavras.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "Uma rival católica, mas os tradutores a consultaram e adotaram algumas de suas palavras de origem latina.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "Uma tradução católica, mas os tradutores a consultaram e adotaram algumas de suas palavras de origem latina.",
   "Challoner's 1750 revision of the Douay-Rheims.": "A revisão de Challoner (1750) da Douay-Rheims.",
   "The KJV kept": "A KJV conservada",
   "Its Hebrew and Greek kept, its English brought up to date": "Seu hebraico e grego mantidos, seu inglês atualizado",

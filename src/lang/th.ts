@@ -428,7 +428,7 @@ const th: Record<keyof typeof en, Entry> = {
   Grey: "เทา",
   Group: "กลุ่ม",
   Gujarati: "คุชราตี",
-  Haitian: "เฮติ",
+  "Haitian Creole": "เฮติ",
   "Has the Apocrypha (hover for which)": "มีอะพอคริฟา (ชี้เมาส์เพื่อดูว่าเล่มใด)",
   Heading: "หัวข้อ",
   Hebrew: "ฮีบรู",
@@ -681,7 +681,7 @@ const th: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "บันทึกย่อ: รายการบันทึกเกี่ยวกับข้อพระคัมภีร์เหล่านี้ (N)",
   "Note: a journal entry quoting this, linked to it": "บันทึกย่อ: รายการบันทึกที่ยกข้อความนี้ และเชื่อมโยงกับข้อความนี้",
   Notes: "บันทึกย่อ",
-  "Nothing answered yet": "ยังไม่มีคำอธิษฐานที่ได้รับคำตอบ",
+  "No answers marked yet": "ยังไม่มีคำอธิษฐานที่ได้รับคำตอบ",
   "Nothing here.": "ไม่มีอะไรที่นี่",
   "Nothing in the KJV or the lexicon matches “{q}”.": "ไม่มีอะไรใน KJV หรือพจนานุกรมศัพท์ที่ตรงกับ “{q}”",
   "Nothing in the help matches “{q}”. Ask can look further.": "ไม่มีอะไรในช่วยเหลือที่ตรงกับ “{q}” ใช้ ถาม เพื่อค้นต่อได้",
@@ -1182,8 +1182,8 @@ const th: Record<keyof typeof en, Entry> = {
   "Whole journal": "บันทึกทั้งหมด",
   "Whole words only": "ตรงทั้งคำเท่านั้น",
   Window: "หน้าต่าง",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "เมื่อเปิด ค้นหาคลังของฉัน แชทเกี่ยวกับข้อตอนหนึ่งสามารถใช้รายการบันทึกที่เชื่อมโยงกับข้อตอนนั้นได้ด้วย: คำอธิษฐาน บันทึกย่อ และคำเทศนาของคุณ ข้อมูลเหล่านี้จะส่งไปยัง AI (Anthropic, OpenAI หรือ Google) พร้อมกับคำถามของคุณ",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "เมื่อเปิด ค้นหาคลังของฉัน แชทเกี่ยวกับข้อตอนหนึ่งสามารถใช้รายการบันทึกที่เชื่อมโยงกับข้อตอนนั้นได้ด้วย: คำอธิษฐาน บันทึกย่อ และคำเทศนาของคุณ ข้อมูลเหล่านี้จะส่งไปยัง AI (Anthropic, OpenAI, GitHub หรือ Google) พร้อมกับคำถามของคุณ",
   "With it and {names} in your library, compare them here.": "เมื่อมีฉบับนี้และ {names} ในคลังของคุณ เปรียบเทียบกันได้ที่นี่",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "ร่วมกับการตรวจตัวสะกด โดย Harper บน PC เครื่องนี้: ขีดเส้นใต้สีฟ้า และคลิกเพื่อดูคำอธิบาย",
@@ -1481,8 +1481,8 @@ const th: Record<keyof typeof en, Entry> = {
     "โดยทางการแล้ว KJV คือฉบับปรับปรุงของฉบับนี้ กฎของผู้แปลให้ตามฉบับนี้และแก้เฉพาะที่ต้นฉบับต้องการ",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "พันธสัญญาใหม่ภาษาอังกฤษของคาทอลิกจาก Vulgate ผู้แปลยืมถ้อยคำบางคำของฉบับนี้",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "คู่แข่งฝ่ายคาทอลิก แต่ผู้แปลก็ใช้ปรึกษาและรับถ้อยคำที่มาจากภาษาละตินบางคำ",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "ฉบับแปลของคาทอลิก แต่ผู้แปลก็ใช้ปรึกษาและรับถ้อยคำที่มาจากภาษาละตินบางคำ",
   "Challoner's 1750 revision of the Douay-Rheims.": "ฉบับปรับปรุงปี 1750 ของ Challoner ต่อ Douay-Rheims",
   "The KJV kept": "KJV ที่คงไว้",
   "Its Hebrew and Greek kept, its English brought up to date": "คงฉบับฮีบรูและกรีกไว้ ปรับภาษาอังกฤษให้ทันสมัย",

@@ -8,9 +8,9 @@
 
 ## Differences from the KJV
 
-<a href="images/index.md#translations-and-manuscripts"><picture><source media="(prefers-color-scheme: dark)" srcset="images/differences-dark.png"><img alt="Colossians 1:14 in the ASV, with the popup saying it omits “through his blood” and why" src="images/differences-light.png"></picture></a>
+<a href="images/index.md#translations-and-manuscripts"><picture><source media="(prefers-color-scheme: dark)" srcset="images/differences-dark.png"><img alt="Colossians 1:14 in the ASV, with the popup saying it doesn't have “through his blood” and why" src="images/differences-light.png"></picture></a>
 
-With verses one per line (**Verse**, beside **Paragraph** in the reader), a **≠** beside a verse marks where the translation differs in meaning from the KJV, such as an omitted phrase or a changed name of God. A faint ≠ marks a minor difference. The ≠ is hidden in focus mode.
+With verses one per line (**Verse**, beside **Paragraph** in the reader), a **≠** beside a verse marks where the translation differs in meaning from the KJV, such as a phrase it doesn't have or a different name of God. A faint ≠ marks a minor difference. The ≠ is hidden in focus mode.
 
 Click it to see both readings, what changed, and why (usually which manuscripts each follows).
 

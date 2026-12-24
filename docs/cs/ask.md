@@ -2,7 +2,7 @@
 
 # Zeptat se
 
-Zeptat se odpovídá na otázky ke všemu, na co se právě díváte: k úryvku, slovu, výsledkům hledání, zápisu v deníku nebo knize. Odpovídá z vašich vlastních komentářů, lexikonů a slovníků a uvádí své zdroje.
+Zeptat se odpovídá na otázky ke všemu, na co se právě díváte: k úryvku, slovu, výsledkům hledání, zápisu v deníku nebo knize. Odpovídá z vašich vlastních komentářů, lexikonů a slovníků a uvádí své zdroje. Odpovídá z letničního chápání historické křesťanské víry a jiné názory popisuje poctivě.
 
 - Chaty zůstávají ve vašem počítači: najdete je v části **Nedávné** na každém panelu Zeptat se. Otevřením chatu se vrátíte tam, kde začal.
 - **Přidat do deníku** pod odpovědí ji uloží jako nový zápis v deníku.

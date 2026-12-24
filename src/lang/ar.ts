@@ -440,7 +440,7 @@ const ar: Record<keyof typeof en, Entry> = {
   Grey: "رمادي",
   Group: "مجموعة",
   Gujarati: "الغوجراتية",
-  Haitian: "الهايتية",
+  "Haitian Creole": "الهايتية",
   "Has the Apocrypha (hover for which)": "تضم الأبوكريفا (مرِّر المؤشر لتعرفها)",
   Heading: "عنوان",
   Hebrew: "العبرية",
@@ -705,7 +705,7 @@ const ar: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "ملاحظة: تدوينة يوميات عن هذه الآيات (N)",
   "Note: a journal entry quoting this, linked to it": "ملاحظة: تدوينة يوميات تقتبس هذا، مرتبطة به",
   Notes: "الملاحظات",
-  "Nothing answered yet": "لم يُستجَب لأي طلب بعد",
+  "No answers marked yet": "لم يُستجَب لأي طلب بعد",
   "Nothing here.": "لا شيء هنا.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "لا شيء في KJV أو المعجم يطابق «{q}».",
   "Nothing in the help matches “{q}”. Ask can look further.": "لا شيء في المساعدة يطابق «{q}». قد يغوص «اسأل» أبعد من ذلك.",
@@ -1226,8 +1226,8 @@ const ar: Record<keyof typeof en, Entry> = {
   "Whole journal": "اليوميات كلها",
   "Whole words only": "الكلمات الكاملة فقط",
   Window: "النافذة",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "عند تشغيل «البحث في مكتبتك»، يمكن المحادثة عن مقطع أن تستعين أيضًا بتدوينات يومياتك المرتبطة به: صلواتك وملاحظاتك ووعظاتك. فتُرسَل مع أسئلتك إلى AI (Anthropic أو OpenAI أو Google).",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "عند تشغيل «البحث في مكتبتك»، يمكن المحادثة عن مقطع أن تستعين أيضًا بتدوينات يومياتك المرتبطة به: صلواتك وملاحظاتك ووعظاتك. فتُرسَل مع أسئلتك إلى AI (Anthropic أو OpenAI، GitHub أو Google).",
   "With it and {names} in your library, compare them here.": "بوجودها و{names} في مكتبتك، قارن بينهما هنا.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "مع التدقيق الإملائي من Harper على هذا الحاسوب: خط أزرق تحت الخطأ، ونقرة تشرحه.",
@@ -1621,8 +1621,8 @@ const ar: Record<keyof typeof en, Entry> = {
     "KJV هي رسميًا تنقيح لها: فقد أمرتهم قواعد المترجمين باتباعها وألا يغيّروها إلا حيث يقتضي الأصل.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "العهد الجديد الإنجليزي الكاثوليكي عن Vulgate؛ واقتبس المترجمون بعض ألفاظه.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "منافس كاثوليكي، ومع ذلك رجع إليه المترجمون وأخذوا بعض ألفاظه المشتقة من اللاتينية.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "ترجمة كاثوليكية، ومع ذلك رجع إليها المترجمون وأخذوا بعض ألفاظها المشتقة من اللاتينية.",
   "Challoner's 1750 revision of the Douay-Rheims.": "تنقيح Challoner لعام 1750 لترجمة Douay-Rheims.",
   "The KJV kept": "KJV المحفوظة",
   "Its Hebrew and Greek kept, its English brought up to date": "عبريتها ويونانيتها محفوظتان، وإنجليزيتها محدَّثة",

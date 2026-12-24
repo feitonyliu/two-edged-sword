@@ -123,7 +123,7 @@ const chrome: Dict = {
   Vietnamese: "Vietnamese",
   Tagalog: "Tagalog",
   Swahili: "Swahili",
-  Haitian: "Haitian",
+  "Haitian Creole": "Haitian Creole",
   Russian: "Russian",
   Bulgarian: "Bulgarian",
   Serbian: "Serbian",

@@ -432,7 +432,7 @@ const my: Record<keyof typeof en, Entry> = {
   Grey: "မီးခိုးရောင်",
   Group: "အုပ်စု",
   Gujarati: "ဂျူဂျာတီ",
-  Haitian: "ဟေတီ",
+  "Haitian Creole": "ဟေတီ",
   "Has the Apocrypha (hover for which)": "အပိုကျမ်းများ ပါဝင်သည် (မည်သည့်ကျမ်းများလဲ သိရန် ကြွက်ကို တင်ထားပါ)",
   Heading: "ခေါင်းစဉ်",
   Hebrew: "ဟေဗြဲ",
@@ -689,7 +689,7 @@ const my: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "မှတ်စု: ဤကျမ်းပိုဒ်များအပေါ် နေ့စဉ်မှတ်တမ်း (N)",
   "Note: a journal entry quoting this, linked to it": "မှတ်စု: ဤအရာကို ကိုးကားထားပြီး ဆက်စပ်ထားသော နေ့စဉ်မှတ်တမ်း",
   Notes: "မှတ်စုများ",
-  "Nothing answered yet": "အဖြေမရှိသေးပါ",
+  "No answers marked yet": "အဖြေမရှိသေးပါ",
   "Nothing here.": "ဤနေရာတွင် မရှိပါ။",
   "Nothing in the KJV or the lexicon matches “{q}”.": "KJV သို့မဟုတ် ဝေါဟာရကျမ်းတွင် “{q}” နှင့် ကိုက်ညီသည် မရှိပါ။",
   "Nothing in the help matches “{q}”. Ask can look further.": "အကူအညီတွင် “{q}” နှင့် ကိုက်ညီသည် မရှိပါ။ “မေးရန်” က ထပ်ရှာနိုင်သည်။",
@@ -1192,8 +1192,8 @@ const my: Record<keyof typeof en, Entry> = {
   "Whole journal": "နေ့စဉ်မှတ်တမ်း တစ်ခုလုံး",
   "Whole words only": "စကားလုံးအပြည့်သာ",
   Window: "ဝင်းဒိုး",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "“ကျွန်ုပ်၏ စာကြည့်တိုက်ကို ရှာဖွေရန်” ဖွင့်ထားပါက၊ ကျမ်းပိုဒ်တစ်ခုနှင့် ပတ်သက်သော စကားဝိုင်းသည် ၎င်းနှင့် ချိတ်ဆက်ထားသော သင့်နေ့စဉ်မှတ်တမ်းများကိုလည်း အသုံးပြုနိုင်သည်- သင့်ဆုတောင်းချက်များ၊ မှတ်စုများနှင့် ဟောပြောချက်များ။ ၎င်းတို့သည် သင့်မေးခွန်းများနှင့်အတူ AI (Anthropic, OpenAI သို့မဟုတ် Google) သို့ သွားသည်။",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "“ကျွန်ုပ်၏ စာကြည့်တိုက်ကို ရှာဖွေရန်” ဖွင့်ထားပါက၊ ကျမ်းပိုဒ်တစ်ခုနှင့် ပတ်သက်သော စကားဝိုင်းသည် ၎င်းနှင့် ချိတ်ဆက်ထားသော သင့်နေ့စဉ်မှတ်တမ်းများကိုလည်း အသုံးပြုနိုင်သည်- သင့်ဆုတောင်းချက်များ၊ မှတ်စုများနှင့် ဟောပြောချက်များ။ ၎င်းတို့သည် သင့်မေးခွန်းများနှင့်အတူ AI (Anthropic, OpenAI၊ GitHub သို့မဟုတ် Google) သို့ သွားသည်။",
   "With it and {names} in your library, compare them here.": "၎င်းနှင့် {names} သည် သင့်စာကြည့်တိုက်တွင် ရှိပါက၊ ဤနေရာတွင် နှိုင်းယှဉ်ကြည့်ပါ။",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "စာလုံးပေါင်းနှင့်အတူ၊ ဤကွန်ပျူတာပေါ်ရှိ Harper က စစ်သည်- အပြာရောင် မျဉ်းသားပြပြီး နှိပ်လျှင် ရှင်းပြသည်။",
@@ -1492,8 +1492,8 @@ const my: Record<keyof typeof en, Entry> = {
     "KJV သည် ၎င်း၏ တရားဝင် ပြင်ဆင်မှုဖြစ်သည်။ ဘာသာပြန်သူများ၏ စည်းမျဉ်းများက ၎င်းကို လိုက်နာရန်နှင့် မူရင်းလိုအပ်သည့်နေရာတွင်သာ ပြောင်းလဲရန် ပြောခဲ့သည်။",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Vulgate မှ ကက်သလစ် အင်္ဂလိပ်ဓမ္မသစ်ကျမ်း။ ဘာသာပြန်သူများ ၎င်း၏ စကားလုံးအချို့ကို ယူသုံးခဲ့သည်။",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "ကက်သလစ် ပြိုင်ဘက်ဖြစ်သော်လည်း ဘာသာပြန်သူများက ၎င်းကို ကိုးကားပြီး လက်တင်မှ ဆင်းသက်သော စကားလုံးအချို့ကို ယူခဲ့သည်။",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "ကက်သလစ် ဘာသာပြန်ကျမ်းဖြစ်သော်လည်း ဘာသာပြန်သူများက ၎င်းကို ကိုးကားပြီး လက်တင်မှ ဆင်းသက်သော စကားလုံးအချို့ကို ယူခဲ့သည်။",
   "Challoner's 1750 revision of the Douay-Rheims.": "Douay-Rheims ၏ Challoner 1750 ပြင်ဆင်မှု။",
   "The KJV kept": "KJV ထိန်းသိမ်းခဲ့သည့်အရာ",
   "Its Hebrew and Greek kept, its English brought up to date": "၎င်း၏ ဟေဗြဲနှင့် ဂရိကို ထိန်းသိမ်းပြီး အင်္ဂလိပ်ကို ခေတ်နှင့်လျော်ညီစေခဲ့သည်",

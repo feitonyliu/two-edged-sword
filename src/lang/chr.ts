@@ -417,7 +417,7 @@ const chr: Record<keyof typeof en, Entry> = {
   Grey: "ᎠᏓᏁᎸᎢ",
   Group: "ᎠᏓᏁᎸᎢ",
   Gujarati: "ᎠᏓᏁᎸᎢ",
-  Haitian: "ᎠᏓᏁᎸᎢ",
+  "Haitian Creole": "ᎠᏓᏁᎸᎢ",
   "Has the Apocrypha (hover for which)": "ᎠᏓᏁᎸᎢ Apocrypha (ᎠᏓᏁᎸᎢ)",
   Heading: "ᎠᏓᏁᎸᎢ",
   Hebrew: "ᎠᏓᏁᎸᎢ",
@@ -667,7 +667,7 @@ const chr: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "ᎠᏓᏅᏖᏗ: ᎠᏓᏅᏖᏗ ᎾᎿ ᎠᏓᏅᏖᏗ (N)",
   "Note: a journal entry quoting this, linked to it": "ᎠᏓᏅᏖᏗ: ᎠᏓᏅᏖᏗ ᎾᎿ ᎠᏓᏅᏖᏗ",
   Notes: "ᎠᏓᏅᏖᏗ",
-  "Nothing answered yet": "ᎥᏝ ᎠᏂᏴᏫᏯ",
+  "No answers marked yet": "ᎥᏝ ᎠᏂᏴᏫᏯ",
   "Nothing here.": "ᎥᏝ ᎠᏂᏴᏫᏯ.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "ᎥᏝ ᎠᏂᏴᏫᏯ ᎾᎿ KJV ᎠᎴ ᎤᏍᏗ ᎠᏓᏅᏖᏗ “{q}”.",
   "Nothing in the help matches “{q}”. Ask can look further.": "ᎥᏝ ᎠᏂᏴᏫᏯ ᎾᎿ ᎤᏍᏗ ᎠᏓᏅᏖᏗ “{q}”. ᎤᏍᏗ ᎠᏓᏅᏖᏗ.",
@@ -1161,7 +1161,7 @@ const chr: Record<keyof typeof en, Entry> = {
   "Whole journal": "ᎤᏪᎵ ᎤᏪᎵ",
   "Whole words only": "ᎤᏪᎵ ᎤᏪᎵ",
   Window: "ᎤᏪᎵ",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
     "ᎯᎠ Search my library ᎤᏪᎵ, ᎯᎠ ᎤᏪᎵ ᎤᏪᎵ ᎤᏪᎵ ᎤᏪᎵ ᎤᏪᎵ: ᎯᎠ ᎤᏪᎵ, ᎤᏪᎵ ᎠᎴ ᎤᏪᎵ. ᎯᎠ ᎤᏪᎵ ᎾᎿ AI (Anthropic, OpenAI ᎠᎴ Google) ᎾᎿ ᎯᎠ ᎤᏪᎵ.",
   "With it and {names} in your library, compare them here.": "ᎯᎠ ᎠᎴ {names} ᎾᎿ ᎤᏪᎵ, ᎯᎠ ᎤᏪᎵ ᎾᎿ.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.": "ᎯᎠ ᎤᏪᎵ, ᎾᎿ Harper, ᎾᎿ ᎯᎠ PC: ᎤᏪᎵ ᎤᏪᎵ, ᎠᎴ ᎯᎠ ᎤᏪᎵ.",
@@ -1459,7 +1459,7 @@ const chr: Record<keyof typeof en, Entry> = {
     "KJV ᏄᏍᏛ ᎾᏍᎩ ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ: ᎠᏂᏴᏫᏯᏍᎩ ᎤᏤᎵ ᏗᎧᏃᏗ ᏓᏍᏓᏩᏗᏙᎰᎢ ᎠᎴ ᏗᎧᏃᏗ ᏣᏁᏟᏴᏍᏗ ᎤᏙᎯᏳᎯ ᎢᏳᏃ ᎤᏚᎸᏗ.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Catholic English ᎠᏂᏍᏓᏩᏛᏍᏗ Vulgate ᏅᏓᏳᏓᎴᏅᎯ; ᎠᏂᏴᏫᏯᏍᎩ ᎢᎦᏛ ᏗᎧᏃᏗ ᎤᏂᎩᏒ.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
     "Catholic ᎤᏁᎳᏅᎯ ᎢᏳᎾᏛᏁᏗ, ᎠᏎᏃ ᎠᏂᏴᏫᏯᏍᎩ ᎤᏂᎪᎵᏰᏔᏁ ᎠᎴ Latin ᏗᎧᏃᏗ ᎢᎦᏛ ᎤᏂᎩᏒ.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Challoner ᎤᏤᎵ 1750 Douay-Rheims ᏔᎵᏁ ᏗᏓᏁᏟᏴᏍᏗ.",
   "The KJV kept": "KJV ᏄᏍᏛ ᎤᏂᏍᏆᏂᎪᏔᏅ",

@@ -190,7 +190,7 @@ const worship: Dict = {
   "New point for {name}": "New point for {name}",
   Next: "Next",
   Note: "Note",
-  "Nothing answered yet": "Nothing answered yet",
+  "No answers marked yet": "No answers marked yet",
   Nov: "Nov",
   Oct: "Oct",
   "Pray again": "Pray again",

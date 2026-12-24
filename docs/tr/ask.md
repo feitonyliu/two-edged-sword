@@ -2,7 +2,7 @@
 
 # Sor
 
-Sor, baktığınız her şey hakkındaki soruları yanıtlar: bir kıta, bir kelime, arama sonuçları, bir günlük maddesi veya bir kitap. Kendi yorumlarınızdan, lügatlerinizden ve sözlüklerinizden yanıt verir ve kaynaklarını belirtir.
+Sor, baktığınız her şey hakkındaki soruları yanıtlar: bir kıta, bir kelime, arama sonuçları, bir günlük maddesi veya bir kitap. Kendi yorumlarınızdan, lügatlerinizden ve sözlüklerinizden yanıt verir ve kaynaklarını belirtir. Tarihsel Hristiyan inancının Pentekostal anlayışından yanıt verir ve diğer görüşleri adil biçimde açıklar.
 
 - Sohbetler bilgisayarınızda kalır: onları herhangi bir Sor panelinde **Son kullanılanlar** altında bulun. Birini açmak sizi başladığı yere geri götürür.
 - Bir yanıtın altındaki **Günlüğe ekle**, onu yeni bir günlük maddesi olarak kaydeder.

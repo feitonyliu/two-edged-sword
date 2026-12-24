@@ -431,7 +431,7 @@ const km: Record<keyof typeof en, Entry> = {
   Grey: "ប្រផេះ",
   Group: "ក្រុម",
   Gujarati: "ភាសាហ្គុយជារាតី",
-  Haitian: "ភាសាហៃទី",
+  "Haitian Creole": "ភាសាហៃទី",
   "Has the Apocrypha (hover for which)": "មានអប៉ូគ្រីផា (ដាក់កណ្តុរលើដើម្បីមើលថាសៀវភៅណា)",
   Heading: "ចំណងជើង",
   Hebrew: "ភាសាហេប្រឺ",
@@ -687,7 +687,7 @@ const km: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "កំណត់សម្គាល់៖ កំណត់ត្រាក្នុងកំណត់ហេតុលើខគម្ពីរទាំងនេះ (N)",
   "Note: a journal entry quoting this, linked to it": "កំណត់សម្គាល់៖ កំណត់ត្រាក្នុងកំណត់ហេតុដែលដកស្រង់អត្ថបទនេះ ហើយភ្ជាប់ទៅនឹងវា",
   Notes: "កំណត់សម្គាល់",
-  "Nothing answered yet": "មិនទាន់មានចម្លើយ",
+  "No answers marked yet": "មិនទាន់មានចម្លើយ",
   "Nothing here.": "គ្មានអ្វីនៅទីនេះ។",
   "Nothing in the KJV or the lexicon matches “{q}”.": "គ្មានអ្វីនៅក្នុង KJV ឬក្នុងសទ្ទានុក្រមដែលត្រូវនឹង “{q}”។",
   "Nothing in the help matches “{q}”. Ask can look further.": "គ្មានអ្វីនៅក្នុងជំនួយដែលត្រូវនឹង “{q}”។ មុខងារ សួរ អាចស្វែងរកបន្ថែម។",
@@ -1191,8 +1191,8 @@ const km: Record<keyof typeof en, Entry> = {
   "Whole journal": "កំណត់ហេតុទាំងមូល",
   "Whole words only": "តែពាក្យពេញលេញ",
   Window: "បង្អួច",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "ពេល ស្វែងរកក្នុងបណ្ណាល័យរបស់ខ្ញុំ បើក ការជជែកអំពីបទគម្ពីរមួយក៏អាចប្រើកំណត់ត្រាក្នុងកំណត់ហេតុរបស់អ្នកដែលភ្ជាប់ទៅនឹងវាដែរ៖ ការអធិស្ឋាន កំណត់សម្គាល់ និងសេចក្តីអធិប្បាយរបស់អ្នក។ ពួកវាត្រូវបានផ្ញើទៅ AI (Anthropic, OpenAI ឬ Google) ជាមួយនឹងសំណួររបស់អ្នក។",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "ពេល ស្វែងរកក្នុងបណ្ណាល័យរបស់ខ្ញុំ បើក ការជជែកអំពីបទគម្ពីរមួយក៏អាចប្រើកំណត់ត្រាក្នុងកំណត់ហេតុរបស់អ្នកដែលភ្ជាប់ទៅនឹងវាដែរ៖ ការអធិស្ឋាន កំណត់សម្គាល់ និងសេចក្តីអធិប្បាយរបស់អ្នក។ ពួកវាត្រូវបានផ្ញើទៅ AI (Anthropic, OpenAI, GitHub ឬ Google) ជាមួយនឹងសំណួររបស់អ្នក។",
   "With it and {names} in your library, compare them here.": "ជាមួយនឹងវា និង {names} នៅក្នុងបណ្ណាល័យរបស់អ្នក ប្រៀបធៀបពួកវានៅទីនេះ។",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "ជាមួយនឹងការត្រួតពិនិត្យអក្សរសព្ទ ដោយ Harper នៅលើកុំព្យូទ័រនេះ៖ បន្ទាត់ពណ៌ខៀវ និងការចុចមួយពន្យល់ពីវា។",
@@ -1490,8 +1490,8 @@ const km: Record<keyof typeof en, Entry> = {
     "KJV ជាផ្លូវការគឺជាការកែសម្រួលរបស់វា៖ ច្បាប់របស់អ្នកបកប្រែប្រាប់ឲ្យធ្វើតាមវា ហើយកែប្រែតែកន្លែងណាដែលអត្ថបទដើមតម្រូវ។",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "គម្ពីរសញ្ញាថ្មីភាសាអង់គ្លេសកាតូលិកពី Vulgate។ អ្នកបកប្រែបានខ្ចីពាក្យខ្លះរបស់វា។",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "គូប្រជែងកាតូលិក ប៉ុន្តែអ្នកបកប្រែបានយោងវា ហើយយកពាក្យមួយចំនួនដែលមកពីភាសាឡាតាំង។",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "ការបកប្រែរបស់កាតូលិក ប៉ុន្តែអ្នកបកប្រែបានយោងវា ហើយយកពាក្យមួយចំនួនដែលមកពីភាសាឡាតាំង។",
   "Challoner's 1750 revision of the Douay-Rheims.": "ការកែសម្រួលឆ្នាំ 1750 របស់ Challoner នៃ Douay-Rheims។",
   "The KJV kept": "អ្វីដែល KJV រក្សាទុក",
   "Its Hebrew and Greek kept, its English brought up to date": "ភាសាហេប្រឺ និងក្រិករក្សាទុក ភាសាអង់គ្លេសធ្វើឲ្យទាន់សម័យ",

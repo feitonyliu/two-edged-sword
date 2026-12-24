@@ -2,7 +2,7 @@
 
 # Magtanong
 
-Sinasagot ng Magtanong ang mga tanong tungkol sa anumang tinitingnan ninyo: isang sipi, isang salita, mga resulta ng paghahanap, isang entry sa journal o isang aklat. Sumasagot ito mula sa sarili ninyong mga komentaryo, leksikon at diksyunaryo, at binabanggit ang mga pinagkunan nito.
+Sinasagot ng Magtanong ang mga tanong tungkol sa anumang tinitingnan ninyo: isang sipi, isang salita, mga resulta ng paghahanap, isang entry sa journal o isang aklat. Sumasagot ito mula sa sarili ninyong mga komentaryo, leksikon at diksyunaryo, at binabanggit ang mga pinagkunan nito. Sumasagot ito mula sa Pentecostal na pagkaunawa sa makasaysayang pananampalatayang Kristiyano, at patas na inilalarawan ang ibang pananaw.
 
 - Nananatili sa inyong computer ang mga chat: hanapin ang mga ito sa ilalim ng **Mga Kamakailan** sa anumang panel ng Magtanong. Kapag binuksan ang isa, ibinabalik kayo nito sa kung saan ito nagsimula.
 - Sine-save ng **Idagdag sa journal**, sa ilalim ng isang sagot, ito bilang bagong entry sa journal.

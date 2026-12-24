@@ -2,7 +2,7 @@
 
 # Vprašaj
 
-Vprašaj odgovarja na vprašanja o tem, kar gledate: odlomku, besedi, zadetkih iskanja, dnevniškem vnosu ali knjigi. Odgovarja iz vaših lastnih komentarjev, leksikonov in slovarjev ter navede svoje vire.
+Vprašaj odgovarja na vprašanja o tem, kar gledate: odlomku, besedi, zadetkih iskanja, dnevniškem vnosu ali knjigi. Odgovarja iz vaših lastnih komentarjev, leksikonov in slovarjev ter navede svoje vire. Odgovarja iz binkoštnega razumevanja zgodovinske krščanske vere in pošteno opiše druge poglede.
 
 - Klepeti ostanejo na vašem računalniku: najdete jih pod **Nedavno** na kateri koli plošči Vprašaj. Ko enega odprete, vas vrne tja, kjer se je začel.
 - **Dodaj v dnevnik** pod odgovorom ga shrani kot nov dnevniški vnos.

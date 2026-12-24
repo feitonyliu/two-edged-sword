@@ -2,7 +2,7 @@
 
 <a href="images/index.md#ask"><picture><source media="(prefers-color-scheme: dark)" srcset="images/ask-dark.png"><img alt="Ask comparing the commentators on Romans 8:28" src="images/ask-light.png"></picture></a>
 
-Ask answers questions about whatever you're looking at: a passage, a word, search results, a journal entry or a book. It answers from your own commentaries, lexicons and dictionaries, and names its sources.
+Ask answers questions about whatever you're looking at: a passage, a word, search results, a journal entry or a book. It answers from your own commentaries, lexicons and dictionaries, and names its sources. It answers from a Pentecostal understanding of the historic Christian faith, and describes other views fairly.
 
 - Chats stay on your computer: find them under **Recent** on any Ask panel. Opening one takes you back to where it started.
 - **Add to journal**, under an answer, saves it as a new journal entry.

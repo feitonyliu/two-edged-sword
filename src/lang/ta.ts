@@ -434,7 +434,7 @@ const ta: Record<keyof typeof en, Entry> = {
   Grey: "சாம்பல்",
   Group: "குழு",
   Gujarati: "குஜராத்தி",
-  Haitian: "ஐத்தியன்",
+  "Haitian Creole": "ஐத்தியன்",
   "Has the Apocrypha (hover for which)": "தள்ளுபடி ஆகமங்கள் உள்ளன (எது எனப் பார்க்க சுட்டியை வையுங்கள்)",
   Heading: "தலைப்பு",
   Hebrew: "எபிரேயம்",
@@ -693,7 +693,7 @@ const ta: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "குறிப்பு: இந்த வசனங்கள் பற்றிய நாட்குறிப்பு நுழைவு (N)",
   "Note: a journal entry quoting this, linked to it": "குறிப்பு: இதை மேற்கோள் காட்டி இதோடு இணைக்கப்பட்ட நாட்குறிப்பு நுழைவு",
   Notes: "குறிப்புகள்",
-  "Nothing answered yet": "இன்னும் எதுவும் பதில் பெறவில்லை",
+  "No answers marked yet": "இன்னும் எதுவும் பதில் பெறவில்லை",
   "Nothing here.": "இங்கே ஒன்றுமில்லை.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "KJV இலோ சொல்லகராதியிலோ “{q}” க்குப் பொருந்தியது எதுவும் இல்லை.",
   "Nothing in the help matches “{q}”. Ask can look further.": "உதவியில் “{q}” க்குப் பொருந்தியது எதுவும் இல்லை. கேள் மூலம் இன்னும் தேடலாம்.",
@@ -1201,8 +1201,8 @@ const ta: Record<keyof typeof en, Entry> = {
   "Whole journal": "முழு நாட்குறிப்பு",
   "Whole words only": "முழுச் சொற்கள் மட்டும்",
   Window: "சாளரம்",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "‘என் நூலகத்தில் தேடு’ இயக்கப்பட்டிருந்தால், ஒரு பகுதி பற்றிய உரையாடல் அதனுடன் இணைக்கப்பட்ட உங்கள் நாட்குறிப்பு நுழைவுகளையும் பயன்படுத்தும்: உங்கள் ஜெபங்கள், குறிப்புகள், பிரசங்கங்கள். அவை உங்கள் கேள்விகளுடன் AI-க்கு (Anthropic, OpenAI அல்லது Google) செல்லும்.",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "‘என் நூலகத்தில் தேடு’ இயக்கப்பட்டிருந்தால், ஒரு பகுதி பற்றிய உரையாடல் அதனுடன் இணைக்கப்பட்ட உங்கள் நாட்குறிப்பு நுழைவுகளையும் பயன்படுத்தும்: உங்கள் ஜெபங்கள், குறிப்புகள், பிரசங்கங்கள். அவை உங்கள் கேள்விகளுடன் AI-க்கு (Anthropic, OpenAI, GitHub அல்லது Google) செல்லும்.",
   "With it and {names} in your library, compare them here.": "உங்கள் நூலகத்தில் அதுவும் {names} உம் இருப்பதால், இங்கே அவற்றை ஒப்பிடுங்கள்.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "எழுத்துப்பிழையுடன் சேர்த்து, Harper மூலம் இந்த PC-யில்: நீல அடிக்கோடு; சொடுக்கினால் விளக்கம்.",
@@ -1501,8 +1501,8 @@ const ta: Record<keyof typeof en, Entry> = {
     "KJV முறைப்படி இதன் திருத்தப்பட்ட வடிவம்: இதைப் பின்பற்றவும், மூலம் தேவைப்படும் இடத்தில் மட்டுமே மாற்றவும் மொழிபெயர்ப்பாளர்களின் விதிகள் கூறின.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Vulgate இலிருந்து கத்தோலிக்க ஆங்கிலப் புதிய ஏற்பாடு; மொழிபெயர்ப்பாளர்கள் இதன் சில சொற்களைக் கடன் வாங்கினர்.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "ஒரு கத்தோலிக்கப் போட்டி மொழிபெயர்ப்பு; ஆயினும் மொழிபெயர்ப்பாளர்கள் இதை ஆலோசித்து, இதன் லத்தீன் வழிச் சொற்கள் சிலவற்றை ஏற்றனர்.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "ஒரு கத்தோலிக்க மொழிபெயர்ப்பு; ஆயினும் மொழிபெயர்ப்பாளர்கள் இதை ஆலோசித்து, இதன் லத்தீன் வழிச் சொற்கள் சிலவற்றை ஏற்றனர்.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Douay-Rheims இன் Challoner 1750 இல் செய்த திருத்தம்.",
   "The KJV kept": "KJV தக்கவைத்தவை",
   "Its Hebrew and Greek kept, its English brought up to date": "அதன் எபிரேயமும் கிரேக்கமும் தக்கவைக்கப்பட்டு, ஆங்கிலம் புதுப்பிக்கப்பட்டது",

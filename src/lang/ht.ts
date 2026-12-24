@@ -431,7 +431,7 @@ const ht: Record<keyof typeof en, Entry> = {
   Grey: "Gri",
   Group: "Gwoup",
   Gujarati: "Goudjarati",
-  Haitian: "Ayisyen",
+  "Haitian Creole": "Ayisyen",
   "Has the Apocrypha (hover for which)": "Gen Apokrif yo (pase sourit la pou konnen ki)",
   Heading: "Tit",
   Hebrew: "Ebre",
@@ -689,7 +689,7 @@ const ht: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Nòt : yon antre jounal sou vèsè sa yo (N)",
   "Note: a journal entry quoting this, linked to it": "Nòt : yon antre jounal ki site sa a, ki lye avè l",
   Notes: "Nòt",
-  "Nothing answered yet": "Poko gen repons",
+  "No answers marked yet": "Poko gen repons",
   "Nothing here.": "Pa gen anyen isit la.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "Pa gen anyen nan KJV oswa leksik la ki koresponn ak « {q} ».",
   "Nothing in the help matches “{q}”. Ask can look further.": "Pa gen anyen nan èd la ki koresponn ak « {q} ». Ask ka chèche pi lwen.",
@@ -1197,8 +1197,8 @@ const ht: Record<keyof typeof en, Entry> = {
   "Whole journal": "Tout jounal la",
   "Whole words only": "Mo antye sèlman",
   Window: "Fenèt",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "Ak Chèche nan bibliyotèk mwen aktive, yon chat sou yon pasaj ka tire tou sou antre jounal ou ki konekte ak li: lapriyè, nòt ak prèch ou. Yo voye yo bay AI a (Anthropic, OpenAI oswa Google) ak kesyon ou yo.",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "Ak Chèche nan bibliyotèk mwen aktive, yon chat sou yon pasaj ka tire tou sou antre jounal ou ki konekte ak li: lapriyè, nòt ak prèch ou. Yo voye yo bay AI a (Anthropic, OpenAI, GitHub oswa Google) ak kesyon ou yo.",
   "With it and {names} in your library, compare them here.": "Ak li menm ak {names} nan bibliyotèk ou, konpare yo la a.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Ak òtograf, pa Harper, sou PC sa a: yon liy ble anba, epi yon klik eksplike li.",
@@ -1496,8 +1496,8 @@ const ht: Record<keyof typeof en, Entry> = {
     "KJV la se fòmèlman yon revizyon li: règ tradiktè yo te di yo swiv li epi chanje l sèlman kote orijinal la egzije sa.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Nouvo Testaman anglè katolik la apati Vulgate la; tradiktè yo te prete kèk nan mo li yo.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "Yon rival katolik, poutan tradiktè yo te konsilte l e yo te pran kèk nan mo li yo ki soti nan latin.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "Yon tradiksyon katolik, poutan tradiktè yo te konsilte l e yo te pran kèk nan mo li yo ki soti nan latin.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Revizyon Challoner nan ane 1750 nan Douay-Rheims.",
   "The KJV kept": "KJV la konsève",
   "Its Hebrew and Greek kept, its English brought up to date": "Ebre li ak grèk li konsève, anglè li mete ajou",

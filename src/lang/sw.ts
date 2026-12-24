@@ -438,7 +438,7 @@ const sw: Record<keyof typeof en, Entry> = {
   Grey: "Kijivu",
   Group: "Kundi",
   Gujarati: "Kigujarati",
-  Haitian: "Kihaiti",
+  "Haitian Creole": "Kihaiti",
   "Has the Apocrypha (hover for which)": "Ina Apokrifa (weka kishale kuona ni vitabu vipi)",
   Heading: "Kichwa cha habari",
   Hebrew: "Kiebrania",
@@ -698,7 +698,7 @@ const sw: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Dokezo: ingizo la shajara kuhusu mistari hii (N)",
   "Note: a journal entry quoting this, linked to it": "Dokezo: ingizo la shajara linalonukuu hili, lililounganishwa nalo",
   Notes: "Madokezo",
-  "Nothing answered yet": "Hakuna lililojibiwa bado",
+  "No answers marked yet": "Hakuna lililojibiwa bado",
   "Nothing here.": "Hakuna kitu hapa.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "Hakuna katika KJV au kamusi inayolingana na “{q}”.",
   "Nothing in the help matches “{q}”. Ask can look further.": "Hakuna katika msaada kinacholingana na “{q}”. Uliza inaweza kutafuta zaidi.",
@@ -1214,8 +1214,8 @@ const sw: Record<keyof typeof en, Entry> = {
   "Whole journal": "Shajara nzima",
   "Whole words only": "Maneno kamili pekee",
   Window: "Dirisha",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "Ukiwasha “Tafuta katika maktaba yangu”, gumzo kuhusu kifungu linaweza pia kutumia maingizo ya shajara yako yaliyounganishwa nacho: sala zako, madokezo na mahubiri. Hayo huenda kwa AI (Anthropic, OpenAI au Google) pamoja na maswali yako.",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "Ukiwasha “Tafuta katika maktaba yangu”, gumzo kuhusu kifungu linaweza pia kutumia maingizo ya shajara yako yaliyounganishwa nacho: sala zako, madokezo na mahubiri. Hayo huenda kwa AI (Anthropic, OpenAI, GitHub au Google) pamoja na maswali yako.",
   "With it and {names} in your library, compare them here.": "Ukiwa nayo na {names} katika maktaba yako, zilinganishe hapa.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Pamoja na tahajia, kwa Harper, kwenye kompyuta hii: mstari wa bluu chini, na kubofya huueleza.",
@@ -1517,8 +1517,8 @@ const sw: Record<keyof typeof en, Entry> = {
     "Kwa rasmi, KJV ni marekebisho yake: kanuni za watafsiri ziliwaambia waifuate na kuibadilisha tu pale asili ilipohitaji.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Agano Jipya la Kiingereza la Kikatoliki kutoka Vulgate; watafsiri walikopa baadhi ya maneno yake.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "Mpinzani wa Kikatoliki, lakini watafsiri waliirejelea na kuchukua baadhi ya maneno yake yaliyotokana na Kilatini.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "Tafsiri ya Kikatoliki, lakini watafsiri waliirejelea na kuchukua baadhi ya maneno yake yaliyotokana na Kilatini.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Marekebisho ya Challoner ya mwaka 1750 ya Douay-Rheims.",
   "The KJV kept": "KJV iliyohifadhiwa",
   "Its Hebrew and Greek kept, its English brought up to date":

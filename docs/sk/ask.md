@@ -2,7 +2,7 @@
 
 # Opýtať sa
 
-Opýtať sa odpovedá na otázky o tom, na čo sa práve pozeráš: pasáž, slovo, výsledky vyhľadávania, záznam v denníku alebo kniha. Odpovedá z tvojich vlastných komentárov, lexikónov a slovníkov a uvádza zdroje.
+Opýtať sa odpovedá na otázky o tom, na čo sa práve pozeráš: pasáž, slovo, výsledky vyhľadávania, záznam v denníku alebo kniha. Odpovedá z tvojich vlastných komentárov, lexikónov a slovníkov a uvádza zdroje. Odpovedá z letničného chápania historickej kresťanskej viery a iné názory opisuje čestne.
 
 - Chaty zostávajú v tvojom počítači: nájdeš ich v časti **Nedávne** na každom paneli Opýtať sa. Otvorenie chatu ťa vráti tam, kde začal.
 - **Pridať do denníka** pod odpoveďou ju uloží ako nový záznam v denníku.

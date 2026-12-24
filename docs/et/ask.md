@@ -2,7 +2,7 @@
 
 # Küsi
 
-Küsi vastab küsimustele selle kohta, mida parasjagu vaatad: kirjakoht, sõna, otsingutulemused, päevikukirje või raamat. See vastab sinu enda kommentaaride, leksikonide ja sõnaraamatute põhjal ning nimetab oma allikad.
+Küsi vastab küsimustele selle kohta, mida parasjagu vaatad: kirjakoht, sõna, otsingutulemused, päevikukirje või raamat. See vastab sinu enda kommentaaride, leksikonide ja sõnaraamatute põhjal ning nimetab oma allikad. See vastab ajaloolise kristliku usu nelipühi arusaama põhjal ja kirjeldab teisi vaateid ausalt.
 
 - Vestlused jäävad sinu arvutisse: leiad need igalt Küsi paneelilt pealkirja **Hiljutised** alt. Ühe avamine viib sind tagasi sinna, kus see algas.
 - Vastuse all olev **Lisa päevikusse** salvestab selle uue päevikukirjena.

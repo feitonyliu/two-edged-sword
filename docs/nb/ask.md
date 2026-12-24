@@ -2,7 +2,7 @@
 
 # Spør
 
-Spør svarer på spørsmål om det du ser på: et tekststed, et ord, søketreff, et dagboknotat eller en bok. Den svarer ut fra dine egne kommentarer, leksikoner og ordbøker, og oppgir kildene.
+Spør svarer på spørsmål om det du ser på: et tekststed, et ord, søketreff, et dagboknotat eller en bok. Den svarer ut fra dine egne kommentarer, leksikoner og ordbøker, og oppgir kildene. Den svarer ut fra en pentekostal forståelse av den historiske kristne troen, og beskriver andre syn rettferdig.
 
 - Chattene blir liggende på datamaskinen din: du finner dem under **Nylig** på ethvert Spør-panel. Åpner du en, kommer du tilbake dit den startet.
 - **Legg til i dagboken**, under et svar, lagrer det som et nytt dagboknotat.

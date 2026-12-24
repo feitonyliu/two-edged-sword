@@ -2,7 +2,7 @@
 
 # Tanya
 
-Tanya menjawab pertanyaan tentang apa pun yang sedang Anda lihat: bacaan Alkitab, kata, hasil pencarian, entri jurnal, atau buku. Jawabannya diambil dari tafsiran, leksikon, dan kamus Anda sendiri, dan sumbernya disebutkan.
+Tanya menjawab pertanyaan tentang apa pun yang sedang Anda lihat: bacaan Alkitab, kata, hasil pencarian, entri jurnal, atau buku. Jawabannya diambil dari tafsiran, leksikon, dan kamus Anda sendiri, dan sumbernya disebutkan. Jawabannya berangkat dari pemahaman Pentakosta tentang iman Kristen historis, dan pandangan lain digambarkan dengan adil.
 
 - Chat tetap tersimpan di komputer Anda: temukan di bawah **Terbaru** di panel Tanya mana pun. Membuka salah satunya membawa Anda kembali ke tempat chat itu dimulai.
 - **Tambahkan ke jurnal**, di bawah jawaban, menyimpannya sebagai entri jurnal baru.

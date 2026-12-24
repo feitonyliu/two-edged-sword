@@ -2,7 +2,7 @@
 
 # Kérdezés
 
-A Kérdezés arra válaszol, amit éppen néz: egy igeszakaszra, egy szóra, keresési találatokra, egy naplóbejegyzésre vagy egy könyvre. A saját kommentárjaiból, lexikonjaiból és szótáraiból válaszol, és megnevezi a forrásait.
+A Kérdezés arra válaszol, amit éppen néz: egy igeszakaszra, egy szóra, keresési találatokra, egy naplóbejegyzésre vagy egy könyvre. A saját kommentárjaiból, lexikonjaiból és szótáraiból válaszol, és megnevezi a forrásait. A történelmi keresztény hit pünkösdi értelmezése alapján válaszol, és más nézeteket is tisztességesen ismertet.
 
 - A csevegések a számítógépén maradnak: bármelyik Kérdezés panelen a **Legutóbbiak** alatt találja őket. Ha megnyit egyet, oda jut vissza, ahol elkezdődött.
 - A válasz alatti **Hozzáadás a naplóhoz** új naplóbejegyzésként menti a választ.

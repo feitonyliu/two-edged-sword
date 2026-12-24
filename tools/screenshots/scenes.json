@@ -161,6 +161,7 @@
     },
     "selectPara": 2,
     "click": ".vtool .dot:nth-child(3)",
+    "type": ["input[placeholder^=\"Filter\"]", "chapter 2"],
     "settings": {
       "studyPane": false
     }

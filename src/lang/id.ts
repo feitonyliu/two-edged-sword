@@ -437,7 +437,7 @@ const id: Record<keyof typeof en, Entry> = {
   Grey: "Abu-abu",
   Group: "Grup",
   Gujarati: "Gujarati",
-  Haitian: "Kreol Haiti",
+  "Haitian Creole": "Kreol Haiti",
   "Has the Apocrypha (hover for which)": "Mencakup Apokrifa (arahkan kursor untuk melihatnya)",
   Heading: "Judul",
   Hebrew: "Ibrani",
@@ -696,7 +696,7 @@ const id: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Catatan: entri jurnal tentang ayat-ayat ini (N)",
   "Note: a journal entry quoting this, linked to it": "Catatan: entri jurnal yang mengutip ini, terhubung dengannya",
   Notes: "Catatan",
-  "Nothing answered yet": "Belum ada yang dijawab",
+  "No answers marked yet": "Belum ada yang dijawab",
   "Nothing here.": "Tidak ada apa pun di sini.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "Tidak ada yang cocok di KJV atau leksikon untuk “{q}”.",
   "Nothing in the help matches “{q}”. Ask can look further.":
@@ -1211,8 +1211,8 @@ const id: Record<keyof typeof en, Entry> = {
   "Whole journal": "Seluruh jurnal",
   "Whole words only": "Hanya kata utuh",
   Window: "Jendela",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "Dengan Cari di pustaka saya aktif, chat tentang suatu bacaan juga dapat memakai entri jurnal Anda yang terhubung dengannya: doa, catatan, dan khotbah Anda. Semuanya dikirim ke AI (Anthropic, OpenAI, atau Google) bersama pertanyaan Anda.",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "Dengan Cari di pustaka saya aktif, chat tentang suatu bacaan juga dapat memakai entri jurnal Anda yang terhubung dengannya: doa, catatan, dan khotbah Anda. Semuanya dikirim ke AI (Anthropic, OpenAI, GitHub, atau Google) bersama pertanyaan Anda.",
   "With it and {names} in your library, compare them here.": "Karena ia dan {names} ada di pustaka Anda, bandingkan di sini.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Bersama ejaan, oleh Harper, di PC ini: garis bawah biru, dan klik untuk penjelasannya.",
@@ -1511,8 +1511,8 @@ const id: Record<keyof typeof en, Entry> = {
     "KJV secara resmi adalah revisinya: aturan para penerjemah menyuruh mereka mengikutinya dan mengubahnya hanya jika naskah asli menuntutnya.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Perjanjian Baru Inggris Katolik dari Vulgata; para penerjemah meminjam sebagian katanya.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "Pesaing Katolik, namun para penerjemah merujuknya dan mengambil sebagian kata turunan Latinnya.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "Terjemahan Katolik, namun para penerjemah merujuknya dan mengambil sebagian kata turunan Latinnya.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Revisi Challoner tahun 1750 atas Douay-Rheims.",
   "The KJV kept": "KJV yang dipertahankan",
   "Its Hebrew and Greek kept, its English brought up to date": "Teks Ibrani dan Yunaninya dipertahankan, bahasa Inggrisnya dimutakhirkan",

@@ -2,7 +2,7 @@
 
 # Demander
 
-Demander répond aux questions sur ce que vous regardez : un passage, un mot, des résultats de recherche, une entrée de journal ou un livre. L'assistant répond à partir de vos propres commentaires, lexiques et dictionnaires, et cite ses sources.
+Demander répond aux questions sur ce que vous regardez : un passage, un mot, des résultats de recherche, une entrée de journal ou un livre. L'assistant répond à partir de vos propres commentaires, lexiques et dictionnaires, et cite ses sources. Il répond selon une compréhension pentecôtiste de la foi chrétienne historique et présente les autres points de vue avec équité.
 
 - Les conversations restent sur votre ordinateur : retrouvez-les sous **Récents** dans n'importe quel panneau Demander. En ouvrir une vous ramène là où elle a commencé.
 - **Ajouter au journal**, sous une réponse, l'enregistre comme nouvelle entrée de journal.

@@ -432,7 +432,7 @@ const kn: Record<keyof typeof en, Entry> = {
   Grey: "ಬೂದು",
   Group: "ಗುಂಪು",
   Gujarati: "ಗುಜರಾತಿ",
-  Haitian: "ಹೈಟಿಯನ್",
+  "Haitian Creole": "ಹೈಟಿಯನ್",
   "Has the Apocrypha (hover for which)": "ಅಪೋಕ್ರಿಫಾ ಹೊಂದಿದೆ (ಯಾವುದು ಎಂಬುದಕ್ಕೆ ಹೋವರ್ ಮಾಡಿ)",
   Heading: "ಶೀರ್ಷಿಕೆ",
   Hebrew: "ಹೀಬ್ರೂ",
@@ -689,7 +689,7 @@ const kn: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "ಟಿಪ್ಪಣಿ: ಈ ವಚನಗಳ ಮೇಲೆ ದಿನಚರಿ ನಮೂದು (N)",
   "Note: a journal entry quoting this, linked to it": "ಟಿಪ್ಪಣಿ: ಇದನ್ನು ಉಲ್ಲೇಖಿಸುವ ಮತ್ತು ಇದಕ್ಕೆ ಸಂಪರ್ಕಗೊಂಡ ದಿನಚರಿ ನಮೂದು",
   Notes: "ಟಿಪ್ಪಣಿಗಳು",
-  "Nothing answered yet": "ಇನ್ನೂ ಯಾವ ಪ್ರಾರ್ಥನೆಗೂ ಉತ್ತರ ದೊರೆತಿಲ್ಲ",
+  "No answers marked yet": "ಇನ್ನೂ ಯಾವ ಪ್ರಾರ್ಥನೆಗೂ ಉತ್ತರ ದೊರೆತಿಲ್ಲ",
   "Nothing here.": "ಇಲ್ಲಿ ಯಾವುದೂ ಇಲ್ಲ.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "KJV ಅಥವಾ ಶಬ್ದಕೋಶದಲ್ಲಿ “{q}” ಗೆ ಯಾವುದೂ ಹೊಂದಾಣಿಕೆಯಾಗುವುದಿಲ್ಲ.",
   "Nothing in the help matches “{q}”. Ask can look further.": "ಸಹಾಯದಲ್ಲಿ “{q}” ಗೆ ಯಾವುದೂ ಹೊಂದುವುದಿಲ್ಲ. “ಕೇಳಿ” ಇನ್ನಷ್ಟು ಹುಡುಕಬಹುದು.",
@@ -1194,8 +1194,8 @@ const kn: Record<keyof typeof en, Entry> = {
   "Whole journal": "ಸಂಪೂರ್ಣ ದಿನಚರಿ",
   "Whole words only": "ಪೂರ್ಣ ಪದಗಳು ಮಾತ್ರ",
   Window: "ವಿಂಡೋ",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "“ನನ್ನ ಪುಸ್ತಕಾಲಯದಲ್ಲಿ ಹುಡುಕಿ” ಆನ್ ಆಗಿದ್ದಾಗ, ಒಂದು ಭಾಗದ ಬಗ್ಗೆ ಚಾಟ್ ಅದಕ್ಕೆ ಲಿಂಕ್ ಮಾಡಲಾದ ನಿಮ್ಮ ದಿನಚರಿ ನಮೂದುಗಳನ್ನೂ ಬಳಸಬಹುದು: ನಿಮ್ಮ ಪ್ರಾರ್ಥನೆಗಳು, ಟಿಪ್ಪಣಿಗಳು ಮತ್ತು ಪ್ರವಚನಗಳು. ಅವು ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳೊಂದಿಗೆ AI (Anthropic, OpenAI ಅಥವಾ Google) ಗೆ ಹೋಗುತ್ತವೆ.",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "“ನನ್ನ ಪುಸ್ತಕಾಲಯದಲ್ಲಿ ಹುಡುಕಿ” ಆನ್ ಆಗಿದ್ದಾಗ, ಒಂದು ಭಾಗದ ಬಗ್ಗೆ ಚಾಟ್ ಅದಕ್ಕೆ ಲಿಂಕ್ ಮಾಡಲಾದ ನಿಮ್ಮ ದಿನಚರಿ ನಮೂದುಗಳನ್ನೂ ಬಳಸಬಹುದು: ನಿಮ್ಮ ಪ್ರಾರ್ಥನೆಗಳು, ಟಿಪ್ಪಣಿಗಳು ಮತ್ತು ಪ್ರವಚನಗಳು. ಅವು ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳೊಂದಿಗೆ AI (Anthropic, OpenAI, GitHub ಅಥವಾ Google) ಗೆ ಹೋಗುತ್ತವೆ.",
   "With it and {names} in your library, compare them here.": "ಅದು ಮತ್ತು ನಿಮ್ಮ ಪುಸ್ತಕಾಲಯದಲ್ಲಿ {names} ಇದ್ದರೆ, ಇಲ್ಲಿ ಅವುಗಳನ್ನು ಹೋಲಿಸಿ.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "ಈ PC ಯಲ್ಲಿ Harper ನಿಂದ ಸ್ಪೆಲ್ಲಿಂಗ್‌ನೊಂದಿಗೆ: ನೀಲಿ ಅಂಡರ್‌ಲೈನ್, ಮತ್ತು ಕ್ಲಿಕ್ ಮಾಡಿದರೆ ಅದು ವಿವರಿಸುತ್ತದೆ.",
@@ -1493,8 +1493,8 @@ const kn: Record<keyof typeof en, Entry> = {
     "KJV ಔಪಚಾರಿಕವಾಗಿ ಇದರ ಪರಿಷ್ಕರಣೆ: ಅನುವಾದಕರ ನಿಯಮಗಳು ಇದನ್ನು ಅನುಸರಿಸಲು ಮತ್ತು ಮೂಲಕ್ಕೆ ಅಗತ್ಯವಿದ್ದಲ್ಲಿ ಮಾತ್ರ ಬದಲಾಯಿಸಲು ಹೇಳಿದವು.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Vulgate ನಿಂದ ಕ್ಯಾಥೋಲಿಕ್ ಇಂಗ್ಲಿಷ್ ಹೊಸ ಒಡಂಬಡಿಕೆ; ಅನುವಾದಕರು ಇದರ ಕೆಲವು ಪದಗಳನ್ನು ಎರವಲು ಪಡೆದರು.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "ಒಂದು ಕ್ಯಾಥೋಲಿಕ್ ಪ್ರತಿಸ್ಪರ್ಧಿ, ಆದರೂ ಅನುವಾದಕರು ಇದನ್ನು ಸಮಾಲೋಚಿಸಿ ಲ್ಯಾಟಿನ್‌ನಿಂದ ಬಂದ ಕೆಲವು ಪದಗಳನ್ನು ತೆಗೆದುಕೊಂಡರು.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "ಒಂದು ಕ್ಯಾಥೋಲಿಕ್ ಅನುವಾದ, ಆದರೂ ಅನುವಾದಕರು ಇದನ್ನು ಸಮಾಲೋಚಿಸಿ ಲ್ಯಾಟಿನ್‌ನಿಂದ ಬಂದ ಕೆಲವು ಪದಗಳನ್ನು ತೆಗೆದುಕೊಂಡರು.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Douay-Rheims ನ Challoner ಅವರ 1750 ರ ಪರಿಷ್ಕರಣೆ.",
   "The KJV kept": "KJV ಉಳಿಸಿಕೊಂಡಿದ್ದು",
   "Its Hebrew and Greek kept, its English brought up to date": "ಅದರ ಹೀಬ್ರೂ ಮತ್ತು ಗ್ರೀಕ್ ಉಳಿಸಲಾಗಿದೆ, ಇಂಗ್ಲಿಷ್ ಅನ್ನು ಇಂದಿನ ಭಾಷೆಗೆ ತರಲಾಗಿದೆ",

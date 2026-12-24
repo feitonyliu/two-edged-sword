@@ -118,8 +118,8 @@ const kjv: Dict = {
     "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Challoner's 1750 revision of the Douay-Rheims.",
   "The KJV kept": "The KJV kept",
   "Its Hebrew and Greek kept, its English brought up to date": "Its Hebrew and Greek kept, its English brought up to date",

@@ -1165,7 +1165,7 @@ function Answered({ list, onChange, onOpenVerse }: { list: PrayerList; onChange:
   if (!pts.length)
     return (
       <div className="pr-empty pr-emptysmall">
-        <h2>{t("Nothing answered yet")}</h2>
+        <h2>{t("No answers marked yet")}</h2>
         <p>{t("Tick a point when God answers it. It comes here, with the day, to look back on.")}</p>
       </div>
     );

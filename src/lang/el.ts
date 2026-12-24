@@ -439,7 +439,7 @@ const el: Record<keyof typeof en, Entry> = {
   Grey: "Γκρι",
   Group: "Ομάδα",
   Gujarati: "γκουτζαράτι",
-  Haitian: "αϊτινά",
+  "Haitian Creole": "αϊτινά",
   "Has the Apocrypha (hover for which)": "Περιέχει Απόκρυφα (περάστε τον δείκτη για ποια)",
   Heading: "Επικεφαλίδα",
   Hebrew: "εβραϊκά",
@@ -703,7 +703,7 @@ const el: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Σημείωση: καταχώρηση ημερολογίου για αυτούς τους στίχους (N)",
   "Note: a journal entry quoting this, linked to it": "Σημείωση: καταχώρηση ημερολογίου που παραθέτει αυτό, συνδεδεμένη μαζί του",
   Notes: "Σημειώσεις",
-  "Nothing answered yet": "Τίποτα δεν έχει εισακουστεί ακόμη",
+  "No answers marked yet": "Τίποτα δεν έχει εισακουστεί ακόμη",
   "Nothing here.": "Τίποτα εδώ.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "Τίποτα στην KJV ή στο λεξικό δεν ταιριάζει με «{q}».",
   "Nothing in the help matches “{q}”. Ask can look further.":
@@ -1221,8 +1221,8 @@ const el: Record<keyof typeof en, Entry> = {
   "Whole journal": "Ολόκληρο το ημερολόγιο",
   "Whole words only": "Μόνο ολόκληρες λέξεις",
   Window: "Παράθυρο",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "Με ενεργή την «Αναζήτηση στη βιβλιοθήκη μου», μια συνομιλία για ένα χωρίο μπορεί να αντλεί και από τις συνδεδεμένες μ’ αυτό καταχωρήσεις του ημερολογίου σας: τις προσευχές, τις σημειώσεις και τα κηρύγματά σας. Αυτά αποστέλλονται στην ΤΝ (Anthropic, OpenAI ή Google) μαζί με τις ερωτήσεις σας.",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "Με ενεργή την «Αναζήτηση στη βιβλιοθήκη μου», μια συνομιλία για ένα χωρίο μπορεί να αντλεί και από τις συνδεδεμένες μ’ αυτό καταχωρήσεις του ημερολογίου σας: τις προσευχές, τις σημειώσεις και τα κηρύγματά σας. Αυτά αποστέλλονται στην ΤΝ (Anthropic, OpenAI, GitHub ή Google) μαζί με τις ερωτήσεις σας.",
   "With it and {names} in your library, compare them here.": "Με αυτήν και {names} στη βιβλιοθήκη σας, συγκρίνετέ τις εδώ.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Με ορθογραφία, από το Harper σε αυτόν τον υπολογιστή: μια μπλε υπογράμμιση, και ένα κλικ εξηγεί το πρόβλημα.",
@@ -1527,8 +1527,8 @@ const el: Record<keyof typeof en, Entry> = {
     "Η KJV είναι επίσημα αναθεώρησή της: οι κανόνες των μεταφραστών τούς όριζαν να την ακολουθούν και να την αλλάζουν μόνο όπου το απαιτούσε το πρωτότυπο.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Η καθολική αγγλική Καινή Διαθήκη από τη Βουλγάτα· οι μεταφραστές δανείστηκαν κάποιες από τις λέξεις της.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "Ένας καθολικός αντίπαλος, ωστόσο οι μεταφραστές τη συμβουλεύτηκαν και πήραν μερικές λέξεις της λατινικής προέλευσης.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "Μια καθολική μετάφραση, ωστόσο οι μεταφραστές τη συμβουλεύτηκαν και πήραν μερικές λέξεις της λατινικής προέλευσης.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Η αναθεώρηση του Challoner το 1750 της Douay-Rheims.",
   "The KJV kept": "Η KJV διατηρημένη",
   "Its Hebrew and Greek kept, its English brought up to date":

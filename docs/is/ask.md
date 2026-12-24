@@ -2,7 +2,7 @@
 
 # Spyrja
 
-Spyrja svarar spurningum um hvað sem þú ert að skoða: ritningarkafla, orð, leitarniðurstöður, dagbókarfærslu eða bók. Það svarar út frá þínum eigin skýringarritum, orðasöfnum og orðabókum, og nefnir heimildir sínar.
+Spyrja svarar spurningum um hvað sem þú ert að skoða: ritningarkafla, orð, leitarniðurstöður, dagbókarfærslu eða bók. Það svarar út frá þínum eigin skýringarritum, orðasöfnum og orðabókum, og nefnir heimildir sínar. Það svarar út frá hvítasunnuskilningi á sögulegri kristinni trú og lýsir öðrum skoðunum af sanngirni.
 
 - Spjall helst á tölvunni þinni: finndu það undir **Nýlegt** á hvaða Spyrja-spjaldi sem er. Þegar þú opnar eitt ferðu aftur þangað sem það hófst.
 - **Bæta í dagbók**, undir svari, vistar það sem nýja dagbókarfærslu.

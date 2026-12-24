@@ -438,7 +438,7 @@ const hy: Record<keyof typeof en, Entry> = {
   Grey: "Մոխրագույն",
   Group: "Խումբ",
   Gujarati: "Գուջարաթի",
-  Haitian: "Հաիթերեն",
+  "Haitian Creole": "Հաիթերեն",
   "Has the Apocrypha (hover for which)": "Ունի երկրորդականոն գրքեր (պահեք մկնիկը վրան՝ տեսնելու համար, թե որոնք)",
   Heading: "Վերնագիր",
   Hebrew: "Եբրայերեն",
@@ -698,7 +698,7 @@ const hy: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Նշում. օրագրի գրառում այս համարների վերաբերյալ (N)",
   "Note: a journal entry quoting this, linked to it": "Նշում. օրագրի գրառում, որը մեջբերում է սա և կապված է դրա հետ",
   Notes: "Նշումներ",
-  "Nothing answered yet": "Դեռ ոչինչ չի պատասխանվել",
+  "No answers marked yet": "Դեռ ոչինչ չի պատասխանվել",
   "Nothing here.": "Այստեղ ոչինչ չկա։",
   "Nothing in the KJV or the lexicon matches “{q}”.": "Ոչ KJV-ում, ոչ բառարանում ոչինչ չի համընկնում «{q}»-ի հետ։",
   "Nothing in the help matches “{q}”. Ask can look further.":
@@ -1213,8 +1213,8 @@ const hy: Record<keyof typeof en, Entry> = {
   "Whole journal": "Ամբողջ օրագիրը",
   "Whole words only": "Միայն ամբողջական բառեր",
   Window: "Պատուհան",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "Երբ «Որոնել իմ գրադարանում»-ը միացված է, հատվածի մասին զրույցը կարող է օգտվել նաև դրա հետ կապված ձեր օրագրի գրառումներից՝ աղոթքներից, նշումներից և քարոզներից։ Դրանք ուղարկվում են AI-ին (Anthropic, OpenAI կամ Google) ձեր հարցերի հետ միասին։",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "Երբ «Որոնել իմ գրադարանում»-ը միացված է, հատվածի մասին զրույցը կարող է օգտվել նաև դրա հետ կապված ձեր օրագրի գրառումներից՝ աղոթքներից, նշումներից և քարոզներից։ Դրանք ուղարկվում են AI-ին (Anthropic, OpenAI, GitHub կամ Google) ձեր հարցերի հետ միասին։",
   "With it and {names} in your library, compare them here.": "Այն և {names}-ը ձեր գրադարանում են. համեմատեք դրանք այստեղ։",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Ուղղագրությամբ՝ Harper-ի կողմից, այս համակարգչում. կապույտ ընդգծում, և սեղմումը բացատրում է։",
@@ -1515,8 +1515,8 @@ const hy: Record<keyof typeof en, Entry> = {
     "KJV-ն ձևականորեն դրա վերանայումն է. թարգմանիչների կանոնները պահանջում էին հետևել դրան և փոխել միայն այնտեղ, որտեղ պահանջում էր բնագիրը։",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Կաթոլիկ անգլերեն Նոր Կտակարանը Վուլգատայից. թարգմանիչները փոխառել են դրա որոշ բառեր։",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "Կաթոլիկ մրցակից, բայց թարգմանիչները դիմել են դրան և վերցրել դրա լատիներենից սերած որոշ բառեր։",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "Կաթոլիկ թարգմանություն, բայց թարգմանիչները դիմել են դրան և վերցրել դրա լատիներենից սերած որոշ բառեր։",
   "Challoner's 1750 revision of the Douay-Rheims.": "Challoner-ի 1750 թվականի վերանայումը Douay-Rheims-ի։",
   "The KJV kept": "KJV-ն պահպանված",
   "Its Hebrew and Greek kept, its English brought up to date": "Դրա եբրայերենն ու հունարենը պահպանված, անգլերենը թարմացված",

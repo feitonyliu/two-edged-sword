@@ -431,7 +431,7 @@ const ko: Record<keyof typeof en, Entry> = {
   Grey: "회색",
   Group: "그룹",
   Gujarati: "구자라트어",
-  Haitian: "아이티어",
+  "Haitian Creole": "아이티어",
   "Has the Apocrypha (hover for which)": "외경 포함(마우스를 올리면 표시)",
   Heading: "제목",
   Hebrew: "히브리어",
@@ -685,7 +685,7 @@ const ko: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "메모: 이 구절들에 대한 일지 항목 (N)",
   "Note: a journal entry quoting this, linked to it": "메모: 이 내용을 인용하고 연결한 일지 항목",
   Notes: "메모",
-  "Nothing answered yet": "아직 응답된 기도가 없습니다",
+  "No answers marked yet": "아직 응답된 기도가 없습니다",
   "Nothing here.": "아무것도 없습니다.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "KJV나 어휘집에서 “{q}”와 일치하는 항목이 없습니다.",
   "Nothing in the help matches “{q}”. Ask can look further.":
@@ -1192,8 +1192,8 @@ const ko: Record<keyof typeof en, Entry> = {
   "Whole journal": "일지 전체",
   "Whole words only": "단어 전체만",
   Window: "창",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "내 서재 검색을 켜면 본문에 대한 대화에서 그것과 연결된 일지 항목—기도, 메모, 설교—도 활용할 수 있습니다. 항목들은 질문과 함께 AI(Anthropic, OpenAI 또는 Google)로 전송됩니다.",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "내 서재 검색을 켜면 본문에 대한 대화에서 그것과 연결된 일지 항목—기도, 메모, 설교—도 활용할 수 있습니다. 항목들은 질문과 함께 AI(Anthropic, OpenAI, GitHub 또는 Google)로 전송됩니다.",
   "With it and {names} in your library, compare them here.": "이것과 {names}이 서재에 있으면 여기서 비교할 수 있습니다.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Harper 맞춤법 검사 사용: 파란 밑줄이 표시되고, 클릭하면 설명을 볼 수 있습니다.",
@@ -1492,8 +1492,8 @@ const ko: Record<keyof typeof en, Entry> = {
     "KJV는 형식상 이것의 개정판입니다. 번역자들의 규칙은 이를 따르고 원문이 요구하는 곳에서만 바꾸도록 했습니다.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Vulgate에서 번역한 가톨릭 영어 신약성경. 번역자들은 그 단어 일부를 빌려 썼습니다.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "가톨릭의 경쟁 번역이었으나, 번역자들은 이를 참조하여 라틴어에서 온 단어 일부를 취했습니다.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "가톨릭 번역이지만, 번역자들은 이를 참조하여 라틴어에서 온 단어 일부를 취했습니다.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Douay-Rheims에 대한 Challoner의 1750년 개정.",
   "The KJV kept": "KJV가 유지한 것",
   "Its Hebrew and Greek kept, its English brought up to date": "히브리어와 그리스어는 그대로 두고, 영어를 현대화함",

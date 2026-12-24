@@ -439,7 +439,7 @@ const uk: Record<keyof typeof en, Entry> = {
   Grey: "Сірий",
   Group: "Група",
   Gujarati: "гуджараті",
-  Haitian: "гаїтянська",
+  "Haitian Creole": "гаїтянська",
   "Has the Apocrypha (hover for which)": "Містить Апокрифи (наведіть, щоб побачити які)",
   Heading: "Заголовок",
   Hebrew: "іврит",
@@ -706,7 +706,7 @@ const uk: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Нотатка: запис щоденника до цих віршів (N)",
   "Note: a journal entry quoting this, linked to it": "Нотатка: запис щоденника з цитатою цього, пов'язаний із ним",
   Notes: "Нотатки",
-  "Nothing answered yet": "Ще немає вислуханих",
+  "No answers marked yet": "Ще немає вислуханих",
   "Nothing here.": "Тут нічого немає.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "Ні в KJV, ні в лексиконі немає збігів із «{q}».",
   "Nothing in the help matches “{q}”. Ask can look further.": "У довідці немає збігів із «{q}». «Запитання» шукає глибше.",
@@ -1230,8 +1230,8 @@ const uk: Record<keyof typeof en, Entry> = {
   "Whole journal": "Увесь щоденник",
   "Whole words only": "Лише цілі слова",
   Window: "Вікно",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "Якщо «Шукати в моїй бібліотеці» ввімкнено, чат про уривок може також використовувати пов'язані з ним записи щоденника: ваші молитви, нотатки та проповіді. Разом із запитаннями вони надходять до ШІ (Anthropic, OpenAI чи Google).",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "Якщо «Шукати в моїй бібліотеці» ввімкнено, чат про уривок може також використовувати пов'язані з ним записи щоденника: ваші молитви, нотатки та проповіді. Разом із запитаннями вони надходять до ШІ (Anthropic, OpenAI, GitHub чи Google).",
   "With it and {names} in your library, compare them here.": "Якщо він і {names} є у вашій бібліотеці, порівняйте їх тут.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Разом з орфографією, засобами Harper на цьому комп'ютері: синє підкреслення, клік пояснює помилку.",
@@ -1580,8 +1580,8 @@ const uk: Record<keyof typeof en, Entry> = {
     "KJV формально є її ревізією: правила перекладачів веліли триматися її й змінювати лише там, де цього вимагав оригінал.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Католицький англійський Новий Заповіт з Vulgate; перекладачі запозичили деякі його слова.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "Католицький суперник, але перекладачі зверталися до нього й узяли деякі його слова латинського походження.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "Католицький переклад, але перекладачі зверталися до нього й узяли деякі його слова латинського походження.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Ревізія Челлонера 1750 року Douay-Rheims.",
   "The KJV kept": "KJV зберегла",
   "Its Hebrew and Greek kept, its English brought up to date": "Її іврит і грецьку збережено, англійську осучаснено",

@@ -436,7 +436,7 @@ const et: Record<keyof typeof en, Entry> = {
   Grey: "Hall",
   Group: "Rühmita",
   Gujarati: "gujarati",
-  Haitian: "haiti",
+  "Haitian Creole": "haiti",
   "Has the Apocrypha (hover for which)": "Selles on apokrüüfid (liiguta nende nägemiseks)",
   Heading: "Pealkiri",
   Hebrew: "heebrea",
@@ -693,7 +693,7 @@ const et: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Märkus: päevikukanne nende salmade kohta (N)",
   "Note: a journal entry quoting this, linked to it": "Märkus: päevikukanne, mis seda tsiteerib ja on sellega seotud",
   Notes: "Märkused",
-  "Nothing answered yet": "Vastatud palveid veel pole",
+  "No answers marked yet": "Vastatud palveid veel pole",
   "Nothing here.": "Siin midagi pole.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "Ei KJV ega leksikon leia midagi „{q}” jaoks.",
   "Nothing in the help matches “{q}”. Ask can look further.": "Abis ei leita midagi „{q}“ jaoks. Küsimine suudab kaugemale otsida.",
@@ -1207,8 +1207,8 @@ const et: Record<keyof typeof en, Entry> = {
   "Whole journal": "Kogu päevik",
   "Whole words only": "Ainult terved sõnad",
   Window: "Aken",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "Kui „Otsi mu kogust“ on sees, saab vestlus lõigu kohta toetuda ka sinu sellele seotud päevikukirjedele: sinu palved, märkused ja jutlused. Need saadetakse koos sinu küsimustega tehisintellektile (Anthropic, OpenAI või Google).",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "Kui „Otsi mu kogust“ on sees, saab vestlus lõigu kohta toetuda ka sinu sellele seotud päevikukirjedele: sinu palved, märkused ja jutlused. Need saadetakse koos sinu küsimustega tehisintellektile (Anthropic, OpenAI, GitHub või Google).",
   "With it and {names} in your library, compare them here.": "Kui see ja {names} on sinu kogus, saad neid siin võrrelda.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Koos õigekirjaga, kontrollib Harper selles arvutis: sinine alljoon, klõps annab selgituse.",
@@ -1507,8 +1507,8 @@ const et: Record<keyof typeof en, Entry> = {
     "KJV on ametlikult selle redaktsioon: tõlkijate reeglid käskisid seda järgida ja muuta ainult seal, kus originaal nõudis.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Katoliiklik inglise Uus Testament Vulgatast; tõlkijad laenasid mõned selle sõnad.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "Katoliiklik rivaal, ent tõlkijad pidasid sellega nõu ja võtsid mõned selle ladinapärased sõnad.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "Katoliiklik tõlge, ent tõlkijad pidasid sellega nõu ja võtsid mõned selle ladinapärased sõnad.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Challoneri 1750. aasta redaktsioon Douay-Rheimsist.",
   "The KJV kept": "KJV säilitatud",
   "Its Hebrew and Greek kept, its English brought up to date": "Selle heebrea ja kreeka tekst säilitatud, inglise keel ajakohastatud",

@@ -428,7 +428,7 @@ const te: Record<keyof typeof en, Entry> = {
   Grey: "బూడిద",
   Group: "సమూహం",
   Gujarati: "గుజరాతీ",
-  Haitian: "హైతియన్",
+  "Haitian Creole": "హైతియన్",
   "Has the Apocrypha (hover for which)": "అపోక్రిఫా ఉంది (ఏవో చూడటానికి హోవర్ చేయండి)",
   Heading: "శీర్షిక",
   Hebrew: "హీబ్రూ",
@@ -681,7 +681,7 @@ const te: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "గమనిక: ఈ వచనాలపై డైరీ నమోదు (N)",
   "Note: a journal entry quoting this, linked to it": "గమనిక: దీనిని ఉదహరిస్తూ దీనికి ముడిపెట్టిన డైరీ నమోదు",
   Notes: "గమనికలు",
-  "Nothing answered yet": "ఇంకా దేనికీ జవాబు రాలేదు",
+  "No answers marked yet": "ఇంకా దేనికీ జవాబు రాలేదు",
   "Nothing here.": "ఇక్కడ ఏమీ లేదు.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "KJVలోనూ శబ్దకోశంలోనూ “{q}”కు ఏమీ సరిపోలలేదు.",
   "Nothing in the help matches “{q}”. Ask can look further.": "సహాయంలో “{q}”కు ఏదీ సరిపోలలేదు. అడగండి ద్వారా మరింత వెతకవచ్చు.",
@@ -1184,8 +1184,8 @@ const te: Record<keyof typeof en, Entry> = {
   "Whole journal": "మొత్తం డైరీ",
   "Whole words only": "పూర్తి పదాలు మాత్రమే",
   Window: "విండో",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "నా లైబ్రరీలో శోధించు ఆన్ ఉంటే, భాగం గురించిన చాట్ దానికి ముడిపెట్టిన మీ డైరీ నమోదులను కూడా ఉపయోగించగలదు: మీ ప్రార్థనలు, గమనికలు, ప్రసంగాలు. మీ ప్రశ్నలతో పాటు అవి AI (Anthropic, OpenAI లేదా Google) కి వెళ్తాయి.",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "నా లైబ్రరీలో శోధించు ఆన్ ఉంటే, భాగం గురించిన చాట్ దానికి ముడిపెట్టిన మీ డైరీ నమోదులను కూడా ఉపయోగించగలదు: మీ ప్రార్థనలు, గమనికలు, ప్రసంగాలు. మీ ప్రశ్నలతో పాటు అవి AI (Anthropic, OpenAI, GitHub లేదా Google) కి వెళ్తాయి.",
   "With it and {names} in your library, compare them here.": "మీ లైబ్రరీలో అది, {names} ఉన్నందున వాటిని ఇక్కడ పోల్చండి.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "స్పెల్లింగ్‌తో కలిపి, ఈ PCలో Harper ద్వారా: నీలి రేఖ, క్లిక్ చేస్తే వివరణ.",
@@ -1483,8 +1483,8 @@ const te: Record<keyof typeof en, Entry> = {
     "KJV అధికారికంగా దీని సవరణ: దీనిని అనుసరించి, మూలం కోరినప్పుడు మాత్రమే మార్చాలని అనువాదకుల నియమాలు చెప్పాయి.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Vulgate నుండి క్యాథలిక్ ఇంగ్లీషు కొత్త నిబంధన; అనువాదకులు దీని కొన్ని పదాలను అరువు తీసుకున్నారు.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "క్యాథలిక్ ప్రత్యర్థి అయినా, అనువాదకులు దీనిని చూసి, లాటిన్ నుండి వచ్చిన దీని కొన్ని పదాలను తీసుకున్నారు.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "క్యాథలిక్ అనువాదం అయినా, అనువాదకులు దీనిని చూసి, లాటిన్ నుండి వచ్చిన దీని కొన్ని పదాలను తీసుకున్నారు.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Douay-Rheims కు Challoner 1750 లో చేసిన సవరణ.",
   "The KJV kept": "KJV నిలుపుకున్నవి",
   "Its Hebrew and Greek kept, its English brought up to date": "దాని హీబ్రూ, గ్రీకు నిలుపబడ్డాయి; దాని ఇంగ్లీషు ఆధునీకరించబడింది",

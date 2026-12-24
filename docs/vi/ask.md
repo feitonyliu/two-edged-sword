@@ -2,7 +2,7 @@
 
 # Hỏi
 
-Hỏi trả lời các câu hỏi về bất cứ thứ gì bạn đang xem: một phân đoạn, một từ, kết quả tìm kiếm, một mục nhật ký hoặc một cuốn sách. Nó trả lời dựa trên chính các sách chú giải, từ điển nguyên ngữ và từ điển của bạn, và nêu tên nguồn.
+Hỏi trả lời các câu hỏi về bất cứ thứ gì bạn đang xem: một phân đoạn, một từ, kết quả tìm kiếm, một mục nhật ký hoặc một cuốn sách. Nó trả lời dựa trên chính các sách chú giải, từ điển nguyên ngữ và từ điển của bạn, và nêu tên nguồn. Nó trả lời theo cách hiểu Ngũ Tuần về đức tin Cơ Đốc lịch sử, và trình bày các quan điểm khác một cách công bằng.
 
 - Các cuộc trò chuyện được lưu trên máy tính của bạn: tìm chúng dưới **Gần đây** trên bất kỳ khung Hỏi nào. Mở một cuộc trò chuyện sẽ đưa bạn về nơi nó bắt đầu.
 - **Thêm vào nhật ký**, dưới một câu trả lời, lưu câu trả lời đó thành một mục nhật ký mới.

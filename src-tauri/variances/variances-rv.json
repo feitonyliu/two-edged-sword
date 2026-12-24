@@ -1342,7 +1342,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Jesus\" becomes \"he\"; doesn't have \"eat\"",
-   "note": "The Textus Receptus has \"Jesus\" and phagete (eat); Sinaiticus and Vaticanus lack both. The words of institution are otherwise the same."
+   "note": "The Textus Receptus has \"Jesus\" and phagete (eat); Vaticanus has neither, and Sinaiticus only \"Jesus\". The words of institution are otherwise the same."
   },
   {
    "book": 41,
@@ -1675,7 +1675,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Verse not in its text",
-   "note": "The RV leaves this verse out with the critical Greek text, which follows Sinaiticus and Vaticanus; it is in the Byzantine majority and the Textus Receptus."
+   "note": "The RV leaves this verse out with the critical Greek text, which follows Sinaiticus and Vaticanus; it is in Bezae and the Textus Receptus but not in the Byzantine majority."
   },
   {
    "book": 42,
@@ -1774,7 +1774,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"praising and\" and the closing \"Amen\"",
-   "note": "Both are in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus."
+   "note": "Both are in the Byzantine text and the Textus Receptus but not in Sinaiticus; Vaticanus has \"Amen\" only."
   },
   {
    "book": 43,
@@ -2557,7 +2557,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"our Lord\" after \"Christ Jesus\"",
-   "note": "\"Our Lord\" is in the Textus Receptus but not in Sinaiticus, Vaticanus and other early witnesses. Christ's lordship is stated throughout the chapter (6:23)."
+   "note": "\"Our Lord\" is in Sinaiticus and the Textus Receptus but not in P46, Alexandrinus or Vaticanus. Christ's lordship is stated throughout the chapter (6:23)."
   },
   {
    "book": 45,
@@ -2665,7 +2665,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have the closing \"Amen\"",
-   "note": "\"Amen\" is in the Byzantine text and Textus Receptus but not in the early Alexandrian manuscripts."
+   "note": "\"Amen\" is in the Textus Receptus but not in the early Alexandrian manuscripts or the Byzantine text."
   },
   {
    "book": 45,

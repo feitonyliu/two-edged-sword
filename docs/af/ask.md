@@ -2,7 +2,7 @@
 
 # Vra
 
-Vra beantwoord vrae oor wat jy ook al na kyk: 'n teksgedeelte, 'n woord, soekresultate, 'n joernaalinskrywing of 'n boek. Dit antwoord uit jou eie kommentare, leksikons en woordeboeke, en noem sy bronne.
+Vra beantwoord vrae oor wat jy ook al na kyk: 'n teksgedeelte, 'n woord, soekresultate, 'n joernaalinskrywing of 'n boek. Dit antwoord uit jou eie kommentare, leksikons en woordeboeke, en noem sy bronne. Dit antwoord vanuit 'n Pinksterverstaan van die historiese Christelike geloof, en beskryf ander sienings regverdig.
 
 - Geselsies bly op jou rekenaar: vind hulle onder **Onlangse** op enige Vra-paneel. As jy een oopmaak, neem dit jou terug na waar dit begin het.
 - **Voeg by joernaal**, onder 'n antwoord, stoor dit as 'n nuwe joernaalinskrywing.

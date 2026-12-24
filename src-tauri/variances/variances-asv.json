@@ -1504,7 +1504,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Jesus\" becomes \"he\"; doesn't have \"eat\"",
-   "note": "The Textus Receptus has \"Jesus\" and phagete (eat); Sinaiticus and Vaticanus lack both. The words of institution are otherwise the same."
+   "note": "The Textus Receptus has \"Jesus\" and phagete (eat); Vaticanus has neither, and Sinaiticus only \"Jesus\". The words of institution are otherwise the same."
   },
   {
    "book": 41,
@@ -1927,7 +1927,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"praising and\" and the closing \"Amen\"",
-   "note": "Both are in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus."
+   "note": "Both are in the Byzantine text and the Textus Receptus but not in Sinaiticus; Vaticanus has \"Amen\" only."
   },
   {
    "book": 43,

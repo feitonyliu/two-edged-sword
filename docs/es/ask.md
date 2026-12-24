@@ -2,7 +2,7 @@
 
 # Preguntas
 
-Preguntas responde preguntas sobre lo que estés mirando: un pasaje, una palabra, resultados de búsqueda, una entrada del diario o un libro. Responde a partir de tus propios comentarios, léxicos y diccionarios, y nombra sus fuentes.
+Preguntas responde preguntas sobre lo que estés mirando: un pasaje, una palabra, resultados de búsqueda, una entrada del diario o un libro. Responde a partir de tus propios comentarios, léxicos y diccionarios, y nombra sus fuentes. Responde desde una comprensión pentecostal de la fe cristiana histórica y describe otras posturas con justicia.
 
 - Los chats se quedan en tu equipo: los encuentras en **Recientes** en cualquier panel de Preguntas. Al abrir uno vuelves a donde empezó.
 - **Añadir al diario**, bajo una respuesta, la guarda como una entrada nueva del diario.

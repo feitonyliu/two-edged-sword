@@ -2,7 +2,7 @@
 
 # Fråga
 
-Fråga svarar på frågor om det du tittar på: ett avsnitt, ett ord, sökresultat, en dagboksanteckning eller en bok. Den svarar ur dina egna kommentarer, lexikon och ordböcker, och anger sina källor.
+Fråga svarar på frågor om det du tittar på: ett avsnitt, ett ord, sökresultat, en dagboksanteckning eller en bok. Den svarar ur dina egna kommentarer, lexikon och ordböcker, och anger sina källor. Den svarar utifrån en pentekostal förståelse av den historiska kristna tron och beskriver andra synsätt rättvist.
 
 - Chattarna stannar på din dator: du hittar dem under **Senast** på varje Fråga-panel. Öppnar du en kommer du tillbaka dit den började.
 - **Lägg till i dagboken**, under ett svar, sparar det som en ny dagboksanteckning.

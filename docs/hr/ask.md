@@ -2,7 +2,7 @@
 
 # Pitaj
 
-Pitaj odgovara na pitanja o onome što gledaš: odlomku, riječi, rezultatima pretrage, unosu u dnevniku ili knjizi. Odgovara iz tvojih vlastitih komentara, leksikona i rječnika i navodi svoje izvore.
+Pitaj odgovara na pitanja o onome što gledaš: odlomku, riječi, rezultatima pretrage, unosu u dnevniku ili knjizi. Odgovara iz tvojih vlastitih komentara, leksikona i rječnika i navodi svoje izvore. Odgovara iz pentekostnog razumijevanja povijesne kršćanske vjere i pošteno opisuje druga gledišta.
 
 - Razgovori ostaju na tvom računalu: pronađi ih pod **Nedavno** na bilo kojoj ploči Pitaj. Otvaranje jednog vraća te tamo gdje je počeo.
 - **Dodaj u dnevnik**, ispod odgovora, sprema ga kao novi unos u dnevniku.

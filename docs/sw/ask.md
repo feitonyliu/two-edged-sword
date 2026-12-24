@@ -2,7 +2,7 @@
 
 # Uliza
 
-Uliza hujibu maswali kuhusu chochote unachokitazama: kifungu, neno, matokeo ya utafutaji, ingizo la shajara au kitabu. Hujibu kutoka kwa fafanuzi, kamusi za lugha na kamusi zako mwenyewe, na hutaja vyanzo vyake.
+Uliza hujibu maswali kuhusu chochote unachokitazama: kifungu, neno, matokeo ya utafutaji, ingizo la shajara au kitabu. Hujibu kutoka kwa fafanuzi, kamusi za lugha na kamusi zako mwenyewe, na hutaja vyanzo vyake. Hujibu kwa uelewa wa Kipentekoste wa imani ya kihistoria ya Kikristo, na hueleza mitazamo mingine kwa haki.
 
 - Mazungumzo hubaki kwenye kompyuta yako: yapate chini ya **Hivi karibuni** katika paneli yoyote ya Uliza. Kufungua mojawapo hukurudisha mahali yalipoanzia.
 - **Ongeza kwenye shajara**, chini ya jibu, hulihifadhi kama ingizo jipya la shajara.

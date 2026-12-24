@@ -2,7 +2,7 @@
 
 # Perguntas
 
-Perguntas responde a perguntas sobre o que você estiver vendo: uma passagem, uma palavra, resultados de pesquisa, uma entrada do diário ou um livro. Responde a partir dos seus próprios comentários, léxicos e dicionários, e cita as fontes.
+Perguntas responde a perguntas sobre o que você estiver vendo: uma passagem, uma palavra, resultados de pesquisa, uma entrada do diário ou um livro. Responde a partir dos seus próprios comentários, léxicos e dicionários, e cita as fontes. Responde a partir de uma compreensão pentecostal da fé cristã histórica e descreve outras posições com justiça.
 
 - As conversas ficam no seu computador: encontre-as em **Recentes** em qualquer painel de Perguntas. Abrir uma leva você de volta ao lugar onde ela começou.
 - **Adicionar ao diário**, sob uma resposta, a salva como uma nova entrada do diário.

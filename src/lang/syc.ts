@@ -429,7 +429,7 @@ const syc: Record<keyof typeof en, Entry> = {
   Grey: "ܩܛܡܢܝܐ",
   Group: "ܟܢܘܫ ܠܦܘܬ",
   Gujarati: "ܓܘܓܪܬܝܐ",
-  Haitian: "ܗܝܛܝܐ",
+  "Haitian Creole": "ܗܝܛܝܐ",
   "Has the Apocrypha (hover for which)": "ܐܝܬ ܒܗ ܐܦܝܟܪܦܐ (ܩܘܡ ܥܠܘܗܝ ܠܡܕܥ ܐܝܠܝܢ)",
   Heading: "ܪܝܫܐ",
   Hebrew: "ܥܒܪܝܐ",
@@ -683,7 +683,7 @@ const syc: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "ܥܘܗܕܢܐ: ܟܬܝܒܬܐ ܒܟܬܒܐ ܕܝܘܡܬܐ ܥܠ ܗܠܝܢ ܦܣܘ̈ܩܐ (N)",
   "Note: a journal entry quoting this, linked to it": "ܥܘܗܕܢܐ: ܟܬܝܒܬܐ ܒܟܬܒܐ ܕܝܘܡܬܐ ܕܡܝܬܝܐ ܗܕܐ، ܐܣܝܪܐ ܠܗ̇",
   Notes: "ܥܘܗ̈ܕܢܐ",
-  "Nothing answered yet": "ܥܕܟܝܠ ܡܕܡ ܠܐ ܐܬܥܢܝ",
+  "No answers marked yet": "ܥܕܟܝܠ ܡܕܡ ܠܐ ܐܬܥܢܝ",
   "Nothing here.": "ܠܝܬ ܡܕܡ ܗܪܟܐ.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "ܠܝܬ ܡܕܡ ܒKJV ܐܘ ܒܠܟܣܝܩܘܢ ܕܫܘܐ ܠ“{q}”.",
   "Nothing in the help matches “{q}”. Ask can look further.": "ܠܝܬ ܡܕܡ ܒܥܘܕܪܢܐ ܕܫܘܐ ܠ“{q}”. ܫܐܠ ܡܫܟܚ ܕܢܒܨܐ ܝܬܝܪ.",
@@ -1186,8 +1186,8 @@ const syc: Record<keyof typeof en, Entry> = {
   "Whole journal": "ܟܠܗ ܟܬܒܐ ܕܝܘܡܬܐ",
   "Whole words only": "ܡ̈ܠܐ ܫܠܡ̈ܬܐ ܒܠܚܘܕ",
   Window: "ܟܘܬܐ",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "ܟܕ ܒܨܝ ܒܒܝܬ ܟܬ̈ܒܝ ܦܬܝܚ، ܡܡܠܠܐ ܥܠ ܡܢܬܐ ܡܫܟܚ ܐܦ ܕܢܬܬܡܟ ܥܠ ܟܬܝ̈ܒܬܐ ܕܟܬܒܐ ܕܝܘܡܬܟ ܕܐܣܝܪ̈ܢ ܠܗ̇: ܨܠܘ̈ܬܟ، ܥܘܗ̈ܕܢܝܟ ܘܡܐܡܪ̈ܝܟ. ܡܫܬܕܪ̈ܢ ܠܗܘܢܐ ܐܘܡܢܝܐ (Anthropic، OpenAI ܐܘ Google) ܥܡ ܫܘ̈ܐܠܝܟ.",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "ܟܕ ܒܨܝ ܒܒܝܬ ܟܬ̈ܒܝ ܦܬܝܚ، ܡܡܠܠܐ ܥܠ ܡܢܬܐ ܡܫܟܚ ܐܦ ܕܢܬܬܡܟ ܥܠ ܟܬܝ̈ܒܬܐ ܕܟܬܒܐ ܕܝܘܡܬܟ ܕܐܣܝܪ̈ܢ ܠܗ̇: ܨܠܘ̈ܬܟ، ܥܘܗ̈ܕܢܝܟ ܘܡܐܡܪ̈ܝܟ. ܡܫܬܕܪ̈ܢ ܠܗܘܢܐ ܐܘܡܢܝܐ (Anthropic، OpenAI، GitHub ܐܘ Google) ܥܡ ܫܘ̈ܐܠܝܟ.",
   "With it and {names} in your library, compare them here.": "ܡܐ ܕܗܘ ܘ{names} ܐܝܬ ܒܒܝܬ ܟܬ̈ܒܝܟ، ܦܚܡ ܐܢܘܢ ܗܪܟܐ.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "ܥܡ ܟܬܝܒܘܬ ܐܬܘ̈ܬܐ، ܒܝܕ Harper، ܥܠ ܗܢܐ PC: ܣܪܛܐ ܬܟܠܬܢܝܐ ܬܚܝܬ، ܘܢܩܫܐ ܡܦܫܩ ܠܗ.",
@@ -1485,8 +1485,8 @@ const syc: Record<keyof typeof en, Entry> = {
     "KJV ܒܡܠܬܐ ܗܝ ܬܘܩܢܐ ܕܝܠܗ: ܢܡܘܣܐ ܕܡܬܪܓܡܢܐ ܐܡܪܘ ܠܗܘܢ ܕܢܐܙܠܘܢ ܒܬܪܗ ܘܠܐ ܢܫܢܘܢ ܐܠܐ ܒܐܬܪܐ ܕܩܕܡܝܬܐ ܒܥܝܐ.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "ܕܝܬܩܐ ܚܕܬܐ ܐܢܓܠܝܬܐ ܩܬܘܠܝܩܝܬܐ ܡܢ Vulgate، ܡܬܪ̈ܓܡܢܐ ܢܣܒܘ ܡܢ ܡ̈ܠܝܗ̇.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "ܚܪܝܦܐ ܩܬܘܠܝܩܝܐ، ܐܠܐ ܡܬܪܓܡܢܐ ܒܚܪܘ ܒܗ ܘܢܣܒܘ ܡܢܗ ܡܠܐ ܕܠܛܝܢܝܐ.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "ܡܦܩܬܐ ܩܬܘܠܝܩܝܬܐ، ܐܠܐ ܡܬܪܓܡܢܐ ܒܚܪܘ ܒܗ ܘܢܣܒܘ ܡܢܗ ܡܠܐ ܕܠܛܝܢܝܐ.",
   "Challoner's 1750 revision of the Douay-Rheims.": "ܬܘܩܢܐ ܕChalloner ܕܫܢܬ 1750 ܕDouay-Rheims.",
   "The KJV kept": "KJV ܕܐܬܢܛܪܬ",
   "Its Hebrew and Greek kept, its English brought up to date": "ܥܒܪܝܐ ܘܝܘܢܝܐ ܕܝܠܗ ܐܬܢܛܪܘ، ܘܐܢܓܠܝܐ ܕܝܠܗ ܐܬܚܕܬ ܠܙܒܢܐ ܕܗܫܐ",

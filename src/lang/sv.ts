@@ -436,7 +436,7 @@ const sv: Record<keyof typeof en, Entry> = {
   Grey: "Grå",
   Group: "Grupp",
   Gujarati: "Gujarati",
-  Haitian: "Haitiska",
+  "Haitian Creole": "Haitiska",
   "Has the Apocrypha (hover for which)": "Har apokryferna (håll musen över för vilka)",
   Heading: "Rubrik",
   Hebrew: "Hebreiska",
@@ -694,7 +694,7 @@ const sv: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Notera: en anteckning om dessa verser (N)",
   "Note: a journal entry quoting this, linked to it": "Notera: en anteckning som citerar detta, kopplad till det",
   Notes: "Noteringar",
-  "Nothing answered yet": "Inget besvarat än",
+  "No answers marked yet": "Inget besvarat än",
   "Nothing here.": "Inget här.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "Inget i KJV eller lexikonet matchar “{q}”.",
   "Nothing in the help matches “{q}”. Ask can look further.": "Inget i hjälpen matchar “{q}”. Ask kan söka vidare.",
@@ -1205,8 +1205,8 @@ const sv: Record<keyof typeof en, Entry> = {
   "Whole journal": "Hela dagboken",
   "Whole words only": "Endast hela ord",
   Window: "Fönster",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "Med Sök i mitt bibliotek påslaget kan en chatt om en passage också hämta från dina dagboksanteckningar som är kopplade till den: dina böner, noteringar och predikningar. De skickas till AI:n (Anthropic, OpenAI eller Google) tillsammans med dina frågor.",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "Med Sök i mitt bibliotek påslaget kan en chatt om en passage också hämta från dina dagboksanteckningar som är kopplade till den: dina böner, noteringar och predikningar. De skickas till AI:n (Anthropic, OpenAI, GitHub eller Google) tillsammans med dina frågor.",
   "With it and {names} in your library, compare them here.": "Med den och {names} i ditt bibliotek kan du jämföra dem här.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Med stavningskontroll från Harper på den här datorn: en blå understrykning, och ett klick förklarar den.",
@@ -1506,8 +1506,8 @@ const sv: Record<keyof typeof en, Entry> = {
     "KJV är formellt en revidering av den: översättarnas regler sade att de skulle följa den och ändra den bara där originalet krävde det.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Det katolska engelska Nya testamentet efter Vulgata; översättarna lånade en del av dess ord.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "En katolsk rival, men översättarna rådfrågade den och tog en del av dess latinska ord.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "En katolsk översättning, men översättarna rådfrågade den och tog en del av dess latinska ord.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Challoners revidering från 1750 av Douay-Rheims.",
   "The KJV kept": "KJV bevarad",
   "Its Hebrew and Greek kept, its English brought up to date": "Dess hebreiska och grekiska bevarade, dess engelska uppdaterad",

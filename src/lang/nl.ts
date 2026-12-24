@@ -437,7 +437,7 @@ const nl: Record<keyof typeof en, Entry> = {
   Grey: "Grijs",
   Group: "Groep",
   Gujarati: "Gujarati",
-  Haitian: "Haïtiaans",
+  "Haitian Creole": "Haïtiaans",
   "Has the Apocrypha (hover for which)": "Bevat de Apocriefen (beweeg erover om welke te zien)",
   Heading: "Kop",
   Hebrew: "Hebreeuws",
@@ -697,7 +697,7 @@ const nl: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Notitie: een dagboekitem over deze versen (N)",
   "Note: a journal entry quoting this, linked to it": "Notitie: een dagboekitem dat dit citeert, eraan gekoppeld",
   Notes: "Notities",
-  "Nothing answered yet": "Nog niets beantwoord",
+  "No answers marked yet": "Nog niets beantwoord",
   "Nothing here.": "Niets hier.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "Niets in de KJV of het lexicon komt overeen met “{q}”.",
   "Nothing in the help matches “{q}”. Ask can look further.": "Niets in de help komt overeen met “{q}”. Ask kan verder zoeken.",
@@ -1214,8 +1214,8 @@ const nl: Record<keyof typeof en, Entry> = {
   "Whole journal": "Hele dagboek",
   "Whole words only": "Alleen hele woorden",
   Window: "Venster",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "Als ‘Mijn bibliotheek doorzoeken’ aanstaat, kan een chat over een passage ook gebruikmaken van uw dagboekitems die eraan gekoppeld zijn: uw gebeden, notities en preken. Samen met uw vragen gaan ze naar de AI (Anthropic, OpenAI of Google).",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "Als ‘Mijn bibliotheek doorzoeken’ aanstaat, kan een chat over een passage ook gebruikmaken van uw dagboekitems die eraan gekoppeld zijn: uw gebeden, notities en preken. Samen met uw vragen gaan ze naar de AI (Anthropic, OpenAI, GitHub of Google).",
   "With it and {names} in your library, compare them here.": "Met deze en {names} in uw bibliotheek kunt u ze hier vergelijken.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Met spellingcontrole door Harper op deze pc: een blauwe onderstreping, en een klik legt het uit.",
@@ -1517,8 +1517,8 @@ const nl: Record<keyof typeof en, Entry> = {
     "De KJV is formeel een herziening ervan: de regels van de vertalers schreven voor hem te volgen en alleen te wijzigen waar de grondtekst dat vereiste.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Het katholieke Engelse Nieuwe Testament uit de Vulgaat; de vertalers namen enkele van zijn woorden over.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "Een katholieke concurrent, maar de vertalers raadpleegden hem en namen enkele van zijn van het Latijn afgeleide woorden over.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "Een katholieke vertaling, maar de vertalers raadpleegden haar en namen enkele van haar van het Latijn afgeleide woorden over.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Challoners herziening uit 1750 van de Douay-Rheims.",
   "The KJV kept": "De KJV bleef",
   "Its Hebrew and Greek kept, its English brought up to date": "Hebreeuws en Grieks behouden, het Engels bijgewerkt",

@@ -480,7 +480,7 @@ export function SettingsScreen() {
             <Row
               label={t("Include my journal")}
               hint={t(
-                "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.",
+                "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.",
               )}
             >
               <Switch on={s.askJournal} onChange={(v) => app.set({ askJournal: v })} />

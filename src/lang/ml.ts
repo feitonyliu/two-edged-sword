@@ -434,7 +434,7 @@ const ml: Record<keyof typeof en, Entry> = {
   Grey: "ചാരം",
   Group: "ഗ്രൂപ്പ്",
   Gujarati: "ഗുജറാത്തി",
-  Haitian: "ഹൈതിയൻ",
+  "Haitian Creole": "ഹൈതിയൻ",
   "Has the Apocrypha (hover for which)": "അപ്പോക്രിഫ ഉണ്ട് (ഏതൊക്കെയെന്ന് കാണാൻ മൗസ് വയ്ക്കുക)",
   Heading: "തലക്കെട്ട്",
   Hebrew: "ഹീബ്രൂ",
@@ -693,7 +693,7 @@ const ml: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "കുറിപ്പ്: ഈ വാക്യങ്ങളെക്കുറിച്ച് ഒരു ദിനക്കുറിപ്പ് എൻട്രി (N)",
   "Note: a journal entry quoting this, linked to it": "കുറിപ്പ്: ഇത് ഉദ്ധരിക്കുന്ന, ഇതുമായി ബന്ധിപ്പിച്ച ഒരു ദിനക്കുറിപ്പ് എൻട്രി",
   Notes: "കുറിപ്പുകൾ",
-  "Nothing answered yet": "ഇതുവരെ ഒന്നിനും ഉത്തരം ലഭിച്ചിട്ടില്ല",
+  "No answers marked yet": "ഇതുവരെ ഒന്നിനും ഉത്തരം ലഭിച്ചിട്ടില്ല",
   "Nothing here.": "ഇവിടെ ഒന്നുമില്ല.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "KJV-യിലോ ശബ്ദകോശത്തിലോ “{q}”-മായി പൊരുത്തപ്പെടുന്നത് ഒന്നുമില്ല.",
   "Nothing in the help matches “{q}”. Ask can look further.": "സഹായത്തിൽ “{q}”-മായി യോജിക്കുന്നതൊന്നുമില്ല. 'ചോദിക്കുക' വഴി കൂടുതൽ അന്വേഷിക്കാം.",
@@ -1205,8 +1205,8 @@ const ml: Record<keyof typeof en, Entry> = {
   "Whole journal": "മുഴുവൻ ദിനക്കുറിപ്പും",
   "Whole words only": "മുഴുവൻ പദങ്ങൾ മാത്രം",
   Window: "ജാലകം",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "'എന്റെ ലൈബ്രറി തിരയുക' ഓണായിരിക്കുമ്പോൾ, ഒരു ഭാഗത്തെക്കുറിച്ചുള്ള സംഭാഷണത്തിന് അതുമായി ബന്ധിപ്പിച്ച നിങ്ങളുടെ ദിനക്കുറിപ്പ് എൻട്രികളും ഉപയോഗിക്കാം: നിങ്ങളുടെ പ്രാർത്ഥനകളും കുറിപ്പുകളും പ്രസംഗങ്ങളും. നിങ്ങളുടെ ചോദ്യങ്ങളോടൊപ്പം അവ AI-ക്ക് (Anthropic, OpenAI അല്ലെങ്കിൽ Google) അയയ്ക്കും.",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "'എന്റെ ലൈബ്രറി തിരയുക' ഓണായിരിക്കുമ്പോൾ, ഒരു ഭാഗത്തെക്കുറിച്ചുള്ള സംഭാഷണത്തിന് അതുമായി ബന്ധിപ്പിച്ച നിങ്ങളുടെ ദിനക്കുറിപ്പ് എൻട്രികളും ഉപയോഗിക്കാം: നിങ്ങളുടെ പ്രാർത്ഥനകളും കുറിപ്പുകളും പ്രസംഗങ്ങളും. നിങ്ങളുടെ ചോദ്യങ്ങളോടൊപ്പം അവ AI-ക്ക് (Anthropic, OpenAI, GitHub അല്ലെങ്കിൽ Google) അയയ്ക്കും.",
   "With it and {names} in your library, compare them here.": "ഇതും {names}-ഉം നിങ്ങളുടെ ലൈബ്രറിയിൽ ഉള്ളതിനാൽ, അവ ഇവിടെ താരതമ്യം ചെയ്യുക.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "അക്ഷരത്തെറ്റിനൊപ്പം, ഈ കമ്പ്യൂട്ടറിൽ Harper പരിശോധിക്കുന്നു: നീല അടിവര, ക്ലിക്ക് ചെയ്താൽ വിശദീകരണം.",
@@ -1504,8 +1504,8 @@ const ml: Record<keyof typeof en, Entry> = {
     "KJV ഔപചാരികമായി ഇതിന്റെ ഒരു പരിഷ്കരണമാണ്: ഇതിനെ പിന്തുടരാനും മൂലത്തിനു ആവശ്യമുള്ളിടത്തു മാത്രം മാറ്റാനും വിവർത്തകരുടെ നിയമങ്ങൾ നിർദേശിച്ചു.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Vulgate ൽനിന്നുള്ള കത്തോലിക്കാ ഇംഗ്ലീഷ് പുതിയ നിയമം; വിവർത്തകർ ഇതിലെ ചില വാക്കുകൾ കടമെടുത്തു.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "ഒരു കത്തോലിക്കാ എതിരാളി, എങ്കിലും വിവർത്തകർ ഇതു പരിശോധിക്കുകയും ലാറ്റിനിൽനിന്നുള്ള ചില വാക്കുകൾ സ്വീകരിക്കുകയും ചെയ്തു.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "ഒരു കത്തോലിക്കാ വിവർത്തനം, എങ്കിലും വിവർത്തകർ ഇതു പരിശോധിക്കുകയും ലാറ്റിനിൽനിന്നുള്ള ചില വാക്കുകൾ സ്വീകരിക്കുകയും ചെയ്തു.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Douay-Rheims ന്റെ Challoner ന്റെ 1750 ലെ പരിഷ്കരണം.",
   "The KJV kept": "KJV നിലനിർത്തിയത്",
   "Its Hebrew and Greek kept, its English brought up to date": "അതിന്റെ എബ്രായയും ഗ്രീക്കും നിലനിർത്തി, ഇംഗ്ലീഷ് കാലികമാക്കി",

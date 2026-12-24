@@ -438,7 +438,7 @@ const sk: Record<keyof typeof en, Entry> = {
   Grey: "Sivá",
   Group: "Skupina",
   Gujarati: "gudžarátčina",
-  Haitian: "haitská kreolčina",
+  "Haitian Creole": "haitská kreolčina",
   "Has the Apocrypha (hover for which)": "Obsahuje Apokryfy (prejdením myšou zistíš ktoré)",
   Heading: "Nadpis",
   Hebrew: "hebrejčina",
@@ -703,7 +703,7 @@ const sk: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Poznámka: záznam v denníku k týmto veršom (N)",
   "Note: a journal entry quoting this, linked to it": "Poznámka: záznam v denníku, ktorý cituje toto a je s tým prepojený",
   Notes: "Poznámky",
-  "Nothing answered yet": "Zatiaľ nič nebolo vyslyšané",
+  "No answers marked yet": "Zatiaľ nič nebolo vyslyšané",
   "Nothing here.": "Tu nič nie je.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "V KJV ani v lexikóne sa nič nezhoduje s „{q}“.",
   "Nothing in the help matches “{q}”. Ask can look further.": "V pomôcke sa nič nezhoduje s „{q}“. Funkcia Opýtať sa môže hľadať ďalej.",
@@ -1223,8 +1223,8 @@ const sk: Record<keyof typeof en, Entry> = {
   "Whole journal": "Celý denník",
   "Whole words only": "Len celé slová",
   Window: "Okno",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "Ak máš zapnuté „Prehľadávať moju knižnicu“, chat o pasáži môže využiť aj záznamy v denníku, ktoré sú s ňou prepojené: tvoje modlitby, poznámky aj kázne. Spolu s tvojimi otázkami sa posielajú do AI (Anthropic, OpenAI alebo Google).",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "Ak máš zapnuté „Prehľadávať moju knižnicu“, chat o pasáži môže využiť aj záznamy v denníku, ktoré sú s ňou prepojené: tvoje modlitby, poznámky aj kázne. Spolu s tvojimi otázkami sa posielajú do AI (Anthropic, OpenAI, GitHub alebo Google).",
   "With it and {names} in your library, compare them here.": "Máš ju spolu s {names} v knižnici — porovnaj ich tu.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Vrátane pravopisu, od Harper, na tomto počítači: modré podčiarknutie a kliknutie ti vysvetlí prečo.",
@@ -1573,8 +1573,8 @@ const sk: Record<keyof typeof en, Entry> = {
     "KJV je formálne jej revíziou: pravidlá prekladateľov im prikazovali nasledovať ju a meniť len tam, kde to vyžadoval originál.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Katolícky anglický Nový zákon z Vulgate; prekladatelia si požičali niektoré jeho slová.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "Katolícky rival, no prekladatelia doň nazerali a prevzali niektoré jeho slová latinského pôvodu.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "Katolícky preklad, no prekladatelia doň nazerali a prevzali niektoré jeho slová latinského pôvodu.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Challonerova revízia Douay-Rheims z roku 1750.",
   "The KJV kept": "KJV zachovaná",
   "Its Hebrew and Greek kept, its English brought up to date": "Jej hebrejčina a gréčtina zachované, jej angličtina aktualizovaná",

@@ -2206,7 +2206,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"the Lord your\" and \"him shall ye hear\"",
-   "note": "Both are in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus. The prophecy of a prophet like Moses (Deuteronomy 18:15) is kept."
+   "note": "Both are in the Textus Receptus but not in Sinaiticus or Vaticanus; the Byzantine text has the first only. The prophecy of a prophet like Moses (Deuteronomy 18:15) is kept."
   },
   {
    "book": 44,
@@ -2683,7 +2683,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Twice \"Lord Jesus Christ\" becomes \"Lord Jesus\"",
-   "note": "\"Christ\" is in the Byzantine text and the Textus Receptus but not in Papyrus 46, Sinaiticus, Vaticanus or Alexandrinus."
+   "note": "The Byzantine text and the Textus Receptus have \"Christ\" twice; Vaticanus and Alexandrinus don't have it, and Papyrus 46 and Sinaiticus have it only the first time."
   },
   {
    "book": 46,

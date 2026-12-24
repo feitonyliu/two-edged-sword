@@ -426,7 +426,7 @@ const am: Record<keyof typeof en, Entry> = {
   Grey: "ግራጫ",
   Group: "ቡድን",
   Gujarati: "ጉጃራቲኛ",
-  Haitian: "ሀይቲያውኛ",
+  "Haitian Creole": "ሀይቲያውኛ",
   "Has the Apocrypha (hover for which)": "አዋልድ መጻሕፍት አሉት (የትኞቹ እንደሆኑ ለማየት ጠቋሚውን በላዩ ላይ ያቁሙ)",
   Heading: "ርዕስ",
   Hebrew: "ዕብራይስጥ",
@@ -680,7 +680,7 @@ const am: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "ማስታወሻ፦ በእነዚህ ጥቅሶች ላይ የዕለት መዝገብ (N)",
   "Note: a journal entry quoting this, linked to it": "ማስታወሻ፦ ይህን የሚጠቅስና ከእርሱ ጋር የተያያዘ የዕለት መዝገብ",
   Notes: "ማስታወሻዎች",
-  "Nothing answered yet": "እስካሁን የተመለሰ የለም",
+  "No answers marked yet": "እስካሁን የተመለሰ የለም",
   "Nothing here.": "እዚህ ምንም የለም።",
   "Nothing in the KJV or the lexicon matches “{q}”.": "በKJVም ሆነ በሌክሲኮኑ ውስጥ “{q}” የሚመስል ምንም የለም።",
   "Nothing in the help matches “{q}”. Ask can look further.": "በእገዛው ውስጥ “{q}” የሚመስል ምንም የለም። ጠይቅ ተጨማሪ ሊፈልግ ይችላል።",
@@ -1182,8 +1182,8 @@ const am: Record<keyof typeof en, Entry> = {
   "Whole journal": "መላው የዕለት መዝገብ",
   "Whole words only": "ሙሉ ቃላት ብቻ",
   Window: "መስኮት",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "ቤተ መጻሕፍቴን ፈልግ ሲበራ፣ ስለ ምንባብ የሚደረግ ውይይት ከእርሱ ጋር የተያያዙትን የዕለት መዝገቦችዎንም ሊጠቀም ይችላል፦ ጸሎቶችዎን፣ ማስታወሻዎችዎንና ስብከቶችዎን። እነሱም ከጥያቄዎችዎ ጋር ወደ AI (Anthropic፣ OpenAI ወይም Google) ይሄዳሉ።",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "ቤተ መጻሕፍቴን ፈልግ ሲበራ፣ ስለ ምንባብ የሚደረግ ውይይት ከእርሱ ጋር የተያያዙትን የዕለት መዝገቦችዎንም ሊጠቀም ይችላል፦ ጸሎቶችዎን፣ ማስታወሻዎችዎንና ስብከቶችዎን። እነሱም ከጥያቄዎችዎ ጋር ወደ AI (Anthropic፣ OpenAI፣ GitHub ወይም Google) ይሄዳሉ።",
   "With it and {names} in your library, compare them here.": "እርሱና {names} በቤተ መጻሕፍትዎ ስላሉ፣ እዚህ ያወዳድሯቸው።",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "ከፊደል ማረሚያ ጋር፣ በዚህ PC ላይ በHarper፦ ሰማያዊ የስር መስመር፣ ጠቅ ሲያደርጉ ያብራራል።",
@@ -1481,8 +1481,8 @@ const am: Record<keyof typeof en, Entry> = {
     "KJV በመደበኛ አነጋገር የእሱ ክለሳ ነው፦ የተርጓሚዎቹ ደንቦች እሱን እንዲከተሉና ዋናው ጽሑፍ ሲጠይቅ ብቻ እንዲለውጡ ነግረዋቸዋል።",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "ከVulgate የተተረጎመ የካቶሊክ እንግሊዝኛ አዲስ ኪዳን፤ ተርጓሚዎቹ ከቃላቱ የተወሰኑትን ተውሰዋል።",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "የካቶሊክ ተቀናቃኝ፤ ሆኖም ተርጓሚዎቹ አማክረውታል እና ከላቲን የተገኙ አንዳንድ ቃላቱን ወስደዋል።",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "የካቶሊክ ትርጉም፤ ሆኖም ተርጓሚዎቹ አማክረውታል እና ከላቲን የተገኙ አንዳንድ ቃላቱን ወስደዋል።",
   "Challoner's 1750 revision of the Douay-Rheims.": "የChalloner የ1750 የDouay-Rheims ክለሳ።",
   "The KJV kept": "KJVን የጠበቁ",
   "Its Hebrew and Greek kept, its English brought up to date": "ዕብራይስጡና ግሪኩ እንደተጠበቁ፣ እንግሊዝኛው ወቅታዊ ሆኖ",

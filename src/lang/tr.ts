@@ -437,7 +437,7 @@ const tr: Record<keyof typeof en, Entry> = {
   Grey: "Gri",
   Group: "Grupla",
   Gujarati: "Guceratça",
-  Haitian: "Haitice",
+  "Haitian Creole": "Haitice",
   "Has the Apocrypha (hover for which)": "Apokrifa içerir (hangileri için üzerine gelin)",
   Heading: "Başlık",
   Hebrew: "İbranice",
@@ -696,7 +696,7 @@ const tr: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Not: bu ayetler hakkında bir günlük maddesi (N)",
   "Note: a journal entry quoting this, linked to it": "Not: bunu alıntılayan ve ona bağlı bir günlük maddesi",
   Notes: "Notlar",
-  "Nothing answered yet": "Henüz cevaplanan yok",
+  "No answers marked yet": "Henüz cevaplanan yok",
   "Nothing here.": "Burada hiçbir şey yok.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "KJVde veya lügatte “{q}” ile eşleşen bir şey yok.",
   "Nothing in the help matches “{q}”. Ask can look further.": "Yardımda “{q}” ile eşleşen bir şey yok. Sor daha fazlasını arayabilir.",
@@ -1211,8 +1211,8 @@ const tr: Record<keyof typeof en, Entry> = {
   "Whole journal": "Tüm günlük",
   "Whole words only": "Yalnızca tam kelimeler",
   Window: "Pencere",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "Kütüphanemi ara açıkken, bir kıta hakkındaki sohbet ona bağlı günlük maddelerinizden de yararlanabilir: dualarınız, notlarınız ve vaazlarınız. Bunlar sorularınızla birlikte yapay zekâya (Anthropic, OpenAI veya Google) gider.",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "Kütüphanemi ara açıkken, bir kıta hakkındaki sohbet ona bağlı günlük maddelerinizden de yararlanabilir: dualarınız, notlarınız ve vaazlarınız. Bunlar sorularınızla birlikte yapay zekâya (Anthropic, OpenAI, GitHub veya Google) gider.",
   "With it and {names} in your library, compare them here.": "O ve {names} kütüphanenizde olduğunda, burada karşılaştırın.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Yazımla birlikte, bu bilgisayarda Harper tarafından: mavi bir alt çizgi ve tıklayınca açıklaması.",
@@ -1513,8 +1513,8 @@ const tr: Record<keyof typeof en, Entry> = {
     "KJV resmen onun bir gözden geçirmesidir: çevirmenlerin kuralları onu izlemelerini ve yalnızca asıl metin gerektirdiğinde değiştirmelerini söylüyordu.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Vulgate'ten yapılan Katolik İngilizce Yeni Ahit; çevirmenler bazı sözcüklerini ödünç aldı.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "Katolik bir rakip; yine de çevirmenler ona başvurdu ve Latinceden türeyen bazı sözcüklerini aldı.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "Katolik bir çeviri; yine de çevirmenler ona başvurdu ve Latinceden türeyen bazı sözcüklerini aldı.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Challoner'ın Douay-Rheims'in 1750 tarihli gözden geçirmesi.",
   "The KJV kept": "KJV'nin koruduğu",
   "Its Hebrew and Greek kept, its English brought up to date": "İbranicesi ve Yunancası korunmuş, İngilizcesi güncellenmiş",

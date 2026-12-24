@@ -431,7 +431,7 @@ const bn: Record<keyof typeof en, Entry> = {
   Grey: "ছাই",
   Group: "গ্রুপ",
   Gujarati: "গুজরাটি",
-  Haitian: "হাইতিয়ান",
+  "Haitian Creole": "হাইতিয়ান",
   "Has the Apocrypha (hover for which)": "অপোক্রিফা আছে (কোনগুলো জানতে হোভার করুন)",
   Heading: "শিরোনাম",
   Hebrew: "হিব্রু",
@@ -687,7 +687,7 @@ const bn: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "নোট: এই পদগুলো নিয়ে একটি দৈনন্দিন লেখা (N)",
   "Note: a journal entry quoting this, linked to it": "নোট: এই অংশের উদ্ধৃতিসহ একটি দৈনন্দিন লেখা, এর সঙ্গে যুক্ত",
   Notes: "নোট",
-  "Nothing answered yet": "এখনও কোনো প্রার্থনার উত্তর পাওয়া যায়নি",
+  "No answers marked yet": "এখনও কোনো প্রার্থনার উত্তর পাওয়া যায়নি",
   "Nothing here.": "এখানে কিছু নেই।",
   "Nothing in the KJV or the lexicon matches “{q}”.": "KJV-তে বা শব্দকোষে “{q}”-এর সঙ্গে কিছু মিলল না।",
   "Nothing in the help matches “{q}”. Ask can look further.": "সাহায্যে “{q}”-এর সাথে কিছু মিলল না। 'জিজ্ঞেস করুন' আরও খুঁজে দেখতে পারে।",
@@ -1192,8 +1192,8 @@ const bn: Record<keyof typeof en, Entry> = {
   "Whole journal": "গোটা দৈনন্দিন লেখা",
   "Whole words only": "শুধু পুরো শব্দ",
   Window: "উইন্ডো",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "‘আমার লাইব্রেরি খুঁজুন’ চালু থাকলে কোনো অংশ নিয়ে চ্যাট সেটির সঙ্গে যুক্ত আপনার দৈনন্দিন লেখা থেকেও নিতে পারে: আপনার প্রার্থনা, নোট ও উপদেশ। সেগুলো আপনার প্রশ্নের সঙ্গে AI-র (Anthropic, OpenAI বা Google) কাছে যায়।",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "‘আমার লাইব্রেরি খুঁজুন’ চালু থাকলে কোনো অংশ নিয়ে চ্যাট সেটির সঙ্গে যুক্ত আপনার দৈনন্দিন লেখা থেকেও নিতে পারে: আপনার প্রার্থনা, নোট ও উপদেশ। সেগুলো আপনার প্রশ্নের সঙ্গে AI-র (Anthropic, OpenAI, GitHub বা Google) কাছে যায়।",
   "With it and {names} in your library, compare them here.": "এটি আর আপনার লাইব্রেরির {names} — এখানে এদের তুলনা করুন।",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "বানান সহ, এই পিসিতে Harper-র দ্বারা: নীল আন্ডারলাইন, আর ক্লিক করলে ব্যাখ্যা।",
@@ -1490,8 +1490,8 @@ const bn: Record<keyof typeof en, Entry> = {
     "KJV আনুষ্ঠানিকভাবে এর একটি সংশোধন: অনুবাদকদের নিয়ম তাঁদের এটি অনুসরণ করতে এবং মূল দাবি করলেই কেবল বদলাতে বলেছিল।",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Vulgate থেকে ক্যাথলিক ইংরেজি নতুন নিয়ম; অনুবাদকেরা এর কিছু শব্দ ধার নিয়েছেন।",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "একটি ক্যাথলিক প্রতিদ্বন্দ্বী, তবু অনুবাদকেরা এটি দেখেছেন এবং এর লাতিন-জাত কিছু শব্দ নিয়েছেন।",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "একটি ক্যাথলিক অনুবাদ, তবু অনুবাদকেরা এটি দেখেছেন এবং এর লাতিন-জাত কিছু শব্দ নিয়েছেন।",
   "Challoner's 1750 revision of the Douay-Rheims.": "Douay-Rheims-এর Challoner-কৃত 1750 সংশোধন।",
   "The KJV kept": "KJV যা রেখেছে",
   "Its Hebrew and Greek kept, its English brought up to date": "এর হিব্রু ও গ্রিক রাখা হয়েছে, ইংরেজি হালনাগাদ করা হয়েছে",

@@ -440,7 +440,7 @@ const ru: Record<keyof typeof en, Entry> = {
   Grey: "Серый",
   Group: "Группа",
   Gujarati: "гуджарати",
-  Haitian: "гаитянский креольский",
+  "Haitian Creole": "гаитянский креольский",
   "Has the Apocrypha (hover for which)": "Есть Апокрифы (наведи, чтобы увидеть какие)",
   Heading: "Заголовок",
   Hebrew: "иврит",
@@ -705,7 +705,7 @@ const ru: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Заметка: запись дневника об этих стихах (N)",
   "Note: a journal entry quoting this, linked to it": "Заметка: запись дневника с цитатой отсюда и связанная с ней",
   Notes: "Заметки",
-  "Nothing answered yet": "Пока нет отвеченных молитв",
+  "No answers marked yet": "Пока нет отвеченных молитв",
   "Nothing here.": "Здесь пусто.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "В KJV и лексиконе ничего не найдено по запросу «{q}».",
   "Nothing in the help matches “{q}”. Ask can look further.": "В справке ничего не найдено по запросу «{q}» — помощник поищет дальше.",
@@ -1229,8 +1229,8 @@ const ru: Record<keyof typeof en, Entry> = {
   "Whole journal": "Весь дневник",
   "Whole words only": "Только целые слова",
   Window: "Окно",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "Если «Искать в моей библиотеке» включено, беседа об отрывке может также опираться на связанные с ним записи дневника: твои молитвы, заметки и проповеди. Они уходят в ИИ (Anthropic, OpenAI или Google) вместе с твоими вопросами.",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "Если «Искать в моей библиотеке» включено, беседа об отрывке может также опираться на связанные с ним записи дневника: твои молитвы, заметки и проповеди. Они уходят в ИИ (Anthropic, OpenAI, GitHub или Google) вместе с твоими вопросами.",
   "With it and {names} in your library, compare them here.": "Если они вместе с {names} есть в твоей библиотеке, сравни их здесь.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Вместе с орфографией, средством Harper на этом компьютере: синее подчёркивание, а по нажатию — пояснение.",
@@ -1583,8 +1583,8 @@ const ru: Record<keyof typeof en, Entry> = {
     "KJV формально является её пересмотром: правила переводчиков велели следовать ей и менять её лишь там, где этого требовал оригинал.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Католический английский Новый Завет с Vulgate; переводчики заимствовали некоторые его слова.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "Католический соперник, но переводчики обращались к нему и взяли некоторые его слова латинского происхождения.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "Католический перевод, но переводчики обращались к нему и взяли некоторые его слова латинского происхождения.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Редакция Challoner 1750 года перевода Douay-Rheims.",
   "The KJV kept": "KJV сохранена",
   "Its Hebrew and Greek kept, its English brought up to date":

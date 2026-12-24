@@ -435,7 +435,7 @@ const vi: Record<keyof typeof en, Entry> = {
   Grey: "Xám",
   Group: "Nhóm",
   Gujarati: "tiếng Gujarati",
-  Haitian: "tiếng Haiti",
+  "Haitian Creole": "tiếng Haiti",
   "Has the Apocrypha (hover for which)": "Có Ngụy Kinh (di chuột để xem sách nào)",
   Heading: "Đầu đề",
   Hebrew: "Hê-bơ-rơ",
@@ -694,7 +694,7 @@ const vi: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Ghi chú: một mục nhật ký về các câu này (N)",
   "Note: a journal entry quoting this, linked to it": "Ghi chú: một mục nhật ký trích dẫn điều này, được liên kết với nó",
   Notes: "Các ghi chú",
-  "Nothing answered yet": "Chưa có câu trả lời",
+  "No answers marked yet": "Chưa có câu trả lời",
   "Nothing here.": "Không có gì ở đây.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "Không có gì trong bản KJV hay từ điển nguyên ngữ khớp với “{q}”.",
   "Nothing in the help matches “{q}”. Ask can look further.":
@@ -1210,8 +1210,8 @@ const vi: Record<keyof typeof en, Entry> = {
   "Whole journal": "Toàn bộ nhật ký",
   "Whole words only": "Chỉ toàn bộ từ",
   Window: "Cửa sổ",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "Khi bật Tìm trong thư viện của tôi, một cuộc trò chuyện về một phân đoạn cũng có thể dùng các mục nhật ký của bạn được liên kết với phân đoạn đó: lời cầu nguyện, ghi chú và bài giảng của bạn. Chúng được gửi đến AI (Anthropic, OpenAI hoặc Google) cùng với câu hỏi của bạn.",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "Khi bật Tìm trong thư viện của tôi, một cuộc trò chuyện về một phân đoạn cũng có thể dùng các mục nhật ký của bạn được liên kết với phân đoạn đó: lời cầu nguyện, ghi chú và bài giảng của bạn. Chúng được gửi đến AI (Anthropic, OpenAI, GitHub hoặc Google) cùng với câu hỏi của bạn.",
   "With it and {names} in your library, compare them here.": "Khi bản đó và {names} có trong thư viện của bạn, hãy so sánh chúng ở đây.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Có kiểm tra chính tả, do Harper trên PC này: gạch chân màu xanh lam, và nhấp vào sẽ giải thích lỗi.",
@@ -1511,8 +1511,8 @@ const vi: Record<keyof typeof en, Entry> = {
     "Về hình thức, KJV là bản hiệu đính của nó: các quy tắc của dịch giả bảo họ theo nó và chỉ sửa khi bản gốc đòi hỏi.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Tân Ước tiếng Anh của Công giáo dịch từ Vulgate; các dịch giả đã mượn một số từ của nó.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "Một đối thủ Công giáo, nhưng các dịch giả vẫn tham khảo và lấy một số từ gốc Latinh của nó.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "Một bản dịch Công giáo, nhưng các dịch giả vẫn tham khảo và lấy một số từ gốc Latinh của nó.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Bản hiệu đính năm 1750 của Challoner đối với Douay-Rheims.",
   "The KJV kept": "KJV 得以保留",
   "Its Hebrew and Greek kept, its English brought up to date": "Giữ nguyên Hê-bơ-rơ và Hy Lạp, cập nhật tiếng Anh",

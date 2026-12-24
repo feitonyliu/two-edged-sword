@@ -432,7 +432,7 @@ const or: Record<keyof typeof en, Entry> = {
   Grey: "ଧୂସର",
   Group: "ଗୋଷ୍ଠୀ",
   Gujarati: "ଗୁଜରାତି",
-  Haitian: "ହାଇତିଆନ୍",
+  "Haitian Creole": "ହାଇତିଆନ୍",
   "Has the Apocrypha (hover for which)": "ଆପୋକ୍ରିଫା ଅଛି (କେଉଁଟି ପାଇଁ ହୋଭର କରନ୍ତୁ)",
   Heading: "ଶୀର୍ଷକ",
   Hebrew: "ହିବ୍ରୁ",
@@ -690,7 +690,7 @@ const or: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "ଟିପ୍ପଣୀ: ଏହି ପଦଗୁଡ଼ିକ ଉପରେ ଏକ ଜର୍ଣ୍ଣାଲ ଏଣ୍ଟ୍ରି (N)",
   "Note: a journal entry quoting this, linked to it": "ଟିପ୍ପଣୀ: ଏହା ଉଦ୍ଧୃତ କରୁଥିବା ଏକ ଜର୍ଣ୍ଣାଲ ଏଣ୍ଟ୍ରି, ଏହା ସହିତ ଲିଙ୍କ୍ ହୋଇଛି",
   Notes: "ଟିପ୍ପଣୀଗୁଡ଼ିକ",
-  "Nothing answered yet": "ଏପର୍ଯ୍ୟନ୍ତ କିଛି ଉତ୍ତର ଦିଆଯାଇନାହିଁ",
+  "No answers marked yet": "ଏପର୍ଯ୍ୟନ୍ତ କିଛି ଉତ୍ତର ଦିଆଯାଇନାହିଁ",
   "Nothing here.": "ଏଠାରେ କିଛି ନାହିଁ।",
   "Nothing in the KJV or the lexicon matches “{q}”.": "KJV କିମ୍ବା ଶବ୍ଦକୋଷରେ “{q}” ସହିତ କିଛି ମେଳ ଖାଉନାହିଁ।",
   "Nothing in the help matches “{q}”. Ask can look further.": "ସାହାଯ୍ୟରେ “{q}” ସହିତ କିଛି ମେଳ ଖାଉନାହିଁ। “ପଚାରନ୍ତୁ” ଅଧିକ ଖୋଜି ପାରେ।",
@@ -1197,8 +1197,8 @@ const or: Record<keyof typeof en, Entry> = {
   "Whole journal": "ସମ୍ପୂର୍ଣ୍ଣ ଜର୍ଣ୍ଣାଲ",
   "Whole words only": "କେବଳ ସମ୍ପୂର୍ଣ୍ଣ ଶବ୍ଦ",
   Window: "ୱିଣ୍ଡୋ",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "“ମୋର ପାଠାଗାର ସନ୍ଧାନ କରନ୍ତୁ” ଚାଲୁ ଥିବା ବେଳେ, ଏକ ଅଂଶ ବିଷୟରେ ଚାଟ୍ ଏହା ସହିତ ଲିଙ୍କ୍ ହୋଇଥିବା ଆପଣଙ୍କ ଜର୍ଣ୍ଣାଲ ଏଣ୍ଟ୍ରିଗୁଡ଼ିକୁ ମଧ୍ୟ ବ୍ୟବହାର କରିପାରେ: ଆପଣଙ୍କ ପ୍ରାର୍ଥନା, ଟିପ୍ପଣୀ ଏବଂ ଉପଦେଶ। ସେଗୁଡ଼ିକ ଆପଣଙ୍କ ପ୍ରଶ୍ନ ସହିତ AI (Anthropic, OpenAI କିମ୍ବା Google) ପାଖକୁ ଯାଏ।",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "“ମୋର ପାଠାଗାର ସନ୍ଧାନ କରନ୍ତୁ” ଚାଲୁ ଥିବା ବେଳେ, ଏକ ଅଂଶ ବିଷୟରେ ଚାଟ୍ ଏହା ସହିତ ଲିଙ୍କ୍ ହୋଇଥିବା ଆପଣଙ୍କ ଜର୍ଣ୍ଣାଲ ଏଣ୍ଟ୍ରିଗୁଡ଼ିକୁ ମଧ୍ୟ ବ୍ୟବହାର କରିପାରେ: ଆପଣଙ୍କ ପ୍ରାର୍ଥନା, ଟିପ୍ପଣୀ ଏବଂ ଉପଦେଶ। ସେଗୁଡ଼ିକ ଆପଣଙ୍କ ପ୍ରଶ୍ନ ସହିତ AI (Anthropic, OpenAI, GitHub କିମ୍ବା Google) ପାଖକୁ ଯାଏ।",
   "With it and {names} in your library, compare them here.": "ଏହା ଏବଂ {names} ଆପଣଙ୍କ ପାଠାଗାରରେ ଥିଲେ, ଏଠାରେ ସେଗୁଡ଼ିକୁ ତୁଳନା କରନ୍ତୁ।",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "ବନାନ ସହିତ, Harper ଦ୍ୱାରା, ଏହି PC ରେ: ଏକ ନୀଳ ରେଖା, ଏବଂ କ୍ଲିକ୍ କଲେ ବୁଝାଏ।",
@@ -1495,8 +1495,8 @@ const or: Record<keyof typeof en, Entry> = {
     "KJV ଔପଚାରିକ ଭାବେ ଏହାର ଏକ ସଂଶୋଧନ: ଅନୁବାଦକମାନଙ୍କ ନିୟମ ସେମାନଙ୍କୁ ଏହାକୁ ଅନୁସରଣ କରିବାକୁ ଓ ମୂଳ ଯେଉଁଠି ଆବଶ୍ୟକ କରେ କେବଳ ସେଠି ବଦଳାଇବାକୁ କହିଥିଲା।",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Vulgate ରୁ କ୍ୟାଥୋଲିକ୍ ଇଂରାଜୀ ନୂତନ ନିୟମ; ଅନୁବାଦକମାନେ ଏହାର କେତେକ ଶବ୍ଦ ଧାର ନେଲେ।",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "ଏକ କ୍ୟାଥୋଲିକ୍ ପ୍ରତିଦ୍ୱନ୍ଦ୍ୱୀ, ତଥାପି ଅନୁବାଦକମାନେ ଏହାକୁ ଦେଖିଲେ ଏବଂ ଏହାର ଲାଟିନ୍-ମୂଳକ କେତେକ ଶବ୍ଦ ନେଲେ।",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "ଏକ କ୍ୟାଥୋଲିକ୍ ଅନୁବାଦ, ତଥାପି ଅନୁବାଦକମାନେ ଏହାକୁ ଦେଖିଲେ ଏବଂ ଏହାର ଲାଟିନ୍-ମୂଳକ କେତେକ ଶବ୍ଦ ନେଲେ।",
   "Challoner's 1750 revision of the Douay-Rheims.": "Douay-Rheims ର Challoner ଙ୍କ 1750 ସଂଶୋଧନ।",
   "The KJV kept": "KJV ରକ୍ଷିତ",
   "Its Hebrew and Greek kept, its English brought up to date": "ଏହାର ହିବ୍ରୁ ଓ ଗ୍ରୀକ୍ ରକ୍ଷିତ, ଏହାର ଇଂରାଜୀ ଅଦ୍ୟତନ",

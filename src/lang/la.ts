@@ -432,7 +432,7 @@ const la: Record<keyof typeof en, Entry> = {
   Grey: "Cinereus",
   Group: "Congrega",
   Gujarati: "gujaratica",
-  Haitian: "haitiana",
+  "Haitian Creole": "haitiana",
   "Has the Apocrypha (hover for which)": "Apocrypha habet (mora ut quae videas)",
   Heading: "Rubrica",
   Hebrew: "hebraica",
@@ -691,7 +691,7 @@ const la: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Notatio: annotatio ephemeridis super hos versus (N)",
   "Note: a journal entry quoting this, linked to it": "Notatio: annotatio ephemeridis hoc allegans, huic iuncta",
   Notes: "Notationes",
-  "Nothing answered yet": "Nondum quicquam exauditum",
+  "No answers marked yet": "Nondum quicquam exauditum",
   "Nothing here.": "Nihil hic.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "Nihil in KJV aut lexico convenit cum “{q}”.",
   "Nothing in the help matches “{q}”. Ask can look further.": "Nihil in auxilio convenit cum “{q}”. Interroga potest longius quaerere.",
@@ -1204,8 +1204,8 @@ const la: Record<keyof typeof en, Entry> = {
   "Whole journal": "Tota ephemeris",
   "Whole words only": "Integra verba tantum",
   Window: "Fenestra",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "Cum Quaere in bibliotheca mea activum est, colloquium de loco etiam annotationes ephemeridis tuae huic iunctas adhibere potest: orationes, notas concionesque tuas. Ea cum quaestionibus tuis ad AI (Anthropic, OpenAI vel Google) mittuntur.",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "Cum Quaere in bibliotheca mea activum est, colloquium de loco etiam annotationes ephemeridis tuae huic iunctas adhibere potest: orationes, notas concionesque tuas. Ea cum quaestionibus tuis ad AI (Anthropic, OpenAI, GitHub vel Google) mittuntur.",
   "With it and {names} in your library, compare them here.": "Cum eo et {names} in bibliotheca tua, hic confere.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Cum orthographia, a Harper, in hoc computatrali: linea sub caerulea, et tude ut explicetur.",
@@ -1504,8 +1504,8 @@ const la: Record<keyof typeof en, Entry> = {
     "KJV formaliter eius recensio est: regulae interpretum eam sequi iubebant et mutare solum ubi originale id requireret.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Testamentum Novum Anglicum Catholicum ex Vulgata; interpretes quaedam eius verba mutuati sunt.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "Aemula Catholica, tamen interpretes eam consuluerunt et quaedam verba ex Latino derivata sumpserunt.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "Versio Catholica, tamen interpretes eam consuluerunt et quaedam verba ex Latino derivata sumpserunt.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Recensio Challoner anni 1750 Douay-Rheims.",
   "The KJV kept": "Quod KJV retinuit",
   "Its Hebrew and Greek kept, its English brought up to date": "Hebraeum et Graecum retenta, Anglicum ad nostram aetatem adductum",

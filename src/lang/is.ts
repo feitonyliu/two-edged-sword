@@ -435,7 +435,7 @@ const is: Record<keyof typeof en, Entry> = {
   Grey: "Grár",
   Group: "Hópur",
   Gujarati: "gújaratíska",
-  Haitian: "haítíska",
+  "Haitian Creole": "haítíska",
   "Has the Apocrypha (hover for which)": "Er með apókrýfar bækur (haltu bendlinum yfir til að sjá hverjar)",
   Heading: "Fyrirsögn",
   Hebrew: "Hebreska",
@@ -695,7 +695,7 @@ const is: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Athugasemd: dagbókarfærsla við þessi vers (N)",
   "Note: a journal entry quoting this, linked to it": "Athugasemd: dagbókarfærsla sem vitnar í þetta, tengd við það",
   Notes: "Athugasemdir",
-  "Nothing answered yet": "Ekkert svarað ennþá",
+  "No answers marked yet": "Ekkert svarað ennþá",
   "Nothing here.": "Ekkert hér.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "Ekkert í KJV eða lexíkoninu passar við „{q}“.",
   "Nothing in the help matches “{q}”. Ask can look further.": "Ekkert í hjálpinni passar við „{q}“. Spyrja getur leitað víðar.",
@@ -1207,8 +1207,8 @@ const is: Record<keyof typeof en, Entry> = {
   "Whole journal": "Öll dagbókin",
   "Whole words only": "Aðeins heil orð",
   Window: "Gluggi",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "Með „Leita í safninu mínu“ kveikt getur spjall um texta einnig nýtt sér dagbókarfærslurnar þínar sem tengdar eru honum: bænir, athugasemdir og predikanir þínar. Þær fara til gervigreindarinnar (Anthropic, OpenAI eða Google) með spurningunum þínum.",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "Með „Leita í safninu mínu“ kveikt getur spjall um texta einnig nýtt sér dagbókarfærslurnar þínar sem tengdar eru honum: bænir, athugasemdir og predikanir þínar. Þær fara til gervigreindarinnar (Anthropic, OpenAI, GitHub eða Google) með spurningunum þínum.",
   "With it and {names} in your library, compare them here.": "Þegar hún og {names} eru í safninu þínu, berðu þær saman hér.",
   "With spelling, by Harper, on this PC: a blue underline, and a click explains it.":
     "Með stafsetningu, af Harper, á þessari tölvu: blá undirstrikun, og smellur útskýrir hana.",
@@ -1507,8 +1507,8 @@ const is: Record<keyof typeof en, Entry> = {
     "KJV er formlega endurskoðun hennar: reglur þýðendanna sögðu þeim að fylgja henni og breyta henni aðeins þar sem frumtextinn krafðist þess.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
     "Kaþólska enska Nýja testamentið úr Vulgata; þýðendurnir fengu nokkur orð að láni úr því.",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "Kaþólskur keppinautur, en þýðendurnir höfðu hana þó til hliðsjónar og tóku upp nokkur orð hennar af latneskum uppruna.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "Kaþólsk þýðing, en þýðendurnir höfðu hana þó til hliðsjónar og tóku upp nokkur orð hennar af latneskum uppruna.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Endurskoðun Challoners frá 1750 á Douay-Rheims.",
   "The KJV kept": "Það sem KJV hélt",
   "Its Hebrew and Greek kept, its English brought up to date": "Hebreska og gríska haldið, enskan færð til nútímans",
