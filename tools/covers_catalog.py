@@ -171,6 +171,16 @@ CATALOG |= {
         title=[("THE PESHITTA", 52), ("ܦܫܝܛܬܐ", 40, "syriac")],
         sub=[("NEW TESTAMENT", 26), ("JAMES MURDOCK", 30)],
     ),
+    # ᎢᏤ ᎧᏃᎮᏛ ᏓᏠᎯᏍᏛ is "new testament" in its Luke 22:20.
+    "cherokee": dict(
+        base=("leather", (30, 58, 44)),
+        layout="classic",
+        font="fell",
+        border="double",
+        emblem="cross",
+        title=[("ᎢᏤ ᎧᏃᎮᏛ", 50, "cherokee"), ("ᏓᏠᎯᏍᏛ", 50, "cherokee")],
+        sub=[("CHEROKEE NEW TESTAMENT", 26), ("1860", 30)],
+    ),
 }
 
 # The original-language texts, a set for each language.

@@ -528,7 +528,7 @@ modules folder; then press **Rescan**. "Run first" names the scripts whose outpu
 
 | Script | Builds | Run first | From |
 |---|---|---|---|
-| `tools/crosswire/build.py` | Syriac Peshitta NT, Murdock, Etheridge, Tyndale, Geneva 1599, Douay-Rheims; Stephanus' TR (1550) and the MKJV 1993 (`mkjv1993.bbli`: CrossWire's 1.4, from the Wayback Machine, as its 2.0 is another work), not built in | | CrossWire |
+| `tools/crosswire/build.py` | Syriac Peshitta NT, Murdock, Etheridge, Tyndale, Geneva 1599, Douay-Rheims; Stephanus' TR (1550) and the MKJV 1993 (`mkjv1993.bbli`: CrossWire's 1.4, from the Wayback Machine, as its 2.0 is another work) and the Cherokee New Testament of 1860 (`cherokee.bbli`), not built in | | CrossWire |
 | `tools/crosswire/trplus.py` | TR 1550+, Stephanus' TR word by word, not built in | | CrossWire, STEPBible |
 | `tools/sefaria/build.py` | Targum, Targum Pseudo-Jonathan, the Babylonian Talmud (Sefaria's merged text, all versions) | | Sefaria |
 | `tools/vulgate/build.py` | Clementine Vulgate (1592) | | Clementine Vulgate Project |

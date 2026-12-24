@@ -2,9 +2,10 @@
 # SPDX-License-Identifier: GPL-3.0-or-later. See LICENSE in the project root.
 """Builds e-Sword Bibles from CrossWire's SWORD modules: the Syriac Peshitta, the two English
 translations of it (Murdock, Etheridge), Tyndale, the Geneva Bible of 1599 and the Douay-Rheims,
-and, for the modules folder only, Stephanus' Textus Receptus of 1550 and Green's Modern King James Version.
+and, for the modules folder only, Stephanus' Textus Receptus of 1550, Green's Modern King James Version and the
+Cherokee New Testament of 1860.
 
-    python3 tools/crosswire/build.py [Peshitta Murdock Etheridge Tyndale Geneva1599 DRC TR MKJV]
+    python3 tools/crosswire/build.py [Peshitta Murdock Etheridge Tyndale Geneva1599 DRC TR MKJV Che1860]
 
 Writes peshitta.bbli ("Syriac Peshitta", right to left), murdock.bbli ("Murdock's Peshitta
 (English)"), etheridge.bbli ("Etheridge's Peshitta (English)"), tyndale.bbli ("Tyndale Bible
@@ -141,6 +142,13 @@ MODULES = {
         title="Modern King James Version (1993)",
         abbrev="MKJV 1993",
         about="Jay P. Green Sr.'s Modern King James Version, in its 1993 text: the KJV's Hebrew and Greek texts in modern English. Green revised it in 1998 (e-Sword's MKJV), using \"Jehovah\" for the LORD among other changes. Copyright Jay P. Green Sr.; distributed by CrossWire with his son's permission (2002).",
+    ),
+    # Public domain, so it could be built into the app too; it isn't yet.
+    "Che1860": dict(
+        file="cherokee",
+        title="Cherokee New Testament (1860)",
+        abbrev="Cherokee",
+        about="The New Testament in Cherokee, in Sequoyah's syllabary, as the American Bible Society published it in 1860: all 27 books. Words the translators supplied are in square brackets, as they printed them. The text is the Cherokee New Testament project's (cherokeenewtestament.org), with two letters spelled as the printed book has them.",
     ),
 }
 
@@ -287,6 +295,7 @@ RULES = {
     "DRC": {},
     "TR": {},
     "MKJV": {},
+    "Che1860": {},
 }
 
 
@@ -536,6 +545,15 @@ def syriac(t, where):
     return t
 
 
+def cherokee(t):
+    """The Cherokee text with two letters as the book prints them: the electronic edition, first typed for an old font,
+    has Ꮏ (hna) as ᎿᎭ and Ꮬ (dla) as ᏜᏓ everywhere (2,340 and 110 times), two letters where the scanned pages and the
+    edition's own romanised lines have one (ᏦᎦᎧᎿᏅᎯ for ᏦᎦᎧᎿᎭᏅᎯ, 1 John 1:1; ᎠᏯᏍᏜᏗᏍᎩ for ᎠᏯᏍᏜᏓᏗᏍᎩ, Matthew 6:19)."""
+    t = t.replace("ᎿᎭ", "Ꮏ").replace("ᏜᏓ", "Ꮬ")
+    # The markup's words leave a space inside brackets, round dashes and after the mark ¯: [ ᏥᏌ ] is [ᏥᏌ], as printed.
+    return re.sub(r"(?<=[(\[“¯—]) | (?=[)\]—])", "", t)
+
+
 def variant(t, keep):
     """A slot's markup with one edition's readings where the module gives two (the TR's x-1, Scrivener's, and x-2,
     Stephanus'). A word the module left untagged, its number in the reading and its grammar after it (John 9:21's
@@ -592,6 +610,8 @@ def build(name, into=None):
     )
     if name == "Peshitta":
         verses = [(b, ch, v, syriac(t, f"{OSIS[b - 1]} {ch}:{v}")) for b, ch, v, t in verses]
+    if name == "Che1860":
+        verses = [(b, ch, v, cherokee(t)) for b, ch, v, t in verses]
     if name == "TR":  # the module's Greek has no accents or punctuation: TR 1550+'s words, which TAGNT's give them
         from crosswire.trplus import accented
 
@@ -621,6 +641,8 @@ def build(name, into=None):
     apoc = any(b > 66 for b, *_ in verses)
 
     about = re.sub(r"\s*\\par\s*", "<br>", html.escape(c.get("About", ""), quote=False))
+    if name == "Che1860":  # the rest is about its fonts and romanised words, which aren't here
+        about = about.split("<br><br>Notes:")[0]
     info = (
         f"<p>{m['about']}</p>"
         f"<p>From CrossWire's SWORD module {name} ({c.get('Description', '')}), version {c.get('Version', '?')}"

@@ -43,6 +43,10 @@ FONTS = {
         "ofl/notosanssyriac/NotoSansSyriac%5Bwght%5D.ttf",
         "775585cc3c12877115d588f70af3aa140c78cb440f9d42c98273bf05bed3f6b1",
     ),
+    "cherokee": (
+        "ofl/notosanscherokee/NotoSansCherokee%5Bwght%5D.ttf",
+        "865d9e644f5011f2020a10325b7242f85c9c8ef0edece00e5ed743e5dfb275fd",
+    ),
 }
 FONT_URL = "https://raw.githubusercontent.com/google/fonts/e7db6ca603fd4862010383ff17ffd6cc4ffac1c0/{}"
 GOLD = "gold"
