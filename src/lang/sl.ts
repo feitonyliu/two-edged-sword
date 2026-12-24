@@ -2213,7 +2213,7 @@ const sl: Record<keyof typeof en, Entry> = {
   "Study this verse": "Študij vrstice",
   "macOS is blocking access to e-Sword X": "macOS preprečuje dostop do e-Sword X",
   "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
-    "Zapri in znova odpri Two-edged Sword ter izberi Allow, če macOS vpraša. Če ne vpraša, vklopi Two-edged Sword v System Settings › Privacy & Security › Full Disk Access in ga nato znova odpri.",
+    "Zaprite in znova odprite Two-edged Sword ter izberite Allow, če macOS vpraša. Če ne vpraša, vklopite Two-edged Sword v System Settings › Privacy & Security › Full Disk Access in ga nato znova odprite.",
   Persian: "perzijščina",
 };
 

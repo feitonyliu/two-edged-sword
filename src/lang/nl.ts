@@ -125,7 +125,7 @@ const nl: Record<keyof typeof en, Entry> = {
   "Behind on a reading plan": "Achterstand op een leesplan",
   "Behind the words on the Lyrics page, in the artwork's colours.": "Achter de woorden op de pagina Songtekst, in de kleuren van de hoes.",
   "Being read aloud: stop or close the player to edit": "Wordt voorgelezen: stop of sluit de speler om te bewerken",
-  Belarusian: "Wit-Russisch",
+  Belarusian: "Belarussisch",
   Bengali: "Bengaals",
   Best: "Beste",
   Bible: "Bijbel",

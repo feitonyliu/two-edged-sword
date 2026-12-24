@@ -18,8 +18,8 @@
    "verse": 5,
    "kind": "other",
    "weight": "minor",
-   "change": "\"As gods\" (plural) narrowed to \"like God\" (singular)",
-   "note": "The Hebrew \"elohim\" is grammatically ambiguous between singular and plural; the KJV reads the serpent's taunt as \"gods,\" the NIV as \"God.\" Both are defensible readings of the same consonantal text."
+   "change": "\"As gods\" (plural) becomes \"like God\" (singular)",
+   "note": "The Hebrew \"elohim\" can be singular or plural; the KJV has \"gods\", the NIV \"God\". Both are sound readings of the same Hebrew text."
   },
   {
    "book": 1,
@@ -27,8 +27,8 @@
    "verse": 8,
    "kind": "omission",
    "weight": "major",
-   "change": "Adds Cain's words \"Let's go out to the field\"",
-   "note": "The Masoretic Hebrew breaks off after \"Cain said to Abel his brother\" with no words quoted; the NIV supplies the missing speech from the Samaritan Pentateuch, Septuagint, Vulgate and Syriac. The KJV leaves the Hebrew gap unfilled."
+   "change": "Has Cain's words \"Let's go out to the field\"",
+   "note": "The Masoretic Hebrew has \"Cain said to Abel his brother\" with no words quoted, and the KJV follows it. The NIV supplies the words from the Samaritan Pentateuch, Septuagint, Vulgate and Syriac."
   },
   {
    "book": 1,
@@ -136,7 +136,7 @@
    "kind": "salvation",
    "weight": "minor",
    "change": "\"thy salvation\" becomes \"your deliverance\"",
-   "note": "Translation choice for the Hebrew yeshu'ah; the KJV's \"salvation\" leaves room for the spiritual and messianic reading that \"deliverance\" narrows."
+   "note": "The Hebrew yeshu'ah can mean salvation or deliverance. The KJV's \"salvation\" has long been read of the Messiah too (compare Matthew 1:21)."
   },
   {
    "book": 1,
@@ -172,7 +172,7 @@
    "kind": "salvation",
    "weight": "minor",
    "change": "\"Salvation of the LORD\" becomes \"deliverance the LORD will bring\"",
-   "note": "Same Hebrew word (yeshu'ah) as Genesis 49:18; \"deliverance\" is accurate but softens the traditional \"salvation\" and its later association with the name Jesus. The promise of God's rescue is the same either way."
+   "note": "The Hebrew word is yeshu'ah, as in Genesis 49:18, and can mean salvation or deliverance; it is linked with the name Jesus (Matthew 1:21). The promise of God's rescue is the same either way."
   },
   {
    "book": 2,
@@ -180,8 +180,8 @@
    "verse": 13,
    "kind": "other",
    "weight": "major",
-   "change": "\"Shalt not kill\" narrowed to \"shall not murder\"",
-   "note": "The Hebrew ratsach is never used of killing in war or of animals and usually means murder, though Numbers 35 also uses it of manslaughter. The NIV's \"murder\" narrows the KJV's broader \"kill\", which has been invoked in debates over war, self-defense and capital punishment."
+   "change": "\"Shalt not kill\" becomes \"shall not murder\"",
+   "note": "The Hebrew ratsach is never used of killing in war or of animals and usually means murder, though Numbers 35 also uses it of manslaughter. The KJV has the broader word \"kill\"; the NIV has \"murder\"."
   },
   {
    "book": 2,
@@ -189,8 +189,8 @@
    "verse": 22,
    "kind": "other",
    "weight": "major",
-   "change": "Miscarriage becomes a premature but live birth",
-   "note": "The Hebrew \"so her children come out\" is ambiguous; the KJV's \"her fruit depart from her\" has traditionally been read as a miscarriage, while the NIV's \"gives birth prematurely\" implies the child survives. The two readings carry very different weight in debates over the unborn's status."
+   "change": "\"her fruit depart from her\" becomes \"gives birth prematurely\"",
+   "note": "The Hebrew \"so her children come out\" can be read either way. The KJV's \"her fruit depart from her\" has traditionally been read as a miscarriage; the NIV's \"gives birth prematurely\" implies the child lives."
   },
   {
    "book": 2,
@@ -198,7 +198,7 @@
    "verse": 2,
    "kind": "other",
    "weight": "minor",
-   "change": "Adds \"at night\" to the thief breaking in",
+   "change": "Has \"at night\" of the thief breaking in",
    "note": "Not in the Hebrew of this verse; the NIV supplies it from the contrast with sunrise in verse 3."
   },
   {
@@ -208,7 +208,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"filled with the spirit of wisdom\" becomes \"given wisdom\"",
-   "note": "Translation choice: the Hebrew has ruach chokmah (\"spirit of wisdom\"); the NIV drops \"spirit\", losing the sense of a gift of the Spirit also seen in Exodus 31:3."
+   "note": "The Hebrew has ruach chokmah (\"spirit of wisdom\"), as the KJV does; the NIV has \"wisdom\". The Spirit's gift of skill is also seen in Exodus 31:3."
   },
   {
    "book": 2,
@@ -235,7 +235,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"an everlasting priesthood\" becomes \"a priesthood that will continue\"",
-   "note": "Translation choice: the Hebrew has kehunnat 'olam (\"everlasting priesthood\"); the NIV drops the word \"everlasting\" but keeps the sense of continuance through the generations."
+   "note": "The Hebrew has kehunnat 'olam (\"everlasting priesthood\"), as the KJV does; the NIV speaks of a priesthood continuing through the generations."
   },
   {
    "book": 3,
@@ -244,7 +244,7 @@
    "kind": "atonement",
    "weight": "minor",
    "change": "\"mercy seat\" becomes \"atonement cover\"",
-   "note": "Translation choice for the Hebrew kapporet; both carry atonement, but the NIV's term loses the link to mercy that Hebrews 9:5 and Romans 3:25 draw on."
+   "note": "The Hebrew is kapporet, and both terms carry atonement. The KJV's \"mercy seat\" is also its wording in Hebrews 9:5; Romans 3:25 teaches atonement through Christ's blood."
   },
   {
    "book": 3,
@@ -297,7 +297,7 @@
    "verse": 3,
    "kind": "omission",
    "weight": "minor",
-   "change": "Drops closing \"for ever\"",
+   "change": "Doesn't have closing \"for ever\"",
    "note": "The Masoretic text ends with 'ad 'olam; the NIV treats \"tenth generation\" as meaning permanently and leaves the phrase untranslated. Nehemiah 13:1 still quotes the ban as \"for ever\"."
   },
   {
@@ -307,7 +307,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"Sodomite\" becomes \"shrine prostitute\"",
-   "note": "The Hebrew qadesh, literally \"consecrated one\", denotes a male cult prostitute at a shrine; the KJV renders it \"sodomite\", the NIV by its cultic role. The same word recurs at 1 Kings 14:24; 15:12; 22:46 and 2 Kings 23:7."
+   "note": "The Hebrew qadesh means a consecrated person, used of a male prostitute at a shrine. The KJV uses an older, broader word, \"sodomite\"; the NIV has \"shrine prostitute\". The same word recurs at 1 Kings 14:24; 15:12; 22:46 and 2 Kings 23:7."
   },
   {
    "book": 5,
@@ -333,8 +333,8 @@
    "verse": 2,
    "kind": "other",
    "weight": "major",
-   "change": "Drops \"a fiery law for them\"",
-   "note": "The Hebrew is obscure: the KJV follows the Masoretic marginal reading 'esh dat, \"a fiery law\", while the NIV reads the written consonants as 'ashdot, \"slopes\", and takes \"his right hand\" as \"the south\". The allusion to the law given at Sinai is lost."
+   "change": "Doesn't have \"a fiery law for them\"",
+   "note": "The Hebrew is obscure. The KJV follows the Masoretic marginal reading 'esh dat, \"a fiery law\", of the law given at Sinai; the NIV reads the written consonants as 'ashdot, \"slopes\", and takes \"his right hand\" as \"the south\"."
   },
   {
    "book": 6,
@@ -343,7 +343,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Did worship\" becomes \"in reverence\"; \"my lord\" capitalised",
-   "note": "A translation choice for the same Hebrew verb of bowing down; the NIV softens worship but capitalises \"Lord\", reading the commander as divine. Verse 15's holy ground still marks a theophany."
+   "note": "The Hebrew verb means bowing down; the KJV has \"worship\", the NIV \"reverence\". The NIV capitalises \"Lord\", reading the commander as divine, and verse 15's holy ground marks a theophany."
   },
   {
    "book": 7,
@@ -415,7 +415,7 @@
    "kind": "salvation",
    "weight": "minor",
    "change": "\"thy salvation\" becomes \"your deliverance\"",
-   "note": "Hannah's word yeshu'ah, the root behind the name Jesus/Yeshua, is kept as \"salvation\" by the KJV but generalized to \"deliverance\" by the NIV, softening its later messianic resonance."
+   "note": "Hannah's word is yeshu'ah, from the root behind the name Jesus/Yeshua. It can mean salvation, as the KJV has, or deliverance, as the NIV has. Matthew 1:21 says Jesus will save his people from their sins."
   },
   {
    "book": 9,
@@ -424,7 +424,7 @@
    "kind": "other",
    "weight": "major",
    "change": "\"Fifty thousand and threescore and ten\" becomes \"seventy\"",
-   "note": "The Masoretic number of 50,070 dead is widely regarded by scholars as a scribal corruption for so small a town; the NIV follows manuscript and versional evidence for seventy, a large numeric difference though not a doctrinal one."
+   "note": "The Masoretic text has 50,070, as the KJV has. The NIV follows a few Hebrew manuscripts that have seventy. No doctrine is involved."
   },
   {
    "book": 9,
@@ -433,7 +433,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Supplies Saul's age and length of reign",
-   "note": "The Masoretic Hebrew is defective here (literally \"Saul was a son of ___ years... and two years\"), which the KJV translates literally into an awkward, seemingly self-contradictory sentence. The NIV supplies \"thirty\" and \"forty-two,\" numbers not preserved in the Hebrew; the Septuagint omits the verse entirely."
+   "note": "The Masoretic Hebrew is literally \"Saul was a son of ___ years... and two years\", and the KJV renders it as it stands. The NIV supplies \"thirty\" and \"forty-two\"; the Hebrew has only the \"two\". The Septuagint doesn't have the verse."
   },
   {
    "book": 9,
@@ -469,7 +469,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"Requite me good\" becomes \"restore ... his covenant blessing\"",
-   "note": "The Hebrew says only \"good\"; the NIV adds \"covenant\" as an interpretation. God's repaying good for cursing is still the sense."
+   "note": "The Hebrew says \"good\", as the KJV does; the NIV supplies \"covenant\" as an interpretation. Both speak of God repaying good for cursing."
   },
   {
    "book": 10,
@@ -478,7 +478,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"Jaareoregim\" becomes \"Jair\"",
-   "note": "\"Jaareoregim\" is widely thought to be a scribal duplication of \"oregim\" (\"weavers\") from later in the verse; the NIV follows the shorter name \"Jair\" found in the parallel at 1 Chronicles 20:5. Both texts already harmonize \"the brother of Goliath\" into the verse."
+   "note": "The KJV has \"Jaareoregim\"; \"oregim\" (\"weavers\") also stands later in the verse. The NIV has the shorter name \"Jair\", found in the parallel at 1 Chronicles 20:5. Both have \"the brother of Goliath\"."
   },
   {
    "book": 10,
@@ -487,7 +487,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"Sorrows of hell\" becomes \"cords of the grave\"",
-   "note": "A translation choice for Hebrew Sheol, rendered as the grave rather than hell; the parallel \"snares of death\" is kept. Psalm 18:5 has the same line."
+   "note": "The Hebrew is Sheol, the realm of the dead; the KJV has \"hell\" here, the NIV \"the grave\". Both have the parallel \"snares of death\". Psalm 18:5 has the same line."
   },
   {
    "book": 10,
@@ -504,8 +504,8 @@
    "verse": 17,
    "kind": "other",
    "weight": "minor",
-   "change": "Adds \"I, the shepherd\"",
-   "note": "The NIV follows the Dead Sea Scrolls and the Septuagint, which have \"I the shepherd have done wrong\"; the Masoretic text has \"I have done wickedly\". The confession itself is unchanged."
+   "change": "Has \"I, the shepherd\"",
+   "note": "The NIV follows the Dead Sea Scrolls and the Septuagint, which have \"I the shepherd have done wrong\"; the Masoretic text has \"I have done wickedly\", as the KJV does. David confesses his sin in both."
   },
   {
    "book": 11,
@@ -523,7 +523,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"Sodomites\" becomes \"male shrine prostitutes\"",
-   "note": "Same Hebrew term (qadesh) as Deuteronomy 23:17; the KJV renders it \"sodomites\", the NIV by the cultic role of male prostitutes at Canaanite shrines."
+   "note": "The Hebrew qadesh (as in Deuteronomy 23:17) means a consecrated person, used of shrine prostitution. The KJV uses an older, broader word; the NIV names the shrine role."
   },
   {
    "book": 11,
@@ -532,7 +532,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"Sodomites\" becomes \"male shrine prostitutes\"",
-   "note": "Same Hebrew term (qadesh) as Deuteronomy 23:17 and 1 Kings 14:24; the KJV renders it \"sodomites\", the NIV by the cultic role of male prostitutes at Canaanite shrines."
+   "note": "The Hebrew qadesh (as in Deuteronomy 23:17 and 1 Kings 14:24) means a consecrated person, used of shrine prostitution. The KJV uses an older, broader word; the NIV names the shrine role."
   },
   {
    "book": 11,
@@ -541,7 +541,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"Sodomites\" becomes \"male shrine prostitutes\"",
-   "note": "Same Hebrew term (qadesh) as Deuteronomy 23:17 and 1 Kings 14:24; 15:12; the KJV renders it \"sodomites\", the NIV by the cultic role of male prostitutes at Canaanite shrines."
+   "note": "The Hebrew qadesh (as in Deuteronomy 23:17 and 1 Kings 14:24; 15:12) means a consecrated person, used of shrine prostitution. The KJV uses an older, broader word; the NIV names the shrine role."
   },
   {
    "book": 12,
@@ -576,8 +576,8 @@
    "verse": 16,
    "kind": "other",
    "weight": "minor",
-   "change": "Drops \"his son\" after Zedekiah",
-   "note": "The Hebrew has \"Zedekiah his son\", which can make him Jeconiah's son or another son of Jehoiakim (2 Chronicles 36:10 calls Zedekiah Jehoiachin's brother); the NIV renders the list as successors and drops \"his son\". A translation choice on a genealogical point."
+   "change": "Doesn't have \"his son\" after Zedekiah",
+   "note": "The Hebrew and the KJV have \"Zedekiah his son\", which can make him Jeconiah's son or another son of Jehoiakim (2 Chronicles 36:10 calls Zedekiah Jehoiachin's brother). The NIV renders the list as successors, a translation choice on a genealogical point."
   },
   {
    "book": 13,
@@ -603,8 +603,8 @@
    "verse": 17,
    "kind": "other",
    "weight": "minor",
-   "change": "Adds \"I, the shepherd\"",
-   "note": "The Masoretic text reads \"I have indeed done evil\"; the NIV repoints the verb to \"the shepherd\", following the Dead Sea Scrolls and Septuagint of the parallel 2 Samuel 24:17. David's confession is unchanged."
+   "change": "Has \"I, the shepherd\"",
+   "note": "The Masoretic text reads \"I have indeed done evil\", as the KJV does; the NIV reads the verb as \"the shepherd\", following the Dead Sea Scrolls and Septuagint of the parallel 2 Samuel 24:17. David confesses his sin in both."
   },
   {
    "book": 14,
@@ -667,7 +667,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"Sons of God\" becomes \"angels\"",
-   "note": "The Hebrew is bene ha'elohim, \"sons of God\"; the NIV interprets it as angels, as the Septuagint does. The title itself is lost in the text."
+   "note": "The Hebrew is bene ha'elohim, \"sons of God\", as the KJV has it; the NIV interprets it as angels, as the Septuagint does."
   },
   {
    "book": 18,
@@ -684,8 +684,8 @@
    "verse": 12,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"toward heaven\"",
-   "note": "The Masoretic text has hashamaymah, \"toward heaven\"; the NIV leaves it untranslated. A small loss of detail in the mourning rite."
+   "change": "Doesn't have \"toward heaven\"",
+   "note": "The Masoretic text has hashamaymah, \"toward heaven\", as the KJV does; the NIV leaves it untranslated. It is a detail of the mourning rite."
   },
   {
    "book": 18,
@@ -694,7 +694,7 @@
    "kind": "other",
    "weight": "major",
    "change": "\"Burden to myself\" becomes \"burden to you\"",
-   "note": "This is one of the traditional 'emendations of the scribes' (tiqqun sopherim), where the Masoretic tradition is thought to have softened an original 'a burden to you [God]' to 'a burden to myself' out of reverence; the NIV restores the earlier reading."
+   "note": "The Masoretic text has \"a burden to myself\", as the KJV does. An old Jewish scribal tradition (tiqqun sopherim) records the reading \"a burden to you\", that is, to God, and the NIV follows it."
   },
   {
    "book": 18,
@@ -712,7 +712,7 @@
    "kind": "salvation",
    "weight": "minor",
    "change": "\"He shall be my salvation\" becomes \"this ... for my deliverance\"",
-   "note": "The Hebrew gam-hu' may mean \"he\" (God) or \"this\"; the NIV takes \"this\", so God is no longer named as Job's salvation. A translation choice."
+   "note": "The Hebrew gam-hu' may mean \"he\" (God), as in the KJV, or \"this\", as in the NIV. Psalm 27:1 also calls the LORD our salvation."
   },
   {
    "book": 18,
@@ -775,7 +775,7 @@
    "kind": "prophecy",
    "weight": "minor",
    "change": "\"Son of man\" becomes \"human beings\"",
-   "note": "Hebrew ben-adam is rendered as a plural, generic phrase. Hebrews 2:6-9 reads the verse of Christ, a link the NIV's wording no longer shows."
+   "note": "The Hebrew is ben-adam, \"son of man\", as the KJV has it; the NIV has a plural, generic phrase. Hebrews 2:6-9 reads the verse of Christ."
   },
   {
    "book": 19,
@@ -783,8 +783,8 @@
    "verse": 5,
    "kind": "prophecy",
    "weight": "major",
-   "change": "Singular \"him\" made plural \"them\", losing the messianic reference",
-   "note": "Hebrews 2:6-9 applies this verse to Christ using the singular; the NIV's gender-neutral \"them\" follows the Hebrew's generic \"man\" but obscures that reading here, and its text of Hebrews 2:7-8 also uses the plural."
+   "change": "\"him\" becomes \"them\"",
+   "note": "The Hebrew speaks of \"man\" in a generic sense, with a singular pronoun, as the KJV has it; the NIV has the plural, here and in Hebrews 2:7-8. Hebrews 2:6-9 applies this verse to Christ."
   },
   {
    "book": 19,
@@ -811,7 +811,7 @@
    "kind": "prophecy",
    "weight": "major",
    "change": "\"Hell\" becomes \"realm of the dead\"; \"Holy One\" becomes \"faithful one\"",
-   "note": "Translation choices for Sheol and hasid. Acts 2:27 and 13:35 apply the verse to Christ's resurrection, and the title \"Holy One\" is lost here."
+   "note": "Translation choices: Sheol is the realm of the dead, and hasid can mean holy or faithful one. Acts 2:27 and 13:35 apply the verse to Christ's resurrection and call him \"Holy One\"."
   },
   {
    "book": 19,
@@ -820,7 +820,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"Sorrows of hell\" becomes \"cords of the grave\"",
-   "note": "A translation choice for Hebrew Sheol, rendered as the grave rather than a place of punishment."
+   "note": "Translation choice: the Hebrew is Sheol, the realm of the dead. The KJV has \"hell\"; the NIV has \"the grave\"."
   },
   {
    "book": 19,
@@ -838,7 +838,7 @@
    "kind": "prophecy",
    "weight": "minor",
    "change": "\"everlasting doors\" becomes \"ancient doors\"",
-   "note": "Hebrew \"olam\" can mean either \"everlasting\" or \"of long standing\"; the NIV takes the historical sense here, as in verse 7 of the same psalm. This is a translation choice on the Masoretic text, not a missing word."
+   "note": "Hebrew \"olam\" can mean either \"everlasting\" or \"of long standing\"; the NIV takes the historical sense here, as in verse 7 of the same psalm. This is a translation choice on the same Masoretic text."
   },
   {
    "book": 19,
@@ -874,7 +874,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"down quick into hell\" becomes \"down alive to the realm of the dead\"",
-   "note": "Sheol is again rendered without the word \"hell\"; the meaning, sudden death overtaking the wicked, is unchanged, and judgment on evildoers is affirmed elsewhere in Scripture."
+   "note": "Translation choice: the Hebrew is Sheol, the realm of the dead, which the KJV renders \"hell\". The meaning, sudden death overtaking the wicked, is the same."
   },
   {
    "book": 19,
@@ -883,7 +883,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"the lowest hell\" becomes \"the depths, the realm of the dead\"",
-   "note": "Translation choice: the Hebrew is Sheol, which the NIV renders as the place of the dead rather than \"hell\". The verse no longer uses the word for a place of punishment."
+   "note": "Translation choice: the Hebrew is Sheol, the realm of the dead. The KJV renders it \"hell\"; the NIV renders it as the place of the dead."
   },
   {
    "book": 19,
@@ -901,7 +901,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"They rebelled not\" becomes \"had they not rebelled\"",
-   "note": "The Masoretic text reads \"they rebelled not\", which the KJV keeps and which is usually taken of Moses and Aaron obeying; the Septuagint drops the \"not\". The NIV keeps the Hebrew but reads it as a question, implying that the Egyptians had rebelled."
+   "note": "The Masoretic text reads \"they rebelled not\", which the KJV keeps and which is usually taken of Moses and Aaron obeying; the Septuagint doesn't have \"not\". The NIV keeps the Hebrew but reads it as a question, implying that the Egyptians had rebelled."
   },
   {
    "book": 19,
@@ -910,7 +910,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"the pains of hell\" becomes \"the anguish of the grave\"",
-   "note": "Translation choice: the Hebrew is Sheol, which the NIV renders \"grave\". The word for a place of punishment is gone."
+   "note": "Translation choice: the Hebrew is Sheol, the realm of the dead. The KJV has \"hell\"; the NIV has \"the grave\"."
   },
   {
    "book": 19,
@@ -964,7 +964,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"take hold on hell\" becomes \"lead straight to the grave\"",
-   "note": "Translation choice: the Hebrew is Sheol, rendered \"grave\" in the NIV. The word for a place of punishment is gone."
+   "note": "Translation choice: the Hebrew is Sheol, the realm of the dead. The KJV has \"hell\"; the NIV has \"the grave\"."
   },
   {
    "book": 20,
@@ -973,7 +973,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"the way to hell\" becomes \"a highway to the grave\"",
-   "note": "Translation choice: the Hebrew is Sheol, rendered \"grave\" in the NIV."
+   "note": "Translation choice: the Hebrew is Sheol, the realm of the dead. The KJV has \"hell\"; the NIV has \"the grave\"."
   },
   {
    "book": 20,
@@ -1009,7 +1009,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"Hell and destruction\" becomes \"Death and Destruction\"",
-   "note": "Translation choice: Sheol and Abaddon, which the NIV renders \"Death and Destruction\". The word \"hell\" is gone."
+   "note": "Translation choice: the Hebrew is Sheol, the realm of the dead, and Abaddon, destruction. The KJV has \"Hell\" for Sheol; the NIV has \"Death\"."
   },
   {
    "book": 20,
@@ -1063,7 +1063,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"Hell and destruction\" becomes \"Death and Destruction\"",
-   "note": "Translation choice: Sheol and Abaddon, which the NIV renders \"Death and Destruction\". The word \"hell\" is gone."
+   "note": "Translation choice: the Hebrew is Sheol, the realm of the dead, and Abaddon, destruction. The KJV has \"Hell\" for Sheol; the NIV has \"Death\"."
   },
   {
    "book": 20,
@@ -1081,7 +1081,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"Ithiel and Ucal\" read as \"I am weary, God\"",
-   "note": "The same consonants can be read as names (the KJV, following the Masoretic vowels) or repointed as speech; the NIV keeps one Ithiel and reads the rest as \"I am weary, God, but I can prevail\", so Ucal is no longer a name."
+   "note": "The same consonants can be read as names (the KJV, following the Masoretic vowels) or repointed as speech; the NIV keeps one Ithiel and reads the rest as \"I am weary, God, but I can prevail\", so it doesn't have Ucal as a name."
   },
   {
    "book": 21,
@@ -1108,7 +1108,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"hell hath enlarged herself\" becomes \"Death expands its jaws\"",
-   "note": "Translation choice: the Hebrew is Sheol, rendered \"Death\" in the NIV. The word \"hell\" is gone."
+   "note": "Translation choice: the Hebrew is Sheol, the realm of the dead. The KJV has \"hell\"; the NIV has \"Death\"."
   },
   {
    "book": 23,
@@ -1135,7 +1135,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"O Lucifer\" becomes \"morning star\"",
-   "note": "Translation choice: Hebrew helel means \"shining one\"; \"Lucifer\" comes from the Latin Vulgate. The NIV's \"morning star\" is also a title of Christ (Revelation 22:16), and the name traditionally read here as Satan's is gone."
+   "note": "The Hebrew helel means \"shining one\"; the KJV's \"Lucifer\" comes from the Latin Vulgate. The NIV translates the Hebrew word; the text is the same. Many have read the verse of Satan's fall."
   },
   {
    "book": 23,
@@ -1153,7 +1153,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"the firstborn of the poor\" becomes \"The poorest of the poor\"",
-   "note": "Translation choice: the NIV takes the Hebrew \"firstborn of the poor\" as an idiom for the very poorest. The word \"firstborn\" is gone."
+   "note": "Translation choice: the NIV takes the Hebrew \"firstborn of the poor\" as an idiom for the very poorest. The KJV has the literal \"firstborn\"."
   },
   {
    "book": 23,
@@ -1206,8 +1206,8 @@
    "verse": 7,
    "kind": "other",
    "weight": "major",
-   "change": "\"Create evil\" softened to \"create disaster\"",
-   "note": "The Hebrew ra' covers both moral evil and calamity; the NIV chooses the narrower \"disaster\", while the KJV's broader \"evil\" has long featured in debate over God's sovereignty over evil."
+   "change": "\"Create evil\" becomes \"create disaster\"",
+   "note": "The Hebrew ra' covers both moral evil and calamity; the KJV has \"evil\", the NIV \"disaster\". That God does no moral evil is taught in James 1:13."
   },
   {
    "book": 23,
@@ -1225,7 +1225,7 @@
    "kind": "trinity",
    "weight": "major",
    "change": "Spirit as co-sender becomes servant \"endowed with his Spirit\"",
-   "note": "Translation choice: the Hebrew can make the Spirit a sender with the Lord GOD or the gift the servant is sent with. The KJV reading, often cited for the Trinity, is lost; the Spirit is still named."
+   "note": "Translation choice: the Hebrew can make the Spirit a sender with the Lord GOD, as in the KJV, or the gift the servant is sent with, as in the NIV. The KJV reading is often cited for the Trinity, which is taught in Matthew 28:19."
   },
   {
    "book": 23,
@@ -1242,8 +1242,8 @@
    "verse": 11,
    "kind": "prophecy",
    "weight": "major",
-   "change": "Adds \"the light of life\" after the servant suffers",
-   "note": "The Masoretic text has no \"light\"; the NIV follows the Dead Sea Scrolls (1QIsa-a, 1QIsa-b) and the Septuagint. The addition strengthens a reading of the servant living after death."
+   "change": "Has \"the light of life\" after the servant suffers",
+   "note": "The Masoretic text, which the KJV follows, has no \"light\"; the NIV follows the Dead Sea Scrolls (1QIsa-a, 1QIsa-b) and the Septuagint, which have it. Often read of the Servant living after his death."
   },
   {
    "book": 23,
@@ -1359,7 +1359,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the repeated \"I said unto thee… Live\"",
+   "change": "Doesn't have the repeated \"I said unto thee… Live\"",
    "note": "Most Hebrew manuscripts repeat the clause; the NIV follows a few Hebrew manuscripts, the Septuagint and the Syriac, which have it once. The meaning is unchanged."
   },
   {
@@ -1414,7 +1414,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"Hell\" becomes \"the realm of the dead\"",
-   "note": "A translation choice for the Hebrew Sheol, which the KJV renders variously as hell, grave or pit. The NIV's rendering names the place of the dead without implying punishment."
+   "note": "A translation choice: the Hebrew is Sheol, the realm of the dead, which the KJV renders variously as hell, grave or pit. The NIV has \"the realm of the dead\" here."
   },
   {
    "book": 26,
@@ -1423,7 +1423,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"Hell\" becomes \"the realm of the dead\"",
-   "note": "A translation choice for the Hebrew Sheol. The KJV's \"hell\" suggests a place of punishment; the NIV's rendering names the abode of the dead."
+   "note": "A translation choice: the Hebrew is Sheol, the realm of the dead, which the KJV renders \"hell\" here. Everlasting punishment is taught in Matthew 25:46 and Revelation 20:10-15."
   },
   {
    "book": 26,
@@ -1432,7 +1432,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"The midst of hell\" becomes \"the realm of the dead\"",
-   "note": "A translation choice for the Hebrew Sheol. The KJV's \"hell\" suggests a place of punishment; the NIV's rendering names the abode of the dead."
+   "note": "A translation choice: the Hebrew is Sheol, the realm of the dead, which the KJV renders \"hell\" here and the NIV \"the realm of the dead\"."
   },
   {
    "book": 26,
@@ -1441,7 +1441,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"Iniquities upon their bones\" becomes \"shields\"; \"uncircumcised\" becomes \"of old\"",
-   "note": "The NIV follows the Septuagint for \"of old\" and an emendation for \"shields\" where the Masoretic text reads \"uncircumcised\" and \"iniquities\"; it also renders Sheol \"realm of the dead\" for \"hell\". The KJV's statement of their guilt is lost."
+   "note": "The NIV follows the Septuagint for \"of old\" and an emendation for \"shields\"; the Masoretic text, as in the KJV, reads \"uncircumcised\" and \"iniquities\", a statement of their guilt. The Hebrew Sheol is \"realm of the dead\" in the NIV, \"hell\" in the KJV."
   },
   {
    "book": 26,
@@ -1449,7 +1449,7 @@
    "verse": 31,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"are men\"",
+   "change": "Doesn't have \"are men\"",
    "note": "The Masoretic text has \"you are men\" (adam); the NIV leaves it out, as the Septuagint does. The KJV explains the flock metaphor as God's people; the NIV keeps only the metaphor."
   },
   {
@@ -1540,7 +1540,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"as their congregation hath heard\" becomes \"when I hear them flocking\"",
-   "note": "The Hebrew is difficult and the NIV follows a different reading of it. The warning that their assembly had been told of judgment is lost."
+   "note": "The Hebrew is difficult and the NIV follows a different reading of it. The KJV has a warning that their assembly had been told of judgment."
   },
   {
    "book": 28,
@@ -1630,7 +1630,7 @@
    "kind": "prophecy",
    "weight": "major",
    "change": "\"desire of all nations\" becomes \"what is desired\"",
-   "note": "The KJV's phrase is traditionally read as a messianic title for Christ; the NIV follows the Hebrew's plural verb and renders it as valued treasures in general. The messianic title is lost, though the verse still promises the house filled with glory."
+   "note": "The KJV's phrase is traditionally read as a title of Christ; the NIV follows the Hebrew's plural verb and has valued treasures in general. Both promise the house filled with glory, and Malachi 3:1 promises the Lord's coming to his temple."
   },
   {
    "book": 38,
@@ -1639,7 +1639,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"Grace, grace unto it\" becomes \"God bless it!\"",
-   "note": "The Hebrew acclamation \"chen chen\" (favour) is a translation choice either way; the NIV's paraphrase drops the specific word \"grace\" for a generic blessing."
+   "note": "The Hebrew acclamation \"chen chen\" (favour) is a translation choice either way; the KJV has the word \"grace\", the NIV a blessing."
   },
   {
    "book": 38,
@@ -1674,8 +1674,8 @@
    "verse": 15,
    "kind": "other",
    "weight": "minor",
-   "change": "Reworded: \"the one God made you\"; \"residue of the spirit\" gone",
-   "note": "The Hebrew of this verse is obscure and translations differ widely; the NIV's reading replaces the KJV's reference to God's residue of spirit with belonging to God in body and spirit."
+   "change": "Has \"the one God made you\"; doesn't have \"residue of the spirit\"",
+   "note": "The Hebrew of this verse is obscure and translations differ widely. The KJV speaks of God's residue of the spirit; the NIV speaks of belonging to God in body and spirit."
   },
   {
    "book": 39,
@@ -1684,7 +1684,7 @@
    "kind": "other",
    "weight": "major",
    "change": "God's \"he hateth putting away\" becomes the man who divorces",
-   "note": "The Hebrew can be read as \"he hates divorce\" or \"one who hates and divorces\"; the NIV (2011) takes the latter. The verse no longer says God hates divorce, though divorce is still condemned as violence."
+   "note": "The Hebrew can be read as \"he hates divorce\" or \"one who hates and divorces\"; the KJV has the first, the NIV (2011) the second. Both condemn such divorce as violence."
   },
   {
    "book": 40,
@@ -1692,7 +1692,7 @@
    "verse": 25,
    "kind": "virgin-birth",
    "weight": "minor",
-   "change": "Drops \"firstborn\" describing Mary's son",
+   "change": "Doesn't have \"firstborn\" describing Mary's son",
    "note": "The word \"firstborn\" (prototokon) is in the Byzantine text and Textus Receptus but absent from the earliest Alexandrian manuscripts, which the NIV follows. The virgin birth itself is unaffected; the same verse still says Joseph did not consummate the marriage until she gave birth."
   },
   {
@@ -1701,7 +1701,7 @@
    "verse": 22,
    "kind": "other",
    "weight": "major",
-   "change": "Omits \"without a cause\"",
+   "change": "Doesn't have \"without a cause\"",
    "note": "The NIV follows P64, Sinaiticus and Vaticanus, which lack the word; the Byzantine majority and the Textus Receptus have it. Without it, all anger at a brother is condemned, not only unjust anger."
   },
   {
@@ -1710,8 +1710,8 @@
    "verse": 44,
    "kind": "omission",
    "weight": "major",
-   "change": "Drops clauses about blessing and doing good to enemies",
-   "note": "The shorter reading is in the earliest Alexandrian manuscripts; the fuller KJV text, which adds clauses paralleling Luke 6:27-28, comes from the Byzantine tradition and Textus Receptus. The dropped teaching to bless and do good to enemies is still given in full in Luke's parallel."
+   "change": "Doesn't have clauses about blessing and doing good to enemies",
+   "note": "The clauses are in the Byzantine text and the Textus Receptus but not in the earliest Alexandrian manuscripts. The teaching to bless and do good to enemies stands in full in Luke 6:27-28."
   },
   {
    "book": 40,
@@ -1719,7 +1719,7 @@
    "verse": 13,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits the closing doxology \"for thine is the kingdom...\"",
+   "change": "Doesn't have the closing doxology \"for thine is the kingdom...\"",
    "note": "The doxology is in the Byzantine majority and the Textus Receptus but not in Sinaiticus or Vaticanus, which the NIV follows. David's prayer in 1 Chronicles 29:11 praises God in the same words."
   },
   {
@@ -1737,7 +1737,7 @@
    "verse": 51,
    "kind": "deity",
    "weight": "minor",
-   "change": "Disciples' reply drops \"Lord\"",
+   "change": "Disciples' reply doesn't have \"Lord\"",
    "note": "Some early manuscripts lack the disciples' address \"Lord\" in their answer, which the NIV follows; the Textus Receptus includes it. The title is applied to Jesus many times elsewhere in Matthew."
   },
   {
@@ -1755,7 +1755,7 @@
    "verse": 21,
    "kind": "omission",
    "weight": "major",
-   "change": "Whole verse omitted: prayer and fasting needed",
+   "change": "Whole verse not in its text: prayer and fasting needed",
    "note": "The verse is in the Byzantine majority and the Textus Receptus but not in the first hand of Sinaiticus or Vaticanus, which the NIV follows. Mark 9:29 still speaks of prayer, and Jesus teaches fasting in Matthew 6:16-18."
   },
   {
@@ -1764,8 +1764,8 @@
    "verse": 11,
    "kind": "salvation",
    "weight": "major",
-   "change": "Whole verse omitted: Son of Man came to save the lost",
-   "note": "The verse is missing from the oldest manuscripts and is widely thought to have been copied in from the parallel at Luke 19:10, where it is undisputed. The doctrine that Christ came to save the lost is affirmed there and throughout the Gospels regardless."
+   "change": "Verse not in its text: the Son of Man came to save the lost",
+   "note": "The verse is not in the oldest manuscripts. The same saying stands in all texts at Luke 19:10, and that Christ came to save the lost is taught throughout the Gospels."
   },
   {
    "book": 40,
@@ -1773,8 +1773,8 @@
    "verse": 9,
    "kind": "other",
    "weight": "major",
-   "change": "Drops the clause that marrying her is adultery",
-   "note": "The clause is present in the Byzantine majority text and Textus Receptus but is treated by critical editors as an assimilation to Matthew 5:32, and is absent from the earliest manuscripts the NIV follows. Its omission narrows what the verse says about remarriage after divorce."
+   "change": "Doesn't have the clause that marrying her is adultery",
+   "note": "The clause is in the Byzantine majority text and Textus Receptus but not in Sinaiticus or some other early manuscripts, which the NIV follows. The same teaching stands in Matthew 5:32."
   },
   {
    "book": 40,
@@ -1791,7 +1791,7 @@
    "verse": 16,
    "kind": "salvation",
    "weight": "major",
-   "change": "Drops \"for many be called, but few chosen\"",
+   "change": "Doesn't have \"for many be called, but few chosen\"",
    "note": "The clause is in the Byzantine majority and the Textus Receptus but not in Sinaiticus or Vaticanus, which the NIV follows. The same words stand in Matthew 22:14."
   },
   {
@@ -1800,7 +1800,7 @@
    "verse": 22,
    "kind": "omission",
    "weight": "major",
-   "change": "Drops the clause about being baptized with his baptism",
+   "change": "Doesn't have the clause about being baptized with his baptism",
    "note": "The clause is in the Byzantine majority and the Textus Receptus but not in Sinaiticus or Vaticanus, which the NIV follows. The same saying stands in full in Mark 10:38-39."
   },
   {
@@ -1809,7 +1809,7 @@
    "verse": 8,
    "kind": "deity",
    "weight": "minor",
-   "change": "\"even Christ\" dropped from \"your Master\"",
+   "change": "Doesn't have \"even Christ\" after \"your Master\"",
    "note": "The words \"even Christ\" are in the Byzantine text and Textus Receptus but absent from the earliest manuscripts the NIV follows. Jesus is still named as the one Instructor, the Messiah, at Matthew 23:10."
   },
   {
@@ -1818,7 +1818,7 @@
    "verse": 14,
    "kind": "judgment",
    "weight": "major",
-   "change": "Whole verse omitted: woe for devouring widows' houses",
+   "change": "Whole verse not in its text: woe for devouring widows' houses",
    "note": "The verse is absent from the earliest manuscripts and is generally held to have been copied in from the parallel accounts at Mark 12:40 and Luke 20:47, where it is undisputed; the NIV follows the shorter text. The condemnation itself is preserved in those parallels."
   },
   {
@@ -1827,7 +1827,7 @@
    "verse": 36,
    "kind": "deity",
    "weight": "major",
-   "change": "Adds \"nor the Son\" to those who do not know",
+   "change": "Has \"nor the Son\" to those who do not know",
    "note": "Sinaiticus, Vaticanus and other early witnesses have \"nor the Son\"; the Byzantine majority and the Textus Receptus do not. The same words stand in the KJV at Mark 13:32."
   },
   {
@@ -1836,8 +1836,8 @@
    "verse": 13,
    "kind": "deity",
    "weight": "major",
-   "change": "Drops \"wherein the Son of man cometh\"",
-   "note": "The clause naming the Son of Man's coming is in the Textus Receptus but is regarded as an interpolation drawn from Matthew 24:44, and is missing from the earliest manuscripts the NIV follows; the verse still warns to watch, but without naming who is coming."
+   "change": "Doesn't have \"wherein the Son of man cometh\"",
+   "note": "The clause is in the Textus Receptus but not in the earliest manuscripts the NIV follows. The call to watch is the same, and Matthew 24:44 speaks of the Son of man's coming."
   },
   {
    "book": 40,
@@ -1845,8 +1845,8 @@
    "verse": 35,
    "kind": "prophecy",
    "weight": "major",
-   "change": "Omits the Psalm 22 fulfillment quotation",
-   "note": "The quotation \"that it might be fulfilled... cast lots\" is present in the Byzantine text and Textus Receptus but is considered a scribal insertion drawn from John 19:24, and is absent from the earliest manuscripts the NIV follows. The same fulfillment is stated, undisputed, in John's account."
+   "change": "Doesn't have the Psalm 22 fulfilment quotation",
+   "note": "The quotation \"that it might be fulfilled... cast lots\" is in the Byzantine text and Textus Receptus but not in the earliest manuscripts the NIV follows. John 19:24 states the same fulfilment in all texts."
   },
   {
    "book": 40,
@@ -1863,7 +1863,7 @@
    "verse": 20,
    "kind": "other",
    "weight": "minor",
-   "change": "Drops the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "\"Amen\" is present in the Byzantine text and Textus Receptus at the end of Matthew but absent from the earliest manuscripts the NIV follows; it is a liturgical affirmation rather than a doctrinal statement, so its absence changes nothing substantive."
   },
   {
@@ -1881,8 +1881,8 @@
    "verse": 15,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"to heal sicknesses\"",
-   "note": "The clause is in the Byzantine majority text and Textus Receptus but missing from the earliest Alexandrian manuscripts, which the NIV follows; only authority over demons is listed. Jesus's healing ministry is still described throughout the surrounding narrative."
+   "change": "Doesn't have \"to heal sicknesses\"",
+   "note": "The clause is in the Byzantine majority text and Textus Receptus but not in the earliest Alexandrian manuscripts, which the NIV follows; its verse speaks of authority over demons. Jesus's healing ministry is described throughout the surrounding narrative."
   },
   {
    "book": 41,
@@ -1899,8 +1899,8 @@
    "verse": 11,
    "kind": "judgment",
    "weight": "major",
-   "change": "Omits the Sodom and Gomorrah judgment warning",
-   "note": "The sentence warning that Sodom and Gomorrah will fare better \"in the day of judgment\" is present in the Byzantine text but absent from the earliest manuscripts, which the NIV follows; a nearly identical warning survives in the parallel at Matthew 10:15."
+   "change": "Doesn't have the Sodom and Gomorrah judgment warning",
+   "note": "The warning that Sodom and Gomorrah will fare better \"in the day of judgment\" is in the Byzantine text but not in the earliest manuscripts, which the NIV follows. A nearly identical warning stands in Matthew 10:15."
   },
   {
    "book": 41,
@@ -1908,8 +1908,8 @@
    "verse": 16,
    "kind": "omission",
    "weight": "major",
-   "change": "Verse omitted: \"if any man have ears to hear\"",
-   "note": "This exhortation is missing from the earliest manuscripts and is widely regarded as a scribal insertion repeating Mark 4:9 and 4:23; the NIV follows the earlier text. The saying itself is preserved elsewhere in Mark."
+   "change": "Verse not in its text: \"if any man have ears to hear\"",
+   "note": "The verse is not in the earliest manuscripts, which the NIV follows. The same saying stands in Mark 4:9 and 4:23."
   },
   {
    "book": 41,
@@ -1917,8 +1917,8 @@
    "verse": 24,
    "kind": "deity",
    "weight": "minor",
-   "change": "Drops the address \"Lord\"",
-   "note": "The Textus Receptus has the father address Jesus as \"Lord\" (and \"with tears\"), phrases missing from the earliest manuscripts, which the NIV follows. The father's plea and its content are otherwise unchanged."
+   "change": "Doesn't have the address \"Lord\"",
+   "note": "The Textus Receptus has the father address Jesus as \"Lord\" (and \"with tears\"); the earliest manuscripts, which the NIV follows, don't have these words. The father's plea is the same, and other verses still call him Lord."
   },
   {
    "book": 41,
@@ -1926,7 +1926,7 @@
    "verse": 29,
    "kind": "other",
    "weight": "major",
-   "change": "Drops \"and fasting\" from \"prayer and fasting\"",
+   "change": "Doesn't have \"and fasting\" from \"prayer and fasting\"",
    "note": "\"And fasting\" is in the Byzantine majority and the Textus Receptus but not in the first hand of Sinaiticus or Vaticanus, which the NIV follows. Prayer is kept here, and Jesus teaches fasting in Matthew 6:16-18."
   },
   {
@@ -1935,8 +1935,8 @@
    "verse": 44,
    "kind": "judgment",
    "weight": "major",
-   "change": "Verse omitted: \"where their worm dieth not\"",
-   "note": "This description of unquenched judgment is missing from the earliest manuscripts at verse 44, most likely copied into later manuscripts from verse 48 where it does appear; the NIV follows the earlier text. The same warning stands four verses later, at verse 48, in both versions."
+   "change": "Verse not in its text: \"where their worm dieth not\"",
+   "note": "The verse is not in the earliest manuscripts, which the NIV follows. The same warning stands at verse 48 in both versions."
   },
   {
    "book": 41,
@@ -1944,8 +1944,8 @@
    "verse": 46,
    "kind": "judgment",
    "weight": "major",
-   "change": "Verse omitted again: \"where their worm dieth not\"",
-   "note": "As at verse 44, this refrain is missing from the earliest manuscripts at verse 46 and is generally regarded as copied from verse 48; the NIV follows the earlier text, keeping the saying only once."
+   "change": "Verse not in its text again: \"where their worm dieth not\"",
+   "note": "As at verse 44, the verse is not in the earliest manuscripts, which the NIV follows. The same warning stands at verse 48 in both versions."
   },
   {
    "book": 41,
@@ -1953,8 +1953,8 @@
    "verse": 49,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"every sacrifice shall be salted with salt\"",
-   "note": "This second half of the saying, echoing the Old Testament salt of the covenant (Leviticus 2:13), is present in the Byzantine text but missing from the earliest manuscripts, which the NIV follows."
+   "change": "Doesn't have \"every sacrifice shall be salted with salt\"",
+   "note": "This second half of the saying, echoing the Old Testament salt of the covenant (Leviticus 2:13), is in the Byzantine text but not in the earliest manuscripts, which the NIV follows."
   },
   {
    "book": 41,
@@ -1962,7 +1962,7 @@
    "verse": 21,
    "kind": "other",
    "weight": "major",
-   "change": "Omits \"take up the cross\"",
+   "change": "Doesn't have \"take up the cross\"",
    "note": "The words are in the Byzantine majority and the Textus Receptus but not in Sinaiticus or Vaticanus, which the NIV follows. Jesus gives the same call in Mark 8:34."
   },
   {
@@ -1971,8 +1971,8 @@
    "verse": 24,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"for them that trust in riches\"",
-   "note": "The qualifying phrase limiting the hard saying to those who trust in riches is present in the Byzantine text but missing from the earliest manuscripts, which the NIV follows, making the saying about entering the kingdom more general."
+   "change": "Doesn't have \"for them that trust in riches\"",
+   "note": "The phrase is in the Byzantine text but not in the earliest manuscripts, which the NIV follows. The KJV speaks of those who trust in riches; the NIV speaks of entering the kingdom in general."
   },
   {
    "book": 41,
@@ -1989,8 +1989,8 @@
    "verse": 26,
    "kind": "salvation",
    "weight": "major",
-   "change": "Verse omitted: forgiving others so God forgives you",
-   "note": "This verse, duplicating Matthew 6:15, is missing from the earliest manuscripts, which the NIV follows; the same teaching linking God's forgiveness to our forgiving others is given by Jesus elsewhere, including Matthew 6:14."
+   "change": "Verse not in its text: forgiving others so God forgives you",
+   "note": "The verse is not in the earliest manuscripts, which the NIV follows. Jesus gives the same teaching in Matthew 6:14-15."
   },
   {
    "book": 41,
@@ -1998,7 +1998,7 @@
    "verse": 34,
    "kind": "deity",
    "weight": "minor",
-   "change": "Drops the title \"the Son of man\"",
+   "change": "Doesn't have the title \"the Son of man\"",
    "note": "The Greek clause here has no expressed subject; the KJV supplies \"the Son of man\" to connect the parable to Jesus, while the NIV renders it impersonally as \"a man.\" Both describe the same parable of a master's return."
   },
   {
@@ -2007,8 +2007,8 @@
    "verse": 28,
    "kind": "prophecy",
    "weight": "major",
-   "change": "Verse omitted: \"numbered with the transgressors\"",
-   "note": "This citation of Isaiah 53:12 is missing from the earliest manuscripts, which the NIV follows, and is generally thought to have been copied in from Luke 22:37. The same prophecy and its fulfillment in Christ's death are stated in Luke's Gospel."
+   "change": "Verse not in its text: \"numbered with the transgressors\"",
+   "note": "This citation of Isaiah 53:12 is not in the earliest manuscripts, which the NIV follows. The same prophecy and its fulfilment in Christ's death stand in Luke 22:37."
   },
   {
    "book": 41,
@@ -2115,7 +2115,7 @@
    "verse": 20,
    "kind": "omission",
    "weight": "major",
-   "change": "In Mark 16:9–20, set apart; omits the closing \"Amen\"",
+   "change": "In Mark 16:9–20, set apart; doesn't have the closing \"Amen\"",
    "note": "The NIV sets Mark 16:9–20 apart: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it. This e-Sword copy prints the passage in italics."
   },
   {
@@ -2151,8 +2151,8 @@
    "verse": 40,
    "kind": "other",
    "weight": "minor",
-   "change": "Omits \"in spirit\" from the child's growth",
-   "note": "\"In spirit\" is present in the Byzantine text but missing from the earliest manuscripts, which the NIV follows, possibly because it echoes the same phrase already used of John the Baptist in Luke 1:80. The child's growth in wisdom and God's grace on him remain."
+   "change": "Doesn't have \"in spirit\" from the child's growth",
+   "note": "\"In spirit\" is in the Byzantine text but not in the earliest manuscripts, which the NIV follows. The same phrase is used of John the Baptist in Luke 1:80. Both speak of the child's wisdom and God's grace on him."
   },
   {
    "book": 42,
@@ -2169,8 +2169,8 @@
    "verse": 4,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"but by every word of God\"",
-   "note": "The clause is in the Textus Receptus, harmonizing with the parallel in Matthew 4:4, but absent from the earliest Alexandrian manuscripts that the NIV follows here. The full saying from Deuteronomy 8:3 is still given in Matthew's account."
+   "change": "Doesn't have \"but by every word of God\"",
+   "note": "The clause is in the Textus Receptus but not in the earliest Alexandrian manuscripts, which the NIV follows here. The full saying from Deuteronomy 8:3 stands in Matthew 4:4."
   },
   {
    "book": 42,
@@ -2178,8 +2178,8 @@
    "verse": 8,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"Get thee behind me, Satan\"",
-   "note": "The rebuke is in the Byzantine text and Textus Receptus but missing from the oldest Lukan manuscripts, which the NIV follows; it is thought to have been borrowed from Matthew's account. Jesus still rebukes Satan by name at Matthew 4:10 in both versions (\"Away from me, Satan!\" in the NIV)."
+   "change": "Doesn't have \"Get thee behind me, Satan\"",
+   "note": "The rebuke is in the Byzantine text and Textus Receptus but not in the oldest manuscripts of Luke, which the NIV follows. Jesus rebukes Satan by name at Matthew 4:10 in both versions (\"Away from me, Satan!\" in the NIV)."
   },
   {
    "book": 42,
@@ -2187,7 +2187,7 @@
    "verse": 18,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"to heal the brokenhearted\"",
+   "change": "Doesn't have \"to heal the brokenhearted\"",
    "note": "The NIV follows Sinaiticus, Vaticanus and other early witnesses, which lack the clause; the Byzantine majority and the Textus Receptus have it. The words are in Isaiah 61:1, which Jesus is reading."
   },
   {
@@ -2205,8 +2205,8 @@
    "verse": 38,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and both are preserved\"",
-   "note": "This closing clause, matching Matthew 9:17, is in the Textus Receptus but not in the earliest witnesses to Luke, which the NIV follows. It adds no doctrine of its own, only a detail about wineskins."
+   "change": "Doesn't have \"and both are preserved\"",
+   "note": "This closing clause is in the Textus Receptus but not in the earliest witnesses to Luke, which the NIV follows. It also stands in Matthew 9:17, and the teaching is the same."
   },
   {
    "book": 42,
@@ -2214,7 +2214,7 @@
    "verse": 55,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"what manner of spirit ye are of\"",
+   "change": "Doesn't have \"what manner of spirit ye are of\"",
    "note": "The rebuke is in many later manuscripts and the Textus Receptus but not in P45, P75, Sinaiticus or Vaticanus, which the NIV follows. That Jesus rebuked them is in both."
   },
   {
@@ -2223,8 +2223,8 @@
    "verse": 56,
    "kind": "salvation",
    "weight": "major",
-   "change": "Omits \"the Son of man...but to save them\"",
-   "note": "Jesus's statement of his saving purpose is missing from the same early manuscripts that lack verse 55b, and the NIV follows them. The same idea, that the Son of Man came to save rather than destroy, is affirmed elsewhere, e.g. Luke 19:10 and John 3:17."
+   "change": "Doesn't have \"the Son of man...but to save them\"",
+   "note": "The sentence is not in the early manuscripts that also don't have verse 55b, and the NIV follows them. That the Son of Man came to save is taught in Luke 19:10 and John 3:17."
   },
   {
    "book": 42,
@@ -2232,8 +2232,8 @@
    "verse": 57,
    "kind": "deity",
    "weight": "minor",
-   "change": "Drops the address \"Lord\"",
-   "note": "The NIV's underlying Greek text omits the vocative \"Lord\" that some manuscripts include here. The man's intent to follow Jesus is unchanged either way."
+   "change": "Doesn't have the address \"Lord\"",
+   "note": "Some manuscripts have \"Lord\" here; the Greek text behind the NIV doesn't. The man's intent to follow Jesus is the same."
   },
   {
    "book": 42,
@@ -2242,7 +2242,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"hell\" becomes \"Hades\"",
-   "note": "The Greek word is Hades, the realm of the dead, which the NIV transliterates rather than rendering \"hell\" as the KJV does. This can read as milder than the KJV's word, though both describe a place of downfall and judgment."
+   "note": "The Greek word is Hades, the realm of the dead, which the KJV renders \"hell\" and the NIV transliterates. Both describe a place of downfall and judgment."
   },
   {
    "book": 42,
@@ -2250,8 +2250,8 @@
    "verse": 2,
    "kind": "omission",
    "weight": "major",
-   "change": "Drops \"which art in heaven\" and \"as in heaven, so in earth\"",
-   "note": "Luke's shorter form of the Lord's Prayer, lacking these phrases, is what the earliest manuscripts have; the longer KJV form is harmonized with Matthew 6:9-10. The petition for God's will to be done is not made in Luke's version as a result."
+   "change": "Doesn't have \"which art in heaven\" and \"as in heaven, so in earth\"",
+   "note": "The KJV has the longer form of the Lord's Prayer; Luke's earliest manuscripts have a shorter one, without these phrases or the petition for God's will to be done. All of them stand in Matthew 6:9-10."
   },
   {
    "book": 42,
@@ -2259,7 +2259,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"but deliver us from evil\"",
+   "change": "Doesn't have \"but deliver us from evil\"",
    "note": "Luke's Lord's Prayer in P75, Sinaiticus and Vaticanus is shorter than the Byzantine and Textus Receptus text; the NIV follows the shorter form. The petition stands in Matthew 6:13."
   },
   {
@@ -2268,8 +2268,8 @@
    "verse": 11,
    "kind": "omission",
    "weight": "major",
-   "change": "Drops the bread-for-a-stone example",
-   "note": "Luke's earliest manuscripts have only the fish-and-snake example; the bread-and-stone pairing found in the KJV is imported from the parallel in Matthew 7:9. No point of doctrine is affected, but roughly half the verse's content is gone."
+   "change": "Doesn't have the bread-for-a-stone example",
+   "note": "Some of Luke's earliest manuscripts, P75 and Vaticanus among them, have only the fish-and-snake example; the KJV also has the bread and the stone, which stand in Matthew 7:9. The teaching is the same."
   },
   {
    "book": 42,
@@ -2278,7 +2278,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"hell\" becomes \"Hades\"",
-   "note": "As at Luke 10:15, the NIV transliterates the Greek Hades rather than using \"hell\". The scene described, torment after death, is the same in both."
+   "note": "As at Luke 10:15, the Greek is Hades, the realm of the dead; the KJV has \"hell\", the NIV \"Hades\". The scene, torment after death, is the same in both."
   },
   {
    "book": 42,
@@ -2286,8 +2286,8 @@
    "verse": 36,
    "kind": "omission",
    "weight": "major",
-   "change": "Whole verse omitted",
-   "note": "\"Two men shall be in the field...\" is absent from the earliest manuscripts and is thought to be copied in from the parallel at Matthew 24:40; the NIV omits it (usually with a footnote) rather than translate it. The same saying is present in Matthew, so the teaching itself is not lost to readers of the whole Bible."
+   "change": "Verse not in its text: \"Two men shall be in the field\"",
+   "note": "The verse is not in the earliest manuscripts; the NIV usually gives it in a footnote. The same saying stands in Matthew 24:40."
   },
   {
    "book": 42,
@@ -2304,8 +2304,8 @@
    "verse": 17,
    "kind": "omission",
    "weight": "major",
-   "change": "Whole verse omitted",
-   "note": "\"For of necessity he must release one unto them at the feast\" is missing from the earliest manuscripts (including P75, Sinaiticus and Vaticanus) and is considered borrowed from Matthew 27:15/Mark 15:6; the NIV omits it, usually with a footnote. The custom itself is still described in the surrounding verses and in the other Gospels."
+   "change": "Verse not in its text: the custom of releasing one prisoner at the feast",
+   "note": "The verse is not in the earliest manuscripts (including P75, Alexandrinus and Vaticanus); the NIV usually gives it in a footnote. The custom is stated in Matthew 27:15 and Mark 15:6."
   },
   {
    "book": 42,
@@ -2313,8 +2313,8 @@
    "verse": 38,
    "kind": "omission",
    "weight": "minor",
-   "change": "Drops \"in letters of Greek, and Latin, and Hebrew\"",
-   "note": "The clause naming the sign's three languages is in the Byzantine/Textus Receptus tradition but missing from the earlier manuscripts the NIV follows; it is a historical detail, not doctrine."
+   "change": "Doesn't have \"in letters of Greek, and Latin, and Hebrew\"",
+   "note": "The clause naming the sign's three languages is in the Byzantine text and the Textus Receptus but not in the earlier manuscripts the NIV follows. It is a historical detail, and the teaching is the same."
   },
   {
    "book": 42,
@@ -2331,7 +2331,7 @@
    "verse": 42,
    "kind": "omission",
    "weight": "minor",
-   "change": "Drops \"and of an honeycomb\"",
+   "change": "Doesn't have \"and of an honeycomb\"",
    "note": "Several early manuscripts lack the honeycomb, which the NIV follows; the Byzantine text behind the KJV includes it. Neither reading affects doctrine."
   },
   {
@@ -2340,8 +2340,8 @@
    "verse": 53,
    "kind": "omission",
    "weight": "minor",
-   "change": "Drops closing \"Amen\"; \"blessing\" God is also dropped",
-   "note": "The closing \"Amen\" is in the Byzantine/Textus Receptus text but absent from the earliest manuscripts, which the NIV follows. The two verbs \"praising and blessing\" also become one, \"praising\", with no change of meaning."
+   "change": "Doesn't have \"and blessing\" or the closing \"Amen\"",
+   "note": "The closing \"Amen\" is in the Byzantine text and the Textus Receptus but not in the earliest manuscripts, which the NIV follows. The KJV has \"praising and blessing\", the NIV \"praising\"; the meaning is the same."
   },
   {
    "book": 43,
@@ -2350,7 +2350,7 @@
    "kind": "deity",
    "weight": "major",
    "change": "\"only begotten Son\" becomes \"one and only Son, who is himself God\"",
-   "note": "The NIV follows P66, P75, Sinaiticus and Vaticanus (monogenes theos, \"only God\"); the Byzantine majority and the Textus Receptus read \"only begotten Son\". It drops \"begotten\" but states Christ's deity explicitly."
+   "note": "The NIV follows P66, P75, Sinaiticus and Vaticanus (monogenes theos, \"only God\") and states Christ's deity explicitly; the Byzantine majority and the Textus Receptus read \"only begotten Son\". Hebrews 1:5 speaks of the Son as begotten."
   },
   {
    "book": 43,
@@ -2367,8 +2367,8 @@
    "verse": 13,
    "kind": "deity",
    "weight": "major",
-   "change": "Drops \"which is in heaven\" after \"Son of man\"",
-   "note": "The Byzantine/Textus Receptus text adds that the Son of Man \"is in heaven\" even while speaking on earth, implying his omnipresence; the earlier manuscripts the NIV follows lack this clause."
+   "change": "Doesn't have \"which is in heaven\" after \"Son of man\"",
+   "note": "The Byzantine text and the Textus Receptus have the clause, which says the Son of Man is in heaven even while speaking on earth; the earlier manuscripts the NIV follows don't. John 1:18 also says he is in the bosom of the Father."
   },
   {
    "book": 43,
@@ -2385,7 +2385,7 @@
    "verse": 42,
    "kind": "deity",
    "weight": "major",
-   "change": "Drops \"the Christ\"; keeps only \"the Saviour of the world\"",
+   "change": "Doesn't have \"the Christ\"; keeps only \"the Saviour of the world\"",
    "note": "Early manuscripts the NIV follows lack \"the Christ\" here, leaving only \"the Saviour of the world\"; the Textus Receptus underlying the KJV includes both titles."
   },
   {
@@ -2394,7 +2394,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "major",
-   "change": "Whole verse dropped (angel troubling the pool)",
+   "change": "Verse not in its text: the angel troubling the pool",
    "note": "The verse is in Alexandrinus, the Byzantine majority and the Textus Receptus but not in P66, P75, Sinaiticus or Vaticanus, which the NIV follows. Verse 7 still speaks of the water being stirred."
   },
   {
@@ -2412,7 +2412,7 @@
    "verse": 47,
    "kind": "salvation",
    "weight": "major",
-   "change": "Drops \"on me\"; belief's object is left unstated",
+   "change": "Doesn't have \"on me\"; belief's object is left unstated",
    "note": "Some early manuscripts lack \"in me\" after \"believeth,\" leaving \"the one who believes\" without a stated object; the NIV follows them, though faith in Christ specifically is affirmed throughout the rest of John."
   },
   {
@@ -2538,8 +2538,8 @@
    "verse": 59,
    "kind": "omission",
    "weight": "minor",
-   "change": "Drops \"going through the midst of them, and so passed by\"",
-   "note": "This clause, echoing Luke 4:30, is widely regarded as a scribal harmonization absent from the earliest manuscripts, which the NIV follows. It removes a vivid but non-doctrinal detail of Jesus's escape."
+   "change": "Doesn't have \"going through the midst of them, and so passed by\"",
+   "note": "The clause is not in the earliest manuscripts, which the NIV follows; Luke 4:30 has like words. Jesus still hides himself and leaves the temple."
   },
   {
    "book": 43,
@@ -2565,8 +2565,8 @@
    "verse": 26,
    "kind": "omission",
    "weight": "minor",
-   "change": "Drops \"as I said unto you\"",
-   "note": "This closing clause, referring back to an earlier statement, is present in the Byzantine/Textus Receptus text but missing from the earliest manuscripts, which the NIV follows. No doctrine turns on it."
+   "change": "Doesn't have \"as I said unto you\"",
+   "note": "This closing clause, referring back to an earlier statement, is in the Byzantine text and the Textus Receptus but not in the earliest manuscripts, which the NIV follows. The teaching is the same."
   },
   {
    "book": 43,
@@ -2574,7 +2574,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "minor",
-   "change": "Drops \"Simon's son\" from Judas's description",
+   "change": "Doesn't have \"Simon's son\" from Judas's description",
    "note": "Manuscripts vary on how fully Judas is identified here; some include \"Simon's son\" and others do not. The NIV follows the shorter form; it is a genealogical detail, not doctrine."
   },
   {
@@ -2592,8 +2592,8 @@
    "verse": 16,
    "kind": "omission",
    "weight": "minor",
-   "change": "Drops \"because I go to the Father\"",
-   "note": "This clause is present in the Byzantine/Textus Receptus text, likely repeated by scribes from verse 17, but absent from the earliest manuscripts, which the NIV follows. The same statement appears in the very next verse."
+   "change": "Doesn't have \"because I go to the Father\"",
+   "note": "The clause is in the Byzantine text and the Textus Receptus but not in the earliest manuscripts, which the NIV follows. The same statement stands in the next verse."
   },
   {
    "book": 43,
@@ -2601,7 +2601,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Drops closing \"Amen\"",
+   "change": "Doesn't have closing \"Amen\"",
    "note": "The closing \"Amen\" is in the Byzantine majority and the Textus Receptus but not in Sinaiticus or Vaticanus, which the NIV follows. The meaning is unchanged."
   },
   {
@@ -2611,7 +2611,7 @@
    "kind": "other",
    "weight": "major",
    "change": "\"Commandments\" becomes \"instructions\"",
-   "note": "A translation choice rather than a manuscript difference: the Greek word covers both authoritative command and general instruction, and the NIV opts for the softer sense for what the risen Christ told the apostles."
+   "note": "A translation choice, not a manuscript difference: the Greek word covers both command and instruction. The KJV has \"commandments\", the NIV \"instructions\", for what the risen Christ told the apostles."
   },
   {
    "book": 44,
@@ -2620,7 +2620,7 @@
    "kind": "judgment",
    "weight": "major",
    "change": "\"Hell\" becomes \"the realm of the dead\"",
-   "note": "The Greek is \"Hades,\" the abode of the dead generally, which the KJV renders \"hell\" as it often does; the NIV's \"realm of the dead\" avoids implying the place of final punishment (Gehenna). Both translate the same Greek word."
+   "note": "The Greek is \"Hades\", the realm of the dead. The KJV has \"hell\", as it often does; the NIV has \"the realm of the dead\". Both translate the same Greek word."
   },
   {
    "book": 44,
@@ -2628,7 +2628,7 @@
    "verse": 30,
    "kind": "prophecy",
    "weight": "major",
-   "change": "Drops \"Christ\"; shortens the oath about David's throne",
+   "change": "Doesn't have \"Christ\"; shortens the oath about David's throne",
    "note": "The earliest manuscripts have a shorter text here, lacking \"according to the flesh, he would raise up Christ\"; the NIV follows them, so the promised heir to David's throne is left unnamed as \"Christ\" in this verse, though the identification is made elsewhere in the sermon."
   },
   {
@@ -2638,7 +2638,7 @@
    "kind": "judgment",
    "weight": "major",
    "change": "\"Hell\" becomes \"the realm of the dead\"",
-   "note": "As at Acts 2:27, the Greek is \"Hades\"; the NIV's rendering avoids the connotation of final punishment that \"hell\" carries in modern English. (The verse also renders \"Christ\" as \"Messiah,\" the same word in Greek and Hebrew.)"
+   "note": "As at Acts 2:27, the Greek is \"Hades\", the realm of the dead; the KJV has \"hell\". (The verse also renders \"Christ\" as \"Messiah\", the same word in Greek and Hebrew.)"
   },
   {
    "book": 44,
@@ -2673,7 +2673,7 @@
    "verse": 24,
    "kind": "deity",
    "weight": "minor",
-   "change": "Drops \"thou art God\"; \"Lord\" becomes \"Sovereign Lord\"",
+   "change": "Doesn't have \"thou art God\"; \"Lord\" becomes \"Sovereign Lord\"",
    "note": "The Byzantine text and Textus Receptus have \"thou art God\" after the address; the earliest manuscripts lack it, and the NIV follows them, rendering Despota as \"Sovereign Lord\". The prayer still names God as maker of heaven and earth."
   },
   {
@@ -2682,7 +2682,7 @@
    "verse": 30,
    "kind": "deity",
    "weight": "minor",
-   "change": "Drops \"of the Lord\" from the angel's description",
+   "change": "Doesn't have \"of the Lord\" from the angel's description",
    "note": "The Byzantine text and Textus Receptus read \"an angel of the Lord\"; the earliest manuscripts, which the NIV follows, read simply \"an angel.\" The Lord's involvement in Moses' call at the burning bush is still plain from the rest of the account."
   },
   {
@@ -2709,7 +2709,7 @@
    "verse": 37,
    "kind": "deity",
    "weight": "major",
-   "change": "Verse omitted: the eunuch's confession \"Jesus Christ is the Son of God\"",
+   "change": "Verse not in its text: the eunuch's confession \"Jesus Christ is the Son of God\"",
    "note": "The verse is in some later manuscripts, the Latin, Irenaeus and the Textus Receptus but not in P45, P74, Sinaiticus, Vaticanus or the Byzantine majority; the NIV leaves the verse number blank. Faith before baptism is still the pattern of Acts 8:12, and Jesus is preached as the Son of God in 9:20."
   },
   {
@@ -2718,7 +2718,7 @@
    "verse": 5,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"it is hard for thee to kick against the pricks\"",
+   "change": "Doesn't have \"it is hard for thee to kick against the pricks\"",
    "note": "The clause is in the Textus Receptus (from the Latin Vulgate and very few Greek manuscripts) but not in the Byzantine majority or the earliest manuscripts; it matches Paul's account at Acts 26:14. No doctrine is at stake, and the saying is still present at 26:14."
   },
   {
@@ -2727,7 +2727,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"trembling and astonished\", Saul's question and the Lord's reply",
+   "change": "Doesn't have \"trembling and astonished\", Saul's question and the Lord's reply",
    "note": "\"And he trembling and astonished said, Lord, what wilt thou have me to do? And the Lord said unto him\" is in the Textus Receptus (from the Vulgate and very few Greek manuscripts) but not in the Byzantine majority or earlier manuscripts; it echoes Acts 22:10, where the question is still found."
   },
   {
@@ -2736,7 +2736,7 @@
    "verse": 29,
    "kind": "deity",
    "weight": "minor",
-   "change": "Phrase moves to verse 28 as \"in the name of the Lord\"; \"Jesus\" dropped",
+   "change": "Phrase moves to verse 28 as \"in the name of the Lord\"; doesn't have \"Jesus\"",
    "note": "The critical text divides the verses so the phrase ends 9:28 and reads \"the Lord\" without \"Jesus\"; the Textus Receptus has \"in the name of the Lord Jesus\" at 9:29. Paul's bold preaching in Jesus' name is also stated at 9:27."
   },
   {
@@ -2745,8 +2745,8 @@
    "verse": 6,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"he shall tell thee what thou oughtest to do\"",
-   "note": "The Textus Receptus has this clause but the earliest manuscripts lack it; it may have been added from similar words at Acts 10:32 or 11:14. No doctrine is affected, and the NIV's 11:14 still says Peter will bring a message."
+   "change": "Doesn't have \"he shall tell thee what thou oughtest to do\"",
+   "note": "The clause is in the Textus Receptus but not in the earliest manuscripts; similar words stand at Acts 10:32 and 11:14. The NIV's 11:14 still says Peter will bring a message."
   },
   {
    "book": 44,
@@ -2754,8 +2754,8 @@
    "verse": 12,
    "kind": "omission",
    "weight": "minor",
-   "change": "Drops \"wild beasts\" from the list of animals",
-   "note": "The earliest manuscripts list only four-footed animals, reptiles and birds; the Textus Receptus adds \"wild beasts\" as a fourth category. The parallel account at 11:6, retelling this vision, keeps all four categories in both texts."
+   "change": "Doesn't have \"wild beasts\" from the list of animals",
+   "note": "The Textus Receptus has \"wild beasts\" as a fourth category; the earliest manuscripts list four-footed animals, reptiles and birds. The parallel account at 11:6, retelling this vision, has all four in both texts."
   },
   {
    "book": 44,
@@ -2763,8 +2763,8 @@
    "verse": 21,
    "kind": "omission",
    "weight": "major",
-   "change": "Drops \"which were sent unto him from Cornelius\"",
-   "note": "The Textus Receptus identifies the men as sent by Cornelius; the earliest manuscripts, which the NIV follows, just say \"the men.\" The detail is not lost to the reader, since Cornelius sent them earlier in the chapter."
+   "change": "Doesn't have \"which were sent unto him from Cornelius\"",
+   "note": "The Textus Receptus identifies the men as sent by Cornelius; the earliest manuscripts, which the NIV follows, have \"the men\". Both texts say earlier in the chapter that Cornelius sent them."
   },
   {
    "book": 44,
@@ -2772,7 +2772,7 @@
    "verse": 30,
    "kind": "other",
    "weight": "major",
-   "change": "Drops \"fasting\"; Cornelius is only \"praying\"",
+   "change": "Doesn't have \"fasting\"; Cornelius is only \"praying\"",
    "note": "The Textus Receptus has Cornelius \"fasting... and praying\"; the earliest manuscripts lack the fasting clause, and the NIV follows them. Fasting as a devotional practice is well attested elsewhere in Acts and the Gospels."
   },
   {
@@ -2790,7 +2790,7 @@
    "verse": 11,
    "kind": "salvation",
    "weight": "minor",
-   "change": "Drops \"Christ\" from \"the grace of the Lord Jesus Christ\"",
+   "change": "Doesn't have \"Christ\" from \"the grace of the Lord Jesus Christ\"",
    "note": "Some early manuscripts lack \"Christ\" here, and the NIV follows them, leaving \"the grace of our Lord Jesus.\" The statement that salvation is by grace, through the Lord Jesus, is unchanged."
   },
   {
@@ -2808,7 +2808,7 @@
    "verse": 24,
    "kind": "salvation",
    "weight": "major",
-   "change": "Omits the disputed teaching: \"Ye must be circumcised, and keep the law\"",
+   "change": "Doesn't have the disputed teaching: \"Ye must be circumcised, and keep the law\"",
    "note": "The Textus Receptus quotes the false teaching directly; the earliest manuscripts, followed by the NIV, describe it only as \"troubling your minds by what they said,\" without naming it. The circumcision-and-law controversy is still the subject of the whole chapter and is stated plainly elsewhere in it, at 15:1 and 15:5."
   },
   {
@@ -2817,7 +2817,7 @@
    "verse": 34,
    "kind": "omission",
    "weight": "major",
-   "change": "Verse omitted: \"it pleased Silas to abide there still\"",
+   "change": "Verse not in its text: \"it pleased Silas to abide there still\"",
    "note": "The verse is in some manuscripts, the Latin and the Textus Receptus but not in P74, Sinaiticus, Vaticanus or the Byzantine majority. Silas is with Paul again in 15:40."
   },
   {
@@ -2826,7 +2826,7 @@
    "verse": 31,
    "kind": "salvation",
    "weight": "minor",
-   "change": "Drops \"Christ\" from \"the Lord Jesus Christ\"",
+   "change": "Doesn't have \"Christ\" from \"the Lord Jesus Christ\"",
    "note": "The earliest manuscripts read \"the Lord Jesus\" without \"Christ,\" and the NIV follows them. The promise of salvation by belief in the Lord Jesus, given to the Philippian jailer, is unchanged."
   },
   {
@@ -2853,7 +2853,7 @@
    "verse": 21,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"I must by all means keep this feast that cometh in Jerusalem\"",
+   "change": "Doesn't have \"I must by all means keep this feast that cometh in Jerusalem\"",
    "note": "This clause about a feast is in the Byzantine text and Textus Receptus but absent from the earliest manuscripts, and the NIV follows the shorter text. No doctrine is affected; it is a detail of Paul's travel plans."
   },
   {
@@ -2880,8 +2880,8 @@
    "verse": 21,
    "kind": "other",
    "weight": "minor",
-   "change": "Omits \"in the spirit\" from Paul's decision to go to Jerusalem",
-   "note": "Both texts have the same Greek phrase; the NIV simply does not translate \"in the spirit,\" which commentators debate as referring either to Paul's own resolve or the Holy Spirit's leading. Either way, the phrase itself is missing from the NIV's rendering."
+   "change": "Doesn't have \"in the spirit\" from Paul's decision to go to Jerusalem",
+   "note": "Both texts have the same Greek phrase; the KJV renders it and the NIV doesn't. It can refer to Paul's own resolve or to the Holy Spirit's leading."
   },
   {
    "book": 44,
@@ -2889,7 +2889,7 @@
    "verse": 21,
    "kind": "salvation",
    "weight": "minor",
-   "change": "Drops \"Christ\" from \"our Lord Jesus Christ\"",
+   "change": "Doesn't have \"Christ\" from \"our Lord Jesus Christ\"",
    "note": "The earliest manuscripts read \"our Lord Jesus\" without \"Christ,\" and the NIV follows them. Paul's summary of his message here, repentance toward God and faith in the Lord Jesus, is unchanged."
   },
   {
@@ -2907,7 +2907,7 @@
    "verse": 22,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"the multitude must needs come together\"",
+   "change": "Doesn't have \"the multitude must needs come together\"",
    "note": "This clause, predicting that a crowd will gather, is in the Textus Receptus but absent from the earliest manuscripts, which the NIV follows. No doctrine is affected."
   },
   {
@@ -2916,8 +2916,8 @@
    "verse": 9,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits the Pharisees' warning \"let us not fight against God\"",
-   "note": "This clause is in the Textus Receptus but missing from the earliest manuscripts, and the NIV follows the shorter reading. It echoes Gamaliel's similar warning at Acts 5:39, which is untouched."
+   "change": "Doesn't have the Pharisees' warning \"let us not fight against God\"",
+   "note": "The clause is in the Textus Receptus but not in the earliest manuscripts, which the NIV follows. Gamaliel gives a similar warning at Acts 5:39 in both."
   },
   {
    "book": 44,
@@ -2925,7 +2925,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"and would have judged according to our law\"",
+   "change": "Doesn't have \"and would have judged according to our law\"",
    "note": "This is part of a well-known longer reading spanning Acts 24:6-8 that is found in the Textus Receptus but absent from the earliest manuscripts; the NIV follows the shorter text, which continues at verse 8 without a gap in sense. No doctrine is affected."
   },
   {
@@ -2934,8 +2934,8 @@
    "verse": 7,
    "kind": "omission",
    "weight": "major",
-   "change": "Verse omitted: Lysias forcibly took Paul from his accusers",
-   "note": "This verse is part of the same longer reading omitted at 24:6, found in the Textus Receptus and some later manuscripts but absent from the earliest; the NIV follows the shorter text, leaving the verse blank. It is a narrative detail with no doctrine at stake."
+   "change": "Verse not in its text: Lysias forcibly took Paul from his accusers",
+   "note": "This verse is part of the longer reading that begins at 24:6. It is in the Textus Receptus and some later manuscripts but not in the earliest, which the NIV follows. It is a detail of the narrative."
   },
   {
    "book": 44,
@@ -2943,7 +2943,7 @@
    "verse": 16,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits that the centurion delivered prisoners to the guard's captain",
+   "change": "Doesn't have that the centurion delivered prisoners to the guard's captain",
    "note": "The clause is present in the Byzantine text and Textus Receptus but absent from the earliest manuscripts, which the NIV follows here; it is a narrative detail, not a doctrinal point."
   },
   {
@@ -2952,7 +2952,7 @@
    "verse": 29,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits the verse: the Jews' departure and dispute",
+   "change": "Doesn't have the verse: the Jews' departure and dispute",
    "note": "The verse is in the Byzantine majority and the Textus Receptus but not in P74, Sinaiticus or Vaticanus, which the NIV follows. Verses 24-25 still tell of their disagreement."
   },
   {
@@ -2961,7 +2961,7 @@
    "verse": 16,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"of Christ\" from \"the gospel of Christ\"",
+   "change": "Doesn't have \"of Christ\" from \"the gospel of Christ\"",
    "note": "Sinaiticus, Vaticanus and other early manuscripts lack \"of Christ\" here, which the Byzantine text and Textus Receptus include; the gospel is identified as Christ's throughout Romans regardless."
   },
   {
@@ -2979,7 +2979,7 @@
    "verse": 11,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"our Lord\" from \"Jesus Christ our Lord\"",
+   "change": "Doesn't have \"our Lord\" from \"Jesus Christ our Lord\"",
    "note": "The shorter \"Christ Jesus\" is found in the earliest manuscripts; the Byzantine text and Textus Receptus have the fuller title. Christ's lordship is affirmed throughout Romans regardless."
   },
   {
@@ -2988,7 +2988,7 @@
    "verse": 1,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"who walk not after the flesh, but after the Spirit\"",
+   "change": "Doesn't have \"who walk not after the flesh, but after the Spirit\"",
    "note": "The clause is in the Byzantine majority and the Textus Receptus but not in the first hand of Sinaiticus or Vaticanus, which the NIV follows. The same words stand in 8:4."
   },
   {
@@ -3006,7 +3006,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"otherwise work is no more work\"",
+   "change": "Doesn't have \"otherwise work is no more work\"",
    "note": "The second half of the verse is in the Byzantine majority and the Textus Receptus but not in P46, the first hand of Sinaiticus or Alexandrinus. The first half still sets grace against works."
   },
   {
@@ -3024,8 +3024,8 @@
    "verse": 6,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"he that regardeth not the day...he doth not regard it\"",
-   "note": "This balancing clause about not observing a day is missing from the earliest manuscripts and is considered a scribal duplication; the teaching on Christian liberty over days is unaffected."
+   "change": "Doesn't have \"he that regardeth not the day...he doth not regard it\"",
+   "note": "This balancing clause about not observing a day is in the KJV's text but not in the earliest manuscripts. The teaching on Christian liberty over days is the same."
   },
   {
    "book": 45,
@@ -3043,7 +3043,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"our Lord Jesus Christ\" becomes \"our Lord Christ\"",
-   "note": "Some early manuscripts omit \"Jesus\" here; the reference to Christ as Lord is unchanged."
+   "note": "Some early manuscripts don't have \"Jesus\" here; both call Christ our Lord."
   },
   {
    "book": 45,
@@ -3051,7 +3051,7 @@
    "verse": 20,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Christ\" and the closing \"Amen\"",
+   "change": "Doesn't have \"Christ\" and the closing \"Amen\"",
    "note": "\"Christ\" is in the Byzantine majority and the Textus Receptus but not in P46, Sinaiticus or Vaticanus, which the NIV follows. The closing \"Amen\" is in the Textus Receptus but not in most manuscripts."
   },
   {
@@ -3060,8 +3060,8 @@
    "verse": 24,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits the verse: \"grace of our Lord Jesus Christ...Amen\"",
-   "note": "Most textual critics regard this verse as a scribal duplicate of verse 20's blessing, absent from the earliest manuscripts; the same blessing is given a few verses earlier."
+   "change": "Doesn't have the verse: \"grace of our Lord Jesus Christ...Amen\"",
+   "note": "The verse is not in the earliest manuscripts. The same blessing stands in verse 20."
   },
   {
    "book": 45,
@@ -3069,8 +3069,8 @@
    "verse": 27,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing note naming Phoebe and Cenchrea",
-   "note": "This is a scribal subscription found in the Byzantine tradition, not part of Paul's original letter; most translations drop such subscriptions as later additions."
+   "change": "Doesn't have the closing note naming Phoebe and Cenchrea",
+   "note": "This is a copyist's note found in the Byzantine tradition, not part of Paul's letter; most translations don't print these notes."
   },
   {
    "book": 46,
@@ -3078,7 +3078,7 @@
    "verse": 4,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Christ\" (twice) from \"our Lord Jesus Christ\"",
+   "change": "Doesn't have \"Christ\" (twice) from \"our Lord Jesus Christ\"",
    "note": "The earliest manuscripts read the shorter \"our Lord Jesus\" in both places in this verse; the Byzantine text and Textus Receptus have the fuller title."
   },
   {
@@ -3096,7 +3096,7 @@
    "verse": 20,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and in your spirit, which are God's\"",
+   "change": "Doesn't have \"and in your spirit, which are God's\"",
    "note": "The clause is in the Byzantine majority and the Textus Receptus but not in P46, Sinaiticus or Vaticanus, which the NIV follows. The call to glorify God in the body remains."
   },
   {
@@ -3105,8 +3105,8 @@
    "verse": 5,
    "kind": "other",
    "weight": "major",
-   "change": "Omits \"fasting\" from \"fasting and prayer\"",
-   "note": "\"Fasting\" is present in the Byzantine text and Textus Receptus but absent from the earliest manuscripts, likely a later ascetic addition; the verse still calls the couple to devote the time to prayer."
+   "change": "Doesn't have \"fasting\" from \"fasting and prayer\"",
+   "note": "\"Fasting\" is in the Byzantine text and Textus Receptus but not in the earliest manuscripts. Both call the couple to devote the time to prayer."
   },
   {
    "book": 46,
@@ -3123,7 +3123,7 @@
    "verse": 18,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"of Christ\" from \"the gospel of Christ\"",
+   "change": "Doesn't have \"of Christ\" from \"the gospel of Christ\"",
    "note": "Some early witnesses lack \"of Christ\" in this phrase; the gospel Paul preaches free of charge is Christ's gospel either way."
   },
   {
@@ -3132,7 +3132,7 @@
    "verse": 28,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"for the earth is the Lord's, and the fulness thereof\"",
+   "change": "Doesn't have \"for the earth is the Lord's, and the fulness thereof\"",
    "note": "The clause is in the Byzantine majority and the Textus Receptus but not in Sinaiticus or Vaticanus, which the NIV follows. The same words from Psalm 24:1 stand in verse 26."
   },
   {
@@ -3141,8 +3141,8 @@
    "verse": 24,
    "kind": "atonement",
    "weight": "major",
-   "change": "Omits \"Take, eat\" and \"broken\" for you",
-   "note": "P46, Sinaiticus and Vaticanus lack both; the Byzantine majority and the Textus Receptus have them. The NIV's \"my body, which is for you\" no longer says it is broken."
+   "change": "Doesn't have \"Take, eat\" and \"broken\" for you",
+   "note": "The Byzantine majority and the Textus Receptus have both; P46, Sinaiticus and Vaticanus don't. The NIV has \"my body, which is for you\"; 15:3 states that Christ died for our sins."
   },
   {
    "book": 46,
@@ -3150,8 +3150,8 @@
    "verse": 29,
    "kind": "other",
    "weight": "minor",
-   "change": "Omits \"unworthily\"; \"the Lord's body\" becomes \"the body of Christ\"",
-   "note": "\"Unworthily\" is present in the Byzantine text and Textus Receptus but missing from the earliest manuscripts; the warning about discerning the body at communion is preserved either way."
+   "change": "Doesn't have \"unworthily\"; \"the Lord's body\" becomes \"the body of Christ\"",
+   "note": "\"Unworthily\" is in the Byzantine text and Textus Receptus but not in the earliest manuscripts. Both warn about discerning the body at communion, and verse 27 still warns against eating unworthily."
   },
   {
    "book": 46,
@@ -3178,7 +3178,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the Lord Jesus Christ\" becomes \"the Lord\"",
-   "note": "The shorter title is found in the earliest manuscripts; the Textus Receptus adds \"Jesus Christ\". The NIV also translates \"Anathema Maranatha\" as \"cursed! Come, Lord!\"."
+   "note": "The Textus Receptus has \"the Lord Jesus Christ\"; the earliest manuscripts have \"the Lord\". The NIV also translates \"Anathema Maranatha\" as \"cursed! Come, Lord!\"."
   },
   {
    "book": 46,
@@ -3195,8 +3195,8 @@
    "verse": 24,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing note naming the letter's bearers",
-   "note": "This is a scribal subscription from the Byzantine tradition, not part of Paul's original text; the NIV drops it as a later addition, as it does elsewhere."
+   "change": "Doesn't have the closing note naming the letter's bearers",
+   "note": "This is a copyist's note from the Byzantine tradition, not part of Paul's text; the NIV doesn't print these notes."
   },
   {
    "book": 47,
@@ -3204,7 +3204,7 @@
    "verse": 6,
    "kind": "salvation",
    "weight": "minor",
-   "change": "Drops the repeated \"salvation\" in the verse's second half",
+   "change": "Doesn't have the repeated \"salvation\" in the verse's second half",
    "note": "The earliest manuscripts order the clauses differently from the Byzantine text and Textus Receptus and lack the second \"salvation\". \"Salvation\" is still named in the first half, as the purpose of the apostles' distress for the Corinthians."
   },
   {
@@ -3223,7 +3223,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the dying of the Lord Jesus\" becomes \"the death of Jesus\"",
-   "note": "Some early manuscripts omit \"Lord\" at this first mention; Jesus is still named as the one whose death and life are carried in the body."
+   "note": "Some early manuscripts don't have \"Lord\" at this first mention. Both name Jesus as the one whose death and life are carried in the body."
   },
   {
    "book": 47,
@@ -3249,7 +3249,7 @@
    "verse": 14,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits closing \"Amen\" and the scribal subscription",
+   "change": "Doesn't have closing \"Amen\" and the scribal subscription",
    "note": "The \"Amen\" is in the Byzantine majority and the Textus Receptus but not in P46, Sinaiticus or Vaticanus, which the NIV follows. The note naming Titus and Luke is a copyist's subscription, not part of the letter."
   },
   {
@@ -3258,7 +3258,7 @@
    "verse": 1,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"that ye should not obey the truth\" and \"among you\"",
+   "change": "Doesn't have \"that ye should not obey the truth\" and \"among you\"",
    "note": "Both phrases are in the Byzantine tradition and Textus Receptus but absent from the early Alexandrian manuscripts the NIV follows; the first is thought to echo Galatians 5:7. The sense of the verse is largely unaffected."
   },
   {
@@ -3267,7 +3267,7 @@
    "verse": 17,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"in Christ\" from the covenant's confirmation",
+   "change": "Doesn't have \"in Christ\" from the covenant's confirmation",
    "note": "The earliest manuscripts lack \"in Christ\" (eis Christon) after \"confirmed before of God\", present in the Byzantine text and Textus Receptus; the covenant's basis in God's own promise is unchanged either way."
   },
   {
@@ -3285,8 +3285,8 @@
    "verse": 15,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"in Christ Jesus\"",
-   "note": "The opening phrase \"in Christ Jesus\" is missing from the earliest manuscripts and thought to be a scribal echo of Galatians 5:6; the point that only the new creation matters is unaffected."
+   "change": "Doesn't have \"in Christ Jesus\"",
+   "note": "\"In Christ Jesus\" is in the KJV's text but not in the earliest manuscripts; the same phrase stands in Galatians 5:6. Both teach that what matters is the new creation."
   },
   {
    "book": 48,
@@ -3294,8 +3294,8 @@
    "verse": 17,
    "kind": "deity",
    "weight": "minor",
-   "change": "\"the Lord Jesus\" becomes just \"Jesus\"",
-   "note": "Some early manuscripts drop \"Lord\" before Jesus in this closing remark about Paul's scars; the title is used of him throughout the rest of the letter."
+   "change": "\"the Lord Jesus\" becomes \"Jesus\"",
+   "note": "Some early manuscripts don't have \"Lord\" in this closing remark about Paul's scars. The next verse calls him our Lord."
   },
   {
    "book": 49,
@@ -3303,7 +3303,7 @@
    "verse": 9,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"by Jesus Christ\" as creation's agent",
+   "change": "Doesn't have \"by Jesus Christ\" as creation's agent",
    "note": "\"By Jesus Christ\" is in the Byzantine majority and the Textus Receptus but not in P46, Sinaiticus or Vaticanus, which the NIV follows. That all things were created by Christ is still stated in Colossians 1:16 and John 1:3."
   },
   {
@@ -3312,8 +3312,8 @@
    "verse": 14,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"of our Lord Jesus Christ\"",
-   "note": "The earliest manuscripts read simply \"the Father\" here, without the added title, likely harmonised from Ephesians 1:3; Christ's relationship to the Father is stated plainly elsewhere in the letter."
+   "change": "Doesn't have \"of our Lord Jesus Christ\"",
+   "note": "The KJV's text has these words; the earliest manuscripts read \"the Father\". The full title stands in Ephesians 1:3 in both."
   },
   {
    "book": 49,
@@ -3339,8 +3339,8 @@
    "verse": 30,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"of his flesh, and of his bones\"",
-   "note": "This clause, echoing Genesis 2:23, is missing from the earliest manuscripts and thought to be a later gloss; the union of Christ and the church it illustrates is still stated in the rest of the verse."
+   "change": "Doesn't have \"of his flesh, and of his bones\"",
+   "note": "This clause, echoing Genesis 2:23, is in the KJV's text but not in the earliest manuscripts. Both say that we are members of Christ's body."
   },
   {
    "book": 50,
@@ -3366,7 +3366,7 @@
    "verse": 16,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"by the same rule, mind the same thing\"",
+   "change": "Doesn't have \"by the same rule, mind the same thing\"",
    "note": "The clause is in the Byzantine majority and the Textus Receptus but not in P46, Sinaiticus or Vaticanus, which the NIV follows. The same call to one mind stands in Philippians 2:2."
   },
   {
@@ -3384,8 +3384,8 @@
    "verse": 2,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"and the Lord Jesus Christ\" as source of grace",
-   "note": "The earliest manuscripts name only \"God our Father\" as the source of grace and peace here, without the added \"and the Lord Jesus Christ\", likely harmonised to Paul's other openings; Christ is named repeatedly later in the same letter."
+   "change": "Doesn't have \"and the Lord Jesus Christ\" as source of grace",
+   "note": "The KJV's text has these words; some early manuscripts, Vaticanus among them, name \"God our Father\" here. The fuller greeting stands in Romans 1:7, and the next verse names our Lord Jesus Christ."
   },
   {
    "book": 51,
@@ -3393,7 +3393,7 @@
    "verse": 14,
    "kind": "atonement",
    "weight": "major",
-   "change": "Omits \"through his blood\"",
+   "change": "Doesn't have \"through his blood\"",
    "note": "The phrase is in the Byzantine majority and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; the NIV follows the latter. Redemption through Christ's blood is still stated in Ephesians 1:7."
   },
   {
@@ -3411,8 +3411,8 @@
    "verse": 6,
    "kind": "judgment",
    "weight": "major",
-   "change": "Omits \"on the children of disobedience\"",
-   "note": "The phrase, which also appears in Ephesians 5:6, is missing from the earliest manuscripts of Colossians and thought to be copied in from there; God's coming wrath is still stated, just without naming its object."
+   "change": "Doesn't have \"on the children of disobedience\"",
+   "note": "The phrase is in the KJV's text but not in the earliest manuscripts of Colossians; it also stands in Ephesians 5:6. Both state God's coming wrath."
   },
   {
    "book": 51,
@@ -3447,8 +3447,8 @@
    "verse": 1,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"from God our Father, and the Lord Jesus Christ\"",
-   "note": "The earliest manuscripts end the greeting at \"grace and peace to you\", without naming its source; the fuller wording found in Paul's other openings is thought to be an early expansion of this, his shortest greeting."
+   "change": "Doesn't have \"from God our Father, and the Lord Jesus Christ\"",
+   "note": "The earliest manuscripts the NIV follows end the greeting at \"grace and peace to you\". The fuller greeting stands in Paul's other letters, as in Romans 1:7."
   },
   {
    "book": 52,
@@ -3457,7 +3457,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"our Lord Jesus Christ\" becomes \"our Lord Jesus\"",
-   "note": "The earliest manuscripts drop \"Christ\" from this title; the fuller title is used elsewhere in the letter."
+   "note": "The earliest manuscripts don't have \"Christ\" here; the fuller title is used elsewhere in the letter."
   },
   {
    "book": 52,
@@ -3466,7 +3466,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"our Lord Jesus Christ\" becomes \"our Lord Jesus\"",
-   "note": "The earliest manuscripts drop \"Christ\" from this title in Paul's prayer; the fuller title is used elsewhere in the letter."
+   "note": "The earliest manuscripts don't have \"Christ\" in this prayer; the fuller title is used elsewhere in the letter."
   },
   {
    "book": 52,
@@ -3475,7 +3475,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"our Lord Jesus Christ\" becomes \"our Lord Jesus\"",
-   "note": "The earliest manuscripts drop \"Christ\" from this title; the fuller title is used elsewhere in the letter."
+   "note": "The earliest manuscripts don't have \"Christ\" here; the fuller title is used elsewhere in the letter."
   },
   {
    "book": 53,
@@ -3484,7 +3484,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"our Lord Jesus Christ\" becomes \"our Lord Jesus\"",
-   "note": "The earliest manuscripts drop \"Christ\" from this title describing the gospel that is obeyed; the fuller title is used elsewhere in the letter."
+   "note": "The Textus Receptus has \"Christ\" in this phrase about obeying the gospel; Vaticanus and the Byzantine text don't; the fuller title is used elsewhere in the letter."
   },
   {
    "book": 53,
@@ -3493,7 +3493,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "First \"our Lord Jesus Christ\" becomes \"our Lord Jesus\"",
-   "note": "The earliest manuscripts drop \"Christ\" from the first mention of the title in this verse, though the fuller title is kept later in the same verse."
+   "note": "The earliest manuscripts don't have \"Christ\" in the first mention; both have the fuller title later in the same verse."
   },
   {
    "book": 53,
@@ -3538,7 +3538,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"and Lord Jesus Christ\" becomes \"and Christ Jesus\"",
-   "note": "The earliest manuscripts drop \"Lord\" from this second title for Christ our hope; \"Lord\" is used of him elsewhere in the letter."
+   "note": "The Byzantine text and the Textus Receptus have \"Lord\" in this second title for Christ our hope; Alexandrinus and other manuscripts don't. The next verse calls him our Lord."
   },
   {
    "book": 54,
@@ -3546,7 +3546,7 @@
    "verse": 7,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"in Christ\" from Paul's oath",
+   "change": "Doesn't have \"in Christ\" from Paul's oath",
    "note": "The words \"in Christ\" after \"I speak the truth\" are disputed among the manuscripts and left out here; Paul's point, that he is not lying, stands either way."
   },
   {
@@ -3574,7 +3574,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the Lord Jesus Christ\" becomes \"Christ Jesus\"",
-   "note": "The earliest manuscripts drop \"Lord\" from this charge given before God and Christ; the title is used of him elsewhere in the letter."
+   "note": "\"Lord\" is not in the earliest manuscripts of this charge given before God and Christ; the title is used of him elsewhere in the letter."
   },
   {
    "book": 54,
@@ -3582,7 +3582,7 @@
    "verse": 5,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"from such withdraw thyself\"",
+   "change": "Doesn't have \"from such withdraw thyself\"",
    "note": "The NIV follows Sinaiticus, Alexandrinus and other early witnesses, which lack the command; the Byzantine majority and the Textus Receptus have it. Separation from false teachers is still taught in 2 Timothy 3:5."
   },
   {
@@ -3610,7 +3610,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the Lord Jesus Christ\" becomes \"Christ Jesus\"",
-   "note": "The earliest manuscripts drop \"Lord\" from this solemn charge given before the judge of the living and the dead; the title is used of him elsewhere in the letter."
+   "note": "\"Lord\" is not in the earliest manuscripts of this solemn charge given before the judge of the living and the dead; the title is used of him elsewhere in the letter."
   },
   {
    "book": 55,
@@ -3627,7 +3627,7 @@
    "verse": 4,
    "kind": "deity",
    "weight": "minor",
-   "change": "Drops \"mercy\" and \"Lord\" from the greeting",
+   "change": "Doesn't have \"mercy\" and \"Lord\" from the greeting",
    "note": "The earliest manuscripts read \"grace and peace\" rather than \"grace, mercy, and peace\", and \"Christ Jesus our Saviour\" rather than \"the Lord Jesus Christ our Saviour\"; both are shorter forms of Paul's usual greeting."
   },
   {
@@ -3636,7 +3636,7 @@
    "verse": 3,
    "kind": "atonement",
    "weight": "major",
-   "change": "Omits \"by himself\" from purging our sins",
+   "change": "Doesn't have \"by himself\" from purging our sins",
    "note": "Sinaiticus, Alexandrinus and Vaticanus lack \"by himself\"; P46, the Byzantine majority and the Textus Receptus have it. Christ's sole work of purification is still stated in Hebrews 9:12-14."
   },
   {
@@ -3654,8 +3654,8 @@
    "verse": 7,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"and set him over the works of thy hands\"",
-   "note": "This clause from the Greek Psalm 8:6 is in Sinaiticus and Alexandrinus but not in P46, Vaticanus or most later manuscripts, and is widely thought to have been added from the psalm. The NIV also renders the psalm's \"him\" as \"them\" (mankind), which bears on how the quotation is applied to Christ."
+   "change": "Doesn't have \"and set him over the works of thy hands\"",
+   "note": "This clause, also in the Greek Psalm 8:6, is in Sinaiticus and Alexandrinus but not in P46, Vaticanus or most later manuscripts. The NIV also has \"them\" (mankind) for the psalm's \"him\"; 2:9 applies the psalm to Jesus."
   },
   {
    "book": 58,
@@ -3682,7 +3682,7 @@
    "kind": "deity",
    "weight": "major",
    "change": "\"I have begotten thee\" becomes \"I have become your Father\"",
-   "note": "Quoting Psalm 2:7, the Greek verb is literally \"I have begotten you\"; the NIV renders it relationally rather than literally. The word \"begotten\" was central to the Arian debate over the Son's eternal generation, and sonship is still affirmed by the surrounding verses."
+   "note": "Quoting Psalm 2:7, the Greek verb is literally \"I have begotten you\"; the NIV has \"become your Father\". Both call him God's Son, and he is the eternal Son (John 1:1-3)."
   },
   {
    "book": 58,
@@ -3690,7 +3690,7 @@
    "verse": 34,
    "kind": "omission",
    "weight": "major",
-   "change": "Drops \"in heaven\" describing believers' possessions",
+   "change": "Doesn't have \"in heaven\" describing believers' possessions",
    "note": "Some early manuscripts (including the first hand of Sinaiticus) lack \"in heaven,\" which the NIV follows, while the Byzantine text behind the KJV retains it. The heavenly, eternal nature of the promised reward is still taught throughout Hebrews (e.g. 11:16)."
   },
   {
@@ -3699,7 +3699,7 @@
    "verse": 22,
    "kind": "omission",
    "weight": "minor",
-   "change": "Drops \"through the Spirit\" describing purification",
+   "change": "Doesn't have \"through the Spirit\" describing purification",
    "note": "The phrase dia pneumatos appears in the Byzantine text behind the KJV but is absent from the early Alexandrian manuscripts the NIV follows. The Spirit's role in sanctification is stated at the start of the letter (1 Peter 1:2)."
   },
   {
@@ -3708,8 +3708,8 @@
    "verse": 2,
    "kind": "salvation",
    "weight": "minor",
-   "change": "Adds \"grow up in your salvation\"",
-   "note": "The NIV follows P72, Sinaiticus, Alexandrinus and Vaticanus, which have \"unto salvation\"; the Byzantine majority and the Textus Receptus lack it. Some read it as salvation being grown into."
+   "change": "Has \"grow up in your salvation\"",
+   "note": "The NIV follows P72, Sinaiticus, Alexandrinus and Vaticanus, which have \"unto salvation\"; the Byzantine majority and the Textus Receptus don't. Those who grow are already born again (1:23)."
   },
   {
    "book": 60,
@@ -3726,7 +3726,7 @@
    "verse": 1,
    "kind": "atonement",
    "weight": "major",
-   "change": "Omits \"for us\" from Christ's suffering",
+   "change": "Doesn't have \"for us\" from Christ's suffering",
    "note": "Vaticanus and other early witnesses lack \"for us\"; Sinaiticus' corrector, the Byzantine majority and the Textus Receptus have it. Christ's substitutionary suffering is still stated in 1 Peter 2:21 and 3:18."
   },
   {
@@ -3735,8 +3735,8 @@
    "verse": 14,
    "kind": "omission",
    "weight": "major",
-   "change": "Drops \"he is evil spoken of... he is glorified\"",
-   "note": "The closing clause, \"on their part he is evil spoken of, but on your part he is glorified,\" is missing from the earliest manuscripts and most modern critical editions, though present in the Byzantine text behind the KJV. Its absence doesn't affect the verse's main point about being blessed in suffering for Christ's name."
+   "change": "Doesn't have \"he is evil spoken of... he is glorified\"",
+   "note": "The closing clause, \"on their part he is evil spoken of, but on your part he is glorified,\" is in the Byzantine text behind the KJV but not in the earliest manuscripts or most modern critical editions. Both speak of being blessed in suffering for Christ's name."
   },
   {
    "book": 61,
@@ -3753,8 +3753,8 @@
    "verse": 17,
    "kind": "judgment",
    "weight": "major",
-   "change": "Drops \"for ever\" describing reserved darkness",
-   "note": "The words eis aiona (for ever), found in the Byzantine text behind the KJV, are absent from the earlier manuscripts the NIV follows, possibly added from the parallel wording in Jude 13. The false teachers' coming judgment is still stated in the chapter (2:3, 9)."
+   "change": "Doesn't have \"for ever\" describing reserved darkness",
+   "note": "The words eis aiona (for ever) are in the Byzantine text behind the KJV but not in the earlier manuscripts the NIV follows; Jude 13 has the same words. The false teachers' coming judgment is also stated in 2:3 and 2:9."
   },
   {
    "book": 62,
@@ -3772,7 +3772,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Jesus Christ his Son\" becomes \"Jesus, his Son\"",
-   "note": "The Byzantine text behind the KJV adds \"Christ\" after \"Jesus\"; the earliest manuscripts read \"Jesus, his Son\", which the NIV follows. The teaching that the Son's blood cleanses from all sin is unchanged."
+   "note": "The Byzantine text behind the KJV has \"Jesus Christ\"; the earliest manuscripts read \"Jesus, his Son\", which the NIV follows. The teaching that the Son's blood cleanses from all sin is unchanged."
   },
   {
    "book": 62,
@@ -3780,7 +3780,7 @@
    "verse": 3,
    "kind": "deity",
    "weight": "major",
-   "change": "Drops \"Christ\" and \"is come in the flesh\"",
+   "change": "Doesn't have \"Christ\" and \"is come in the flesh\"",
    "note": "Alexandrinus, Vaticanus and modern critical editions read simply \"does not confess Jesus\"; the fuller \"Jesus Christ is come in the flesh\" is the Byzantine reading behind the KJV. The incarnation is confessed explicitly in the previous verse and in 2 John 7."
   },
   {
@@ -3798,7 +3798,7 @@
    "verse": 7,
    "kind": "trinity",
    "weight": "major",
-   "change": "Drops the Trinitarian formula \"Father, Word, Holy Ghost... one\"",
+   "change": "Doesn't have the Trinitarian formula \"Father, Word, Holy Ghost... one\"",
    "note": "The words (the Johannine Comma) are in the Textus Receptus, the Latin tradition and a few late Greek manuscripts but not in the early Greek ones. The Trinity is still taught in Matthew 28:19 and 2 Corinthians 13:14."
   },
   {
@@ -3807,7 +3807,7 @@
    "verse": 8,
    "kind": "trinity",
    "weight": "major",
-   "change": "Drops \"in earth\"; part of the disputed passage at verse 7",
+   "change": "Doesn't have \"in earth\"; part of the disputed passage at verse 7",
    "note": "\"In earth\" belongs to the Comma Johanneum that begins in verse 7, found in the Textus Receptus but not in the early Greek manuscripts; without it the NIV reads one statement, \"the Spirit, the water and the blood; and the three are in agreement.\" The three earthly witnesses themselves are unchanged."
   },
   {
@@ -3816,8 +3816,8 @@
    "verse": 13,
    "kind": "omission",
    "weight": "minor",
-   "change": "Drops the repeated closing clause about believing",
-   "note": "The KJV's final clause, \"and that ye may believe on the name of the Son of God,\" repeats the verse's opening and is missing from the earlier manuscripts the NIV follows, likely an early scribal duplication. Nothing of substance is lost, since the same statement is made earlier in the verse."
+   "change": "Doesn't have the repeated closing clause about believing",
+   "note": "The KJV's final clause, \"and that ye may believe on the name of the Son of God,\" is not in the earlier manuscripts the NIV follows. Both speak of believing on the name of the Son of God earlier in the verse."
   },
   {
    "book": 62,
@@ -3834,7 +3834,7 @@
    "verse": 3,
    "kind": "deity",
    "weight": "minor",
-   "change": "Drops \"the Lord\" before \"Jesus Christ\"",
+   "change": "Doesn't have \"the Lord\" before \"Jesus Christ\"",
    "note": "Some manuscripts include kyriou (Lord) before \"Jesus Christ\" here and some do not; the NIV follows the shorter reading. Christ's lordship is stated throughout the New Testament regardless of this one title."
   },
   {
@@ -3843,7 +3843,7 @@
    "verse": 4,
    "kind": "deity",
    "weight": "minor",
-   "change": "Drops \"God\" from \"only Lord God\"; Christ is \"only Sovereign and Lord\"",
+   "change": "Doesn't have \"God\" from \"only Lord God\"; Christ is \"only Sovereign and Lord\"",
    "note": "The KJV follows manuscripts reading \"only Lord God, and our Lord Jesus Christ\", which can be read as naming God and Christ separately; the critical text lacks \"God\" and reads \"our only Master and Lord, Jesus Christ\", naming one person. The NIV's reading states Christ's lordship directly."
   },
   {
@@ -3852,8 +3852,8 @@
    "verse": 25,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"wise\"; adds \"through Jesus Christ our Lord, before all ages\"",
-   "note": "The NIV follows P72, Sinaiticus, Alexandrinus and Vaticanus; the Byzantine majority and the Textus Receptus lack the added phrases and have \"wise\". The doxology gains Christ as mediator."
+   "change": "Doesn't have \"wise\"; has \"through Jesus Christ our Lord, before all ages\"",
+   "note": "The NIV follows P72, Sinaiticus, Alexandrinus and Vaticanus; the Byzantine majority and the Textus Receptus have \"wise\" and not these phrases. Both give glory to God our Saviour, here through Christ."
   },
   {
    "book": 66,
@@ -3861,7 +3861,7 @@
    "verse": 8,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"the beginning and the ending\"; \"Lord\" becomes \"Lord God\"",
+   "change": "Doesn't have \"the beginning and the ending\"; \"Lord\" becomes \"Lord God\"",
    "note": "Alexandrinus and most Greek manuscripts, the Byzantine majority included, lack the title and read \"Lord God\"; the Textus Receptus follows a few witnesses that have it, among them the first hand of Sinaiticus and the Latin Vulgate. The same title stands in Revelation 21:6 and 22:13."
   },
   {
@@ -3870,7 +3870,7 @@
    "verse": 9,
    "kind": "deity",
    "weight": "minor",
-   "change": "Drops \"Christ\" twice from \"Jesus Christ\"",
+   "change": "Doesn't have \"Christ\" twice from \"Jesus Christ\"",
    "note": "Revelation's manuscripts vary considerably on whether \"Christ\" accompanies \"Jesus\"; the earlier text the NIV follows lacks it in both places in this verse. Jesus is named plainly either way."
   },
   {
@@ -3879,8 +3879,8 @@
    "verse": 11,
    "kind": "deity",
    "weight": "major",
-   "change": "Drops \"I am Alpha and Omega, the first and the last\"",
-   "note": "This self-declaration is absent from the earliest Greek manuscripts and is thought to have been copied in here from 1:8 and 22:13, where it is undisputed; the NIV omits it accordingly. Christ's identity as Alpha and Omega is stated without dispute elsewhere in Revelation."
+   "change": "Doesn't have \"I am Alpha and Omega, the first and the last\"",
+   "note": "These words are not in the earliest Greek manuscripts, which the NIV follows. The same title stands in 1:8 and 22:13, and Christ is plainly the Alpha and Omega there."
   },
   {
    "book": 66,
@@ -3897,8 +3897,8 @@
    "verse": 14,
    "kind": "omission",
    "weight": "major",
-   "change": "Drops \"him that liveth for ever and ever\"",
-   "note": "The phrase describing the one worshiped is present in the Byzantine text behind the KJV but missing from earlier manuscripts, likely inserted here from the similar scene in 4:9-10; the NIV follows the shorter text. The eternality of the one worshiped is a repeated theme throughout Revelation regardless."
+   "change": "Doesn't have \"him that liveth for ever and ever\"",
+   "note": "The phrase is in the Textus Receptus but not in the Byzantine text or the earlier manuscripts the NIV follows; 4:9-10 has the same words. Revelation teaches throughout that God lives for ever."
   },
   {
    "book": 66,
@@ -3916,7 +3916,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"An angel\" becomes \"an eagle\"",
-   "note": "Sinaiticus, Alexandrinus and most Greek manuscripts read aetou (eagle), followed by the NIV; the Textus Receptus reads angelou (angel), which has little Greek support. Either way the same three-fold woe is pronounced over the earth."
+   "note": "Sinaiticus, Alexandrinus and most Greek manuscripts read aetou (eagle), followed by the NIV; the Textus Receptus reads angelou (angel). Either way the same three-fold woe is pronounced over the earth."
   },
   {
    "book": 66,
@@ -3951,7 +3951,7 @@
    "verse": 17,
    "kind": "judgment",
    "weight": "minor",
-   "change": "Omits \"and art to come\"",
+   "change": "Doesn't have \"and art to come\"",
    "note": "The phrase is lacking in nearly all Greek manuscripts, including the Byzantine majority; the Textus Receptus has it from a few late witnesses. Without it the hymn presents God's coming as now fulfilled in his reign; the threefold title stands in 1:4, 1:8 and 4:8."
   },
   {
@@ -3969,7 +3969,7 @@
    "verse": 5,
    "kind": "omission",
    "weight": "major",
-   "change": "Drops \"before the throne of God\"",
+   "change": "Doesn't have \"before the throne of God\"",
    "note": "The phrase locating their blamelessness \"before the throne of God\" is present in the Byzantine text behind the KJV but absent from earlier manuscripts the NIV follows. The moral claim that they are blameless remains in both."
   },
   {
@@ -3978,8 +3978,8 @@
    "verse": 5,
    "kind": "deity",
    "weight": "minor",
-   "change": "\"Holy One\" replaces \"Lord\"; drops \"and shalt be\"",
-   "note": "The Alexandrian text reads \"the Holy One\" and drops the future clause, where the Textus Receptus has \"Lord ... and shalt be.\" Both traditions still affirm God's eternal being as \"who are and who were.\""
+   "change": "\"Lord\" becomes \"Holy One\"; doesn't have \"and shalt be\"",
+   "note": "The Alexandrian text reads \"the Holy One\" where the Textus Receptus has \"Lord ... and shalt be.\" Both affirm God's eternal being as \"who are and who were.\""
   },
   {
    "book": 66,
@@ -3996,8 +3996,8 @@
    "verse": 1,
    "kind": "deity",
    "weight": "minor",
-   "change": "Drops \"the Lord,\" keeping only \"our God\"",
-   "note": "The Alexandrian text omits \"Lord\" before \"our God,\" which the Textus Receptus retains; both readings still address God directly in the doxology."
+   "change": "Doesn't have \"the Lord\" before \"our God\"",
+   "note": "The Textus Receptus has \"Lord\" before \"our God\"; the Alexandrian text doesn't. Both give the praise to God."
   },
   {
    "book": 66,
@@ -4006,7 +4006,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"before God\" becomes \"before the throne\"",
-   "note": "Some early manuscripts read \"the throne\" for \"God\" at this judgment scene, a reading the NIV follows; the throne is already established as God's throne in context, so nothing is lost doctrinally."
+   "note": "The Textus Receptus has \"God\" at this judgment scene; most Greek manuscripts, the Byzantine text among them, have \"the throne\", which the NIV follows. The throne is God's throne in context, so the teaching is the same."
   },
   {
    "book": 66,
@@ -4042,7 +4042,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"he shall be my son\" becomes \"they will be my children\"",
-   "note": "The NIV renders the Greek's singular \"son\" as gender-neutral plural \"children,\" softening the individual sonship language of the text. The status of overcomers as God's own is unchanged either way."
+   "note": "The Greek has the singular \"son\", as the KJV does; the NIV has the plural \"children\". In both, those who overcome belong to God as his own."
   },
   {
    "book": 66,
@@ -4050,8 +4050,8 @@
    "verse": 24,
    "kind": "salvation",
    "weight": "major",
-   "change": "Drops \"of them which are saved\" modifying \"nations\"",
-   "note": "The Textus Receptus specifies that only \"the saved\" among the nations walk in the city's light, a phrase the Alexandrian text (and NIV) omits. Without it the verse no longer distinguishes saved from unsaved nations, though Revelation 21:27 still excludes the unclean from the city."
+   "change": "Doesn't have \"of them which are saved\" modifying \"nations\"",
+   "note": "The Textus Receptus says that the nations \"of them which are saved\" walk in the city's light; the Alexandrian text, which the NIV follows, has \"the nations\". In both, 21:27 admits only those in the Lamb's book of life."
   },
   {
    "book": 66,
@@ -4077,7 +4077,7 @@
    "verse": 21,
    "kind": "deity",
    "weight": "major",
-   "change": "Drops \"our\" and \"Christ\"; \"you all\" becomes \"God's people\"",
+   "change": "Doesn't have \"our\" and \"Christ\"; \"you all\" becomes \"God's people\"",
    "note": "Some early manuscripts read \"the Lord Jesus\" without \"Christ\" and \"with the saints\" (God's people) where the Textus Receptus has \"with you all\"; the manuscripts vary widely here. The title is shortened, though \"Lord\" and \"Jesus\" are both retained."
   }
  ]

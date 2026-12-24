@@ -118,7 +118,7 @@ const uk: Record<keyof typeof en, Entry> = {
   "Back to your default translation (set in Settings)": "Повернутися до вашого типового перекладу (у налаштуваннях)",
   "Back to your default translation, {abbrev} (set in Settings)": "Повернутися до вашого типового перекладу, {abbrev} (у налаштуваннях)",
   "Back to {chapter}:{verse}": "Назад до {chapter}:{verse}",
-  "Be still": "Затихни",
+  "Be still": "Вгамуйтеся",
   "Be still, and know that I am God. Psalm 46:10": "Вгамуйтеся і пізнайте, що Я — Бог! Пс 46:11",
   "Before the KJV": "До KJV",
   "Behind on a reading plan": "Відставання від плану читання",
@@ -1069,7 +1069,8 @@ const uk: Record<keyof typeof en, Entry> = {
   "That code was entered wrongly too many times, so it no longer works. Show a new one to try again.":
     "Цей код кілька разів уведено неправильно, тому він більше не діє. Покажіть новий, щоб спробувати ще раз.",
   "That isn't a reference I recognise.": "Не впізнаю це посилання.",
-  "That isn't a verse the app knows. Try “Phil 4:6” or “Psalm 23”.": "Це незрозумілий вірш. Спробуйте «Phil 4:6» або «Psalm 23».",
+  "That isn't a verse the app knows. Try “Phil 4:6” or “Psalm 23”.":
+    "Застосунок не знає такого вірша. Спробуйте «Phil 4:6» або «Psalm 23».",
   "That's {n} entries. Print up to {max} at a time: narrow it by tag, filter or dates.":
     "Це {n} записів. Друкуйте до {max} за раз: звужуйте вибір міткою, фільтром або датами.",
   "The AI assistant picks songs from your Music library to suit the day's reading. Each Worship step gets different songs. They start by themselves after a countdown, which leaves time to read why each was chosen.":
@@ -2187,7 +2188,7 @@ const uk: Record<keyof typeof en, Entry> = {
   "Study this verse": "Вивчати цей вірш",
   "macOS is blocking access to e-Sword X": "macOS блокує доступ до e-Sword X",
   "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
-    "Закрий і знову відкрий Two-edged Sword та вибери «Дозволити», якщо macOS запитає. Якщо не запитає, увімкни Two-edged Sword у System Settings › Privacy & Security › Full Disk Access, а потім відкрий знову.",
+    "Закрийте і знову відкрийте Two-edged Sword та виберіть «Дозволити», якщо macOS запитає. Якщо не запитає, увімкніть Two-edged Sword у System Settings › Privacy & Security › Full Disk Access, а потім відкрийте знову.",
   Persian: "перська",
 };
 

@@ -1,7 +1,7 @@
 {
  "module": "brenton",
  "base": "kjv",
- "updated": "2026-10-22",
+ "updated": "2026-12-24",
  "records": [
   {
    "book": 1,
@@ -27,8 +27,8 @@
    "verse": 8,
    "kind": "other",
    "weight": "minor",
-   "change": "Adds Cain's words \"Let us go out into the plain\"",
-   "note": "The Septuagint, with the Samaritan Pentateuch, the Syriac and the Vulgate, supplies what Cain said; the Masoretic text reads \"Cain said unto Abel\" with no words, which the KJV renders \"talked with\"."
+   "change": "Has Cain's words \"Let us go out into the plain\"",
+   "note": "The Septuagint, with the Samaritan Pentateuch, the Syriac and the Vulgate, has what Cain said. The Masoretic text reads \"Cain said unto Abel\" with no words, which the KJV renders \"talked with\"."
   },
   {
    "book": 1,
@@ -46,7 +46,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "Adam lives 700 years after Seth, not 800",
-   "note": "The Septuagint adds a hundred years to most of the Genesis 5 fathers' ages at their sons' birth and takes them from the years after, so totals mostly agree but the time from creation to the flood is longer. The Hebrew and the KJV have the shorter figures."
+   "note": "In the Septuagint most of the Genesis 5 fathers are a hundred years older at their sons' birth and live a hundred fewer after, so totals mostly agree but the time from creation to the flood is longer. The Hebrew and the KJV have the shorter figures."
   },
   {
    "book": 1,
@@ -100,7 +100,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "Methuselah begets Lamech at 167, not 187",
-   "note": "The Septuagint's figure here is lower than the Hebrew's; on it Methuselah outlives the flood by some years, a difficulty some Greek copies remove by reading 187 as the Hebrew does."
+   "note": "The Septuagint's figure here is lower than the Hebrew's; on it Methuselah outlives the flood by some years. Some Greek copies read 187, as the Hebrew does."
   },
   {
    "book": 1,
@@ -136,7 +136,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "Arphaxad begets \"Cainan\" at 135, not Salah at 35",
-   "note": "The Septuagint adds a hundred years and a generation, Cainan, between Arphaxad and Salah; Luke 3:36 names Cainan. The Hebrew and the KJV have Salah born to Arphaxad at 35."
+   "note": "The Septuagint has a hundred years more here, and a generation, Cainan, between Arphaxad and Salah; Luke 3:36 names Cainan. The Hebrew and the KJV have Salah born to Arphaxad at 35."
   },
   {
    "book": 1,
@@ -144,8 +144,8 @@
    "verse": 13,
    "kind": "other",
    "weight": "minor",
-   "change": "Adds Cainan between Arphaxad and Salah",
-   "note": "The Septuagint has an extra generation, Cainan son of Arphaxad (also 10:24, 11:12), whom Luke 3:36 names in Jesus' genealogy; the Hebrew and the KJV of Genesis lack him, as 1 Chronicles 1:18 does."
+   "change": "Has Cainan between Arphaxad and Salah",
+   "note": "The Septuagint has Cainan, son of Arphaxad (also 10:24, 11:12), whom Luke 3:36 names in Jesus' genealogy. The Hebrew and the KJV of Genesis don't have him, nor does 1 Chronicles 1:18."
   },
   {
    "book": 1,
@@ -189,7 +189,7 @@
    "verse": 5,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"they hated him yet the more\"",
+   "change": "Doesn't have \"they hated him yet the more\"",
    "note": "The clause is not in the Septuagint here; it is in the Hebrew. Their hatred is still stated in 37:4 and 37:8."
   },
   {
@@ -226,7 +226,7 @@
    "kind": "prophecy",
    "weight": "minor",
    "change": "\"until there come the things stored up for him\"; no \"Shiloh\"",
-   "note": "The Septuagint reads shiloh as shello (\"that which is his\") and adds \"he is the expectation of nations\"; the KJV keeps \"until Shiloh come\". Both were read of the Messiah."
+   "note": "The Septuagint reads shiloh as shello (\"that which is his\") and has \"he is the expectation of nations\"; the KJV has \"until Shiloh come\". Both were read of the Messiah."
   },
   {
    "book": 2,
@@ -252,7 +252,7 @@
    "verse": 22,
    "kind": "other",
    "weight": "minor",
-   "change": "\"Israel is my first-born\" omits \"my son\"",
+   "change": "\"Israel is my first-born\" doesn't have \"my son\"",
    "note": "The Septuagint has \"my firstborn son\" in some copies and \"my firstborn\" in Brenton's; in 4:23 it has \"my people\" for \"my son\". The Hebrew calls Israel God's son here, the sonship Hosea 11:1 recalls."
   },
   {
@@ -666,7 +666,7 @@
    "verse": 2,
    "kind": "omission",
    "weight": "minor",
-   "change": "\"One born of a harlot\"; omits \"even to his tenth generation\"",
+   "change": "\"One born of a harlot\"; doesn't have \"even to his tenth generation\"",
    "note": "The Septuagint renders mamzer as \"born of a harlot\" and has no \"to his tenth generation\"; the Hebrew and the KJV bar him for ten generations. The ban itself stands."
   },
   {
@@ -702,7 +702,7 @@
    "verse": 43,
    "kind": "deity",
    "weight": "major",
-   "change": "Adds \"let all the angels of God worship him\" and more",
+   "change": "Has \"let all the angels of God worship him\" and more",
    "note": "The Septuagint's Song of Moses ends with a longer verse; a Dead Sea Scroll (4QDeut-q) also has a longer text (\"bow down to him, all ye gods\"). Hebrews 1:6 quotes \"let all the angels of God worship him\" of Christ. The Masoretic text and the KJV have the shorter verse."
   },
   {
@@ -729,7 +729,7 @@
    "verse": 14,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"and did worship\" before the captain of the LORD's host",
+   "change": "Doesn't have \"and did worship\" before the captain of the LORD's host",
    "note": "The Septuagint says only that Joshua fell on his face; the Hebrew says he worshipped, which is often read as worship accepted by a divine visitor. He is still told the place is holy (5:15)."
   },
   {
@@ -766,7 +766,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Not here: the Septuagint has 8:30-35 after 9:2",
-   "note": "The altar on mount Ebal and the reading of the law (8:30-35) come after 9:2 in the Septuagint, where Brenton's text has them; the Hebrew and the KJV have them here. Nothing is lost, only moved."
+   "note": "The altar on mount Ebal and the reading of the law (8:30-35) come after 9:2 in the Septuagint, where Brenton's text has them; the Hebrew and the KJV have them here. The passage is the same, in a different place."
   },
   {
    "book": 6,
@@ -775,7 +775,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Not here: the Septuagint has 8:30-35 after 9:2",
-   "note": "The altar on mount Ebal and the reading of the law (8:30-35) come after 9:2 in the Septuagint, where Brenton's text has them; the Hebrew and the KJV have them here. Nothing is lost, only moved."
+   "note": "The altar on mount Ebal and the reading of the law (8:30-35) come after 9:2 in the Septuagint, where Brenton's text has them; the Hebrew and the KJV have them here. The passage is the same, in a different place."
   },
   {
    "book": 6,
@@ -784,7 +784,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Not here: the Septuagint has 8:30-35 after 9:2",
-   "note": "The altar on mount Ebal and the reading of the law (8:30-35) come after 9:2 in the Septuagint, where Brenton's text has them; the Hebrew and the KJV have them here. Nothing is lost, only moved."
+   "note": "The altar on mount Ebal and the reading of the law (8:30-35) come after 9:2 in the Septuagint, where Brenton's text has them; the Hebrew and the KJV have them here. The passage is the same, in a different place."
   },
   {
    "book": 6,
@@ -793,7 +793,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Not here: the Septuagint has 8:30-35 after 9:2",
-   "note": "The altar on mount Ebal and the reading of the law (8:30-35) come after 9:2 in the Septuagint, where Brenton's text has them; the Hebrew and the KJV have them here. Nothing is lost, only moved."
+   "note": "The altar on mount Ebal and the reading of the law (8:30-35) come after 9:2 in the Septuagint, where Brenton's text has them; the Hebrew and the KJV have them here. The passage is the same, in a different place."
   },
   {
    "book": 6,
@@ -802,7 +802,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Not here: the Septuagint has 8:30-35 after 9:2",
-   "note": "The altar on mount Ebal and the reading of the law (8:30-35) come after 9:2 in the Septuagint, where Brenton's text has them; the Hebrew and the KJV have them here. Nothing is lost, only moved."
+   "note": "The altar on mount Ebal and the reading of the law (8:30-35) come after 9:2 in the Septuagint, where Brenton's text has them; the Hebrew and the KJV have them here. The passage is the same, in a different place."
   },
   {
    "book": 6,
@@ -811,7 +811,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Not here: the Septuagint has 8:30-35 after 9:2",
-   "note": "The altar on mount Ebal and the reading of the law (8:30-35) come after 9:2 in the Septuagint, where Brenton's text has them; the Hebrew and the KJV have them here. Nothing is lost, only moved."
+   "note": "The altar on mount Ebal and the reading of the law (8:30-35) come after 9:2 in the Septuagint, where Brenton's text has them; the Hebrew and the KJV have them here. The passage is the same, in a different place."
   },
   {
    "book": 6,
@@ -873,7 +873,7 @@
    "verse": 16,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the LORD's anger and perishing quickly from the land",
+   "change": "Doesn't have the LORD's anger and perishing quickly from the land",
    "note": "The Septuagint ends the verse at bowing to other gods; the Hebrew goes on to the LORD's anger and Israel perishing from the land, as 23:13 and 23:15 also warn."
   },
   {
@@ -882,7 +882,7 @@
    "verse": 8,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"the pillars of the earth are the LORD's\"",
+   "change": "Doesn't have \"the pillars of the earth are the LORD's\"",
    "note": "The Septuagint ends 2:8 at \"the throne of glory\" and has another line in 2:9; the Hebrew and the KJV close with God founding the world on its pillars. God as creator is not in Hannah's song in the Greek."
   },
   {
@@ -891,7 +891,7 @@
    "verse": 22,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the sons lying with the women at the door",
+   "change": "Doesn't have the sons lying with the women at the door",
    "note": "The Septuagint and a Dead Sea Scroll of Samuel (4QSam-a) lack the clause about Eli's sons and the women who served at the tabernacle door; the Masoretic text and the KJV have it. Their sin is still told in 2:12-17."
   },
   {
@@ -900,7 +900,7 @@
    "verse": 32,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"thou shalt see an enemy in my habitation\"",
+   "change": "Doesn't have \"thou shalt see an enemy in my habitation\"",
    "note": "The Septuagint keeps only \"thou shalt not have an old man in my house for ever\"; the Hebrew foretells distress in God's dwelling as well. The judgment on Eli's house stands."
   },
   {
@@ -946,7 +946,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "Saul's longer prayer for \"clear manifestations\" by lot",
-   "note": "The Septuagint has a longer prayer, thought by many to name the Urim and Thummim (\"if the guilt be in me or Jonathan, give Urim; if in thy people, give Thummim\"); the Masoretic text and the KJV have \"Give a perfect lot\", which may have lost words between like phrases."
+   "note": "The Septuagint has a longer prayer, thought by many to name the Urim and Thummim (\"if the guilt be in me or Jonathan, give Urim; if in thy people, give Thummim\"). The Masoretic text and the KJV have \"Give a perfect lot\"."
   },
   {
    "book": 9,
@@ -1089,7 +1089,7 @@
    "verse": 12,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"because the LORD was with him, and was departed from Saul\"",
+   "change": "Doesn't have \"because the LORD was with him, and was departed from Saul\"",
    "note": "The Septuagint has only that Saul feared David; the Hebrew gives the reason. That the LORD was with David is still said in 18:14 and 18:28."
   },
   {
@@ -1125,7 +1125,7 @@
    "verse": 21,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Thou shalt this day be my son in law\"",
+   "change": "Doesn't have \"Thou shalt this day be my son in law\"",
    "note": "The Septuagint, which has no offer of Merab (18:17-19), lacks this reference back to it; the Hebrew and the KJV have it."
   },
   {
@@ -1134,8 +1134,8 @@
    "verse": 29,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Saul became David's enemy continually\"",
-   "note": "The Septuagint (Vaticanus) ends 18:29 at Saul's fear; the Hebrew adds his lasting enmity, which the chapters that follow show in both."
+   "change": "Doesn't have \"Saul became David's enemy continually\"",
+   "note": "The Septuagint (Vaticanus) ends 18:29 at Saul's fear; the Hebrew and the KJV have his lasting enmity too, which later chapters show in both."
   },
   {
    "book": 9,
@@ -1170,7 +1170,7 @@
    "verse": 26,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"The LORD of hosts is the God over Israel\"",
+   "change": "Doesn't have \"The LORD of hosts is the God over Israel\"",
    "note": "The Septuagint has only \"Let thy name be magnified for ever\"; the Hebrew goes on to the LORD as Israel's God and David's house established. The house is still prayed for in 7:29."
   },
   {
@@ -1323,7 +1323,7 @@
    "verse": 33,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the temple door's posts of olive wood",
+   "change": "Doesn't have the temple door's posts of olive wood",
    "note": "Brenton's 6:31 seems to pass from the oracle doors to the end of 6:33, so its \"four-fold\" answers to the \"fourth part\" here. The temple door-posts of olive wood are not given. A building detail."
   },
   {
@@ -1332,8 +1332,8 @@
    "verse": 38,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"So was he seven years in building it\"",
-   "note": "The Septuagint ends the verse at the house's completion; the Hebrew adds the seven years. They can still be reckoned from the fourth year to the eleventh (6:37-38), and Brenton's addition at 2:35 says \"in seven years\"."
+   "change": "Doesn't have \"So was he seven years in building it\"",
+   "note": "The Septuagint ends the verse at the house's completion; the Hebrew and the KJV also have the seven years. They can be reckoned from the fourth year to the eleventh (6:37-38), and Brenton's text after 2:35 says \"in seven years\"."
   },
   {
    "book": 11,
@@ -1782,8 +1782,8 @@
    "verse": 14,
    "kind": "salvation",
    "weight": "minor",
-   "change": "Omits \"that did not believe in the LORD their God\"",
-   "note": "The Septuagint ends with Israel hardening its neck more than its fathers; the Hebrew adds that the fathers did not believe in the LORD. Unbelief as the root of Israel's fall is not named here in the Greek."
+   "change": "Doesn't have \"that did not believe in the LORD their God\"",
+   "note": "The Septuagint ends with Israel hardening its neck more than its fathers. The Hebrew and the KJV also say that the fathers did not believe in the LORD, naming unbelief as the root of Israel's fall."
   },
   {
    "book": 12,
@@ -1854,8 +1854,8 @@
    "verse": 17,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits Lud, Aram, Uz, Hul, Gether and Meshech among Shem's sons",
-   "note": "The Septuagint (Vaticanus) lacks 1:17b-23 (Genesis 10:22-29) and runs from Asshur straight on to Arphaxad in 1:24, so these names, and Arphaxad's line down to Joktan's sons, are missing; the Hebrew and the KJV have them."
+   "change": "Doesn't have Lud, Aram, Uz, Hul, Gether and Meshech among Shem's sons",
+   "note": "The Septuagint (Vaticanus) doesn't have 1:17b-23 (Genesis 10:22-29) and runs from Asshur straight on to Arphaxad in 1:24. The Hebrew and the KJV have these names, and Arphaxad's line down to Joktan's sons."
   },
   {
    "book": 13,
@@ -1917,8 +1917,8 @@
    "verse": 13,
    "kind": "other",
    "weight": "minor",
-   "change": "Adds \"and Samuel the prophet answered him\"",
-   "note": "The Septuagint adds that Samuel answered Saul's enquiry of the medium, as 1 Samuel 28:15-19 tells; the Hebrew and the KJV here say only that Saul sought a familiar spirit."
+   "change": "Has \"and Samuel the prophet answered him\"",
+   "note": "The Septuagint says that Samuel answered Saul's enquiry of the medium, as 1 Samuel 28:15-19 tells; the Hebrew and the KJV here say that Saul sought a familiar spirit."
   },
   {
    "book": 13,
@@ -1936,7 +1936,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Verse not in the Septuagint",
-   "note": "The Septuagint lacks 3:12, the second cherub's wings, likely lost by the eye skipping between like phrases; the Hebrew and the KJV have it."
+   "note": "The Septuagint doesn't have 3:12, the second cherub's wings; the Hebrew and the KJV have it."
   },
   {
    "book": 14,
@@ -1962,7 +1962,7 @@
    "verse": 5,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the rest of the prayer against the builders' enemies",
+   "change": "Doesn't have the rest of the prayer against the builders' enemies",
    "note": "The Septuagint has only \"do not cover their iniquity\"; the Hebrew goes on, \"let not their sin be blotted out... for they have provoked thee\". Nehemiah's imprecation is shorter in the Greek."
   },
   {
@@ -2142,7 +2142,7 @@
    "verse": 3,
    "kind": "other",
    "weight": "minor",
-   "change": "Omits \"fasting\" from the Jews' mourning",
+   "change": "Doesn't have \"fasting\" from the Jews' mourning",
    "note": "The Septuagint lists crying, lamentation and mourning but not fasting; the Hebrew and the KJV have fasting, which 4:16 still enjoins in both."
   },
   {
@@ -2160,7 +2160,7 @@
    "verse": 8,
    "kind": "other",
    "weight": "minor",
-   "change": "Adds \"Do thou call upon the Lord\"",
+   "change": "Has \"Do thou call upon the Lord\"",
    "note": "The Septuagint's Esther names God, here and in its additions; the Hebrew book of Esther never does. Mordecai's charge to Esther is otherwise the same."
   },
   {
@@ -2241,8 +2241,8 @@
    "verse": 9,
    "kind": "other",
    "weight": "minor",
-   "change": "Adds a long lament of Job's wife",
-   "note": "The Septuagint has Job's wife speak at length of their lost children and her wanderings before \"say some word against the Lord, and die\"; the Hebrew and the KJV have only her short words."
+   "change": "Has a long lament of Job's wife",
+   "note": "The Septuagint has Job's wife speak at length of their lost children and her wanderings before \"say some word against the Lord, and die\"; the Hebrew and the KJV have her short words."
   },
   {
    "book": 18,
@@ -2304,7 +2304,7 @@
    "verse": 6,
    "kind": "salvation",
    "weight": "minor",
-   "change": "Omits \"repent\": \"I esteem myself dust and ashes\"",
+   "change": "Doesn't have \"repent\": \"I esteem myself dust and ashes\"",
    "note": "The Septuagint has Job count himself vile and faint, but not repent; the Hebrew and the KJV have \"repent in dust and ashes\"."
   },
   {
@@ -2313,7 +2313,7 @@
    "verse": 17,
    "kind": "other",
    "weight": "minor",
-   "change": "Adds that Job \"will rise again\" and his lineage",
+   "change": "Has that Job \"will rise again\", and his lineage",
    "note": "The Septuagint closes Job with a note that he will rise with those the Lord raises up, and identifies him with Jobab king of Edom (Genesis 36:33); the Hebrew and the KJV end with his death."
   },
   {
@@ -2358,8 +2358,8 @@
    "verse": 3,
    "kind": "other",
    "weight": "minor",
-   "change": "Adds six lines found in Romans 3:13-18",
-   "note": "The Septuagint (Vaticanus and others) adds lines from Psalms 5, 140, 10, 36 and Isaiah 59 that Paul strings together in Romans 3:13-18; the Hebrew and the KJV of Psalm 14 lack them, as the parallel Psalm 53 does."
+   "change": "Has six more lines, found in Romans 3:13-18",
+   "note": "The Septuagint (Vaticanus and others) has lines from Psalms 5, 140, 10, 36 and Isaiah 59 that Paul strings together in Romans 3:13-18. The Hebrew of Psalm 14 and the KJV don't have them here, nor does the parallel Psalm 53."
   },
   {
    "book": 19,
@@ -2367,7 +2367,7 @@
    "verse": 13,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"hail stones and coals of fire\"",
+   "change": "Doesn't have \"hail stones and coals of fire\"",
    "note": "The Septuagint lacks the words, which the Hebrew repeats from 18:12; the parallel in 2 Samuel 22:14 also lacks them."
   },
   {
@@ -2386,7 +2386,7 @@
    "kind": "prophecy",
    "weight": "minor",
    "change": "\"the account of my transgressions\" for \"the words of my roaring\"",
-   "note": "The Septuagint adds \"attend to me\" and reads sha'agati (\"my roaring\") as \"my transgressions\"; the Hebrew and the KJV have the sufferer's roaring, the cry Jesus takes up in Matthew 27:46."
+   "note": "The Septuagint has \"attend to me\" and \"my transgressions\" where the Hebrew has sha'agati (\"my roaring\"); the Hebrew and the KJV have the sufferer's roaring, the cry Jesus takes up in Matthew 27:46."
   },
   {
    "book": 19,
@@ -2412,7 +2412,7 @@
    "verse": 11,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"and worship thou him\" of the king",
+   "change": "Doesn't have \"and worship thou him\" of the king",
    "note": "The Septuagint ends the verse \"for he is thy Lord\"; in 45:12 the daughter of Tyre adores him. The Hebrew and the KJV bid the bride worship the king, in a psalm Hebrews 1:8-9 applies to Christ."
   },
   {
@@ -2457,7 +2457,7 @@
    "verse": 25,
    "kind": "deity",
    "weight": "minor",
-   "change": "Adds \"O Lord\": \"thou, O Lord, didst lay the foundation\"",
+   "change": "Has \"O Lord\": \"thou, O Lord, didst lay the foundation\"",
    "note": "The Septuagint addresses this God as \"Lord\", and Hebrews 1:10 quotes the Greek of 102:25-27 of the Son; the Hebrew and the KJV have no vocative here (God is named in 102:24)."
   },
   {
@@ -2502,8 +2502,8 @@
    "verse": 13,
    "kind": "other",
    "weight": "minor",
-   "change": "Adds \"The Lord is faithful in his words...\"",
-   "note": "Psalm 145 is an acrostic and the Hebrew lacks the line for the letter nun; the Septuagint, a Dead Sea Psalms scroll (11QPs-a) and one Hebrew manuscript have it. The KJV follows the Masoretic text."
+   "change": "Has \"The Lord is faithful in his words...\"",
+   "note": "Psalm 145 is an acrostic, and the Masoretic text, which the KJV follows, doesn't have a line for the letter nun. The Septuagint, a Dead Sea Psalms scroll (11QPs-a) and one Hebrew manuscript have it."
   },
   {
    "book": 20,
@@ -2988,7 +2988,7 @@
    "verse": 7,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"because the spirit of the LORD bloweth upon it\"",
+   "change": "Doesn't have \"because the spirit of the LORD bloweth upon it\"",
    "note": "The Septuagint lacks 40:7b and the repeated line of 40:8, as 1 Peter 1:24 does in quoting it; the Dead Sea Isaiah scroll (1QIsa-a) first lacked them too, a later hand adding them. The Masoretic text and the KJV have them."
   },
   {
@@ -3024,7 +3024,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"my salvation shall be for ever\"",
+   "change": "Doesn't have \"my salvation shall be for ever\"",
    "note": "The standard Greek Septuagint text has \"my salvation shall be for ever\", so the gap is in this English text, not in the Septuagint. God's lasting salvation is still stated in 51:8."
   },
   {
@@ -3043,7 +3043,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"On account of you my name is... blasphemed among the Gentiles\"",
-   "note": "The Septuagint adds \"on account of you\" and \"among the Gentiles\", the form Paul quotes in Romans 2:24; the Hebrew and the KJV say only that God's name is blasphemed continually."
+   "note": "The Septuagint has \"on account of you\" and \"among the Gentiles\", the form Paul quotes in Romans 2:24; the Hebrew and the KJV say that God's name is blasphemed continually."
   },
   {
    "book": 23,
@@ -3132,7 +3132,7 @@
    "verse": 1,
    "kind": "prophecy",
    "weight": "minor",
-   "change": "Adds \"recovery of sight to the blind\"; no opening of the prison",
+   "change": "Has \"recovery of sight to the blind\"; the KJV has the prison opened",
    "note": "The Septuagint has sight for the blind where the Hebrew has the prison opened to the bound; Jesus reads the Greek form in Luke 4:18. The anointing of the Spirit is in both."
   },
   {
@@ -3213,7 +3213,7 @@
    "verse": 2,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits standing in the gate of the LORD's house",
+   "change": "Doesn't have standing in the gate of the LORD's house",
    "note": "The Septuagint of Jeremiah is about an eighth shorter than the Hebrew, and some Dead Sea fragments of Jeremiah (4QJer-b, 4QJer-d) support its shorter form; it has no setting in the temple gate for this sermon. The temple is still its subject (7:4-14)."
   },
   {
@@ -3285,7 +3285,7 @@
    "verse": 8,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the fathers' refusal and the curses of the covenant",
+   "change": "Doesn't have the fathers' refusal and the curses of the covenant",
    "note": "The Septuagint of Jeremiah is about an eighth shorter than the Hebrew, and some Dead Sea fragments of Jeremiah (4QJer-b, 4QJer-d) support its shorter form; of 11:8 it keeps only \"but they did them not\". The Hebrew and the KJV have the whole verse."
   },
   {
@@ -3340,7 +3340,7 @@
    "kind": "prophecy",
    "weight": "major",
    "change": "\"Josedec among the prophets\" for \"THE LORD OUR RIGHTEOUSNESS\"",
-   "note": "The Septuagint reads the name YHWH tsidqenu as Iosedek, a man's name, and adds \"among the prophets\"; the Hebrew and the KJV give the coming Branch of David the name \"The LORD our righteousness\"."
+   "note": "The Septuagint reads the name YHWH tsidqenu as Iosedek, a man's name, and has \"among the prophets\"; in the Hebrew and the KJV it names the coming Branch of David. Christ is our righteousness in 1 Corinthians 1:30."
   },
   {
    "book": 24,
@@ -3349,7 +3349,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Not here: the Septuagint has it after 23:40",
-   "note": "The Septuagint places 23:7-8, the new exodus from the north country, at the end of the chapter after 23:40, where Brenton's text has it. Moved, not lost."
+   "note": "The Septuagint places 23:7-8, the new exodus from the north country, at the end of the chapter after 23:40, where Brenton's text has it."
   },
   {
    "book": 24,
@@ -3358,7 +3358,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Not here: the Septuagint has it after 23:40",
-   "note": "The Septuagint places 23:7-8, the new exodus from the north country, at the end of the chapter after 23:40, where Brenton's text has it. Moved, not lost."
+   "note": "The Septuagint places 23:7-8, the new exodus from the north country, at the end of the chapter after 23:40, where Brenton's text has it."
   },
   {
    "book": 24,
@@ -3366,7 +3366,7 @@
    "verse": 9,
    "kind": "other",
    "weight": "minor",
-   "change": "Omits \"Nebuchadrezzar the king of Babylon, my servant\"",
+   "change": "Doesn't have \"Nebuchadrezzar the king of Babylon, my servant\"",
    "note": "The Septuagint of Jeremiah is about an eighth shorter than the Hebrew, and some Dead Sea fragments of Jeremiah support its shorter form; here it has only \"a family from the north\", and it nowhere calls Nebuchadnezzar God's servant (also 27:6, 43:10). The Hebrew and the KJV do."
   },
   {
@@ -3447,7 +3447,7 @@
    "verse": 22,
    "kind": "prophecy",
    "weight": "minor",
-   "change": "Omits \"then will I bring them up, and restore them\"",
+   "change": "Doesn't have \"then will I bring them up, and restore them\"",
    "note": "The Septuagint of Jeremiah is about an eighth shorter than the Hebrew, and some Dead Sea fragments of Jeremiah support its shorter form; it says only that the temple vessels will go to Babylon, without the promise of their return, which Ezra 1:7-11 records. The Hebrew and the KJV have the promise."
   },
   {
@@ -3456,7 +3456,7 @@
    "verse": 14,
    "kind": "prophecy",
    "weight": "minor",
-   "change": "Omits the promise to turn the captivity and gather them",
+   "change": "Doesn't have the promise to turn the captivity and gather them",
    "note": "The Septuagint of Jeremiah is about an eighth shorter than the Hebrew, and some Dead Sea fragments of Jeremiah support its shorter form; of 29:14 it keeps only \"I will appear to you\", without the gathering from all nations and return to the land. The Hebrew and the KJV have it; the return is still promised in 29:10."
   },
   {
@@ -3807,7 +3807,7 @@
    "verse": 10,
    "kind": "other",
    "weight": "minor",
-   "change": "Omits \"Nebuchadrezzar... my servant\"",
+   "change": "Doesn't have \"Nebuchadrezzar... my servant\"",
    "note": "The Septuagint names Nebuchadnezzar without \"my servant\", as at 25:9 and 27:6; the Hebrew and the KJV call him the LORD's servant."
   },
   {
@@ -4005,7 +4005,7 @@
    "verse": 32,
    "kind": "salvation",
    "weight": "minor",
-   "change": "Omits \"wherefore turn yourselves, and live ye\"",
+   "change": "Doesn't have \"wherefore turn yourselves, and live ye\"",
    "note": "The Septuagint ends 18:32 with God not desiring the death of him that dies; the Hebrew and the KJV add the call to turn and live, as 18:30-31 also urge in both."
   },
   {
@@ -4041,7 +4041,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits eating with the blood and shedding blood",
+   "change": "Doesn't have eating with the blood and shedding blood",
    "note": "The Septuagint lacks 33:25b-26, the charges against those left in the land (eating with the blood, idols, bloodshed); the Hebrew and the KJV have them."
   },
   {
@@ -4077,8 +4077,8 @@
    "verse": 23,
    "kind": "other",
    "weight": "minor",
-   "change": "Adds the Prayer of Azariah and the Song of the Three",
-   "note": "The Septuagint (in Theodotion's Greek) has a long passage after 3:23, which the KJV prints in the Apocrypha as \"The Song of the Three Holy Children\"; the Hebrew-Aramaic Daniel and the KJV text lack it."
+   "change": "Has the Prayer of Azariah and the Song of the Three",
+   "note": "The Septuagint (in Theodotion's Greek) has a long passage after 3:23, which the KJV prints in the Apocrypha as \"The Song of the Three Holy Children\"; it is not in the Hebrew-Aramaic Daniel or the KJV text here."
   },
   {
    "book": 27,

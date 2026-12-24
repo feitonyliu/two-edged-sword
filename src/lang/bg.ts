@@ -2077,7 +2077,7 @@ const bg: Record<keyof typeof en, Entry> = {
   "Study this verse": "Изследване на стиха",
   "macOS is blocking access to e-Sword X": "macOS блокира достъпа до e-Sword X",
   "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
-    "Затвори и отвори отново Two-edged Sword и избери Allow, ако macOS попита. Ако не попита, включи Two-edged Sword в System Settings › Privacy & Security › Full Disk Access и го отвори отново.",
+    "Затворете и отворете отново Two-edged Sword и изберете Allow, ако macOS попита. Ако не попита, включете Two-edged Sword в System Settings › Privacy & Security › Full Disk Access и го отворете отново.",
   Persian: "персийски",
 };
 

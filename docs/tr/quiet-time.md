@@ -68,7 +68,7 @@ Bir planın sayfası, Sessiz zaman'ın adımlarını geldikleri sırayla listele
 | Günlük ruhsal okuma | Bir ruhsal okuma kitabının o günkü bölümü, kütüphanenizden veya çevrimiçi |
 | Kapanış ayeti | Günü toparlamak için seçilmiş bir ayet |
 | Favori kıta | Her gün aynı kıta |
-| Sessiz ol | Bir çan sesiyle biten, 1 ile 10 dakika arası sessiz bir ara |
+| Sakin olun | Bir çan sesiyle biten, 1 ile 10 dakika arası sessiz bir ara |
 
 - **Adım ekle**, yeni adımı seçili olanın arkasına koyar.
 - Taşımak için bir adımı tutamağından sürükleyin. Tutamak seçiliyken ↑ ve ↓ de onu taşır.

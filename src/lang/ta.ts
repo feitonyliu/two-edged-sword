@@ -118,7 +118,7 @@ const ta: Record<keyof typeof en, Entry> = {
   "Back to your default translation, {abbrev} (set in Settings)":
     "உங்கள் இயல்புநிலை மொழிபெயர்ப்பிற்குத் திரும்பு, {abbrev} (அமைப்புகளில் அமைக்கப்பட்டது)",
   "Back to {chapter}:{verse}": "{chapter}:{verse} க்குத் திரும்பு",
-  "Be still": "அமைதியாயிரு",
+  "Be still": "அமைதியாயிருங்கள்",
   "Be still, and know that I am God. Psalm 46:10": "அமைதியாயிருங்கள், நானே தேவன் என அறிந்துகொள்ளுங்கள். சங்கீதம் 46:10",
   "Before the KJV": "KJV-க்கு முன்",
   "Behind on a reading plan": "வாசிப்புத் திட்டத்தில் பின்தங்கியுள்ளீர்கள்",

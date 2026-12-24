@@ -116,7 +116,7 @@ const ar: Record<keyof typeof en, Entry> = {
   "Back to your default translation (set in Settings)": "العودة إلى ترجمتك الافتراضية (تُحدَّد في الإعدادات)",
   "Back to your default translation, {abbrev} (set in Settings)": "العودة إلى ترجمتك الافتراضية {abbrev} (تُحدَّد في الإعدادات)",
   "Back to {chapter}:{verse}": "العودة إلى {chapter}:{verse}",
-  "Be still": "اهدأ",
+  "Be still": "سكون",
   "Be still, and know that I am God. Psalm 46:10": "كفوا واعلموا أني أنا الله. مزمور 46:10",
   "Before the KJV": "قبل KJV",
   "Behind on a reading plan": "متأخر في خطة قراءة",

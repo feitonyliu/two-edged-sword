@@ -21,14 +21,14 @@ For each kept verse, one record:
 
 ```json
 {"book": 51, "chapter": 1, "verse": 14, "kind": "atonement", "weight": "major",
- "change": "Omits \"through his blood\"",
- "note": "The phrase is in the Byzantine majority and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; the NIV follows the latter. Redemption through Christ's blood is still stated in Ephesians 1:7."}
+ "change": "Doesn't have \"through his blood\"",
+ "note": "The phrase is in the Textus Receptus and some later manuscripts but not in Sinaiticus, Vaticanus or the Byzantine majority. Redemption through Christ's blood is still stated in Ephesians 1:7."}
 ```
 
 - `book`, `chapter`, `verse`: copied from the candidate.
 - `kind`, one of: `omission` (a whole verse, or a clause with no single doctrine), `deity` (Christ's divinity, names or titles of God and Christ), `atonement` (blood, redemption, sacrifice), `trinity`, `salvation` (faith, repentance, how one is saved), `judgment` (hell, damnation, the last things), `prophecy` (fulfilment, messianic readings), `virgin-birth`, `other`.
 - `weight`: `major` when it touches a doctrine or drops a verse or a clause of substance; `minor` otherwise.
 - `change`: what differs, at most 12 words, in plain words. Quote at most a few words of either text.
-- `note`: one or two sentences: the textual reason (which manuscripts or text-type, or that it is a translation choice) and why it matters, or where the same doctrine is still stated. Factual and even-handed; do not call either version corrupt. Never call the KJV's words an addition or not original: say which manuscripts have them and which don't. Where a doctrine is touched, say where Scripture still teaches it, and leave no doubt over it (the virgin birth, everlasting punishment, the gifts of the Spirit). Don't pad.
+- `note`: one or two sentences: the textual reason (which manuscripts or text-type, or that it is a translation choice) and why it matters, or where the same doctrine is still stated. Factual and even-handed: say what each version has ("The KJV has X; the CEV has Y") and don't score it. Not "omits", "drops", "loses", "weakens", "softens", "removes" or "adds", and never that translators were wrong, guessed or had a motive. Give every translation the same words for the same change (Sheol, "Sir" for "Lord"). Name only manuscripts that contain the book: Vaticanus lacks 1 and 2 Timothy, Titus, Philemon, Hebrews after 9:14 and Revelation. Don't tie a version to a heresy or to Satan. Never call the KJV's words an addition or not original, nor suggest they came from another verse (say that similar words stand there): say which manuscripts have them and which don't. Where a doctrine is touched, say where Scripture still teaches it, and leave no doubt over it (the virgin birth, everlasting punishment, the gifts of the Spirit). Don't pad.
 
 Write the result as JSON to `reviewed/<same file name>` beside `batches/`: `{"records": [ … ], "reviewed": <number of candidates in the batch>}`. Records keep the batch's order. Write nothing else.

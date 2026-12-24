@@ -116,7 +116,7 @@ const pa: Record<keyof typeof en, Entry> = {
   "Back to your default translation (set in Settings)": "ਆਪਣੇ ਡਿਫਾਲਟ ਅਨੁਵਾਦ 'ਤੇ ਵਾਪਸ (ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਸੈੱਟ ਕੀਤਾ ਗਿਆ)",
   "Back to your default translation, {abbrev} (set in Settings)": "ਆਪਣੇ ਡਿਫਾਲਟ ਅਨੁਵਾਦ, {abbrev} 'ਤੇ ਵਾਪਸ (ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਸੈੱਟ ਕੀਤਾ ਗਿਆ)",
   "Back to {chapter}:{verse}": "{chapter}:{verse} 'ਤੇ ਵਾਪਸ",
-  "Be still": "ਚੁੱਪ ਰਹੋ",
+  "Be still": "ਸ਼ਾਂਤ ਹੋ ਜਾਓ",
   "Be still, and know that I am God. Psalm 46:10": "ਚੁੱਪ ਰਹੋ, ਅਤੇ ਜਾਣੋ ਕਿ ਮੈਂ ਪਰਮੇਸ਼ੁਰ ਹਾਂ। ਜ਼ਬੂਰ 46:10",
   "Before the KJV": "KJV ਤੋਂ ਪਹਿਲਾਂ",
   "Behind on a reading plan": "ਪੜ੍ਹਨ ਯੋਜਨਾ ਤੋਂ ਪਿੱਛੇ",

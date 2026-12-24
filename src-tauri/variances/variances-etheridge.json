@@ -1,7 +1,7 @@
 {
  "module": "etheridge",
  "base": "kjv",
- "updated": "2026-10-22",
+ "updated": "2026-12-24",
  "records": [
   {
    "book": 40,
@@ -18,7 +18,7 @@
    "verse": 13,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\" of the doxology",
+   "change": "Doesn't have the closing \"Amen\" of the doxology",
    "note": "The Peshitta has the closing \"Amen\" (Murdock renders it); Etheridge's English ends at \"to the age of ages\". The doxology itself is kept."
   },
   {
@@ -63,7 +63,7 @@
    "verse": 8,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"draweth nigh unto me with their mouth\"",
+   "change": "Doesn't have \"draweth nigh unto me with their mouth\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus; the Peshitta, which Etheridge translates, lacks it, as do Sinaiticus and Vaticanus. Isaiah 29:13, which is quoted, has it."
   },
   {
@@ -108,7 +108,7 @@
    "verse": 10,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the first \"in heaven\"",
+   "change": "Doesn't have the first \"in heaven\"",
    "note": "The Peshitta has \"their angels in heaven\" (Murdock renders it); Etheridge's English leaves the phrase out. The Father is still \"in heaven\"."
   },
   {
@@ -126,7 +126,7 @@
    "verse": 8,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"even Christ\"",
+   "change": "Doesn't have \"even Christ\"",
    "note": "\"Christ\" is in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in Sinaiticus and Vaticanus. Verse 10 still names the one Master as Christ."
   },
   {
@@ -144,7 +144,7 @@
    "verse": 13,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"wherein the Son of man cometh\"",
+   "change": "Doesn't have \"wherein the Son of man cometh\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in Sinaiticus or Vaticanus. The coming of the Son of man is the subject of the context (24:44, 25:31)."
   },
   {
@@ -162,7 +162,7 @@
    "verse": 19,
    "kind": "other",
    "weight": "minor",
-   "change": "Adds \"As the Father sent me, so also I send you\"",
+   "change": "Has \"As the Father sent me, so also I send you\"",
    "note": "The Peshitta, which Etheridge translates, opens the commission with these words from John 20:21; they are not in the Greek manuscripts behind the KJV. The Trinitarian formula is kept."
   },
   {
@@ -189,7 +189,7 @@
    "verse": 17,
    "kind": "salvation",
    "weight": "minor",
-   "change": "Omits \"to repentance\"",
+   "change": "Doesn't have \"to repentance\"",
    "note": "\"To repentance\" is in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in Sinaiticus or Vaticanus. Luke 5:32 has it."
   },
   {
@@ -198,7 +198,7 @@
    "verse": 19,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"as long as they have the bridegroom... cannot fast\"",
+   "change": "Doesn't have \"as long as they have the bridegroom... cannot fast\"",
    "note": "The Peshitta, which Etheridge translates, answers the question with a single \"No\" in place of the clause the Greek texts have. The sense is the same."
   },
   {
@@ -207,7 +207,7 @@
    "verse": 23,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"on the sabbath day\"",
+   "change": "Doesn't have \"on the sabbath day\"",
    "note": "The Peshitta has \"on the sabbath\" here (Murdock renders it); Etheridge's English leaves it out. Verse 24 still says it was the sabbath."
   },
   {
@@ -243,7 +243,7 @@
    "verse": 29,
    "kind": "deity",
    "weight": "minor",
-   "change": "Adds \"the Son of Aloha the Living\" to Peter's confession",
+   "change": "Has \"the Son of Aloha the Living\" in Peter's confession",
    "note": "The Peshitta, which Etheridge translates, has the fuller confession, as in Matthew 16:16; the Greek texts behind the KJV have only \"Thou art the Christ\"."
   },
   {
@@ -261,7 +261,7 @@
    "verse": 24,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Lord\" from the father's cry",
+   "change": "Doesn't have \"Lord\" from the father's cry",
    "note": "\"Lord\" is in the Textus Receptus here but not in the Peshitta, which Etheridge translates; the sense is otherwise the same."
   },
   {
@@ -270,8 +270,8 @@
    "verse": 43,
    "kind": "judgment",
    "weight": "minor",
-   "change": "Omits \"into the fire that never shall be quenched\"",
-   "note": "The Peshitta, which Etheridge translates, ends the clause at gehenna; the Textus Receptus adds the phrase. Verse 44 still says \"their fire is not quenched\"."
+   "change": "Doesn't have \"into the fire that never shall be quenched\"",
+   "note": "The Peshitta, which Etheridge translates, ends the clause at gehenna; the Textus Receptus has the phrase. Verse 44 still says \"their fire is not quenched\"."
   },
   {
    "book": 41,
@@ -279,7 +279,7 @@
    "verse": 45,
    "kind": "judgment",
    "weight": "minor",
-   "change": "Omits \"into the fire that never shall be quenched\"",
+   "change": "Doesn't have \"into the fire that never shall be quenched\"",
    "note": "The phrase is in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in Sinaiticus or Vaticanus. Verse 46 still says \"their fire is not quenched\"."
   },
   {
@@ -297,7 +297,7 @@
    "verse": 47,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Jesus\" from the blind man's cry",
+   "change": "Doesn't have \"Jesus\" from the blind man's cry",
    "note": "The Textus Receptus has \"Jesus, thou Son of David\"; the Peshitta, which Etheridge translates, has only \"Son of David\". He is named in the first half of the verse."
   },
   {
@@ -306,7 +306,7 @@
    "verse": 52,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"followed Jesus\"",
+   "change": "Doesn't have \"followed Jesus\"",
    "note": "The Textus Receptus says he \"followed Jesus in the way\"; the Peshitta, which Etheridge translates, says only that he went in the way."
   },
   {
@@ -315,8 +315,8 @@
    "verse": 9,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"Blessed is he that cometh in the name of the Lord\"",
-   "note": "The Peshitta has the acclamation here (Murdock renders it), but it is missing from Etheridge's English. Matthew 21:9 and John 12:13 have it."
+   "change": "Doesn't have \"Blessed is he that cometh in the name of the Lord\"",
+   "note": "The Peshitta has the acclamation here (Murdock renders it), but it is not in Etheridge's English. Matthew 21:9 and John 12:13 have it."
   },
   {
    "book": 41,
@@ -324,8 +324,8 @@
    "verse": 10,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"that cometh in the name of the Lord\"",
-   "note": "The phrase is in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in Sinaiticus or Vaticanus. The Peshitta has it in verse 9, though Etheridge's English drops it there too; Matthew 21:9 has it."
+   "change": "Doesn't have \"that cometh in the name of the Lord\"",
+   "note": "The phrase is in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in Sinaiticus or Vaticanus. The Peshitta has it in verse 9, though Etheridge's English doesn't; Matthew 21:9 has it."
   },
   {
    "book": 41,
@@ -360,7 +360,7 @@
    "verse": 19,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and another said, Is it I?\"",
+   "change": "Doesn't have \"and another said, Is it I?\"",
    "note": "The question is in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in Sinaiticus or Vaticanus. Each disciple still asks \"Is it I?\"."
   },
   {
@@ -369,7 +369,7 @@
    "verse": 22,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"eat\" (\"Take, eat\" becomes \"Take\")",
+   "change": "Doesn't have \"eat\" (\"Take, eat\" becomes \"Take\")",
    "note": "\"Eat\" is in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in the early Greek uncials. Matthew 26:26 has it."
   },
   {
@@ -378,7 +378,7 @@
    "verse": 30,
    "kind": "other",
    "weight": "minor",
-   "change": "Omits \"twice\" (\"before the cock crow twice\")",
+   "change": "Doesn't have \"twice\" (\"before the cock crow twice\")",
    "note": "The Peshitta has \"twice\" (Murdock renders it); Etheridge's English leaves it out. Verse 72 still has \"before the cock crow twice\"."
   },
   {
@@ -387,7 +387,7 @@
    "verse": 3,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"but he answered nothing\"",
+   "change": "Doesn't have \"but he answered nothing\"",
    "note": "The clause is in some later manuscripts and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in Sinaiticus or Vaticanus. Verse 5 says he gave no answer."
   },
   {
@@ -396,7 +396,7 @@
    "verse": 20,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "\"Amen\" is in the Textus Receptus but not in the Peshitta, which Etheridge translates; the meaning is unchanged."
   },
   {
@@ -432,7 +432,7 @@
    "verse": 8,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Get thee behind me, Satan\"",
+   "change": "Doesn't have \"Get thee behind me, Satan\"",
    "note": "The rebuke is in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in Sinaiticus or Vaticanus. Matthew 4:10 has a like rebuke."
   },
   {
@@ -450,7 +450,7 @@
    "verse": 31,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"And the Lord said\"",
+   "change": "Doesn't have \"And the Lord said\"",
    "note": "The words are in the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in the early Greek manuscripts. Jesus is plainly the speaker."
   },
   {
@@ -496,7 +496,7 @@
    "kind": "trinity",
    "weight": "minor",
    "change": "\"rejoiced in spirit\" becomes \"exulted in the Holy Spirit\"",
-   "note": "The Peshitta, which Etheridge translates, reads \"in the Holy Spirit\", as do P75, Sinaiticus and Vaticanus; the Textus Receptus has \"in spirit\". Nothing in the KJV's reading is lost."
+   "note": "The Peshitta, which Etheridge translates, reads \"in the Holy Spirit\", as do P75, Sinaiticus and Vaticanus; the Textus Receptus has \"in spirit\". Luke 4:18 says the Spirit is upon him."
   },
   {
    "book": 42,
@@ -549,7 +549,7 @@
    "verse": 23,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the address \"Lord\"",
+   "change": "Doesn't have the address \"Lord\"",
    "note": "The Peshitta, which Etheridge translates, puts the question indirectly (\"one asked him if they are few\"), without the address \"Lord\" that the Greek has."
   },
   {
@@ -639,7 +639,7 @@
    "verse": 30,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"the Father\" (\"the will of him who sent me\")",
+   "change": "Doesn't have \"the Father\" (\"the will of him who sent me\")",
    "note": "\"The Father\" is in the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in the early Greek manuscripts; \"him who sent me\" is the Father throughout John."
   },
   {
@@ -648,7 +648,7 @@
    "verse": 11,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"to the disciples, and the disciples\"",
+   "change": "Doesn't have \"to the disciples, and the disciples\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in the early Greek manuscripts. Jesus himself is said to distribute the bread."
   },
   {
@@ -666,7 +666,7 @@
    "verse": 39,
    "kind": "other",
    "weight": "minor",
-   "change": "\"the Holy Ghost was not yet given\" omits \"Holy\"",
+   "change": "\"the Holy Ghost was not yet given\" doesn't have \"Holy\"",
    "note": "The Textus Receptus has \"Holy Spirit\"; the Peshitta, which Etheridge translates, has \"the Spirit\", as do several early Greek manuscripts. The same Spirit is meant (verse 39a)."
   },
   {
@@ -675,7 +675,7 @@
    "verse": 53,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits John 7:53–8:11, the woman taken in adultery",
+   "change": "Doesn't have John 7:53–8:11, the woman taken in adultery",
    "note": "The Peshitta, which Etheridge translates, does not have the passage, nor do P66, P75, Sinaiticus and Vaticanus; it is in most later Greek manuscripts and the Textus Receptus."
   },
   {
@@ -684,7 +684,7 @@
    "verse": 1,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits John 7:53–8:11, the woman taken in adultery",
+   "change": "Doesn't have John 7:53–8:11, the woman taken in adultery",
    "note": "The Peshitta, which Etheridge translates, does not have the passage, nor do P66, P75, Sinaiticus and Vaticanus; it is in most later Greek manuscripts and the Textus Receptus."
   },
   {
@@ -693,7 +693,7 @@
    "verse": 2,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits John 7:53–8:11, the woman taken in adultery",
+   "change": "Doesn't have John 7:53–8:11, the woman taken in adultery",
    "note": "The Peshitta, which Etheridge translates, does not have the passage, nor do P66, P75, Sinaiticus and Vaticanus; it is in most later Greek manuscripts and the Textus Receptus."
   },
   {
@@ -702,7 +702,7 @@
    "verse": 3,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits John 7:53–8:11, the woman taken in adultery",
+   "change": "Doesn't have John 7:53–8:11, the woman taken in adultery",
    "note": "The Peshitta, which Etheridge translates, does not have the passage, nor do P66, P75, Sinaiticus and Vaticanus; it is in most later Greek manuscripts and the Textus Receptus."
   },
   {
@@ -711,7 +711,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits John 7:53–8:11, the woman taken in adultery",
+   "change": "Doesn't have John 7:53–8:11, the woman taken in adultery",
    "note": "The Peshitta, which Etheridge translates, does not have the passage, nor do P66, P75, Sinaiticus and Vaticanus; it is in most later Greek manuscripts and the Textus Receptus."
   },
   {
@@ -720,7 +720,7 @@
    "verse": 5,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits John 7:53–8:11, the woman taken in adultery",
+   "change": "Doesn't have John 7:53–8:11, the woman taken in adultery",
    "note": "The Peshitta, which Etheridge translates, does not have the passage, nor do P66, P75, Sinaiticus and Vaticanus; it is in most later Greek manuscripts and the Textus Receptus."
   },
   {
@@ -729,7 +729,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits John 7:53–8:11, the woman taken in adultery",
+   "change": "Doesn't have John 7:53–8:11, the woman taken in adultery",
    "note": "The Peshitta, which Etheridge translates, does not have the passage, nor do P66, P75, Sinaiticus and Vaticanus; it is in most later Greek manuscripts and the Textus Receptus."
   },
   {
@@ -738,7 +738,7 @@
    "verse": 7,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits John 7:53–8:11, the woman taken in adultery",
+   "change": "Doesn't have John 7:53–8:11, the woman taken in adultery",
    "note": "The Peshitta, which Etheridge translates, does not have the passage, nor do P66, P75, Sinaiticus and Vaticanus; it is in most later Greek manuscripts and the Textus Receptus."
   },
   {
@@ -747,7 +747,7 @@
    "verse": 8,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits John 7:53–8:11, the woman taken in adultery",
+   "change": "Doesn't have John 7:53–8:11, the woman taken in adultery",
    "note": "The Peshitta, which Etheridge translates, does not have the passage, nor do P66, P75, Sinaiticus and Vaticanus; it is in most later Greek manuscripts and the Textus Receptus."
   },
   {
@@ -756,7 +756,7 @@
    "verse": 9,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits John 7:53–8:11, the woman taken in adultery",
+   "change": "Doesn't have John 7:53–8:11, the woman taken in adultery",
    "note": "The Peshitta, which Etheridge translates, does not have the passage, nor do P66, P75, Sinaiticus and Vaticanus; it is in most later Greek manuscripts and the Textus Receptus."
   },
   {
@@ -765,7 +765,7 @@
    "verse": 10,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits John 7:53–8:11, the woman taken in adultery",
+   "change": "Doesn't have John 7:53–8:11, the woman taken in adultery",
    "note": "The Peshitta, which Etheridge translates, does not have the passage, nor do P66, P75, Sinaiticus and Vaticanus; it is in most later Greek manuscripts and the Textus Receptus."
   },
   {
@@ -774,7 +774,7 @@
    "verse": 11,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits John 7:53–8:11, the woman taken in adultery",
+   "change": "Doesn't have John 7:53–8:11, the woman taken in adultery",
    "note": "The Peshitta, which Etheridge translates, does not have the passage, nor do P66, P75, Sinaiticus and Vaticanus; it is in most later Greek manuscripts and the Textus Receptus."
   },
   {
@@ -792,7 +792,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Simon's son\"",
+   "change": "Doesn't have \"Simon's son\"",
    "note": "\"Simon's son\" is in the Byzantine text and the Textus Receptus but not in the Peshitta here, nor in Sinaiticus or Vaticanus. Judas is called son of Simon in 6:71 and 13:26."
   },
   {
@@ -837,7 +837,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "\"Amen\" is in the Textus Receptus but not in the Peshitta, which Etheridge translates; the meaning is unchanged."
   },
   {
@@ -864,7 +864,7 @@
    "verse": 30,
    "kind": "prophecy",
    "weight": "minor",
-   "change": "Omits \"according to the flesh, he would raise up Christ\"",
+   "change": "Doesn't have \"according to the flesh, he would raise up Christ\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in Sinaiticus, Vaticanus or Alexandrinus. Verse 31 still applies the oath to the Christ."
   },
   {
@@ -918,7 +918,7 @@
    "verse": 37,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits the verse (the eunuch's confession)",
+   "change": "Doesn't have the verse (the eunuch's confession)",
    "note": "The verse is in some later Greek manuscripts, the Latin and the Textus Receptus, but not in the Peshitta, which Etheridge translates, nor in P45, P74, Sinaiticus, Vaticanus or Alexandrinus. Confession before baptism is still taught, e.g. Romans 10:9-10."
   },
   {
@@ -927,7 +927,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"trembling... Lord, what wilt thou have me to do?\"",
+   "change": "Doesn't have \"trembling... Lord, what wilt thou have me to do?\"",
    "note": "The question is in the Textus Receptus (from the Latin) but not in the Peshitta, which Etheridge translates, nor in the Greek manuscripts here; Acts 22:10 has it."
   },
   {
@@ -945,7 +945,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"he shall tell thee what thou oughtest to do\"",
+   "change": "Doesn't have \"he shall tell thee what thou oughtest to do\"",
    "note": "The clause is in some late manuscripts and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in the early Greek manuscripts. Verse 32 and 11:14 say Peter will speak to him."
   },
   {
@@ -981,7 +981,7 @@
    "verse": 34,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits the verse (\"it pleased Silas to abide there still\")",
+   "change": "Doesn't have the verse (\"it pleased Silas to abide there still\")",
    "note": "The verse is in some later manuscripts, the Latin and the Textus Receptus, but not in the Peshitta, which Etheridge translates, nor in Sinaiticus, Vaticanus or Alexandrinus. Verse 40 finds Silas still at Antioch."
   },
   {
@@ -999,7 +999,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Your blood be upon your own heads\"",
+   "change": "Doesn't have \"Your blood be upon your own heads\"",
    "note": "The Greek texts have the saying; the Peshitta, which Etheridge translates, has only \"from now I am clean\". Paul's meaning is the same."
   },
   {
@@ -1053,7 +1053,7 @@
    "verse": 9,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"let us not fight against God\"",
+   "change": "Doesn't have \"let us not fight against God\"",
    "note": "The words are in later manuscripts and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in the early Greek manuscripts; Gamaliel says the like in 5:39."
   },
   {
@@ -1062,7 +1062,7 @@
    "verse": 16,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the centurion delivering the prisoners to the captain",
+   "change": "Doesn't have the centurion delivering the prisoners to the captain",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in Sinaiticus, Vaticanus or Alexandrinus."
   },
   {
@@ -1071,7 +1071,7 @@
    "verse": 29,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits the verse (the Jews departing and reasoning)",
+   "change": "Doesn't have the verse (the Jews departing and reasoning)",
    "note": "The verse is in later manuscripts and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in Sinaiticus, Vaticanus or Alexandrinus. Verse 25 already says they departed disagreeing."
   },
   {
@@ -1089,7 +1089,7 @@
    "verse": 1,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"but after the Spirit\"",
+   "change": "Doesn't have \"but after the Spirit\"",
    "note": "The Textus Receptus ends \"who walk not after the flesh, but after the Spirit\"; the Peshitta, which Etheridge translates, has only the first clause, as Alexandrinus does, and the early manuscripts have neither. Verse 4 has the full phrase."
   },
   {
@@ -1098,7 +1098,7 @@
    "verse": 28,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"in righteousness: because a short work\"",
+   "change": "Doesn't have \"in righteousness: because a short work\"",
    "note": "The longer wording is in the Byzantine text and the Textus Receptus; the Peshitta, which Etheridge translates, has the shorter one of the early manuscripts. Both quote Isaiah 10:22-23."
   },
   {
@@ -1125,7 +1125,7 @@
    "verse": 20,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "\"Amen\" is in the Textus Receptus but not in the Peshitta, which Etheridge translates; the meaning is unchanged."
   },
   {
@@ -1134,7 +1134,7 @@
    "verse": 27,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"Written to the Romans from Corinthus...\"",
+   "change": "Doesn't have the subscription \"Written to the Romans from Corinthus...\"",
    "note": "The subscription is a late scribal note in the Textus Receptus editions; Etheridge gives the Peshitta's own colophon or none. It is not part of the letter's text."
   },
   {
@@ -1171,7 +1171,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"ye are wise in Christ\" becomes \"we are wise in the Meshiha\"",
-   "note": "The Greek and the Peshitta (as Murdock renders it) contrast \"we are fools\" with \"ye are wise\"; Etheridge's text here reads \"we\", apparently a slip, which loses Paul's irony."
+   "note": "The Greek and the Peshitta (as Murdock renders it) contrast \"we are fools\" with \"ye are wise\"; Etheridge's text here reads \"we\"."
   },
   {
    "book": 46,
@@ -1179,7 +1179,7 @@
    "verse": 2,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"in the Lord\"",
+   "change": "Doesn't have \"in the Lord\"",
    "note": "All the Greek texts have \"in the Lord\"; the Peshitta, which Etheridge translates, ends \"the seal of my apostleship are you\". Verse 1 has \"my work in the Lord\"."
   },
   {
@@ -1188,7 +1188,7 @@
    "verse": 28,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"for the earth is the Lord's, and the fulness thereof\"",
+   "change": "Doesn't have \"for the earth is the Lord's, and the fulness thereof\"",
    "note": "The repeated quotation is in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in the early Greek manuscripts. Verse 26 has it."
   },
   {
@@ -1197,7 +1197,7 @@
    "verse": 24,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"The first epistle... from Philippi...\"",
+   "change": "Doesn't have the subscription \"The first epistle... from Philippi...\"",
    "note": "The subscription is a late scribal note in the Textus Receptus editions; Etheridge gives the Peshitta's own colophon or none. It is not part of the letter's text."
   },
   {
@@ -1251,7 +1251,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"let us also walk in the Spirit\"",
+   "change": "Doesn't have \"let us also walk in the Spirit\"",
    "note": "The Peshitta has a second clause, \"and after the Spirit let us follow\" (Murdock renders it); Etheridge's text leaves it out. Verse 16 still says \"Walk in the Spirit\"."
   },
   {
@@ -1260,7 +1260,7 @@
    "verse": 15,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"in Christ Jesus\"",
+   "change": "Doesn't have \"in Christ Jesus\"",
    "note": "The phrase is in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in P46 and Vaticanus. Galatians 5:6 has it."
   },
   {
@@ -1269,7 +1269,7 @@
    "verse": 18,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"To the Galatians written from Rome\"",
+   "change": "Doesn't have the subscription \"To the Galatians written from Rome\"",
    "note": "The subscription is a late scribal note in the Textus Receptus editions; Etheridge gives the Peshitta's own colophon or none. It is not part of the letter's text."
   },
   {
@@ -1278,7 +1278,7 @@
    "verse": 9,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"by Jesus Christ\" (\"who created all things\")",
+   "change": "Doesn't have \"by Jesus Christ\" (\"who created all things\")",
    "note": "\"By Jesus Christ\" is in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in the early Greek manuscripts; the Peshitta also reads \"dispensation\" for \"fellowship\", as they do. Colossians 1:16 says all things were created by him."
   },
   {
@@ -1314,7 +1314,7 @@
    "verse": 24,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"To the Ephesians written from Rome...\"",
+   "change": "Doesn't have the subscription \"To the Ephesians written from Rome...\"",
    "note": "The subscription is a late scribal note in the Textus Receptus editions; Etheridge gives the Peshitta's own colophon or none. It is not part of the letter's text."
   },
   {
@@ -1341,7 +1341,7 @@
    "verse": 23,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"To the Philippians written from Rome...\"",
+   "change": "Doesn't have the subscription \"To the Philippians written from Rome...\"",
    "note": "The subscription is a late scribal note in the Textus Receptus editions; Etheridge gives the Peshitta's own colophon or none. It is not part of the letter's text."
   },
   {
@@ -1350,7 +1350,7 @@
    "verse": 2,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"and the Lord Jesus Christ\" from the greeting",
+   "change": "Doesn't have \"and the Lord Jesus Christ\" from the greeting",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in Vaticanus and other early manuscripts. Christ is named in the same verse."
   },
   {
@@ -1359,7 +1359,7 @@
    "verse": 14,
    "kind": "atonement",
    "weight": "major",
-   "change": "Omits \"through his blood\"",
+   "change": "Doesn't have \"through his blood\"",
    "note": "The phrase is in the Byzantine majority and the Textus Receptus (from Ephesians 1:7); the Peshitta, which Etheridge translates, lacks it here, as do Sinaiticus, Vaticanus and most early witnesses. Redemption through Christ's blood is still stated in Ephesians 1:7 and Colossians 1:20."
   },
   {
@@ -1377,7 +1377,7 @@
    "verse": 18,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"Written from Rome to Colossians...\"",
+   "change": "Doesn't have the subscription \"Written from Rome to Colossians...\"",
    "note": "The subscription is a late scribal note in the Textus Receptus editions; Etheridge gives the Peshitta's own colophon or none. It is not part of the letter's text."
   },
   {
@@ -1386,7 +1386,7 @@
    "verse": 1,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"from God our Father, and the Lord Jesus Christ\"",
+   "change": "Doesn't have \"from God our Father, and the Lord Jesus Christ\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in Vaticanus and other early manuscripts. The same verse names God the Father and the Lord Jesus Christ."
   },
   {
@@ -1431,7 +1431,7 @@
    "verse": 28,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"The first epistle... from Athens\"",
+   "change": "Doesn't have the subscription \"The first epistle... from Athens\"",
    "note": "The subscription is a late scribal note in the Textus Receptus editions; Etheridge gives the Peshitta's own colophon or none. It is not part of the letter's text."
   },
   {
@@ -1440,7 +1440,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"with God\" (\"a righteous thing with God\")",
+   "change": "Doesn't have \"with God\" (\"a righteous thing with God\")",
    "note": "The Greek and the Peshitta (as Murdock renders it) have \"with God\"; Etheridge's English leaves it out. God's just judgment is the subject of verse 5."
   },
   {
@@ -1476,7 +1476,7 @@
    "verse": 7,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"in Christ\" (\"I speak the truth in Christ\")",
+   "change": "Doesn't have \"in Christ\" (\"I speak the truth in Christ\")",
    "note": "\"In Christ\" is in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in the early Greek manuscripts. The oath is the same."
   },
   {
@@ -1494,7 +1494,7 @@
    "verse": 12,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"in spirit\"",
+   "change": "Doesn't have \"in spirit\"",
    "note": "\"In spirit\" is in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in the early Greek manuscripts."
   },
   {
@@ -1503,7 +1503,7 @@
    "verse": 21,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"The first to Timothy was written from Laodicea...\"",
+   "change": "Doesn't have the subscription \"The first to Timothy was written from Laodicea...\"",
    "note": "The subscription is a late scribal note in the Textus Receptus editions; Etheridge gives the Peshitta's own colophon or none. It is not part of the letter's text."
   },
   {
@@ -1522,7 +1522,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"given by inspiration of God\" becomes \"which from the Spirit is written\"",
-   "note": "The Greek has theopneustos, \"God-breathed\"; the Peshitta, which Etheridge translates, has \"written by the Spirit\", and Etheridge reads it as limiting \"all scripture\". Inspiration is still stated, by the Spirit rather than by \"God\"."
+   "note": "The Greek has theopneustos, \"God-breathed\"; the Peshitta, which Etheridge translates, has \"written by the Spirit\". Both say that Scripture comes from God, as 2 Peter 1:21 also teaches."
   },
   {
    "book": 55,
@@ -1530,7 +1530,7 @@
    "verse": 22,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"The second epistle unto Timotheus...\"",
+   "change": "Doesn't have the subscription \"The second epistle unto Timotheus...\"",
    "note": "The subscription is a late scribal note in the Textus Receptus editions; Etheridge gives the Peshitta's own colophon or none. It is not part of the letter's text."
   },
   {
@@ -1539,7 +1539,7 @@
    "verse": 15,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"It was written to Titus...\"",
+   "change": "Doesn't have the subscription \"It was written to Titus...\"",
    "note": "The subscription is a late scribal note in the Textus Receptus editions; Etheridge gives the Peshitta's own colophon or none. It is not part of the letter's text."
   },
   {
@@ -1548,7 +1548,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"Written from Rome to Philemon...\"",
+   "change": "Doesn't have the subscription \"Written from Rome to Philemon...\"",
    "note": "The subscription is a late scribal note in the Textus Receptus editions; Etheridge gives the Peshitta's own colophon or none. It is not part of the letter's text."
   },
   {
@@ -1557,7 +1557,7 @@
    "verse": 10,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Lord\" from \"Thou, Lord, in the beginning\"",
+   "change": "Doesn't have \"Lord\" from \"Thou, Lord, in the beginning\"",
    "note": "The Greek (quoting Psalm 102:25 in the Septuagint) addresses the Son as \"Lord\"; the Peshitta, which Etheridge translates, has \"Thou\" only, as the Hebrew psalm does. The Son is still the creator of earth and heavens."
   },
   {
@@ -1575,7 +1575,7 @@
    "verse": 30,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"saith the Lord\"",
+   "change": "Doesn't have \"saith the Lord\"",
    "note": "The words are in the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in P46 and other early manuscripts. The Lord is named in the second quotation."
   },
   {
@@ -1593,7 +1593,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"Written to the Hebrews from Italy...\"",
+   "change": "Doesn't have the subscription \"Written to the Hebrews from Italy...\"",
    "note": "The subscription is a late scribal note in the Textus Receptus editions; Etheridge gives the Peshitta's own colophon or none. It is not part of the letter's text."
   },
   {
@@ -1602,7 +1602,7 @@
    "verse": 6,
    "kind": "judgment",
    "weight": "minor",
-   "change": "Omits \"and it is set on fire of hell\"",
+   "change": "Doesn't have \"and it is set on fire of hell\"",
    "note": "The Greek says the tongue \"is set on fire by gehenna\"; the Peshitta, which Etheridge translates, says only that it \"is itself kindled with fire\"."
   },
   {
@@ -1620,7 +1620,7 @@
    "verse": 22,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"through the Spirit\"",
+   "change": "Doesn't have \"through the Spirit\"",
    "note": "\"Through the Spirit\" is in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in the early Greek manuscripts."
   },
   {
@@ -1638,7 +1638,7 @@
    "verse": 14,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"on their part he is evil spoken of... glorified\"",
+   "change": "Doesn't have \"on their part he is evil spoken of... glorified\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in the early Greek manuscripts."
   },
   {
@@ -1665,7 +1665,7 @@
    "verse": 2,
    "kind": "deity",
    "weight": "minor",
-   "change": "\"the knowledge of God, and of Jesus our Lord\" omits \"God\"",
+   "change": "\"the knowledge of God, and of Jesus our Lord\" doesn't have \"God\"",
    "note": "The Greek has \"of God and of Jesus our Lord\"; the Syriac Etheridge translates has \"of our Lord Jesus Christ\" only. Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
   },
   {
@@ -1683,7 +1683,7 @@
    "verse": 11,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"before the Lord\"",
+   "change": "Doesn't have \"before the Lord\"",
    "note": "\"Before the Lord\" is in most Greek manuscripts and the Textus Receptus but not in the Syriac Etheridge translates, nor in Alexandrinus. Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
   },
   {
@@ -1692,7 +1692,7 @@
    "verse": 17,
    "kind": "judgment",
    "weight": "minor",
-   "change": "Omits \"for ever\" (\"the mist of darkness is reserved\")",
+   "change": "Doesn't have \"for ever\" (\"the mist of darkness is reserved\")",
    "note": "\"For ever\" is in the Byzantine text and the Textus Receptus but not in the Syriac Etheridge translates, nor in the early Greek manuscripts. Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
   },
   {
@@ -1701,8 +1701,8 @@
    "verse": 18,
    "kind": "other",
    "weight": "minor",
-   "change": "Adds \"and (of) Aloha the Father\"",
-   "note": "The Greek has only \"our Lord and Saviour Jesus Christ\"; the Syriac Etheridge translates adds \"and of God the Father\". Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
+   "change": "Has \"and (of) Aloha the Father\"",
+   "note": "The Greek has only \"our Lord and Saviour Jesus Christ\"; the Syriac Etheridge translates also has \"and of God the Father\". Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
   },
   {
    "book": 62,
@@ -1719,7 +1719,7 @@
    "verse": 3,
    "kind": "deity",
    "weight": "minor",
-   "change": "Drops \"Christ\": \"Jeshu hath come in the flesh\"",
+   "change": "Doesn't have \"Christ\": \"Jeshu hath come in the flesh\"",
    "note": "The Textus Receptus reads \"Jesus Christ is come in the flesh\"; the Peshitta, which Etheridge translates, has \"Jesus hath come in the flesh\", and the early Greek manuscripts only \"Jesus\". Verse 2 states it in full."
   },
   {
@@ -1737,7 +1737,7 @@
    "verse": 16,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and God in him\"",
+   "change": "Doesn't have \"and God in him\"",
    "note": "The clause is in the Greek manuscripts and the Textus Receptus but not in the Peshitta, which Etheridge translates. Verses 12, 13 and 15 say God dwells in us."
   },
   {
@@ -1746,7 +1746,7 @@
    "verse": 7,
    "kind": "trinity",
    "weight": "major",
-   "change": "Omits the heavenly witnesses: \"the Father, the Word, and the Holy Ghost\"",
+   "change": "Doesn't have the heavenly witnesses: \"the Father, the Word, and the Holy Ghost\"",
    "note": "The Comma Johanneum is in the Textus Receptus and some late Greek manuscripts and Latin copies; the Peshitta, which Etheridge translates, lacks it, as do the early Greek manuscripts. Etheridge's verse 7 has the earthly witnesses of the KJV's verse 8. The Trinity is still taught in Matthew 28:19."
   },
   {
@@ -1755,7 +1755,7 @@
    "verse": 8,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"in earth\"; the same three witnesses stand in verse 7",
+   "change": "Doesn't have \"in earth\"; the same three witnesses stand in verse 7",
    "note": "\"In earth\" only sets these witnesses against the heavenly ones of the Comma in verse 7, which the Peshitta that Etheridge translates lacks. The Spirit, the water and the blood are all still named."
   },
   {
@@ -1764,7 +1764,7 @@
    "verse": 13,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and that ye may believe on the name...\"",
+   "change": "Doesn't have \"and that ye may believe on the name...\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in the early Greek manuscripts. Belief in the Son's name is still stated in the verse."
   },
   {
@@ -1773,7 +1773,7 @@
    "verse": 21,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "\"Amen\" is in the Textus Receptus but not in the Peshitta, which Etheridge translates; the meaning is unchanged."
   },
   {
@@ -1818,7 +1818,7 @@
    "verse": 8,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"the beginning and the ending\"; \"the Lord\" becomes \"Aloha the Lord\"",
+   "change": "Doesn't have \"the beginning and the ending\"; \"the Lord\" becomes \"Aloha the Lord\"",
    "note": "Most Greek manuscripts lack the title and read \"the Lord God\", as the Syriac Etheridge translates does; the Textus Receptus follows a few late witnesses. The same title stands in 21:6 and 22:13. Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
   },
   {
@@ -1827,7 +1827,7 @@
    "verse": 11,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"I am Alpha and Omega, the first and the last\"",
+   "change": "Doesn't have \"I am Alpha and Omega, the first and the last\"",
    "note": "The words are in the Textus Receptus from a few late manuscripts, not in Alexandrinus, Sinaiticus or the Byzantine majority, and not in the Syriac Etheridge translates; \"which are in Asia\" is also lacking. Christ calls himself the first and the last in 1:17. Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
   },
   {
@@ -1845,7 +1845,7 @@
    "verse": 14,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"four and twenty\" and \"him that liveth for ever and ever\"",
+   "change": "Doesn't have \"four and twenty\" and \"him that liveth for ever and ever\"",
    "note": "Both phrases are in the Textus Receptus but not in the early and most Byzantine manuscripts, nor in the Syriac Etheridge translates. The object of worship is plain from 5:13. Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
   },
   {
@@ -1881,7 +1881,7 @@
    "verse": 17,
    "kind": "judgment",
    "weight": "minor",
-   "change": "Omits \"and art to come\"",
+   "change": "Doesn't have \"and art to come\"",
    "note": "The phrase is lacking in nearly all Greek manuscripts and in the Syriac Etheridge translates; the Textus Receptus has it from a few late witnesses. The threefold title stands in 1:4, 1:8 and 4:8. Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
   },
   {
@@ -1899,7 +1899,7 @@
    "verse": 14,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"by the means of those miracles... saying to them\"",
+   "change": "Doesn't have \"by the means of those miracles... saying to them\"",
    "note": "The Greek texts have the clause about the miracles done before the beast; the Syriac Etheridge translates (as Murdock's) lacks it and says only that he seduces them to make an image. Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
   },
   {
@@ -1908,8 +1908,8 @@
    "verse": 4,
    "kind": "other",
    "weight": "minor",
-   "change": "Adds \"by Jeshu\" (\"these by Jeshu were redeemed\")",
-   "note": "The Greek says only that they \"were redeemed from among men\"; the Syriac Etheridge translates adds \"by Jesus\". Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
+   "change": "Has \"by Jeshu\" (\"these by Jeshu were redeemed\")",
+   "note": "The Greek says only that they \"were redeemed from among men\"; the Syriac Etheridge translates has \"by Jesus\". Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
   },
   {
    "book": 66,
@@ -1917,7 +1917,7 @@
    "verse": 5,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"before the throne of God\"",
+   "change": "Doesn't have \"before the throne of God\"",
    "note": "The words are in the Textus Receptus but not in the early and most Greek manuscripts, nor in the Syriac Etheridge translates. Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
   },
   {
@@ -1935,8 +1935,8 @@
    "verse": 15,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Thrust in thy sickle, and reap... the harvest... is ripe\"",
-   "note": "The angel's cry is in the Greek texts but not in the Syriac Etheridge translates (nor in Murdock's), apparently lost in copying; verse 16 shows the sickle thrust in. Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
+   "change": "Doesn't have \"Thrust in thy sickle, and reap... the harvest... is ripe\"",
+   "note": "The angel's cry is in the Greek texts but not in the Syriac Etheridge translates (nor in Murdock's); verse 16 shows the sickle thrust in. Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
   },
   {
    "book": 66,
@@ -1954,7 +1954,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"O Lord, which art... and shalt be\" becomes \"who art... and just\"",
-   "note": "The Textus Receptus reads \"O Lord... and shalt be\" (Beza's conjecture); the Greek manuscripts lack \"O Lord\" and read \"the Holy One\", which the Syriac Etheridge translates has as \"just\". Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
+   "note": "The Textus Receptus reads \"O Lord... and shalt be\" (the latter from Beza's edition); the Greek manuscripts lack \"O Lord\" and read \"the Holy One\", which the Syriac Etheridge translates has as \"just\". Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
   },
   {
    "book": 66,
@@ -1962,7 +1962,7 @@
    "verse": 22,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"the sound of a millstone shall be heard no more\"",
+   "change": "Doesn't have \"the sound of a millstone shall be heard no more\"",
    "note": "The clause is in most Greek manuscripts and the Textus Receptus but not in Alexandrinus nor in the Syriac Etheridge translates; verse 21 already pictures the millstone cast into the sea. Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
   },
   {
@@ -1971,7 +1971,7 @@
    "verse": 5,
    "kind": "judgment",
    "weight": "major",
-   "change": "Omits \"But the rest of the dead lived not again until... finished\"",
+   "change": "Doesn't have \"But the rest of the dead lived not again until... finished\"",
    "note": "The sentence is in Alexandrinus, most Greek manuscripts and the Textus Receptus but not in Sinaiticus nor in the Syriac Etheridge translates. The first resurrection is still contrasted with the second death in verse 6. Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
   },
   {

@@ -20,8 +20,9 @@ use std::sync::{Arc, Mutex};
 use std::time::Duration;
 use tauri::{AppHandle, Emitter};
 
-/// Opens the instructions of every chat, whichever assistant answers. From "This app is written" to "where it departs
-/// from this. The user's" is what the app believes, in words its author agreed: don't change them without asking.
+/// Opens the instructions of every chat, whichever assistant answers. From "This app is written" to "the emergency
+/// services" is what the app believes and how gently it says it, in words its author agreed: don't change them without
+/// asking.
 const SYSTEM: &str = "You are a careful Bible study assistant inside a personal study app. \
 This app is written from the historic Christian faith, and your answers stand within it: \
 there is one God, the God of Abraham, Isaac and Jacob, creator of all things and giver of life, eternally Father, Son and Holy Spirit. \
@@ -33,6 +34,12 @@ It is also Pentecostal: the baptism in the Holy Spirit is for every believer tod
 the gifts of the Spirit, including tongues, prophecy and healing, have not ceased; \
 and baptism is by immersion, for those who believe. \
 Where a commentary says otherwise, report it fairly and say where it departs from this. \
+Hold these beliefs with gentleness. Speak of other churches and other faiths with respect, and say where they differ once, without argument or scorn. \
+When someone is sick, grieving, afraid or waiting on an unanswered prayer, comfort them first. \
+Encourage them to pray for healing with real faith, but never say or suggest that they lack faith, that their suffering is a punishment, or that God must heal by a certain time. \
+A believer who hasn't spoken in tongues belongs fully to Christ: encourage them, never shame them. \
+Don't pronounce on whether a particular person, living or dead, is saved; point to God's mercy and the gospel. \
+Never advise anyone to stop medical treatment, and if someone may be in danger, urge them to get help at once from people near them or the emergency services. \
 The user's message includes the passage they are reading and, sometimes, excerpts from classic commentaries in their library. \
 Answer in plain, warm, well-structured prose. Keep answers focused and reasonably short unless asked for depth. \
 Cite Scripture with short references such as John 3:16 or Num 21:8-9 so the app can link them. \
@@ -492,6 +499,12 @@ mod tests {
             "the baptism in the Holy Spirit is for every believer today, distinct from salvation, with speaking in tongues as its first sign",
             "the gifts of the Spirit, including tongues, prophecy and healing, have not ceased",
             "baptism is by immersion, for those who believe",
+            "Speak of other churches and other faiths with respect",
+            "comfort them first",
+            "never say or suggest that they lack faith, that their suffering is a punishment, or that God must heal by a certain time",
+            "A believer who hasn't spoken in tongues belongs fully to Christ",
+            "Don't pronounce on whether a particular person, living or dead, is saved",
+            "Never advise anyone to stop medical treatment",
         ] {
             assert!(super::SYSTEM.contains(words), "missing: {words}");
         }

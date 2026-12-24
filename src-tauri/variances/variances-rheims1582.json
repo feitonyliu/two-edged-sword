@@ -1,7 +1,7 @@
 {
  "module": "rheims1582",
  "base": "kjv",
- "updated": "2026-10-25",
+ "updated": "2026-12-24",
  "records": [
   {
    "book": 40,
@@ -18,7 +18,7 @@
    "verse": 22,
    "kind": "judgment",
    "weight": "major",
-   "change": "Omits \"without a cause\"",
+   "change": "Doesn't have \"without a cause\"",
    "note": "The Rheims follows the Vulgate, which lacks sine causa, as do Sinaiticus and Vaticanus; the Textus Receptus has eike. Without it, any anger toward a brother is condemned."
   },
   {
@@ -27,7 +27,7 @@
    "verse": 44,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"bless them that curse you\"",
+   "change": "Doesn't have \"bless them that curse you\"",
    "note": "The Rheims follows the Vulgate, which lacks the clause, as do Sinaiticus and Vaticanus; the Textus Receptus has it. The command to bless is in Luke 6:28."
   },
   {
@@ -36,7 +36,7 @@
    "verse": 13,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits the doxology \"For thine is the kingdom… for ever\"",
+   "change": "Doesn't have the doxology \"For thine is the kingdom… for ever\"",
    "note": "The Rheims follows the Vulgate, which ends the prayer \"deliver us from evil. Amen.\", as do Sinaiticus and Vaticanus; the doxology is in the Byzantine text and the Textus Receptus."
   },
   {
@@ -54,7 +54,7 @@
    "verse": 13,
    "kind": "salvation",
    "weight": "minor",
-   "change": "Omits \"to repentance\": \"not come to call the just, but sinners\"",
+   "change": "Doesn't have \"to repentance\": \"not come to call the just, but sinners\"",
    "note": "\"To repentance\" is in the Textus Receptus but not in the Vulgate, which the Rheims follows, nor in Sinaiticus and Vaticanus. The call of sinners to repentance is still stated in Luke 5:32."
   },
   {
@@ -63,7 +63,7 @@
    "verse": 36,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"; \"he came into the house\"",
+   "change": "Doesn't have the name \"Jesus\"; \"he came into the house\"",
    "note": "The Rheims follows the Vulgate, which has only a pronoun or the verb here, where the Textus Receptus names Jesus. The referent is plain from context."
   },
   {
@@ -72,7 +72,7 @@
    "verse": 51,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Jesus saith unto them\" and the title \"Lord\"",
+   "change": "Doesn't have \"Jesus saith unto them\" and the title \"Lord\"",
    "note": "Both are in the Textus Receptus but not in the Vulgate, which the Rheims follows, nor in Sinaiticus and Vaticanus; the disciples answer only \"Yea\"."
   },
   {
@@ -108,7 +108,7 @@
    "verse": 8,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"draweth nigh unto me with their mouth\"",
+   "change": "Doesn't have \"draweth nigh unto me with their mouth\"",
    "note": "The clause, from Isaiah 29:13, is in the Textus Receptus but not in the Vulgate, which the Rheims follows, nor in Sinaiticus and Vaticanus. The rest of the quotation is the same."
   },
   {
@@ -135,7 +135,7 @@
    "verse": 31,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"the maimed to be whole\"",
+   "change": "Doesn't have \"the maimed to be whole\"",
    "note": "The Rheims follows the Vulgate, which lists only the dumb, the lame and the blind; the Textus Receptus and most Greek manuscripts include the maimed made whole."
   },
   {
@@ -153,7 +153,7 @@
    "verse": 11,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Jesus\" and \"first\": \"Elias indeed shall come\"",
+   "change": "Doesn't have \"Jesus\" and \"first\": \"Elias indeed shall come\"",
    "note": "The Rheims follows the Vulgate's Elias quidem venturus est, without the name or \"first\", as do Sinaiticus and Vaticanus; Elijah still comes to restore all things."
   },
   {
@@ -189,7 +189,7 @@
    "verse": 22,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"to be baptized with the baptism that I am baptized with\"",
+   "change": "Doesn't have \"to be baptized with the baptism that I am baptized with\"",
    "note": "The Rheims follows the Vulgate, which lacks the clause, as do Sinaiticus and Vaticanus; the Textus Receptus has it. The baptism saying is still in Mark 10:38."
   },
   {
@@ -198,7 +198,7 @@
    "verse": 23,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the baptism clause, as in verse 22",
+   "change": "Doesn't have the baptism clause, as in verse 22",
    "note": "As in verse 22, the clause is in the Textus Receptus but not in the Vulgate, which the Rheims follows, nor in Sinaiticus and Vaticanus; the parallel in Mark 10:39 has it."
   },
   {
@@ -207,7 +207,7 @@
    "verse": 8,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"even Christ\" as the one master",
+   "change": "Doesn't have \"even Christ\" as the one master",
    "note": "\"Even Christ\" is in the Textus Receptus but not in the Vulgate, which the Rheims follows, nor in Sinaiticus and Vaticanus. Verse 10 still names Christ as the one Master."
   },
   {
@@ -225,8 +225,8 @@
    "verse": 13,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"wherein the Son of man cometh\"",
-   "note": "The phrase is in the Textus Receptus but not in the Vulgate, which the Rheims follows, nor in Sinaiticus and Vaticanus. The call to watch stands, but the verse no longer names the Son of man's coming."
+   "change": "Doesn't have \"wherein the Son of man cometh\"",
+   "note": "The phrase is in the Textus Receptus but not in the Vulgate, which the Rheims follows, nor in Sinaiticus and Vaticanus. The call to watch is the same, and Matthew 24:44 speaks of the Son of man's coming."
   },
   {
    "book": 40,
@@ -234,7 +234,7 @@
    "verse": 20,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "The closing \"Amen\" is in the Textus Receptus but not in the Vulgate, which the Rheims follows, nor in Sinaiticus and Vaticanus. The meaning is unchanged."
   },
   {
@@ -252,7 +252,7 @@
    "verse": 17,
    "kind": "salvation",
    "weight": "minor",
-   "change": "Omits \"to repentance\": \"not to call the just, but sinners\"",
+   "change": "Doesn't have \"to repentance\": \"not to call the just, but sinners\"",
    "note": "\"To repentance\" is in the Textus Receptus but not in the Vulgate, which the Rheims follows, nor in Sinaiticus and Vaticanus. The call of sinners to repentance is still stated in Luke 5:32."
   },
   {
@@ -279,7 +279,7 @@
    "verse": 11,
    "kind": "judgment",
    "weight": "major",
-   "change": "Omits \"more tolerable for Sodom and Gomorrha in the day of judgment\"",
+   "change": "Doesn't have \"more tolerable for Sodom and Gomorrha in the day of judgment\"",
    "note": "The sentence, which is in Matthew 10:15, is in the Textus Receptus but not in the Vulgate, which the Rheims follows, nor in Sinaiticus and Vaticanus. Only the shaking off of dust remains."
   },
   {
@@ -297,7 +297,7 @@
    "verse": 1,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"; \"calling his Disciples together, he saith\"",
+   "change": "Doesn't have the name \"Jesus\"; \"calling his Disciples together, he saith\"",
    "note": "The Rheims follows the Vulgate, which has only a pronoun or the verb here, where the Textus Receptus names Jesus. The referent is plain from context."
   },
   {
@@ -306,7 +306,7 @@
    "verse": 21,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"take up the cross\"; reads \"come, follow me\"",
+   "change": "Doesn't have \"take up the cross\"; reads \"come, follow me\"",
    "note": "\"Take up the cross\" is in the Textus Receptus but not in the Vulgate, which the Rheims follows, nor in Sinaiticus and Vaticanus. The call to follow Jesus remains; taking up the cross is in Mark 8:34."
   },
   {
@@ -342,7 +342,7 @@
    "verse": 10,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"in the name of the Lord\"",
+   "change": "Doesn't have \"in the name of the Lord\"",
    "note": "The second \"in the name of the Lord\" is in the Textus Receptus but not in the Vulgate, which the Rheims follows, nor in Sinaiticus and Vaticanus. Verse 9 still has the phrase."
   },
   {
@@ -387,7 +387,7 @@
    "verse": 3,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"but he answered nothing\"",
+   "change": "Doesn't have \"but he answered nothing\"",
    "note": "The clause is in the Textus Receptus but not in the Vulgate, which the Rheims follows, nor in Sinaiticus and Vaticanus. Jesus' silence is still stated in verses 4 and 5."
   },
   {
@@ -396,7 +396,7 @@
    "verse": 20,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "The Rheims follows the Vulgate, which ends Mark without \"Amen\"; the Textus Receptus has it. The Rheims keeps the longer ending, verses 9 to 20, as the KJV does."
   },
   {
@@ -432,7 +432,7 @@
    "verse": 40,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"in spirit\"; the child \"waxed strong\"",
+   "change": "Doesn't have \"in spirit\"; the child \"waxed strong\"",
    "note": "\"In spirit\" is in the Textus Receptus but not in the Vulgate, which the Rheims follows, nor in Sinaiticus and Vaticanus. The child still grows strong and full of wisdom."
   },
   {
@@ -468,7 +468,7 @@
    "verse": 8,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"Get thee behind me, Satan\"",
+   "change": "Doesn't have \"Get thee behind me, Satan\"",
    "note": "The Rheims follows the Vulgate, which lacks the rebuke, as do Sinaiticus and Vaticanus; the Textus Receptus has it here as in Matthew 4:10. Jesus still answers from Scripture."
   },
   {
@@ -495,7 +495,7 @@
    "verse": 54,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"he put them all out\"",
+   "change": "Doesn't have \"he put them all out\"",
    "note": "The clause is in the Textus Receptus but not in the Vulgate, which the Rheims follows, nor in Sinaiticus and Vaticanus. Verse 51 still says he let no one in but Peter, James, John and the parents."
   },
   {
@@ -504,7 +504,7 @@
    "verse": 57,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the address \"Lord\"",
+   "change": "Doesn't have the address \"Lord\"",
    "note": "The address \"Lord\" is in the Textus Receptus but not in the Vulgate, which the Rheims follows, nor in Sinaiticus and Vaticanus."
   },
   {
@@ -540,7 +540,7 @@
    "verse": 2,
    "kind": "omission",
    "weight": "major",
-   "change": "Shorter prayer: omits \"which art in heaven\", \"Thy will be done\"",
+   "change": "Shorter prayer: doesn't have \"which art in heaven\", \"Thy will be done\"",
    "note": "The Rheims follows the Vulgate's shorter form of Luke's prayer, as does Vaticanus; the Textus Receptus fills it out from Matthew 6:9-10, where the Rheims has the full wording."
   },
   {
@@ -549,7 +549,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"but deliver us from evil\"",
+   "change": "Doesn't have \"but deliver us from evil\"",
    "note": "The Rheims follows the Vulgate, which lacks the petition, as do Sinaiticus and Vaticanus; the Textus Receptus has it. The petition is in Matthew 6:13 in the Rheims too."
   },
   {
@@ -558,7 +558,7 @@
    "verse": 44,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"scribes and Pharisees, hypocrites\"",
+   "change": "Doesn't have \"scribes and Pharisees, hypocrites\"",
    "note": "The words are in the Textus Receptus but not in the Vulgate, which the Rheims follows, nor in Sinaiticus and Vaticanus. The woes are still addressed to the Pharisees in verses 42-43."
   },
   {
@@ -630,7 +630,7 @@
    "verse": 42,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"the Christ\" before \"the Saviour of the world\"",
+   "change": "Doesn't have \"the Christ\" before \"the Saviour of the world\"",
    "note": "\"The Christ\" is in the Textus Receptus but not in the Vulgate, which the Rheims follows, nor in Sinaiticus and Vaticanus. Jesus is still confessed as Saviour of the world."
   },
   {
@@ -648,7 +648,7 @@
    "verse": 16,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and sought to slay him\"",
+   "change": "Doesn't have \"and sought to slay him\"",
    "note": "The clause is in the Textus Receptus but not in the Vulgate, which the Rheims follows, nor in Sinaiticus and Vaticanus. Verse 18 still says they sought to kill him."
   },
   {
@@ -684,7 +684,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"as though he heard them not\"",
+   "change": "Doesn't have \"as though he heard them not\"",
    "note": "The Rheims follows the Vulgate, which keeps the account of the adulterous woman but without this phrase, found in the Textus Receptus and some later manuscripts."
   },
   {
@@ -693,7 +693,7 @@
    "verse": 9,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"being convicted by their own conscience\"",
+   "change": "Doesn't have \"being convicted by their own conscience\"",
    "note": "The Rheims follows the Vulgate, which keeps John 7:53-8:11 as the KJV does but without this clause, found in the Textus Receptus and some later Greek manuscripts."
   },
   {
@@ -702,7 +702,7 @@
    "verse": 10,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and saw none but the woman\"",
+   "change": "Doesn't have \"and saw none but the woman\"",
    "note": "The Rheims follows the Vulgate, Mulier, ubi sunt qui te accusabant?, without these words of the Textus Receptus. The account is the same."
   },
   {
@@ -720,7 +720,7 @@
    "verse": 59,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"going through the midst of them, and so passed by\"",
+   "change": "Doesn't have \"going through the midst of them, and so passed by\"",
    "note": "The Rheims follows the Vulgate, which lacks the clause, as do Sinaiticus and Vaticanus; it is in the Textus Receptus. Jesus still hides himself and leaves the temple."
   },
   {
@@ -729,7 +729,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Simon's son\"",
+   "change": "Doesn't have \"Simon's son\"",
    "note": "The Rheims follows the Vulgate, which names Judas Iscariot without his father here; the Textus Receptus has \"Simon's son\", as John 6:71 and 13:2 also do."
   },
   {
@@ -747,7 +747,7 @@
    "verse": 3,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The Rheims follows the Vulgate, which has only the participle here, where the Textus Receptus names Jesus. The referent is plain from context."
   },
   {
@@ -756,7 +756,7 @@
    "verse": 37,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the address \"Lord\"",
+   "change": "Doesn't have the address \"Lord\"",
    "note": "The Rheims follows the Vulgate, which has Peter's question without Domine; the Textus Receptus and most Greek manuscripts have Kyrie. Peter still addresses Jesus."
   },
   {
@@ -810,7 +810,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "The Rheims follows the Vulgate, which lacks the closing \"Amen\", as do Sinaiticus and Vaticanus; it is in the Textus Receptus. The meaning is unchanged."
   },
   {
@@ -828,7 +828,7 @@
    "verse": 30,
    "kind": "prophecy",
    "weight": "major",
-   "change": "Omits \"according to the flesh, he would raise up Christ\"",
+   "change": "Doesn't have \"according to the flesh, he would raise up Christ\"",
    "note": "The Rheims follows the Vulgate, which lacks the phrase, as do Sinaiticus and Vaticanus; it is in the Textus Receptus. Verse 31 still says David spoke of Christ's resurrection."
   },
   {
@@ -873,7 +873,7 @@
    "verse": 24,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"thou art God\"",
+   "change": "Doesn't have \"thou art God\"",
    "note": "The Rheims follows the Vulgate (tu qui fecisti), close to Sinaiticus and Vaticanus; the Textus Receptus has \"thou art God, which hast made\". They still pray to God as Creator."
   },
   {
@@ -927,7 +927,7 @@
    "verse": 30,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"I was fasting\"",
+   "change": "Doesn't have \"I was fasting\"",
    "note": "The Rheims follows the Vulgate (orans eram, I was praying), as do Sinaiticus and Vaticanus; the Textus Receptus has fasting as well as praying. Fasting is still commended elsewhere, as in 13:2-3."
   },
   {
@@ -972,7 +972,7 @@
    "verse": 24,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Ye must be circumcised, and keep the law\"",
+   "change": "Doesn't have \"Ye must be circumcised, and keep the law\"",
    "note": "The Rheims follows the Vulgate, which lacks the clause, as do Sinaiticus and Vaticanus; it is in the Textus Receptus. The issue is stated in verses 1 and 5."
   },
   {
@@ -981,8 +981,8 @@
    "verse": 34,
    "kind": "other",
    "weight": "minor",
-   "change": "Adds \"and Judas departed alone\"",
-   "note": "The Rheims follows the Vulgate, which keeps the verse as the KJV does and adds this clause, found in Codex Bezae; Sinaiticus and Vaticanus lack the whole verse."
+   "change": "Has \"and Judas departed alone\"",
+   "note": "The Rheims follows the Vulgate, which has the verse, as the KJV does, and also this clause, found in Codex Bezae. Sinaiticus and Vaticanus don't have the verse."
   },
   {
    "book": 44,
@@ -1035,7 +1035,7 @@
    "verse": 21,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"I must by all means keep this feast… in Jerusalem\"",
+   "change": "Doesn't have \"I must by all means keep this feast… in Jerusalem\"",
    "note": "The Rheims follows the Vulgate, which lacks the sentence, as do Sinaiticus and Vaticanus; it is in the Textus Receptus. Paul still promises to return, God willing."
   },
   {
@@ -1062,7 +1062,7 @@
    "verse": 27,
    "kind": "salvation",
    "weight": "minor",
-   "change": "Omits \"through grace\"",
+   "change": "Doesn't have \"through grace\"",
    "note": "The Rheims follows the Vulgate (his qui crediderant) without \"through grace\"; the Greek has dia tes charitos. Salvation by grace is still stated in 15:11."
   },
   {
@@ -1116,7 +1116,7 @@
    "verse": 9,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"let us not fight against God\"",
+   "change": "Doesn't have \"let us not fight against God\"",
    "note": "The Rheims follows the Vulgate, which lacks the clause, as do Sinaiticus and Vaticanus; it is in the Textus Receptus. The sentence is left as a question."
   },
   {
@@ -1134,7 +1134,7 @@
    "verse": 16,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the centurion delivering the prisoners to the captain",
+   "change": "Doesn't have the centurion delivering the prisoners to the captain",
    "note": "The Rheims follows the Vulgate, which lacks the clause, as do Sinaiticus and Vaticanus; it is in the Textus Receptus. Paul is still allowed to live alone with a soldier."
   },
   {
@@ -1152,7 +1152,7 @@
    "verse": 1,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"but after the Spirit\"",
+   "change": "Doesn't have \"but after the Spirit\"",
    "note": "The Rheims follows the Vulgate, which has only qui non secundum carnem ambulant; Sinaiticus and Vaticanus have neither clause, the Textus Receptus both. Both stand in verse 4."
   },
   {
@@ -1170,7 +1170,7 @@
    "verse": 6,
    "kind": "salvation",
    "weight": "major",
-   "change": "Omits \"But if it be of works… work is no more work\"",
+   "change": "Doesn't have \"But if it be of works… work is no more work\"",
    "note": "The Rheims follows the Vulgate, which lacks the second half, as do P46, the first hand of Sinaiticus and Alexandrinus; it is in the Textus Receptus. The first half remains: grace excludes works."
   },
   {
@@ -1179,7 +1179,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"he that regardeth not the day\" clause",
+   "change": "Doesn't have \"he that regardeth not the day\" clause",
    "note": "The Rheims follows the Vulgate, which lacks the clause, as do Sinaiticus and Vaticanus; it is in the Textus Receptus. The parallel clause about eating is kept."
   },
   {
@@ -1206,7 +1206,7 @@
    "verse": 20,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "The Rheims follows the Vulgate, which lacks the \"Amen\", as do Sinaiticus and Vaticanus; it is in the Textus Receptus. The meaning is unchanged."
   },
   {
@@ -1215,7 +1215,7 @@
    "verse": 27,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"Written to the Romans from Corinthus…\"",
+   "change": "Doesn't have the subscription \"Written to the Romans from Corinthus…\"",
    "note": "The subscription is a later note printed in Textus Receptus editions and the KJV; it is not in the Vulgate or the earliest Greek manuscripts and is not part of the text."
   },
   {
@@ -1251,8 +1251,8 @@
    "verse": 20,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"and in your spirit, which are God's\"; adds \"and bear\"",
-   "note": "The Rheims follows the Vulgate (glorificate et portate Deum in corpore vestro); Sinaiticus and Vaticanus also lack the clause about the spirit, which is in the Textus Receptus. \"Bear God\" is a Latin addition."
+   "change": "Doesn't have \"and in your spirit, which are God's\"; has \"and bear\"",
+   "note": "The Rheims follows the Vulgate (glorificate et portate Deum in corpore vestro), from which \"bear\" comes. The clause about the spirit is in the Textus Receptus but not in Sinaiticus or Vaticanus."
   },
   {
    "book": 46,
@@ -1260,7 +1260,7 @@
    "verse": 5,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"fasting\"",
+   "change": "Doesn't have \"fasting\"",
    "note": "The Rheims follows the Vulgate, which lacks \"fasting\", as do Sinaiticus and Vaticanus; it is in the Textus Receptus. Only prayer is named as the reason for abstaining."
   },
   {
@@ -1296,7 +1296,7 @@
    "verse": 28,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"for the earth is the Lord's, and the fulness thereof\"",
+   "change": "Doesn't have \"for the earth is the Lord's, and the fulness thereof\"",
    "note": "The Rheims follows the Vulgate, which lacks the repeated quotation of Psalm 24:1, as do Sinaiticus and Vaticanus; it is in the Textus Receptus. It stands in verse 26."
   },
   {
@@ -1323,7 +1323,7 @@
    "verse": 24,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"written from Philippi…\"",
+   "change": "Doesn't have the subscription \"written from Philippi…\"",
    "note": "The subscription is a later note printed in Textus Receptus editions and the KJV; it is not in the Vulgate or the earliest Greek manuscripts and is not part of the text."
   },
   {
@@ -1404,7 +1404,7 @@
    "verse": 7,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the second \"lest I should be exalted above measure\"",
+   "change": "Doesn't have the second \"lest I should be exalted above measure\"",
    "note": "The Rheims follows the Vulgate, which states the purpose once; the Greek, both the Textus Receptus and most manuscripts, repeats it at the end of the verse. The meaning is the same."
   },
   {
@@ -1413,7 +1413,7 @@
    "verse": 14,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"written from Philippi…\"",
+   "change": "Doesn't have the subscription \"written from Philippi…\"",
    "note": "The subscription is a later note printed in Textus Receptus editions and the KJV; it is not in the Vulgate or the earliest Greek manuscripts and is not part of the text."
   },
   {
@@ -1431,7 +1431,7 @@
    "verse": 17,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"in Christ\" after \"confirmed of God\"",
+   "change": "Doesn't have \"in Christ\" after \"confirmed of God\"",
    "note": "The Rheims follows the Vulgate, which lacks \"in Christ\", as do Sinaiticus and Vaticanus; it is in the Textus Receptus."
   },
   {
@@ -1449,7 +1449,7 @@
    "verse": 18,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"Unto the Galatians written from Rome\"",
+   "change": "Doesn't have the subscription \"Unto the Galatians written from Rome\"",
    "note": "The subscription is a later note printed in Textus Receptus editions and the KJV; it is not in the Vulgate or the earliest Greek manuscripts and is not part of the text."
   },
   {
@@ -1458,7 +1458,7 @@
    "verse": 9,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"by Jesus Christ\" after \"created all things\"",
+   "change": "Doesn't have \"by Jesus Christ\" after \"created all things\"",
    "note": "The Rheims follows the Vulgate, which lacks the phrase, as do Sinaiticus and Vaticanus; the Textus Receptus has it. Christ's part in creation is stated in Colossians 1:16 and John 1:3."
   },
   {
@@ -1503,7 +1503,7 @@
    "verse": 24,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"Written from Rome unto the Ephesians…\"",
+   "change": "Doesn't have the subscription \"Written from Rome unto the Ephesians…\"",
    "note": "The subscription is a later note printed in Textus Receptus editions and the KJV; it is not in the Vulgate or the earliest Greek manuscripts and is not part of the text."
   },
   {
@@ -1539,7 +1539,7 @@
    "verse": 23,
    "kind": "omission",
    "weight": "minor",
-   "change": "\"with you all\" becomes \"with your spirit\"; omits the subscription",
+   "change": "\"with you all\" becomes \"with your spirit\"; doesn't have the subscription",
    "note": "The Rheims follows the Vulgate's cum spiritu vestro, as do the early Greek manuscripts. The subscription is a later note in the Textus Receptus, printed by the KJV, and not part of the text."
   },
   {
@@ -1557,8 +1557,8 @@
    "verse": 14,
    "kind": "atonement",
    "weight": "major",
-   "change": "Omits \"through his blood\"",
-   "note": "The Rheims translates a Latin text without per sanguinem eius, as in Sinaiticus and Vaticanus; the Textus Receptus has it, and the Clementine Vulgate and Challoner later added it. Redemption through Christ's blood is stated in Ephesians 1:7."
+   "change": "Doesn't have \"through his blood\"",
+   "note": "The Rheims translates a Latin text without per sanguinem eius, as in Sinaiticus and Vaticanus; the Textus Receptus, the Clementine Vulgate and Challoner have it. Redemption through Christ's blood is stated in Ephesians 1:7."
   },
   {
    "book": 51,
@@ -1593,7 +1593,7 @@
    "verse": 18,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"Written from Rome to the Colossians…\"",
+   "change": "Doesn't have the subscription \"Written from Rome to the Colossians…\"",
    "note": "The subscription is a later note found in the Textus Receptus and printed by the KJV; the Rheims, following the Vulgate, lacks it, as do the earliest Greek manuscripts. It is not part of the text."
   },
   {
@@ -1602,7 +1602,7 @@
    "verse": 1,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"from God our Father, and the Lord Jesus Christ\"",
+   "change": "Doesn't have \"from God our Father, and the Lord Jesus Christ\"",
    "note": "The second half of the greeting is in the Textus Receptus and Sinaiticus but not in the Vulgate, which the Rheims follows, or Vaticanus. The verse still names God the Father and the Lord Jesus Christ."
   },
   {
@@ -1620,7 +1620,7 @@
    "verse": 28,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"written from Athens\"",
+   "change": "Doesn't have the subscription \"written from Athens\"",
    "note": "The subscription is a later note found in the Textus Receptus and printed by the KJV; the Rheims, following the Vulgate, lacks it, as do the earliest Greek manuscripts. It is not part of the text."
   },
   {
@@ -1638,7 +1638,7 @@
    "verse": 4,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"as God\" before \"sitteth in the temple\"",
+   "change": "Doesn't have \"as God\" before \"sitteth in the temple\"",
    "note": "\"As God\" is in the Textus Receptus but not in the Vulgate, which the Rheims follows, or in Sinaiticus and Vaticanus. He still shows himself as though he were God."
   },
   {
@@ -1665,7 +1665,7 @@
    "verse": 18,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"written from Athens\"",
+   "change": "Doesn't have the subscription \"written from Athens\"",
    "note": "The subscription is a later note found in the Textus Receptus and printed by the KJV; the Rheims, following the Vulgate, lacks it, as do the earliest Greek manuscripts. It is not part of the text."
   },
   {
@@ -1675,7 +1675,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Lord Jesus Christ\" becomes \"Christ Jesus\"",
-   "note": "\"Lord\" is in the Textus Receptus but not in the Vulgate, which the Rheims follows, or in Sinaiticus and Alexandrinus (Vaticanus lacks this letter)."
+   "note": "\"Lord\" is in the Textus Receptus but not in the Vulgate, which the Rheims follows, or in Alexandrinus (Vaticanus lacks this letter)."
   },
   {
    "book": 54,
@@ -1683,7 +1683,7 @@
    "verse": 7,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"in Christ\" from \"I speak the truth\"",
+   "change": "Doesn't have \"in Christ\" from \"I speak the truth\"",
    "note": "\"In Christ\" is in the Textus Receptus but not in the Vulgate, which the Rheims follows, or in the first hand of Sinaiticus and Alexandrinus."
   },
   {
@@ -1692,7 +1692,7 @@
    "verse": 3,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"not greedy of filthy lucre\"",
+   "change": "Doesn't have \"not greedy of filthy lucre\"",
    "note": "The phrase is in the Textus Receptus but not in the Vulgate, which the Rheims follows, or in Sinaiticus and Alexandrinus. The same quality is still required of deacons (3:8) and bishops (Titus 1:7)."
   },
   {
@@ -1710,7 +1710,7 @@
    "verse": 12,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"in spirit\" from the list",
+   "change": "Doesn't have \"in spirit\" from the list",
    "note": "\"In spirit\" is in the Textus Receptus but not in the Vulgate, which the Rheims follows, or in Sinaiticus and Alexandrinus."
   },
   {
@@ -1737,7 +1737,7 @@
    "verse": 5,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"from such withdraw thyself\"",
+   "change": "Doesn't have \"from such withdraw thyself\"",
    "note": "The Rheims follows the Vulgate, which lacks the clause, as do Sinaiticus and Alexandrinus; the Textus Receptus has it. Verse 11 still tells Timothy to flee these things."
   },
   {
@@ -1764,7 +1764,7 @@
    "verse": 22,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"ordained the first bishop…\"",
+   "change": "Doesn't have the subscription \"ordained the first bishop…\"",
    "note": "The subscription is a later note found in the Textus Receptus and printed by the KJV; the Rheims, following the Vulgate, lacks it, as do the earliest Greek manuscripts. It is not part of the text."
   },
   {
@@ -1773,7 +1773,7 @@
    "verse": 4,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"mercy\"; \"the Lord Jesus Christ\" becomes \"Christ Jesus\"",
+   "change": "Doesn't have \"mercy\"; \"the Lord Jesus Christ\" becomes \"Christ Jesus\"",
    "note": "\"Mercy\" and \"Lord\" are in the Textus Receptus but not in the Vulgate, which the Rheims follows, or in Sinaiticus and other early manuscripts."
   },
   {
@@ -1791,7 +1791,7 @@
    "verse": 15,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"ordained the first bishop…\"",
+   "change": "Doesn't have the subscription \"ordained the first bishop…\"",
    "note": "The subscription is a later note found in the Textus Receptus and printed by the KJV; the Rheims, following the Vulgate, lacks it, as do the earliest Greek manuscripts. It is not part of the text."
   },
   {
@@ -1800,7 +1800,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"Written from Rome to Philemon…\"",
+   "change": "Doesn't have the subscription \"Written from Rome to Philemon…\"",
    "note": "The subscription is a later note found in the Textus Receptus and printed by the KJV; the Rheims, following the Vulgate, lacks it, as do the earliest Greek manuscripts. It is not part of the text."
   },
   {
@@ -1854,7 +1854,7 @@
    "verse": 30,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"saith the Lord\"",
+   "change": "Doesn't have \"saith the Lord\"",
    "note": "\"Saith the Lord\" is in the Textus Receptus but not in the Vulgate, which the Rheims follows, or in P46 and the first hand of Sinaiticus. The next quotation still names the Lord."
   },
   {
@@ -1863,7 +1863,7 @@
    "verse": 34,
    "kind": "other",
    "weight": "minor",
-   "change": "\"me in my bonds\" becomes \"them in bonds\"; omits \"in heaven\"",
+   "change": "\"me in my bonds\" becomes \"them in bonds\"; doesn't have \"in heaven\"",
    "note": "The Rheims follows the Vulgate's vinctis (the prisoners), as do Alexandrinus and Bezae, and lacks \"in heaven\" with P46 and Sinaiticus; the Textus Receptus has desmois mou and en ouranois."
   },
   {
@@ -1881,7 +1881,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"Written to the Hebrews from Italy…\"",
+   "change": "Doesn't have the subscription \"Written to the Hebrews from Italy…\"",
    "note": "The subscription is a later note found in the Textus Receptus and printed by the KJV; the Rheims, following the Vulgate, lacks it, as do the earliest Greek manuscripts. It is not part of the text."
   },
   {
@@ -1899,7 +1899,7 @@
    "verse": 22,
    "kind": "trinity",
    "weight": "minor",
-   "change": "Omits \"through the Spirit\"; \"obeying the truth\" becomes \"obedience of charity\"",
+   "change": "Doesn't have \"through the Spirit\"; \"obeying the truth\" becomes \"obedience of charity\"",
    "note": "\"Through the Spirit\" is in the Textus Receptus but not in the Vulgate, which the Rheims follows, or in Sinaiticus and Vaticanus; \"obedience of charity\" is also the Vulgate's."
   },
   {
@@ -1908,8 +1908,8 @@
    "verse": 2,
    "kind": "salvation",
    "weight": "minor",
-   "change": "Adds \"unto salvation\"",
-   "note": "The Rheims follows the Vulgate, crescatis in salutem, as do Sinaiticus and Vaticanus (eis soterian); the Textus Receptus lacks the phrase."
+   "change": "Has \"unto salvation\"",
+   "note": "The Rheims follows the Vulgate, crescatis in salutem, as do Sinaiticus and Vaticanus (eis soterian); the Textus Receptus doesn't have the phrase."
   },
   {
    "book": 60,
@@ -1935,7 +1935,7 @@
    "verse": 1,
    "kind": "atonement",
    "weight": "minor",
-   "change": "Omits \"for us\"",
+   "change": "Doesn't have \"for us\"",
    "note": "The Rheims follows the Vulgate, which lacks the phrase, as do P72 and Vaticanus; the Textus Receptus has it. Christ's suffering for sins is stated in 3:18."
   },
   {
@@ -1953,7 +1953,7 @@
    "verse": 11,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"before the Lord\"",
+   "change": "Doesn't have \"before the Lord\"",
    "note": "The Rheims follows the Vulgate, which lacks the phrase, as do Alexandrinus and some others; the Textus Receptus, Sinaiticus and Vaticanus have para kyrio."
   },
   {
@@ -1962,7 +1962,7 @@
    "verse": 17,
    "kind": "judgment",
    "weight": "minor",
-   "change": "Omits \"for ever\" from the reserved darkness",
+   "change": "Doesn't have \"for ever\" from the reserved darkness",
    "note": "\"For ever\" is in the Textus Receptus but not in the Vulgate, which the Rheims follows, or in Sinaiticus and Vaticanus. The darkness is still reserved for them."
   },
   {
@@ -1998,7 +1998,7 @@
    "verse": 13,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and that ye may believe on the name…\"",
+   "change": "Doesn't have \"and that ye may believe on the name…\"",
    "note": "The Rheims follows the Vulgate, which lacks the last clause, as do Sinaiticus and Vaticanus; the Textus Receptus has it. The verse still addresses those who believe in the Son of God."
   },
   {
@@ -2016,7 +2016,7 @@
    "verse": 20,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Jesus Christ\"; \"him that is true\" becomes \"the true God\"",
+   "change": "Doesn't have \"Jesus Christ\"; \"him that is true\" becomes \"the true God\"",
    "note": "The Rheims follows the Vulgate's ut cognoscamus verum Deum et simus in vero Filio ejus, without the name. The verse still ends \"This is the true God\"."
   },
   {
@@ -2043,7 +2043,7 @@
    "verse": 13,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "The closing \"Amen\" is in the Textus Receptus but not in the Vulgate, which the Rheims follows, or in Sinaiticus and Vaticanus."
   },
   {
@@ -2070,8 +2070,8 @@
    "verse": 25,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"wise\"; adds \"by Jesus Christ our Lord\"",
-   "note": "The Rheims follows the Vulgate, soli Deo Salvatori nostro per Iesum Christum Dominum nostrum, with \"before all ages\", as do Sinaiticus and Vaticanus; the Textus Receptus has \"only wise God\" and lacks the rest."
+   "change": "Doesn't have \"wise\"; has \"by Jesus Christ our Lord\"",
+   "note": "The Rheims follows the Vulgate, soli Deo Salvatori nostro per Iesum Christum Dominum nostrum, with \"before all ages\", as do Sinaiticus and Vaticanus; the Textus Receptus has \"only wise God\" and not the other phrases."
   },
   {
    "book": 66,
@@ -2097,7 +2097,7 @@
    "verse": 11,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"I am Alpha and Omega, the first and the last\"",
+   "change": "Doesn't have \"I am Alpha and Omega, the first and the last\"",
    "note": "The Rheims follows the Vulgate, which lacks the self-description, as do Sinaiticus, Alexandrinus and Ephraemi; the Textus Receptus has it. Christ still calls himself the First and the Last in verse 17."
   },
   {
@@ -2106,7 +2106,7 @@
    "verse": 18,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Amen\"; \"hell and death\" become \"death and hell\"",
+   "change": "Doesn't have \"Amen\"; \"hell and death\" become \"death and hell\"",
    "note": "The Rheims follows the Vulgate, which lacks \"Amen\" and has mortis et inferni, as do the early Greek manuscripts; the Textus Receptus has \"Amen\" and hell before death."
   },
   {
@@ -2124,7 +2124,7 @@
    "verse": 1,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"the angel stood\"",
+   "change": "Doesn't have \"the angel stood\"",
    "note": "The Rheims follows the Vulgate's dictum est mihi (it was said to me); Alexandrinus and other early Greek manuscripts have only \"saying\", the Textus Receptus \"the angel stood, saying\". The command to measure is the same."
   },
   {
@@ -2151,7 +2151,7 @@
    "verse": 17,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"of heaven\" after \"temple\"",
+   "change": "Doesn't have \"of heaven\" after \"temple\"",
    "note": "\"Of heaven\" is in the Textus Receptus and many later manuscripts but not in the Vulgate, which the Rheims follows, or in Alexandrinus and other early Greek manuscripts."
   },
   {
@@ -2169,7 +2169,7 @@
    "verse": 1,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"honour\" and \"the Lord\"; \"Salvation\" reads \"Praise\"",
+   "change": "Doesn't have \"honour\" and \"the Lord\"; \"Salvation\" reads \"Praise\"",
    "note": "\"Honour\" and \"the Lord\" are in the Textus Receptus but not in the Vulgate or in Sinaiticus and Alexandrinus; the Rheims also has \"Praise\" where the Greek and Challoner have \"Salvation\". The praise is to \"our God\"."
   },
   {

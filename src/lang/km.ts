@@ -1106,7 +1106,7 @@ const km: Record<keyof typeof en, Entry> = {
   "Through the Bible": "ឆ្លងកាត់ព្រះគម្ពីរ",
   Thu: "ព្រហស្បតិ៍",
   "Tick a point when God answers it. It comes here, with the day, to look back on.":
-    "គូសធីកចំណុចអធិស្ឋានមួយ នៅពេលដែលព្រះជាម្ចាស់ឆ្លើយតប។ វានឹងមកទីនេះ ជាមួយនឹងថ្ងៃ ដើម្បីមើលថយក្រោយ។",
+    "គូសធីកចំណុចអធិស្ឋានមួយ នៅពេលដែលព្រះជាម្ចាស់ទ្រង់ឆ្លើយតប។ វានឹងមកទីនេះ ជាមួយនឹងថ្ងៃ ដើម្បីមើលថយក្រោយ។",
   Title: "ចំណងជើង",
   To: "ទៅ",
   "To come back to it, open the help (press ? or click ? at the top right) and click Getting started at the top.":
@@ -1202,7 +1202,7 @@ const km: Record<keyof typeof en, Entry> = {
   "Word study needs a Strong's lexicon in your library.": "ការសិក្សាពាក្យត្រូវការសទ្ទានុក្រម Strong's នៅក្នុងបណ្ណាល័យរបស់អ្នក។",
   "Word study {code}": "ការសិក្សាពាក្យ {code}",
   "Words for “{q}”": "ពាក្យសម្រាប់ “{q}”",
-  "Words of Jesus in red": "ពាក្យរបស់ព្រះយេស៊ូវជាពណ៌ក្រហម",
+  "Words of Jesus in red": "ព្រះបន្ទូលរបស់ព្រះយេស៊ូវជាពណ៌ក្រហម",
   "Words the voices say wrong, written the way they say them right — one “word = how to say it” per line.":
     "ពាក្យដែលសំឡេងនិយាយខុស សរសេរតាមរបៀបដែលគេនិយាយត្រូវ — «ពាក្យ = របៀបនិយាយ» មួយក្នុងមួយបន្ទាត់។",
   "Words, a phrase, or a Strong's number like G509": "ពាក្យ ឃ្លា ឬលេខ Strong's ដូចជា G509",

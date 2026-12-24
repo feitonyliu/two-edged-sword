@@ -803,7 +803,7 @@ const de: Record<keyof typeof en, Entry> = {
   "Praise songs are upbeat and celebrate God; worship songs are slower and quieter. The assistant tells them apart from what it knows of each song.":
     "Loblieder sind schwungvoll und feiern Gott; Anbetungslieder sind langsamer und stiller. Der Assistent unterscheidet sie anhand dessen, was er über jedes Lied weiß.",
   "Pray again": "Erneut beten",
-  "Pray for…": "Betten für…",
+  "Pray for…": "Beten für…",
   "Pray through": "Durchbeten",
   "Pray through your prayer list": "Ihre Gebetsliste durchbeten",
   "Pray through {n} point": { one: "{n} Anliegen durchbeten", other: "{n} Anliegen durchbeten" },
@@ -2102,7 +2102,7 @@ const de: Record<keyof typeof en, Entry> = {
   "Study this verse": "Diesen Vers studieren",
   "macOS is blocking access to e-Sword X": "macOS blockiert den Zugriff auf e-Sword X",
   "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
-    "Beende Two-edged Sword, öffne es erneut und wähle „Erlauben“, wenn macOS fragt. Fragt es nicht, aktiviere Two-edged Sword unter Systemeinstellungen › Datenschutz & Sicherheit › Festplattenvollzugriff und öffne es dann erneut.",
+    "Beenden Sie Two-edged Sword, öffnen Sie es erneut und wählen Sie „Erlauben“, wenn macOS fragt. Fragt es nicht, aktivieren Sie Two-edged Sword unter Systemeinstellungen › Datenschutz & Sicherheit › Festplattenvollzugriff und öffnen Sie es dann erneut.",
   Persian: "Persisch",
 };
 

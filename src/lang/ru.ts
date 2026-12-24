@@ -118,7 +118,7 @@ const ru: Record<keyof typeof en, Entry> = {
   "Back to your default translation (set in Settings)": "К переводу по умолчанию (задаётся в настройках)",
   "Back to your default translation, {abbrev} (set in Settings)": "К переводу по умолчанию, {abbrev} (задаётся в настройках)",
   "Back to {chapter}:{verse}": "К {chapter}:{verse}",
-  "Be still": "Утихни",
+  "Be still": "Остановитесь",
   "Be still, and know that I am God. Psalm 46:10": "Остановитесь и познайте, что Я — Бог. Пс 45:11",
   "Before the KJV": "До KJV",
   "Behind on a reading plan": "Отставание от плана чтения",

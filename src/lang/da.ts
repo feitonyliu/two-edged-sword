@@ -125,7 +125,7 @@ const da: Record<keyof typeof en, Entry> = {
   "Behind on a reading plan": "Bagud i en læseplan",
   "Behind the words on the Lyrics page, in the artwork's colours.": "Bag teksten på siden Sangtekster, i kunstværkets farver.",
   "Being read aloud: stop or close the player to edit": "Bliver læst op: stop eller luk afspilleren for at redigere",
-  Belarusian: "hviderussisk",
+  Belarusian: "belarusisk",
   Bengali: "bengali",
   Best: "Bedst",
   Bible: "Bibelen",

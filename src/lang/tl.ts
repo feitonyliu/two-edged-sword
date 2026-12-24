@@ -177,7 +177,7 @@ const tl: Record<keyof typeof en, Entry> = {
     "Sinusuri ang mga bagong module sa tuwing bubuksan ang app, o pindutin ang I-scan muli sa screen ng Aklatan.",
   "Checking…": "Sinusuri…",
   Cherokee: "Cherokee",
-  Chinese: "Intsik",
+  Chinese: "Tsino",
   "Choose a guide to read": "Pumili ng gabay na babasahin",
   "Choose a map.": "Pumili ng mapa.",
   "Choose a plan": "Pumili ng plano",

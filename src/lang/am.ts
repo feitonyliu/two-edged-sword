@@ -115,7 +115,7 @@ const am: Record<keyof typeof en, Entry> = {
   "Back to your default translation (set in Settings)": "ወደ ነባሪ ትርጉምዎ ተመለስ (በቅንብሮች ውስጥ ይቀመጣል)",
   "Back to your default translation, {abbrev} (set in Settings)": "ወደ ነባሪ ትርጉምዎ፣ {abbrev} ተመለስ (በቅንብሮች ውስጥ ይቀመጣል)",
   "Back to {chapter}:{verse}": "ወደ {chapter}:{verse} ተመለስ",
-  "Be still": "ጸጥ በሉ",
+  "Be still": "ዕረፉ",
   "Be still, and know that I am God. Psalm 46:10": "ዕረፉ፣ እኔም አምላክ እንደ ሆንሁ እወቁ። መዝሙረ ዳዊት 46:10",
   "Before the KJV": "ከKJV በፊት",
   "Behind on a reading plan": "በንባብ ዕቅድ ውስጥ ወደ ኋላ ቀርተዋል",
@@ -2010,7 +2010,7 @@ const am: Record<keyof typeof en, Entry> = {
   "Study this verse": "ይህን ጥቅስ አጥና",
   "macOS is blocking access to e-Sword X": "macOS ወደ e-Sword X መድረስን እየከለከለ ነው",
   "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
-    "Two-edged Sword ዝጋና እንደገና ክፈት፤ macOS ከጠየቀ Allow የሚለውን ምረጥ። ካልጠየቀ፣ በ System Settings › Privacy & Security › Full Disk Access ውስጥ Two-edged Sword አብራ፤ ከዚያ እንደገና ክፈተው።",
+    "Two-edged Swordን ዝጉና እንደገና ይክፈቱ፤ macOS ከጠየቀ Allow የሚለውን ይምረጡ። ካልጠየቀ፣ በ System Settings › Privacy & Security › Full Disk Access ውስጥ Two-edged Swordን ያብሩ፤ ከዚያ እንደገና ይክፈቱት።",
   Persian: "ፋርስኛ",
 };
 

@@ -37,7 +37,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"my Lord\" becomes \"my lords\"",
-   "note": "The Masoretic pointing is the form used for God, which the KJV follows; the ESV reads the same consonants as a plural address to the two angels. Lot is then no longer read as addressing the LORD."
+   "note": "The Masoretic pointing is the form used for God, and the KJV has Lot addressing the LORD. The ESV reads the same consonants as a plural, spoken to the two angels."
   },
   {
    "book": 1,
@@ -82,7 +82,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"kill\" becomes \"murder\"",
-   "note": "Translation choice: Hebrew ratsach is used of unlawful killing, so the ESV narrows the commandment. The KJV's \"kill\" is broader, which bears on debates about war and capital punishment."
+   "note": "The Hebrew ratsach usually means unlawful killing. The KJV has the broader word \"kill\"; the ESV has \"murder\"."
   },
   {
    "book": 2,
@@ -109,7 +109,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"whore\" and \"sodomite\" become \"cult prostitute\"",
-   "note": "Translation choice for Hebrew qedeshah and qadesh, words tied to temple service. The ESV limits the law to cultic prostitution; the KJV's words are broader."
+   "note": "The Hebrew qedeshah and qadesh mean a consecrated person, used of shrine prostitution. The KJV uses an older, broader word, \"sodomite\"; the ESV has \"cult prostitute\"."
   },
   {
    "book": 5,
@@ -136,7 +136,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"the lowest hell\" becomes \"the depths of Sheol\"",
-   "note": "A translation choice: the Hebrew is Sheol, which the ESV transliterates and the KJV renders \"hell\". The verse then reads as the realm of the dead rather than a place of punishment."
+   "note": "The Hebrew is Sheol, the realm of the dead, which the ESV transliterates and the KJV renders \"hell\". Everlasting punishment is taught in Matthew 25:46 and Revelation 20:10-15."
   },
   {
    "book": 5,
@@ -144,8 +144,8 @@
    "verse": 43,
    "kind": "other",
    "weight": "major",
-   "change": "\"O ye nations, with his people\" becomes \"O heavens\"; adds \"bow down to him, all gods\"",
-   "note": "The ESV follows a Dead Sea Scroll (4QDeut) and partly the Septuagint instead of the Masoretic text the KJV translates. The added line is close to the words Hebrews 1:6 applies to Christ."
+   "change": "\"O ye nations, with his people\" becomes \"O heavens\"; has \"bow down to him, all gods\"",
+   "note": "The ESV follows a Dead Sea Scroll (4QDeut) and partly the Septuagint; the KJV translates the Masoretic text. The line on bowing down is close to the words Hebrews 1:6 applies to Christ."
   },
   {
    "book": 5,
@@ -154,7 +154,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"unto them\" becomes \"upon us\"; \"fiery law\" becomes \"flaming fire\"",
-   "note": "\"Upon us\" follows the Septuagint, Syriac and Vulgate rather than the Masoretic \"to them\"; \"flaming fire\" reads the obscure esh-dat differently. The KJV's \"fiery law\" given at Sinai is lost."
+   "note": "\"Upon us\" follows the Septuagint, Syriac and Vulgate; the KJV follows the Masoretic \"to them\". The Hebrew esh-dat is obscure: the KJV reads it of the law given at Sinai, the ESV as \"flaming fire\"."
   },
   {
    "book": 5,
@@ -199,7 +199,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"fifty thousand and threescore and ten\" becomes \"seventy\"",
-   "note": "The ESV follows a few Hebrew manuscripts and Josephus in omitting the 50,000 that the Masoretic text and Septuagint have. A change of number only."
+   "note": "The Masoretic text and Septuagint have the 50,000, as the KJV does; a few Hebrew manuscripts and Josephus don't, and the ESV follows them. A difference of number only."
   },
   {
    "book": 9,
@@ -208,7 +208,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"reigned one year\" becomes \"lived for one year and then became king\"",
-   "note": "The Hebrew appears to have lost Saul's age; the ESV renders it literally (\"son of a year\"), the KJV reads it as the length of reign. No doctrine is involved."
+   "note": "Saul's age seems not to be given in the Hebrew, literally \"son of a year\". The ESV renders that; the KJV reads it as the length of his reign. No doctrine is involved."
   },
   {
    "book": 10,
@@ -225,7 +225,7 @@
    "verse": 19,
    "kind": "other",
    "weight": "major",
-   "change": "Drops \"the brother of\": Elhanan kills Goliath",
+   "change": "Doesn't have \"the brother of\": Elhanan kills Goliath",
    "note": "The Masoretic text lacks \"the brother of\"; the KJV supplies it in italics from 1 Chronicles 20:5. Without it the verse appears to conflict with David killing Goliath in 1 Samuel 17."
   },
   {
@@ -235,7 +235,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"hell\" becomes \"Sheol\"",
-   "note": "Translation choice: the Hebrew is sheol, the grave or realm of the dead, which the KJV renders \"hell\" here. The ESV transliterates rather than decide between grave and hell."
+   "note": "Translation choice: the Hebrew is sheol, the grave or realm of the dead. The KJV renders it \"hell\" here; the ESV keeps the Hebrew word."
   },
   {
    "book": 10,
@@ -280,7 +280,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"sodomites\" becomes \"male cult prostitutes\"",
-   "note": "Translation choice for Hebrew qadesh, a person tied to shrine worship. The ESV limits the word to cultic prostitution; the KJV's word is broader."
+   "note": "The Hebrew qadesh means a consecrated person, used of shrine prostitution. The KJV uses an older, broader word; the ESV names the shrine role."
   },
   {
    "book": 11,
@@ -289,7 +289,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"sodomites\" becomes \"male cult prostitutes\"",
-   "note": "Translation choice for Hebrew qadesh, a person tied to shrine worship. The ESV limits the word to cultic prostitution; the KJV's word is broader."
+   "note": "The Hebrew qadesh means a consecrated person, used of shrine prostitution. The KJV uses an older, broader word; the ESV names the shrine role."
   },
   {
    "book": 11,
@@ -298,7 +298,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"sodomites\" becomes \"male cult prostitutes\"",
-   "note": "Translation choice for Hebrew qadesh, a person tied to shrine worship. The ESV limits the word to cultic prostitution; the KJV's word is broader."
+   "note": "The Hebrew qadesh means a consecrated person, used of shrine prostitution. The KJV uses an older, broader word; the ESV names the shrine role."
   },
   {
    "book": 12,
@@ -307,7 +307,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"sodomites\" becomes \"male cult prostitutes\"; \"by\" becomes \"in\" the temple",
-   "note": "Translation choice for Hebrew qadesh; the preposition \"in the house of the LORD\" is the literal Hebrew. The ESV limits the word to cultic prostitution."
+   "note": "The Hebrew qadesh means a consecrated person, used of shrine prostitution. The KJV uses an older, broader word; the ESV names the shrine role. \"In the house of the LORD\" is the literal Hebrew."
   },
   {
    "book": 13,
@@ -378,8 +378,8 @@
    "verse": 4,
    "kind": "deity",
    "weight": "minor",
-   "change": "\"the LORD God of his father\" becomes \"the God of his father\"",
-   "note": "The Hebrew appears to read only \"the God of his father\"; the KJV adds the divine name. God is still the one sought."
+   "change": "\"the Lord God of his father\" becomes \"the God of his father\"",
+   "note": "The Hebrew appears to read \"the God of his father\"; the KJV has \"Lord\" as well. The same God is sought."
   },
   {
    "book": 14,
@@ -397,7 +397,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "Ahaziah's age \"forty and two\" becomes \"twenty-two\"",
-   "note": "The ESV follows some Septuagint copies, the Syriac and 2 Kings 8:26 instead of the Masoretic 42. A change of number that removes an apparent conflict."
+   "note": "The Masoretic text has 42, as the KJV does. The ESV follows some Septuagint copies, the Syriac and 2 Kings 8:26, which have 22."
   },
   {
    "book": 14,
@@ -451,7 +451,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"turned into hell\" becomes \"return to Sheol\"",
-   "note": "Translation choice: the Hebrew is sheol. The KJV reads a judgment on the wicked in hell; the ESV leaves the place of the dead undefined."
+   "note": "Translation choice: the Hebrew is sheol, the realm of the dead. The KJV has \"hell\"; the ESV keeps the Hebrew word. Everlasting punishment is taught in Matthew 25:46 and Revelation 20:10-15."
   },
   {
    "book": 19,
@@ -505,7 +505,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"go down quick into hell\" becomes \"go down to Sheol alive\"",
-   "note": "Translation choice: the Hebrew is sheol. The ESV transliterates instead of rendering it \"hell\"."
+   "note": "Translation choice: the Hebrew is sheol, the realm of the dead. The KJV renders it \"hell\"; the ESV keeps the Hebrew word."
   },
   {
    "book": 19,
@@ -522,7 +522,7 @@
    "verse": 18,
    "kind": "deity",
    "weight": "minor",
-   "change": "\"the LORD God, the God of Israel\" drops \"God\" once",
+   "change": "\"the LORD God, the God of Israel\" doesn't have \"God\" once",
    "note": "The Hebrew has YHWH Elohim, the God of Israel; the ESV renders only \"the LORD, the God of Israel\". The same God is blessed."
   },
   {
@@ -532,7 +532,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"the lowest hell\" becomes \"the depths of Sheol\"",
-   "note": "Translation choice: the Hebrew is sheol tachtiyah. The ESV transliterates instead of rendering it \"hell\"."
+   "note": "Translation choice: the Hebrew is sheol tachtiyah, the lowest part of the realm of the dead. The KJV renders sheol \"hell\"; the ESV keeps the Hebrew word."
   },
   {
    "book": 19,
@@ -549,7 +549,7 @@
    "verse": 159,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"O LORD\"",
+   "change": "Doesn't have \"O LORD\"",
    "note": "The Masoretic text has the divine name here and the KJV keeps it; the ESV's text leaves it out. God is still the one addressed."
   },
   {
@@ -595,7 +595,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"from everlasting\" becomes \"Ages ago\"",
-   "note": "The Hebrew me'olam can mean \"from eternity\" or \"from long ago\"; a translation choice. It weakens the eternity of Wisdom, which many read of Christ."
+   "note": "A translation choice: the Hebrew me'olam can mean \"from eternity\" or \"from long ago\". Many read Wisdom here as Christ, and John 1:1-3 teaches that he is the eternal Son."
   },
   {
    "book": 20,
@@ -604,7 +604,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"depths of hell\" becomes \"depths of Sheol\"",
-   "note": "The Hebrew is she'ol, which the ESV transliterates and the KJV renders \"hell\"; a translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead, which the ESV transliterates and the KJV renders \"hell\"; a translation choice."
   },
   {
    "book": 20,
@@ -622,7 +622,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"hell beneath\" becomes \"Sheol beneath\"",
-   "note": "The Hebrew is she'ol; the ESV transliterates where the KJV renders \"hell\". A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; the ESV transliterates where the KJV renders \"hell\". A translation choice."
   },
   {
    "book": 20,
@@ -649,7 +649,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"deliver his soul from hell\" becomes \"from Sheol\"",
-   "note": "The Hebrew is she'ol, the grave; the ESV transliterates where the KJV renders \"hell\". A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; the ESV transliterates where the KJV renders \"hell\". A translation choice."
   },
   {
    "book": 20,
@@ -703,7 +703,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"hell hath enlarged herself\" becomes \"Sheol\"",
-   "note": "The Hebrew is she'ol; the ESV transliterates where the KJV renders \"hell\". A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; the ESV transliterates where the KJV renders \"hell\". A translation choice."
   },
   {
    "book": 23,
@@ -721,7 +721,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"Hell from beneath\" becomes \"Sheol beneath\"",
-   "note": "The Hebrew is she'ol; the ESV transliterates where the KJV renders \"hell\". A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; the ESV transliterates where the KJV renders \"hell\". A translation choice."
   },
   {
    "book": 23,
@@ -730,7 +730,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"O Lucifer, son of the morning\" becomes \"O Day Star\"",
-   "note": "The Hebrew helel means \"shining one\"; the KJV follows the Vulgate's Lucifer, long read as a name of Satan. The ESV translates the word; the text is the same."
+   "note": "The Hebrew helel means \"shining one\"; the KJV's \"Lucifer\" comes from the Latin Vulgate. The ESV translates the Hebrew word; the text is the same. Many have read the verse of Satan's fall."
   },
   {
    "book": 23,
@@ -739,7 +739,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"brought down to hell\" becomes \"to Sheol\"",
-   "note": "The Hebrew is she'ol; the ESV transliterates where the KJV renders \"hell\". A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; the ESV transliterates where the KJV renders \"hell\". A translation choice."
   },
   {
    "book": 23,
@@ -757,7 +757,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"with hell are we at agreement\" becomes \"with Sheol\"",
-   "note": "The Hebrew is she'ol, parallel to death; the ESV transliterates where the KJV renders \"hell\"."
+   "note": "The Hebrew is she'ol, the realm of the dead, parallel to death; the ESV transliterates where the KJV renders \"hell\"."
   },
   {
    "book": 23,
@@ -775,7 +775,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"create evil\" becomes \"create calamity\"",
-   "note": "Translation choice: Hebrew ra' means evil or disaster, paired here with shalom. The ESV limits it to calamity, which bears on whether God is said to create moral evil."
+   "note": "Translation choice: Hebrew ra' means evil or disaster, paired here with shalom (peace). The KJV has \"evil\", the ESV \"calamity\". That God does no moral evil is taught in James 1:13."
   },
   {
    "book": 23,
@@ -802,7 +802,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"even unto hell\" becomes \"even to Sheol\"",
-   "note": "The Hebrew is she'ol; the ESV transliterates where the KJV renders \"hell\". A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; the ESV transliterates where the KJV renders \"hell\". A translation choice."
   },
   {
    "book": 23,
@@ -811,7 +811,7 @@
    "kind": "other",
    "weight": "major",
    "change": "\"Spirit of the LORD\" lifting a standard becomes \"wind of the LORD\"",
-   "note": "The Hebrew allows either reading: the KJV has the enemy come like a flood and the Spirit resist him; the ESV has the LORD come like a stream driven by his wind. A translation choice that removes the Spirit's action."
+   "note": "The Hebrew allows either reading: the KJV has the enemy come like a flood and the Spirit resist him; the ESV has the LORD come like a stream driven by his wind. A translation choice."
   },
   {
    "book": 23,
@@ -829,7 +829,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"I am married unto you\" becomes \"I am your master\"",
-   "note": "Translation choice for Hebrew ba'al, which can mean husband or lord. The ESV loses the marriage picture of God and Israel that runs through Jeremiah 2-3."
+   "note": "Translation choice for Hebrew ba'al, which can mean husband or lord. The KJV has the marriage picture of God and Israel that runs through Jeremiah 2-3; the ESV has \"master\"."
   },
   {
    "book": 24,
@@ -838,7 +838,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Title \"THE LORD OUR RIGHTEOUSNESS\" becomes \"The LORD is our righteousness\"",
-   "note": "Translation choice: the Hebrew name has no verb. The KJV makes it a title of the messianic Branch, identifying him as the LORD; the ESV's sentence-name is weaker on that point."
+   "note": "Translation choice: the Hebrew name has no verb. The KJV has a title of the messianic Branch, naming him as the LORD; the ESV has a sentence. Christ is called God in John 1:1."
   },
   {
    "book": 24,
@@ -865,7 +865,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"cast him down to hell\" becomes \"to Sheol\"",
-   "note": "The Hebrew is she'ol; the ESV transliterates where the KJV renders \"hell\". A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; the ESV transliterates where the KJV renders \"hell\". A translation choice."
   },
   {
    "book": 26,
@@ -883,7 +883,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"out of the midst of hell\" becomes \"of Sheol\"",
-   "note": "The Hebrew is she'ol; the ESV transliterates where the KJV renders \"hell\". A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; the ESV transliterates where the KJV renders \"hell\". A translation choice."
   },
   {
    "book": 26,
@@ -892,7 +892,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"gone down to hell\" becomes \"went down to Sheol\"",
-   "note": "The Hebrew is she'ol; the ESV transliterates where the KJV renders \"hell\". A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; the ESV transliterates where the KJV renders \"hell\". A translation choice."
   },
   {
    "book": 27,
@@ -991,7 +991,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"dig into hell\" becomes \"dig into Sheol\"",
-   "note": "The Hebrew is she'ol, set against heaven; the ESV transliterates where the KJV renders \"hell\"."
+   "note": "The Hebrew is she'ol, the realm of the dead, set against heaven; the ESV transliterates where the KJV renders \"hell\"."
   },
   {
    "book": 32,
@@ -1000,7 +1000,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"belly of hell\" becomes \"belly of Sheol\"",
-   "note": "The Hebrew is she'ol; the ESV transliterates where the KJV renders \"hell\". A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; the ESV transliterates where the KJV renders \"hell\". A translation choice."
   },
   {
    "book": 33,
@@ -1018,7 +1018,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"enlargeth his desire as hell\" becomes \"as wide as Sheol\"",
-   "note": "The Hebrew is she'ol; the ESV transliterates where the KJV renders \"hell\". The ESV's \"wine is a traitor\" is also a translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; the ESV transliterates where the KJV renders \"hell\". The ESV's \"wine is a traitor\" is also a translation choice."
   },
   {
    "book": 37,
@@ -1063,7 +1063,7 @@
    "kind": "other",
    "weight": "major",
    "change": "\"he hateth putting away\" becomes the man who divorces",
-   "note": "Translation choice in difficult Hebrew: the KJV has God state that he hates divorce, the ESV condemns the man who divorces without love. God's view of divorce is no longer stated directly here."
+   "note": "The Hebrew is difficult. The KJV has God say that he hates divorce; the ESV condemns the man who divorces without love."
   },
   {
    "book": 40,
@@ -1071,7 +1071,7 @@
    "verse": 25,
    "kind": "virgin-birth",
    "weight": "major",
-   "change": "Omits \"firstborn\"",
+   "change": "Doesn't have \"firstborn\"",
    "note": "\"Her firstborn son\" is in the Byzantine majority and the Textus Receptus; Sinaiticus, Vaticanus and some early versions read only \"a son\", as the ESV does. Jesus is still called Mary's firstborn in Luke 2:7."
   },
   {
@@ -1080,7 +1080,7 @@
    "verse": 12,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1089,7 +1089,7 @@
    "verse": 18,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1098,7 +1098,7 @@
    "verse": 23,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1107,7 +1107,7 @@
    "verse": 22,
    "kind": "other",
    "weight": "major",
-   "change": "Omits \"without a cause\"",
+   "change": "Doesn't have \"without a cause\"",
    "note": "The word (eikē) is in the Byzantine majority, D and W and the Textus Receptus but not in P64, the first hand of Sinaiticus or Vaticanus; the ESV follows the latter. Without it all anger is condemned, whereas Jesus himself is angry in Mark 3:5."
   },
   {
@@ -1116,7 +1116,7 @@
    "verse": 44,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"bless them that curse you\" and two other clauses",
+   "change": "Doesn't have \"bless them that curse you\" and two other clauses",
    "note": "The Byzantine majority and the Textus Receptus have the longer text; Sinaiticus, Vaticanus and several early fathers have the shorter, which the ESV follows. Similar wording is kept in Luke 6:27-28."
   },
   {
@@ -1125,7 +1125,7 @@
    "verse": 13,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits the doxology \"For thine is the kingdom…\"",
+   "change": "Doesn't have the doxology \"For thine is the kingdom…\"",
    "note": "The doxology is in the Byzantine majority and the Textus Receptus but absent from Sinaiticus, Vaticanus, Bezae and early Latin witnesses; the ESV notes it in a footnote. It closes the Lord's Prayer as most Protestant churches pray it."
   },
   {
@@ -1134,7 +1134,7 @@
    "verse": 5,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1143,7 +1143,7 @@
    "verse": 7,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1152,7 +1152,7 @@
    "verse": 29,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Jesus\" from \"Jesus, thou Son of God\"",
+   "change": "Doesn't have \"Jesus\" from \"Jesus, thou Son of God\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1161,7 +1161,7 @@
    "verse": 12,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1171,7 +1171,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"Exalted… hell\" becomes a question and \"Hades\"",
-   "note": "The critical text reads a question (\"will you be exalted?\") where the Textus Receptus has a statement; \"hell\" and \"Hades\" render the same Greek word, hades."
+   "note": "The critical text reads a question (\"will you be exalted?\") where the Textus Receptus has a statement. The Greek is hades, the realm of the dead, in both; the KJV has \"hell\", the ESV \"Hades\"."
   },
   {
    "book": 40,
@@ -1188,7 +1188,7 @@
    "verse": 25,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1197,7 +1197,7 @@
    "verse": 47,
    "kind": "omission",
    "weight": "major",
-   "change": "Verse omitted",
+   "change": "Verse not in its text",
    "note": "The verse is in most manuscripts and the Textus Receptus but not in original Sinaiticus, Vaticanus and a few others; the ESV gives it in a footnote. The same report is in Mark 3:32 and Luke 8:20."
   },
   {
@@ -1206,7 +1206,7 @@
    "verse": 36,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1215,7 +1215,7 @@
    "verse": 51,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Jesus saith unto them\" and \"Lord\"",
+   "change": "Doesn't have \"Jesus saith unto them\" and \"Lord\"",
    "note": "\"Jesus saith unto them\" and the address \"Lord\" are in the Byzantine majority and the Textus Receptus but not in Sinaiticus and Vaticanus, which the ESV follows."
   },
   {
@@ -1224,7 +1224,7 @@
    "verse": 14,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1233,7 +1233,7 @@
    "verse": 22,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1242,7 +1242,7 @@
    "verse": 25,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1251,7 +1251,7 @@
    "verse": 8,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"draweth nigh unto me with their mouth\"",
+   "change": "Doesn't have \"draweth nigh unto me with their mouth\"",
    "note": "The clause is in the Byzantine majority and the Textus Receptus, matching the Septuagint of Isaiah 29:13; Sinaiticus and Vaticanus lack it and the ESV follows them."
   },
   {
@@ -1260,7 +1260,7 @@
    "verse": 16,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1287,7 +1287,7 @@
    "verse": 11,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Jesus\" and \"first\" in \"Elias shall first come\"",
+   "change": "Doesn't have \"Jesus\" and \"first\" in \"Elias shall first come\"",
    "note": "\"Jesus\" and \"first\" are in the Byzantine majority and the Textus Receptus but not in Sinaiticus and Vaticanus; \"first\" is still in Matthew 17:10 and Mark 9:12."
   },
   {
@@ -1296,7 +1296,7 @@
    "verse": 20,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Jesus\"; \"unbelief\" becomes \"little faith\"",
+   "change": "Doesn't have \"Jesus\"; \"unbelief\" becomes \"little faith\"",
    "note": "The Textus Receptus reads \"Jesus\" and apistia (unbelief); Sinaiticus and Vaticanus read oligopistia (little faith) without the name, which the ESV follows."
   },
   {
@@ -1305,7 +1305,7 @@
    "verse": 21,
    "kind": "omission",
    "weight": "major",
-   "change": "Verse omitted (\"prayer and fasting\")",
+   "change": "Verse not in its text (\"prayer and fasting\")",
    "note": "The verse is in most manuscripts and the Textus Receptus but not in original Sinaiticus, Vaticanus and some early versions; the ESV footnotes it. Mark 9:29 in the ESV keeps \"prayer\" but not \"fasting\"."
   },
   {
@@ -1314,7 +1314,7 @@
    "verse": 2,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1323,7 +1323,7 @@
    "verse": 11,
    "kind": "salvation",
    "weight": "major",
-   "change": "Verse omitted (\"Son of man is come to save\")",
+   "change": "Verse not in its text (\"Son of man is come to save\")",
    "note": "The verse is in most later manuscripts and the Textus Receptus but not in Sinaiticus, Vaticanus and some early versions; the ESV footnotes it. The same saying stands in Luke 19:10."
   },
   {
@@ -1332,7 +1332,7 @@
    "verse": 9,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"whoso marrieth her… put away doth commit adultery\"",
+   "change": "Doesn't have \"whoso marrieth her… put away doth commit adultery\"",
    "note": "The final clause is in Vaticanus, the Byzantine majority and the Textus Receptus but not in Sinaiticus and some others; the ESV footnotes it. The same teaching is in Matthew 5:32."
   },
   {
@@ -1350,7 +1350,7 @@
    "verse": 16,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"for many be called, but few chosen\"",
+   "change": "Doesn't have \"for many be called, but few chosen\"",
    "note": "The clause is in the Byzantine majority, Bezae and the Textus Receptus but not in Sinaiticus and Vaticanus; the ESV footnotes it. The same saying stands in Matthew 22:14."
   },
   {
@@ -1359,7 +1359,7 @@
    "verse": 22,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"to be baptized with the baptism…\"",
+   "change": "Doesn't have \"to be baptized with the baptism…\"",
    "note": "The baptism clause is in the Byzantine majority and the Textus Receptus (also in verse 23) but not in Sinaiticus, Vaticanus and Bezae. It stands in Mark 10:38-39."
   },
   {
@@ -1386,7 +1386,7 @@
    "verse": 37,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1395,7 +1395,7 @@
    "verse": 8,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"even Christ\" as the one Master",
+   "change": "Doesn't have \"even Christ\" as the one Master",
    "note": "\"The Christ\" is in the Byzantine majority and the Textus Receptus but not in Sinaiticus and Vaticanus. Verse 10 still names Christ as the one teacher."
   },
   {
@@ -1404,7 +1404,7 @@
    "verse": 14,
    "kind": "omission",
    "weight": "major",
-   "change": "Verse omitted (\"greater damnation\" for devouring widows' houses)",
+   "change": "Verse not in its text (\"greater damnation\" for devouring widows' houses)",
    "note": "The verse is in the Byzantine majority and the Textus Receptus (sometimes before verse 13) but not in Sinaiticus, Vaticanus and Bezae; the ESV footnotes it. The same saying is in Mark 12:40 and Luke 20:47."
   },
   {
@@ -1413,7 +1413,7 @@
    "verse": 2,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1422,7 +1422,7 @@
    "verse": 36,
    "kind": "deity",
    "weight": "minor",
-   "change": "Adds \"nor the Son\"",
+   "change": "Has \"nor the Son\"",
    "note": "The words are in Sinaiticus, Vaticanus and D but not in the Byzantine majority or the Textus Receptus. The KJV itself has \"neither the Son\" in the parallel Mark 13:32."
   },
   {
@@ -1431,7 +1431,7 @@
    "verse": 13,
    "kind": "judgment",
    "weight": "major",
-   "change": "Omits \"wherein the Son of man cometh\"",
+   "change": "Doesn't have \"wherein the Son of man cometh\"",
    "note": "The clause is in later manuscripts and the Textus Receptus but not in Sinaiticus, Vaticanus and most early witnesses. The coming of the Son of Man is still the subject in Matthew 24:42-44."
   },
   {
@@ -1440,7 +1440,7 @@
    "verse": 35,
    "kind": "prophecy",
    "weight": "major",
-   "change": "Omits fulfilment of \"They parted my garments…\"",
+   "change": "Doesn't have fulfilment of \"They parted my garments…\"",
    "note": "The quotation of Psalm 22:18 is in some later manuscripts and the Textus Receptus but not in Sinaiticus, Vaticanus or the Byzantine majority. The fulfilment is stated in John 19:24."
   },
   {
@@ -1458,7 +1458,7 @@
    "verse": 20,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "The closing Amen is in the Byzantine majority and the Textus Receptus but not in Sinaiticus, Vaticanus and Bezae."
   },
   {
@@ -1476,7 +1476,7 @@
    "verse": 41,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1485,7 +1485,7 @@
    "verse": 42,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"as soon as he had spoken\"",
+   "change": "Doesn't have \"as soon as he had spoken\"",
    "note": "The phrase is in the Byzantine majority and the Textus Receptus but not in Sinaiticus, Vaticanus and Bezae, which the ESV follows."
   },
   {
@@ -1494,7 +1494,7 @@
    "verse": 15,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"to heal sicknesses\"",
+   "change": "Doesn't have \"to heal sicknesses\"",
    "note": "The words are in the Byzantine majority and the Textus Receptus but not in Sinaiticus and Vaticanus, which the ESV follows."
   },
   {
@@ -1512,7 +1512,7 @@
    "verse": 13,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1521,7 +1521,7 @@
    "verse": 19,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1530,7 +1530,7 @@
    "verse": 11,
    "kind": "judgment",
    "weight": "major",
-   "change": "Omits \"more tolerable for Sodom and Gomorrha… judgment\"",
+   "change": "Doesn't have \"more tolerable for Sodom and Gomorrha… judgment\"",
    "note": "The sentence is in the Byzantine majority and the Textus Receptus but not in Sinaiticus, Vaticanus and Bezae. It stands in Matthew 10:15."
   },
   {
@@ -1539,7 +1539,7 @@
    "verse": 34,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1548,7 +1548,7 @@
    "verse": 8,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"washing of pots and cups… such like things\"",
+   "change": "Doesn't have \"washing of pots and cups… such like things\"",
    "note": "The clause is in the Byzantine majority and the Textus Receptus but not in Sinaiticus, Vaticanus and some others. Similar words remain in Mark 7:4."
   },
   {
@@ -1557,7 +1557,7 @@
    "verse": 16,
    "kind": "omission",
    "weight": "major",
-   "change": "Verse omitted (\"If any man have ears to hear\")",
+   "change": "Verse not in its text (\"If any man have ears to hear\")",
    "note": "The verse is in most manuscripts and the Textus Receptus but not in Sinaiticus, Vaticanus and a few others; the ESV footnotes it. The saying is in Mark 4:9 and 4:23."
   },
   {
@@ -1566,7 +1566,7 @@
    "verse": 27,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1575,7 +1575,7 @@
    "verse": 1,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1584,7 +1584,7 @@
    "verse": 26,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"nor tell it to any in the town\"",
+   "change": "Doesn't have \"nor tell it to any in the town\"",
    "note": "The clause is in the Byzantine majority and the Textus Receptus but not in Sinaiticus and Vaticanus, which have only \"do not even enter the village\"."
   },
   {
@@ -1602,7 +1602,7 @@
    "verse": 24,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"with tears\" and the address \"Lord\"",
+   "change": "Doesn't have \"with tears\" and the address \"Lord\"",
    "note": "\"With tears\" and \"Lord\" are in the Byzantine majority and the Textus Receptus but not in Sinaiticus and Vaticanus, which the ESV follows."
   },
   {
@@ -1611,7 +1611,7 @@
    "verse": 29,
    "kind": "other",
    "weight": "major",
-   "change": "Omits \"and fasting\"",
+   "change": "Doesn't have \"and fasting\"",
    "note": "\"And fasting\" is in nearly all manuscripts and the Textus Receptus but not in original Sinaiticus and Vaticanus; the ESV follows them and footnotes it. See also Matthew 17:21."
   },
   {
@@ -1620,7 +1620,7 @@
    "verse": 44,
    "kind": "judgment",
    "weight": "major",
-   "change": "Verse omitted (\"their worm dieth not…\")",
+   "change": "Verse not in its text (\"their worm dieth not…\")",
    "note": "The verse is in the Byzantine majority and the Textus Receptus but not in Sinaiticus, Vaticanus and some others; the ESV footnotes it. The same words stand in verse 48."
   },
   {
@@ -1629,7 +1629,7 @@
    "verse": 46,
    "kind": "judgment",
    "weight": "major",
-   "change": "Verse omitted (\"their worm dieth not…\")",
+   "change": "Verse not in its text (\"their worm dieth not…\")",
    "note": "The verse is in the Byzantine majority and the Textus Receptus but not in Sinaiticus, Vaticanus and some others; the ESV footnotes it. The same words stand in verse 48."
   },
   {
@@ -1638,7 +1638,7 @@
    "verse": 49,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"every sacrifice shall be salted with salt\"",
+   "change": "Doesn't have \"every sacrifice shall be salted with salt\"",
    "note": "The clause is in the Byzantine majority and the Textus Receptus (from Leviticus 2:13) but not in Sinaiticus, Vaticanus and some others."
   },
   {
@@ -1647,7 +1647,7 @@
    "verse": 21,
    "kind": "other",
    "weight": "major",
-   "change": "Omits \"take up the cross\"",
+   "change": "Doesn't have \"take up the cross\"",
    "note": "The words are in the Byzantine majority and the Textus Receptus but not in Sinaiticus, Vaticanus and Bezae. Taking up the cross is still taught in Mark 8:34."
   },
   {
@@ -1656,7 +1656,7 @@
    "verse": 24,
    "kind": "other",
    "weight": "major",
-   "change": "Omits \"for them that trust in riches\"",
+   "change": "Doesn't have \"for them that trust in riches\"",
    "note": "The phrase is in A, D and the Byzantine majority but not in Sinaiticus or Vaticanus. Without it the saying is about how hard it is for anyone to enter the kingdom, not the rich; verses 23 and 25 still speak of riches."
   },
   {
@@ -1674,7 +1674,7 @@
    "verse": 10,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"that cometh in the name of the Lord\"",
+   "change": "Doesn't have \"that cometh in the name of the Lord\"",
    "note": "The phrase is in the Byzantine majority and the Textus Receptus but not in Sinaiticus and Vaticanus, which the ESV follows. It stands in verse 9."
   },
   {
@@ -1683,7 +1683,7 @@
    "verse": 11,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1692,7 +1692,7 @@
    "verse": 14,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1701,7 +1701,7 @@
    "verse": 15,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1710,7 +1710,7 @@
    "verse": 26,
    "kind": "salvation",
    "weight": "major",
-   "change": "Verse omitted (Father will not forgive the unforgiving)",
+   "change": "Verse not in its text (Father will not forgive the unforgiving)",
    "note": "The verse is in the Byzantine majority and the Textus Receptus but not in Sinaiticus, Vaticanus and some others; the ESV footnotes it. The same teaching stands in Matthew 6:15."
   },
   {
@@ -1719,7 +1719,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"at him they cast stones\"",
+   "change": "Doesn't have \"at him they cast stones\"",
    "note": "\"Cast stones\" is in the Byzantine majority and the Textus Receptus but not in Sinaiticus and Vaticanus, which the ESV follows."
   },
   {
@@ -1737,7 +1737,7 @@
    "verse": 41,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the name \"Jesus\"",
+   "change": "Doesn't have the name \"Jesus\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1746,7 +1746,7 @@
    "verse": 19,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and another said, Is it I?\"",
+   "change": "Doesn't have \"and another said, Is it I?\"",
    "note": "The words are in the Byzantine majority and the Textus Receptus but not in Sinaiticus and Vaticanus, which the ESV follows."
   },
   {
@@ -1755,7 +1755,7 @@
    "verse": 22,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Jesus\" and \"eat\" in \"Take, eat\"",
+   "change": "Doesn't have \"Jesus\" and \"eat\" in \"Take, eat\"",
    "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
   },
   {
@@ -1764,7 +1764,7 @@
    "verse": 3,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"but he answered nothing\"",
+   "change": "Doesn't have \"but he answered nothing\"",
    "note": "The clause is in some manuscripts and the Textus Receptus but not in Sinaiticus, Vaticanus or the Byzantine majority. His silence is still told in verse 5."
   },
   {
@@ -1773,7 +1773,7 @@
    "verse": 28,
    "kind": "prophecy",
    "weight": "major",
-   "change": "Verse omitted (\"numbered with the transgressors\" fulfilled)",
+   "change": "Verse not in its text (\"numbered with the transgressors\" fulfilled)",
    "note": "The verse is in the Byzantine majority and the Textus Receptus but not in Sinaiticus, Vaticanus and others; the ESV footnotes it. The fulfilment of Isaiah 53:12 is stated in Luke 22:37."
   },
   {
@@ -1881,7 +1881,7 @@
    "verse": 20,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed with Mark 16:9–20; omits the closing \"Amen\"",
+   "change": "Bracketed with Mark 16:9–20; doesn't have the closing \"Amen\"",
    "note": "Part of the longer ending the ESV encloses in double brackets, since Sinaiticus and Vaticanus end at 16:8. The closing Amen is in the Byzantine majority and the Textus Receptus but not in several other witnesses to the longer ending."
   },
   {
@@ -1890,7 +1890,7 @@
    "verse": 28,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"blessed art thou among women\"",
+   "change": "Doesn't have \"blessed art thou among women\"",
    "note": "The words are in the Byzantine majority and the Textus Receptus but not in Sinaiticus and Vaticanus. Elizabeth still says them in Luke 1:42."
   },
   {
@@ -1900,7 +1900,7 @@
    "kind": "other",
    "weight": "major",
    "change": "\"good will toward men\" becomes \"among those with whom he is pleased\"",
-   "note": "Sinaiticus (first hand), A, B and D read eudokias (\"of good will\"); the Byzantine majority and the Textus Receptus read eudokia (\"good will\"). The ESV's reading limits the peace to those God favours rather than announcing good will to all."
+   "note": "Sinaiticus (first hand), A, B and D read eudokias (\"of good will\"); the Byzantine majority and the Textus Receptus read eudokia (\"good will\"). The KJV announces good will toward men; the ESV, peace among those God is pleased with. John 3:16 tells of God's love for the world."
   },
   {
    "book": 42,
@@ -1926,7 +1926,7 @@
    "verse": 40,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"in spirit\"",
+   "change": "Doesn't have \"in spirit\"",
    "note": "\"In spirit\" is in the Byzantine majority and the Textus Receptus but not in Sinaiticus and Vaticanus, which the ESV follows. The same words stand in Luke 1:80."
   },
   {
@@ -1971,7 +1971,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"but by every word of God\"",
+   "change": "Doesn't have \"but by every word of God\"",
    "note": "The clause is in the Byzantine majority and the Textus Receptus but not in Sinaiticus and Vaticanus. It stands in Matthew 4:4 and Deuteronomy 8:3."
   },
   {
@@ -1980,7 +1980,7 @@
    "verse": 8,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"Get thee behind me, Satan\"",
+   "change": "Doesn't have \"Get thee behind me, Satan\"",
    "note": "The words are in the Byzantine majority and the Textus Receptus but not in Sinaiticus, Vaticanus and others. The rebuke stands in Matthew 4:10."
   },
   {
@@ -1989,7 +1989,7 @@
    "verse": 18,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"to heal the brokenhearted\"",
+   "change": "Doesn't have \"to heal the brokenhearted\"",
    "note": "The clause is in A and the Byzantine majority but not in Sinaiticus, Vaticanus or D. It is part of Isaiah 61:1, which Jesus is reading, and stands there in every version."
   },
   {
@@ -1998,7 +1998,7 @@
    "verse": 41,
    "kind": "deity",
    "weight": "minor",
-   "change": "\"Thou art Christ the Son of God\" drops \"Christ\"",
+   "change": "\"Thou art Christ the Son of God\" doesn't have \"Christ\"",
    "note": "\"Christ\" is in the Byzantine majority and the Textus Receptus but not in Sinaiticus and Vaticanus, which the ESV follows. The verse still ends \"they knew that he was the Christ\"."
   },
   {
@@ -2007,7 +2007,7 @@
    "verse": 38,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and both are preserved\"",
+   "change": "Doesn't have \"and both are preserved\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus and other early witnesses; it may have come in from Matthew 9:17, where it stands in both texts."
   },
   {
@@ -2016,7 +2016,7 @@
    "verse": 1,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"second sabbath after the first\"; reads simply \"a Sabbath\"",
+   "change": "Doesn't have \"second sabbath after the first\"; reads simply \"a Sabbath\"",
    "note": "The unusual word deuteroprōtō is in Alexandrinus, the Byzantine text and the Textus Receptus but absent from P4, Sinaiticus, Vaticanus and others; no doctrine turns on it."
   },
   {
@@ -2034,7 +2034,7 @@
    "verse": 31,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"And the Lord said\"",
+   "change": "Doesn't have \"And the Lord said\"",
    "note": "The introductory words are in the Textus Receptus but in almost no Greek manuscripts; the words are still plainly Jesus' speech from verse 28."
   },
   {
@@ -2043,7 +2043,7 @@
    "verse": 54,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"he put them all out\"",
+   "change": "Doesn't have \"he put them all out\"",
    "note": "The clause is in Alexandrinus, the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus and others; verse 51 already says he let no one else in."
   },
   {
@@ -2052,7 +2052,7 @@
    "verse": 55,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"Ye know not what manner of spirit ye are of\"",
+   "change": "Doesn't have \"Ye know not what manner of spirit ye are of\"",
    "note": "Jesus' words of rebuke are in the Byzantine text, Latin and the Textus Receptus but not in P45, P75, Sinaiticus, Vaticanus or Alexandrinus; the ESV gives them in a footnote."
   },
   {
@@ -2061,7 +2061,7 @@
    "verse": 56,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"the Son of man is not come to destroy men's lives\"",
+   "change": "Doesn't have \"the Son of man is not come to destroy men's lives\"",
    "note": "The saying is in the Textus Receptus and many later manuscripts but not in P45, P75, Sinaiticus, Vaticanus or Alexandrinus; Luke 19:10 states the same purpose in both texts."
   },
   {
@@ -2070,7 +2070,7 @@
    "verse": 57,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the address \"Lord\"",
+   "change": "Doesn't have the address \"Lord\"",
    "note": "Kyrie is in Alexandrinus, the Byzantine text and the Textus Receptus but not in P45, P75, Sinaiticus or Vaticanus; the man's offer to follow is unchanged."
   },
   {
@@ -2080,7 +2080,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"hell\" becomes \"Hades\"; statement becomes a question",
-   "note": "The Greek is hadēs in both texts; the question form follows the critical text (mē … hypsōthēsē). Rendering it Hades rather than hell is a translation choice."
+   "note": "The Greek is hadēs, the realm of the dead, in both texts; the KJV has \"hell\", the ESV \"Hades\". The question form follows the critical text (mē … hypsōthēsē)."
   },
   {
    "book": 42,
@@ -2088,7 +2088,7 @@
    "verse": 21,
    "kind": "other",
    "weight": "minor",
-   "change": "\"in spirit\" becomes \"in the Holy Spirit\"; omits \"Jesus\"",
+   "change": "\"in spirit\" becomes \"in the Holy Spirit\"; doesn't have \"Jesus\"",
    "note": "The critical text follows P75, Sinaiticus and Vaticanus in reading tō pneumati tō hagiō and lacking Iēsous; the Textus Receptus has tō pneumati with Iēsous."
   },
   {
@@ -2115,7 +2115,7 @@
    "verse": 2,
    "kind": "omission",
    "weight": "major",
-   "change": "Shorter Lord's Prayer: omits \"which art in heaven\", \"Thy will be done\"",
+   "change": "Shorter Lord's Prayer: doesn't have \"which art in heaven\", \"Thy will be done\"",
    "note": "Luke's shorter form is in P75, Vaticanus and others; the Textus Receptus has the fuller form, which matches Matthew 6:9-10, where it stands in both texts."
   },
   {
@@ -2124,7 +2124,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"but deliver us from evil\"",
+   "change": "Doesn't have \"but deliver us from evil\"",
    "note": "The clause is in A, C, D and the Byzantine majority but not in P75, Sinaiticus (first hand) or Vaticanus. It remains in the Lord's Prayer at Matthew 6:13."
   },
   {
@@ -2133,8 +2133,8 @@
    "verse": 11,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the bread-and-stone question",
-   "note": "The bread/stone pair is in Sinaiticus, the Byzantine text and the Textus Receptus but not in P45, P75 or Vaticanus; it may come from Matthew 7:9. The fish/serpent question remains."
+   "change": "Doesn't have the bread-and-stone question",
+   "note": "The bread/stone pair is in Sinaiticus, the Byzantine text and the Textus Receptus but not in P45, P75 or Vaticanus; similar words stand in Matthew 7:9. The fish/serpent question remains."
   },
   {
    "book": 42,
@@ -2142,7 +2142,7 @@
    "verse": 44,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"scribes and Pharisees, hypocrites\"",
+   "change": "Doesn't have \"scribes and Pharisees, hypocrites\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in P75, Sinaiticus or Vaticanus; they likely come from Matthew 23:27. The woe is still addressed to the Pharisees (v. 42-43)."
   },
   {
@@ -2170,7 +2170,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"hell\" becomes \"Hades\"",
-   "note": "The Greek is hadēs in both texts; the choice of Hades over hell is a translation decision. The torment of the rich man is stated in both."
+   "note": "The Greek is hadēs, the realm of the dead, in both texts; the KJV has \"hell\", the ESV \"Hades\". The torment of the rich man is stated in both."
   },
   {
    "book": 42,
@@ -2178,7 +2178,7 @@
    "verse": 3,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"against thee\"",
+   "change": "Doesn't have \"against thee\"",
    "note": "Eis se is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus and others; without it the rebuke covers any sin, not only one against oneself."
   },
   {
@@ -2187,7 +2187,7 @@
    "verse": 9,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"I trow not\"",
+   "change": "Doesn't have \"I trow not\"",
    "note": "Ou dokō is in Alexandrinus, the Byzantine text and the Textus Receptus but not in P75, Sinaiticus or Vaticanus; the question already expects the answer no."
   },
   {
@@ -2196,7 +2196,7 @@
    "verse": 36,
    "kind": "omission",
    "weight": "major",
-   "change": "Whole verse omitted",
+   "change": "Whole verse not in its text",
    "note": "The verse is in Codex Bezae, Latin and Syriac witnesses and the Textus Receptus but not in P75, Sinaiticus, Vaticanus or Alexandrinus; it likely comes from Matthew 24:40, where both texts have it."
   },
   {
@@ -2205,7 +2205,7 @@
    "verse": 45,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and them that bought\"",
+   "change": "Doesn't have \"and them that bought\"",
    "note": "The words are in Alexandrinus, the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus and others; they match Mark 11:15."
   },
   {
@@ -2214,7 +2214,7 @@
    "verse": 13,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"when they see him\"",
+   "change": "Doesn't have \"when they see him\"",
    "note": "Idontes is in Alexandrinus, the Byzantine text and the Textus Receptus but not in P75, Sinaiticus or Vaticanus; the parable's point is unchanged."
   },
   {
@@ -2223,7 +2223,7 @@
    "verse": 23,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Why tempt ye me?\"",
+   "change": "Doesn't have \"Why tempt ye me?\"",
    "note": "The question is in Alexandrinus, the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus and others; it matches Matthew 22:18 and Mark 12:15."
   },
   {
@@ -2241,7 +2241,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"unto the offerings of God\"",
+   "change": "Doesn't have \"unto the offerings of God\"",
    "note": "Tou theou is in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus, and the ESV leaves out \"to the offerings\" as well; the gift is still plainly to the temple treasury."
   },
   {
@@ -2250,7 +2250,7 @@
    "verse": 31,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"And the Lord said\"",
+   "change": "Doesn't have \"And the Lord said\"",
    "note": "The words are in Sinaiticus, the Byzantine text and the Textus Receptus but not in P75 or Vaticanus; the speaker is still clearly Jesus."
   },
   {
@@ -2259,7 +2259,7 @@
    "verse": 64,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"they struck him on the face\"",
+   "change": "Doesn't have \"they struck him on the face\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in P75, Sinaiticus or Vaticanus; the mocking is described in verse 63 in both."
   },
   {
@@ -2268,7 +2268,7 @@
    "verse": 68,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"nor let me go\"",
+   "change": "Doesn't have \"nor let me go\"",
    "note": "The words are in Alexandrinus, the Byzantine text and the Textus Receptus but not in P75, Sinaiticus or Vaticanus; no doctrine turns on them."
   },
   {
@@ -2277,7 +2277,7 @@
    "verse": 17,
    "kind": "omission",
    "weight": "major",
-   "change": "Whole verse omitted",
+   "change": "Whole verse not in its text",
    "note": "The verse is in Sinaiticus, the Byzantine text and the Textus Receptus but not in P75, Vaticanus or Alexandrinus, and stands in different places where present; the custom is stated in Matthew 27:15 and Mark 15:6."
   },
   {
@@ -2286,7 +2286,7 @@
    "verse": 38,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"in letters of Greek, and Latin, and Hebrew\"",
+   "change": "Doesn't have \"in letters of Greek, and Latin, and Hebrew\"",
    "note": "The words are in Sinaiticus (corrected), the Byzantine text and the Textus Receptus but not in P75 or Vaticanus; John 19:20 gives the three languages in both texts."
   },
   {
@@ -2296,7 +2296,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Lord, remember me\" becomes \"Jesus, remember me\"",
-   "note": "The critical text reads Iēsou (P75, Sinaiticus, Vaticanus) where the Textus Receptus reads tō Iēsou, Kyrie; the thief's address to Jesus as Lord drops out."
+   "note": "The critical text reads Iēsou (P75, Sinaiticus, Vaticanus) where the Textus Receptus reads tō Iēsou, Kyrie. The thief still looks to Jesus as the coming King."
   },
   {
    "book": 42,
@@ -2304,7 +2304,7 @@
    "verse": 42,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and of an honeycomb\"",
+   "change": "Doesn't have \"and of an honeycomb\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in P75, Sinaiticus, Vaticanus or Alexandrinus; Jesus' eating to show his bodily resurrection stands in both."
   },
   {
@@ -2313,7 +2313,7 @@
    "verse": 53,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"praising and\" and the closing \"Amen\"",
+   "change": "Doesn't have \"praising and\" and the closing \"Amen\"",
    "note": "The critical text follows P75, Sinaiticus and Vaticanus; the Textus Receptus has the fuller wording found in Alexandrinus and the Byzantine text."
   },
   {
@@ -2332,7 +2332,7 @@
    "kind": "deity",
    "weight": "major",
    "change": "\"the only begotten Son\" becomes \"the only God\"",
-   "note": "The critical text reads monogenēs theos (P66, P75, Sinaiticus, Vaticanus) where the Textus Receptus reads ho monogenēs huios (Alexandrinus, Byzantine text). The ESV reading calls the Son God; \"Son\" and \"begotten\" drop out."
+   "note": "The critical text reads monogenēs theos (P66, P75, Sinaiticus, Vaticanus) where the Textus Receptus reads ho monogenēs huios (Alexandrinus, Byzantine text). The ESV calls the Son God; the KJV calls him the only begotten Son, and Hebrews 1:5 also speaks of him as begotten."
   },
   {
    "book": 43,
@@ -2340,7 +2340,7 @@
    "verse": 13,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"which is in heaven\"",
+   "change": "Doesn't have \"which is in heaven\"",
    "note": "The phrase is in Alexandrinus, the Byzantine text, Latin and the Textus Receptus but not in P66, P75, Sinaiticus or Vaticanus; it speaks of the Son being in heaven while on earth, an omnipresence the shorter text doesn't state."
   },
   {
@@ -2385,7 +2385,7 @@
    "verse": 42,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"the Christ\"",
+   "change": "Doesn't have \"the Christ\"",
    "note": "Ho Christos is in the Byzantine text and the Textus Receptus but not in P66, P75, Sinaiticus or Vaticanus; Jesus is still called \"the Savior of the world\", and verses 25-26 and 29 speak of him as the Messiah."
   },
   {
@@ -2394,7 +2394,7 @@
    "verse": 3,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"waiting for the moving of the water\"",
+   "change": "Doesn't have \"waiting for the moving of the water\"",
    "note": "The clause, with verse 4, is in Alexandrinus (in part), the Byzantine text and the Textus Receptus but not in P66, P75, Sinaiticus or Vaticanus; verse 7 still refers to the stirring of the water."
   },
   {
@@ -2403,7 +2403,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "major",
-   "change": "Whole verse omitted (the angel troubling the water)",
+   "change": "Whole verse not in its text (the angel troubling the water)",
    "note": "The verse is in Alexandrinus, the Byzantine text and the Textus Receptus but not in P66, P75, Sinaiticus or Vaticanus; the ESV gives it in a footnote."
   },
   {
@@ -2421,7 +2421,7 @@
    "verse": 30,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"the Father\" from \"him who sent me\"",
+   "change": "Doesn't have \"the Father\" from \"him who sent me\"",
    "note": "Patros is in the Byzantine text and the Textus Receptus but not in P66, P75, Sinaiticus or Vaticanus; the sender is the Father throughout the passage."
   },
   {
@@ -2439,7 +2439,7 @@
    "verse": 47,
    "kind": "salvation",
    "weight": "major",
-   "change": "Omits \"on me\": \"whoever believes has eternal life\"",
+   "change": "Doesn't have \"on me\": \"whoever believes has eternal life\"",
    "note": "Eis eme is in Alexandrinus, the Byzantine text and the Textus Receptus but not in P66, P75, Sinaiticus or Vaticanus; faith in Christ as its object is stated in verses 35 and 40 in both texts."
   },
   {
@@ -2520,7 +2520,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed; omits \"as though he heard them not\"",
+   "change": "Bracketed; doesn't have \"as though he heard them not\"",
    "note": "Part of the passage the ESV encloses in double brackets, as absent from P66, P75, Sinaiticus and Vaticanus. The closing phrase is in some later manuscripts behind the Textus Receptus but not in most copies of the passage."
   },
   {
@@ -2547,7 +2547,7 @@
    "verse": 9,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed; omits \"convicted by their own conscience\"",
+   "change": "Bracketed; doesn't have \"convicted by their own conscience\"",
    "note": "Part of the passage the ESV encloses in double brackets, as absent from P66, P75, Sinaiticus and Vaticanus. The phrase about conscience is in the Textus Receptus and some manuscripts but not in D or most copies of the passage."
   },
   {
@@ -2556,7 +2556,7 @@
    "verse": 10,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"saw none but the woman\" and \"those thine accusers\"",
+   "change": "Doesn't have \"saw none but the woman\" and \"those thine accusers\"",
    "note": "The verse is in the passage on the adulterous woman (7:53-8:11), which the ESV brackets as absent from the earliest manuscripts; within it the critical text follows a shorter form than the Textus Receptus."
   },
   {
@@ -2574,7 +2574,7 @@
    "verse": 29,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"the Father\": \"He has not left me alone\"",
+   "change": "Doesn't have \"the Father\": \"He has not left me alone\"",
    "note": "Ho patēr is in the Byzantine text and the Textus Receptus but not in P66, P75, Sinaiticus or Vaticanus; the one who sent him is the Father throughout."
   },
   {
@@ -2583,7 +2583,7 @@
    "verse": 59,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"going through the midst of them, and so passed by\"",
+   "change": "Doesn't have \"going through the midst of them, and so passed by\"",
    "note": "The words are in Alexandrinus, the Byzantine text and the Textus Receptus but not in P66, P75, Sinaiticus (first hand) or Vaticanus; similar words stand in Luke 4:30 and John 9:1."
   },
   {
@@ -2610,7 +2610,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Simon's son\"",
+   "change": "Doesn't have \"Simon's son\"",
    "note": "Simōnos is in Alexandrinus, the Byzantine text and the Textus Receptus but not in P66, P75, Sinaiticus or Vaticanus; John 6:71 and 13:26 still call Judas son of Simon."
   },
   {
@@ -2628,7 +2628,7 @@
    "verse": 16,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"because I go to the Father\"",
+   "change": "Doesn't have \"because I go to the Father\"",
    "note": "The clause is in Alexandrinus, the Byzantine text and the Textus Receptus but not in P5, P66, Sinaiticus or Vaticanus; the disciples quote it in verse 17 in both texts."
   },
   {
@@ -2637,7 +2637,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "The Amen is in later manuscripts and the Textus Receptus but not in Sinaiticus (first hand), Alexandrinus or Vaticanus; it is a liturgical close with no change of meaning."
   },
   {
@@ -2647,7 +2647,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"hell\" becomes \"Hades\"",
-   "note": "The Greek is hadēs in both texts, quoting Psalm 16:10 (Hebrew sheol); Hades rather than hell is a translation choice."
+   "note": "The Greek is hadēs in both texts, quoting Psalm 16:10 (Hebrew sheol), and means the realm of the dead. The KJV has \"hell\"; the ESV keeps the Greek word."
   },
   {
    "book": 44,
@@ -2655,7 +2655,7 @@
    "verse": 30,
    "kind": "prophecy",
    "weight": "major",
-   "change": "Omits \"according to the flesh, he would raise up Christ\"",
+   "change": "Doesn't have \"according to the flesh, he would raise up Christ\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Alexandrinus or Vaticanus; the ESV reads only \"set one of his descendants on his throne\", and verse 31 still names the Christ."
   },
   {
@@ -2664,7 +2664,7 @@
    "verse": 31,
    "kind": "judgment",
    "weight": "minor",
-   "change": "Omits \"his soul\"; \"hell\" becomes \"Hades\"",
+   "change": "Doesn't have \"his soul\"; \"hell\" becomes \"Hades\"",
    "note": "Hē psychē autou is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Alexandrinus or Vaticanus; hadēs is rendered Hades, a translation choice."
   },
   {
@@ -2683,7 +2683,7 @@
    "kind": "deity",
    "weight": "major",
    "change": "\"his Son Jesus\" becomes \"his servant Jesus\"",
-   "note": "The Greek pais is the same in both texts and can mean child or servant; the ESV reads it as the Servant of Isaiah 52-53, a translation choice that loses the title Son here."
+   "note": "The Greek pais is the same in both texts and can mean child or servant. The KJV has \"Son\"; the ESV has \"servant\", as in Isaiah 52-53. Acts 9:20 calls Jesus the Son of God."
   },
   {
    "book": 44,
@@ -2700,7 +2700,7 @@
    "verse": 24,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"thou art God\"",
+   "change": "Doesn't have \"thou art God\"",
    "note": "Ho theos is in the Byzantine text and the Textus Receptus but not in P74, Sinaiticus, Alexandrinus or Vaticanus; the prayer still addresses God as Sovereign Lord and Creator."
   },
   {
@@ -2718,7 +2718,7 @@
    "verse": 30,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"of the Lord\" after \"angel\"",
+   "change": "Doesn't have \"of the Lord\" after \"angel\"",
    "note": "Kyriou is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Alexandrinus or Vaticanus; verse 31 names the voice of the Lord in both."
   },
   {
@@ -2727,7 +2727,7 @@
    "verse": 37,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"the Lord your\" and \"him shall ye hear\"",
+   "change": "Doesn't have \"the Lord your\" and \"him shall ye hear\"",
    "note": "Both are in later manuscripts and the Textus Receptus but not in Sinaiticus, Alexandrinus or Vaticanus; they match Deuteronomy 18:15 and Acts 3:22, where both texts have them."
   },
   {
@@ -2745,7 +2745,7 @@
    "verse": 37,
    "kind": "salvation",
    "weight": "major",
-   "change": "Whole verse omitted (the eunuch's confession of faith)",
+   "change": "Whole verse not in its text (the eunuch's confession of faith)",
    "note": "The verse is in the Textus Receptus, Irenaeus and some Western witnesses but not in P45, P74, Sinaiticus, Alexandrinus, Vaticanus or most Greek manuscripts; the ESV gives it in a footnote."
   },
   {
@@ -2754,7 +2754,7 @@
    "verse": 5,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"it is hard for thee to kick against the pricks\"",
+   "change": "Doesn't have \"it is hard for thee to kick against the pricks\"",
    "note": "The words are in the Textus Receptus and Latin witnesses but in almost no Greek manuscripts of chapter 9; Acts 26:14 has them in both texts."
   },
   {
@@ -2763,7 +2763,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits Saul's trembling question \"Lord, what wilt thou have me to do?\"",
+   "change": "Doesn't have Saul's trembling question \"Lord, what wilt thou have me to do?\"",
    "note": "The words are in the Textus Receptus and Latin witnesses but in no Greek manuscript of this verse; Acts 22:10 has Paul's question in both texts."
   },
   {
@@ -2781,7 +2781,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"he shall tell thee what thou oughtest to do\"",
+   "change": "Doesn't have \"he shall tell thee what thou oughtest to do\"",
    "note": "The clause is in a few late manuscripts and the Textus Receptus but not in the great majority of Greek witnesses; similar words stand in Acts 11:14."
   },
   {
@@ -2790,7 +2790,7 @@
    "verse": 30,
    "kind": "other",
    "weight": "major",
-   "change": "Omits \"fasting\"; Cornelius was only praying",
+   "change": "Doesn't have \"fasting\"; Cornelius was only praying",
    "note": "Nēsteuōn is in P50, Alexandrinus (corrected), the Byzantine text and the Textus Receptus but not in P74, Sinaiticus, Alexandrinus (first hand) or Vaticanus."
   },
   {
@@ -2818,7 +2818,7 @@
    "kind": "salvation",
    "weight": "minor",
    "change": "\"justified\" becomes \"freed\"",
-   "note": "The Greek dikaioō is the same in both texts; the ESV renders it \"freed\" here (with \"justified\" in a footnote), a translation choice that hides the term justification."
+   "note": "The Greek dikaioō is the same in both texts. The KJV has \"justified\"; the ESV has \"freed\" here, with \"justified\" in a footnote. Romans 5:1 states justification by faith."
   },
   {
    "book": 44,
@@ -2844,7 +2844,7 @@
    "verse": 18,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"Known unto God are all his works\"",
+   "change": "Doesn't have \"Known unto God are all his works\"",
    "note": "The critical text reads only gnōsta ap' aiōnos (Sinaiticus, Vaticanus), joined to the quotation of Amos; the Textus Receptus follows later manuscripts with God's foreknowledge of all his works."
   },
   {
@@ -2853,7 +2853,7 @@
    "verse": 34,
    "kind": "omission",
    "weight": "major",
-   "change": "Whole verse omitted",
+   "change": "Whole verse not in its text",
    "note": "The verse is in Codex Bezae, some later manuscripts and the Textus Receptus but not in P74, Sinaiticus, Alexandrinus, Vaticanus or the Byzantine majority; it explains Silas being at hand in verse 40."
   },
   {
@@ -2916,7 +2916,7 @@
    "verse": 21,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"I must by all means keep this feast\" in Jerusalem",
+   "change": "Doesn't have \"I must by all means keep this feast\" in Jerusalem",
    "note": "The clause is in the Byzantine majority and the Textus Receptus but not in Sinaiticus, Vaticanus or Alexandrinus; the ESV follows the latter. Paul's trip to Jerusalem is still implied in 18:22."
   },
   {
@@ -2944,7 +2944,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Word of the Lord Jesus\" becomes \"word of the Lord\"",
-   "note": "The Textus Receptus adds Iēsou; the early manuscripts and most witnesses lack it. The title Lord is kept."
+   "note": "Iēsou is in the Textus Receptus but not in the early manuscripts or most witnesses. Both have the title Lord."
   },
   {
    "book": 44,
@@ -2962,7 +2962,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "\"Kingdom of God\" becomes \"the kingdom\"",
-   "note": "The Textus Receptus adds tou theou; Sinaiticus, Vaticanus and others read only \"the kingdom\". Which kingdom is meant is plain from the context."
+   "note": "The Textus Receptus has tou theou; Sinaiticus, Vaticanus and others read \"the kingdom\". Which kingdom is meant is plain from the context."
   },
   {
    "book": 44,
@@ -2979,7 +2979,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"that they observe no such thing, save only\"",
+   "change": "Doesn't have \"that they observe no such thing, save only\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in the early Alexandrian manuscripts. The decree's requirements themselves are unchanged."
   },
   {
@@ -2997,7 +2997,7 @@
    "verse": 9,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"let us not fight against God\"",
+   "change": "Doesn't have \"let us not fight against God\"",
    "note": "The clause is in later Byzantine manuscripts and the Textus Receptus but not in the early uncials; the ESV ends with the question. A similar warning is in Gamaliel's words in 5:39."
   },
   {
@@ -3006,7 +3006,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"and would have judged according to our law\"",
+   "change": "Doesn't have \"and would have judged according to our law\"",
    "note": "24:6b-8a is in the Textus Receptus and some later manuscripts but not in the early Alexandrian witnesses or the majority; the ESV gives it in a footnote."
   },
   {
@@ -3015,7 +3015,7 @@
    "verse": 7,
    "kind": "omission",
    "weight": "major",
-   "change": "Verse omitted",
+   "change": "Verse not in its text",
    "note": "Part of 24:6b-8a, absent from the early Alexandrian manuscripts and most Byzantine ones but printed in the Textus Receptus. Lysias's rescue of Paul is still told in 21:31-36 and 23:27."
   },
   {
@@ -3024,7 +3024,7 @@
    "verse": 16,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits centurion handing prisoners to \"the captain of the guard\"",
+   "change": "Doesn't have centurion handing prisoners to \"the captain of the guard\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or Alexandrinus. It is a historical detail with no doctrine attached."
   },
   {
@@ -3033,7 +3033,7 @@
    "verse": 29,
    "kind": "omission",
    "weight": "major",
-   "change": "Verse omitted",
+   "change": "Verse not in its text",
    "note": "The verse is in the Byzantine majority and the Textus Receptus but not in the early Alexandrian manuscripts; the ESV gives it in a footnote. The Jews' disagreement is still told in 28:24-25."
   },
   {
@@ -3043,7 +3043,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Gospel of Christ\" becomes \"the gospel\"",
-   "note": "The Textus Receptus adds tou Christou; the early manuscripts lack it. Romans 1:9 still calls it the gospel of God's Son."
+   "note": "Tou Christou is in the Textus Receptus but not in the early manuscripts. Romans 1:9 still calls it the gospel of God's Son."
   },
   {
    "book": 45,
@@ -3060,8 +3060,8 @@
    "verse": 11,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"our Lord\" after Christ Jesus",
-   "note": "The Textus Receptus adds tō kyriō hēmōn; the early Alexandrian manuscripts lack it. The same title closes the chapter in 6:23."
+   "change": "Doesn't have \"our Lord\" after Christ Jesus",
+   "note": "Tō kyriō hēmōn is in the Textus Receptus but not in the early Alexandrian manuscripts. The same title closes the chapter in 6:23."
   },
   {
    "book": 45,
@@ -3069,7 +3069,7 @@
    "verse": 1,
    "kind": "salvation",
    "weight": "major",
-   "change": "Omits \"who walk not after the flesh, but after the Spirit\"",
+   "change": "Doesn't have \"who walk not after the flesh, but after the Spirit\"",
    "note": "The clause is in the Textus Receptus and later manuscripts but not in Sinaiticus or Vaticanus; it appears to come from 8:4, where every version still has it. Without it, the verse states freedom from condemnation without a condition."
   },
   {
@@ -3078,7 +3078,7 @@
    "verse": 28,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"cut it short in righteousness\" and \"short work\" wording",
+   "change": "Doesn't have \"cut it short in righteousness\" and \"short work\" wording",
    "note": "The Textus Receptus has the longer quotation of Isaiah 10:22-23 from the Septuagint; the early manuscripts have a shorter form. The sense of swift judgment remains."
   },
   {
@@ -3096,7 +3096,7 @@
    "verse": 6,
    "kind": "salvation",
    "weight": "major",
-   "change": "Omits second half, \"if it be of works\" clause",
+   "change": "Doesn't have second half, \"if it be of works\" clause",
    "note": "The second half is in the Byzantine text and the Textus Receptus but not in the early Alexandrian manuscripts. The contrast of grace and works is still made in the first half and in 4:4-5."
   },
   {
@@ -3123,7 +3123,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"he that regardeth not the day\" clause",
+   "change": "Doesn't have \"he that regardeth not the day\" clause",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in the early Alexandrian manuscripts. The principle is the same with or without it."
   },
   {
@@ -3142,7 +3142,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Jesus Christ\" becomes \"Christ\"",
-   "note": "The Textus Receptus adds Iēsoun; the early manuscripts lack it."
+   "note": "Iēsoun is in the Textus Receptus but not in the early manuscripts."
   },
   {
    "book": 45,
@@ -3151,7 +3151,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Lord Jesus Christ\" becomes \"Lord Christ\"",
-   "note": "The Textus Receptus adds Iēsou; the early manuscripts lack it. The title Lord is kept."
+   "note": "Iēsou is in the Textus Receptus but not in the early manuscripts. Both have the title Lord."
   },
   {
    "book": 45,
@@ -3159,7 +3159,7 @@
    "verse": 20,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "The Textus Receptus ends with amēn; the early manuscripts do not."
   },
   {
@@ -3168,7 +3168,7 @@
    "verse": 24,
    "kind": "omission",
    "weight": "major",
-   "change": "Verse omitted",
+   "change": "Verse not in its text",
    "note": "The benediction is in the Byzantine text and the Textus Receptus but not in the early Alexandrian manuscripts; the ESV gives it in a footnote. The same benediction stands in 16:20."
   },
   {
@@ -3177,7 +3177,7 @@
    "verse": 27,
    "kind": "other",
    "weight": "minor",
-   "change": "Omits subscription \"Written to the Romans from Corinthus\"",
+   "change": "Doesn't have subscription \"Written to the Romans from Corinthus\"",
    "note": "The subscription is a later scribal note found in late Greek manuscripts and printed in the Textus Receptus and KJV, not part of Paul's letter; the ESV prints only the doxology."
   },
   {
@@ -3187,7 +3187,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"The Holy Ghost\" becomes \"the Spirit\"",
-   "note": "The Textus Receptus adds hagiou (Holy); the early manuscripts lack it. The Spirit meant is plain from 2:10-12."
+   "note": "Hagiou (Holy) is in the Textus Receptus but not in the early manuscripts. The Holy Spirit is plainly meant, as 2:10-12 shows."
   },
   {
    "book": 46,
@@ -3196,7 +3196,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Twice \"Lord Jesus Christ\" becomes \"Lord Jesus\"",
-   "note": "The Textus Receptus adds Christou (and hēmōn) in both places; several early manuscripts lack them."
+   "note": "Christou (and hēmōn) is in the Textus Receptus in both places but not in several early manuscripts."
   },
   {
    "book": 46,
@@ -3205,7 +3205,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Day of the Lord Jesus\" becomes \"day of the Lord\"",
-   "note": "The Textus Receptus adds Iēsou; Vaticanus and some other early witnesses lack it. The same day is meant."
+   "note": "Iēsou is in the Textus Receptus but not in Vaticanus and some other early witnesses. The same day is meant."
   },
   {
    "book": 46,
@@ -3213,7 +3213,7 @@
    "verse": 20,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and in your spirit, which are God's\"",
+   "change": "Doesn't have \"and in your spirit, which are God's\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in the early Alexandrian manuscripts. The verse keeps the call to glorify God in the body."
   },
   {
@@ -3222,7 +3222,7 @@
    "verse": 5,
    "kind": "other",
    "weight": "minor",
-   "change": "Omits \"fasting\"",
+   "change": "Doesn't have \"fasting\"",
    "note": "The Textus Receptus reads \"fasting and prayer\"; the early manuscripts have only \"prayer\". Fasting as a practice is still taught in Matthew 6:16-18."
   },
   {
@@ -3231,7 +3231,7 @@
    "verse": 34,
    "kind": "other",
    "weight": "minor",
-   "change": "Omits \"There is difference also between a wife and a virgin\"",
+   "change": "Doesn't have \"There is difference also between a wife and a virgin\"",
    "note": "The Textus Receptus reads memeristai as a contrast of wife and virgin; the critical text joins it to 7:33 as the man's divided interests. The sense of the verse changes accordingly."
   },
   {
@@ -3259,7 +3259,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Jesus Christ our Lord\" becomes \"Jesus our Lord\"",
-   "note": "The Textus Receptus adds Christon; the early manuscripts lack it. The ESV also follows their order, putting \"free\" before \"apostle\"."
+   "note": "Christon is in the Textus Receptus but not in the early manuscripts. The ESV also follows their order, putting \"free\" before \"apostle\"."
   },
   {
    "book": 46,
@@ -3268,7 +3268,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Gospel of Christ\" becomes \"the gospel\"",
-   "note": "The Textus Receptus adds tou Christou; the early manuscripts lack it."
+   "note": "Tou Christou is in the Textus Receptus but not in the early manuscripts."
   },
   {
    "book": 46,
@@ -3276,7 +3276,7 @@
    "verse": 28,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"for the earth is the Lord's, and the fulness thereof\"",
+   "change": "Doesn't have \"for the earth is the Lord's, and the fulness thereof\"",
    "note": "The Textus Receptus repeats the quotation of Psalm 24:1 from 10:26; the early manuscripts do not. It still stands in 10:26."
   },
   {
@@ -3285,7 +3285,7 @@
    "verse": 24,
    "kind": "atonement",
    "weight": "minor",
-   "change": "Omits \"Take, eat\" and \"broken\"",
+   "change": "Doesn't have \"Take, eat\" and \"broken\"",
    "note": "Both are in the Byzantine majority and the Textus Receptus but not in P46, Sinaiticus, A, B or C. The body given for believers is still stated (\"which is for you\"), and Luke 22:19 has \"given for you\"."
   },
   {
@@ -3294,7 +3294,7 @@
    "verse": 29,
    "kind": "other",
    "weight": "minor",
-   "change": "Omits \"unworthily\" and \"Lord's\" before body",
+   "change": "Doesn't have \"unworthily\" and \"Lord's\" before body",
    "note": "The Textus Receptus reads anaxiōs and tou kyriou; Sinaiticus, Alexandrinus and Vaticanus lack both. Eating \"in an unworthy manner\" is still warned against in 11:27."
   },
   {
@@ -3303,8 +3303,8 @@
    "verse": 47,
    "kind": "deity",
    "weight": "major",
-   "change": "\"The second man is the Lord from heaven\" loses \"the Lord\"",
-   "note": "The Textus Receptus reads ho kyrios; the early Alexandrian and Western manuscripts lack it. The KJV reading names the heavenly man as Lord; his heavenly origin is kept in both."
+   "change": "Doesn't have \"the Lord\" in \"The second man is the Lord from heaven\"",
+   "note": "Ho kyrios is in the Textus Receptus but not in the early Alexandrian and Western manuscripts. The KJV names the heavenly man as Lord, as 8:6 also does; both say he is from heaven."
   },
   {
    "book": 46,
@@ -3313,7 +3313,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Lord Jesus Christ\" becomes \"the Lord\"",
-   "note": "The Textus Receptus adds Iēsoun Christon; the early manuscripts lack it. The ESV also translates Anathema Maranatha."
+   "note": "Iēsoun Christon is in the Textus Receptus but not in the early manuscripts. The ESV also translates Anathema Maranatha."
   },
   {
    "book": 46,
@@ -3322,7 +3322,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Our Lord Jesus Christ\" becomes \"the Lord Jesus\"",
-   "note": "The Textus Receptus adds Christou, which Sinaiticus and Vaticanus lack. The KJV's \"our\" translates the Greek article, not a separate word, so \"the Lord\" is only a different rendering."
+   "note": "Christou is in the Textus Receptus but not in Sinaiticus or Vaticanus. The KJV's \"our\" translates the Greek article, which the ESV renders \"the\"."
   },
   {
    "book": 46,
@@ -3330,7 +3330,7 @@
    "verse": 24,
    "kind": "other",
    "weight": "minor",
-   "change": "Omits subscription \"written from Philippi\"",
+   "change": "Doesn't have subscription \"written from Philippi\"",
    "note": "The subscription is a later scribal note printed in KJV editions, not part of the letter in the Greek text."
   },
   {
@@ -3349,7 +3349,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"The Lord Jesus\" becomes \"Jesus\"",
-   "note": "The Textus Receptus adds kyriou; the early manuscripts lack it."
+   "note": "Kyriou is in the Textus Receptus but not in the early manuscripts. Verse 5 calls him Christ Jesus the Lord."
   },
   {
    "book": 47,
@@ -3358,7 +3358,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Jesus Christ\" becomes \"Christ\"",
-   "note": "The Textus Receptus adds Iēsou; the early manuscripts lack it."
+   "note": "Iēsou is in the Textus Receptus but not in the early manuscripts."
   },
   {
    "book": 47,
@@ -3375,8 +3375,8 @@
    "verse": 4,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"that we would receive the gift, and take upon us\"",
-   "note": "The Textus Receptus adds dexasthai hēmas; the early manuscripts lack it, and the ESV reads the Macedonians as asking to take part."
+   "change": "Doesn't have \"that we would receive the gift, and take upon us\"",
+   "note": "Dexasthai hēmas is in the Textus Receptus but not in the early manuscripts; the ESV reads the Macedonians as asking to take part."
   },
   {
    "book": 47,
@@ -3385,7 +3385,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Our Lord Jesus Christ\" becomes \"the Lord Jesus\"",
-   "note": "The Textus Receptus adds hēmōn and Christou; the early manuscripts lack them."
+   "note": "Hēmōn and Christou are in the Textus Receptus but not in the early manuscripts."
   },
   {
    "book": 47,
@@ -3393,7 +3393,7 @@
    "verse": 14,
    "kind": "other",
    "weight": "minor",
-   "change": "Omits \"Amen\" and subscription \"written from Philippi\"",
+   "change": "Doesn't have \"Amen\" and subscription \"written from Philippi\"",
    "note": "The Textus Receptus ends with amēn, which the early manuscripts lack; the subscription is a later scribal note, not part of the Greek text."
   },
   {
@@ -3411,8 +3411,8 @@
    "verse": 17,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"in Christ\" after confirmed of God",
-   "note": "The Textus Receptus adds eis Christon; the early manuscripts lack it. The promise's link to Christ is still made in 3:16."
+   "change": "Doesn't have \"in Christ\" after confirmed of God",
+   "note": "Eis Christon is in the Textus Receptus but not in the early manuscripts. The promise's link to Christ is also made in 3:16."
   },
   {
    "book": 48,
@@ -3429,7 +3429,7 @@
    "verse": 15,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"in Christ Jesus\"",
+   "change": "Doesn't have \"in Christ Jesus\"",
    "note": "The Textus Receptus opens with en Christō Iēsou; P46 and Vaticanus lack it. The same saying with \"in Christ Jesus\" stands in 5:6."
   },
   {
@@ -3439,7 +3439,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"The Lord Jesus\" becomes \"Jesus\"",
-   "note": "The Textus Receptus adds kyriou; the early manuscripts lack it."
+   "note": "Kyriou is in the Textus Receptus but not in the early manuscripts. Verse 5 calls him Christ Jesus the Lord."
   },
   {
    "book": 48,
@@ -3447,7 +3447,7 @@
    "verse": 18,
    "kind": "other",
    "weight": "minor",
-   "change": "Omits subscription \"To the Galatians written from Rome\"",
+   "change": "Doesn't have subscription \"To the Galatians written from Rome\"",
    "note": "The subscription is a later scribal note printed in KJV editions, not part of the letter in the Greek text."
   },
   {
@@ -3456,8 +3456,8 @@
    "verse": 9,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"by Jesus Christ\" after created all things",
-   "note": "The Textus Receptus adds dia Iēsou Christou; the early manuscripts lack it and read oikonomia (plan) for koinōnia (fellowship). Creation through Christ is still stated in Colossians 1:16 and John 1:3."
+   "change": "Doesn't have \"by Jesus Christ\" after created all things",
+   "note": "Dia Iēsou Christou is in the Textus Receptus but not in the early manuscripts, which also read oikonomia (plan) for koinōnia (fellowship). Creation through Christ is taught in Colossians 1:16 and John 1:3."
   },
   {
    "book": 49,
@@ -3465,7 +3465,7 @@
    "verse": 14,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"of our Lord Jesus Christ\" after the Father",
+   "change": "Doesn't have \"of our Lord Jesus Christ\" after the Father",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in P46, Sinaiticus or Vaticanus. The Father is still named; the Son's relation to him is stated in 1:3."
   },
   {
@@ -3501,7 +3501,7 @@
    "verse": 30,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"of his flesh, and of his bones\"",
+   "change": "Doesn't have \"of his flesh, and of his bones\"",
    "note": "The words, echoing Genesis 2:23, are in the Byzantine text and the Textus Receptus but not in P46, Sinaiticus or Vaticanus. The union of Christ and the church is still stated."
   },
   {
@@ -3510,7 +3510,7 @@
    "verse": 24,
    "kind": "other",
    "weight": "minor",
-   "change": "Omits \"Amen\" and subscription \"written from Rome, by Tychicus\"",
+   "change": "Doesn't have \"Amen\" and subscription \"written from Rome, by Tychicus\"",
    "note": "The Textus Receptus ends with amēn, which the early manuscripts lack; the subscription is a later scribal note. \"In sincerity\" and \"incorruptible\" both render en aphtharsia."
   },
   {
@@ -3528,7 +3528,7 @@
    "verse": 16,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"let us walk by the same rule... same thing\"",
+   "change": "Doesn't have \"let us walk by the same rule... same thing\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in P46, Sinaiticus or Vaticanus. The call to hold to what has been reached remains."
   },
   {
@@ -3538,7 +3538,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Through Christ\" becomes \"through him\"",
-   "note": "The Textus Receptus adds Christō; the early manuscripts lack it. Christ is plainly the one meant, as in 4:19."
+   "note": "Christō is in the Textus Receptus but not in the early manuscripts. Christ is plainly the one meant, as in 4:19."
   },
   {
    "book": 50,
@@ -3546,8 +3546,8 @@
    "verse": 23,
    "kind": "other",
    "weight": "minor",
-   "change": "\"With you all. Amen\" becomes \"with your spirit\"; subscription omitted",
-   "note": "The Textus Receptus reads pantōn hymōn and amēn; the early manuscripts read tou pneumatos hymōn. The subscription is a later scribal note."
+   "change": "\"With you all. Amen\" becomes \"with your spirit\"; doesn't have the subscription",
+   "note": "The Textus Receptus reads pantōn hymōn and amēn; the early manuscripts read tou pneumatos hymōn. The subscription is a copyist's note."
   },
   {
    "book": 51,
@@ -3555,7 +3555,7 @@
    "verse": 2,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"and the Lord Jesus Christ\" from the greeting",
+   "change": "Doesn't have \"and the Lord Jesus Christ\" from the greeting",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in Vaticanus and other early witnesses. Paul's other greetings still join the Father and the Son."
   },
   {
@@ -3564,7 +3564,7 @@
    "verse": 14,
    "kind": "atonement",
    "weight": "major",
-   "change": "Omits \"through his blood\"",
+   "change": "Doesn't have \"through his blood\"",
    "note": "The phrase is in some later manuscripts and the Textus Receptus but not in the early manuscripts or the Byzantine majority; it likely comes from Ephesians 1:7, where every version has it. Peace through his blood is still stated in 1:20."
   },
   {
@@ -3574,7 +3574,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"In Christ Jesus\" becomes \"in Christ\"",
-   "note": "The Textus Receptus adds Iēsou; the early manuscripts lack it."
+   "note": "Iēsou is in the Textus Receptus but not in the early manuscripts."
   },
   {
    "book": 51,
@@ -3582,7 +3582,7 @@
    "verse": 2,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"and of the Father\"; mystery of God \"which is Christ\"",
+   "change": "Doesn't have \"and of the Father\"; mystery of God \"which is Christ\"",
    "note": "The Textus Receptus has the longer phrase; P46 and Vaticanus read tou theou, Christou. The ESV reading identifies Christ as God's mystery."
   },
   {
@@ -3627,7 +3627,7 @@
    "verse": 18,
    "kind": "other",
    "weight": "minor",
-   "change": "Omits \"Amen\" and subscription \"Written from Rome\"",
+   "change": "Doesn't have \"Amen\" and subscription \"Written from Rome\"",
    "note": "The Textus Receptus ends with amēn, which the early manuscripts lack; the subscription is a later scribal note, not part of the Greek text."
   },
   {
@@ -3636,7 +3636,7 @@
    "verse": 1,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"from God our Father, and the Lord Jesus Christ\"",
+   "change": "Doesn't have \"from God our Father, and the Lord Jesus Christ\"",
    "note": "The words are in the Textus Receptus and many later manuscripts but not in Vaticanus and other early witnesses. God the Father and the Lord Jesus Christ are still named earlier in the verse."
   },
   {
@@ -3646,7 +3646,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Our Lord Jesus Christ\" becomes \"our Lord Jesus\"",
-   "note": "The Textus Receptus adds Christou; the early manuscripts lack it."
+   "note": "Christou is in the Textus Receptus but not in the early manuscripts."
   },
   {
    "book": 52,
@@ -3654,7 +3654,7 @@
    "verse": 11,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Christ\" after \"Lord Jesus\"",
+   "change": "Doesn't have \"Christ\" after \"Lord Jesus\"",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter. Christ's title is used throughout the letter."
   },
   {
@@ -3663,7 +3663,7 @@
    "verse": 13,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Christ\" from \"our Lord Jesus Christ\"",
+   "change": "Doesn't have \"Christ\" from \"our Lord Jesus Christ\"",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter. The coming of Christ is still plainly the subject."
   },
   {
@@ -3672,7 +3672,7 @@
    "verse": 28,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits closing \"Amen\" and the subscription",
+   "change": "Doesn't have closing \"Amen\" and the subscription",
    "note": "The subscription is a later scribal note printed in some Textus Receptus editions, not part of the letter; the closing \"Amen\" is in the Byzantine text but absent from several early witnesses."
   },
   {
@@ -3681,7 +3681,7 @@
    "verse": 8,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Christ\" from \"gospel of our Lord Jesus\"",
+   "change": "Doesn't have \"Christ\" from \"gospel of our Lord Jesus\"",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter. The title appears again in 1:12."
   },
   {
@@ -3690,7 +3690,7 @@
    "verse": 12,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Christ\" in first \"Lord Jesus Christ\"",
+   "change": "Doesn't have \"Christ\" in first \"Lord Jesus Christ\"",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter. The full title is kept at the end of the verse."
   },
   {
@@ -3708,7 +3708,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"as God\" before \"sitteth in the temple\"",
+   "change": "Doesn't have \"as God\" before \"sitteth in the temple\"",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter. The claim to be God is still stated at the verse's end."
   },
   {
@@ -3717,8 +3717,8 @@
    "verse": 8,
    "kind": "deity",
    "weight": "minor",
-   "change": "Adds \"Jesus\" to \"the Lord\"",
-   "note": "Sinaiticus, Alexandrinus and others read \"Lord Jesus\"; the Textus Receptus has \"Lord\" only. The ESV makes the referent explicit."
+   "change": "\"the Lord\" becomes \"the Lord Jesus\"",
+   "note": "Sinaiticus, Alexandrinus and others read \"Lord Jesus\"; the Textus Receptus has \"Lord\". The same Lord is meant."
   },
   {
    "book": 53,
@@ -3735,7 +3735,7 @@
    "verse": 18,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits closing \"Amen\" and the subscription",
+   "change": "Doesn't have closing \"Amen\" and the subscription",
    "note": "The subscription is a later scribal note printed in some Textus Receptus editions, not part of the letter; the closing \"Amen\" is in the Byzantine text but absent from several early witnesses."
   },
   {
@@ -3745,7 +3745,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Lord Jesus Christ\" becomes \"Christ Jesus\"",
-   "note": "The Textus Receptus reads kyriou Iēsou Christou; the critical text reads Christou Iēsou. \"Lord\" is dropped from the title here."
+   "note": "The Textus Receptus reads kyriou Iēsou Christou; the critical text reads Christou Iēsou. The next verse calls him our Lord."
   },
   {
    "book": 54,
@@ -3753,7 +3753,7 @@
    "verse": 7,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"in Christ\" from \"I speak the truth\"",
+   "change": "Doesn't have \"in Christ\" from \"I speak the truth\"",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter. The oath by Christ is kept in Romans 9:1."
   },
   {
@@ -3771,7 +3771,7 @@
    "verse": 12,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"in spirit\" from the list",
+   "change": "Doesn't have \"in spirit\" from the list",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter."
   },
   {
@@ -3781,7 +3781,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"The Lord Jesus Christ\" becomes \"Christ Jesus\"",
-   "note": "The Textus Receptus reads kyriou Iēsou Christou; the critical text reads Christou Iēsou. \"Lord\" is dropped from the title."
+   "note": "The Textus Receptus reads kyriou Iēsou Christou; the critical text reads Christou Iēsou. Paul calls him Lord in 1:2."
   },
   {
    "book": 54,
@@ -3789,7 +3789,7 @@
    "verse": 5,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"from such withdraw thyself\"",
+   "change": "Doesn't have \"from such withdraw thyself\"",
    "note": "The clause is in the Byzantine majority and the Textus Receptus but not in Sinaiticus (first hand), A or D. The call to separate from false teachers is still made in 2 Timothy 3:5."
   },
   {
@@ -3798,7 +3798,7 @@
    "verse": 21,
    "kind": "omission",
    "weight": "minor",
-   "change": "\"With thee\" plural; omits \"Amen\" and subscription",
+   "change": "\"With thee\" plural; doesn't have \"Amen\" and subscription",
    "note": "The critical text reads \"with you\" (plural) and lacks \"Amen\"; the subscription is a later scribal note, not part of the letter."
   },
   {
@@ -3826,7 +3826,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"The Lord Jesus Christ\" becomes \"Christ Jesus\"",
-   "note": "The Textus Receptus reads tou kyriou Iēsou Christou and kata (\"at his appearing\"); the critical text reads Christou Iēsou and kai. \"Lord\" is dropped."
+   "note": "The Textus Receptus reads tou kyriou Iēsou Christou and kata (\"at his appearing\"); the critical text reads Christou Iēsou and kai. Paul calls him Lord in 1:2."
   },
   {
    "book": 55,
@@ -3834,7 +3834,7 @@
    "verse": 22,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Jesus Christ\", \"Amen\" and the subscription",
+   "change": "Doesn't have \"Jesus Christ\", \"Amen\" and the subscription",
    "note": "The Textus Receptus reads \"the Lord Jesus Christ\"; Sinaiticus and others have \"the Lord\" only. The subscription is a later scribal note."
   },
   {
@@ -3843,7 +3843,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"mercy\"; \"Lord Jesus Christ\" becomes \"Christ Jesus\"",
+   "change": "Doesn't have \"mercy\"; \"Lord Jesus Christ\" becomes \"Christ Jesus\"",
    "note": "The Textus Receptus reads \"grace, mercy, and peace\" and kyriou Iēsou Christou; the critical text lacks \"mercy\" and reads Christou Iēsou."
   },
   {
@@ -3852,7 +3852,7 @@
    "verse": 15,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits closing \"Amen\" and the subscription",
+   "change": "Doesn't have closing \"Amen\" and the subscription",
    "note": "The subscription is a later scribal note printed in some Textus Receptus editions, not part of the letter; the closing \"Amen\" is in the Byzantine text but absent from several early witnesses."
   },
   {
@@ -3879,7 +3879,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits closing \"Amen\" and the subscription",
+   "change": "Doesn't have closing \"Amen\" and the subscription",
    "note": "The subscription is a later scribal note printed in some Textus Receptus editions, not part of the letter; the closing \"Amen\" is in the Byzantine text but absent from several early witnesses."
   },
   {
@@ -3888,7 +3888,7 @@
    "verse": 3,
    "kind": "atonement",
    "weight": "minor",
-   "change": "Omits \"by himself\" and \"our\" from \"purged our sins\"",
+   "change": "Doesn't have \"by himself\" and \"our\" from \"purged our sins\"",
    "note": "\"By himself\" is in P46, D and the Byzantine majority but not in Sinaiticus, A or B. That Christ alone made purification is still stated in Hebrews 9:12, 26 and 10:12."
   },
   {
@@ -3906,7 +3906,7 @@
    "verse": 21,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"after the order of Melchisedec\"",
+   "change": "Doesn't have \"after the order of Melchisedec\"",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter. The phrase is still quoted from Psalm 110:4 in Hebrews 5:6 and 7:17."
   },
   {
@@ -3915,7 +3915,7 @@
    "verse": 9,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"O God\" from the quotation",
+   "change": "Doesn't have \"O God\" from the quotation",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter. The words stand in 10:7."
   },
   {
@@ -3924,7 +3924,7 @@
    "verse": 30,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"saith the Lord\"",
+   "change": "Doesn't have \"saith the Lord\"",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter. The quotation is still attributed to God by \"him who said\"."
   },
   {
@@ -3933,7 +3933,7 @@
    "verse": 34,
    "kind": "other",
    "weight": "minor",
-   "change": "\"Me in my bonds\" becomes \"those in prison\"; omits \"in heaven\"",
+   "change": "\"Me in my bonds\" becomes \"those in prison\"; doesn't have \"in heaven\"",
    "note": "The Textus Receptus reads desmois mou (\"my bonds\") and en ouranois; the critical text reads desmiois (\"prisoners\") and lacks \"in heaven\". The first bears on Pauline authorship."
   },
   {
@@ -3951,7 +3951,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits closing \"Amen\" and the subscription",
+   "change": "Doesn't have closing \"Amen\" and the subscription",
    "note": "The subscription is a later scribal note printed in some Textus Receptus editions, not part of the letter; the closing \"Amen\" is in the Byzantine text but absent from several early witnesses."
   },
   {
@@ -3978,7 +3978,7 @@
    "verse": 22,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"through the Spirit\"",
+   "change": "Doesn't have \"through the Spirit\"",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter. Sanctification by the Spirit is still stated in 1:2."
   },
   {
@@ -3987,7 +3987,7 @@
    "verse": 23,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"for ever\" of God's word",
+   "change": "Doesn't have \"for ever\" of God's word",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter. The word's enduring \"for ever\" is still stated in 1:25."
   },
   {
@@ -3996,8 +3996,8 @@
    "verse": 2,
    "kind": "salvation",
    "weight": "minor",
-   "change": "Adds \"into salvation\"",
-   "note": "The words are in P72, Sinaiticus, A, B and C but not in the Byzantine majority or the Textus Receptus. The reading can suggest salvation is grown into rather than received."
+   "change": "Has \"into salvation\"",
+   "note": "The words are in P72, Sinaiticus, A, B and C but not in the Byzantine majority or the Textus Receptus. Those who grow are already born again (1:23)."
   },
   {
    "book": 60,
@@ -4014,7 +4014,7 @@
    "verse": 1,
    "kind": "atonement",
    "weight": "minor",
-   "change": "Omits \"for us\"",
+   "change": "Doesn't have \"for us\"",
    "note": "\"For us\" is in the Byzantine majority and the Textus Receptus but not in P72, B or C. That Christ suffered for us is still stated in 1 Peter 2:21 and 3:18."
   },
   {
@@ -4023,7 +4023,7 @@
    "verse": 14,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"on their part he is evil spoken of...\" clause",
+   "change": "Doesn't have \"on their part he is evil spoken of...\" clause",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter."
   },
   {
@@ -4041,7 +4041,7 @@
    "verse": 14,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Jesus\" and closing \"Amen\"",
+   "change": "Doesn't have \"Jesus\" and closing \"Amen\"",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter."
   },
   {
@@ -4050,7 +4050,7 @@
    "verse": 17,
    "kind": "judgment",
    "weight": "minor",
-   "change": "Omits \"for ever\"; \"clouds\" becomes \"mists\"",
+   "change": "Doesn't have \"for ever\"; \"clouds\" becomes \"mists\"",
    "note": "The Textus Receptus reads eis aiōna and nephelai; the critical text lacks \"for ever\" and reads homichlai. Everlasting punishment is still stated in Jude 13."
   },
   {
@@ -4068,7 +4068,7 @@
    "verse": 3,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"Christ is come in the flesh\"",
+   "change": "Doesn't have \"Christ is come in the flesh\"",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter. The confession of Christ come in the flesh is still stated in 4:2."
   },
   {
@@ -4086,7 +4086,7 @@
    "verse": 7,
    "kind": "trinity",
    "weight": "major",
-   "change": "Omits the heavenly witnesses, the Father, Word and Holy Ghost",
+   "change": "Doesn't have the heavenly witnesses, the Father, Word and Holy Ghost",
    "note": "The Johannine Comma is in the Textus Receptus and the Latin tradition but in almost no Greek manuscript before the late Middle Ages. It is the most explicit Trinitarian statement in the KJV; the doctrine is still taught in Matthew 28:19."
   },
   {
@@ -4095,7 +4095,7 @@
    "verse": 8,
    "kind": "trinity",
    "weight": "major",
-   "change": "Omits \"in earth\" and \"in one\"",
+   "change": "Doesn't have \"in earth\" and \"in one\"",
    "note": "Part of the Johannine Comma: the Textus Receptus reads \"in earth\" to pair with 5:7's \"in heaven\"; Greek manuscripts generally lack both."
   },
   {
@@ -4104,7 +4104,7 @@
    "verse": 13,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and that ye may believe on the name\"",
+   "change": "Doesn't have \"and that ye may believe on the name\"",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter. Belief in the Son's name is still stated at the verse's start."
   },
   {
@@ -4122,7 +4122,7 @@
    "verse": 21,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits closing \"Amen\"",
+   "change": "Doesn't have closing \"Amen\"",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter."
   },
   {
@@ -4131,7 +4131,7 @@
    "verse": 3,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"the Lord\" before \"Jesus Christ\"",
+   "change": "Doesn't have \"the Lord\" before \"Jesus Christ\"",
    "note": "The Textus Receptus reads kyriou Iēsou Christou; the critical text lacks kyriou. It also reads \"with us\" for \"with you\"."
   },
   {
@@ -4140,7 +4140,7 @@
    "verse": 9,
    "kind": "deity",
    "weight": "minor",
-   "change": "\"Transgresseth\" becomes \"goes on ahead\"; omits second \"of Christ\"",
+   "change": "\"Transgresseth\" becomes \"goes on ahead\"; doesn't have second \"of Christ\"",
    "note": "The Textus Receptus reads parabainōn and repeats tou Christou; the critical text reads proagōn and lacks the repeat."
   },
   {
@@ -4149,7 +4149,7 @@
    "verse": 13,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits closing \"Amen\"",
+   "change": "Doesn't have closing \"Amen\"",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter."
   },
   {
@@ -4158,7 +4158,7 @@
    "verse": 4,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"God\"; \"only Lord\" and \"Lord Jesus\" merged",
+   "change": "Doesn't have \"God\"; \"only Lord\" and \"Lord Jesus\" merged",
    "note": "The Textus Receptus reads \"the only Lord God, and our Lord Jesus Christ\"; the critical text lacks theon, so \"only Master and Lord\" is Christ himself."
   },
   {
@@ -4176,8 +4176,8 @@
    "verse": 25,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"wise\"; adds \"through Jesus Christ our Lord\"",
-   "note": "The ESV follows P72, Sinaiticus, A, B and C, which lack \"wise\" (as in Romans 16:27) and have the added phrases; the Byzantine majority and Textus Receptus read as the KJV. Glory is given through Christ rather than to God as Saviour alone."
+   "change": "Doesn't have \"wise\"; has \"through Jesus Christ our Lord\"",
+   "note": "The ESV follows P72, Sinaiticus, A, B and C, which have these phrases but not \"wise\" (as in Romans 16:27); the Byzantine majority and Textus Receptus read as the KJV. Both give glory to God our Saviour, here through Christ."
   },
   {
    "book": 66,
@@ -4194,7 +4194,7 @@
    "verse": 8,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"the beginning and the ending\"; \"Lord\" becomes \"Lord God\"",
+   "change": "Doesn't have \"the beginning and the ending\"; \"Lord\" becomes \"Lord God\"",
    "note": "Alexandrinus and most Greek manuscripts lack the title and read \"Lord God\"; the Textus Receptus has the title, with Sinaiticus's first hand and the Latin. The same title stands in Revelation 21:6 and 22:13."
   },
   {
@@ -4203,7 +4203,7 @@
    "verse": 9,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Christ\" twice after \"Jesus\"",
+   "change": "Doesn't have \"Christ\" twice after \"Jesus\"",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter."
   },
   {
@@ -4212,8 +4212,8 @@
    "verse": 11,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"I am Alpha and Omega, the first and the last\"",
-   "note": "The words are absent from Alexandrinus, Sinaiticus and the Byzantine majority; the Textus Receptus has them from a few late manuscripts. \"Which are in Asia\" is also omitted. Christ still calls himself the first and the last in 1:17."
+   "change": "Doesn't have \"I am Alpha and Omega, the first and the last\"",
+   "note": "The Textus Receptus has the words from a few late manuscripts; Alexandrinus, Sinaiticus and the Byzantine majority don't have them. \"Which are in Asia\" is also in the KJV, not here. Christ calls himself the first and the last in 1:17."
   },
   {
    "book": 66,
@@ -4221,8 +4221,8 @@
    "verse": 18,
    "kind": "judgment",
    "weight": "minor",
-   "change": "Omits \"Amen\"; \"hell\" becomes \"Hades\"",
-   "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter. A translation choice: the Greek hadēs is transliterated \"Hades\" rather than rendered \"hell\"; the text is the same."
+   "change": "Doesn't have \"Amen\"; \"hell\" becomes \"Hades\"",
+   "note": "\"Amen\" is in the Textus Receptus but not in the critical text, which follows early Alexandrian witnesses, as the ESV does. The Greek hadēs is the realm of the dead; the KJV has \"hell\" and the ESV keeps the Greek word."
   },
   {
    "book": 66,
@@ -4230,7 +4230,7 @@
    "verse": 14,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"four and twenty\" and \"him that liveth for ever\"",
+   "change": "Doesn't have \"four and twenty\" and \"him that liveth for ever\"",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter."
   },
   {
@@ -4240,7 +4240,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"Hell\" becomes \"Hades\"",
-   "note": "A translation choice: the Greek hadēs is transliterated \"Hades\" rather than rendered \"hell\"; the text is the same."
+   "note": "A translation choice: the Greek hadēs is the realm of the dead; the KJV has \"hell\" and the ESV keeps the Greek word. The text is the same."
   },
   {
    "book": 66,
@@ -4266,7 +4266,7 @@
    "verse": 17,
    "kind": "judgment",
    "weight": "minor",
-   "change": "Omits \"and art to come\"",
+   "change": "Doesn't have \"and art to come\"",
    "note": "The phrase is lacking in nearly all Greek manuscripts, including the Byzantine majority; the Textus Receptus has it from a few late witnesses. Without it the hymn presents God's coming as now fulfilled in his reign; the threefold title stands in 1:4, 1:8 and 4:8."
   },
   {
@@ -4275,8 +4275,8 @@
    "verse": 17,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Christ\"; adds \"he stood on the sand\"",
-   "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter. The last sentence is KJV 13:1, where the Textus Receptus reads \"I stood\" and the critical text \"he stood\"."
+   "change": "Doesn't have \"Christ\"; has \"he stood on the sand\"",
+   "note": "\"Christ\" is in the Textus Receptus but not in the critical text, which follows early Alexandrian witnesses, as the ESV does. The last sentence is KJV 13:1, where the Textus Receptus reads \"I stood\" and the critical text \"he stood\"."
   },
   {
    "book": 66,
@@ -4284,7 +4284,7 @@
    "verse": 5,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"before the throne of God\"",
+   "change": "Doesn't have \"before the throne of God\"",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter."
   },
   {
@@ -4294,7 +4294,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"O Lord... and shalt be\" becomes \"O Holy One... was\"",
-   "note": "The Textus Receptus's \"and shalt be\" (ho esomenos) is Beza's conjecture; Greek manuscripts read ho hosios (\"the Holy One\"). \"O Lord\" (kyrie) was already in Erasmus's text but is missing from many manuscripts."
+   "note": "The Textus Receptus has \"and shalt be\" (ho esomenos) from Beza's edition; Greek manuscripts read ho hosios (\"the Holy One\"). \"O Lord\" (kyrie) was already in Erasmus's text but is not in most Greek manuscripts."
   },
   {
    "book": 66,
@@ -4302,7 +4302,7 @@
    "verse": 17,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"of heaven\" after \"the temple\"",
+   "change": "Doesn't have \"of heaven\" after \"the temple\"",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter."
   },
   {
@@ -4311,7 +4311,7 @@
    "verse": 1,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"the Lord\" and \"honour\"",
+   "change": "Doesn't have \"the Lord\" and \"honour\"",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter."
   },
   {
@@ -4329,7 +4329,7 @@
    "verse": 9,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"from God\" in \"fire came down\"",
+   "change": "Doesn't have \"from God\" in \"fire came down\"",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter."
   },
   {
@@ -4348,7 +4348,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"Hell\" becomes \"Hades\"",
-   "note": "A translation choice: the Greek hadēs is transliterated \"Hades\" rather than rendered \"hell\"; the text is the same."
+   "note": "A translation choice: the Greek hadēs is the realm of the dead; the KJV has \"hell\" and the ESV keeps the Greek word. The text is the same."
   },
   {
    "book": 66,
@@ -4356,8 +4356,8 @@
    "verse": 14,
    "kind": "judgment",
    "weight": "minor",
-   "change": "\"Hell\" becomes \"Hades\"; adds \"the lake of fire\"",
-   "note": "A translation choice: the Greek hadēs is transliterated \"Hades\" rather than rendered \"hell\"; the text is the same. The closing \"the lake of fire\" is in the critical text but not the Textus Receptus."
+   "change": "\"Hell\" becomes \"Hades\"; has \"the lake of fire\" at the end",
+   "note": "A translation choice: the Greek hadēs is the realm of the dead; the KJV has \"hell\" and the ESV keeps the Greek word. The closing \"the lake of fire\" is in the critical text but not the Textus Receptus."
   },
   {
    "book": 66,
@@ -4374,7 +4374,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"God\" as the one who wipes tears",
+   "change": "Doesn't have \"God\" as the one who wipes tears",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter. God remains the subject from 21:3."
   },
   {
@@ -4383,8 +4383,8 @@
    "verse": 24,
    "kind": "salvation",
    "weight": "minor",
-   "change": "Omits \"of them which are saved\" and \"honour\"",
-   "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter. The nations are otherwise unqualified; 21:27 still limits entry to those in the Lamb's book."
+   "change": "Doesn't have \"of them which are saved\" and \"honour\"",
+   "note": "The words are in the Textus Receptus but not in the critical text, which follows early Alexandrian witnesses, as the ESV does. In both, 21:27 admits only those in the Lamb's book of life."
   },
   {
    "book": 66,
@@ -4410,7 +4410,7 @@
    "verse": 21,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Christ\" and \"our\"; \"you all\" becomes \"all\"",
+   "change": "Doesn't have \"Christ\" and \"our\"; \"you all\" becomes \"all\"",
    "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter."
   }
  ]

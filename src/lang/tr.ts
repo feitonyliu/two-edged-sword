@@ -118,7 +118,7 @@ const tr: Record<keyof typeof en, Entry> = {
   "Back to your default translation (set in Settings)": "Varsayılan çevirinize dön (Ayarlar içinde belirlenir)",
   "Back to your default translation, {abbrev} (set in Settings)": "Varsayılan çevirinize dön, {abbrev} (Ayarlar içinde belirlenir)",
   "Back to {chapter}:{verse}": "{chapter}:{verse} ayetine dön",
-  "Be still": "Sessiz ol",
+  "Be still": "Sakin olun",
   "Be still, and know that I am God. Psalm 46:10": "Sakin olun, bilin ki, Tanrı benim! Mez 46:10",
   "Before the KJV": "KJVden önce",
   "Behind on a reading plan": "Bir okuma planında geride",
@@ -2076,7 +2076,7 @@ const tr: Record<keyof typeof en, Entry> = {
   "Study this verse": "Bu ayeti çalış",
   "macOS is blocking access to e-Sword X": "macOS, e-Sword X’e erişimi engelliyor",
   "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
-    "Two-edged Sword’dan çıkıp yeniden aç ve macOS sorarsa İzin Ver’i seç. Sormazsa Sistem Ayarları › Gizlilik ve Güvenlik › Tam Disk Erişimi bölümünde Two-edged Sword’u aç, sonra uygulamayı yeniden başlat.",
+    "Two-edged Sword’dan çıkıp yeniden açın ve macOS sorarsa İzin Ver’i seçin. Sormazsa Sistem Ayarları › Gizlilik ve Güvenlik › Tam Disk Erişimi bölümünde Two-edged Sword’u açın, sonra uygulamayı yeniden başlatın.",
   Persian: "Farsça",
 };
 

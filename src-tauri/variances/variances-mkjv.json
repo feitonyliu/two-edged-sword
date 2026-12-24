@@ -1,7 +1,7 @@
 {
  "module": "mkjv",
  "base": "kjv",
- "updated": "2026-09-27",
+ "updated": "2026-12-24",
  "records": [
   {
    "book": 1,
@@ -73,7 +73,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "Milcom called \"the goddess\" instead of \"the god\"",
-   "note": "The Masoretic text uses the same word (elohei, \"god of\") for Chemosh and Milcom; the MKJV's \"goddess\" for Milcom has no basis in the Hebrew and looks like an error."
+   "note": "The Masoretic text uses the same word (elohei, \"god of\") for Chemosh and Milcom, and the KJV has \"god\" for both. The MKJV has \"goddess\" for Milcom."
   },
   {
    "book": 11,
@@ -81,8 +81,8 @@
    "verse": 43,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"his son\" after Rehoboam",
-   "note": "\"His son\" (beno) is in the Masoretic text; the MKJV drops it. The parallel in 2 Chronicles 9:31 keeps \"his son\"."
+   "change": "Doesn't have \"his son\" after Rehoboam",
+   "note": "\"His son\" (beno) is in the Masoretic text and the KJV, not in the MKJV here. The parallel in 2 Chronicles 9:31 has \"his son\"."
   },
   {
    "book": 11,
@@ -90,8 +90,8 @@
    "verse": 21,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"chosen\": \"chosen men, which were warriors\" becomes \"warriors\"",
-   "note": "The Masoretic text has bachur (\"chosen\"); the MKJV drops it. Small loss of detail, no doctrine affected."
+   "change": "Doesn't have \"chosen\": \"chosen men, which were warriors\" becomes \"warriors\"",
+   "note": "The Masoretic text has bachur (\"chosen\"), as the KJV does; the MKJV has \"warriors\" alone. No doctrine is affected."
   },
   {
    "book": 12,
@@ -108,8 +108,8 @@
    "verse": 16,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"his father\" after Huram",
-   "note": "The Masoretic text has Huram abiv (\"Huram his father\", probably a title of honour); the MKJV drops it. The same title appears in 2 Chronicles 2:13."
+   "change": "Doesn't have \"his father\" after Huram",
+   "note": "The Masoretic text has Huram abiv (\"Huram his father\", probably a title of honour); the MKJV has the name alone. The title is also in 2 Chronicles 2:13."
   },
   {
    "book": 14,
@@ -126,8 +126,8 @@
    "verse": 23,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"of heaven\" from \"the LORD God of heaven\"",
-   "note": "\"God of heaven\" (Elohei hashamayim) is in the Masoretic text; the MKJV drops it. The parallel Ezra 1:2 keeps the title."
+   "change": "Doesn't have \"of heaven\" from \"the LORD God of heaven\"",
+   "note": "\"God of heaven\" (Elohei hashamayim) is in the Masoretic text and the KJV, not in the MKJV here. The parallel Ezra 1:2 has the title."
   },
   {
    "book": 18,
@@ -172,7 +172,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "Command \"worship him, all ye gods\" becomes statement \"all gods bow down\"",
-   "note": "The Hebrew hishtachavu can be imperative or past; the KJV's command matches Hebrews 1:6's use of the verse (from the Septuagint), which the MKJV's statement loses."
+   "note": "The Hebrew hishtachavu can be imperative or past; the KJV has a command, the MKJV a statement. Hebrews 1:6 uses the verse (from the Septuagint) as a command to worship the Son."
   },
   {
    "book": 19,
@@ -181,7 +181,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"Hell\" becomes \"Sheol\"",
-   "note": "The Hebrew is sheol; the KJV renders it \"hell\" here, the MKJV transliterates it, leaving open whether the place of the dead or of punishment is meant."
+   "note": "The Hebrew is sheol, the realm of the dead; the KJV renders it \"hell\" here, the MKJV transliterates it."
   },
   {
    "book": 20,
@@ -226,7 +226,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"O Lucifer\" becomes \"O shining star\"",
-   "note": "The Hebrew helel means \"shining one\"; \"Lucifer\" is the Vulgate's Latin for it. The MKJV's rendering loses the name long read as Satan's, though the verse is the same."
+   "note": "The Hebrew helel means \"shining one\"; the KJV's \"Lucifer\" comes from the Latin Vulgate. The MKJV translates the Hebrew word; the text is the same. Many have read the verse of Satan's fall."
   },
   {
    "book": 23,
@@ -252,8 +252,8 @@
    "verse": 8,
    "kind": "other",
    "weight": "minor",
-   "change": "Loses \"others\": gathering beyond Israel's outcasts becomes gathering \"his gathered ones\"",
-   "note": "The Hebrew (od akabbets alav lenikbatsav) reads \"yet I will gather to him, besides his gathered ones\"; the MKJV's wording drops the promise of others, often read as the Gentiles, joining Israel."
+   "change": "Doesn't have \"others\"; has \"his gathered ones\"",
+   "note": "The Hebrew (od akabbets alav lenikbatsav) reads \"yet I will gather to him, besides his gathered ones\". The KJV has \"others\", often read as the Gentiles joining Israel; the MKJV doesn't have that word. The same promise is in John 10:16."
   },
   {
    "book": 23,
@@ -262,7 +262,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"lift up a standard against him\" becomes \"make him flee\"",
-   "note": "A translation choice for the Hebrew verb nosesah (raise a banner, or put to flight). The Spirit's defeat of the enemy is kept, but the familiar image is lost."
+   "note": "A translation choice for the Hebrew verb nosesah (raise a banner, or put to flight). Both have the Spirit defeating the enemy; the KJV has the image of the raised standard."
   },
   {
    "book": 23,
@@ -406,7 +406,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"hell\" becomes \"Sheol\"",
-   "note": "Translation choice: the Hebrew sheol is transliterated rather than rendered \"hell\"; the words are the same underneath."
+   "note": "Translation choice: the Hebrew sheol, the realm of the dead, is transliterated here and rendered \"hell\" in the KJV; the word underneath is the same."
   },
   {
    "book": 35,
@@ -424,7 +424,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"hell\" becomes \"Sheol\"",
-   "note": "Translation choice: the Hebrew sheol is transliterated rather than rendered \"hell\"."
+   "note": "Translation choice: the Hebrew sheol, the realm of the dead, is transliterated here and rendered \"hell\" in the KJV."
   },
   {
    "book": 38,
@@ -495,8 +495,8 @@
    "verse": 14,
    "kind": "other",
    "weight": "minor",
-   "change": "Question adds \"not\", inviting the answer yes",
-   "note": "The Greek question begins with \"mē\", which expects the answer no, as the KJV renders it; the MKJV's \"not\" reads the other way, though \"Let it not be!\" still follows."
+   "change": "Question has \"not\", inviting the answer yes",
+   "note": "The Greek question begins with \"mē\", which expects the answer no, as in the KJV; the MKJV has \"not\". In both, Paul's answer is a firm no (\"Let it not be!\")."
   },
   {
    "book": 45,
@@ -504,8 +504,8 @@
    "verse": 1,
    "kind": "other",
    "weight": "minor",
-   "change": "Question adds \"not\", inviting the answer yes",
-   "note": "The Greek question begins with \"mē\", which expects the answer no, as the KJV renders it; the MKJV's \"not\" reads the other way, though \"Let it not be!\" still follows."
+   "change": "Question has \"not\", inviting the answer yes",
+   "note": "The Greek question begins with \"mē\", which expects the answer no, as in the KJV; the MKJV has \"not\". In both, Paul's answer is a firm no (\"Let it not be!\")."
   },
   {
    "book": 45,
@@ -513,8 +513,8 @@
    "verse": 11,
    "kind": "other",
    "weight": "minor",
-   "change": "Question adds \"not\", inviting the answer yes",
-   "note": "The Greek question begins with \"mē\", which expects the answer no, as the KJV renders it; the MKJV's \"not\" reads the other way, though \"Let it not be!\" still follows."
+   "change": "Question has \"not\", inviting the answer yes",
+   "note": "The Greek question begins with \"mē\", which expects the answer no, as in the KJV; the MKJV has \"not\". In both, Paul's answer is a firm no (\"Let it not be!\")."
   },
   {
    "book": 45,
@@ -522,7 +522,7 @@
    "verse": 27,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription naming Corinth and Phebe",
+   "change": "Doesn't have the subscription naming Corinth and Phebe",
    "note": "The subscription is a later scribal note printed in KJV editions, not part of the letter in the Greek text; the MKJV prints only the closing words."
   },
   {
@@ -540,7 +540,7 @@
    "verse": 24,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription naming Philippi and the bearers",
+   "change": "Doesn't have the subscription naming Philippi and the bearers",
    "note": "The subscription is a later scribal note printed in KJV editions, not part of the letter in the Greek text; the MKJV prints only the closing words."
   },
   {
@@ -549,7 +549,7 @@
    "verse": 14,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription naming Philippi, Titus and Lucas",
+   "change": "Doesn't have the subscription naming Philippi, Titus and Lucas",
    "note": "The subscription is a later scribal note printed in KJV editions, not part of the letter in the Greek text; the MKJV prints only the closing words."
   },
   {
@@ -558,7 +558,7 @@
    "verse": 18,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"To the Galatians written from Rome\"",
+   "change": "Doesn't have the subscription \"To the Galatians written from Rome\"",
    "note": "The subscription is a later scribal note printed in KJV editions, not part of the letter in the Greek text; the MKJV prints only the closing words."
   },
   {
@@ -567,7 +567,7 @@
    "verse": 24,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription naming Rome and Tychicus",
+   "change": "Doesn't have the subscription naming Rome and Tychicus",
    "note": "The subscription is a later scribal note printed in KJV editions, not part of the letter in the Greek text; the MKJV prints only the closing words."
   },
   {
@@ -576,7 +576,7 @@
    "verse": 23,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription naming Rome and Epaphroditus",
+   "change": "Doesn't have the subscription naming Rome and Epaphroditus",
    "note": "The subscription is a later scribal note printed in KJV editions, not part of the letter in the Greek text; the MKJV prints only the closing words."
   },
   {
@@ -585,7 +585,7 @@
    "verse": 18,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription naming Rome, Tychicus and Onesimus",
+   "change": "Doesn't have the subscription naming Rome, Tychicus and Onesimus",
    "note": "The subscription is a later scribal note printed in KJV editions, not part of the letter in the Greek text; the MKJV prints only the closing words."
   },
   {
@@ -594,7 +594,7 @@
    "verse": 28,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"written from Athens\"",
+   "change": "Doesn't have the subscription \"written from Athens\"",
    "note": "The subscription is a later scribal note printed in KJV editions, not part of the letter in the Greek text; the MKJV prints only the closing words."
   },
   {
@@ -603,7 +603,7 @@
    "verse": 18,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"written from Athens\"",
+   "change": "Doesn't have the subscription \"written from Athens\"",
    "note": "The subscription is a later scribal note printed in KJV editions, not part of the letter in the Greek text; the MKJV prints only the closing words."
   },
   {
@@ -621,7 +621,7 @@
    "verse": 21,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription naming Laodicea",
+   "change": "Doesn't have the subscription naming Laodicea",
    "note": "The subscription is a later scribal note printed in KJV editions, not part of the letter in the Greek text; the MKJV prints only the closing words."
   },
   {
@@ -630,7 +630,7 @@
    "verse": 22,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription naming Timotheus as first bishop and Rome",
+   "change": "Doesn't have the subscription naming Timotheus as first bishop and Rome",
    "note": "The subscription is a later scribal note printed in KJV editions, not part of the letter in the Greek text; the MKJV prints only the closing words."
   },
   {
@@ -639,7 +639,7 @@
    "verse": 15,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription naming Titus as bishop of Crete",
+   "change": "Doesn't have the subscription naming Titus as bishop of Crete",
    "note": "The subscription is a later scribal note printed in KJV editions, not part of the letter in the Greek text; the MKJV prints only the closing words."
   },
   {
@@ -648,7 +648,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription naming Rome and Onesimus",
+   "change": "Doesn't have the subscription naming Rome and Onesimus",
    "note": "The subscription is a later scribal note printed in KJV editions, not part of the letter in the Greek text; the MKJV prints only the closing words."
   },
   {
@@ -666,7 +666,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"Written to the Hebrews from Italy\"",
+   "change": "Doesn't have the subscription \"Written to the Hebrews from Italy\"",
    "note": "The subscription is a later scribal note printed in KJV editions, not part of the letter in the Greek text; the MKJV prints only the closing words."
   },
   {
@@ -676,7 +676,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"our Lord Jesus Christ\" becomes \"our Lord Christ\"",
-   "note": "\"Iēsou\" is in the Textus Receptus and the critical text alike, so the omission looks like the MKJV's own; Christ is still called \"the Lord of glory\" in the verse."
+   "note": "\"Iēsou\" is in the Textus Receptus and the critical text alike, so this is the MKJV's own wording; Christ is still called \"the Lord of glory\" in the verse."
   },
   {
    "book": 61,
@@ -694,7 +694,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"that spirit of antichrist\" becomes \"the antichrist\"",
-   "note": "The Greek \"to tou antichristou\" means \"that [spirit] of the antichrist\"; the MKJV drops the implied \"spirit\", making the verse speak of the person rather than his spirit. A translation choice."
+   "note": "The Greek \"to tou antichristou\" means \"that [spirit] of the antichrist\". The KJV supplies the implied \"spirit\"; the MKJV speaks of the antichrist himself. A translation choice."
   },
   {
    "book": 65,

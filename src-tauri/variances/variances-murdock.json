@@ -1,7 +1,7 @@
 {
  "module": "murdock",
  "base": "kjv",
- "updated": "2026-10-22",
+ "updated": "2026-12-24",
  "records": [
   {
    "book": 40,
@@ -19,7 +19,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"hell\" becomes \"the grave\"",
-   "note": "The Peshitta has shyul (Sheol), as the Greek has hadēs; the KJV renders it \"hell\", Murdock \"the grave\". Either way the realm of the dead is meant, not necessarily the place of punishment."
+   "note": "The Peshitta has shyul (Sheol), as the Greek has hadēs, the realm of the dead; the KJV renders it \"hell\", Murdock \"the grave\". Verse 24 goes on to speak of the day of judgment."
   },
   {
    "book": 40,
@@ -72,7 +72,7 @@
    "verse": 8,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"draweth nigh unto me with their mouth\"",
+   "change": "Doesn't have \"draweth nigh unto me with their mouth\"",
    "note": "The clause, from Isaiah 29:13, is in the Byzantine text and the Textus Receptus but not in the Peshitta, Sinaiticus or Vaticanus; the sense is kept by \"honoreth me with the lips\"."
   },
   {
@@ -126,7 +126,7 @@
    "verse": 8,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"even Christ\" as the one Master",
+   "change": "Doesn't have \"even Christ\" as the one Master",
    "note": "\"Ho Christos\" is in the Byzantine text and the Textus Receptus but not in the Peshitta, Sinaiticus or Vaticanus. Verse 10 still names the Messiah as the one guide."
   },
   {
@@ -153,7 +153,7 @@
    "verse": 13,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"wherein the Son of man cometh\"",
+   "change": "Doesn't have \"wherein the Son of man cometh\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in the Peshitta, Sinaiticus or Vaticanus. His coming is plain from 24:44 and 25:31."
   },
   {
@@ -180,7 +180,7 @@
    "verse": 35,
    "kind": "prophecy",
    "weight": "major",
-   "change": "Omits the fulfilment of \"They parted my garments… cast lots\"",
+   "change": "Doesn't have the fulfilment of \"They parted my garments… cast lots\"",
    "note": "The quotation of Psalm 22:18 is in the Textus Receptus but not in the Peshitta or most Greek manuscripts, Byzantine and Alexandrian alike. John 19:24 cites the same fulfilment."
   },
   {
@@ -234,7 +234,7 @@
    "verse": 24,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the address \"Lord\"",
+   "change": "Doesn't have the address \"Lord\"",
    "note": "\"Kyrie\" is in the Byzantine text and the Textus Receptus but not in the Peshitta, Sinaiticus or Vaticanus."
   },
   {
@@ -270,7 +270,7 @@
    "verse": 10,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"that cometh in the name of the Lord\"",
+   "change": "Doesn't have \"that cometh in the name of the Lord\"",
    "note": "The repeated phrase is in the Byzantine text and the Textus Receptus but not in the Peshitta, Sinaiticus or Vaticanus; it is still in verse 9."
   },
   {
@@ -306,7 +306,7 @@
    "verse": 3,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"but he answered nothing\"",
+   "change": "Doesn't have \"but he answered nothing\"",
    "note": "The clause is in some Byzantine manuscripts and the Textus Receptus but not in the Peshitta or most early witnesses; his silence is still told in verse 5."
   },
   {
@@ -315,7 +315,7 @@
    "verse": 20,
    "kind": "other",
    "weight": "minor",
-   "change": "Omits \"Amen\"; adds a closing note on Mark's Gospel",
+   "change": "Doesn't have \"Amen\"; has a closing note on Mark's Gospel",
    "note": "The note, that Mark preached the Gospel in Latin at Rome, is a scribe's subscription carried in the Peshitta tradition, not part of the Gospel; the Textus Receptus ends with \"Amen\"."
   },
   {
@@ -360,7 +360,7 @@
    "verse": 8,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Get thee behind me, Satan\"",
+   "change": "Doesn't have \"Get thee behind me, Satan\"",
    "note": "The words are in the Byzantine text and the Textus Receptus, from Matthew 4:10, but not in the Peshitta, Sinaiticus or Vaticanus; Jesus' answer from Scripture is kept."
   },
   {
@@ -378,7 +378,7 @@
    "verse": 31,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"And the Lord said\"",
+   "change": "Doesn't have \"And the Lord said\"",
    "note": "The words are in the Textus Receptus but not in the Peshitta or most Greek manuscripts; Jesus is still the speaker."
   },
   {
@@ -414,7 +414,7 @@
    "verse": 29,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"unto Jesus\"",
+   "change": "Doesn't have \"unto Jesus\"",
    "note": "The Textus Receptus names Jesus here; Murdock's Peshitta has only a pronoun or the verb. The referent is plain from context."
   },
   {
@@ -468,7 +468,7 @@
    "verse": 23,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the address \"Lord\"",
+   "change": "Doesn't have the address \"Lord\"",
    "note": "Murdock gives the question as reported speech, following the Peshitta, so the address \"Lord\" in the Greek is not there."
   },
   {
@@ -522,8 +522,8 @@
    "verse": 7,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"that all men through him might believe\"",
-   "note": "The clause is in every Greek text and in the printed Peshitta; it is missing from this copy of Murdock, perhaps by oversight. The purpose of John's witness is unchanged in verse 8."
+   "change": "Doesn't have \"that all men through him might believe\"",
+   "note": "The clause is in every Greek text and in the printed Peshitta; it is not in this copy of Murdock. The purpose of John's witness is the same in verse 8."
   },
   {
    "book": 43,
@@ -549,7 +549,7 @@
    "verse": 30,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"the Father\" (\"him that sent me\")",
+   "change": "Doesn't have \"the Father\" (\"him that sent me\")",
    "note": "\"Patros\" is in the Textus Receptus but not in the Peshitta or the early Greek manuscripts; the one who sent him is the Father throughout."
   },
   {
@@ -558,7 +558,7 @@
    "verse": 11,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"to the disciples, and the disciples\"",
+   "change": "Doesn't have \"to the disciples, and the disciples\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in the Peshitta, Sinaiticus or Vaticanus; the disciples' part is told in the other Gospels."
   },
   {
@@ -576,7 +576,7 @@
    "verse": 39,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"the Father's\" (\"him that sent me\")",
+   "change": "Doesn't have \"the Father's\" (\"him that sent me\")",
    "note": "\"Patros\" is in the Byzantine text and the Textus Receptus but not in the Peshitta, Sinaiticus or Vaticanus; the one who sent him is the Father throughout John."
   },
   {
@@ -594,7 +594,7 @@
    "verse": 9,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"being convicted by their own conscience\"; Jesus not named",
+   "change": "Doesn't have \"being convicted by their own conscience\"; Jesus not named",
    "note": "The early Peshitta lacks John 7:53–8:11; Murdock gives it from the printed Syriac text, which, like many Greek copies, lacks the conscience clause here."
   },
   {
@@ -603,7 +603,7 @@
    "verse": 10,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"saw none but the woman\" and \"those thine accusers\"",
+   "change": "Doesn't have \"saw none but the woman\" and \"those thine accusers\"",
    "note": "The early Peshitta lacks John 7:53–8:11; Murdock gives it from the printed Syriac text. Like many Greek copies of the passage, it lacks these words; the sense is unchanged."
   },
   {
@@ -675,8 +675,8 @@
    "verse": 18,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"for it was cold\" and Peter warming himself",
-   "note": "It is in every Greek text and in the printed Peshitta; it is missing from this copy of Murdock, perhaps by oversight. Peter by the fire is told again in verse 25."
+   "change": "Doesn't have \"for it was cold\" and Peter warming himself",
+   "note": "It is in every Greek text and in the printed Peshitta; it is not in this copy of Murdock. Peter by the fire is told again in verse 25."
   },
   {
    "book": 43,
@@ -684,7 +684,7 @@
    "verse": 25,
    "kind": "other",
    "weight": "minor",
-   "change": "Omits \"Amen\"; adds a closing note on the Gospel",
+   "change": "Doesn't have \"Amen\"; has a closing note on the Gospel",
    "note": "The note, that the Gospel was given in Greek at Ephesus, is a scribe's subscription carried in the Peshitta tradition, not part of the text; the Textus Receptus ends with \"Amen\"."
   },
   {
@@ -711,7 +711,7 @@
    "verse": 30,
    "kind": "prophecy",
    "weight": "major",
-   "change": "Omits \"according to the flesh, he would raise up Christ\"",
+   "change": "Doesn't have \"according to the flesh, he would raise up Christ\"",
    "note": "The words are in the Byzantine majority and the Textus Receptus but not in the Peshitta, Sinaiticus, Vaticanus or Alexandrinus. Verse 31 still says the promise is of the Messiah."
   },
   {
@@ -747,7 +747,7 @@
    "verse": 22,
    "kind": "deity",
    "weight": "minor",
-   "change": "\"the Lord your God\" becomes \"the Lord\"; omits \"unto the fathers\"",
+   "change": "\"the Lord your God\" becomes \"the Lord\"; doesn't have \"unto the fathers\"",
    "note": "\"Unto the fathers\" is in the Byzantine text and the Textus Receptus but not in the Peshitta, Sinaiticus, Alexandrinus or Vaticanus; Murdock gives the divine name only as \"the Lord\". The prophecy of Deuteronomy 18:15 is unchanged."
   },
   {
@@ -793,7 +793,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the Lord\" becomes \"God\"",
-   "note": "The Greek has kyrios, \"the Lord\", here; the Peshitta reads \"God\", as it often does in Acts. Either may mean God or Christ, so the referent can shift, but nothing is lost."
+   "note": "The Greek has kyrios, \"the Lord\", here; the Peshitta reads \"God\", as it often does in Acts. Either may be said of the Father or of Christ, and the teaching is the same."
   },
   {
    "book": 44,
@@ -802,7 +802,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the word of the Lord\" becomes \"the word of God\"",
-   "note": "The Greek has kyrios, \"the Lord\", here; the Peshitta reads \"God\", as it often does in Acts. Either may mean God or Christ, so the referent can shift, but nothing is lost."
+   "note": "The Greek has kyrios, \"the Lord\", here; the Peshitta reads \"God\", as it often does in Acts. Either may be said of the Father or of Christ, and the teaching is the same."
   },
   {
    "book": 44,
@@ -819,7 +819,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits Saul's question \"Lord, what wilt thou have me to do?\"",
+   "change": "Doesn't have Saul's question \"Lord, what wilt thou have me to do?\"",
    "note": "The words came into the Textus Receptus from the Latin and are not in the Peshitta or the Greek manuscripts here; Paul's question is in all texts at Acts 22:10."
   },
   {
@@ -847,7 +847,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the fear of the Lord\" becomes \"the fear of God\"",
-   "note": "The Greek has kyrios, \"the Lord\", here; the Peshitta reads \"God\", as it often does in Acts. Either may mean God or Christ, so the referent can shift, but nothing is lost."
+   "note": "The Greek has kyrios, \"the Lord\", here; the Peshitta reads \"God\", as it often does in Acts. Either may be said of the Father or of Christ, and the teaching is the same."
   },
   {
    "book": 44,
@@ -856,7 +856,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the Lord\" becomes \"God\"",
-   "note": "The Greek has kyrios, \"the Lord\", here; the Peshitta reads \"God\", as it often does in Acts. Either may mean God or Christ, so the referent can shift, but nothing is lost."
+   "note": "The Greek has kyrios, \"the Lord\", here; the Peshitta reads \"God\", as it often does in Acts. Either may be said of the Father or of Christ, and the teaching is the same."
   },
   {
    "book": 44,
@@ -874,7 +874,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the Lord\" becomes \"God\"",
-   "note": "The Greek has kyrios, \"the Lord\", here; the Peshitta reads \"God\", as it often does in Acts. Either may mean God or Christ, so the referent can shift, but nothing is lost."
+   "note": "The Greek has kyrios, \"the Lord\", here; the Peshitta reads \"God\", as it often does in Acts. Either may be said of the Father or of Christ, and the teaching is the same."
   },
   {
    "book": 44,
@@ -883,7 +883,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the angel of the Lord\" becomes \"the angel of God\"",
-   "note": "The Greek has kyrios, \"the Lord\", here; the Peshitta reads \"God\", as it often does in Acts. Either may mean God or Christ, so the referent can shift, but nothing is lost."
+   "note": "The Greek has kyrios, \"the Lord\", here; the Peshitta reads \"God\", as it often does in Acts. Either may be said of the Father or of Christ, and the teaching is the same."
   },
   {
    "book": 44,
@@ -892,7 +892,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"ministered to the Lord\" becomes \"making supplication to God\"",
-   "note": "The Greek has kyrios, \"the Lord\", here; the Peshitta reads \"God\", as it often does in Acts. Either may mean God or Christ, so the referent can shift, but nothing is lost."
+   "note": "The Greek has kyrios, \"the Lord\", here; the Peshitta reads \"God\", as it often does in Acts. Either may be said of the Father or of Christ, and the teaching is the same."
   },
   {
    "book": 44,
@@ -919,7 +919,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"glorified the word of the Lord\" becomes \"glorified God\"",
-   "note": "The Greek has kyrios, \"the Lord\", here; the Peshitta reads \"God\", as it often does in Acts. Either may mean God or Christ, so the referent can shift, but nothing is lost."
+   "note": "The Greek has kyrios, \"the Lord\", here; the Peshitta reads \"God\", as it often does in Acts. Either may be said of the Father or of Christ, and the teaching is the same."
   },
   {
    "book": 44,
@@ -937,7 +937,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the word of the Lord\" becomes \"the word of God\"",
-   "note": "The Greek has kyrios, \"the Lord\", here; the Peshitta reads \"God\", as it often does in Acts. Either may mean God or Christ, so the referent can shift, but nothing is lost."
+   "note": "The Greek has kyrios, \"the Lord\", here; the Peshitta reads \"God\", as it often does in Acts. Either may be said of the Father or of Christ, and the teaching is the same."
   },
   {
    "book": 44,
@@ -946,7 +946,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the word of the Lord\" becomes \"the word of God\"",
-   "note": "The Greek has kyrios, \"the Lord\", here; the Peshitta reads \"God\", as it often does in Acts. Either may mean God or Christ, so the referent can shift, but nothing is lost."
+   "note": "The Greek has kyrios, \"the Lord\", here; the Peshitta reads \"God\", as it often does in Acts. Either may be said of the Father or of Christ, and the teaching is the same."
   },
   {
    "book": 44,
@@ -964,7 +964,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"pressed in the spirit\" becomes \"impeded in discourse\", the Jews resisting",
-   "note": "The Textus Receptus has tō pneumati, \"in the spirit\"; the early Greek manuscripts tō logō, \"in the word\". The Peshitta reads \"in the word\" and adds the Jews' opposition from verse 6."
+   "note": "The Textus Receptus has tō pneumati, \"in the spirit\"; the early Greek manuscripts tō logō, \"in the word\". The Peshitta reads \"in the word\" and also has the Jews' opposition, as in verse 6."
   },
   {
    "book": 44,
@@ -972,7 +972,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Your blood be upon your own heads\"",
+   "change": "Doesn't have \"Your blood be upon your own heads\"",
    "note": "The words are in every Greek text; Murdock's Peshitta lacks them. Paul's \"I am clean\" keeps the sense."
   },
   {
@@ -1009,7 +1009,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Serving the Lord\" becomes \"laboring for God\"",
-   "note": "The Greek has kyrios, \"the Lord\", here; the Peshitta reads \"God\", as it often does in Acts. Either may mean God or Christ, so the referent can shift, but nothing is lost."
+   "note": "The Greek has kyrios, \"the Lord\", here; the Peshitta reads \"God\", as it often does in Acts. Either may be said of the Father or of Christ, and the teaching is the same."
   },
   {
    "book": 44,
@@ -1026,7 +1026,7 @@
    "verse": 22,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"the multitude must needs come together\"",
+   "change": "Doesn't have \"the multitude must needs come together\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in the Peshitta, Vaticanus or P74; the sense is unchanged."
   },
   {
@@ -1035,7 +1035,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"that they observe no such thing, save only\"",
+   "change": "Doesn't have \"that they observe no such thing, save only\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in the Peshitta, Sinaiticus or Vaticanus; the four rules themselves are kept."
   },
   {
@@ -1053,8 +1053,8 @@
    "verse": 9,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"let us not fight against God\"",
-   "note": "The clause is in the Byzantine text and the Textus Receptus but not in the Peshitta, Sinaiticus or Vaticanus; it may come from Acts 5:39."
+   "change": "Doesn't have \"let us not fight against God\"",
+   "note": "The clause is in the Byzantine text and the Textus Receptus but not in the Peshitta, Sinaiticus or Vaticanus; similar words stand in Acts 5:39."
   },
   {
    "book": 45,
@@ -1080,7 +1080,7 @@
    "verse": 1,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"but after the Spirit\"",
+   "change": "Doesn't have \"but after the Spirit\"",
    "note": "The Textus Receptus has the whole clause; the early Greek manuscripts lack it, and the Peshitta, with Alexandrinus, has only \"who walk not after the flesh\". Verse 4 has the whole phrase."
   },
   {
@@ -1134,7 +1134,7 @@
    "verse": 20,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "The Amen is in the Textus Receptus but not in the Peshitta or the early Greek manuscripts; the blessing is unchanged."
   },
   {
@@ -1143,7 +1143,7 @@
    "verse": 27,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription naming Phebe and Cenchrea",
+   "change": "Doesn't have the subscription naming Phebe and Cenchrea",
    "note": "\"To God only wise\" becomes \"to him who only is wise\", as in the Peshitta. The subscription is a late scribal note printed in Textus Receptus editions and the KJV, not part of the letter's text; Murdock does not have it."
   },
   {
@@ -1197,7 +1197,7 @@
    "verse": 2,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"in the Lord\"",
+   "change": "Doesn't have \"in the Lord\"",
    "note": "The Greek has \"in the Lord\"; Murdock's Peshitta lacks it. Paul's apostleship is still from Christ (verse 1)."
   },
   {
@@ -1206,7 +1206,7 @@
    "verse": 28,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"for the earth is the Lord's, and the fulness thereof\"",
+   "change": "Doesn't have \"for the earth is the Lord's, and the fulness thereof\"",
    "note": "The repeated quotation is in the Byzantine text and the Textus Receptus but not in the Peshitta or the early Greek manuscripts; it stands in verse 26."
   },
   {
@@ -1215,7 +1215,7 @@
    "verse": 24,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription naming the letter's bearers",
+   "change": "Doesn't have the subscription naming the letter's bearers",
    "note": "The subscription is a late scribal note printed in Textus Receptus editions and the KJV, not part of the letter's text; Murdock does not have it."
   },
   {
@@ -1278,7 +1278,7 @@
    "verse": 14,
    "kind": "other",
    "weight": "minor",
-   "change": "\"The grace\" becomes \"The peace\"; omits the subscription",
+   "change": "\"The grace\" becomes \"The peace\"; doesn't have the subscription",
    "note": "The Greek has charis, \"grace\"; Murdock's Peshitta reads \"peace\". The rest of the threefold blessing is the same. The subscription is a late scribal note printed in Textus Receptus editions and the KJV, not part of the letter's text; Murdock does not have it."
   },
   {
@@ -1296,7 +1296,7 @@
    "verse": 15,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"in Christ Jesus\"",
+   "change": "Doesn't have \"in Christ Jesus\"",
    "note": "The Textus Receptus reads \"in Christ Jesus\"; the Peshitta, with the early Greek manuscripts, reads nothing here. The new creation is still in Christ (2 Corinthians 5:17)."
   },
   {
@@ -1314,7 +1314,7 @@
    "verse": 9,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"by Jesus Christ\"",
+   "change": "Doesn't have \"by Jesus Christ\"",
    "note": "The Textus Receptus reads \"who created all things by Jesus Christ\"; the Peshitta, with the early Greek manuscripts, reads \"God the Creator of all things\" alone. Christ as agent of creation is still stated in Colossians 1:16."
   },
   {
@@ -1359,7 +1359,7 @@
    "verse": 24,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription naming where the letter was written",
+   "change": "Doesn't have the subscription naming where the letter was written",
    "note": "The subscription is a late scribal note printed in Textus Receptus editions and the KJV, not part of the letter's text; Murdock does not have it."
   },
   {
@@ -1377,7 +1377,7 @@
    "verse": 28,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and that of God\"",
+   "change": "Doesn't have \"and that of God\"",
    "note": "The Greek has \"and that from God\"; Murdock's Peshitta lacks it. The sign of life for the believers is kept."
   },
   {
@@ -1386,7 +1386,7 @@
    "verse": 23,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription naming where the letter was written",
+   "change": "Doesn't have the subscription naming where the letter was written",
    "note": "The subscription is a late scribal note printed in Textus Receptus editions and the KJV, not part of the letter's text; Murdock does not have it."
   },
   {
@@ -1395,7 +1395,7 @@
    "verse": 2,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"and the Lord Jesus Christ\" from the greeting",
+   "change": "Doesn't have \"and the Lord Jesus Christ\" from the greeting",
    "note": "The Textus Receptus reads \"from God our Father and the Lord Jesus Christ\"; the Peshitta, with the early Greek manuscripts, reads \"from God our Father\" alone. Christ is named in verse 1 and verse 3."
   },
   {
@@ -1413,7 +1413,7 @@
    "verse": 14,
    "kind": "atonement",
    "weight": "major",
-   "change": "Omits \"through his blood\"",
+   "change": "Doesn't have \"through his blood\"",
    "note": "The phrase is in some later manuscripts and the Textus Receptus but not in the Peshitta, Sinaiticus, Vaticanus or the Byzantine majority; it matches Ephesians 1:7. Peace \"through the blood of his cross\" is still stated in 1:20."
   },
   {
@@ -1458,7 +1458,7 @@
    "verse": 1,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"from God our Father, and the Lord Jesus Christ\"",
+   "change": "Doesn't have \"from God our Father, and the Lord Jesus Christ\"",
    "note": "The Textus Receptus reads the full greeting; the Peshitta, with the early Greek manuscripts, reads \"Grace be with you, and peace\" alone. Both are named earlier in the verse."
   },
   {
@@ -1494,7 +1494,7 @@
    "verse": 18,
    "kind": "deity",
    "weight": "minor",
-   "change": "\"our Lord Jesus Christ\" becomes \"Jesus the Messiah\"; omits subscription",
+   "change": "\"our Lord Jesus Christ\" becomes \"Jesus the Messiah\"; doesn't have subscription",
    "note": "Murdock's Peshitta reads \"the grace of Jesus the Messiah\" where the Greek has \"our Lord Jesus Christ\". The subscription is a late scribal note printed in Textus Receptus editions and the KJV, not part of the letter's text; Murdock does not have it."
   },
   {
@@ -1512,7 +1512,7 @@
    "verse": 7,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"in Christ\" (\"I speak the truth\")",
+   "change": "Doesn't have \"in Christ\" (\"I speak the truth\")",
    "note": "The Textus Receptus reads \"I speak the truth in Christ\"; the Peshitta, with the early Greek manuscripts, reads \"I speak the truth\" alone. Paul's oath is unchanged in force."
   },
   {
@@ -1522,7 +1522,7 @@
    "kind": "deity",
    "weight": "major",
    "change": "\"God was manifest in the flesh\" becomes \"which was revealed in the flesh\"",
-   "note": "The Peshitta reads \"which\", with Codex Bezae and the Latin; Sinaiticus reads \"who\" and the Byzantine majority and the Textus Receptus \"God\". The verse no longer names God, though the mystery revealed is still Christ."
+   "note": "The Peshitta reads \"which\", with Codex Bezae and the Latin; Sinaiticus reads \"who\" and the Byzantine majority and the Textus Receptus \"God\". The KJV says plainly that God came in the flesh, as John 1:1 and 1:14 teach; in both the mystery revealed is Christ."
   },
   {
    "book": 54,
@@ -1530,7 +1530,7 @@
    "verse": 12,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"in spirit\"",
+   "change": "Doesn't have \"in spirit\"",
    "note": "The words are in the Textus Receptus but not in the Peshitta or the early Greek manuscripts; the other marks of an example are kept."
   },
   {
@@ -1539,7 +1539,7 @@
    "verse": 21,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription naming where the letter was written",
+   "change": "Doesn't have the subscription naming where the letter was written",
    "note": "The subscription is a late scribal note printed in Textus Receptus editions and the KJV, not part of the letter's text; Murdock does not have it."
   },
   {
@@ -1558,7 +1558,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"given by inspiration of God\" becomes \"written by the Spirit\"",
-   "note": "The Greek has theopneustos, \"God-breathed\"; the Peshitta reads \"written by the Spirit\", and Murdock's \"that was written\" can be read as limiting \"all scripture\". Its divine origin is still stated."
+   "note": "The Greek has theopneustos, \"God-breathed\"; the Peshitta, which Murdock translates, has \"written by the Spirit\". Both say that Scripture comes from God, as 2 Peter 1:21 also teaches."
   },
   {
    "book": 55,
@@ -1566,7 +1566,7 @@
    "verse": 22,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription naming where the letter was written",
+   "change": "Doesn't have the subscription naming where the letter was written",
    "note": "The subscription is a late scribal note printed in Textus Receptus editions and the KJV, not part of the letter's text; Murdock does not have it."
   },
   {
@@ -1584,7 +1584,7 @@
    "verse": 15,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription naming where the letter was written",
+   "change": "Doesn't have the subscription naming where the letter was written",
    "note": "The subscription is a late scribal note printed in Textus Receptus editions and the KJV, not part of the letter's text; Murdock does not have it."
   },
   {
@@ -1602,7 +1602,7 @@
    "verse": 10,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the address \"Lord\" (\"Thou, Lord\")",
+   "change": "Doesn't have the address \"Lord\" (\"Thou, Lord\")",
    "note": "The Greek, quoting Psalm 102:25, has kyrie; Murdock's Peshitta lacks it. The words are still addressed to the Son (verse 8)."
   },
   {
@@ -1638,7 +1638,7 @@
    "verse": 30,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"saith the Lord\"",
+   "change": "Doesn't have \"saith the Lord\"",
    "note": "The words are in the Textus Receptus but not in the Peshitta or the early Greek manuscripts; the quotation of Deuteronomy 32:35 is still the Lord's."
   },
   {
@@ -1648,7 +1648,7 @@
    "kind": "deity",
    "weight": "major",
    "change": "\"the Father of spirits\" becomes \"our spiritual fathers\"",
-   "note": "The Greek has \"the Father of spirits\", God; Murdock renders the Peshitta as \"our spiritual fathers\", so the verse no longer speaks of God. Verse 10 still sets God's discipline against that of human fathers."
+   "note": "The Greek has \"the Father of spirits\", God; Murdock renders the Peshitta as \"our spiritual fathers\". Verse 10 still sets God's discipline beside that of human fathers."
   },
   {
    "book": 58,
@@ -1656,7 +1656,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription naming where the letter was written",
+   "change": "Doesn't have the subscription naming where the letter was written",
    "note": "The subscription is a late scribal note printed in Textus Receptus editions and the KJV, not part of the letter's text; Murdock does not have it."
   },
   {
@@ -1674,7 +1674,7 @@
    "verse": 6,
    "kind": "judgment",
    "weight": "minor",
-   "change": "Omits \"set on fire of hell\"",
+   "change": "Doesn't have \"set on fire of hell\"",
    "note": "The Greek has \"by Gehenna\"; Murdock's Peshitta says only that the tongue is itself on fire. The warning about the tongue is kept."
   },
   {
@@ -1710,7 +1710,7 @@
    "verse": 22,
    "kind": "trinity",
    "weight": "minor",
-   "change": "Omits \"through the Spirit\"",
+   "change": "Doesn't have \"through the Spirit\"",
    "note": "The words are in the Textus Receptus but not in the Peshitta or the early Greek manuscripts; obedience to the truth is kept."
   },
   {
@@ -1728,8 +1728,8 @@
    "verse": 2,
    "kind": "salvation",
    "weight": "minor",
-   "change": "Adds \"nourished up to life\" (\"grow unto salvation\")",
-   "note": "The early Greek manuscripts add eis sōtērian, \"unto salvation\", which the Textus Receptus lacks; the Peshitta has it, and Murdock renders it \"to life\"."
+   "change": "Has \"nourished up to life\" (\"grow unto salvation\")",
+   "note": "The early Greek manuscripts have eis sōtērian, \"unto salvation\", and the Textus Receptus doesn't; the Peshitta has it, and Murdock renders it \"to life\"."
   },
   {
    "book": 60,
@@ -1737,8 +1737,8 @@
    "verse": 7,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"the stone which the builders disallowed... head of the corner\"",
-   "note": "It is in every Greek text and in the printed Peshitta; it is missing from this copy of Murdock, perhaps by oversight. The verse breaks off mid-sentence here."
+   "change": "Doesn't have \"the stone which the builders disallowed... head of the corner\"",
+   "note": "The words are in every Greek text and in the printed Peshitta, but not in this copy of Murdock, where the verse breaks off mid-sentence."
   },
   {
    "book": 60,
@@ -1764,7 +1764,7 @@
    "verse": 14,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"on their part he is evil spoken of... glorified\"",
+   "change": "Doesn't have \"on their part he is evil spoken of... glorified\"",
    "note": "The words are in the Textus Receptus but not in the Peshitta or the early Greek manuscripts; the blessing on those reproached is kept."
   },
   {
@@ -1800,7 +1800,7 @@
    "verse": 11,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"before the Lord\"",
+   "change": "Doesn't have \"before the Lord\"",
    "note": "2 Peter is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. Some Greek manuscripts and the Latin also lack the words."
   },
   {
@@ -1809,7 +1809,7 @@
    "verse": 17,
    "kind": "judgment",
    "weight": "minor",
-   "change": "Omits \"for ever\"",
+   "change": "Doesn't have \"for ever\"",
    "note": "2 Peter is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. Some early Greek manuscripts also lack the words; the darkness reserved for them is kept."
   },
   {
@@ -1818,7 +1818,7 @@
    "verse": 18,
    "kind": "other",
    "weight": "minor",
-   "change": "Adds \"and of God the Father\"",
+   "change": "Has \"and of God the Father\"",
    "note": "2 Peter is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. The words are not in the Greek; the doxology is otherwise the same."
   },
   {
@@ -1845,7 +1845,7 @@
    "verse": 16,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and God in him\"",
+   "change": "Doesn't have \"and God in him\"",
    "note": "The words are in the Greek texts; Murdock's Peshitta lacks them. The mutual indwelling is stated in 4:13 and 4:15."
   },
   {
@@ -1863,7 +1863,7 @@
    "verse": 8,
    "kind": "trinity",
    "weight": "minor",
-   "change": "Omits \"in earth\"",
+   "change": "Doesn't have \"in earth\"",
    "note": "\"In earth\" belongs to the heavenly witnesses of verse 7 and is not in the Peshitta or the early Greek manuscripts; the three witnesses, the Spirit, water and blood, remain."
   },
   {
@@ -1881,7 +1881,7 @@
    "verse": 13,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and that ye may believe on the name of the Son of God\"",
+   "change": "Doesn't have \"and that ye may believe on the name of the Son of God\"",
    "note": "The words are in the Textus Receptus but not in the Peshitta or the early Greek manuscripts; belief in the Son's name is still in the verse."
   },
   {
@@ -1890,7 +1890,7 @@
    "verse": 21,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "The words are in the Textus Receptus but not in the Peshitta or the early Greek manuscripts; the meaning is unchanged."
   },
   {
@@ -1926,8 +1926,8 @@
    "verse": 25,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"wise\"; adds \"by means of Jesus the Messiah our Lord\"",
-   "note": "Jude is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. Both agree with the early Greek manuscripts against the Textus Receptus; God is still the only God and Saviour."
+   "change": "Doesn't have \"wise\"; has \"by means of Jesus the Messiah our Lord\"",
+   "note": "Jude is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. Both read as the early Greek manuscripts do, where the Textus Receptus has \"wise\"; God is still the only God and Saviour."
   },
   {
    "book": 66,
@@ -1944,7 +1944,7 @@
    "verse": 8,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"the beginning and the ending\"; \"the Lord\" becomes \"the Lord God\"",
+   "change": "Doesn't have \"the beginning and the ending\"; \"the Lord\" becomes \"the Lord God\"",
    "note": "Revelation is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. Both agree with the early Greek manuscripts against the Textus Receptus; \"Alpha and Omega\" is kept."
   },
   {
@@ -1953,7 +1953,7 @@
    "verse": 11,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"I am Alpha and Omega, the first and the last\"",
+   "change": "Doesn't have \"I am Alpha and Omega, the first and the last\"",
    "note": "Revelation is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. The words are in the Textus Receptus but not in the Greek manuscripts generally; Christ still says \"I am the First and the Last\" in 1:17."
   },
   {
@@ -1971,7 +1971,7 @@
    "verse": 14,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"four and twenty\" and \"him that liveth for ever and ever\"",
+   "change": "Doesn't have \"four and twenty\" and \"him that liveth for ever and ever\"",
    "note": "Revelation is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. The words are in the Textus Receptus but not in Sinaiticus or most early witnesses; the elders still worship."
   },
   {
@@ -1980,8 +1980,8 @@
    "verse": 7,
    "kind": "other",
    "weight": "minor",
-   "change": "\"mingled with blood\" becomes \"mingled with water\"; adds a third of the earth burned",
-   "note": "Revelation is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. The Greek has \"blood\"; \"water\" is that text's reading. The early Greek manuscripts also have the third of the earth burned, which the Textus Receptus lacks."
+   "change": "\"mingled with blood\" becomes \"mingled with water\"; has a third of the earth burned",
+   "note": "Revelation is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. The Greek has \"blood\"; \"water\" is that text's reading. The early Greek manuscripts also have the third of the earth burned; the Textus Receptus doesn't."
   },
   {
    "book": 66,
@@ -2007,7 +2007,7 @@
    "verse": 17,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"and art to come\"",
+   "change": "Doesn't have \"and art to come\"",
    "note": "Revelation is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. The words are in the Textus Receptus but not in the early Greek manuscripts, since God has now come to reign."
   },
   {
@@ -2016,8 +2016,8 @@
    "verse": 17,
    "kind": "deity",
    "weight": "minor",
-   "change": "\"Jesus Christ\" becomes \"Jesus\"; adds \"he stood on the sand\"",
-   "note": "Revelation is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. \"Christ\" is in the Textus Receptus but not the early Greek manuscripts. The added line is the KJV's 13:1 \"I stood\", which those manuscripts read as \"he stood\"."
+   "change": "\"Jesus Christ\" becomes \"Jesus\"; has \"he stood on the sand\"",
+   "note": "Revelation is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. \"Christ\" is in the Textus Receptus but not the early Greek manuscripts. The last line is the KJV's 13:1 \"I stood\", which those manuscripts read as \"he stood\"."
   },
   {
    "book": 66,
@@ -2025,7 +2025,7 @@
    "verse": 12,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"causeth the earth... to worship the first beast\"",
+   "change": "Doesn't have \"causeth the earth... to worship the first beast\"",
    "note": "Revelation is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. The clause is in the Greek texts; worship of the beast is still told in 13:8 and 13:15."
   },
   {
@@ -2034,7 +2034,7 @@
    "verse": 14,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the miracles done \"in the sight of the beast\"",
+   "change": "Doesn't have the miracles done \"in the sight of the beast\"",
    "note": "Revelation is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. The words are in the Greek texts; the signs are still told in verse 13."
   },
   {
@@ -2043,7 +2043,7 @@
    "verse": 5,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"before the throne of God\"",
+   "change": "Doesn't have \"before the throne of God\"",
    "note": "Revelation is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. The words are in the Textus Receptus but not in the early Greek manuscripts; they are still called without fault."
   },
   {
@@ -2052,7 +2052,7 @@
    "verse": 15,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Thrust in thy sickle, and reap... the harvest... is ripe\"",
+   "change": "Doesn't have \"Thrust in thy sickle, and reap... the harvest... is ripe\"",
    "note": "Revelation is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. The angel's words are in the Greek texts; the reaping is still told in verse 16."
   },
   {
@@ -2061,7 +2061,7 @@
    "verse": 20,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"without the city, and blood came out of the winepress\"",
+   "change": "Doesn't have \"without the city, and blood came out of the winepress\"",
    "note": "Revelation is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. The words are in the Greek texts; the depth \"to the horses' bridles\" is kept without saying what rose so high."
   },
   {
@@ -2070,7 +2070,7 @@
    "verse": 5,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"O Lord\"; \"and shalt be\" becomes \"and art holy\"",
+   "change": "Doesn't have \"O Lord\"; \"and shalt be\" becomes \"and art holy\"",
    "note": "Revelation is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. \"O Lord\" and \"shalt be\" are in the Textus Receptus (the latter from Beza); the Greek manuscripts read \"the Holy One\", as here."
   },
   {
@@ -2079,7 +2079,7 @@
    "verse": 22,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"the sound of a millstone shall be heard no more\"",
+   "change": "Doesn't have \"the sound of a millstone shall be heard no more\"",
    "note": "Revelation is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. Most Greek manuscripts have it; the city's silence is still told."
   },
   {
@@ -2097,7 +2097,7 @@
    "verse": 5,
    "kind": "judgment",
    "weight": "major",
-   "change": "Omits \"But the rest of the dead lived not again until the thousand years were finished\"",
+   "change": "Doesn't have \"But the rest of the dead lived not again until the thousand years...\"",
    "note": "Revelation is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. The sentence is in most Greek manuscripts and the Textus Receptus but not in Sinaiticus or this Syriac text; \"the first resurrection\" is still named."
   },
   {
@@ -2124,8 +2124,8 @@
    "verse": 14,
    "kind": "judgment",
    "weight": "minor",
-   "change": "\"death and hell\" becomes \"death and the grave\"; adds \"this lake of fire\"",
-   "note": "Revelation is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. The Greek has hadēs, which the KJV renders \"hell\"; the early Greek manuscripts add \"the lake of fire\", which the Textus Receptus lacks."
+   "change": "\"death and hell\" becomes \"death and the grave\"; has \"this lake of fire\"",
+   "note": "Revelation is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. The Greek has hadēs, the realm of the dead, which the KJV renders \"hell\". The early Greek manuscripts have \"the lake of fire\" at the end; the Textus Receptus doesn't."
   },
   {
    "book": 66,
@@ -2152,7 +2152,7 @@
    "kind": "salvation",
    "weight": "major",
    "change": "\"the book of life\" becomes \"the tree of life\"",
-   "note": "Revelation is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. The Textus Receptus reads \"book\"; every Greek manuscript reads \"tree\". Erasmus took \"book\" from the Latin. Losing a share in the holy city is kept."
+   "note": "Revelation is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. The Textus Receptus reads \"book\", which Erasmus took from the Latin; almost every Greek manuscript reads \"tree\". Both warn of losing a share in the holy city."
   }
  ]
 }

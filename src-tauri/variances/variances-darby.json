@@ -100,7 +100,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"perish for ever\" becomes \"be for destruction\"",
-   "note": "The Hebrew 'adey 'obed can be read \"for ever perishing\" or \"unto destruction\"; Darby takes the latter. A translation choice that drops the note of permanence."
+   "note": "The Hebrew 'adey 'obed can be read \"for ever perishing\" or \"unto destruction\"; the KJV has the former, Darby the latter. A translation choice."
   },
   {
    "book": 4,
@@ -118,7 +118,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"the lowest hell\" becomes \"the lowest Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 5,
@@ -145,7 +145,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"son of Manasseh\" becomes \"son of Moses\"",
-   "note": "The Hebrew writes Moses (MSH) with a raised letter nun added to make Manasseh, probably to spare Moses' name; Darby reads Moses, as some Septuagint copies and the Vulgate do."
+   "note": "The Masoretic text writes the name with a raised letter nun. With it the name is Manasseh, as the KJV has; without it, Moses, which Darby follows with some Septuagint copies and the Vulgate."
   },
   {
    "book": 7,
@@ -190,7 +190,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"fifty thousand and threescore and ten men\" becomes \"seventy men\"",
-   "note": "The Masoretic text has \"seventy men, fifty thousand men\"; Darby follows Josephus and a few Hebrew manuscripts that lack the fifty thousand, which many take as a copying addition."
+   "note": "The Masoretic text has \"seventy men, fifty thousand men\", and the KJV follows it. Darby follows Josephus and a few Hebrew manuscripts that don't have the fifty thousand."
   },
   {
    "book": 9,
@@ -199,7 +199,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"reigned one year\" becomes \"was... years old when he became king\"",
-   "note": "The Hebrew reads literally \"Saul was a year old when he began to reign\", a number having dropped out; Darby leaves a gap where the KJV reads it as his first year."
+   "note": "The Hebrew reads literally \"Saul was a year old when he began to reign\". The KJV reads it as his first year; Darby leaves a gap for his age."
   },
   {
    "book": 10,
@@ -217,7 +217,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"The sorrows of hell\" becomes \"The bands of Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 10,
@@ -243,7 +243,7 @@
    "verse": 7,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"our God\" after \"Jehovah\"",
+   "change": "Doesn't have \"our God\" after \"Jehovah\"",
    "note": "The Hebrew has \"Jehovah our God\" (YHWH eloheinu), as the KJV and ASV render it; Darby's text has \"Jehovah\" alone. The referent is the same."
   },
   {
@@ -280,7 +280,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"deeper than hell\" becomes \"deeper than Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 18,
@@ -307,7 +307,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"Hell is naked\" becomes \"Sheol is naked\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 19,
@@ -316,7 +316,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"turned into hell\" becomes \"turned into Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 19,
@@ -334,7 +334,7 @@
    "kind": "prophecy",
    "weight": "minor",
    "change": "\"in hell\" becomes \"to Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice. Darby keeps \"thy Holy One\", which Acts 2:27 applies to Christ."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice. Darby keeps \"thy Holy One\", which Acts 2:27 applies to Christ."
   },
   {
    "book": 19,
@@ -343,7 +343,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"The sorrows of hell\" becomes \"The bands of Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 19,
@@ -370,7 +370,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"go down quick into hell\" becomes \"alive into Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 19,
@@ -397,7 +397,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"the lowest hell\" becomes \"the lowest Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 19,
@@ -406,7 +406,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"the pains of hell\" becomes \"the anguish of Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 19,
@@ -415,7 +415,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"my bed in hell\" becomes \"my bed in Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 20,
@@ -424,7 +424,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"take hold on hell\" becomes \"take hold on Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 20,
@@ -433,7 +433,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"the way to hell\" becomes \"the way to Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 20,
@@ -442,7 +442,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"the depths of hell\" becomes \"the depths of Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 20,
@@ -451,7 +451,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"Hell and destruction\" becomes \"Sheol and destruction\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 20,
@@ -460,7 +460,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"hell beneath\" becomes \"Sheol beneath\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 20,
@@ -487,7 +487,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"deliver his soul from hell\" becomes \"from Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 20,
@@ -505,7 +505,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"Hell and destruction\" becomes \"Sheol and destruction\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 20,
@@ -523,7 +523,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"hell hath enlarged herself\" becomes \"Sheol enlarge its desire\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 23,
@@ -541,7 +541,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"Hell from beneath\" becomes \"Sheol from beneath\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 23,
@@ -550,7 +550,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"brought down to hell\" becomes \"brought down to Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 23,
@@ -568,7 +568,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"with hell are we at agreement\" becomes \"with Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 23,
@@ -577,7 +577,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"agreement with hell\" becomes \"agreement with Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 23,
@@ -613,7 +613,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"debase thyself even unto hell\" becomes \"unto Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 23,
@@ -631,7 +631,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"cast him down to hell\" becomes \"to Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 26,
@@ -640,7 +640,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"went down into hell\" becomes \"into Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 26,
@@ -649,7 +649,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"out of the midst of hell\" becomes \"of Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 26,
@@ -658,7 +658,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"gone down to hell\" becomes \"gone down to Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 27,
@@ -730,7 +730,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"dig into hell\" becomes \"dig into Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 32,
@@ -739,7 +739,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"out of the belly of hell\" becomes \"of Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 35,
@@ -748,7 +748,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"enlargeth his desire as hell\" becomes \"as Sheol\"",
-   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (it also renders she'ol \"grave\" and \"pit\"). A translation choice."
+   "note": "The Hebrew is she'ol, the realm of the dead; Darby keeps the Hebrew word where the KJV has \"hell\" (elsewhere the KJV also has \"grave\" and \"pit\"). A translation choice."
   },
   {
    "book": 38,
@@ -792,7 +792,7 @@
    "verse": 13,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits the doxology \"For thine is the kingdom... Amen\"",
+   "change": "Doesn't have the doxology \"For thine is the kingdom... Amen\"",
    "note": "The doxology is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or the earliest Latin witnesses; Darby follows the latter. It echoes 1 Chronicles 29:11."
   },
   {
@@ -819,7 +819,7 @@
    "verse": 29,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Jesus\" from the demons' address",
+   "change": "Doesn't have \"Jesus\" from the demons' address",
    "note": "The name is in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus; they still call him \"Son of God\"."
   },
   {
@@ -891,7 +891,7 @@
    "verse": 8,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"draweth nigh unto me with their mouth\"",
+   "change": "Doesn't have \"draweth nigh unto me with their mouth\"",
    "note": "The phrase is in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus; it is in the Septuagint of Isaiah 29:13, which is quoted."
   },
   {
@@ -972,7 +972,7 @@
    "verse": 22,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"to be baptized with the baptism\" clause",
+   "change": "Doesn't have \"to be baptized with the baptism\" clause",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or Bezae; it stands in Mark 10:38."
   },
   {
@@ -999,7 +999,7 @@
    "verse": 8,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"even Christ\" as the one master",
+   "change": "Doesn't have \"even Christ\" as the one master",
    "note": "\"Christ\" is in the Textus Receptus but not in Sinaiticus or Vaticanus here; verse 10 still names Christ as the one master."
   },
   {
@@ -1008,7 +1008,7 @@
    "verse": 14,
    "kind": "omission",
    "weight": "major",
-   "change": "Verse omitted (woe for devouring widows' houses)",
+   "change": "Verse not in its text (woe for devouring widows' houses)",
    "note": "The verse is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or Bezae; it is likely from Mark 12:40 and Luke 20:47, where it stands."
   },
   {
@@ -1026,7 +1026,7 @@
    "verse": 13,
    "kind": "judgment",
    "weight": "major",
-   "change": "Omits \"wherein the Son of man cometh\"",
+   "change": "Doesn't have \"wherein the Son of man cometh\"",
    "note": "The phrase is in the later manuscripts and the Textus Receptus but not in Sinaiticus, Vaticanus or Bezae. The coming of the Son of man is the subject of 24:44 and 25:31."
   },
   {
@@ -1035,7 +1035,7 @@
    "verse": 35,
    "kind": "prophecy",
    "weight": "major",
-   "change": "Omits the fulfilment \"They parted my garments among them\"",
+   "change": "Doesn't have the fulfilment \"They parted my garments among them\"",
    "note": "The quotation of Psalm 22:18 is in the Textus Receptus but not in most Greek manuscripts, early or Byzantine; it likely comes from John 19:24, where it stands."
   },
   {
@@ -1044,7 +1044,7 @@
    "verse": 20,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "\"Amen\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or Bezae."
   },
   {
@@ -1089,7 +1089,7 @@
    "verse": 11,
    "kind": "judgment",
    "weight": "major",
-   "change": "Omits \"more tolerable for Sodom and Gomorrha in the day of judgment\"",
+   "change": "Doesn't have \"more tolerable for Sodom and Gomorrha in the day of judgment\"",
    "note": "The sentence is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or Bezae; it stands in Matthew 10:15."
   },
   {
@@ -1107,8 +1107,8 @@
    "verse": 24,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the address \"Lord\"",
-   "note": "\"Lord\" is in the Textus Receptus but not in Sinaiticus, Vaticanus or most other manuscripts; Darby brackets \"with tears\", also missing from the early copies."
+   "change": "Doesn't have the address \"Lord\"",
+   "note": "\"Lord\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus. Darby brackets \"with tears\", which the early copies don't have either. Other verses still call him Lord."
   },
   {
    "book": 41,
@@ -1152,7 +1152,7 @@
    "verse": 10,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"in the name of the Lord\"",
+   "change": "Doesn't have \"in the name of the Lord\"",
    "note": "The phrase is in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus; verse 9 still has \"in the name of the Lord\"."
   },
   {
@@ -1224,7 +1224,7 @@
    "verse": 3,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"but he answered nothing\"",
+   "change": "Doesn't have \"but he answered nothing\"",
    "note": "The clause is in some later manuscripts and the Textus Receptus but not in Sinaiticus, Vaticanus or most others; his silence is told in verses 4-5."
   },
   {
@@ -1242,7 +1242,7 @@
    "verse": 20,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "\"Amen\" is in the Textus Receptus and many later manuscripts but not in most of the older witnesses to these verses; Darby keeps the verses themselves."
   },
   {
@@ -1270,7 +1270,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "\"in spirit\" bracketed as doubtful",
-   "note": "The words are in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus; they may come from 1:80. Darby keeps the words in brackets as doubtful."
+   "note": "The words are in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus; similar words stand in 1:80. Darby keeps the words in brackets as doubtful."
   },
   {
    "book": 42,
@@ -1287,7 +1287,7 @@
    "verse": 8,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"Get thee behind me, Satan\"",
+   "change": "Doesn't have \"Get thee behind me, Satan\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; they stand in Matthew 4:10."
   },
   {
@@ -1296,7 +1296,7 @@
    "verse": 18,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"to heal the brokenhearted\"",
+   "change": "Doesn't have \"to heal the brokenhearted\"",
    "note": "The phrase is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or Bezae; it is in Isaiah 61:1, which is quoted."
   },
   {
@@ -1314,7 +1314,7 @@
    "verse": 31,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"And the Lord said\"",
+   "change": "Doesn't have \"And the Lord said\"",
    "note": "The words are in some late manuscripts and the Textus Receptus but not in nearly all Greek manuscripts, early or Byzantine. Jesus is still the speaker, as verse 24 shows."
   },
   {
@@ -1341,7 +1341,7 @@
    "verse": 56,
    "kind": "salvation",
    "weight": "major",
-   "change": "Omits \"the Son of man is not come to destroy... save\"",
+   "change": "Doesn't have \"the Son of man is not come to destroy... save\"",
    "note": "The words are in the Textus Receptus and many later manuscripts but not in P75, Sinaiticus or Vaticanus; Darby keeps the related words of verse 55 in brackets. Luke 19:10 still says the Son of man came to save."
   },
   {
@@ -1359,7 +1359,7 @@
    "verse": 2,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"which art in heaven\" and \"Thy will be done...\"",
+   "change": "Doesn't have \"which art in heaven\" and \"Thy will be done...\"",
    "note": "The fuller text, as in Matthew 6:9-10, is in the Byzantine text and the Textus Receptus; P75, Vaticanus and others have the shorter Lucan form, which Darby follows."
   },
   {
@@ -1368,7 +1368,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"but deliver us from evil\"",
+   "change": "Doesn't have \"but deliver us from evil\"",
    "note": "The petition is in the Byzantine text and the Textus Receptus but not in P75, Sinaiticus or Vaticanus; Luke's shorter form of the prayer lacks it. It stands in Matthew 6:13."
   },
   {
@@ -1458,7 +1458,7 @@
    "verse": 64,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"they struck him on the face\"",
+   "change": "Doesn't have \"they struck him on the face\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in P75, Sinaiticus or Vaticanus; that he was struck is still said."
   },
   {
@@ -1485,7 +1485,7 @@
    "verse": 53,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "\"Amen\" is in the Byzantine text and the Textus Receptus but not in P75, Sinaiticus or Vaticanus."
   },
   {
@@ -1504,7 +1504,7 @@
    "kind": "salvation",
    "weight": "minor",
    "change": "\"not perish, but\" bracketed as doubtful",
-   "note": "The words are in the Byzantine text and the Textus Receptus but not in P66, P75, Sinaiticus or Vaticanus, probably from 3:16, where they stand. Darby keeps the words in brackets as doubtful."
+   "note": "The words are in the Byzantine text and the Textus Receptus but not in P66, P75, Sinaiticus or Vaticanus; they stand in 3:16. Darby keeps the words in brackets as doubtful."
   },
   {
    "book": 43,
@@ -1512,7 +1512,7 @@
    "verse": 42,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"the Christ\" before \"the Saviour of the world\"",
+   "change": "Doesn't have \"the Christ\" before \"the Saviour of the world\"",
    "note": "\"The Christ\" is in the Byzantine text and the Textus Receptus but not in P66, P75, Sinaiticus or Vaticanus; he is still confessed Saviour of the world."
   },
   {
@@ -1602,7 +1602,7 @@
    "verse": 50,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"he that came to Jesus by night\"",
+   "change": "Doesn't have \"he that came to Jesus by night\"",
    "note": "Darby follows the first hand of Sinaiticus, which lacks the clause; most manuscripts and the Textus Receptus have \"he that came to him\", which the KJV renders \"to Jesus\". The night visit is told in 3:2."
   },
   {
@@ -1639,7 +1639,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "\"going through the midst of them, and so passed by\" bracketed",
-   "note": "The words are in Alexandrinus, the Byzantine text and the Textus Receptus (and in a fuller form in the first hand of Sinaiticus) but not in P66, P75, Vaticanus or Bezae; they may come from Luke 4:30. Darby keeps the words in brackets as doubtful."
+   "note": "The words are in Alexandrinus, the Byzantine text and the Textus Receptus (and in a fuller form in the first hand of Sinaiticus) but not in P66, P75, Vaticanus or Bezae; similar words stand in Luke 4:30. Darby keeps the words in brackets as doubtful."
   },
   {
    "book": 43,
@@ -1683,7 +1683,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "\"Amen\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus."
   },
   {
@@ -1701,7 +1701,7 @@
    "verse": 30,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"according to the flesh, he would raise up Christ\"",
+   "change": "Doesn't have \"according to the flesh, he would raise up Christ\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or Alexandrinus. Verse 31 still applies the promise to the resurrection of the Christ."
   },
   {
@@ -1791,7 +1791,7 @@
    "verse": 37,
    "kind": "salvation",
    "weight": "major",
-   "change": "Verse omitted (the eunuch's confession of faith)",
+   "change": "Verse not in its text (the eunuch's confession of faith)",
    "note": "The verse is in some later manuscripts, the Latin and the Textus Receptus but not in P45, P74, Sinaiticus, Vaticanus, Alexandrinus or the Byzantine majority. Faith before baptism is still the pattern of 8:12."
   },
   {
@@ -1800,7 +1800,7 @@
    "verse": 5,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"it is hard for thee to kick against the pricks\"",
+   "change": "Doesn't have \"it is hard for thee to kick against the pricks\"",
    "note": "The words are in the Latin and the Textus Receptus but in almost no Greek manuscript here; they stand in 26:14."
   },
   {
@@ -1809,7 +1809,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"trembling... Lord, what wilt thou have me to do?\"",
+   "change": "Doesn't have \"trembling... Lord, what wilt thou have me to do?\"",
    "note": "The words are in the Latin and the Textus Receptus but in no Greek manuscript of this verse; Erasmus brought them in from the Vulgate. The question stands in 22:10."
   },
   {
@@ -1836,7 +1836,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"he shall tell thee what thou oughtest to do\"",
+   "change": "Doesn't have \"he shall tell thee what thou oughtest to do\"",
    "note": "The clause is in some late manuscripts and the Textus Receptus but not in the early or Byzantine manuscripts; the same words stand in 10:32 and 11:14 in substance."
   },
   {
@@ -1854,7 +1854,7 @@
    "verse": 18,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Known unto God are all his works\"",
+   "change": "Doesn't have \"Known unto God are all his works\"",
    "note": "The fuller wording is in the Byzantine text and the Textus Receptus, and Alexandrinus and Bezae have a similar longer form; Sinaiticus, Vaticanus and Ephraemi end the quotation \"known from eternity\"."
   },
   {
@@ -1872,7 +1872,7 @@
    "verse": 34,
    "kind": "omission",
    "weight": "major",
-   "change": "Verse omitted (Silas stays at Antioch)",
+   "change": "Verse not in its text (Silas stays at Antioch)",
    "note": "The verse is in some manuscripts and the Textus Receptus but not in Sinaiticus, Vaticanus, Alexandrinus or the Byzantine majority. It explains 15:40, where Paul chooses Silas."
   },
   {
@@ -1998,7 +1998,7 @@
    "verse": 9,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"let us not fight against God\"",
+   "change": "Doesn't have \"let us not fight against God\"",
    "note": "The words are in some later manuscripts and the Textus Receptus but not in Sinaiticus, Vaticanus or Alexandrinus, which leave the sentence broken off; Darby marks the break."
   },
   {
@@ -2026,7 +2026,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "\"Commanding his accusers to come unto thee\" bracketed",
-   "note": "The clause ends the addition that began in verse 6; it is in the Textus Receptus but not in the early manuscripts. Darby's bracket closes here."
+   "note": "The clause ends the longer reading that began in verse 6; it is in the Textus Receptus but not in the early manuscripts. Darby's bracket closes here."
   },
   {
    "book": 44,
@@ -2070,7 +2070,7 @@
    "verse": 11,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"our Lord\" after \"Christ Jesus\"",
+   "change": "Doesn't have \"our Lord\" after \"Christ Jesus\"",
    "note": "\"Our Lord\" is in the Byzantine text and the Textus Receptus but not in P46, Alexandrinus or Vaticanus."
   },
   {
@@ -2079,7 +2079,7 @@
    "verse": 1,
    "kind": "salvation",
    "weight": "major",
-   "change": "Omits \"who walk not after the flesh, but after the Spirit\"",
+   "change": "Doesn't have \"who walk not after the flesh, but after the Spirit\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus; the same words stand in verse 4."
   },
   {
@@ -2097,7 +2097,7 @@
    "verse": 6,
    "kind": "salvation",
    "weight": "major",
-   "change": "Omits \"But if it be of works...\" clause",
+   "change": "Doesn't have \"But if it be of works...\" clause",
    "note": "The second half is in the Byzantine text and the Textus Receptus but not in P46, Sinaiticus or Alexandrinus; the first half states the same contrast between grace and works."
   },
   {
@@ -2124,7 +2124,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"he that regardeth not the day... doth not regard it\"",
+   "change": "Doesn't have \"he that regardeth not the day... doth not regard it\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or Alexandrinus; the verse keeps the parallel about eating."
   },
   {
@@ -2151,7 +2151,7 @@
    "verse": 20,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "\"Amen\" is in the Textus Receptus and some later manuscripts but not in P46, Sinaiticus or Vaticanus."
   },
   {
@@ -2160,8 +2160,8 @@
    "verse": 27,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"Written to the Romans from Corinthus...\"",
-   "note": "The subscriptions are not part of the letters; they were added by later scribes and printed in the Textus Receptus. Darby, like modern editions, leaves them out."
+   "change": "Doesn't have the subscription \"Written to the Romans from Corinthus...\"",
+   "note": "The subscriptions are copyists' notes printed in the Textus Receptus, not part of the letters. Darby, like modern editions, doesn't print them."
   },
   {
    "book": 46,
@@ -2178,7 +2178,7 @@
    "verse": 20,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and in your spirit, which are God's\"",
+   "change": "Doesn't have \"and in your spirit, which are God's\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in P46, Sinaiticus, Vaticanus or Alexandrinus; the bought body is still God's, as verse 19 says."
   },
   {
@@ -2187,7 +2187,7 @@
    "verse": 5,
    "kind": "other",
    "weight": "major",
-   "change": "Omits \"fasting\"",
+   "change": "Doesn't have \"fasting\"",
    "note": "\"Fasting\" is in the Byzantine text and the Textus Receptus but not in P11, P46, Sinaiticus, Vaticanus or Alexandrinus."
   },
   {
@@ -2232,7 +2232,7 @@
    "verse": 28,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"for the earth is the Lord's, and the fulness thereof\"",
+   "change": "Doesn't have \"for the earth is the Lord's, and the fulness thereof\"",
    "note": "The repeated quotation is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or Alexandrinus; it stands in verse 26."
   },
   {
@@ -2241,7 +2241,7 @@
    "verse": 24,
    "kind": "atonement",
    "weight": "minor",
-   "change": "Omits \"Take, eat\" and \"broken\"",
+   "change": "Doesn't have \"Take, eat\" and \"broken\"",
    "note": "Both are in the Byzantine text and the Textus Receptus but not in P46, Sinaiticus, Vaticanus or Alexandrinus; the body is still given \"for you\"."
   },
   {
@@ -2250,7 +2250,7 @@
    "verse": 29,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"unworthily\" and \"Lord's\" before \"body\"",
+   "change": "Doesn't have \"unworthily\" and \"Lord's\" before \"body\"",
    "note": "Both are in the Byzantine text and the Textus Receptus but not in P46, Sinaiticus, Vaticanus or Alexandrinus; verse 27 still has \"unworthily\" and \"the body and blood of the Lord\"."
   },
   {
@@ -2259,8 +2259,8 @@
    "verse": 47,
    "kind": "deity",
    "weight": "major",
-   "change": "\"the second man is the Lord from heaven\" loses \"the Lord\"",
-   "note": "\"The Lord\" is in the Byzantine text and the Textus Receptus but not in the first hand of Sinaiticus, Vaticanus, Ephraemi or Bezae; P46 reads \"spiritual\". The second man is still \"out of heaven\"."
+   "change": "Doesn't have \"the Lord\" in \"the second man is the Lord from heaven\"",
+   "note": "\"The Lord\" is in the Byzantine text and the Textus Receptus but not in the first hand of Sinaiticus, Vaticanus, Ephraemi or Bezae; P46 reads \"spiritual\". Darby has \"out of heaven\", and 8:6 calls Christ the one Lord."
   },
   {
    "book": 46,
@@ -2277,8 +2277,8 @@
    "verse": 24,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription about Philippi and Stephanas",
-   "note": "The subscriptions are not part of the letters; they were added by later scribes and printed in the Textus Receptus. Darby, like modern editions, leaves them out."
+   "change": "Doesn't have the subscription about Philippi and Stephanas",
+   "note": "The subscriptions are copyists' notes printed in the Textus Receptus, not part of the letters. Darby, like modern editions, doesn't print them."
   },
   {
    "book": 47,
@@ -2304,8 +2304,8 @@
    "verse": 14,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Amen\" and the subscription",
-   "note": "\"Amen\" is in the Textus Receptus but not in P46, Sinaiticus or Vaticanus. The subscriptions are not part of the letters; they were added by later scribes and printed in the Textus Receptus. Darby, like modern editions, leaves them out."
+   "change": "Doesn't have \"Amen\" and the subscription",
+   "note": "\"Amen\" is in the Textus Receptus but not in P46, Sinaiticus or Vaticanus. The subscriptions are copyists' notes printed in the Textus Receptus, not part of the letters. Darby, like modern editions, doesn't print them."
   },
   {
    "book": 48,
@@ -2313,7 +2313,7 @@
    "verse": 17,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"in Christ\" after \"confirmed before of God\"",
+   "change": "Doesn't have \"in Christ\" after \"confirmed before of God\"",
    "note": "\"In Christ\" is in the Byzantine text and the Textus Receptus but not in P46, Sinaiticus, Vaticanus or Alexandrinus."
   },
   {
@@ -2340,8 +2340,8 @@
    "verse": 18,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"To the Galatians written from Rome\"",
-   "note": "The subscriptions are not part of the letters; they were added by later scribes and printed in the Textus Receptus. Darby, like modern editions, leaves them out."
+   "change": "Doesn't have the subscription \"To the Galatians written from Rome\"",
+   "note": "The subscriptions are copyists' notes printed in the Textus Receptus, not part of the letters. Darby, like modern editions, doesn't print them."
   },
   {
    "book": 49,
@@ -2349,7 +2349,7 @@
    "verse": 9,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"by Jesus Christ\" as creator",
+   "change": "Doesn't have \"by Jesus Christ\" as creator",
    "note": "\"By Jesus Christ\" is in the Byzantine text and the Textus Receptus but not in P46, Sinaiticus, Vaticanus or Alexandrinus. Creation through Christ is stated in Colossians 1:16 and John 1:3."
   },
   {
@@ -2403,8 +2403,8 @@
    "verse": 24,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Amen\" and the subscription",
-   "note": "The closing \"Amen\" is in the Byzantine text and the Textus Receptus but not in P46, Sinaiticus or Vaticanus. The subscriptions are not part of the letters; they were added by later scribes and printed in the Textus Receptus. Darby, like modern editions, leaves them out."
+   "change": "Doesn't have \"Amen\" and the subscription",
+   "note": "The closing \"Amen\" is in the Byzantine text and the Textus Receptus but not in P46, Sinaiticus or Vaticanus. The subscriptions are copyists' notes printed in the Textus Receptus, not part of the letters. Darby, like modern editions, doesn't print them."
   },
   {
    "book": 50,
@@ -2413,7 +2413,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "Verses 16 and 17 are in the reverse order",
-   "note": "Darby follows Sinaiticus, Vaticanus and Alexandrinus, which put the preachers \"of love\" first; the Textus Receptus puts those \"of contention\" first. Nothing is lost."
+   "note": "Darby follows Sinaiticus, Vaticanus and Alexandrinus, which put the preachers \"of love\" first; the Textus Receptus puts those \"of contention\" first. The content is the same."
   },
   {
    "book": 50,
@@ -2430,7 +2430,7 @@
    "verse": 16,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"rule\" and \"let us mind the same thing\"",
+   "change": "Doesn't have \"rule\" and \"let us mind the same thing\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in P16, P46, Sinaiticus or Vaticanus; the call to be of one mind stands in 2:2."
   },
   {
@@ -2448,8 +2448,8 @@
    "verse": 23,
    "kind": "omission",
    "weight": "minor",
-   "change": "\"with you all. Amen\" becomes \"with your spirit. Amen\"; subscription omitted",
-   "note": "\"With your spirit\" is the reading of P46, Sinaiticus, Vaticanus and Alexandrinus. The subscriptions are not part of the letters; they were added by later scribes and printed in the Textus Receptus. Darby, like modern editions, leaves them out."
+   "change": "\"with you all. Amen\" becomes \"with your spirit. Amen\"; doesn't have the subscription",
+   "note": "\"With your spirit\" is the reading of P46, Sinaiticus, Vaticanus and Alexandrinus. The subscriptions are copyists' notes printed in the Textus Receptus, not part of the letters. Darby, like modern editions, doesn't print them."
   },
   {
    "book": 51,
@@ -2466,7 +2466,7 @@
    "verse": 14,
    "kind": "atonement",
    "weight": "major",
-   "change": "Omits \"through his blood\"",
+   "change": "Doesn't have \"through his blood\"",
    "note": "The phrase is in some later manuscripts and the Textus Receptus but not in Sinaiticus, Vaticanus or the Byzantine majority; it is likely from Ephesians 1:7. Redemption by his blood is stated in Colossians 1:20."
   },
   {
@@ -2493,7 +2493,7 @@
    "verse": 2,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"and of the Father, and of Christ\"",
+   "change": "Doesn't have \"and of the Father, and of Christ\"",
    "note": "Darby reads \"the mystery of God\" alone, with a few late witnesses. The Textus Receptus has \"of God, and of the Father, and of Christ\"; P46 and Vaticanus have \"of God, Christ\", calling Christ the mystery of God. 1:27 still says the mystery is Christ in you."
   },
   {
@@ -2529,8 +2529,8 @@
    "verse": 18,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Amen\" and the subscription",
-   "note": "The closing \"Amen\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or Alexandrinus. The subscriptions are not part of the letters; they were added by later scribes and printed in the Textus Receptus. Darby, like modern editions, leaves them out."
+   "change": "Doesn't have \"Amen\" and the subscription",
+   "note": "The closing \"Amen\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or Alexandrinus. The subscriptions are copyists' notes printed in the Textus Receptus, not part of the letters. Darby, like modern editions, doesn't print them."
   },
   {
    "book": 52,
@@ -2538,7 +2538,7 @@
    "verse": 1,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"from God our Father, and the Lord Jesus Christ\"",
+   "change": "Doesn't have \"from God our Father, and the Lord Jesus Christ\"",
    "note": "The words are in Sinaiticus, Alexandrinus, the Byzantine text and the Textus Receptus but not in Vaticanus, which Darby follows here. God the Father and the Lord Jesus Christ are named earlier in the verse."
   },
   {
@@ -2574,8 +2574,8 @@
    "verse": 28,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Amen\" and the subscription",
-   "note": "The closing \"Amen\" is in the Byzantine text and the Textus Receptus but not in Vaticanus or the first hand of Sinaiticus. The subscriptions are not part of the letters; they were added by later scribes and printed in the Textus Receptus. Darby, like modern editions, leaves them out."
+   "change": "Doesn't have \"Amen\" and the subscription",
+   "note": "The closing \"Amen\" is in the Byzantine text and the Textus Receptus but not in Vaticanus or the first hand of Sinaiticus. The subscriptions are copyists' notes printed in the Textus Receptus, not part of the letters. Darby, like modern editions, doesn't print them."
   },
   {
    "book": 53,
@@ -2592,7 +2592,7 @@
    "verse": 4,
    "kind": "other",
    "weight": "minor",
-   "change": "Omits \"as God\" before \"sitteth in the temple\"",
+   "change": "Doesn't have \"as God\" before \"sitteth in the temple\"",
    "note": "\"As God\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or Alexandrinus; he still shows himself \"that he is God\"."
   },
   {
@@ -2602,7 +2602,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the Lord\" becomes \"the Lord Jesus\"",
-   "note": "\"Jesus\" is in Sinaiticus, Alexandrinus and other early witnesses but not in the Byzantine text or the Textus Receptus. Darby adds it."
+   "note": "\"Jesus\" is in Sinaiticus, Alexandrinus and other early witnesses, which Darby follows, but not in the Byzantine text or the Textus Receptus."
   },
   {
    "book": 53,
@@ -2610,8 +2610,8 @@
    "verse": 18,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Amen\" and the subscription",
-   "note": "The closing \"Amen\" is in the Byzantine text and the Textus Receptus but not in the first hand of Sinaiticus or Vaticanus. The subscriptions are not part of the letters; they were added by later scribes and printed in the Textus Receptus. Darby, like modern editions, leaves them out."
+   "change": "Doesn't have \"Amen\" and the subscription",
+   "note": "The closing \"Amen\" is in the Byzantine text and the Textus Receptus but not in the first hand of Sinaiticus or Vaticanus. The subscriptions are copyists' notes printed in the Textus Receptus, not part of the letters. Darby, like modern editions, doesn't print them."
   },
   {
    "book": 54,
@@ -2620,7 +2620,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the Lord Jesus Christ\" becomes \"Christ Jesus\"",
-   "note": "The Byzantine text and the Textus Receptus have \"Lord Jesus Christ\"; Sinaiticus, Alexandrinus and the first hand of Claromontanus have \"Christ Jesus\"."
+   "note": "The Byzantine text and the Textus Receptus have \"Lord Jesus Christ\"; Alexandrinus and the first hand of Claromontanus have \"Christ Jesus\"."
   },
   {
    "book": 54,
@@ -2629,7 +2629,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the only wise God\" becomes \"only God\"",
-   "note": "\"Wise\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Alexandrinus or the first hand of Claromontanus; it may come from Romans 16:27."
+   "note": "\"Wise\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Alexandrinus or the first hand of Claromontanus; similar words stand in Romans 16:27."
   },
   {
    "book": 54,
@@ -2637,8 +2637,8 @@
    "verse": 7,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"in Christ\" from \"I speak the truth\"",
-   "note": "\"In Christ\" is in the first hand of Sinaiticus, the Byzantine text and the Textus Receptus but not in Alexandrinus or the first hand of Claromontanus; it may come from Romans 9:1."
+   "change": "Doesn't have \"in Christ\" from \"I speak the truth\"",
+   "note": "\"In Christ\" is in the first hand of Sinaiticus, the Byzantine text and the Textus Receptus but not in Alexandrinus or the first hand of Claromontanus; similar words stand in Romans 9:1."
   },
   {
    "book": 54,
@@ -2655,7 +2655,7 @@
    "verse": 12,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"in spirit\"",
+   "change": "Doesn't have \"in spirit\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Alexandrinus or Ephraemi."
   },
   {
@@ -2682,7 +2682,7 @@
    "verse": 5,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"from such withdraw thyself\"",
+   "change": "Doesn't have \"from such withdraw thyself\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Alexandrinus or the first hand of Claromontanus."
   },
   {
@@ -2691,7 +2691,7 @@
    "verse": 21,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Amen\" and the subscription",
+   "change": "Doesn't have \"Amen\" and the subscription",
    "note": "The closing \"Amen\" is in the Byzantine text and the Textus Receptus but not in the first hand of Sinaiticus or Alexandrinus. The subscriptions are not part of the letters; they were added by later scribes and printed in the Textus Receptus. Darby, like modern editions, leaves them out."
   },
   {
@@ -2718,7 +2718,7 @@
    "verse": 22,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Amen\" and the subscription",
+   "change": "Doesn't have \"Amen\" and the subscription",
    "note": "The closing \"Amen\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Alexandrinus or Ephraemi. The subscriptions are not part of the letters; they were added by later scribes and printed in the Textus Receptus. Darby, like modern editions, leaves them out."
   },
   {
@@ -2727,7 +2727,7 @@
    "verse": 4,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"mercy\"; \"the Lord Jesus Christ\" becomes \"Christ Jesus\"",
+   "change": "Doesn't have \"mercy\"; \"the Lord Jesus Christ\" becomes \"Christ Jesus\"",
    "note": "The Textus Receptus has \"grace, mercy, and peace\" and \"Lord Jesus Christ\"; Sinaiticus and Ephraemi have \"grace and peace\" and \"Christ Jesus\"."
   },
   {
@@ -2736,7 +2736,7 @@
    "verse": 15,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Amen\" and the subscription",
+   "change": "Doesn't have \"Amen\" and the subscription",
    "note": "The closing \"Amen\" is in the Byzantine text and the Textus Receptus but not in the first hand of Sinaiticus or Ephraemi. The subscriptions are not part of the letters; they were added by later scribes and printed in the Textus Receptus. Darby, like modern editions, leaves them out."
   },
   {
@@ -2754,7 +2754,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Amen\" and the subscription",
+   "change": "Doesn't have \"Amen\" and the subscription",
    "note": "The closing \"Amen\" is in the Byzantine text and the Textus Receptus but not in P87 or the first hand of Sinaiticus. The subscriptions are not part of the letters; they were added by later scribes and printed in the Textus Receptus. Darby, like modern editions, leaves them out."
   },
   {
@@ -2763,7 +2763,7 @@
    "verse": 3,
    "kind": "atonement",
    "weight": "minor",
-   "change": "\"by himself\" bracketed; omits \"our\"",
+   "change": "\"by himself\" bracketed; doesn't have \"our\"",
    "note": "\"By himself\" and \"our\" are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or Alexandrinus; Darby keeps \"by himself\" in brackets. The purging is still his own work."
   },
   {
@@ -2790,7 +2790,7 @@
    "verse": 9,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"O God\"",
+   "change": "Doesn't have \"O God\"",
    "note": "\"O God\" is in some later manuscripts and the Textus Receptus but not in P46, the first hand of Sinaiticus, Alexandrinus or Ephraemi; it stands in verse 7."
   },
   {
@@ -2808,7 +2808,7 @@
    "verse": 34,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"in heaven\"; \"me in my bonds\" becomes \"prisoners\"",
+   "change": "Doesn't have \"in heaven\"; \"me in my bonds\" becomes \"prisoners\"",
    "note": "The Textus Receptus has \"my bonds\" and \"in heaven\"; Alexandrinus and others have \"the prisoners\", and P13, P46, Sinaiticus (first hand) and Alexandrinus lack \"in heaven\". The better and abiding possession is still promised."
   },
   {
@@ -2817,7 +2817,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"Written to the Hebrews from Italy\"",
+   "change": "Doesn't have the subscription \"Written to the Hebrews from Italy\"",
    "note": "The subscriptions are not part of the letters; they were added by later scribes and printed in the Textus Receptus. Darby, like modern editions, leaves them out."
   },
   {
@@ -2844,7 +2844,7 @@
    "verse": 22,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"through the Spirit\"",
+   "change": "Doesn't have \"through the Spirit\"",
    "note": "The phrase is in the Byzantine text and the Textus Receptus but not in P72, Sinaiticus, Vaticanus or Alexandrinus; the Spirit's sanctifying work is named in 1:2."
   },
   {
@@ -2853,7 +2853,7 @@
    "verse": 23,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"for ever\" of the word of God",
+   "change": "Doesn't have \"for ever\" of the word of God",
    "note": "\"For ever\" is in the Byzantine text and the Textus Receptus but not in P72, Sinaiticus, Vaticanus or Alexandrinus; verse 25 still says the word abides for ever."
   },
   {
@@ -2862,7 +2862,7 @@
    "verse": 2,
    "kind": "salvation",
    "weight": "minor",
-   "change": "Adds \"to salvation\"",
+   "change": "Has \"to salvation\"",
    "note": "\"Unto salvation\" is in P72, Sinaiticus, Vaticanus and Alexandrinus but not in the Byzantine text or the Textus Receptus."
   },
   {
@@ -2889,7 +2889,7 @@
    "verse": 14,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Jesus\" and \"Amen\"",
+   "change": "Doesn't have \"Jesus\" and \"Amen\"",
    "note": "Both are in the Byzantine text and the Textus Receptus but not in Vaticanus or Alexandrinus."
   },
   {
@@ -2908,7 +2908,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"for ever\" bracketed in the reserved darkness",
-   "note": "\"For ever\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus; it may come from Jude 13. Darby keeps the words in brackets as doubtful."
+   "note": "\"For ever\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus; similar words stand in Jude 13. Darby keeps the words in brackets as doubtful."
   },
   {
    "book": 62,
@@ -2916,8 +2916,8 @@
    "verse": 7,
    "kind": "trinity",
    "weight": "major",
-   "change": "Omits the heavenly witnesses: \"the Father, the Word, and the Holy Ghost\"",
-   "note": "The words come from the Latin tradition and are in no Greek manuscript before the 14th century; Erasmus added them in his third edition from one recent Greek copy. The Trinity is taught elsewhere, as in Matthew 28:19."
+   "change": "Doesn't have the heavenly witnesses: \"the Father, the Word, and the Holy Ghost\"",
+   "note": "The words are in the Latin tradition and in no Greek manuscript before the 14th century; Erasmus printed them in his third edition from one recent Greek copy. The Trinity is taught elsewhere, as in Matthew 28:19."
   },
   {
    "book": 62,
@@ -2925,7 +2925,7 @@
    "verse": 8,
    "kind": "trinity",
    "weight": "minor",
-   "change": "Omits \"in earth\", with the heavenly witnesses of verse 7",
+   "change": "Doesn't have \"in earth\", with the heavenly witnesses of verse 7",
    "note": "The words belong with the heavenly witnesses of verse 7 (the Johannine Comma) and are in the same manuscripts, not in the early Greek ones."
   },
   {
@@ -2934,7 +2934,7 @@
    "verse": 13,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and that ye may believe on the name of the Son\"",
+   "change": "Doesn't have \"and that ye may believe on the name of the Son\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or Alexandrinus; belief on the Son is still named in the verse."
   },
   {
@@ -2943,7 +2943,7 @@
    "verse": 21,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "\"Amen\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or Alexandrinus."
   },
   {
@@ -2952,7 +2952,7 @@
    "verse": 9,
    "kind": "other",
    "weight": "minor",
-   "change": "\"transgresseth\" becomes \"goes forward\"; second \"of Christ\" dropped",
+   "change": "\"transgresseth\" becomes \"goes forward\"; doesn't have second \"of Christ\"",
    "note": "The Byzantine text and the Textus Receptus have parabainōn (transgresses); Sinaiticus, Vaticanus and Alexandrinus have proagōn (goes ahead). The second \"of Christ\" is in the Textus Receptus but not in the early manuscripts."
   },
   {
@@ -2961,7 +2961,7 @@
    "verse": 13,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "\"Amen\" is in the Textus Receptus and some later manuscripts but not in Sinaiticus, Vaticanus or Alexandrinus."
   },
   {
@@ -2979,8 +2979,8 @@
    "verse": 25,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"wise\"; adds \"through Jesus Christ our Lord\"",
-   "note": "The Textus Receptus has \"only wise God\" and lacks the phrase about Christ; P72, Sinaiticus, Vaticanus and Alexandrinus lack \"wise\" and add \"through Jesus Christ our Lord\" and \"before all time\"."
+   "change": "Doesn't have \"wise\"; has \"through Jesus Christ our Lord\"",
+   "note": "The Textus Receptus has \"only wise God\"; P72, Sinaiticus, Vaticanus and Alexandrinus don't have \"wise\" but have \"through Jesus Christ our Lord\" and \"before all time\"."
   },
   {
    "book": 66,
@@ -2988,7 +2988,7 @@
    "verse": 8,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"the beginning and the ending\"; \"Lord\" becomes \"Lord God\"",
+   "change": "Doesn't have \"the beginning and the ending\"; \"Lord\" becomes \"Lord God\"",
    "note": "The Textus Receptus has \"the beginning and the ending\" and \"Lord\"; Alexandrinus, Ephraemi and most manuscripts lack the phrase and read \"Lord God\". The phrase stands in 21:6 and 22:13."
   },
   {
@@ -2997,7 +2997,7 @@
    "verse": 9,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Christ\" twice after \"Jesus\"",
+   "change": "Doesn't have \"Christ\" twice after \"Jesus\"",
    "note": "\"Christ\" is in the Textus Receptus but not in Sinaiticus, Alexandrinus or Ephraemi."
   },
   {
@@ -3006,7 +3006,7 @@
    "verse": 11,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"I am Alpha and Omega, the first and the last\"",
+   "change": "Doesn't have \"I am Alpha and Omega, the first and the last\"",
    "note": "The words are in some late manuscripts and the Textus Receptus but not in Sinaiticus, Alexandrinus, Ephraemi or the Byzantine majority. Christ calls himself \"the first and the last\" in 1:17."
   },
   {
@@ -3015,7 +3015,7 @@
    "verse": 18,
    "kind": "judgment",
    "weight": "minor",
-   "change": "\"hell\" becomes \"hades\"; omits \"Amen\"",
+   "change": "\"hell\" becomes \"hades\"; doesn't have \"Amen\"",
    "note": "The Greek is hadēs in both. \"Amen\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Alexandrinus or Ephraemi."
   },
   {
@@ -3024,7 +3024,7 @@
    "verse": 14,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"four and twenty\" and \"him that liveth for ever and ever\"",
+   "change": "Doesn't have \"four and twenty\" and \"him that liveth for ever and ever\"",
    "note": "The words are in the Textus Receptus but not in Sinaiticus, Alexandrinus, Ephraemi or the Byzantine majority; the elders still fall down and worship."
   },
   {
@@ -3051,7 +3051,7 @@
    "verse": 17,
    "kind": "judgment",
    "weight": "minor",
-   "change": "Omits \"and art to come\"",
+   "change": "Doesn't have \"and art to come\"",
    "note": "The words are in some late manuscripts and the Textus Receptus but not in Sinaiticus, Alexandrinus or Ephraemi. Here God has begun to reign, so the title looks to the present."
   },
   {
@@ -3060,7 +3060,7 @@
    "verse": 17,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Christ\" after \"testimony of Jesus\"",
+   "change": "Doesn't have \"Christ\" after \"testimony of Jesus\"",
    "note": "\"Christ\" is in the Textus Receptus and some later manuscripts but not in Sinaiticus, Alexandrinus, Ephraemi or most Byzantine copies."
   },
   {
@@ -3069,7 +3069,7 @@
    "verse": 5,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"before the throne of God\"",
+   "change": "Doesn't have \"before the throne of God\"",
    "note": "The words are in the Textus Receptus and a few late manuscripts but not in Sinaiticus, Alexandrinus, Ephraemi or the Byzantine majority."
   },
   {
@@ -3078,8 +3078,8 @@
    "verse": 5,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"O Lord\"; \"and shalt be\" becomes \"the holy one\"",
-   "note": "The Textus Receptus has \"O Lord\" and \"shalt be\"; Sinaiticus, Alexandrinus, Ephraemi and nearly all others have \"the holy one\" (hosios). Beza conjectured \"shalt be\" to match 1:4."
+   "change": "Doesn't have \"O Lord\"; \"and shalt be\" becomes \"the holy one\"",
+   "note": "The Textus Receptus has \"O Lord\" and \"shalt be\"; Sinaiticus, Alexandrinus, Ephraemi and nearly all others have \"the holy one\" (hosios). \"Shalt be\" is from Beza's edition; 1:4 has \"which is to come\"."
   },
   {
    "book": 66,
@@ -3087,7 +3087,7 @@
    "verse": 1,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"the Lord\" and \"honour\"",
+   "change": "Doesn't have \"the Lord\" and \"honour\"",
    "note": "Both are in the Textus Receptus but not in Sinaiticus, Alexandrinus or Ephraemi; the praise is still to \"our God\"."
   },
   {
@@ -3123,8 +3123,8 @@
    "verse": 14,
    "kind": "judgment",
    "weight": "minor",
-   "change": "\"hell\" becomes \"hades\"; adds \"[even] the lake of fire\"",
-   "note": "The Greek is hadēs in both. \"The lake of fire\" at the end is in Alexandrinus and the Byzantine majority but not in the Textus Receptus."
+   "change": "\"hell\" becomes \"hades\"; has \"[even] the lake of fire\"",
+   "note": "The Greek is hadēs, the realm of the dead, which the KJV renders \"hell\". \"The lake of fire\" at the end is in Alexandrinus and the Byzantine majority but not in the Textus Receptus."
   },
   {
    "book": 66,
@@ -3141,7 +3141,7 @@
    "verse": 24,
    "kind": "salvation",
    "weight": "minor",
-   "change": "Omits \"of them which are saved\" and \"and honour\"",
+   "change": "Doesn't have \"of them which are saved\" and \"and honour\"",
    "note": "Both are in the Textus Receptus but not in the early or most Byzantine manuscripts. Only the saved enter the city, as 21:27 says."
   },
   {

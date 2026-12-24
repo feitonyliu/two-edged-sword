@@ -413,7 +413,7 @@ const my: Record<keyof typeof en, Entry> = {
   "Getting started": "စတင်ခြင်း",
   "Getting started walks you through the app a step at a time, beginning with how to find your way around.":
     "“စတင်ခြင်း” သည် အက်ပ်ကို တစ်ဆင့်ချင်း လမ်းပြပေးပြီး အက်ပ်ထဲ သွားလာပုံမှ စတင်သည်။",
-  "Give me a short prayer drawn from this": "ဤအရာမှ ယူဆောင်ထားသော တိုတိုတုတ်တုတ် ဆုတောင်းချက်တစ်ခု ပေးပါ",
+  "Give me a short prayer drawn from this": "ဤအရာမှ ယူဆောင်ထားသော ဆုတောင်းချက်တိုတစ်ခု ပေးပါ",
   "Go back a step": "အဆင့်တစ်ဆင့် နောက်ပြန်သွားရန်",
   "Go on": "ဆက်လက်ရန်",
   "Go on to {label} (F9)": "{label} သို့ ဆက်လက်သွားရန် (F9)",
@@ -1106,7 +1106,7 @@ const my: Record<keyof typeof en, Entry> = {
   "Through the Bible": "သမ္မာကျမ်းစာ တစ်စောင်လုံး ဖတ်ရန်",
   Thu: "ကြာ",
   "Tick a point when God answers it. It comes here, with the day, to look back on.":
-    "ဘုရားသခင် ဖြေကြားသည့်အခါ ဆုတောင်းချက်ကို အမှန်ခြစ်ပါ။ နောက်ပြန်ကြည့်နိုင်ရန် ၎င်းသည် ရက်စွဲနှင့်အတူ ဤနေရာသို့ ရောက်လာမည်။",
+    "ဘုရားသခင် ဖြေကြားတော်မူသည့်အခါ ဆုတောင်းချက်ကို အမှန်ခြစ်ပါ။ နောက်ပြန်ကြည့်နိုင်ရန် ၎င်းသည် ရက်စွဲနှင့်အတူ ဤနေရာသို့ ရောက်လာမည်။",
   Title: "ခေါင်းစဉ်",
   To: "သို့",
   "To come back to it, open the help (press ? or click ? at the top right) and click Getting started at the top.":
@@ -1203,7 +1203,7 @@ const my: Record<keyof typeof en, Entry> = {
   "Word study needs a Strong's lexicon in your library.": "စကားလုံး လေ့လာမှုအတွက် သင့်စာကြည့်တိုက်တွင် Strong's ဝေါဟာရကျမ်း လိုအပ်သည်။",
   "Word study {code}": "စကားလုံး လေ့လာမှု {code}",
   "Words for “{q}”": "“{q}” အတွက် စကားလုံးများ",
-  "Words of Jesus in red": "ယေရှု၏ စကားများကို အနီရောင်ဖြင့် ပြသခြင်း",
+  "Words of Jesus in red": "သခင်ယေရှု၏ စကားတော်များကို အနီရောင်ဖြင့် ပြသခြင်း",
   "Words the voices say wrong, written the way they say them right — one “word = how to say it” per line.":
     "အသံများ မှားယွင်းပြောသော စကားလုံးများကို မှန်ကန်စွာပြောသည့်အတိုင်း ရေးပါ — တစ်ကြောင်းလျှင် “စကားလုံး = မည်သို့ပြောရမည်” တစ်ခု။",
   "Words, a phrase, or a Strong's number like G509": "စကားလုံးများ၊ စကားစု သို့မဟုတ် G509 ကဲ့သို့ Strong's နံပါတ်",

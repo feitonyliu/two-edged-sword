@@ -18,7 +18,7 @@
    "verse": 25,
    "kind": "virgin-birth",
    "weight": "major",
-   "change": "Omits \"firstborn\" (\"her firstborn son\" becomes \"a son\")",
+   "change": "Doesn't have \"firstborn\" (\"her firstborn son\" becomes \"a son\")",
    "note": "\"Her firstborn\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Luke 2:7 still calls Jesus Mary's firstborn."
   },
   {
@@ -54,7 +54,7 @@
    "verse": 22,
    "kind": "other",
    "weight": "major",
-   "change": "Omits \"without a cause\"",
+   "change": "Doesn't have \"without a cause\"",
    "note": "The word (eikē) is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Without it the warning covers all anger, not only unjust anger."
   },
   {
@@ -63,8 +63,8 @@
    "verse": 44,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"bless them that curse you\" and two other clauses",
-   "note": "These clauses are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. They may come from Luke 6:27-28, where Weymouth keeps them."
+   "change": "Doesn't have \"bless them that curse you\" and two other clauses",
+   "note": "These clauses are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Similar words stand in Luke 6:27-28, where Weymouth keeps them."
   },
   {
    "book": 40,
@@ -72,7 +72,7 @@
    "verse": 13,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits the doxology \"For thine is the kingdom... Amen\"",
+   "change": "Doesn't have the doxology \"For thine is the kingdom... Amen\"",
    "note": "The doxology is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It echoes 1 Chronicles 29:11."
   },
   {
@@ -99,7 +99,7 @@
    "verse": 29,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Jesus\" from the demons' address",
+   "change": "Doesn't have \"Jesus\" from the demons' address",
    "note": "The name is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. They still call him \"Son of God\"."
   },
   {
@@ -144,7 +144,7 @@
    "verse": 51,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Jesus saith unto them\" and the title \"Lord\"",
+   "change": "Doesn't have \"Jesus saith unto them\" and the title \"Lord\"",
    "note": "Both are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The question is still plainly his."
   },
   {
@@ -198,7 +198,7 @@
    "verse": 11,
    "kind": "deity",
    "weight": "minor",
-   "change": "\"Jesus\" becomes \"He\"; omits \"first\" before Elijah comes",
+   "change": "\"Jesus\" becomes \"He\"; doesn't have \"first\" before Elijah comes",
    "note": "\"Jesus\" and \"first\" are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Elijah's coming before the Messiah is still stated in 17:10."
   },
   {
@@ -234,7 +234,7 @@
    "verse": 11,
    "kind": "salvation",
    "weight": "major",
-   "change": "Verse omitted (\"Son of man is come to save\")",
+   "change": "Verse not in its text (\"Son of man is come to save\")",
    "note": "The verse is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. A near-identical saying stands in Luke 19:10."
   },
   {
@@ -243,8 +243,8 @@
    "verse": 9,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"whoso marrieth her which is put away doth commit adultery\"",
-   "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The same teaching stands in Matthew 5:32."
+   "change": "Doesn't have \"whoso marrieth her which is put away doth commit adultery\"",
+   "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Bezae and some others; Weymouth follows the latter. The same teaching stands in Matthew 5:32."
   },
   {
    "book": 40,
@@ -261,7 +261,7 @@
    "verse": 29,
    "kind": "salvation",
    "weight": "minor",
-   "change": "\"everlasting life\" becomes \"the Life of the Ages\"; omits \"or wife\"",
+   "change": "\"everlasting life\" becomes \"the Life of the Ages\"; doesn't have \"or wife\"",
    "note": "\"Of the Ages\" is a translation choice for aiōnios that leaves open whether the life is endless. \"Or wife\" is in the Byzantine text but not in Vaticanus; Mark 10:29 also lacks it in the critical text."
   },
   {
@@ -270,7 +270,7 @@
    "verse": 7,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and whatsoever is right, that shall ye receive\"",
+   "change": "Doesn't have \"and whatsoever is right, that shall ye receive\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The owner's promise of fair pay still stands in verse 4."
   },
   {
@@ -279,7 +279,7 @@
    "verse": 16,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"for many be called, but few chosen\"",
+   "change": "Doesn't have \"for many be called, but few chosen\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The same saying stands in Matthew 22:14."
   },
   {
@@ -288,7 +288,7 @@
    "verse": 22,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"and to be baptized with the baptism\" clause",
+   "change": "Doesn't have \"and to be baptized with the baptism\" clause",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It is kept in Mark 10:38-39."
   },
   {
@@ -324,7 +324,7 @@
    "verse": 8,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"even Christ\" as the one Master",
+   "change": "Doesn't have \"even Christ\" as the one Master",
    "note": "\"Even Christ\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Christ is still named as the one Teacher in verse 10."
   },
   {
@@ -333,7 +333,7 @@
    "verse": 14,
    "kind": "omission",
    "weight": "major",
-   "change": "Verse omitted (\"greater damnation\" for devouring widows' houses)",
+   "change": "Verse not in its text (\"greater damnation\" for devouring widows' houses)",
    "note": "The verse is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The same words stand in Mark 12:40 and Luke 20:47."
   },
   {
@@ -351,7 +351,7 @@
    "verse": 36,
    "kind": "deity",
    "weight": "minor",
-   "change": "Adds \"nor the Son\"",
+   "change": "Has \"nor the Son\"",
    "note": "\"Neither the Son\" is in Sinaiticus and Vaticanus but not in the Byzantine text or the Textus Receptus; Weymouth follows the former. The same words stand in Mark 13:32 in all texts."
   },
   {
@@ -360,7 +360,7 @@
    "verse": 13,
    "kind": "judgment",
    "weight": "major",
-   "change": "Omits \"wherein the Son of man cometh\"",
+   "change": "Doesn't have \"wherein the Son of man cometh\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The call to watch for his coming is still plain from 24:42-44."
   },
   {
@@ -387,7 +387,7 @@
    "verse": 24,
    "kind": "other",
    "weight": "minor",
-   "change": "Omits \"just\" (\"this just person\" becomes \"this murder\")",
+   "change": "Doesn't have \"just\" (\"this just person\" becomes \"this murder\")",
    "note": "\"Of this righteous man\" is in Sinaiticus and the Byzantine text but not in Vaticanus or Codex Bezae; Weymouth follows the shorter reading. Pilate's wife still calls Jesus \"that righteous man\" in 27:19."
   },
   {
@@ -396,8 +396,8 @@
    "verse": 35,
    "kind": "prophecy",
    "weight": "major",
-   "change": "Omits the fulfilment of \"They parted my garments among them\"",
-   "note": "The fulfilment quotation is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It may come from John 19:24, where the fulfilment of Psalm 22:18 still stands."
+   "change": "Doesn't have the fulfilment of \"They parted my garments among them\"",
+   "note": "The fulfilment quotation is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Similar words stand in John 19:24, where the fulfilment of Psalm 22:18 still stands."
   },
   {
    "book": 40,
@@ -414,7 +414,7 @@
    "verse": 20,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "The \"Amen\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It is a liturgical ending."
   },
   {
@@ -432,7 +432,7 @@
    "verse": 42,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"as soon as he had spoken\"",
+   "change": "Doesn't have \"as soon as he had spoken\"",
    "note": "The phrase is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The healing is still immediate."
   },
   {
@@ -450,7 +450,7 @@
    "verse": 15,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"to heal sicknesses\"",
+   "change": "Doesn't have \"to heal sicknesses\"",
    "note": "The phrase is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The authority to heal is still shown in Mark 6:13."
   },
   {
@@ -486,8 +486,8 @@
    "verse": 11,
    "kind": "judgment",
    "weight": "major",
-   "change": "Omits \"more tolerable for Sodom and Gomorrha in the day of judgment\"",
-   "note": "The sentence is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It may come from Matthew 10:15, where it still stands."
+   "change": "Doesn't have \"more tolerable for Sodom and Gomorrha in the day of judgment\"",
+   "note": "The sentence is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Similar words stand in Matthew 10:15."
   },
   {
    "book": 41,
@@ -495,7 +495,7 @@
    "verse": 8,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"as the washing of pots and cups...\"",
+   "change": "Doesn't have \"as the washing of pots and cups...\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Verse 4 still mentions washing cups and pots."
   },
   {
@@ -504,7 +504,7 @@
    "verse": 16,
    "kind": "omission",
    "weight": "major",
-   "change": "Verse omitted (\"If any man have ears to hear\")",
+   "change": "Verse not in its text (\"If any man have ears to hear\")",
    "note": "The verse is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The same saying stands in Mark 4:9 and 4:23."
   },
   {
@@ -522,8 +522,8 @@
    "verse": 1,
    "kind": "deity",
    "weight": "minor",
-   "change": "\"Jesus\" becomes \"He\"; adds \"again\" before the great crowd",
-   "note": "\"Jesus\" and the lack of \"again\" are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The critical text reads palin, \"again\"."
+   "change": "\"Jesus\" becomes \"He\"; has \"again\" before the great crowd",
+   "note": "The Byzantine text and the Textus Receptus have \"Jesus\" and don't have \"again\"; Sinaiticus, Vaticanus and most early witnesses have palin, \"again\", and not the name. Weymouth follows the latter."
   },
   {
    "book": 41,
@@ -531,7 +531,7 @@
    "verse": 26,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"nor tell it to any in the town\"",
+   "change": "Doesn't have \"nor tell it to any in the town\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The command to go home quietly remains."
   },
   {
@@ -549,7 +549,7 @@
    "verse": 24,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Lord\" and \"with tears\"",
+   "change": "Doesn't have \"Lord\" and \"with tears\"",
    "note": "Both are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The father's cry of faith is unchanged."
   },
   {
@@ -558,7 +558,7 @@
    "verse": 29,
    "kind": "other",
    "weight": "major",
-   "change": "Omits \"and fasting\"",
+   "change": "Doesn't have \"and fasting\"",
    "note": "\"And fasting\" is in the Byzantine text, the Textus Receptus and most later manuscripts but not in Sinaiticus or Vaticanus; Weymouth follows the latter. Fasting is still taught in Matthew 6:16-18."
   },
   {
@@ -567,7 +567,7 @@
    "verse": 44,
    "kind": "judgment",
    "weight": "major",
-   "change": "Verse omitted (\"their worm dieth not\")",
+   "change": "Verse not in its text (\"their worm dieth not\")",
    "note": "The verse is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The same words stand in verse 48, taken from Isaiah 66:24."
   },
   {
@@ -576,7 +576,7 @@
    "verse": 46,
    "kind": "judgment",
    "weight": "major",
-   "change": "Verse omitted (\"their worm dieth not\")",
+   "change": "Verse not in its text (\"their worm dieth not\")",
    "note": "The verse is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The same words stand in verse 48."
   },
   {
@@ -585,7 +585,7 @@
    "verse": 49,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and every sacrifice shall be salted with salt\"",
+   "change": "Doesn't have \"and every sacrifice shall be salted with salt\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It echoes Leviticus 2:13."
   },
   {
@@ -594,7 +594,7 @@
    "verse": 21,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"take up the cross\"",
+   "change": "Doesn't have \"take up the cross\"",
    "note": "The phrase is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Taking up the cross is still taught in Mark 8:34."
   },
   {
@@ -612,7 +612,7 @@
    "verse": 10,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"in the name of the Lord\" after \"the kingdom\"",
+   "change": "Doesn't have \"in the name of the Lord\" after \"the kingdom\"",
    "note": "\"In the name of the Lord\" (repeated from verse 9) is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Verse 9 still blesses him who comes in the Lord's name."
   },
   {
@@ -648,7 +648,7 @@
    "verse": 26,
    "kind": "omission",
    "weight": "major",
-   "change": "Verse omitted (Father will not forgive the unforgiving)",
+   "change": "Verse not in its text (Father will not forgive the unforgiving)",
    "note": "The verse is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The same teaching stands in Matthew 6:15."
   },
   {
@@ -675,7 +675,7 @@
    "verse": 19,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and another said, Is it I?\"",
+   "change": "Doesn't have \"and another said, Is it I?\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Each disciple still asks in turn."
   },
   {
@@ -684,7 +684,7 @@
    "verse": 22,
    "kind": "deity",
    "weight": "minor",
-   "change": "\"Jesus\" becomes \"He\"; omits \"eat\"",
+   "change": "\"Jesus\" becomes \"He\"; doesn't have \"eat\"",
    "note": "\"Jesus\" and \"eat\" are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The words of institution are otherwise unchanged."
   },
   {
@@ -693,7 +693,7 @@
    "verse": 28,
    "kind": "prophecy",
    "weight": "major",
-   "change": "Verse omitted (\"numbered with the transgressors\" fulfilled)",
+   "change": "Verse not in its text (\"numbered with the transgressors\" fulfilled)",
    "note": "The verse is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The fulfilment of Isaiah 53:12 still stands in Luke 22:37."
   },
   {
@@ -801,7 +801,7 @@
    "verse": 20,
    "kind": "omission",
    "weight": "major",
-   "change": "Set apart as doubtful, with Mark 16:9-20; omits the closing \"Amen\"",
+   "change": "Set apart as doubtful, with Mark 16:9-20; doesn't have the closing \"Amen\"",
    "note": "Mark 16:9-20 is in nearly all manuscripts and the Textus Receptus but not in Sinaiticus or Vaticanus, which end at 16:8; Weymouth sets it apart as doubtful (italics in this copy). The closing \"Amen\" is in the Byzantine text and the Textus Receptus but not in several other witnesses."
   },
   {
@@ -820,7 +820,7 @@
    "kind": "salvation",
    "weight": "major",
    "change": "\"good will toward men\" becomes \"among men who please Him\"",
-   "note": "The Byzantine text and the Textus Receptus read eudokia (\"good will\"); Sinaiticus, Vaticanus and others read eudokias (\"of good will\"), which Weymouth renders \"men who please Him\". Peace is then limited to those God favours."
+   "note": "The Byzantine text and the Textus Receptus read eudokia (\"good will\"); Sinaiticus, Vaticanus and others read eudokias (\"of good will\"), which Weymouth renders \"men who please Him\". John 3:16 tells of God's love for the world."
   },
   {
    "book": 42,
@@ -846,8 +846,8 @@
    "verse": 40,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"in spirit\"",
-   "note": "The phrase is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It may come from Luke 1:80."
+   "change": "Doesn't have \"in spirit\"",
+   "note": "The phrase is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Similar words stand in Luke 1:80."
   },
   {
    "book": 42,
@@ -882,7 +882,7 @@
    "verse": 33,
    "kind": "other",
    "weight": "minor",
-   "change": "\"Aram\" becomes \"Admin, son of Arni\" (adds a name)",
+   "change": "\"Aram\" becomes \"Admin, son of Arni\"",
    "note": "The critical text reads \"Admin, son of Arni\" where the Textus Receptus has \"Aram\"; the manuscripts vary widely here. Only the names in the list differ."
   },
   {
@@ -891,8 +891,8 @@
    "verse": 4,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"but by every word of God\"",
-   "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It may come from Matthew 4:4, where it still stands."
+   "change": "Doesn't have \"but by every word of God\"",
+   "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Similar words stand in Matthew 4:4."
   },
   {
    "book": 42,
@@ -900,8 +900,8 @@
    "verse": 8,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"Get thee behind me, Satan\"",
-   "note": "The words are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. They may come from Matthew 4:10 (\"Get thee hence, Satan\") or from the same words spoken to Peter in Matthew 16:23 and Mark 8:33."
+   "change": "Doesn't have \"Get thee behind me, Satan\"",
+   "note": "The words are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. A like rebuke stands in Matthew 4:10, and the same words are spoken to Peter in Matthew 16:23 and Mark 8:33."
   },
   {
    "book": 42,
@@ -909,7 +909,7 @@
    "verse": 18,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"to heal the brokenhearted\"",
+   "change": "Doesn't have \"to heal the brokenhearted\"",
    "note": "The phrase is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It is part of Isaiah 61:1, which Jesus is reading."
   },
   {
@@ -918,7 +918,7 @@
    "verse": 34,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the question \"art thou come to destroy us?\"",
+   "change": "Doesn't have the question \"art thou come to destroy us?\"",
    "note": "The question is in all the main manuscripts, critical and Byzantine, so this looks like a slip in this edition rather than a textual choice. The same question stands in Mark 1:24."
   },
   {
@@ -936,8 +936,8 @@
    "verse": 38,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and both are preserved\"",
-   "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It may come from Matthew 9:17."
+   "change": "Doesn't have \"and both are preserved\"",
+   "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Similar words stand in Matthew 9:17."
   },
   {
    "book": 42,
@@ -963,7 +963,7 @@
    "verse": 31,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"And the Lord said\"",
+   "change": "Doesn't have \"And the Lord said\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The saying is still Jesus'."
   },
   {
@@ -990,7 +990,7 @@
    "verse": 54,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"even as Elias did\"",
+   "change": "Doesn't have \"even as Elias did\"",
    "note": "The phrase is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It recalls 2 Kings 1:10-12."
   },
   {
@@ -999,7 +999,7 @@
    "verse": 55,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"Ye know not what manner of spirit ye are of\"",
+   "change": "Doesn't have \"Ye know not what manner of spirit ye are of\"",
    "note": "The rebuke is in many later manuscripts and the Textus Receptus but not in the earliest papyri, Sinaiticus or Vaticanus; Weymouth follows the latter. Jesus still rebukes the disciples."
   },
   {
@@ -1008,7 +1008,7 @@
    "verse": 56,
    "kind": "salvation",
    "weight": "major",
-   "change": "Omits \"the Son of man is not come to destroy... save\"",
+   "change": "Doesn't have \"the Son of man is not come to destroy... save\"",
    "note": "The sentence is in many later manuscripts and the Textus Receptus but not in the earliest papyri, Sinaiticus or Vaticanus; Weymouth follows the latter. Luke 19:10 still says he came to save the lost."
   },
   {
@@ -1017,7 +1017,7 @@
    "verse": 57,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits the address \"Lord\"",
+   "change": "Doesn't have the address \"Lord\"",
    "note": "The address is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The man's offer to follow is unchanged."
   },
   {
@@ -1044,7 +1044,7 @@
    "verse": 2,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"Our... which art in heaven\" and \"Thy will be done...\"",
+   "change": "Doesn't have \"Our... which art in heaven\" and \"Thy will be done...\"",
    "note": "The fuller wording, as in Matthew 6:9-10, is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Luke's shorter prayer keeps the address to the Father."
   },
   {
@@ -1053,7 +1053,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"but deliver us from evil\"",
+   "change": "Doesn't have \"but deliver us from evil\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It stands in Matthew 6:13."
   },
   {
@@ -1062,7 +1062,7 @@
    "verse": 54,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"seeking\" and \"that they might accuse him\"",
+   "change": "Doesn't have \"seeking\" and \"that they might accuse him\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Their hostile aim is still plain."
   },
   {
@@ -1071,7 +1071,7 @@
    "verse": 31,
    "kind": "deity",
    "weight": "minor",
-   "change": "\"the kingdom of God\" becomes \"His Kingdom\"; omits \"all\"",
+   "change": "\"the kingdom of God\" becomes \"His Kingdom\"; doesn't have \"all\"",
    "note": "\"Of God\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. \"His\" plainly refers to the Father of verse 30."
   },
   {
@@ -1107,7 +1107,7 @@
    "verse": 3,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"against thee\"",
+   "change": "Doesn't have \"against thee\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The command to forgive is unchanged."
   },
   {
@@ -1116,7 +1116,7 @@
    "verse": 9,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"I trow not\"",
+   "change": "Doesn't have \"I trow not\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The question still expects the answer no."
   },
   {
@@ -1125,7 +1125,7 @@
    "verse": 36,
    "kind": "omission",
    "weight": "major",
-   "change": "Whole verse omitted",
+   "change": "Whole verse not in its text",
    "note": "The verse is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The same saying stands in Matthew 24:40."
   },
   {
@@ -1143,7 +1143,7 @@
    "verse": 45,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and them that bought\"",
+   "change": "Doesn't have \"and them that bought\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The cleansing of the Temple is unchanged."
   },
   {
@@ -1152,7 +1152,7 @@
    "verse": 13,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"when they see him\"",
+   "change": "Doesn't have \"when they see him\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The meaning is unchanged."
   },
   {
@@ -1161,8 +1161,8 @@
    "verse": 23,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Why tempt ye me?\"",
-   "note": "The question is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It may come from Matthew 22:18 and Mark 12:15, where it stands."
+   "change": "Doesn't have \"Why tempt ye me?\"",
+   "note": "The question is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Similar words stand in Matthew 22:18 and Mark 12:15."
   },
   {
    "book": 42,
@@ -1179,7 +1179,7 @@
    "verse": 31,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"And the Lord said\"",
+   "change": "Doesn't have \"And the Lord said\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The saying is still plainly Jesus'."
   },
   {
@@ -1188,8 +1188,8 @@
    "verse": 17,
    "kind": "omission",
    "weight": "major",
-   "change": "Whole verse omitted",
-   "note": "The verse is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The custom is still stated in Matthew 27:15 and Mark 15:6."
+   "change": "Whole verse not in its text",
+   "note": "The verse is in the Byzantine text and the Textus Receptus but not in P75, Alexandrinus or Vaticanus; Weymouth follows the latter. The custom is still stated in Matthew 27:15 and Mark 15:6."
   },
   {
    "book": 42,
@@ -1197,8 +1197,8 @@
    "verse": 38,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"in letters of Greek, and Latin, and Hebrew\"",
-   "note": "The phrase is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It may come from John 19:20, where it stands."
+   "change": "Doesn't have \"in letters of Greek, and Latin, and Hebrew\"",
+   "note": "The phrase is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Similar words stand in John 19:20."
   },
   {
    "book": 42,
@@ -1224,7 +1224,7 @@
    "verse": 42,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and of an honeycomb\"",
+   "change": "Doesn't have \"and of an honeycomb\"",
    "note": "The phrase is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The point that he ate before them is unchanged."
   },
   {
@@ -1233,7 +1233,7 @@
    "verse": 53,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"praising and\" and the closing \"Amen\"",
+   "change": "Doesn't have \"praising and\" and the closing \"Amen\"",
    "note": "Both are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. They still bless God."
   },
   {
@@ -1296,7 +1296,7 @@
    "verse": 42,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"the Christ\" before \"the Saviour of the world\"",
+   "change": "Doesn't have \"the Christ\" before \"the Saviour of the world\"",
    "note": "\"The Christ\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. He is still called Saviour of the world."
   },
   {
@@ -1314,7 +1314,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "major",
-   "change": "Whole verse omitted (the angel troubling the water)",
+   "change": "Whole verse not in its text (the angel troubling the water)",
    "note": "The verse is in the Byzantine text and the Textus Receptus but not in the earliest papyri, Sinaiticus or Vaticanus; Weymouth follows the latter. Verse 7 still speaks of the water being stirred."
   },
   {
@@ -1350,7 +1350,7 @@
    "verse": 30,
    "kind": "deity",
    "weight": "minor",
-   "change": "\"the will of the Father which hath sent me\" loses \"the Father\"",
+   "change": "Doesn't have \"the Father\" in \"the will of the Father which hath sent me\"",
    "note": "\"The Father\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. He who sent Jesus is still plainly the Father."
   },
   {
@@ -1395,7 +1395,7 @@
    "verse": 47,
    "kind": "salvation",
    "weight": "major",
-   "change": "Omits \"on me\" from \"He that believeth on me\"",
+   "change": "Doesn't have \"on me\" from \"He that believeth on me\"",
    "note": "\"On me\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Faith in Christ is still stated in verses 35 and 40."
   },
   {
@@ -1485,7 +1485,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "major",
-   "change": "Set apart as doubtful; omits \"as though he heard them not\"",
+   "change": "Set apart as doubtful; doesn't have \"as though he heard them not\"",
    "note": "John 7:53-8:11, the woman taken in adultery, is in Codex Bezae, the Byzantine majority and the Textus Receptus but not in P66, P75, Sinaiticus or Vaticanus; Weymouth keeps it but sets it apart as doubtful, which this copy shows in italics."
   },
   {
@@ -1512,7 +1512,7 @@
    "verse": 9,
    "kind": "omission",
    "weight": "major",
-   "change": "Set apart as doubtful; omits \"being convicted by their own conscience\"",
+   "change": "Set apart as doubtful; doesn't have \"being convicted by their own conscience\"",
    "note": "John 7:53-8:11, the woman taken in adultery, is in Codex Bezae, the Byzantine majority and the Textus Receptus but not in P66, P75, Sinaiticus or Vaticanus; Weymouth keeps it but sets it apart as doubtful, which this copy shows in italics."
   },
   {
@@ -1521,7 +1521,7 @@
    "verse": 10,
    "kind": "omission",
    "weight": "major",
-   "change": "Set apart as doubtful; omits \"saw none but the woman\"",
+   "change": "Set apart as doubtful; doesn't have \"saw none but the woman\"",
    "note": "John 7:53-8:11, the woman taken in adultery, is in Codex Bezae, the Byzantine majority and the Textus Receptus but not in P66, P75, Sinaiticus or Vaticanus; Weymouth keeps it but sets it apart as doubtful, which this copy shows in italics."
   },
   {
@@ -1566,8 +1566,8 @@
    "verse": 59,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"going through the midst of them, and so passed by\"",
-   "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It may come from Luke 4:30; his escape is still stated."
+   "change": "Doesn't have \"going through the midst of them, and so passed by\"",
+   "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Similar words stand in Luke 4:30; his escape is still stated."
   },
   {
    "book": 43,
@@ -1584,7 +1584,7 @@
    "verse": 26,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"as I said unto you\"",
+   "change": "Doesn't have \"as I said unto you\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The meaning is unchanged."
   },
   {
@@ -1611,7 +1611,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Simon's son\"",
+   "change": "Doesn't have \"Simon's son\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Judas is still plainly identified."
   },
   {
@@ -1638,7 +1638,7 @@
    "verse": 32,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"If God be glorified in him\"",
+   "change": "Doesn't have \"If God be glorified in him\"",
    "note": "The clause is in Sinaiticus corrected, the Byzantine text and the Textus Receptus but not in P66, Vaticanus or Codex Bezae; Weymouth follows the latter. Verse 31 still says God is glorified in him."
   },
   {
@@ -1656,8 +1656,8 @@
    "verse": 16,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"because I go to the Father\"",
-   "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It may come from verse 17, where the disciples quote it."
+   "change": "Doesn't have \"because I go to the Father\"",
+   "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Similar words stand in verse 17, where the disciples quote it."
   },
   {
    "book": 43,
@@ -1674,7 +1674,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "The \"Amen\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It is a liturgical ending."
   },
   {
@@ -1692,7 +1692,7 @@
    "verse": 30,
    "kind": "prophecy",
    "weight": "major",
-   "change": "Omits \"according to the flesh, he would raise up Christ\"",
+   "change": "Doesn't have \"according to the flesh, he would raise up Christ\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The verse still says God swore to seat David's descendant on his throne, and verse 31 names the Christ."
   },
   {
@@ -1737,7 +1737,7 @@
    "verse": 24,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"thou art God\"",
+   "change": "Doesn't have \"thou art God\"",
    "note": "\"Thou art God\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. He is still addressed as Sovereign Lord and Creator."
   },
   {
@@ -1773,7 +1773,7 @@
    "verse": 37,
    "kind": "prophecy",
    "weight": "minor",
-   "change": "\"the Lord your God\" becomes \"God\"; omits \"him shall ye hear\"",
+   "change": "\"the Lord your God\" becomes \"God\"; doesn't have \"him shall ye hear\"",
    "note": "\"The Lord your\" and \"him shall ye hear\" are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The prophecy of a Prophet like Moses is unchanged; Acts 3:22 keeps \"him shall ye hear\"."
   },
   {
@@ -1800,7 +1800,7 @@
    "verse": 37,
    "kind": "salvation",
    "weight": "major",
-   "change": "Whole verse omitted (the eunuch's confession of faith)",
+   "change": "Whole verse not in its text (the eunuch's confession of faith)",
    "note": "The verse is in some Western witnesses and the Textus Receptus but not in the Byzantine majority, P45, P74, Sinaiticus or Vaticanus; Weymouth follows the latter. Belief as the condition of baptism is still taught in Mark 16:16 and Acts 2:38-41."
   },
   {
@@ -1809,7 +1809,7 @@
    "verse": 5,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"it is hard for thee to kick against the pricks\"",
+   "change": "Doesn't have \"it is hard for thee to kick against the pricks\"",
    "note": "The clause is in the Latin tradition and the Textus Receptus but not in the Greek manuscripts here; Weymouth follows them. It stands in Acts 26:14."
   },
   {
@@ -1818,7 +1818,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"trembling... Lord, what wilt thou have me to do?\"",
+   "change": "Doesn't have \"trembling... Lord, what wilt thou have me to do?\"",
    "note": "Saul's question is in the Latin tradition and the Textus Receptus but not in the Greek manuscripts here; Weymouth follows them. The question stands in Acts 22:10."
   },
   {
@@ -1845,7 +1845,7 @@
    "verse": 30,
    "kind": "other",
    "weight": "major",
-   "change": "Omits \"I was fasting\"",
+   "change": "Doesn't have \"I was fasting\"",
    "note": "\"Fasting\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Cornelius is still praying when the angel comes."
   },
   {
@@ -1899,8 +1899,8 @@
    "verse": 47,
    "kind": "prophecy",
    "weight": "minor",
-   "change": "Adds \"He says of Christ\" to the quotation",
-   "note": "Weymouth adds words that are not in the Greek of any manuscript, applying Isaiah 49:6 to Christ; in the text Paul quotes it as the Lord's command to himself and Barnabas."
+   "change": "Has \"He says of Christ\" in the quotation",
+   "note": "Weymouth supplies these words, which are not in the Greek of any manuscript, applying Isaiah 49:6 to Christ. In the text Paul quotes it as the Lord's command to himself and Barnabas."
   },
   {
    "book": 44,
@@ -1917,7 +1917,7 @@
    "verse": 18,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Known unto God are all his works\"",
+   "change": "Doesn't have \"Known unto God are all his works\"",
    "note": "The Textus Receptus and later manuscripts read \"Known unto God are all his works from the beginning\"; Sinaiticus and Vaticanus have only \"known from of old\", which Weymouth joins to verse 17. God's foreknowledge is still implied."
   },
   {
@@ -1926,7 +1926,7 @@
    "verse": 34,
    "kind": "omission",
    "weight": "major",
-   "change": "Whole verse omitted",
+   "change": "Whole verse not in its text",
    "note": "The verse is in some Western witnesses and the Textus Receptus but not in the Byzantine majority, P74, Sinaiticus or Vaticanus; Weymouth follows the latter. Verse 40 still has Silas in Antioch."
   },
   {
@@ -1989,7 +1989,7 @@
    "verse": 21,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"I must by all means keep this feast... in Jerusalem\"",
+   "change": "Doesn't have \"I must by all means keep this feast... in Jerusalem\"",
    "note": "The sentence is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Paul's journey to Jerusalem still follows in verse 22."
   },
   {
@@ -2061,7 +2061,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"that they observe no such thing, save only\"",
+   "change": "Doesn't have \"that they observe no such thing, save only\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The decree's requirements are unchanged."
   },
   {
@@ -2079,7 +2079,7 @@
    "verse": 9,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"let us not fight against God\"",
+   "change": "Doesn't have \"let us not fight against God\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The Pharisees' defence of Paul is unchanged."
   },
   {
@@ -2088,7 +2088,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and would have judged according to our law\"",
+   "change": "Doesn't have \"and would have judged according to our law\"",
    "note": "The clause, with verse 7 and the start of verse 8, is in some later manuscripts and the Textus Receptus but not in the earliest manuscripts; Weymouth follows them. Only Tertullus' account is shorter."
   },
   {
@@ -2097,7 +2097,7 @@
    "verse": 7,
    "kind": "omission",
    "weight": "major",
-   "change": "Verse omitted",
+   "change": "Verse not in its text",
    "note": "The verse is in some later manuscripts and the Textus Receptus but not in the earliest manuscripts or the Byzantine majority; Weymouth follows them. Lysias' rescue of Paul is told in Acts 21:31-36."
   },
   {
@@ -2106,7 +2106,7 @@
    "verse": 16,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the centurion delivering the prisoners to the captain",
+   "change": "Doesn't have the centurion delivering the prisoners to the captain",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in the earliest manuscripts; Weymouth follows them. Paul's house arrest is unchanged."
   },
   {
@@ -2115,8 +2115,8 @@
    "verse": 29,
    "kind": "omission",
    "weight": "major",
-   "change": "Verse omitted",
-   "note": "The verse is in some later manuscripts and the Textus Receptus but not in the earliest manuscripts; Weymouth follows them. It adds only that the Jews left disputing."
+   "change": "Verse not in its text",
+   "note": "The verse is in some later manuscripts and the Textus Receptus but not in the earliest manuscripts, which Weymouth follows. It tells that the Jews left disputing."
   },
   {
    "book": 45,
@@ -2133,7 +2133,7 @@
    "verse": 11,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"our Lord\" after \"Christ Jesus\"",
+   "change": "Doesn't have \"our Lord\" after \"Christ Jesus\"",
    "note": "\"Our Lord\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The meaning is unchanged."
   },
   {
@@ -2151,8 +2151,8 @@
    "verse": 1,
    "kind": "salvation",
    "weight": "major",
-   "change": "Omits \"who walk not after the flesh, but after the Spirit\"",
-   "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It may come from verse 4, where it still stands."
+   "change": "Doesn't have \"who walk not after the flesh, but after the Spirit\"",
+   "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Similar words stand in verse 4."
   },
   {
    "book": 45,
@@ -2205,7 +2205,7 @@
    "verse": 28,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"in righteousness: because a short work\"",
+   "change": "Doesn't have \"in righteousness: because a short work\"",
    "note": "The words, from Isaiah 10:22-23 in the Septuagint, are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The swift reckoning is unchanged."
   },
   {
@@ -2223,7 +2223,7 @@
    "verse": 6,
    "kind": "salvation",
    "weight": "major",
-   "change": "Omits second half: \"But if it be of works...\"",
+   "change": "Doesn't have second half: \"But if it be of works...\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The contrast between grace and works stands in the first half of the verse."
   },
   {
@@ -2250,7 +2250,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"he that regardeth not the day... doth not regard it\"",
+   "change": "Doesn't have \"he that regardeth not the day... doth not regard it\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The principle of acting for the Lord is unchanged."
   },
   {
@@ -2295,7 +2295,7 @@
    "verse": 20,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "The \"Amen\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It is a liturgical ending."
   },
   {
@@ -2304,7 +2304,7 @@
    "verse": 24,
    "kind": "omission",
    "weight": "major",
-   "change": "Verse omitted",
+   "change": "Verse not in its text",
    "note": "The benediction is in the Byzantine text and the Textus Receptus but not in P46, Sinaiticus or Vaticanus; Weymouth follows the latter. The same blessing stands in verse 20."
   },
   {
@@ -2313,7 +2313,7 @@
    "verse": 27,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"Written to the Romans from Corinthus...\"",
+   "change": "Doesn't have the subscription \"Written to the Romans from Corinthus...\"",
    "note": "The subscription is a later scribal note, not part of the letter in any early manuscript; the KJV prints it from the Textus Receptus."
   },
   {
@@ -2349,7 +2349,7 @@
    "verse": 20,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"and in your spirit, which are God's\"",
+   "change": "Doesn't have \"and in your spirit, which are God's\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The call to glorify God is unchanged."
   },
   {
@@ -2358,7 +2358,7 @@
    "verse": 5,
    "kind": "other",
    "weight": "major",
-   "change": "Omits \"fasting\"",
+   "change": "Doesn't have \"fasting\"",
    "note": "\"Fasting\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Fasting is still taught in Matthew 6:16-18."
   },
   {
@@ -2412,7 +2412,7 @@
    "verse": 28,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"for the earth is the Lord's...\"",
+   "change": "Doesn't have \"for the earth is the Lord's...\"",
    "note": "The quotation is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It stands in verse 26."
   },
   {
@@ -2421,8 +2421,8 @@
    "verse": 24,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Take, eat\"",
-   "note": "\"Take, eat\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It may come from Matthew 26:26, where it still stands."
+   "change": "Doesn't have \"Take, eat\"",
+   "note": "\"Take, eat\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Similar words stand in Matthew 26:26."
   },
   {
    "book": 46,
@@ -2430,7 +2430,7 @@
    "verse": 29,
    "kind": "omission",
    "weight": "major",
-   "change": "Omits \"unworthily\" and \"Lord's\" before \"body\"",
+   "change": "Doesn't have \"unworthily\" and \"Lord's\" before \"body\"",
    "note": "Both words are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. \"Unworthily\" still stands in verse 27."
   },
   {
@@ -2439,7 +2439,7 @@
    "verse": 47,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"the Lord\": \"the second man is from Heaven\"",
+   "change": "Doesn't have \"the Lord\": \"the second man is from Heaven\"",
    "note": "\"The Lord\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Christ's heavenly origin is still stated."
   },
   {
@@ -2466,7 +2466,7 @@
    "verse": 24,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Amen\" and the subscription about Philippi",
+   "change": "Doesn't have \"Amen\" and the subscription about Philippi",
    "note": "The \"Amen\" is in the Byzantine text but not in Vaticanus; the subscription is a later scribal note, and its \"from Philippi\" conflicts with 16:8, which places Paul at Ephesus."
   },
   {
@@ -2475,8 +2475,8 @@
    "verse": 6,
    "kind": "omission",
    "weight": "minor",
-   "change": "Clauses reordered; second \"and salvation\" dropped",
-   "note": "The critical text orders the clauses differently from the Textus Receptus and has \"salvation\" only once; Weymouth follows it. The meaning is unchanged."
+   "change": "Clauses in a different order; \"salvation\" once, not twice",
+   "note": "The critical text orders the clauses differently from the Textus Receptus and has \"salvation\" once; Weymouth follows it. The meaning is the same."
   },
   {
    "book": 47,
@@ -2511,7 +2511,7 @@
    "verse": 14,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Amen\" and the subscription",
+   "change": "Doesn't have \"Amen\" and the subscription",
    "note": "The \"Amen\" is in the Byzantine text but not in the earliest manuscripts, and the subscription is a later scribal note; Weymouth follows the earliest manuscripts."
   },
   {
@@ -2529,7 +2529,7 @@
    "verse": 17,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"in Christ\" after \"confirmed before of God\"",
+   "change": "Doesn't have \"in Christ\" after \"confirmed before of God\"",
    "note": "\"In Christ\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The covenant is still God's, and verse 16 names Christ as the seed."
   },
   {
@@ -2556,8 +2556,8 @@
    "verse": 15,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"in Christ Jesus\"",
-   "note": "\"In Christ Jesus\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It may come from Galatians 5:6, where it still stands."
+   "change": "Doesn't have \"in Christ Jesus\"",
+   "note": "\"In Christ Jesus\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Similar words stand in Galatians 5:6."
   },
   {
    "book": 48,
@@ -2566,7 +2566,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the Lord Jesus\" becomes \"Jesus as my Master\"",
-   "note": "\"The Lord\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Weymouth adds \"as my Master\" in its place."
+   "note": "\"The Lord\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses, which Weymouth follows. \"As my Master\" is supplied."
   },
   {
    "book": 48,
@@ -2574,7 +2574,7 @@
    "verse": 18,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"To the Galatians written from Rome\"",
+   "change": "Doesn't have the subscription \"To the Galatians written from Rome\"",
    "note": "The subscription is a later scribal note, not part of the letter in any early manuscript; the KJV prints it from the Textus Receptus."
   },
   {
@@ -2592,7 +2592,7 @@
    "verse": 9,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"by Jesus Christ\" after \"created all things\"",
+   "change": "Doesn't have \"by Jesus Christ\" after \"created all things\"",
    "note": "\"By Jesus Christ\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Christ's part in creation is still stated in Colossians 1:16 and John 1:3."
   },
   {
@@ -2601,7 +2601,7 @@
    "verse": 14,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"of our Lord Jesus Christ\" after \"the Father\"",
+   "change": "Doesn't have \"of our Lord Jesus Christ\" after \"the Father\"",
    "note": "The phrase is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The prayer is still to the Father."
   },
   {
@@ -2637,7 +2637,7 @@
    "verse": 24,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Amen\" and the subscription",
+   "change": "Doesn't have \"Amen\" and the subscription",
    "note": "The \"Amen\" is in the Byzantine text but not in the earliest manuscripts, and the subscription is a later scribal note; Weymouth follows the earliest manuscripts."
   },
   {
@@ -2647,7 +2647,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "Verses 16 and 17 are in the reverse order",
-   "note": "The critical text has the two verses the other way round; Weymouth follows it. Nothing is lost."
+   "note": "The critical text has the two verses the other way round; Weymouth follows it. The content is the same."
   },
   {
    "book": 50,
@@ -2682,8 +2682,8 @@
    "verse": 23,
    "kind": "omission",
    "weight": "minor",
-   "change": "\"with you all. Amen\" becomes \"with your spirits\"; subscription omitted",
-   "note": "The critical text reads \"with your spirit\" and lacks the \"Amen\"; the subscription is a later scribal note. Weymouth follows the earliest manuscripts."
+   "change": "\"with you all. Amen\" becomes \"with your spirits\"; doesn't have the subscription",
+   "note": "The critical text reads \"with your spirit\", without \"Amen\"; Weymouth follows the earliest manuscripts. The subscription is a copyist's note."
   },
   {
    "book": 51,
@@ -2691,8 +2691,8 @@
    "verse": 2,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"and the Lord Jesus Christ\" from the greeting",
-   "note": "The phrase is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It may come from the other letters' greetings; Christ is named in verse 1."
+   "change": "Doesn't have \"and the Lord Jesus Christ\" from the greeting",
+   "note": "The phrase is in the Byzantine text and the Textus Receptus but not in Vaticanus and some other early witnesses; Weymouth follows the latter. Similar words stand in the other letters' greetings; Christ is named in verse 1."
   },
   {
    "book": 51,
@@ -2700,7 +2700,7 @@
    "verse": 14,
    "kind": "atonement",
    "weight": "major",
-   "change": "Omits \"through his blood\"",
+   "change": "Doesn't have \"through his blood\"",
    "note": "The phrase is in some later manuscripts and the Textus Receptus but not in Sinaiticus, Vaticanus or the Byzantine majority; Weymouth follows the latter. Redemption through Christ's blood is still stated in Ephesians 1:7 and Colossians 1:20."
   },
   {
@@ -2763,7 +2763,7 @@
    "verse": 18,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Amen\" and the subscription",
+   "change": "Doesn't have \"Amen\" and the subscription",
    "note": "The \"Amen\" is in the Byzantine text but not in the earliest manuscripts, and the subscription is a later scribal note; Weymouth follows the earliest manuscripts."
   },
   {
@@ -2772,7 +2772,7 @@
    "verse": 1,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"from God our Father, and the Lord Jesus Christ\"",
+   "change": "Doesn't have \"from God our Father, and the Lord Jesus Christ\"",
    "note": "The phrase is in Sinaiticus and the Byzantine text but not in Vaticanus; Weymouth follows the shorter reading. God the Father and Christ are named earlier in the verse."
   },
   {
@@ -2781,7 +2781,7 @@
    "verse": 19,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Christ\" after \"Lord Jesus\"",
+   "change": "Doesn't have \"Christ\" after \"Lord Jesus\"",
    "note": "\"Christ\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The meaning is unchanged."
   },
   {
@@ -2790,7 +2790,7 @@
    "verse": 11,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Christ\" after \"Lord Jesus\"",
+   "change": "Doesn't have \"Christ\" after \"Lord Jesus\"",
    "note": "\"Christ\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The meaning is unchanged."
   },
   {
@@ -2799,7 +2799,7 @@
    "verse": 13,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Christ\" after \"Lord Jesus\"",
+   "change": "Doesn't have \"Christ\" after \"Lord Jesus\"",
    "note": "\"Christ\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The meaning is unchanged."
   },
   {
@@ -2808,7 +2808,7 @@
    "verse": 28,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Amen\" and the subscription",
+   "change": "Doesn't have \"Amen\" and the subscription",
    "note": "The \"Amen\" is in the Byzantine text but not in the earliest manuscripts, and the subscription is a later scribal note; Weymouth follows the earliest manuscripts."
   },
   {
@@ -2817,8 +2817,8 @@
    "verse": 8,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Christ\" after \"Lord Jesus\"",
-   "note": "\"Christ\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The meaning is unchanged."
+   "change": "Doesn't have \"Christ\" after \"Lord Jesus\"",
+   "note": "\"Christ\" is in the Textus Receptus but not in Vaticanus or the Byzantine text; Weymouth follows the latter. The meaning is unchanged."
   },
   {
    "book": 53,
@@ -2826,7 +2826,7 @@
    "verse": 12,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Christ\" after the first \"Lord Jesus\"",
+   "change": "Doesn't have \"Christ\" after the first \"Lord Jesus\"",
    "note": "\"Christ\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The meaning is unchanged."
   },
   {
@@ -2844,7 +2844,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"as God\" before \"taking his seat in the temple\"",
+   "change": "Doesn't have \"as God\" before \"taking his seat in the temple\"",
    "note": "\"As God\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The verse still ends with him claiming to be God."
   },
   {
@@ -2871,7 +2871,7 @@
    "verse": 18,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Amen\" and the subscription",
+   "change": "Doesn't have \"Amen\" and the subscription",
    "note": "The \"Amen\" is in the Byzantine text but not in the earliest manuscripts, and the subscription is a later scribal note; Weymouth follows the earliest manuscripts."
   },
   {
@@ -2881,7 +2881,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Lord Jesus Christ\" becomes \"Christ Jesus\"",
-   "note": "\"Lord\" and this word order are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Christ is still called \"our hope\"."
+   "note": "\"Lord\" and this word order are in the Byzantine text and the Textus Receptus but not in Alexandrinus and other early witnesses; Weymouth follows the latter. Christ is still called \"our hope\"."
   },
   {
    "book": 54,
@@ -2898,8 +2898,8 @@
    "verse": 7,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"in Christ\" from \"I speak the truth\"",
-   "note": "\"In Christ\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Paul's oath of truthfulness is unchanged."
+   "change": "Doesn't have \"in Christ\" from \"I speak the truth\"",
+   "note": "\"In Christ\" is in the Byzantine text and the Textus Receptus but not in Alexandrinus and other early witnesses; Weymouth follows the latter. Paul's oath of truthfulness is unchanged."
   },
   {
    "book": 54,
@@ -2916,8 +2916,8 @@
    "verse": 12,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"in spirit\"",
-   "note": "The phrase is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The other virtues are unchanged."
+   "change": "Doesn't have \"in spirit\"",
+   "note": "The phrase is in the Byzantine text and the Textus Receptus but not in Sinaiticus or most other early witnesses; Weymouth follows the latter. The other virtues are unchanged."
   },
   {
    "book": 54,
@@ -2926,7 +2926,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"Having damnation\" becomes \"they incur disapproval\"",
-   "note": "A translation choice for the Greek krima, \"judgment\"; \"disapproval\" is much weaker than the KJV's \"damnation\" or most versions' \"condemnation\"."
+   "note": "A translation choice for the Greek krima, \"judgment\": the KJV has \"damnation\", most versions \"condemnation\" and Weymouth \"disapproval\"."
   },
   {
    "book": 54,
@@ -2935,7 +2935,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the Lord Jesus Christ\" becomes \"Christ Jesus\"",
-   "note": "\"Lord\" and this word order are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The meaning is unchanged."
+   "note": "\"Lord\" and this word order are in the Byzantine text and the Textus Receptus but not in Sinaiticus or most other early witnesses; Weymouth follows the latter. The meaning is unchanged."
   },
   {
    "book": 54,
@@ -2943,8 +2943,8 @@
    "verse": 5,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"from such withdraw thyself\"",
-   "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. A similar command to turn away from such people stands in 2 Timothy 3:5."
+   "change": "Doesn't have \"from such withdraw thyself\"",
+   "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus or most other early witnesses; Weymouth follows the latter. A similar command to turn away from such people stands in 2 Timothy 3:5."
   },
   {
    "book": 54,
@@ -2952,7 +2952,7 @@
    "verse": 21,
    "kind": "omission",
    "weight": "minor",
-   "change": "\"with thee\" becomes \"with you all\"; omits \"Amen\" and subscription",
+   "change": "\"with thee\" becomes \"with you all\"; doesn't have \"Amen\" and subscription",
    "note": "The critical text reads \"with you\" (plural) and lacks the \"Amen\"; the subscription is a later scribal note. Weymouth follows the earliest manuscripts."
   },
   {
@@ -2980,7 +2980,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the Lord Jesus Christ\" becomes \"Christ Jesus\"",
-   "note": "\"The Lord\" and this word order are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Christ is still the judge of the living and the dead."
+   "note": "\"The Lord\" and this word order are in the Byzantine text and the Textus Receptus but not in Sinaiticus or most other early witnesses; Weymouth follows the latter. Christ is still the judge of the living and the dead."
   },
   {
    "book": 55,
@@ -2988,7 +2988,7 @@
    "verse": 22,
    "kind": "deity",
    "weight": "minor",
-   "change": "\"The Lord Jesus Christ\" becomes \"the Lord\"; omits \"Amen\" and subscription",
+   "change": "\"The Lord Jesus Christ\" becomes \"the Lord\"; doesn't have \"Amen\" and subscription",
    "note": "\"Jesus Christ\" and the \"Amen\" are in the Byzantine text but not in Sinaiticus; the subscription is a later scribal note. Weymouth follows the earliest manuscripts."
   },
   {
@@ -2997,8 +2997,8 @@
    "verse": 4,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"mercy\" and \"Lord\" from the greeting",
-   "note": "\"Mercy\" and \"Lord\" are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Christ Jesus is still called our Saviour."
+   "change": "Doesn't have \"mercy\" and \"Lord\" from the greeting",
+   "note": "\"Mercy\" and \"Lord\" are in the Byzantine text and the Textus Receptus but not in Sinaiticus or most other early witnesses; Weymouth follows the latter. Christ Jesus is still called our Saviour."
   },
   {
    "book": 56,
@@ -3015,7 +3015,7 @@
    "verse": 15,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Amen\" and the subscription",
+   "change": "Doesn't have \"Amen\" and the subscription",
    "note": "The \"Amen\" is in the Byzantine text but not in the earliest manuscripts, and the subscription is a later scribal note; Weymouth follows the earliest manuscripts."
   },
   {
@@ -3042,7 +3042,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"Amen\" and the subscription",
+   "change": "Doesn't have \"Amen\" and the subscription",
    "note": "The \"Amen\" is in the Byzantine text but not in the earliest manuscripts, and the subscription is a later scribal note; Weymouth follows the earliest manuscripts."
   },
   {
@@ -3051,7 +3051,7 @@
    "verse": 3,
    "kind": "atonement",
    "weight": "minor",
-   "change": "Omits \"by himself\" and \"our\" from purging sins",
+   "change": "Doesn't have \"by himself\" and \"our\" from purging sins",
    "note": "\"By himself\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Christ is still the one who made purification for sins."
   },
   {
@@ -3069,7 +3069,7 @@
    "verse": 21,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"after the order of Melchisedec\"",
+   "change": "Doesn't have \"after the order of Melchisedec\"",
    "note": "The phrase is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The Melchizedek priesthood is still stated in verse 17."
   },
   {
@@ -3078,8 +3078,8 @@
    "verse": 9,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"O God\"",
-   "note": "\"O God\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It may come from verse 7, where it still stands."
+   "change": "Doesn't have \"O God\"",
+   "note": "\"O God\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus or most other early witnesses; Weymouth follows the latter. Similar words stand in verse 7."
   },
   {
    "book": 58,
@@ -3087,8 +3087,8 @@
    "verse": 30,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"saith the Lord\"",
-   "note": "\"Saith the Lord\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The quotation is still of the Lord, from Deuteronomy 32:35."
+   "change": "Doesn't have \"saith the Lord\"",
+   "note": "\"Saith the Lord\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus or most other early witnesses; Weymouth follows the latter. The quotation is still of the Lord, from Deuteronomy 32:35."
   },
   {
    "book": 58,
@@ -3096,7 +3096,7 @@
    "verse": 34,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"in heaven\"; \"me in my bonds\" becomes \"those who were imprisoned\"",
+   "change": "Doesn't have \"in heaven\"; \"me in my bonds\" becomes \"those who were imprisoned\"",
    "note": "The Textus Receptus reads \"me in my bonds\" and \"in heaven\"; the critical text reads \"the prisoners\" and lacks \"in heaven\". Weymouth follows it."
   },
   {
@@ -3114,7 +3114,7 @@
    "verse": 25,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the subscription \"Written to the Hebrews from Italy\"",
+   "change": "Doesn't have the subscription \"Written to the Hebrews from Italy\"",
    "note": "The subscription is a later scribal note, not part of the letter in any early manuscript; the KJV prints it from the Textus Receptus."
   },
   {
@@ -3132,8 +3132,8 @@
    "verse": 22,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"through the Spirit\" and \"pure\"",
-   "note": "\"Through the Spirit\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; \"pure\" is missing from Alexandrinus and Vaticanus, though P72 and Sinaiticus have it. The call to love one another is unchanged."
+   "change": "Doesn't have \"through the Spirit\" and \"pure\"",
+   "note": "\"Through the Spirit\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; \"pure\" is in P72 and Sinaiticus but not in Alexandrinus or Vaticanus. The call to love one another is unchanged."
   },
   {
    "book": 60,
@@ -3141,7 +3141,7 @@
    "verse": 23,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"for ever\"",
+   "change": "Doesn't have \"for ever\"",
    "note": "\"For ever\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The word is still called ever-living and enduring."
   },
   {
@@ -3150,7 +3150,7 @@
    "verse": 2,
    "kind": "salvation",
    "weight": "minor",
-   "change": "Adds \"to salvation\"",
+   "change": "Has \"to salvation\"",
    "note": "\"Unto salvation\" is in P72, Sinaiticus and Vaticanus but not in the Byzantine text or the Textus Receptus; Weymouth follows the former. Growth in the word is still the point."
   },
   {
@@ -3168,7 +3168,7 @@
    "verse": 1,
    "kind": "atonement",
    "weight": "minor",
-   "change": "Omits \"for us\"",
+   "change": "Doesn't have \"for us\"",
    "note": "\"For us\" is in the Byzantine text and the Textus Receptus but not in Vaticanus or some other witnesses; Weymouth follows the shorter reading. 1 Peter 3:18 still says Christ suffered for sins, the just for the unjust."
   },
   {
@@ -3177,7 +3177,7 @@
    "verse": 10,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Jesus\" and \"settle\"; prayer becomes promise",
+   "change": "Doesn't have \"Jesus\" and \"settle\"; prayer becomes promise",
    "note": "\"Jesus\" and \"settle\" are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The critical text also has the verbs as future (\"will\"), as a promise."
   },
   {
@@ -3186,7 +3186,7 @@
    "verse": 14,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Jesus\" and \"Amen\"",
+   "change": "Doesn't have \"Jesus\" and \"Amen\"",
    "note": "\"Jesus\" and the \"Amen\" are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. The meaning is unchanged."
   },
   {
@@ -3195,8 +3195,8 @@
    "verse": 17,
    "kind": "judgment",
    "weight": "minor",
-   "change": "Omits \"for ever\" from the reserved darkness",
-   "note": "\"For ever\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It may come from Jude 13, where it still stands."
+   "change": "Doesn't have \"for ever\" from the reserved darkness",
+   "note": "\"For ever\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. Similar words stand in Jude 13."
   },
   {
    "book": 61,
@@ -3204,7 +3204,7 @@
    "verse": 18,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "The \"Amen\" is in Sinaiticus and the Byzantine text but not in Vaticanus; Weymouth follows the shorter reading. It is a liturgical ending."
   },
   {
@@ -3222,7 +3222,7 @@
    "verse": 3,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"Christ is come in the flesh\"",
+   "change": "Doesn't have \"Christ is come in the flesh\"",
    "note": "The words are in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. They stand in verse 2, which the critical text keeps."
   },
   {
@@ -3240,8 +3240,8 @@
    "verse": 7,
    "kind": "trinity",
    "weight": "major",
-   "change": "Omits the heavenly witnesses: \"the Father, the Word, and the Holy Ghost\"",
-   "note": "The words are in the Textus Receptus, some Latin manuscripts and a few late Greek ones (none earlier than about the 14th century); Weymouth omits them, following the earlier Greek witnesses. The Trinity is still taught elsewhere, as in Matthew 28:19."
+   "change": "Doesn't have the heavenly witnesses: \"the Father, the Word, and the Holy Ghost\"",
+   "note": "The words are in the Textus Receptus, some Latin manuscripts and a few late Greek ones (none earlier than about the 14th century); Weymouth follows the earlier Greek witnesses. The Trinity is taught elsewhere, as in Matthew 28:19."
   },
   {
    "book": 62,
@@ -3249,7 +3249,7 @@
    "verse": 8,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"in earth\"",
+   "change": "Doesn't have \"in earth\"",
    "note": "\"In earth\" belongs with the heavenly witnesses of verse 7 and has the same textual history; the three witnesses, the Spirit, water and blood, remain."
   },
   {
@@ -3258,7 +3258,7 @@
    "verse": 13,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"and that ye may believe on the name\"",
+   "change": "Doesn't have \"and that ye may believe on the name\"",
    "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus; Weymouth follows the latter. He also renders \"eternal life\" as \"the Life of the Ages\"."
   },
   {
@@ -3276,7 +3276,7 @@
    "verse": 21,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "The \"Amen\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It is a liturgical ending."
   },
   {
@@ -3294,7 +3294,7 @@
    "verse": 9,
    "kind": "other",
    "weight": "minor",
-   "change": "\"transgresseth\" becomes \"presses on in advance\"; second \"of Christ\" dropped",
+   "change": "\"transgresseth\" becomes \"presses on in advance\"; doesn't have second \"of Christ\"",
    "note": "The Textus Receptus reads parabainōn (\"transgresses\"); Sinaiticus and Vaticanus read proagōn (\"goes ahead\"), which Weymouth follows. The warning against leaving Christ's teaching is unchanged."
   },
   {
@@ -3303,7 +3303,7 @@
    "verse": 13,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits the closing \"Amen\"",
+   "change": "Doesn't have the closing \"Amen\"",
    "note": "The \"Amen\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; Weymouth follows the latter. It is a liturgical ending."
   },
   {
@@ -3322,7 +3322,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"for ever\" becomes \"of age-long duration\"",
-   "note": "A translation choice for the Greek eis aiōna, \"for ever\"; Weymouth's \"age-long\" can read as limited rather than endless."
+   "note": "A translation choice for the Greek eis aiōna: the KJV has \"for ever\", Weymouth \"age-long\". Everlasting punishment is taught in Matthew 25:46 and Revelation 20:10-15."
   },
   {
    "book": 65,
@@ -3339,8 +3339,8 @@
    "verse": 25,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"wise\"; adds \"through Jesus Christ our Lord\", \"before all time\"",
-   "note": "The Textus Receptus reads \"the only wise God\"; Sinaiticus, Vaticanus and others lack \"wise\" and add the other phrases, which Weymouth follows."
+   "change": "Doesn't have \"wise\"; has \"through Jesus Christ our Lord\", \"before all time\"",
+   "note": "The Textus Receptus reads \"the only wise God\"; Sinaiticus, Vaticanus and others have the other phrases but not \"wise\", and Weymouth follows them."
   },
   {
    "book": 66,
@@ -3357,7 +3357,7 @@
    "verse": 8,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"the beginning and the ending\"; \"Lord\" becomes \"Lord God\"",
+   "change": "Doesn't have \"the beginning and the ending\"; \"Lord\" becomes \"Lord God\"",
    "note": "\"The beginning and the ending\" is in Sinaiticus as first written, a few other manuscripts and the Textus Receptus, but not in Alexandrinus or most manuscripts, which also read \"Lord God\"; Weymouth follows them. It still stands in Revelation 21:6 and 22:13."
   },
   {
@@ -3366,7 +3366,7 @@
    "verse": 9,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Christ\" twice",
+   "change": "Doesn't have \"Christ\" twice",
    "note": "\"Christ\" is in the Textus Receptus and many later manuscripts but not in Sinaiticus or Alexandrinus; Weymouth follows the latter. The meaning is unchanged."
   },
   {
@@ -3375,7 +3375,7 @@
    "verse": 11,
    "kind": "deity",
    "weight": "major",
-   "change": "Omits \"I am Alpha and Omega, the first and the last\"",
+   "change": "Doesn't have \"I am Alpha and Omega, the first and the last\"",
    "note": "The words are in the Textus Receptus and a few late manuscripts but not in the Greek manuscripts generally; Weymouth follows them. Christ still says \"I am the First and the Last\" in 1:17."
   },
   {
@@ -3384,7 +3384,7 @@
    "verse": 18,
    "kind": "judgment",
    "weight": "minor",
-   "change": "\"hell\" becomes \"Hades\"; omits \"Amen\"",
+   "change": "\"hell\" becomes \"Hades\"; doesn't have \"Amen\"",
    "note": "The Greek is hadēs, the place of the dead, which the KJV renders \"hell\"; the \"Amen\" is in the Byzantine text but not in Sinaiticus or Alexandrinus."
   },
   {
@@ -3393,7 +3393,7 @@
    "verse": 14,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"four and twenty\" and \"him that liveth for ever and ever\"",
+   "change": "Doesn't have \"four and twenty\" and \"him that liveth for ever and ever\"",
    "note": "The words are in the Textus Receptus but not in Sinaiticus, Alexandrinus or most other manuscripts; Weymouth follows the latter. The elders still fall down and worship."
   },
   {
@@ -3429,7 +3429,7 @@
    "verse": 17,
    "kind": "judgment",
    "weight": "minor",
-   "change": "Omits \"and art to come\"",
+   "change": "Doesn't have \"and art to come\"",
    "note": "The phrase is in the Textus Receptus and a few late manuscripts but not in the Greek manuscripts generally; Weymouth follows them. The verse goes on to say he has begun to reign."
   },
   {
@@ -3438,7 +3438,7 @@
    "verse": 17,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"Christ\" after \"testimony of Jesus\"",
+   "change": "Doesn't have \"Christ\" after \"testimony of Jesus\"",
    "note": "\"Christ\" is in the Textus Receptus and some later manuscripts but not in Sinaiticus or Alexandrinus; Weymouth follows the latter. The meaning is unchanged."
   },
   {
@@ -3447,7 +3447,7 @@
    "verse": 5,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"before the throne of God\"",
+   "change": "Doesn't have \"before the throne of God\"",
    "note": "The phrase is in the Textus Receptus and a few later manuscripts but not in Sinaiticus, Alexandrinus or most others; Weymouth follows the latter. They are still called faultless."
   },
   {
@@ -3456,7 +3456,7 @@
    "verse": 5,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"O Lord\"; \"and shalt be\" becomes \"the holy One\"",
+   "change": "Doesn't have \"O Lord\"; \"and shalt be\" becomes \"the holy One\"",
    "note": "The Textus Receptus reads \"O Lord... and shalt be\"; the Greek manuscripts read \"who art and wast, the Holy One\", which Weymouth follows. God is still addressed as righteous."
   },
   {
@@ -3465,7 +3465,7 @@
    "verse": 17,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"of heaven\" after \"temple\"",
+   "change": "Doesn't have \"of heaven\" after \"temple\"",
    "note": "The phrase is in the Textus Receptus and many later manuscripts but not in Alexandrinus or other early witnesses; Weymouth follows the latter. The voice still comes from the throne."
   },
   {
@@ -3474,7 +3474,7 @@
    "verse": 1,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"the Lord\" and \"honour\"",
+   "change": "Doesn't have \"the Lord\" and \"honour\"",
    "note": "Both words are in the Textus Receptus and some later manuscripts but not in Sinaiticus or Alexandrinus; Weymouth follows the latter. Salvation and glory are still ascribed to our God."
   },
   {
@@ -3510,7 +3510,7 @@
    "verse": 14,
    "kind": "judgment",
    "weight": "minor",
-   "change": "\"hell\" becomes \"Hades\"; adds \"the Lake of fire\"",
+   "change": "\"hell\" becomes \"Hades\"; has \"the Lake of fire\" at the end",
    "note": "\"Hades\" renders the Greek hadēs, the place of the dead. The closing \"the lake of fire\" is in Sinaiticus and Alexandrinus but not in the Textus Receptus; Weymouth follows the former."
   },
   {
@@ -3528,7 +3528,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "minor",
-   "change": "Omits \"God\" as the one who wipes tears",
+   "change": "Doesn't have \"God\" as the one who wipes tears",
    "note": "\"God\" is in the Textus Receptus and many later manuscripts but not in Sinaiticus or Alexandrinus; Weymouth follows the latter. God is plainly the subject, from verse 3."
   },
   {
@@ -3547,7 +3547,7 @@
    "kind": "salvation",
    "weight": "major",
    "change": "\"the book of life\" becomes \"the Tree of Life\"",
-   "note": "The Textus Receptus reads \"book\"; every Greek manuscript reads \"tree\", which Weymouth follows. Erasmus took \"book\" from the Latin when the last verses of his Greek manuscript were missing."
+   "note": "The Textus Receptus reads \"book\", which Erasmus took from the Latin, as his Greek manuscript did not have the last verses; almost every Greek manuscript reads \"tree\", which Weymouth follows."
   },
   {
    "book": 66,
@@ -3555,7 +3555,7 @@
    "verse": 21,
    "kind": "deity",
    "weight": "minor",
-   "change": "Omits \"our\", \"Christ\" and \"Amen\"; \"you all\" becomes \"God's people\"",
+   "change": "Doesn't have \"our\", \"Christ\" and \"Amen\"; \"you all\" becomes \"God's people\"",
    "note": "The Textus Receptus reads \"our Lord Jesus Christ be with you all. Amen\"; the critical text reads \"the Lord Jesus be with the saints\" or \"with all\", which Weymouth follows. The blessing is unchanged."
   }
  ]

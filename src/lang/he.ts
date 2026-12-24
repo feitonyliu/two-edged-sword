@@ -119,7 +119,7 @@ const he: Record<keyof typeof en, Entry> = {
   "Be still": "השקט",
   "Be still, and know that I am God. Psalm 46:10": "הרפו ודעו כי אנכי אלהים. תהילים 46:10",
   "Before the KJV": "לפני ה־KJV",
-  "Behind on a reading plan": "פיגור בתוכנית קריאה",
+  "Behind on a reading plan": "קריאות להשלמה בתוכנית קריאה",
   "Behind the words on the Lyrics page, in the artwork's colours.": "מאחורי המילים בדף המילים, בצבעי התמונה המאוירת.",
   "Being read aloud: stop or close the player to edit": "נקרא כעת בקול: עצור או סגור את הנגן כדי לערוך",
   Belarusian: "בלארוסית",
@@ -521,7 +521,7 @@ const he: Record<keyof typeof en, Entry> = {
   Kannada: "קנאדה",
   "Keep my current plan too": "גם לשמור את התוכנית הנוכחית שלי",
   "Keep the dates and read the missed days alongside today's. Tick them off as you go.":
-    "שמור על התאריכים וקרא את ימי הפיגור לצד קריאות היום. סמן אותם ככל שאתה מתקדם.",
+    "שמור על התאריכים וקרא את הימים שהוחמצו לצד קריאות היום. סמן אותם ככל שאתה מתקדם.",
   "Kept on this {machine}": "נשמר ב{machine} הזה",
   "Kept on this {machine}. Delete one from the Recent menu on any Ask card.":
     "נשמר ב{machine} הזה. מחק אחד מתפריט האחרונים בכל כרטיס שאלה.",
@@ -1785,7 +1785,7 @@ const he: Record<keyof typeof en, Entry> = {
   "{reading} read": "{reading} נקרא",
   "Adding {n} module…": { one: "מוסיף מודול {n}…", two: "מוסיף {n} מודולים…", other: "מוסיף {n} מודולים…" },
   "Added {n} module.": { one: "נוסף מודול {n}.", two: "נוספו {n} מודולים.", other: "נוספו {n} מודולים." },
-  "{n} behind · catch up…": { one: "{n} בפיגור · להשלים…", two: "{n} בפיגור · להשלים…", other: "{n} בפיגור · להשלים…" },
+  "{n} behind · catch up…": { one: "{n} להשלמה · להשלים…", two: "{n} להשלמה · להשלים…", other: "{n} להשלמה · להשלים…" },
   "{n} module on this phone.": { one: "מודול {n} בטלפון הזה.", two: "{n} מודולים בטלפון הזה.", other: "{n} מודולים בטלפון הזה." },
   "{n} module on this tablet.": { one: "מודול {n} בטאבלט הזה.", two: "{n} מודולים בטאבלט הזה.", other: "{n} מודולים בטאבלט הזה." },
   "Quiet Time": "עת שקט",
