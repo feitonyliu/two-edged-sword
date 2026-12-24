@@ -17,6 +17,7 @@ own Modules). Downloads are checked against Content-Length and never overwrite a
 Sources: eBible.org (the catalog below), and the free stores named in the README — Bible Support,
 e-Sword X's Download window, NET Bible, CCEL, CrossWire. Rescan in the app afterwards.
 """
+
 import argparse
 import os
 import re
@@ -36,17 +37,82 @@ STORES = {
 }
 # eBible.org names its files with ISO 639-3 codes; the common interface codes map onto them.
 ALIAS = {
-    "en": "eng", "es": "spa", "pt": "por", "de": "deu", "fr": "fra", "ru": "rus", "it": "ita",
-    "zh": "cmn", "zh-hans": "cmn", "zh-hant": "cmn", "ja": "jpn", "ko": "kor", "ar": "arb",
-    "he": "heb", "el": "ell", "la": "lat", "syc": "syc", "hi": "hin", "ta": "tam", "te": "tel",
-    "bn": "ben", "ml": "mal", "gu": "guj", "mr": "mar", "ne": "nep", "ur": "urd", "th": "tha",
-    "km": "khm", "my": "mya", "lo": "lao", "ka": "kat", "hy": "hye", "am": "amh", "ti": "tir",
-    "so": "som", "sw": "swh", "ha": "hau", "yo": "yor", "ig": "ibo", "zu": "zul", "xh": "xho",
-    "af": "afr", "nl": "nld", "sv": "swe", "no": "nob", "nb": "nob", "da": "dan", "fi": "fin",
-    "is": "isl", "pl": "pol", "cs": "ces", "sk": "slk", "hu": "hun", "ro": "ron", "bg": "bul",
-    "sr": "srp", "hr": "hrv", "sl": "slv", "uk": "ukr", "be": "bel", "lt": "lit", "lv": "lav",
-    "et": "est", "tr": "tur", "id": "ind", "ms": "msa", "tl": "tgl", "vi": "vie", "ht": "hat",
-    "kn": "kan", "or": "ory", "pa": "pan", "fa": "fas", "ps": "pus", "ku": "kur", "ak": "aka",
+    "en": "eng",
+    "es": "spa",
+    "pt": "por",
+    "de": "deu",
+    "fr": "fra",
+    "ru": "rus",
+    "it": "ita",
+    "zh": "cmn",
+    "zh-hans": "cmn",
+    "zh-hant": "cmn",
+    "ja": "jpn",
+    "ko": "kor",
+    "ar": "arb",
+    "he": "heb",
+    "el": "ell",
+    "la": "lat",
+    "syc": "syc",
+    "hi": "hin",
+    "ta": "tam",
+    "te": "tel",
+    "bn": "ben",
+    "ml": "mal",
+    "gu": "guj",
+    "mr": "mar",
+    "ne": "nep",
+    "ur": "urd",
+    "th": "tha",
+    "km": "khm",
+    "my": "mya",
+    "lo": "lao",
+    "ka": "kat",
+    "hy": "hye",
+    "am": "amh",
+    "ti": "tir",
+    "so": "som",
+    "sw": "swh",
+    "ha": "hau",
+    "yo": "yor",
+    "ig": "ibo",
+    "zu": "zul",
+    "xh": "xho",
+    "af": "afr",
+    "nl": "nld",
+    "sv": "swe",
+    "no": "nob",
+    "nb": "nob",
+    "da": "dan",
+    "fi": "fin",
+    "is": "isl",
+    "pl": "pol",
+    "cs": "ces",
+    "sk": "slk",
+    "hu": "hun",
+    "ro": "ron",
+    "bg": "bul",
+    "sr": "srp",
+    "hr": "hrv",
+    "sl": "slv",
+    "uk": "ukr",
+    "be": "bel",
+    "lt": "lit",
+    "lv": "lav",
+    "et": "est",
+    "tr": "tur",
+    "id": "ind",
+    "ms": "msa",
+    "tl": "tgl",
+    "vi": "vie",
+    "ht": "hat",
+    "kn": "kan",
+    "or": "ory",
+    "pa": "pan",
+    "fa": "fas",
+    "ps": "pus",
+    "ku": "kur",
+    "ak": "aka",
 }
 # Formats eBible.org publishes per version; the e-Sword X ones install directly.
 INSTALLABLE = re.compile(r"\.(bbli|cmti|dcti|lexi|refi|devi)(\.zip)?$", re.I)
@@ -177,7 +243,7 @@ def main() -> int:
 
     direct = [r for r in picked if r[3]]
     if not a.install:
-        for name, kind, codes, url, ok in picked:
+        for name, kind, codes, _url, ok in picked:
             how = "installs" if ok else "by hand"
             print(f"{kind:<11} {','.join(codes):<12} {how:<8} {name}")
         print(f"\n{len(picked)} Bibles matched, {len(direct)} installable directly.")

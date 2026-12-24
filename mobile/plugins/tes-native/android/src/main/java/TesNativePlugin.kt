@@ -348,7 +348,9 @@ class TesNativePlugin(private val activity: Activity) : Plugin(activity) {
     when {
       android.os.Build.VERSION.SDK_INT < 37 ||
         activity.checkSelfPermission(perm) == android.content.pm.PackageManager.PERMISSION_GRANTED -> search(invoke)
+
       ask -> requestPermissionForAlias("localNetwork", invoke, "localNetworkAnswered")
+
       else -> invoke.resolve(JSObject().apply { put("list", JSArray()) })
     }
   }

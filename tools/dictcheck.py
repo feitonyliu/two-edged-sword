@@ -20,6 +20,7 @@ that pass.
 
 Rules for translators: docs/development.md › Translations.
 """
+
 import json
 import re
 import sys
@@ -31,7 +32,19 @@ PLACEHOLDER = re.compile(r"\{\w+\}")
 # The plural categories the PluralForms type in src/i18n.ts allows (Arabic's Intl "zero" is not one).
 FORMS = ("one", "two", "few", "many", "other")
 # JS string escapes the fragments use; unknown escapes keep their character, as JS does.
-ESCAPES = {"n": "\n", "t": "\t", "r": "\r", "b": "\b", "f": "\f", "v": "\v", "0": "\0", "\\": "\\", '"': '"', "'": "'", "/": "/"}
+ESCAPES = {
+    "n": "\n",
+    "t": "\t",
+    "r": "\r",
+    "b": "\b",
+    "f": "\f",
+    "v": "\v",
+    "0": "\0",
+    "\\": "\\",
+    '"': '"',
+    "'": "'",
+    "/": "/",
+}
 UNESCAPE = {"\\": "\\\\", '"': '\\"', "\n": "\\n", "\t": "\\t", "\r": "\\r"}
 
 
@@ -201,7 +214,11 @@ def cmd_validate(argv: list[str]) -> int:
 def cmd_wire() -> int:
     en = load_en()
     locales = sorted(p.stem for p in LANG_DIR.glob("*.ts") if p.stem not in ("en", "index"))
-    ready = [loc for loc in locales if not problems(en, parse_dict_body((LANG_DIR / f"{loc}.ts").read_text(encoding="utf-8")))]
+    ready = [
+        loc
+        for loc in locales
+        if not problems(en, parse_dict_body((LANG_DIR / f"{loc}.ts").read_text(encoding="utf-8")))
+    ]
     lines = [
         "// Copyright © 2026 Wayne Davies. Free software under the GNU General Public License, version 3 or later.",
         "// SPDX-License-Identifier: GPL-3.0-or-later. See LICENSE in the project root.",

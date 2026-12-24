@@ -316,7 +316,13 @@ export function HelpDrawer() {
         {topic.intro && <HelpText md={topic.intro} topic={topic.id} />}
         <div>
           {topic.sections.map((s) => (
-            <Section key={`${topic.id}:${s.anchors[0]}`} s={s} topic={topic.id} open={s.anchors[0] === first} scroll={s.anchors[0] === first} />
+            <Section
+              key={`${topic.id}:${s.anchors[0]}`}
+              s={s}
+              topic={topic.id}
+              open={s.anchors[0] === first}
+              scroll={s.anchors[0] === first}
+            />
           ))}
         </div>
         <GuideList />

@@ -20,7 +20,6 @@ The phone guide's translations, mobile/docs/<lang>/guide.md, get the same checks
 """
 
 import hashlib
-
 import re
 import sys
 from pathlib import Path
@@ -28,6 +27,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 from dictcheck import load_en, parse_dict_body  # noqa: E402
+
 DOCS = ROOT / "docs"
 GUIDES_TS = (ROOT / "src/guides.ts").read_text(encoding="utf-8")
 
@@ -84,7 +84,9 @@ def headings(text: str) -> list[str]:
     return re.findall(r"^(#{1,3}) ", text, re.MULTILINE)
 
 
-def check_file(docs: Path, page: str, f: Path, name: str, words: dict, en_dict: dict, errors: list[str], warnings: list[str]) -> None:
+def check_file(
+    docs: Path, page: str, f: Path, name: str, words: dict, en_dict: dict, errors: list[str], warnings: list[str]
+) -> None:
     """One translated guide against its English one."""
     if not f.exists():
         return
@@ -100,13 +102,19 @@ def check_file(docs: Path, page: str, f: Path, name: str, words: dict, en_dict: 
             errors.append(f"{name}: its <!-- {os_} --> parts aren't the English guide's")
     first = tr.split("\n", 1)[0].strip()
     if first != source(page, docs):
-        why = "doesn't start with its <!-- source: … --> line" if not first.startswith("<!-- source:") else "was made from an older English guide"
+        why = (
+            "doesn't start with its <!-- source: … --> line"
+            if not first.startswith("<!-- source:")
+            else "was made from an older English guide"
+        )
         warnings.append(f"{name} {why}: retranslate what changed (helpcheck.py source)")
     low = tr.lower()
     for label in sorted(set(re.findall(r"\*\*([^*]+)\*\*", en))):
         word = words.get(label) if label in en_dict else None
         if isinstance(word, str) and word.lower() not in low:
-            warnings.append(f"{name}: the English bolds **{label}**, but the translation hasn't the dictionary's “{word}”")
+            warnings.append(
+                f"{name}: the English bolds **{label}**, but the translation hasn't the dictionary's “{word}”"
+            )
 
 
 def check_phone(langs: set[str], errors: list[str], warnings: list[str]) -> int:
@@ -121,7 +129,9 @@ def check_phone(langs: set[str], errors: list[str], warnings: list[str]) -> int:
         found += 1
         dict_file = ROOT / "src/lang" / f"{lang}.ts"
         words = parse_dict_body(dict_file.read_text(encoding="utf-8")) if dict_file.exists() else {}
-        check_file(PHONE, "guide", folder / "guide.md", f"mobile/docs/{lang}/guide.md", words, en_dict, errors, warnings)
+        check_file(
+            PHONE, "guide", folder / "guide.md", f"mobile/docs/{lang}/guide.md", words, en_dict, errors, warnings
+        )
     return found
 
 
@@ -198,7 +208,9 @@ def main() -> int:
             errors.append(f"src/guides.ts points a screen at {to}#{anchor}, which isn't a heading")
 
     langs = check_translations(pages, errors, warnings)
-    all_langs = set(re.findall(r'\{ id: "([\w-]+)", label:', (ROOT / "src/i18n.ts").read_text(encoding="utf-8"))) - {"en"}
+    all_langs = set(re.findall(r'\{ id: "([\w-]+)", label:', (ROOT / "src/i18n.ts").read_text(encoding="utf-8"))) - {
+        "en"
+    }
     phone = check_phone(all_langs, errors, warnings)
 
     for w in warnings:
@@ -206,7 +218,9 @@ def main() -> int:
     for e in errors:
         print(f"helpcheck: {e}", file=sys.stderr)
     if not errors:
-        print(f"helpcheck: {len(anchors)} guides in {langs + 1} languages, the phone guide in {phone + 1}: links and screens all resolve")
+        print(
+            f"helpcheck: {len(anchors)} guides in {langs + 1} languages, the phone guide in {phone + 1}: links and screens all resolve"
+        )
     return 1 if errors else 0
 
 

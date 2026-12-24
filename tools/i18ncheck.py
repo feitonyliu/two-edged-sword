@@ -40,7 +40,8 @@ JSX_TEXT = re.compile(r">\s*([A-Za-z][A-Za-z ,.'’&:;!?()–—/–-]{1,})\s*<"
 TEXT_LINE = re.compile(r"^\s{2,}([A-Z][A-Za-z]*(?: [A-Za-z0-9,.'’&:;!?()–—-]+)+)\s*$")
 T_LITERAL = re.compile(r'\bt\(\s*(?:"((?:[^"\\]|\\.)*)"|`([^`$]*)`)\s*[,)]')
 PN_LITERAL = re.compile(r'\bpn\(\s*[^,()]+,\s*"((?:[^"\\]|\\.)*)"')
-EN_KEY = re.compile(r'^  (?:"((?:[^"\\]|\\.)*)"|([A-Za-z_$][\w$]*)):\s', re.M)  # exactly 2 spaces: a fragment's own keys, not a plural entry's one:/other: forms
+# Exactly 2 spaces: a fragment's own keys, not a plural entry's one:/other: forms.
+EN_KEY = re.compile(r'^  (?:"((?:[^"\\]|\\.)*)"|([A-Za-z_$][\w$]*)):\s', re.M)
 PHYSICAL = re.compile(r"(?:^|[\s;{])([-\w]*-(?:left|right)|left|right)\s*:|text-align\s*:\s*(?:left|right)\b")
 MODULE_T = re.compile(r"^(?:export )?const [^=]+= (?=.*[^.\w](?:t|pn)\().*(?<!=>)$")
 
@@ -109,10 +110,17 @@ def en_keys():
 def dynamic_keys():
     """Keys translated through a variable (t(langOf(b))), so no literal names them."""
     # KJV History's content is translated where it's shown (t(s.note)): its fragment is all such keys.
-    kjv = {unescape(m[1] if m[1] is not None else m[2]) for m in EN_KEY.finditer((SRC / "lang" / "en" / "kjv.ts").read_text(encoding="utf-8"))}
+    kjv = {
+        unescape(m[1] if m[1] is not None else m[2])
+        for m in EN_KEY.finditer((SRC / "lang" / "en" / "kjv.ts").read_text(encoding="utf-8"))
+    }
     if not DYNAMIC.exists():
         return kjv
-    return kjv | {line.strip() for line in DYNAMIC.read_text(encoding="utf-8").splitlines() if line.strip() and not line.startswith("#")}
+    return kjv | {
+        line.strip()
+        for line in DYNAMIC.read_text(encoding="utf-8").splitlines()
+        if line.strip() and not line.startswith("#")
+    }
 
 
 def dict_keys():
@@ -121,7 +129,9 @@ def dict_keys():
     for f in (SRC / "lang").glob("*.ts"):
         if f.name in ("en.ts", "index.ts"):
             continue
-        out[f.stem] = {unescape(m[1] if m[1] is not None else m[2]) for m in EN_KEY.finditer(f.read_text(encoding="utf-8"))}
+        out[f.stem] = {
+            unescape(m[1] if m[1] is not None else m[2]) for m in EN_KEY.finditer(f.read_text(encoding="utf-8"))
+        }
     return out
 
 

@@ -168,18 +168,19 @@ export interface Walkthrough {
   steps: GuideStep[];
 }
 
-export const walkthroughs = (): Walkthrough[] => (topics().find((t) => t.id === "getting-started")?.sections ?? []).map((s) => {
-  const [summary, ...steps] = s.body.split(/^### /m);
-  return {
-    id: s.anchors[0],
-    title: s.title,
-    summary: summary.trim(),
-    steps: steps.map((x) => {
-      const nl = x.indexOf("\n");
-      return { title: (nl < 0 ? x : x.slice(0, nl)).trim(), body: nl < 0 ? "" : x.slice(nl + 1).trim() };
-    }),
-  };
-});
+export const walkthroughs = (): Walkthrough[] =>
+  (topics().find((t) => t.id === "getting-started")?.sections ?? []).map((s) => {
+    const [summary, ...steps] = s.body.split(/^### /m);
+    return {
+      id: s.anchors[0],
+      title: s.title,
+      summary: summary.trim(),
+      steps: steps.map((x) => {
+        const nl = x.indexOf("\n");
+        return { title: (nl < 0 ? x : x.slice(0, nl)).trim(), body: nl < 0 ? "" : x.slice(nl + 1).trim() };
+      }),
+    };
+  });
 
 /** Where a screen's help is: its topic and the anchor of the section to open. Read shows a book's or a song's when one is open. */
 export function helpFor(screen: Screen, doc?: { view?: string } | null): { topic: string; section: string } {
@@ -191,7 +192,9 @@ export function helpFor(screen: Screen, doc?: { view?: string } | null): { topic
 
 /** The section of a topic an anchor points into: a `##` or a `###` under it. */
 export function sectionAt(topic: string, anchor: string): HelpSection | undefined {
-  return topics().find((t) => t.id === topic)?.sections.find((s) => s.anchors.includes(anchor));
+  return topics()
+    .find((t) => t.id === topic)
+    ?.sections.find((s) => s.anchors.includes(anchor));
 }
 
 interface HelpHit {
