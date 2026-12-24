@@ -180,8 +180,10 @@ def install(model, root, force):
         print(f"{name} — already installed in {home}")
         return
     print(f"{name} — {total / 1e6:.0f} MB into {home}")
-    if force and os.path.isdir(stage):
-        shutil.rmtree(stage)  # redownload everything; the working voice stays until the swap
+    # Start clean to redownload everything (the working voice stays until the swap), and for an
+    # archive: the app unpacks into this folder too, so what is there may be half an unpacking.
+    if os.path.isdir(stage) and (force or any(not dest for *_, dest in parts)):
+        shutil.rmtree(stage)
     os.makedirs(stage, exist_ok=True)
     for url, sha, _, dest in parts:
         label = dest or os.path.basename(url)
@@ -191,7 +193,7 @@ def install(model, root, force):
                 continue  # in the staging folder from an earlier, interrupted run
             os.makedirs(os.path.dirname(target), exist_ok=True)
             old = os.path.join(home, dest)
-            if os.path.isfile(old) and digest_cached(old) == sha:
+            if not force and os.path.isfile(old) and digest_cached(old) == sha:
                 try:  # already installed and right: carry it over without redownloading
                     os.link(old, target)
                 except OSError:
@@ -204,8 +206,6 @@ def install(model, root, force):
                 sys.exit(f"{label}: the download does not match the SHA-256 in neural.rs; the source may have moved")
             os.replace(part, target)
         else:
-            if os.path.isfile(os.path.join(stage, model_file)):
-                continue  # the one archive is already unpacked here
             part = os.path.join(root, f"{mid}.tar.bz2.part")
             fetch(url, part, label)
             if digest(part) != sha:
