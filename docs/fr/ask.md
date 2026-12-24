@@ -48,7 +48,7 @@ Pour une question sur un passage, l'application fournit à l'assistant ce que vo
 - **Inclure mon journal** (Réglages › Assistant IA, désactivé au départ) ajoute vos entrées sur le passage.
 - Désactivez **Rechercher dans ma bibliothèque** (Réglages › Assistant IA) pour ne lui donner que le texte du passage.
 
-Les livres et les dévotions fonctionnent de la même façon : l'assistant peut chercher dans tout le livre.
+Les livres et les méditations fonctionnent de la même façon : l'assistant peut chercher dans tout le livre.
 
 ## Ce qui est envoyé
 

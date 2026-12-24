@@ -28,7 +28,7 @@ const sv: Record<keyof typeof en, Entry> = {
   "A picture whose verse isn't in this Bible is shown without one.": "En bild vars vers inte finns i den här Bibeln visas utan vers.",
   "A quiet pause, with a bell at the end": "En stilla paus, med en klocksignal i slutet",
   "A time to be quiet before God. A bell ends it, and Quiet time goes on.":
-    "En tid att stilla sig inför Gud. En klocksignal avslutar den, och stillheten går vidare.",
+    "En tid att stilla sig inför Gud. En klocksignal avslutar den, och din stilla stund går vidare.",
   "A verse or short passage, chosen by the AI assistant to gather up what the day's reading taught.":
     "En vers eller kort passage, vald av AI-assistenten för att sammanfatta vad dagens läsning lärde.",
   "A verse that gathers up the day": "En vers som samlar dagen",
@@ -311,7 +311,7 @@ const sv: Record<keyof typeof en, Entry> = {
   Earlier: "Tidigare",
   Either: "Båda",
   "Elsewhere in {book} {chapter}": "Annorstädes i {book} {chapter}",
-  "End quiet time": "Avsluta stillheten",
+  "End quiet time": "Avsluta den stilla stunden",
   English: "Engelska",
   "English under each word": "Engelska under varje ord",
   Entries: "Anteckningar",
@@ -366,7 +366,7 @@ const sv: Record<keyof typeof en, Entry> = {
   Finish: "Slutför",
   "Finish by": "Slutför senast",
   "Finish this walk-through and mark it done": "Slutför den här genomgången och markera den som klar",
-  "Finish today's quiet time (F9)": "Avsluta dagens stillhet (F9)",
+  "Finish today's quiet time (F9)": "Avsluta dagens stilla stund (F9)",
   Finished: "Klar",
   Finnish: "Finska",
   "First chapter": "Första kapitlet",
@@ -422,7 +422,7 @@ const sv: Record<keyof typeof en, Entry> = {
   "Go on": "Fortsätt",
   "Go on to {label} (F9)": "Gå vidare till {label} (F9)",
   "Go through today's Quiet time, without ticking anything off or marking the day read":
-    "Gå igenom dagens stillhet, utan att bocka av något eller markera dagen som läst",
+    "Gå igenom dagens stilla stund, utan att bocka av något eller markera dagen som läst",
   "Go to": "Gå till",
   "Go to a book, chapter or verse": "Gå till en bok, ett kapitel eller en vers",
   "Go to or search": "Gå till eller sök",
@@ -777,7 +777,7 @@ const sv: Record<keyof typeof en, Entry> = {
   "Play a song in Music and its words show here.": "Spela en låt i Music, så visas texten här.",
   "Play songs": "Spela sånger",
   "Play songs from Quiet time or Songs for the chapter, and their words show here.":
-    "Spela sånger från Stillhet eller Sånger till kapitlet, så visas texten här.",
+    "Spela sånger från Stilla stund eller Sånger till kapitlet, så visas texten här.",
   "Play these songs": "Spela de här sångerna",
   "Play these songs in Music": "Spela de här sångerna i Music",
   "Play today's songs": "Spela dagens sånger",
@@ -823,9 +823,9 @@ const sv: Record<keyof typeof en, Entry> = {
   Purple: "Lila",
   "Put this in simpler words": "Skriv om detta enklare",
   Question: "Fråga",
-  "Quiet time": "Stillhet",
-  "Quiet time done": "Stillheten avslutad",
-  "Quiet time's steps": "Stillhetens steg",
+  "Quiet time": "Stilla stund",
+  "Quiet time done": "Stilla stund avslutad",
+  "Quiet time's steps": "Den stilla stundens steg",
   Quit: "Avsluta",
   Quote: "Citat",
   Range: "Intervall",
@@ -982,9 +982,9 @@ const sv: Record<keyof typeof en, Entry> = {
   Speed: "Hastighet",
   "Speed and voice": "Hastighet och röst",
   Start: "Start",
-  "Start Quiet time": "Starta stillhet",
-  "Start Quiet time read with audio": "Starta stillhet med ljuduppläsning",
-  "Start Quiet time read with audio (⌥↩)": "Starta stillhet med ljuduppläsning (⌥↩)",
+  "Start Quiet time": "Starta din stilla stund",
+  "Start Quiet time read with audio": "Starta din stilla stund med ljuduppläsning",
+  "Start Quiet time read with audio (⌥↩)": "Starta din stilla stund med ljuduppläsning (⌥↩)",
   "Start a list": "Starta en lista",
   "Start again": "Börja om",
   "Start from a ready-made order": "Börja med en färdig ordning",
@@ -1060,10 +1060,10 @@ const sv: Record<keyof typeof en, Entry> = {
   "The address must start with https://": "Adressen måste börja med https://",
   "The assistant is writing the overview…": "Assistenten skriver översikten…",
   "The blessing closes: no AI assistant is set up to choose a verse.":
-    "Välsignelsen avslutas: ingen AI-assistent är inställd på att välja en vers.",
-  "The blessing closes: the assistant's choice couldn't be read.": "Välsignelsen avslutas: assistentens val kunde inte läsas.",
-  "The blessing closes: {error}": "Välsignelsen avslutas: {error}",
-  "The blessing closes: {ref} isn't in this Bible.": "Välsignelsen avslutas: {ref} finns inte i den här Bibeln.",
+    "Avslutas med välsignelsen: ingen AI-assistent är inställd på att välja en vers.",
+  "The blessing closes: the assistant's choice couldn't be read.": "Avslutas med välsignelsen: assistentens val kunde inte läsas.",
+  "The blessing closes: {error}": "Avslutas med välsignelsen: {error}",
+  "The blessing closes: {ref} isn't in this Bible.": "Avslutas med välsignelsen: {ref} finns inte i den här Bibeln.",
   "The computer couldn't read its journal, so nothing was synced.": "Datorn kunde inte läsa sin dagbok, så inget synkades.",
   "The computer couldn't read its saved data, so nothing was synced.": "Datorn kunde inte läsa sina sparade data, så inget synkades.",
   "The computer couldn't read its sync records, so nothing was synced.": "Datorn kunde inte läsa sina synkregister, så inget synkades.",
@@ -1119,7 +1119,7 @@ const sv: Record<keyof typeof en, Entry> = {
   "Through the Bible": "Genom Bibeln",
   Thu: "tors",
   "Tick a point when God answers it. It comes here, with the day, to look back on.":
-    "Bocka av en punkt när Gud har besvarat den. Den samlas här, tillsammans med dagen, att se tillbaka på.",
+    "Bocka av ett böneämne när Gud har besvarat det. Det hamnar här, med datumet, så att du kan se tillbaka på det.",
   Title: "Titel",
   To: "Till",
   "To come back to it, open the help (press ? or click ? at the top right) and click Getting started at the top.":
@@ -1130,7 +1130,7 @@ const sv: Record<keyof typeof en, Entry> = {
   "Today's reading": "Dagens läsning",
   "Today's reading is done": "Dagens läsning är klar",
   "Today's reading {n}": "Dagens läsning {n}",
-  "Today's readings in Quiet time": "Dagens läsningar i stillheten",
+  "Today's readings in Quiet time": "Dagens läsningar i den stilla stunden",
   "Total time": "Total tid",
   "Translated “{q}” in the KJV · {total} times": "Översatte “{q}” i KJV · {total} gånger",
   Translation: "Översättning",
@@ -1139,7 +1139,7 @@ const sv: Record<keyof typeof en, Entry> = {
   "Try it now": "Prova nu",
   "Try it with audio": "Prova med ljud",
   "Try today's Quiet time in this order, without ticking anything off or marking the day read.":
-    "Prova dagens stillhet i den här ordningen, utan att bocka av något eller markera dagen som läst.",
+    "Prova dagens stilla stund i den här ordningen, utan att bocka av något eller markera dagen som läst.",
   Tue: "tis",
   Turkish: "Turkiska",
   "Two-edged Sword has its own copy of these, and e-Sword X has one. Choose which is read.":
@@ -1179,7 +1179,7 @@ const sv: Record<keyof typeof en, Entry> = {
   Wed: "ons",
   "Weekdays only": "Endast vardagar",
   "Welcome to Two-edged Sword": "Välkommen till Two-edged Sword",
-  "What Scriptures support this?": "Vilka skrifter stödjer detta?",
+  "What Scriptures support this?": "Vilka bibelställen stödjer detta?",
   "What background helps me understand this?": "Vilken bakgrund hjälper mig att förstå detta?",
   "What each colour stands for, such as a theme. The highlight pickers show the names; leave one blank to keep the colour's own name.":
     "Vad varje färg står för, t.ex. ett tema. Markeringsväljarna visar namnen; lämna ett tomt för att behålla färgens eget namn.",
@@ -1196,7 +1196,7 @@ const sv: Record<keyof typeof en, Entry> = {
   "Where the King James Version came from": "Varifrån King James Version kommer",
   "Where the King James Version came from, and which of its sources you have":
     "Varifrån King James Version kommer, och vilka av dess källor du har",
-  "Which Scriptures does this chapter lean on most?": "Vilka skrifter stödjer sig det här kapitlet mest på?",
+  "Which Scriptures does this chapter lean on most?": "Vilka bibelställen stödjer sig det här kapitlet mest på?",
   "While a song plays": "Medan en sång spelas",
   "While reading aloud": "Under uppläsning",
   "Who and what do you pray for?": "Vilka och vad ber du för?",
@@ -1710,7 +1710,7 @@ const sv: Record<keyof typeof en, Entry> = {
   "Delete plan": "Ta bort planen",
   "Delete “{name}” and its progress?": "Ta bort “{name}” och dess framsteg?",
   "Download F. B. Meyer's notes in the Library first": "Ladda ner F. B. Meyers anteckningar i Bibliotek först",
-  "Finished. Well done! Choose a new plan under Quiet time.": "Klart. Bra gjort! Välj en ny plan under Stillhet.",
+  "Finished. Well done! Choose a new plan under Quiet time.": "Klart. Bra gjort! Välj en ny plan under Stilla stund.",
   "First other chapter": "Första övriga kapitel",
   "Free software under the GNU General Public License, version 3 or later. Its Bibles, commentaries, dictionaries and books are in the public domain.":
     "Fri programvara under GNU General Public License, version 3 eller senare. Dess biblar, kommentarer, ordböcker och böcker är allmän egendom.",
@@ -1787,7 +1787,7 @@ const sv: Record<keyof typeof en, Entry> = {
     "Den här surfplattan har ingen hebreisk röst, så hebreiska och syriska läses upp på engelska.",
   "This tablet has no Italian voice, so Latin is read in English.":
     "Den här surfplattan har ingen italiensk röst, så latin läses upp på engelska.",
-  "Time for your Quiet Time.": "Dags för din stillhet.",
+  "Time for your Quiet Time.": "Dags för din stilla stund.",
   "Today: {reading}": "Idag: {reading}",
   "Try again": "Försök igen",
   "Weekdays only is for plans with an end. The first psalm and other chapter are for Psalm, Proverb and one more.":
@@ -1810,7 +1810,7 @@ const sv: Record<keyof typeof en, Entry> = {
   "{n} behind · catch up…": { one: "{n} efter · kom ikapp…", other: "{n} efter · kom ikapp…" },
   "{n} module on this phone.": { one: "{n} modul på den här telefonen.", other: "{n} moduler på den här telefonen." },
   "{n} module on this tablet.": { one: "{n} modul på den här surfplattan.", other: "{n} moduler på den här surfplattan." },
-  "Quiet Time": "Stillhet",
+  "Quiet Time": "Stilla stund",
   "A verse chosen by your computer's AI assistant to gather up the day. Once it has chosen today's and it has synced, it's shown here (and read aloud with audio); until then this step is left out.":
     "En vers som din dators AI-assistent väljer för att samla ihop dagen. När den har valt dagens och den har synkats visas den här (och läses upp med ljud); tills dess hoppas det här steget över.",
   "Add a verse, like John 3:16": "Lägg till en vers, som John 3:16",
@@ -1821,7 +1821,7 @@ const sv: Record<keyof typeof en, Entry> = {
   "Couldn't save the journal: {error}": "Kunde inte spara dagboken: {error}",
   "Delete this entry": "Ta bort den här anteckningen",
   Edit: "Redigera",
-  "End Quiet time": "Avsluta stillheten",
+  "End Quiet time": "Avsluta den stilla stunden",
   Entry: "Anteckning",
   "Journal entries on {name}": "Anteckningar om {name}",
   "Journal entry": "Anteckning",
@@ -1843,7 +1843,7 @@ const sv: Record<keyof typeof en, Entry> = {
   "Songs chosen from your computer's Music library by its AI assistant. Once it has chosen today's and they've synced, they play here in {app}; until then this step is left out.":
     "Sånger som din dators AI-assistent väljer ur dess Music-bibliotek. När den har valt dagens och de har synkats spelas de här i {app}; tills dess hoppas det här steget över.",
   "Songs chosen from your computer's Music library by its AI assistant. They play when you go through Quiet time on your computer; here this step is left out.":
-    "Sånger som din dators AI-assistent väljer ur dess Music-bibliotek. De spelas när du går igenom stillheten på din dator; här hoppas det här steget över.",
+    "Sånger som din dators AI-assistent väljer ur dess Music-bibliotek. De spelas när du går igenom den stilla stunden på din dator; här hoppas det här steget över.",
   "Starting in {app}…": "Startar i {app}…",
   Steps: "Steg",
   Tags: "Taggar",

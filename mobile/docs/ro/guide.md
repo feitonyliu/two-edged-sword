@@ -180,12 +180,12 @@ Our Daily Bread, Heartlight și site-urile dumneavoastră pot fi un pas Meditaț
 ## Rugăciune
 
 - Păstrați oamenii și lucrurile pentru care vă rugați, în categorii alese de dumneavoastră.
-- **Categorie nouă** adaugă una. **Adaugă un punct** adaugă un punct de rugăciune în ea.
-- Atingeți un punct pentru a adăuga o notă și versete peste care să vă rugați.
-- Atingeți lung un punct pentru a-l trage, sau trageți o categorie de antetul ei.
+- **Categorie nouă** adaugă una. **Adaugă un motiv de rugăciune** adaugă un motiv de rugăciune în ea.
+- Atingeți un motiv de rugăciune pentru a adăuga o notă și versete peste care să vă rugați.
+- Atingeți lung un motiv de rugăciune pentru a-l trage, sau trageți o categorie de antetul ei.
 - Atingeți numele unei categorii pentru a o restrânge. **⋯** o redenumește, îi schimbă culoarea sau o șterge.
 - Bifați cercul când o rugăciune primește răspuns. Se mută la **Cu răspuns**.
-- **Rugăciune pentru toate** arată câte un punct o dată. Glisați pentru următorul.
+- **Rugăciune pentru toate** arată câte un motiv de rugăciune pe rând. Glisați pentru următorul.
 
 ## Bibliotecă
 

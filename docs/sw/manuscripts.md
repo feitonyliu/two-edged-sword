@@ -25,7 +25,7 @@ Biblia za neno kwa neno huonyesha kila neno la asili juu ya Kiingereza chake na 
 - Weka kishale juu ya neno upate sarufi yake, au juu ya nambari upate ingizo lake la kamusi. Bofya neno ili kulitafuta maana yake.
 - Biblia za Kigiriki na Kiebrania zisizo na Kiingereza chake hupewa tafsiri ya kawaida zaidi ya KJV ya kila neno. Zima hili katika Mipangilio › Muonekano.
 - Kiebrania na Kisiria husomwa kutoka kulia kwenda kushoto.
-- Zilizojengwa ndani: Byz+ (Agano Jipya la Kigiriki), WLC+, Ginsburg+ na MAM+ (Kiebrania), LXX-Brenton+ (Septuaginta, pamoja na Vitabu vya Nyongeza), Vulg-C+ (Vulgata ya Kilatini) na Peshitta+ (Agano Jipya la Kisiria).
+- Zilizojengwa ndani: Byz+ (Agano Jipya la Kigiriki), WLC+, Ginsburg+ na MAM+ (Kiebrania), LXX-Brenton+ (Septuaginta, pamoja na Apokrifa), Vulg-C+ (Vulgata ya Kilatini) na Peshitta+ (Agano Jipya la Kisiria).
 - Katika Vulg-C+ na Peshitta+ nambari ya Strong ya neno ni ile ya neno la Kiebrania au Kigiriki linalolitafsiri, kwa hiyo hufungua ingizo la neno hilo. Kiingereza cha Peshitta+ ni kile cha Kigiriki, au cha Murdock na Etheridge pale Kigiriki kisipolingana; weka kishale juu ya neno uone ni kipi.
 
 ### Masomo ya matoleo mengine

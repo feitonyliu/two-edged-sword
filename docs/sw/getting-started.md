@@ -238,9 +238,9 @@ Orodha yako ya sala, katika makundi yako mwenyewe. Zaidi katika [Sala](prayer.md
 
 **Kundi jipya** huongeza kundi; **Ongeza jambo la sala** huongeza jambo la sala ndani yake. Weka tiki kwenye jambo linapojibiwa.
 
-### Salia hadi mwisho
+### Ombea yote
 
-**Salia hadi mwisho** huonyesha mambo moja baada ya jingine, ili uweze kusalia kila moja kwa zamu.
+**Ombea yote** huonyesha mambo moja baada ya jingine, ili uweze kuombea kila moja kwa zamu.
 
 ## Uliza kuhusu Maandiko
 

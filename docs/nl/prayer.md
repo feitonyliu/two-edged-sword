@@ -5,7 +5,7 @@
 <sub>[Functies](features.md) › Gebed</sub>
 
 <!-- github -->
-**Inhoud:** [Uw gebedslijst](#your-prayer-list) · [Dingen verplaatsen](#move-things) · [Beantwoord](#answered) · [Alles afbidden](#pray-through)
+**Inhoud:** [Uw gebedslijst](#your-prayer-list) · [Dingen verplaatsen](#move-things) · [Beantwoord](#answered) · [Voor alles bidden](#pray-through)
 <!-- /github -->
 
 ## Uw gebedslijst
@@ -42,12 +42,12 @@ De tabbladen bovenaan wisselen tussen **Bidden voor** (uw lijst) en **Beantwoord
 
 Vink het rondje naast een punt aan als het gebed verhoord is. Het gaat dan naar **Beantwoord**, met de datum. Daar kunt u terugzien op wat God gedaan heeft, met **Bid opnieuw** een punt terugzetten in zijn categorie, of het verwijderen.
 
-## Alles afbidden
+## Voor alles bidden
 
-**Alles afbidden** toont de punten een voor een, categorie na categorie, zodat u voor elk om de beurt kunt bidden. De versen van een punt staan er voluit bij, in de bijbel die u leest; klik op een verwijzing om die in context te lezen.
+**Voor alles bidden** toont de punten een voor een, categorie na categorie, zodat u voor elk om de beurt kunt bidden. De versen van een punt staan er voluit bij, in de bijbel die u leest; klik op een verwijzing om die in context te lezen.
 
 - **Volgende** en **Terug**, → en ←, of op een telefoon of tablet naar links of rechts vegen, gaan erdoorheen. Esc sluit.
 - **Beantwoord** markeert het punt als beantwoord en gaat verder.
 - **Voltooien**, bij het laatste punt, rondt de lijst af. Daarna gaat **Opnieuw beginnen** terug naar het eerste punt, en **Sluiten** sluit.
 
-Om uw lijst in de stille tijd af te bidden, voegt u een stap **Gebed** toe aan de [stappen](quiet-time.md#steps) van een leesplan.
+Om in de stille tijd voor elk punt op uw lijst te bidden, voegt u een stap **Gebed** toe aan de [stappen](quiet-time.md#steps) van een leesplan.

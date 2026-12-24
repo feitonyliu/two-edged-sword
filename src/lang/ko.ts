@@ -27,7 +27,7 @@ const ko: Record<keyof typeof en, Entry> = {
   "A picture whose verse isn't in this Bible is shown without one.": "이 성경에 해당 구절이 없는 그림은 구절 없이 표시됩니다.",
   "A quiet pause, with a bell at the end": "고요한 침묵의 시간, 끝에 종소리",
   "A time to be quiet before God. A bell ends it, and Quiet time goes on.":
-    "하나님 앞에 고요히 머무는 시간입니다. 종소리가 끝나면 알리고 고요한 시간이 계속됩니다.",
+    "하나님 앞에 고요히 머무는 시간입니다. 종소리가 끝을 알리고, 고요한 시간은 계속됩니다.",
   "A verse or short passage, chosen by the AI assistant to gather up what the day's reading taught.":
     "AI 어시스턴트가 그날의 읽기가 준 말씀을 모아 선택한 구절이나 짧은 본문입니다.",
   "A verse that gathers up the day": "오늘 하루를 모아 주는 구절",
@@ -685,7 +685,7 @@ const ko: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "메모: 이 구절들에 대한 일지 항목 (N)",
   "Note: a journal entry quoting this, linked to it": "메모: 이 내용을 인용하고 연결한 일지 항목",
   Notes: "메모",
-  "Nothing answered yet": "아직 응답이 없습니다",
+  "Nothing answered yet": "아직 응답된 기도가 없습니다",
   "Nothing here.": "아무것도 없습니다.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "KJV나 어휘집에서 “{q}”와 일치하는 항목이 없습니다.",
   "Nothing in the help matches “{q}”. Ask can look further.":

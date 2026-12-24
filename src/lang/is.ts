@@ -1060,10 +1060,10 @@ const is: Record<keyof typeof en, Entry> = {
   "The address must start with https://": "Vistfangið verður að byrja á https://",
   "The assistant is writing the overview…": "Aðstoðin er að skrifa yfirlitið…",
   "The blessing closes: no AI assistant is set up to choose a verse.":
-    "Blessunin lýkur: engin gervigreindaraðstoð er stillt til að velja vers.",
-  "The blessing closes: the assistant's choice couldn't be read.": "Blessunin lýkur: ekki tókst að lesa val aðstoðarinnar.",
-  "The blessing closes: {error}": "Blessunin lýkur: {error}",
-  "The blessing closes: {ref} isn't in this Bible.": "Blessunin lýkur: {ref} er ekki í þessari Biblíu.",
+    "Endað er á blessuninni: engin gervigreindaraðstoð er stillt til að velja vers.",
+  "The blessing closes: the assistant's choice couldn't be read.": "Endað er á blessuninni: ekki tókst að lesa val aðstoðarinnar.",
+  "The blessing closes: {error}": "Endað er á blessuninni: {error}",
+  "The blessing closes: {ref} isn't in this Bible.": "Endað er á blessuninni: {ref} er ekki í þessari Biblíu.",
   "The computer couldn't read its journal, so nothing was synced.": "Tölvan gat ekki lesið dagbók sína, þannig að ekkert var samstillt.",
   "The computer couldn't read its saved data, so nothing was synced.":
     "Tölvan gat ekki lesið vistuð gögn sín, þannig að ekkert var samstillt.",
@@ -1121,7 +1121,7 @@ const is: Record<keyof typeof en, Entry> = {
   "Through the Bible": "Í gegnum Biblíuna",
   Thu: "Fim",
   "Tick a point when God answers it. It comes here, with the day, to look back on.":
-    "Hakaðu við bænarefni þegar Guð svarar því. Það færist hingað, með deginum, svo þú getir litið til baka.",
+    "Hakaðu við bænarefni þegar Guð svarar því. Það færist hingað, ásamt dagsetningu, svo þú getir litið til baka.",
   Title: "Titill",
   To: "Til",
   "To come back to it, open the help (press ? or click ? at the top right) and click Getting started at the top.":

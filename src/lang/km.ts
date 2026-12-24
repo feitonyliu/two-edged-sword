@@ -193,7 +193,7 @@ const km: Record<keyof typeof en, Entry> = {
   "Chosen at random: the assistant's answer couldn't be read.": "ជ្រើសរើសដោយចៃដន្យ៖ មិនអាចអានចម្លើយរបស់ជំនួយការបានទេ។",
   "Chosen at random: {reason}": "ជ្រើសរើសដោយចៃដន្យ៖ {reason}",
   "Chosen for today's reading": "ជ្រើសរើសសម្រាប់ការអានថ្ងៃនេះ",
-  Church: "ព្រះវិហារ",
+  Church: "ក្រុមជំនុំ",
   Clear: "សម្អាត",
   "Clear (esc)": "សម្អាត (esc)",
   "Clear search": "សម្អាតការស្វែងរក",
@@ -780,7 +780,7 @@ const km: Record<keyof typeof en, Entry> = {
   "Possible grammar problem": "បញ្ហាវេយ្យាករណ៍ដែលអាចកើតមាន",
   Praise: "សរសើរ",
   "Praise songs are upbeat and celebrate God; worship songs are slower and quieter. The assistant tells them apart from what it knows of each song.":
-    "បទចម្រៀងសរសើរមានចង្វាក់រហ័ស និងអបអរសាទរព្រះជាម្ចាស់; បទចម្រៀងថ្វាយបង្គំមានចង្វាក់យឺត និងស្ងប់ស្ងាត់ជាង។ ជំនួយការបែងចែកពួកវាដោយផ្អែកលើអ្វីដែលវាដឹងអំពីបទចម្រៀងនីមួយៗ។",
+    "បទចម្រៀងសរសើរមានចង្វាក់រហ័ស និងលើកតម្កើងព្រះជាម្ចាស់; បទចម្រៀងថ្វាយបង្គំមានចង្វាក់យឺត និងស្ងប់ស្ងាត់ជាង។ ជំនួយការបែងចែកពួកវាដោយផ្អែកលើអ្វីដែលវាដឹងអំពីបទចម្រៀងនីមួយៗ។",
   "Pray again": "អធិស្ឋានម្តងទៀត",
   "Pray for…": "អធិស្ឋានសម្រាប់…",
   "Pray through": "អធិស្ឋានតាមបញ្ជី",

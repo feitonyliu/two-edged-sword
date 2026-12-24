@@ -180,12 +180,12 @@ Our Daily Bread, Heartlight et situs interretiales tui gradus Lectionis piae ess
 ## Oratio
 
 - Serva homines et res pro quibus oras, in generibus tuis.
-- **Novum genus** unum addit. **Adde punctum** punctum orationis ei addit.
-- Tange punctum ut notationem et versus super quibus ores addas.
-- Tange et tene punctum ut id trahas, aut trahe genus per caput eius.
+- **Novum genus** unum addit. **Adde petitionem** petitionem ei addit.
+- Tange petitionem ut notationem et versus super quibus ores addas.
+- Tange et tene petitionem ut eam trahas, aut trahe genus per caput eius.
 - Tange nomen generis ut id plices. **⋯** id renominat, colorem mutat aut delet.
 - Nota circulum cum oratio exaudita est. Transit ad **Exauditum**.
-- **Ora per singula** unum punctum simul ostendit. Trahe pro sequenti.
+- **Ora per singula** unam petitionem simul ostendit. Trahe pro sequenti.
 
 ## Bibliotheca
 

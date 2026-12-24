@@ -1061,10 +1061,10 @@ const da: Record<keyof typeof en, Entry> = {
   "The address must start with https://": "Adressen skal starte med https://",
   "The assistant is writing the overview…": "Assistenten skriver overblikket…",
   "The blessing closes: no AI assistant is set up to choose a verse.":
-    "Velsignelsen afsluttes: der er ikke sat en AI-assistent op til at vælge et vers.",
-  "The blessing closes: the assistant's choice couldn't be read.": "Velsignelsen afsluttes: assistentens valg kunne ikke læses.",
-  "The blessing closes: {error}": "Velsignelsen afsluttes: {error}",
-  "The blessing closes: {ref} isn't in this Bible.": "Velsignelsen afsluttes: {ref} er ikke i denne bibel.",
+    "Der afsluttes med velsignelsen: der er ikke sat en AI-assistent op til at vælge et vers.",
+  "The blessing closes: the assistant's choice couldn't be read.": "Der afsluttes med velsignelsen: assistentens valg kunne ikke læses.",
+  "The blessing closes: {error}": "Der afsluttes med velsignelsen: {error}",
+  "The blessing closes: {ref} isn't in this Bible.": "Der afsluttes med velsignelsen: {ref} er ikke i denne bibel.",
   "The computer couldn't read its journal, so nothing was synced.": "Computeren kunne ikke læse sin dagbog, så intet blev synkroniseret.",
   "The computer couldn't read its saved data, so nothing was synced.":
     "Computeren kunne ikke læse sine gemte data, så intet blev synkroniseret.",
@@ -1181,7 +1181,7 @@ const da: Record<keyof typeof en, Entry> = {
   Wed: "ons",
   "Weekdays only": "Kun hverdage",
   "Welcome to Two-edged Sword": "Velkommen til Two-edged Sword",
-  "What Scriptures support this?": "Hvilke skrifter understøtter dette?",
+  "What Scriptures support this?": "Hvilke skriftsteder understøtter dette?",
   "What background helps me understand this?": "Hvilken baggrund hjælper mig med at forstå dette?",
   "What each colour stands for, such as a theme. The highlight pickers show the names; leave one blank to keep the colour's own name.":
     "Hvad hver farve står for, fx et tema. Fremhævningsvælgerne viser navnene; lad et felt være tomt for at beholde farvens eget navn.",
@@ -1198,7 +1198,7 @@ const da: Record<keyof typeof en, Entry> = {
   "Where the King James Version came from": "Hvor King James Version kom fra",
   "Where the King James Version came from, and which of its sources you have":
     "Hvor King James Version kom fra, og hvilke af dens kilder du har",
-  "Which Scriptures does this chapter lean on most?": "Hvilke skrifter læner dette kapitel sig mest op ad?",
+  "Which Scriptures does this chapter lean on most?": "Hvilke skriftsteder læner dette kapitel sig mest op ad?",
   "While a song plays": "Mens en sang spiller",
   "While reading aloud": "Under oplæsning",
   "Who and what do you pray for?": "Hvem og hvad beder du for?",

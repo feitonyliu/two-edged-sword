@@ -15,9 +15,9 @@ Aplikacija za preučevanje Svetega pisma za macOS in Windows, v kateri berete Bi
 | [Branje](reading.md) | Branje s področjem za študij, knjige in premišljevanja, poslušanje, pesmi za poglavje |
 | [Študij](study.md) | Primerjava prevodov, iskanje, študij besed |
 | [Prevodi in rokopisi](manuscripts.md) | Razlike od KJV, grščina in hebrejščina, Zgodovina KJV, targumi in Talmud |
-| [Dnevnik](journal.md) | Vnosi, povezani z verzi, usklajeni z aplikacijami za zapiske v formatu Markdown, kot je [Brainstead](https://brainstead.davies.co.za/), in natisnjeni kot PDF |
+| [Dnevnik](journal.md) | Vnosi, povezani z vrsticami, usklajeni z aplikacijami za zapiske v formatu Markdown, kot je [Brainstead](https://brainstead.davies.co.za/), in natisnjeni kot PDF |
 | [Tihi čas](quiet-time.md) | Bralni načrti, glasba za čaščenje, opozorilo, menijska vrstica |
-| [Molitev](prayer.md) | Vaš molitveni seznam: kategorije, točke, uslišane molitve, molitev po vrsti |
+| [Molitev](prayer.md) | Vaš molitveni seznam: kategorije, molitvene potrebe, uslišane molitve, molitev po vrsti |
 | [Vprašaj](ask.md) | AI-pomočnik in kaj pošilja |
 | [Knjižnica](library.md) | Vaši moduli, dodajanje in izdelava novih |
 
@@ -111,11 +111,11 @@ V sistemu Windows deluje enako, razen:
 
 Razdelki Nastavitev po vrsti:
 
-- **[Videz](app:settings#appearance)**: tema, [jezik](#languages), pisava in velikost besedila za branje, Jezusove besede v rdeči, angleščina pod vsako besedo v grških in hebrejskih Biblijah, ali kopirani verzi vključujejo svoje številke ter en verz na vrstico ali odstavki.
+- **[Videz](app:settings#appearance)**: tema, [jezik](#languages), pisava in velikost besedila za branje, Jezusove besede v rdeči, angleščina pod vsako besedo v grških in hebrejskih Biblijah, ali kopirane vrstice vključujejo svoje številke ter vsaka vrstica v svoji vrsti ali odstavki.
 - **[Biblije](app:settings#bibles)**: privzeti prevod, do tri priljubljene, stolpci v [Primerjaj](app:compare) in koliko modulov se bere.
 - **[Poudarki](app:settings#highlights)**: ime za vsako od osmih barv, na primer tema, ki jo z njo označujete (»Obljube«).
-- **[Poslušanje](app:settings#listening)**: glas, naravni glasovi brez povezave za prenos, hebrejski, grški in latinski glasovi, izgovorjave, hitrost ter med branjem na glas: poudari vsako besedo, nadaljuj v naslednje poglavje ali dnevniški vnos, beri številke verzov. Tudi slike, prikazane med predvajanjem pesmi, z verzom pod vsako in Biblijo, iz katere je.
-- **[Dnevnik](app:settings#journal)**: kam se shranjujejo vnosi, opombe ob verzih in preverjanje slovnice.
+- **[Poslušanje](app:settings#listening)**: glas, naravni glasovi brez povezave za prenos, hebrejski, grški in latinski glasovi, izgovorjave, hitrost ter med branjem na glas: poudari vsako besedo, nadaljuj v naslednje poglavje ali dnevniški vnos, beri številke vrstic. Tudi slike, prikazane med predvajanjem pesmi, z vrstico pod vsako in Biblijo, iz katere je.
+- **[Dnevnik](app:settings#journal)**: kam se shranjujejo vnosi, opombe ob vrsticah in preverjanje slovnice.
 - **[AI-pomočnik](app:settings#ai-assistant)**: katera orodja so nameščena, privzeti model, kaj Vprašaj sme brati in pošiljati, ali predlaga naslednje vprašanje, in vaši klepeti ([Vprašaj](ask.md)).
 - **[Tihi čas](app:settings#quiet-time)**: dnevno opozorilo in kaj storiti, ko zaostanete.
 - **[Telefoni in tablice](app:settings#phones-and-tablets)**: seznanjanje telefona in seznanjene naprave, s časom zadnje sinhronizacije vsake ([Sinhronizacija s telefonom](#sync-with-your-phone)).
@@ -132,7 +132,7 @@ Aplikacija za telefon, za iPhone, iPad in Android, ohranja enako kot na tem rač
 - spletne strani s premišljevanji, ki ste jih dodali
 - Nedavno in poglavje, pri katerem ste v vsaki knjigi
 
-Današnje pesmi za čaščenje in zaključni verz, izbrani tukaj, se pošljejo na telefon, da jih tam predvajate in preberete.
+Današnje pesmi za čaščenje in zaključna vrstica, izbrane tukaj, se pošljejo na telefon, da jih tam predvajate in preberete.
 
 Seznanjanje telefona ali tablice:
 

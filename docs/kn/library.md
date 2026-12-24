@@ -131,7 +131,7 @@ e-Sword X ನಲ್ಲಿಯೂ ಇವುಗಳಲ್ಲಿ ಒಂದು ಇದ�
 | `.dcti` | ನಿಘಂಟುಗಳು |
 | `.lexi` | ಶಬ್ದಕೋಶಗಳು |
 | `.refi` | ಉಲ್ಲೇಖ ಗ್ರಂಥಗಳು, ಮತ್ತು ನಕ್ಷೆಗಳು ಹಾಗೂ ಕಾಲರೇಖೆಗಳು |
-| `.devi` | ಧ್ಯಾನಗಳು |
+| `.devi` | ಅನುದಿನದ ಧ್ಯಾನಗಳು |
 
 ಪುಸ್ತಕಾಲಯ ಪರದೆಯು ನಕ್ಷೆಗಳು ಮತ್ತು ಕಾಲರೇಖೆಗಳಿಗೆ, ಹಾಗೆಯೇ Talmud ನ ಗ್ರಂಥಭಾಗಗಳಿಗೂ, ಪ್ರತ್ಯೇಕ ಕಾರ್ಡ್ ನೀಡುತ್ತದೆ.
 
@@ -183,7 +183,7 @@ e-Sword X ನಲ್ಲಿಯೂ ಇವುಗಳಲ್ಲಿ ಒಂದು ಇದ�
 - Vincent's Word Studies (e-Sword): ಗ್ರೀಕ್ ಪದಗಳ ಮೇಲೆ ಟಿಪ್ಪಣಿಗಳು, ವಚನದಿಂದ ವಚನಕ್ಕೆ. Robertson's Word Pictures (e-Sword) ಇದೇ ರೀತಿಯದು, ಆದರೆ ಎಲ್ಲವೂ ಸಾರ್ವಜನಿಕ ಸ್ವತ್ತಲ್ಲ: ಅದರ ಕೊನೆಯ ಎರಡು ಸಂಪುಟಗಳು US ನಲ್ಲಿ 2028 ಮತ್ತು 2029 ರವರೆಗೆ ಕೃತಿಸ್ವಾಮ್ಯದಲ್ಲಿವೆ.
 - Cambridge Bible, Bullinger ಅವರ Companion Bible ಮತ್ತು MacLaren ಅವರ Expositions (e-Sword); Lange ಮತ್ತು Meyer (Bible Support).
 
-**ಪುಸ್ತಕಗಳು ಮತ್ತು ಧ್ಯಾನಗಳು**
+**ಪುಸ್ತಕಗಳು ಮತ್ತು ಅನುದಿನದ ಧ್ಯಾನಗಳು**
 
 - Ante-Nicene Fathers, Calvin ಅವರ Institutes ಮತ್ತು Schaff ಅವರ History of the Christian Church (e-Sword).
 - Spurgeon ಅವರ Faith's Checkbook ಮತ್ತು ಅವರ ಪ್ರಸಂಗಗಳು (Bible Support).

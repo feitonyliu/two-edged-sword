@@ -16,7 +16,7 @@ Mbrojtësi i ekranit dhe kyçja nuk ndizen ndërsa [Lexo](app:read) ose [Krahaso
 
 ### Paneli i studimit
 
-- **Komenti**: një buton për çdo koment për vargun, sipas rendit që caktoni te [Libraria](app:library#commentaries); klikoni njërin për ta lexuar. Poshtë janë referencat e kryqëzuara, me nga një buton për Treasury of Scripture Knowledge dhe OpenBible.info (lidhje që lexuesit i kanë votuar si të dobishme).
+- **Komenti**: një buton për çdo koment për vargun, sipas rendit që caktoni te [Biblioteka](app:library#commentaries); klikoni njërin për ta lexuar. Poshtë janë referencat e kryqëzuara, me nga një buton për Treasury of Scripture Knowledge dhe OpenBible.info (lidhje që lexuesit i kanë votuar si të dobishme).
 - **Fjalori**: shkruani një fjalë për ta kërkuar në të gjithë fjalorët tuaj.
 - **Shënimet**: hyrjet e ditarit tuaj për vargun.
 - **Hartat** për vargun, nga Bible Maps e integruar dhe nga çdo libër hartash që keni. Klikoni një hartë për ta hapur më të madhe, për ta zmadhuar dhe për ta lëvizur. Te Bible Maps, klikoni pikën ose emrin e një vendi për të renditur vargjet e tij. Mbani miun mbi një varg për ta lexuar; klikojeni për ta hapur.
@@ -74,11 +74,11 @@ Në modalitetin e përqendrimit shenjat fshihen.
 
 ### Librat apokrifë
 
-Biblat që i kanë (Douay-Rheims, Vulgatat, Bishops' Bible dhe Septuagintat) tregojnë një seksion Pseudigrafet në përzgjedhësin e pjesës, midis Dhiatave. Kapitujt apokrifë shënohen me të verdhë kudo që shfaqen.
+Biblat që i kanë (Douay-Rheims, Vulgatat, Bishops' Bible dhe Septuagintat) tregojnë një seksion Apokrifet në përzgjedhësin e pjesës, midis Dhiatave. Kapitujt apokrifë shënohen me të verdhë kudo që shfaqen.
 
 ## Librat dhe meditimet
 
-Menuja **Librat**, pranë përzgjedhësit të Biblës, hap një libër referues ose një meditim. Kapitujt janë anash; një meditim hapet te leximi i sotëm. Në një libër të gjatë, shkruani në kutinë mbi kapitujt për t'i filtruar. Aplikacioni vjen me një raft librash ([udhëzuesi i Librarisë](library.md#built-in-modules) i rendit). Klikoni një referencë biblike në një libër për ta hapur.
+Menuja **Librat**, pranë përzgjedhësit të Biblës, hap një libër referues ose një meditim. Kapitujt janë anash; një meditim hapet te leximi i sotëm. Në një libër të gjatë, shkruani në kutinë mbi kapitujt për t'i filtruar. Aplikacioni vjen me një raft librash ([udhëzuesi i Bibliotekës](library.md#built-in-modules) i rendit). Klikoni një referencë biblike në një libër për ta hapur.
 
 Paragrafët punojnë si vargjet: klikoni njërin për ta nxjerrë në pah, për t'i vënë faqerues, për të shtuar një shënim, për ta dëgjuar që aty, për të pyetur për të ose për ta kopjuar. Për t'i vënë faqerues gjithë kapitullit, klikoni faqeruesin pranë titullit të tij.
 
@@ -157,14 +157,14 @@ Gjatë dëgjimit, butoni **Eksporto audion** i luajtësit e shkruan kapitullin q
 
 ## Këngë për kapitullin
 
-Butoni ♫ në shiritin e sipërm i kërkon asistentit AI të zgjedhë këngë adhurimi nga libraria juaj Music që i përshtaten kapitullit që po lexoni, në Bibël ose në një libër a meditim.
+Butoni ♫ në shiritin e sipërm i kërkon asistentit AI të zgjedhë këngë adhurimi nga biblioteka juaj Music që i përshtaten kapitullit që po lexoni, në Bibël ose në një libër a meditim.
 
 1. Klikoni ♫ dhe zgjidhni sa këngë.
 2. Klikoni **Zgjidh këngët**. Një kartë tregon për çfarë flet kapitulli dhe pse i përshtatet secila këngë.
 3. Klikoni **Luaj këngët** për t'i luajtur në Music. Fjalët e tyre shfaqen në kolonën e leximit, si te [Muzika e adhurimit](quiet-time.md#worship-music). Leximi me zë ndalon. Ndërsa luhet një këngë, emri i saj dhe një buton pauze qëndrojnë në shiritin e sipërm në çdo ekran. Klikoni emrin për t'u kthyer te fjalët.
 
 - **Zgjidh sërish** zgjedh këngë të tjera.
-- **Shfleto të gjitha këngët** rendit gjithë librarinë: renditeni, ngushtojeni sipas llojit, dekadës ose një fjale, dhe klikoni një këngë për ta luajtur.
+- **Shfleto të gjitha këngët** rendit gjithë bibliotekën: renditeni, ngushtojeni sipas llojit, dekadës ose një fjale, dhe klikoni një këngë për ta luajtur.
 - Pa një asistent të konfiguruar, këngët zgjidhen rastësisht.
 <!-- windows -->
 - Në Windows këngët vijnë nga dosja juaj Music: shihni [Muzika e adhurimit](quiet-time.md#worship-music).

@@ -131,7 +131,7 @@
 | `.dcti` | Λεξικά |
 | `.lexi` | Λεξικά πρωτοτύπου |
 | `.refi` | Βιβλία αναφοράς, καθώς και χάρτες και χρονολόγια |
-| `.devi` | Μελετήματα |
+| `.devi` | Πνευματικά αναγνώσματα |
 
 Η οθόνη της Βιβλιοθήκης δίνει στους χάρτες και στα χρονολόγια δική τους κάρτα, και το ίδιο στις πραγματείες του Ταλμούδ.
 
@@ -183,7 +183,7 @@
 - Vincent's Word Studies (e-Sword): σημειώσεις για τις ελληνικές λέξεις, στίχο προς στίχο. Το Robertson's Word Pictures (e-Sword) είναι παρόμοιο, αλλά όχι εξ ολοκλήρου δημόσιου τομέα: οι δύο τελευταίοι τόμοι του προστατεύονται από πνευματικά δικαιώματα στις ΗΠΑ έως το 2028 και το 2029.
 - Η Cambridge Bible, η Companion Bible του Bullinger και τα Expositions του MacLaren (e-Sword)· Lange και Meyer (Bible Support).
 
-**Βιβλία και μελετήματα**
+**Βιβλία και πνευματικά αναγνώσματα**
 
 - Οι Ante-Nicene Fathers, τα Institutes του Καλβίνου και η History of the Christian Church του Schaff (e-Sword).
 - Το Faith's Checkbook του Spurgeon και τα κηρύγματά του (Bible Support).

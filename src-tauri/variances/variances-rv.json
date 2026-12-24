@@ -1,7 +1,7 @@
 {
  "module": "rv",
  "base": "kjv",
- "updated": "2026-10-22",
+ "updated": "2026-12-24",
  "records": [
   {
    "book": 1,
@@ -2233,7 +2233,7 @@
    "kind": "salvation",
    "weight": "major",
    "change": "Verse omitted",
-   "note": "The RV leaves this verse out with the critical Greek text, which follows Sinaiticus and Vaticanus; it is in the Byzantine majority and the Textus Receptus."
+   "note": "The RV leaves this verse out with P45, P74, Sinaiticus, Alexandrinus, Vaticanus and the Byzantine majority; it is in some later manuscripts, the Latin and the Textus Receptus. Faith before baptism is still the pattern of 8:12."
   },
   {
    "book": 44,

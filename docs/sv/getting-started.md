@@ -11,7 +11,7 @@ Appen erbjuder de här genomgångarna varje gång den öppnas, tills du kryssar 
 Webbplatsens [handledningar](https://two-edged-sword.davies.co.za/tutorials/) följer fem verkliga uppgifter från början till slut, med en bild för varje steg.
 
 <!-- github -->
-**Innehåll:** [Börja här](#start-here) · [Läs Bibeln](#read-the-bible) · [Studera en vers](#study-a-verse) · [Grekiska och hebreiska](#greek-and-hebrew) · [Jämför översättningar](#compare-translations) · [Sök](#search) · [Markeringar, bokmärken och noteringar](#highlights-bookmarks-and-notes) · [Lyssna](#listen) · [Böcker, andakter och kartor](#books-devotionals-and-maps) · [Skriv dagbok](#keep-a-journal) · [Stillhet](#quiet-time) · [Tillbedjansmusik](#worship-music) · [Bön](#prayer) · [Fråga om Skriften](#ask-about-scripture) · [Översättningar och handskrifter](#translations-and-manuscripts) · [Lägg till moduler](#add-modules) · [Gör den till din](#make-it-yours)
+**Innehåll:** [Börja här](#start-here) · [Läs Bibeln](#read-the-bible) · [Studera en vers](#study-a-verse) · [Grekiska och hebreiska](#greek-and-hebrew) · [Jämför översättningar](#compare-translations) · [Sök](#search) · [Markeringar, bokmärken och noteringar](#highlights-bookmarks-and-notes) · [Lyssna](#listen) · [Böcker, andakter och kartor](#books-devotionals-and-maps) · [Skriv dagbok](#keep-a-journal) · [Stilla stund](#quiet-time) · [Tillbedjansmusik](#worship-music) · [Bön](#prayer) · [Fråga om Skriften](#ask-about-scripture) · [Översättningar och handskrifter](#translations-and-manuscripts) · [Lägg till moduler](#add-modules) · [Gör den till din](#make-it-yours)
 <!-- /github -->
 
 ## Börja här
@@ -39,7 +39,7 @@ Inget att tillåta: appen ber inte om några behörigheter.
 
 ### Byt mellan skärmar
 
-Sidofältet har de nio skärmarna, ⌘1 till ⌘9: [Läs](app:read), [Jämför](app:compare), [Sök](app:search), [Ordstudium](app:word), [Dagbok](app:journal), [Stillhet](app:plans), [Bön](app:prayer), [Bibliotek](app:library) och [KJV:s historia](app:history).
+Sidofältet har de nio skärmarna, ⌘1 till ⌘9: [Läs](app:read), [Jämför](app:compare), [Sök](app:search), [Ordstudium](app:word), [Dagbok](app:journal), [Stilla stund](app:plans), [Bön](app:prayer), [Bibliotek](app:library) och [KJV:s historia](app:history).
 
 Under dem finns dina bokmärken och senaste kapitel.
 
@@ -191,31 +191,31 @@ Dina anteckningar om Skriften, kopplade till verserna de handlar om. [Dagbok](jo
 
 Anteckningarna är Markdown-filer i Dokument › Two-edged Sword, så att en anteckningsapp också kan använda dem.
 
-## Stillhet
+## Stilla stund
 
-En daglig läseplan, läst eller lyssnad på. [Stillhet](quiet-time.md) berättar mer.
+En daglig läseplan, läst eller lyssnad på. [Stilla stund](quiet-time.md) berättar mer.
 
 ### Välj en plan
 
-[Öppna Stillhet](app:plans)
+[Öppna Stilla stund](app:plans)
 
 Välj en plan, som Bibeln på ett år, eller **Skapa en plan…** själv.
 
-### Lägg upp din stillhet
+### Lägg upp din stilla stund
 
 **Lägg till ett steg** lägger till bön, tillbedjanssånger, en läsning, en andakt, en avslutande vers, en favoritpassage eller en paus för att vara stilla. Dra ett steg för att flytta det.
 
 ### Läs varje dag
 
-**Läs** går igenom stegen; **Läs med ljud** läser upp dem. Inställningar › Stillhet kan påminna dig varje dag.
+**Läs** går igenom stegen; **Läs med ljud** läser upp dem. Inställningar › Stilla stund kan påminna dig varje dag.
 
 ## Tillbedjansmusik
 
 Sånger ur din egen musik, valda för att passa det du läser. [Tillbedjansmusik](quiet-time.md#worship-music) berättar mer.
 
-### Tillbedjan i stillheten
+### Tillbedjan i den stilla stunden
 
-Lägg till ett steg **Tillbedjan** i Stillhet. AI-assistenten väljer sånger som passar dagens läsningar, och texten visas på skärmen medan de spelas.
+Lägg till ett steg **Tillbedjan** i Stilla stund. AI-assistenten väljer sånger som passar dagens läsningar, och texten visas på skärmen medan de spelas.
 
 <!-- mac -->
 Sångerna spelas i Apple Music från ditt bibliotek.

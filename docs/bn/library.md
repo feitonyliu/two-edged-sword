@@ -75,7 +75,7 @@ Windows-এ অ্যাপটি দুটি জায়গা থেকে �
 | Miqra according to the Masorah (MAM): Aleppo Codex-এর হিব্রু পুরোনো নিয়ম, এবং শব্দে শব্দে MAM+ | হিব্রু Wikisource (CC BY-SA); MAM+-এর ইংরেজি WLC+ থেকে |
 | Targum (আরামাইক): তোরাহ-র ওপর Onkelos, ভাববাদীদের ওপর Jonathan, লেখাসমূহের টার্গুম | Sefaria: Torat Emet-এর Onkelos, Mikraot Gedolot, Wikisource-এর বংশাবলি |
 | Targum Pseudo-Jonathan (আরামাইক) | Sefaria, Torat Emet থেকে |
-| Targum Pseudo-Jonathan (ইংরেজি): Etheridge-এর অনুবাদ (1862) | Sefaria; একটি আয়াত তার Community Translation থেকে (CC0) |
+| Targum Pseudo-Jonathan (ইংরেজি): Etheridge-এর অনুবাদ (1862) | Sefaria; একটি পদ তার Community Translation থেকে (CC0) |
 | Targum+ ও Ps-Jon+: আরামাইক টার্গুম ও Targum Pseudo-Jonathan শব্দে শব্দে, Strong's নম্বর ও ইংরেজিসহ। **শুধু অ-বাণিজ্যিক ব্যবহারের জন্য** (CC BY-NC) | ইংরেজি ও নম্বর WLC+ থেকে (STEPBible, CC BY) যেখানে শব্দটি হিব্রুর সঙ্গে মেলে, নইলে Jastrow-এর অভিধান থেকে (Sefaria-র ডিজিটাল সংস্করণ, CC BY-NC) |
 | LXX-Brenton+: গ্রিক সেপ্টুয়াজিন্ট শব্দে শব্দে, অ্যাপোক্রিফা, Strong's নম্বর ও ইংরেজিসহ | GLAUx (CC BY-SA), STEPBible (CC BY) |
 | Vulg-C+: Clementine Vulgate শব্দে শব্দে, Strong's নম্বর ও ইংরেজিসহ। **শুধু অ-বাণিজ্যিক ব্যবহারের জন্য** (CC BY-NC-SA) | Stanza-র ট্যাগার, PROIEL treebank-এ প্রশিক্ষিত (CC BY-NC-SA); Whitaker's WORDS; নম্বর WLC+, Byz+ ও LXX-Brenton+ থেকে |
@@ -99,7 +99,7 @@ Windows-এ অ্যাপটি দুটি জায়গা থেকে �
 | International Standard Bible Encyclopedia (ISBE) | CrossWire |
 | Torrey's Topical Textbook | CrossWire |
 | Hitchcock's Bible Names | CrossWire, Christian Classics Ethereal Library থেকে |
-| Bible Places: প্রতিটি স্থান কোথায়, আর যে আয়াতগুলোতে তার নাম আছে | OpenBible.info (CC BY) |
+| Bible Places: প্রতিটি স্থান কোথায়, আর যে পদগুলোতে তার নাম আছে | OpenBible.info (CC BY) |
 | Webster's Dictionary (1828) | CrossWire, Akai Tsurugi-র সংস্করণ (CC BY-SA) |
 | Brown-Driver-Briggs Hebrew Lexicon (BDB), অসংক্ষেপিত | Eliran Wong-এর সংস্করণ |
 | Abbott-Smith's Manual Greek Lexicon | CrossWire |
@@ -154,7 +154,7 @@ e-Sword X-এও এগুলোর কোনোটি থাকলে, তা�
 
 ## মডিউল তৈরি
 
-কিছু লেখা e-Sword-এর ডাউনলোডে নেই। অ্যাপের সোর্স কোডের স্ক্রিপ্ট (অ্যাপের ভেতরে নয়) বিনামূল্যের উৎস থেকে সেগুলো তৈরি করে। এগুলোর জন্য Python 3 লাগে, Mac-এ বা Windows-এ। তৈরি মডিউল আপনার মডিউল ফোল্ডারে রাখুন, **আবার স্ক্যান**-এর পরে তা দেখা যাবে। এগুলোর আয়াত KJV-এর মতো নম্বর দেওয়া, তাই ‘তুলনা’-য় এর পাশে মিলে যায়।
+কিছু লেখা e-Sword-এর ডাউনলোডে নেই। অ্যাপের সোর্স কোডের স্ক্রিপ্ট (অ্যাপের ভেতরে নয়) বিনামূল্যের উৎস থেকে সেগুলো তৈরি করে। এগুলোর জন্য Python 3 লাগে, Mac-এ বা Windows-এ। তৈরি মডিউল আপনার মডিউল ফোল্ডারে রাখুন, **আবার স্ক্যান**-এর পরে তা দেখা যাবে। এগুলোর পদ KJV-এর মতো নম্বর দেওয়া, তাই ‘তুলনা’-য় এর পাশে মিলে যায়।
 
 | লেখা | উৎস |
 |---|---|
@@ -180,7 +180,7 @@ e-Sword X-এও এগুলোর কোনোটি থাকলে, তা�
 
 **ভাষ্য**
 
-- Vincent's Word Studies (e-Sword): গ্রিক শব্দগুলোর ওপর টীকা, আয়াতে আয়াতে। Robertson's Word Pictures (e-Sword) একই রকম, কিন্তু সবটা পাবলিক ডোমেইন নয়: এর শেষ দুই খণ্ড যুক্তরাষ্ট্রে 2028 ও 2029 পর্যন্ত কপিরাইটযুক্ত।
+- Vincent's Word Studies (e-Sword): গ্রিক শব্দগুলোর ওপর টীকা, পদ ধরে ধরে। Robertson's Word Pictures (e-Sword) একই রকম, কিন্তু সবটা পাবলিক ডোমেইন নয়: এর শেষ দুই খণ্ড যুক্তরাষ্ট্রে 2028 ও 2029 পর্যন্ত কপিরাইটযুক্ত।
 - The Cambridge Bible, Bullinger's Companion Bible ও MacLaren's Expositions (e-Sword); Lange ও Meyer (Bible Support)।
 
 **বই ও আধ্যাত্মিক পাঠ**

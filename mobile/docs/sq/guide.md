@@ -11,7 +11,7 @@ Prekni ☰ lart majtas në çdo ekran për menynë.
 - **Ndrysho Biblën**: prekni emrin e saj lart.
 - **Prapa dhe përpara**: ‹ dhe › pranë ☰, si në një shfletues interneti.
 - **Vargje ose paragrafë**: butoni lart ndërron mes tyre.
-- **Pseudigrafet**, në një Bibël që i ka, shënohen me të verdhë midis Dhiatave. Po ashtu edhe kapitujt e shtuar te Estera, Danieli dhe Psalmet.
+- **Apokrifet**, në një Bibël që i ka, shënohen me të verdhë midis Dhiatave. Po ashtu edhe kapitujt e shtuar te Estera, Danieli dhe Psalmet.
 - Një kapitull që Bibla nuk e ka e thotë këtë, dhe pse.
 - **Biblat ndërlineare** tregojnë çdo fjalë origjinale mbi anglishten e saj dhe numrin e Strong's.
 
@@ -103,7 +103,7 @@ Një kërkim i vetëm kontrollon një Bibël, komentet, fjalorët, librat dhe di
 Rreshti nën kutinë e ngushton:
 
 - **Bibla**: ajo ku kërkohet.
-- **Zona**: gjithë Bibla, një Dhiatë, Pseudigrafet, ose një pjesë si Ungjijtë.
+- **Zona**: gjithë Bibla, një Dhiatë, Apokrifet, ose një pjesë si Ungjijtë.
 - **Përputhje**: fraza e saktë, të gjitha fjalët, ose cilado.
 - **Vetëm fjalë të plota**: kur është çaktivizuar, "tithe" gjen edhe "tithes".
 
@@ -150,7 +150,7 @@ Një fjalë tregon kuptimin e saj, si e përkthen KJV, hyrjet e saj në leksikon
 - Çdo hap tregon afërsisht sa zgjat.
 - Hapat **Adhurimi** dhe **Vargu i mbylljes** shtohen në kompjuter, i cili zgjedh këngët dhe vargun. Shfaqen këtu pasi të jenë sinkronizuar.
 <!-- ios -->
-- **Adhurimi** luan këngët e sotme te Music, me arsyen pse secila i përshtatet leximit dhe fjalët e tyre në kohë. Nisin pas një numërimi të shkurtër, ose prekni **Luaj këngët**. Këngët që nuk janë në librarinë tuaj kërkojnë një abonim në Apple Music. Lejojeni aplikacionin të përdorë Apple Music herën e parë.
+- **Adhurimi** luan këngët e sotme te Music, me arsyen pse secila i përshtatet leximit dhe fjalët e tyre në kohë. Nisin pas një numërimi të shkurtër, ose prekni **Luaj këngët**. Këngët që nuk janë në bibliotekën tuaj kërkojnë një abonim në Apple Music. Lejojeni aplikacionin të përdorë Apple Music herën e parë.
 <!-- /ios -->
 <!-- android -->
 - **Adhurimi** luan këngët e sotme te Apple Music, me arsyen pse secila i përshtatet leximit dhe fjalët e tyre në kohë. Nisin pas një numërimi të shkurtër, ose prekni **Luaj këngët**. Kërkon që të jeni identifikuar në Apple Music, me abonim.
@@ -180,14 +180,14 @@ Our Daily Bread, Heartlight dhe faqet tuaja të internetit mund të jenë një h
 ## Lutja
 
 - Mbani njerëzit dhe gjërat për të cilat luteni, në kategori tuajat.
-- **Kategori e re** shton një. **Shto një pikë** i shton asaj një pikë lutjeje.
-- Prekni një pikë për të shtuar një shënim dhe vargje për t'u lutur mbi to.
-- Prekni dhe mbani një pikë për ta tërhequr, ose tërhiqni një kategori nga koka e saj.
+- **Kategori e re** shton një. **Shto një kërkesë lutjeje** i shton asaj një kërkesë lutjeje.
+- Prekni një kërkesë për të shtuar një shënim dhe vargje për t'u lutur mbi to.
+- Prekni dhe mbani një kërkesë për ta tërhequr, ose tërhiqni një kategori nga koka e saj.
 - Prekni emrin e një kategorie për ta palosur. **⋯** e riemërton, i ndryshon ngjyrën ose e fshin.
 - Shënoni rrethin kur një lutje merr përgjigje. Kalon te **I përgjigjur**.
-- **Lutu me radhë** tregon një pikë në një kohë. Rrëshqitni për tjetrën.
+- **Lutu me radhë** i tregon kërkesat një nga një. Rrëshqitni për tjetrën.
 
-## Libraria
+## Biblioteka
 
 - Skedat zgjedhin Biblat, Komentet, Fjalorët ose Librat. Referencat e kryqëzuara janë me komentet, leksikonet me fjalorët, dhe hartat e meditimet me librat.
 - **Në këtë telefon**: çfarë keni. Koshi heq një modul.
@@ -201,7 +201,7 @@ Our Daily Bread, Heartlight dhe faqet tuaja të internetit mund të jenë një h
 
 Mund të shtohen module nga Two-edged Sword në kompjuterin tuaj (skedarë .bbli, .cmti, .dcti, .lexi, .refi ose .devi).
 
-- **Shto nga Files**, te Libraria, zgjedh një ose më shumë.
+- **Shto nga Files**, te Biblioteka, zgjedh një ose më shumë.
 <!-- ios -->
 - **AirDrop** i ruan te Files, nën Downloads. Pastaj përdorni Shto nga Files.
 - **Finder**: me pajisjen të lidhur me Mac-un tuaj, klikoni **Files** dhe tërhiqni modulet mbi 2-edged Sword.
@@ -218,11 +218,11 @@ Pema familjare e KJV: **Para KJV** (dorëshkrime, botime të shtypura dhe Bibla 
 
 | Në një kartë | Do të thotë |
 |---|---|
-| Etiketë jeshile | Teksti është në librarinë tuaj. Prekni për ta lexuar |
+| Etiketë jeshile | Teksti është në bibliotekën tuaj. Prekni për ta lexuar |
 | Etiketë portokalli | Zëvendësuesi më i afërt që keni |
 | Etiketë blu | Një modul i lidhur |
 | **+** | E njëjta Bibël me numrat e Strong's, shpjegime ose shënime |
-| **A** | Ka Pseudigrafet |
+| **A** | Ka Apokrifet |
 | **TR**, **MT**, **CT** | Greqishtja e saj e Dhiatës së Re: Textus Receptus (ajo e KJV), Majority Text ose teksti kritik |
 | **vs KJV** | E krahason me Biblën nga erdhi, ose me KJV |
 

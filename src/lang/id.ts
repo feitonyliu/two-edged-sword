@@ -1064,10 +1064,10 @@ const id: Record<keyof typeof en, Entry> = {
   "The address must start with https://": "Alamat harus diawali https://",
   "The assistant is writing the overview…": "Asisten sedang menulis ringkasan…",
   "The blessing closes: no AI assistant is set up to choose a verse.":
-    "Berkat ditutup: tidak ada asisten AI yang disiapkan untuk memilih ayat.",
-  "The blessing closes: the assistant's choice couldn't be read.": "Berkat ditutup: pilihan asisten tidak dapat dibaca.",
-  "The blessing closes: {error}": "Berkat ditutup: {error}",
-  "The blessing closes: {ref} isn't in this Bible.": "Berkat ditutup: {ref} tidak ada dalam Alkitab ini.",
+    "Waktu teduh ditutup dengan berkat: tidak ada asisten AI yang disiapkan untuk memilih ayat.",
+  "The blessing closes: the assistant's choice couldn't be read.": "Waktu teduh ditutup dengan berkat: pilihan asisten tidak dapat dibaca.",
+  "The blessing closes: {error}": "Waktu teduh ditutup dengan berkat: {error}",
+  "The blessing closes: {ref} isn't in this Bible.": "Waktu teduh ditutup dengan berkat: {ref} tidak ada dalam Alkitab ini.",
   "The computer couldn't read its journal, so nothing was synced.":
     "Komputer tidak dapat membaca jurnalnya, jadi tidak ada yang tersinkron.",
   "The computer couldn't read its saved data, so nothing was synced.":

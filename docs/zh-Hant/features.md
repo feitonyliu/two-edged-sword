@@ -166,7 +166,7 @@ Two-edged Sword 是自由軟體，採用 GNU 通用公共授權條款（GPL）�
 
 | 內容 | 條款 |
 |---|---|
-| 內建模組 | 大多數屬於公共領域。在「書庫」畫面中，每個模組的 ⓘ 會說明其來源。封面是為本應用程式繪製的，使用 Google Fonts 的字型（SIL Open Font License）。採開放授權的有：OpenBible.info 的地點、平行經文與地圖上的地點（CC BY）、STEPBible 的逐字英文（CC BY）、LXX-Brenton+ 中 GLAUx 的七十士譯本詞形（CC BY-SA）、Ginsburg 的希伯來文聖經（Apache 2.0 與 GPL 3）、希伯來文維基文庫的 Miqra according to the Masorah（CC BY-SA）。僅限非商業用途：Vulg-C+，其標註來自以 PROIEL treebank 訓練的模型（CC BY-NC-SA）；以及 Targum+ 與 Ps-Jon+，其英文部分來自 Jastrow 字典的數位化版本（CC BY-NC）。任何販售的版本都不得包含這三個模組 |
+| 內建模組 | 大多數屬於公共領域。在「書庫」畫面中，每個模組的 ⓘ 會說明其來源。封面是為本應用程式繪製的，使用 Google Fonts 的字型（SIL Open Font License）。採開放授權的有：OpenBible.info 的地點、串珠與地圖上的地點（CC BY）、STEPBible 的逐字英文（CC BY）、LXX-Brenton+ 中 GLAUx 的七十士譯本詞形（CC BY-SA）、Ginsburg 的希伯來文聖經（Apache 2.0 與 GPL 3）、希伯來文維基文庫的 Miqra according to the Masorah（CC BY-SA）。僅限非商業用途：Vulg-C+，其標註來自以 PROIEL treebank 訓練的模型（CC BY-NC-SA）；以及 Targum+ 與 Ps-Jon+，其英文部分來自 Jastrow 字典的數位化版本（CC BY-NC）。任何販售的版本都不得包含這三個模組 |
 | 以原始碼中的腳本建置的模組 | 依各腳本所述：大多數為公共領域或 CC BY（STEPBible、Open Scriptures），少數僅供個人研經 |
 | e-Sword X 的模組 | 依 e-Sword 的授權：在 e-Sword 存放之處讀取，從不複製 |
 | 自然離線語音 | Kokoro：Apache 2.0（其 eSpeak NG 資料為 GPL 3）。希伯來文（BlueTTS）：MIT，其音訊解碼器為 BigScience OpenRAIL-M，母音標註由 RenikudPlus 提供（Apache 2.0），語音來自 LibriTTS-R（CC BY 4.0）。希臘文（Pocket）：CC BY 4.0，來自 Kyutai 的 Pocket TTS，語音來自 Mozilla Common Voice（CC0）。不得用來冒充真實人物，或把它們所說的話當作真實錄音 |

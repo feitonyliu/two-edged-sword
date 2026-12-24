@@ -72,9 +72,9 @@ May sariling mga tala ang ilang Bibliya (gaya ng ESV+). Ipinapakita ng maliliit 
 
 Nakatago ang mga marka sa focus mode.
 
-### Ang Mga Deuterokanoniko
+### Ang Apokripa
 
-Ang mga Bibliyang mayroon nito (ang Douay-Rheims, ang mga Vulgate, ang Bishops' Bible at ang mga Septuagint) ay nagpapakita ng seksyong Mga Deuterokanoniko sa picker ng sipi, sa pagitan ng mga Tipan. Minamarkahan ng dilaw ang mga kabanata ng Mga Deuterokanoniko saanman sila lumabas.
+Ang mga Bibliyang mayroon nito (ang Douay-Rheims, ang mga Vulgate, ang Bishops' Bible at ang mga Septuagint) ay nagpapakita ng seksyong Apokripa sa picker ng sipi, sa pagitan ng mga Tipan. Minamarkahan ng dilaw ang mga kabanata ng Apokripa saanman sila lumabas.
 
 ## Mga aklat at devosyonal
 

@@ -45,7 +45,7 @@ Legjenda në krye tregon çfarë do të thotë çdo etiketë dhe shenjë.
 - Klikoni një etiketë në një kartë për të lexuar atë Bibël. Një **+** pranë një etikete hap botimin me numrat e Strong's, shpjegime fjalësh ose shënime.
 - Mbani miun mbi një kartë për të ndriçuar nga erdhi dhe çfarë erdhi prej saj.
 - **ⓘ** në një kartë shpjegon çfarë është dhe si lidhet me KJV.
-- Te një Bibël angleze, një etiketë **vs** (**vs KJV**, **vs RSV**) e hap te Krahaso pranë KJV ose pranë Biblës nga erdhi, me ndryshimet të nxjerra në pah. Shfaqet kur të dyja janë në librarinë tuaj. Kolonat tuaja të Krahaso ruhen: Krahaso nga shiriti anësor i tregon sërish.
+- Te një Bibël angleze, një etiketë **vs** (**vs KJV**, **vs RSV**) e hap te Krahaso pranë KJV ose pranë Biblës nga erdhi, me ndryshimet të nxjerra në pah. Shfaqet kur të dyja janë në bibliotekën tuaj. Kolonat tuaja të Krahaso ruhen: Krahaso nga shiriti anësor i tregon sërish.
 - **Pyet** hap një panel për pyetje rreth historisë.
 
 ## Targumet dhe Talmudi

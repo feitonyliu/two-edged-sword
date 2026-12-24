@@ -50,4 +50,4 @@ Bocka av cirkeln bredvid ett böneämne när bönen är besvarad. Det flyttas ti
 - **Besvarad** markerar böneämnet som besvarat och går vidare.
 - **Slutför**, vid det sista böneämnet, avslutar listan. Sedan går **Börja om** tillbaka till det första böneämnet, och **Stäng** stänger.
 
-Om du vill be igenom din lista under stillheten lägger du till ett steg **Bön** bland en plans [steg](quiet-time.md#steps).
+Om du vill be igenom din lista under den stilla stunden lägger du till ett steg **Bön** bland en plans [steg](quiet-time.md#steps).

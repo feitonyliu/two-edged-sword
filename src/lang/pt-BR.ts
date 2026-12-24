@@ -1064,10 +1064,10 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "The address must start with https://": "O endereço deve começar com https://",
   "The assistant is writing the overview…": "O assistente está escrevendo a visão geral…",
   "The blessing closes: no AI assistant is set up to choose a verse.":
-    "A bênção se encerra: nenhum assistente de IA foi configurado para escolher um versículo.",
-  "The blessing closes: the assistant's choice couldn't be read.": "A bênção se encerra: não foi possível ler a escolha do assistente.",
-  "The blessing closes: {error}": "A bênção se encerra: {error}",
-  "The blessing closes: {ref} isn't in this Bible.": "A bênção se encerra: {ref} não está nesta Bíblia.",
+    "Encerramos com a bênção: nenhum assistente de IA foi configurado para escolher um versículo.",
+  "The blessing closes: the assistant's choice couldn't be read.": "Encerramos com a bênção: não foi possível ler a escolha do assistente.",
+  "The blessing closes: {error}": "Encerramos com a bênção: {error}",
+  "The blessing closes: {ref} isn't in this Bible.": "Encerramos com a bênção: {ref} não está nesta Bíblia.",
   "The computer couldn't read its journal, so nothing was synced.": "O computador não conseguiu ler o diário, então nada foi sincronizado.",
   "The computer couldn't read its saved data, so nothing was synced.":
     "O computador não conseguiu ler seus dados salvos, então nada foi sincronizado.",
@@ -1125,7 +1125,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "Through the Bible": "Através da Bíblia",
   Thu: "Qui",
   "Tick a point when God answers it. It comes here, with the day, to look back on.":
-    "Marque um ponto quando Deus responder. Ele fica aqui, com o dia, para você relembrar.",
+    "Marque um pedido quando Deus responder. Ele fica aqui, com a data, para você relembrar.",
   Title: "Título",
   To: "Para",
   "To come back to it, open the help (press ? or click ? at the top right) and click Getting started at the top.":

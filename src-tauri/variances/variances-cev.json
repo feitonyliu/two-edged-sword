@@ -1,7 +1,7 @@
 {
  "module": "cev",
  "base": "kjv",
- "updated": "2026-09-27",
+ "updated": "2026-12-24",
  "records": [
   {
    "book": 1,
@@ -73,7 +73,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"The virgin\" becomes \"a young woman\"",
-   "note": "Translation choice: the Hebrew 'almah, also used in Isaiah 7:14, means a young woman of marriageable age. In verse 16 the Hebrew calls Rebekah betulah (virgin), which the CEV renders \"unmarried\"."
+   "note": "Translation choice: the Hebrew 'almah, also used in Isaiah 7:14, means a maiden, a young unmarried woman. In verse 16 the Hebrew calls Rebekah betulah (virgin), which the CEV renders \"unmarried\"."
   },
   {
    "book": 1,

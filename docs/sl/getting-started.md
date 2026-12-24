@@ -11,7 +11,7 @@ Aplikacija ta vodenja ponudi ob vsakem zagonu, dokler ne obkljukate **Ne vpraša
 [Vadnice](https://two-edged-sword.davies.co.za/tutorials/) na spletni strani prikažejo pet resničnih nalog od začetka do konca, s sliko za vsak korak.
 
 <!-- github -->
-**Vsebina:** [Začnite tukaj](#start-here) · [Berite Sveto pismo](#read-the-bible) · [Preučite verz](#study-a-verse) · [Grščina in hebrejščina](#greek-and-hebrew) · [Primerjajte prevode](#compare-translations) · [Iskanje](#search) · [Poudarki, zaznamki in opombe](#highlights-bookmarks-and-notes) · [Poslušanje](#listen) · [Knjige, premišljevanja in zemljevidi](#books-devotionals-and-maps) · [Pišite dnevnik](#keep-a-journal) · [Tihi čas](#quiet-time) · [Glasba za čaščenje](#worship-music) · [Molitev](#prayer) · [Sprašujte o Svetem pismu](#ask-about-scripture) · [Prevodi in rokopisi](#translations-and-manuscripts) · [Dodajte module](#add-modules) · [Prilagodite si jo](#make-it-yours)
+**Vsebina:** [Začnite tukaj](#start-here) · [Berite Sveto pismo](#read-the-bible) · [Preučite vrstico](#study-a-verse) · [Grščina in hebrejščina](#greek-and-hebrew) · [Primerjajte prevode](#compare-translations) · [Iskanje](#search) · [Poudarki, zaznamki in opombe](#highlights-bookmarks-and-notes) · [Poslušanje](#listen) · [Knjige, premišljevanja in zemljevidi](#books-devotionals-and-maps) · [Pišite dnevnik](#keep-a-journal) · [Tihi čas](#quiet-time) · [Glasba za čaščenje](#worship-music) · [Molitev](#prayer) · [Sprašujte o Svetem pismu](#ask-about-scripture) · [Prevodi in rokopisi](#translations-and-manuscripts) · [Dodajte module](#add-modules) · [Prilagodite si jo](#make-it-yours)
 <!-- /github -->
 
 ## Začnite tukaj
@@ -75,37 +75,37 @@ Meni Biblije v zgornji vrstici zamenja prevod. V Nastavitvah › Biblije nastavi
 
 ### Naj bo udobno
 
-- **Odstavek** in **Verz** na vrhu poglavja preklopita postavitev.
+- **Odstavek** in **Vrstica** na vrhu poglavja preklopita postavitev.
 - **Aa** ali ⌘+ in ⌘− spremeni velikost besedila.
 - ⌘. je osredotočeni način: samo besedilo. Esc ga zapusti.
 
 ### Kopirajte odlomek
 
-Izberite verze (kliknite enega, z ⇧ in klikom drugega za obseg) in pritisnite ⌘C.
+Izberite vrstice (kliknite eno, z ⇧ in klikom druge za obseg) in pritisnite ⌘C.
 
-## Preučite verz
+## Preučite vrstico
 
-Področje za študij ob poglavju sledi verzu, ki ga izberete. Več pove [Področje za študij](reading.md#the-study-pane).
+Področje za študij ob poglavju sledi vrstici, ki jo izberete. Več pove [Področje za študij](reading.md#the-study-pane).
 
-### Izberite verz
+### Izberite vrstico
 
 [Odpri Rim 8](app:open/romans-8)
 
-Kliknite verz (ne besede), da ga izberete. Področje za študij na desni pokaže, kaj je o njem napisano.
+Kliknite vrstico (ne besede), da jo izberete. Področje za študij na desni pokaže, kaj je o njej napisano.
 
 ### Zavihki področja za študij
 
-- **Komentar**: vsi komentarji k verzu, nato njegovi navzkrižni sklici.
+- **Komentar**: vsi komentarji k vrstici, nato njeni navzkrižni sklici.
 - **Slovar**: poiščite besedo ali ime v vseh svojih slovarjih hkrati.
-- **Opombe**: vaši dnevniški vnosi o verzu.
-- **Zemljevidi**: zemljevidi krajev, ki jih verz omenja.
-- **Vprašaj**: vprašanja o verzu, ko je orodje AI nastavljeno.
+- **Opombe**: vaši dnevniški vnosi o vrstici.
+- **Zemljevidi**: zemljevidi krajev, ki jih vrstica omenja.
+- **Vprašaj**: vprašanja o vrstici, ko je orodje AI nastavljeno.
 
 ⌘\ skrije ali prikaže področje.
 
 ## Grščina in hebrejščina
 
-Izvirne besede za vsakim verzom, ne da bi znali jezike. Več pove [Grščina in hebrejščina](manuscripts.md#greek-and-hebrew).
+Izvirne besede za vsako vrstico, ne da bi znali jezike. Več pove [Grščina in hebrejščina](manuscripts.md#greek-and-hebrew).
 
 ### Poiščite besedo
 
@@ -115,7 +115,7 @@ Kliknite katero koli besedo. Okvirček pokaže grško ali hebrejsko besedo za nj
 
 ### Študij besed
 
-V tem okvirčku kliknite **Študij besed** ali pritisnite ⌘4 za vse o eni besedi: vsak verz, ki jo uporablja, kje se uporablja, sorodne besede in članke o njej.
+V tem okvirčku kliknite **Študij besed** ali pritisnite ⌘4 za vse o eni besedi: vsako vrstico, ki jo uporablja, kje se uporablja, sorodne besede in članke o njej.
 
 [Odpri Študij besed](app:word)
 
@@ -125,7 +125,7 @@ Biblije s + v imenu, kot je KJV+, imajo številke Strong's. Tiste v izvirnem jez
 
 ## Primerjajte prevode
 
-Več prevodov drug ob drugem, verz za verzom. Več pove [Primerjaj](study.md#compare).
+Več prevodov drug ob drugem, vrstico za vrstico. Več pove [Primerjaj](study.md#compare).
 
 ### Odprite Primerjaj
 
@@ -145,15 +145,15 @@ Vtipkajte besedo, besedno zvezo ali številko Strong's, kot je `G26`, in pritisn
 
 ## Poudarki, zaznamki in opombe
 
-Med branjem označite, kar je pomembno. Več pove [Izbiranje verzov](reading.md#select-verses).
+Med branjem označite, kar je pomembno. Več pove [Izbiranje vrstic](reading.md#select-verses).
 
-### Označite verz
+### Označite vrstico
 
-Izberite verz. Orodna vrstica nad njim lahko:
+Izberite vrstico. Orodna vrstica nad njo lahko:
 
-- ga poudari v eni od osmih barv (poimenujte jih v Nastavitvah › Poudarki);
-- ga zaznamuje, da ostane v stranski vrstici;
-- začne opombo: dnevniški vnos, povezan z verzom. Enako naredi N.
+- jo poudari v eni od osmih barv (poimenujte jih v Nastavitvah › Poudarki);
+- jo zaznamuje, da ostane v stranski vrstici;
+- začne opombo: dnevniški vnos, povezan z vrstico. Enako naredi N.
 
 ## Poslušanje
 
@@ -177,11 +177,11 @@ Priročniki in premišljevanja se odprejo v bralniku, z enakimi orodji kot Sveto
 
 Kliknite **Knjige** ob meniju Biblije in izberite eno. Premišljevanje se odpre pri današnjem branju.
 
-Kliknite odstavek, da ga poudarite, zaznamujete, mu dodate opombo, ga poslušate ali o njem vprašate, kot pri verzu. Kliknite sliko ali zemljevid, da ga povečate.
+Kliknite odstavek, da ga poudarite, zaznamujete, mu dodate opombo, ga poslušate ali o njem vprašate, kot pri vrstici. Kliknite sliko ali zemljevid, da ga povečate.
 
 ## Pišite dnevnik
 
-Vaši zapiski o Svetem pismu, povezani z verzi, o katerih govorijo. Več pove [Dnevnik](journal.md).
+Vaši zapiski o Svetem pismu, povezani z vrsticami, o katerih govorijo. Več pove [Dnevnik](journal.md).
 
 ### Začnite vnos
 
@@ -203,7 +203,7 @@ Izberite načrt, na primer Sveto pismo v enem letu, ali **Naredi načrt…** po 
 
 ### Uredite svoj Tihi čas
 
-**Dodaj korak** doda molitev, pesmi za čaščenje, branje, premišljevanje, zaključni verz, najljubši odlomek ali premor za tišino. Korak premaknete tako, da ga povlečete.
+**Dodaj korak** doda molitev, pesmi za čaščenje, branje, premišljevanje, zaključno vrstico, najljubši odlomek ali premor za tišino. Korak premaknete tako, da ga povlečete.
 
 ### Berite vsak dan
 
@@ -236,11 +236,11 @@ Vaš molitveni seznam, v kategorijah po vaši izbiri. Več pove [Molitev](prayer
 
 [Odpri Molitev](app:prayer)
 
-**Nova kategorija** doda kategorijo; **Dodaj točko** ji doda molitveno točko. Ko je točka uslišana, jo obkljukajte.
+**Nova kategorija** doda kategorijo; **Dodaj molitveno potrebo** ji doda molitveno potrebo. Ko je molitev uslišana, potrebo obkljukajte.
 
 ### Molite po vrsti
 
-**Moli po vrsti** prikazuje točke eno za drugo, da lahko molite za vsako posebej.
+**Moli po vrsti** prikazuje potrebe eno za drugo, da lahko molite za vsako posebej.
 
 ## Sprašujte o Svetem pismu
 
@@ -276,7 +276,7 @@ Nato odprite Nastavitve (⌘,) in Vprašaj se prikaže.
 
 [Odpri 1 Jn 1](app:open/1-john-1)
 
-Izberite verz in odprite zavihek **Vprašaj** v področju za študij. Poskusite »V čem se komentatorji glede tega verza razlikujejo?« Odgovori iz vaših komentarjev in slovarjev ter navede svoje vire.
+Izberite vrstico in odprite zavihek **Vprašaj** v področju za študij. Poskusite »V čem se komentatorji glede te vrstice razlikujejo?« Odgovori iz vaših komentarjev in slovarjev ter navede svoje vire.
 
 ## Prevodi in rokopisi
 
@@ -284,7 +284,7 @@ Kje se prevodi razlikujejo in od kod izvira KJV. Več pove [Prevodi in rokopisi]
 
 ### Razlike od KJV
 
-V postavitvi Verz **≠** ob verzu označi, kje se prevod, kot je NIV, po pomenu razlikuje od KJV. Kliknite ga, da vidite zakaj.
+V postavitvi Vrstica **≠** ob vrstici označi, kje se prevod, kot je NIV, po pomenu razlikuje od KJV. Kliknite ga, da vidite zakaj.
 
 ### Zgodovina KJV
 

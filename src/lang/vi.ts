@@ -220,7 +220,7 @@ const vi: Record<keyof typeof en, Entry> = {
   "Close help (Esc)": "Đóng trợ giúp (Esc)",
   Closest: "Gần nhất",
   "Closest: {title}": "Gần nhất: {title}",
-  "Closing verse": "Câu kết",
+  "Closing verse": "Câu Kinh Thánh để kết thúc",
   Colour: "Màu sắc",
   "Colour names": "Tên màu",
   "Coming up": "Sắp tới",
@@ -1063,10 +1063,10 @@ const vi: Record<keyof typeof en, Entry> = {
   "The address must start with https://": "Địa chỉ phải bắt đầu bằng https://",
   "The assistant is writing the overview…": "Trợ lý đang viết phần tổng quan…",
   "The blessing closes: no AI assistant is set up to choose a verse.":
-    "Phần chúc phước kết thúc: chưa thiết lập trợ lý AI để chọn một câu Kinh Thánh.",
-  "The blessing closes: the assistant's choice couldn't be read.": "Phần chúc phước kết thúc: không đọc được lựa chọn của trợ lý.",
-  "The blessing closes: {error}": "Phần chúc phước kết thúc: {error}",
-  "The blessing closes: {ref} isn't in this Bible.": "Phần chúc phước kết thúc: {ref} không có trong bản Kinh Thánh này.",
+    "Kết thúc bằng lời chúc phước: chưa thiết lập trợ lý AI để chọn một câu Kinh Thánh.",
+  "The blessing closes: the assistant's choice couldn't be read.": "Kết thúc bằng lời chúc phước: không đọc được lựa chọn của trợ lý.",
+  "The blessing closes: {error}": "Kết thúc bằng lời chúc phước: {error}",
+  "The blessing closes: {ref} isn't in this Bible.": "Kết thúc bằng lời chúc phước: {ref} không có trong bản Kinh Thánh này.",
   "The computer couldn't read its journal, so nothing was synced.": "Máy tính không đọc được nhật ký, nên không có gì được đồng bộ.",
   "The computer couldn't read its saved data, so nothing was synced.":
     "Máy tính không đọc được dữ liệu đã lưu, nên không có gì được đồng bộ.",
@@ -1869,7 +1869,7 @@ const vi: Record<keyof typeof en, Entry> = {
     "Để bắt đầu các bài hát trong Apple Music, Two-edged Sword cần quyền truy cập thông báo. Ứng dụng chỉ dùng quyền này để bắt đầu và theo dõi các bài hát; ứng dụng không đọc thông báo của bạn.",
   "Turn on notification access…": "Bật quyền truy cập thông báo…",
   "Worship and Closing verse are added on your computer: they need its Music library and AI assistant.":
-    "Thờ phượng và Câu kết được thêm trên máy tính của bạn: chúng cần thư viện Music và trợ lý AI của máy tính.",
+    "“Thờ phượng” và “Câu Kinh Thánh để kết thúc” được thêm trên máy tính của bạn: chúng cần thư viện Music và trợ lý AI của máy tính.",
   "The newest {max} of {n} shown.": {
     one: "Đang hiển thị {max} mục mới nhất trong số {n}.",
     other: "Đang hiển thị {max} mục mới nhất trong số {n}.",

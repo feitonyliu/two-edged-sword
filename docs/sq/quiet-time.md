@@ -16,10 +16,10 @@ Zgjidhni një plan leximi:
 - E gjithë Bibla në një vit.
 - Dhiata e Re në 90 ditë.
 - Ungjijtë, një kapitull në ditë.
-- Through the Bible Day by Day i F. B. Meyer, kur shënimet e tij janë në librarinë tuaj.
+- Through the Bible Day by Day i F. B. Meyer, kur shënimet e tij janë në bibliotekën tuaj.
 - **Krijo një plan…**: plani juaj. Zgjidhni librat, një datë fillimi, ritmin (1 deri 6 kapituj në ditë, një datë për ta mbaruar, ose ditë të barabarta me rreth 85 vargje), radhën (sipas Biblës, ose një kapitull nga Dhiata e Vjetër dhe një nga e Reja në ditë) dhe **Vetëm ditët e punës**.
 
-Mund të shtoni meditime nga libraria juaj, ose Our Daily Bread dhe Heartlight në internet.
+Mund të shtoni meditime nga biblioteka juaj, ose Our Daily Bread dhe Heartlight në internet.
 
 - **Lexo** hap një nga një leximet e ditës. Pasi të jetë shënuar një pjesë e ditës, butoni thotë **Vazhdo leximin** dhe nis te pjesa e parë e palexuar.
 - **Lexo me audio** i lexon me zë, njërin pas tjetrit.
@@ -63,9 +63,9 @@ Faqja e një plani rendit hapat e Kohës së heshtjes sipas radhës që vijnë. 
 | Hapi | Çfarë bën |
 |---|---|
 | Lutja | Lutuni me radhë për listën tuaj të lutjeve |
-| Adhurimi | Këngë lëvdimi ose adhurimi nga libraria juaj Music, të zgjedhura për leximin e sotëm |
+| Adhurimi | Këngë lëvdimi ose adhurimi nga biblioteka juaj Music, të zgjedhura për leximin e sotëm |
 | Leximi | Leximi i sotëm nga plani: i gjithi, ose një pjesë |
-| Meditimi | Leximi i ditës nga një meditim, nga libraria juaj ose në internet |
+| Meditimi | Leximi i ditës nga një meditim, nga biblioteka juaj ose në internet |
 | Vargu i mbylljes | Një varg i zgjedhur për të përmbledhur ditën |
 | Pjesa e preferuar | E njëjta pjesë çdo ditë |
 | Qetësohu | Një pushim i heshtur nga 1 deri 10 minuta, që mbaron me një zile |
@@ -85,7 +85,7 @@ Faqja e një plani rendit hapat e Kohës së heshtjes sipas radhës që vijnë. 
 
 ## Muzika e adhurimit
 
-Shtoni një hap **Adhurimi** te [hapat](#steps) e një plani. Asistenti AI zgjedh këngë nga libraria juaj Music që u përshtaten leximeve të ditës, dhe një kartë shpjegon secilën zgjedhje. **Luaj këngët** i luan ato. Përndryshe nisin vetë pas një numërimi mbrapsht.
+Shtoni një hap **Adhurimi** te [hapat](#steps) e një plani. Asistenti AI zgjedh këngë nga biblioteka juaj Music që u përshtaten leximeve të ditës, dhe një kartë shpjegon secilën zgjedhje. **Luaj këngët** i luan ato. Përndryshe nisin vetë pas një numërimi mbrapsht.
 
 - Çdo hap Adhurimi ka numrin e vet të këngëve, 1 deri 5, dhe luan këngë të ndryshme.
 - **Lloji i këngëve** zgjedh këngë lëvdimi (të gjalla), këngë adhurimi (më të ngadalta dhe më të qeta), ose cilëndo.
@@ -114,7 +114,7 @@ Ndërsa luhen këngët, fjalët e tyre shfaqen në kolonën e leximit. Emri i k�
 <!-- /mac -->
 - Këngët e zgjedhura për një kapitull luhen në të njëjtën mënyrë: shihni [Këngë për kapitullin](reading.md#songs-for-the-chapter).
 
-Tekstet vijnë nga LRCLIB (lrclib.net), një bazë të dhënash publike dhe falas tekstesh këngësh. Aplikacioni i dërgon emrin e këngës, artistin, albumin dhe kohëzgjatjen. Nëse nuk ka tekst, shfaqet teksti i ruajtur me këngën në librarinë tuaj, pa kohë të caktuara.
+Tekstet vijnë nga LRCLIB (lrclib.net), një bazë të dhënash publike dhe falas tekstesh këngësh. Aplikacioni i dërgon emrin e këngës, artistin, albumin dhe kohëzgjatjen. Nëse nuk ka tekst, shfaqet teksti i ruajtur me këngën në bibliotekën tuaj, pa kohë të caktuara.
 
 <!-- mac -->
 Herën e parë, macOS pyet nëse aplikacioni mund ta kontrollojë Music.
@@ -122,7 +122,7 @@ Herën e parë, macOS pyet nëse aplikacioni mund ta kontrollojë Music.
 
 ## Lutja
 
-Shtoni një hap **Lutja** te [hapat](#steps) e një plani për t'u lutur çdo ditë me radhë për [listën tuaj të lutjeve](prayer.md): një pikë në një kohë, me **Tjetri**, **Prapa** dhe **I përgjigjur**. **Vazhdo** në fund vazhdon me Kohën e heshtjes.
+Shtoni një hap **Lutja** te [hapat](#steps) e një plani për t'u lutur çdo ditë me radhë për [listën tuaj të lutjeve](prayer.md): kërkesat një nga një, me **Tjetri**, **Prapa** dhe **I përgjigjur**. **Vazhdo** në fund vazhdon me Kohën e heshtjes.
 
 ## Vargu i mbylljes
 

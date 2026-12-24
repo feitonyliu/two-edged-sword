@@ -180,12 +180,12 @@ Our Daily Bread, Heartlight a vlastní weby mohou být krokem Pobožnost.
 ## Modlitba
 
 - Uchovávejte lidi a věci, za které se modlíte, ve vlastních kategoriích.
-- **Nová kategorie** přidá kategorii. **Přidat záměr** do ní přidá modlitební záměr.
-- Klepnutím na záměr k němu přidáte poznámku a verše, nad kterými se modlit.
-- Podržením záměru ho můžete přetáhnout; kategorii přetáhnete za její záhlaví.
+- **Nová kategorie** přidá kategorii. **Přidat modlitební námět** do ní přidá modlitební námět.
+- Klepnutím na námět k němu přidáte poznámku a verše, nad kterými se modlit.
+- Podržením námětu ho můžete přetáhnout; kategorii přetáhnete za její záhlaví.
 - Klepnutím na název kategorie ji sbalíte. **⋯** ji přejmenuje, změní její barvu nebo ji smaže.
-- Když je modlitba vyslyšena, odškrtněte kroužek. Záměr se přesune do části **Vyslyšeno**.
-- **Modlit se vše** ukazuje jeden záměr po druhém. Přejetím přejdete na další.
+- Když je modlitba vyslyšena, odškrtněte kroužek. Námět se přesune do části **Vyslyšeno**.
+- **Modlit se vše** ukazuje jeden námět po druhém. Přejetím přejdete na další.
 
 ## Knihovna
 

@@ -17,7 +17,7 @@ Aplikace pro studium Bible pro macOS a Windows, ve které čtete Bible, komentá
 | [Překlady a rukopisy](manuscripts.md) | Rozdíly oproti KJV, řečtina a hebrejština, Historie KJV, Targumy a Talmud |
 | [Deník](journal.md) | Zápisy propojené s verši, sladěné s aplikacemi na poznámky v Markdownu, jako je [Brainstead](https://brainstead.davies.co.za/), a tisk do PDF |
 | [Tichý čas](quiet-time.md) | Plány čtení, hudba uctívání, připomínka, lišta nabídek |
-| [Modlitba](prayer.md) | Váš modlitební seznam: kategorie, záměry, vyslyšené modlitby, modlitba za vše |
+| [Modlitba](prayer.md) | Váš modlitební seznam: kategorie, náměty, vyslyšené modlitby, modlitba za vše |
 | [Zeptat se](ask.md) | Asistent AI a co odesílá |
 | [Knihovna](library.md) | Vaše moduly, přidávání a vytváření dalších |
 

@@ -122,7 +122,7 @@ Primo macOS rogat num applicatio Music regere possit.
 
 ## Oratio
 
-Adde gradum **Oratio** [gradibus](#steps) rationis ut cotidie per [indicem orationum](prayer.md) tuum ores: punctum singillatim, cum **Proximum**, **Reverte** et **Exauditum**. **Perge** in fine Spatium quietum continuat.
+Adde gradum **Oratio** [gradibus](#steps) rationis ut cotidie per [indicem orationum](prayer.md) tuum ores: petitiones singillatim, cum **Proximum**, **Reverte** et **Exauditum**. **Perge** in fine Spatium quietum continuat.
 
 ## Versus claudens
 

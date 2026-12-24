@@ -62,7 +62,7 @@ De pagina van een leesplan toont de stappen van de stille tijd in de volgorde wa
 
 | Stap | Doet |
 |---|---|
-| Gebed | Uw gebedslijst afbidden |
+| Gebed | Voor elk punt op uw gebedslijst bidden |
 | Aanbidding | Lofprijzings- of aanbiddingsliederen uit uw Music-bibliotheek, gekozen bij de lezing van vandaag |
 | Lezing | De lezing van vandaag uit het leesplan: alles, of één deel |
 | Overdenking | De lezing van de dag uit een overdenking, uit uw bibliotheek of online |
@@ -122,7 +122,7 @@ De eerste keer vraagt macOS of de app Music mag bedienen.
 
 ## Gebed
 
-Voeg een stap **Gebed** toe aan de [stappen](#steps) van een leesplan om elke dag uw [gebedslijst](prayer.md) af te bidden: één punt tegelijk, met **Volgende**, **Terug** en **Beantwoord**. **Doorgaan** aan het eind gaat verder met de stille tijd.
+Voeg een stap **Gebed** toe aan de [stappen](#steps) van een leesplan om elke dag te bidden voor elk punt op uw [gebedslijst](prayer.md): één punt tegelijk, met **Volgende**, **Terug** en **Beantwoord**. **Doorgaan** aan het eind gaat verder met de stille tijd.
 
 ## Afsluitend vers
 

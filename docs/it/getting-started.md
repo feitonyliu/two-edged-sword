@@ -236,11 +236,11 @@ La tua lista di preghiera, con categorie tutte tue. [Preghiera](prayer.md) ne di
 
 [Apri Preghiera](app:prayer)
 
-**Nuova categoria** ne aggiunge una; **Aggiungi un punto** vi aggiunge un punto di preghiera. Spunta un punto quando la preghiera è esaudita.
+**Nuova categoria** ne aggiunge una; **Aggiungi un motivo** vi aggiunge un motivo di preghiera. Spunta un motivo quando la preghiera è esaudita.
 
 ### Prega su tutto
 
-**Prega su tutto** mostra i punti uno alla volta, così puoi pregare per ciascuno a turno.
+**Prega su tutto** mostra i motivi di preghiera uno alla volta, così puoi pregare per ciascuno a turno.
 
 ## Fare domande sulla Scrittura
 

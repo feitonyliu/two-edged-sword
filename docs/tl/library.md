@@ -63,8 +63,8 @@ Kasama ng app ang mga ito, kaya gumagana ito kahit walang ibang naka-install. Pu
 | Webster's Bible (1833) | eBible.org |
 | Revised Version (RV, 1885) | eBible.org |
 | Weymouth New Testament (1912) | CrossWire |
-| Brenton's English Septuagint (1844), kasama ang Mga Deuterokanoniko | eBible.org |
-| Brenton's Greek Septuagint (1844), kasama ang Mga Deuterokanoniko | eBible.org |
+| Brenton's English Septuagint (1844), kasama ang Apokripa | eBible.org |
+| Brenton's Greek Septuagint (1844), kasama ang Apokripa | eBible.org |
 | Tyndale's Bible (1526–1534) | CrossWire, mula sa Wikisource |
 | Geneva Bible (1599) | CrossWire |
 | Douay-Rheims Bible (rebisyon ni Challoner) | CrossWire |
@@ -77,7 +77,7 @@ Kasama ng app ang mga ito, kaya gumagana ito kahit walang ibang naka-install. Pu
 | Targum Pseudo-Jonathan (Aramaiko) | Sefaria, mula sa Torat Emet |
 | Targum Pseudo-Jonathan (Ingles): ang salin ni Etheridge (1862) | Sefaria; isang talata mula sa Community Translation nito (CC0) |
 | Targum+ at Ps-Jon+: ang Targum sa Aramaiko at ang Targum Pseudo-Jonathan na salita-por-salita, na may mga numero ng Strong's at Ingles. **Para lamang sa hindi pangkomersyal na gamit** (CC BY-NC) | Ingles at mga numero mula sa WLC+ (STEPBible, CC BY) kung saan tumutugma ang salita sa Hebreo, kung hindi ay mula sa diksyunaryo ni Jastrow (digitisation ng Sefaria, CC BY-NC) |
-| LXX-Brenton+: ang Septuagint sa Griyego na salita-por-salita, kasama ang Mga Deuterokanoniko, mga numero ng Strong's at Ingles | GLAUx (CC BY-SA), STEPBible (CC BY) |
+| LXX-Brenton+: ang Septuagint sa Griyego na salita-por-salita, kasama ang Apokripa, mga numero ng Strong's at Ingles | GLAUx (CC BY-SA), STEPBible (CC BY) |
 | Vulg-C+: ang Clementine Vulgate na salita-por-salita, na may mga numero ng Strong's at Ingles. **Para lamang sa hindi pangkomersyal na gamit** (CC BY-NC-SA) | Ang tagger ng Stanza, na sinanay sa PROIEL treebank (CC BY-NC-SA); Whitaker's WORDS; mga numero mula sa WLC+, Byz+ at LXX-Brenton+ |
 | Peshitta+: ang Peshitta sa Siriaco na salita-por-salita, ang Ingles at mga numero ng Strong's nito ay mula sa Griyego | Byz+ at STEPBible (CC BY), ang mga salin nina Murdock at Etheridge |
 | Greek NT: Byzantine Majority Text (Byz, 2018) | Robinson at Pierpont |

@@ -62,7 +62,7 @@ Strona planu wymienia kroki czasu wyciszenia w kolejności, w jakiej następują
 
 | Krok | Co robi |
 |---|---|
-| Modlitwa | Modlitwa po kolei za Twoją listę modlitewną |
+| Modlitwa | Modlitwa po kolei według Twojej listy modlitewnej |
 | Uwielbienie | Pieśni chwały lub uwielbienia z Twojej biblioteki Muzyki, dobrane do dzisiejszego czytania |
 | Czytanie | Dzisiejsze czytanie z planu: całe lub jedna część |
 | Rozważanie | Dzisiejsze czytanie z rozważań, z Twojej biblioteki lub online |
@@ -122,7 +122,7 @@ Za pierwszym razem macOS zapyta, czy aplikacja może sterować Muzyką.
 
 ## Modlitwa
 
-Dodaj krok **Modlitwa** do [kroków](#steps) planu, aby codziennie modlić się po kolei za swoją [listę modlitewną](prayer.md): jedna intencja naraz, z przyciskami **Dalej**, **Wstecz** i **Wysłuchane**. **Dalej** na końcu kontynuuje czas wyciszenia.
+Dodaj krok **Modlitwa** do [kroków](#steps) planu, aby codziennie modlić się po kolei według swojej [listy modlitewnej](prayer.md): jedna intencja naraz, z przyciskami **Dalej**, **Wstecz** i **Wysłuchane**. **Dalej** na końcu kontynuuje czas wyciszenia.
 
 ## Werset kończący
 

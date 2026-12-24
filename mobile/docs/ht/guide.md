@@ -36,7 +36,7 @@ Chwazi yon vèsè, epi touche Etid (chapo gradye a) nan ranje anba tèks la. Tou
 | Onglè | Sa li montre |
 |---|---|
 | **Kòmantè** | Yon kòmantè. Touche non li pou chwazi yon lòt; sa ki gen nòt sou vèsè a vini anvan |
-| **Ref. kwa** | Vèsè ki gen rapò, soti nan Treasury of Scripture Knowledge (**TSK**) oswa **OpenBible**. Touche yon vèsè pou ale la |
+| **Ref. kwaze** | Vèsè ki gen rapò, soti nan Treasury of Scripture Knowledge (**TSK**) oswa **OpenBible**. Touche yon vèsè pou ale la |
 | **Diksyonè** | Mo vèsè a ki gen yon antre; oswa chèche nenpòt mo |
 | **Kat** | Kat kote ki nan vèsè a an premye, apre sa kat chapit la ak kat liv la |
 
@@ -148,7 +148,7 @@ Yon mo montre siyifikasyon li, kijan KJV a tradwi l, antre li yo nan leksik ak d
 - Touche yon etap pou chanje l. **Ajoute yon etap** ajoute youn. **Oswa kòmanse apati** ranplase yo ak yon lòd ki pare deja.
 - **Modifye** montre yon poubèl pou retire yon etap ak yon manch pou deplase l.
 - Chak etap montre apeprè konbyen tan li pran.
-- Etap **Adorasyon** ak **Vèsè fèmti** ajoute sou òdinatè a, ki chwazi chante yo ak vèsè a. Yo parèt isit la lè yo fin senkronize.
+- Etap **Adorasyon** ak **Dènye vèsè** ajoute sou òdinatè a, ki chwazi chante yo ak vèsè a. Yo parèt isit la lè yo fin senkronize.
 <!-- ios -->
 - **Adorasyon** jwe chante jodi a nan Music, ak poukisa chak ale ak lekti a epi pawòl yo nan bon moman. Yo kòmanse apre yon ti kontay, oswa touche **Jwe chante**. Chante ki pa nan bibliyotèk ou bezwen yon abònman Apple Music. Pèmèt aplikasyon an sèvi ak Apple Music premye fwa a.
 <!-- /ios -->
@@ -156,7 +156,7 @@ Yon mo montre siyifikasyon li, kijan KJV a tradwi l, antre li yo nan leksik ak d
 - **Adorasyon** jwe chante jodi a nan Apple Music, ak poukisa chak ale ak lekti a epi pawòl yo nan bon moman. Yo kòmanse apre yon ti kontay, oswa touche **Jwe chante**. Li bezwen Apple Music konekte, ak yon abònman.
 - Premye fwa a, touche **Limen aksè a notifikasyon…** epi limen Two-edged Sword. Li sèvi sèlman pou demarre epi swiv chante yo.
 <!-- /android -->
-- **Vèsè fèmti** montre pasaj yo chwazi pou fèmen jounen an. Ak odyo yo li l awotvwa, oswa touche **Li kounye a**. **Fini** fini Tan kalm.
+- **Dènye vèsè** montre pasaj yo chwazi pou fèmen jounen an. Ak odyo yo li l awotvwa, oswa touche **Li kounye a**. **Fini** fini Tan kalm.
 
 ### Plan
 
@@ -180,16 +180,16 @@ Our Daily Bread, Heartlight ak sit wèb pa w ka yon etap Devosyonèl.
 ## Lapriyè
 
 - Kenbe moun ak bagay w ap priye pou yo, nan kategori pa w.
-- **Nouvo kategori** ajoute youn. **Ajoute yon pwen** ajoute yon pwen lapriyè ladan l.
-- Touche yon pwen pou ajoute yon nòt ak vèsè pou priye sou yo.
-- Touche epi kenbe yon pwen pou trennen l, oswa trennen yon kategori pa antèt li.
+- **Nouvo kategori** ajoute youn. **Ajoute yon sijè lapriyè** ajoute yon sijè lapriyè ladan l.
+- Touche yon sijè lapriyè pou ajoute yon nòt ak vèsè pou priye sou yo.
+- Touche epi kenbe yon sijè lapriyè pou trennen l, oswa trennen yon kategori pa antèt li.
 - Touche non yon kategori pou ploye l. **⋯** chanje non l, chanje koulè l oswa efase l.
-- Tcheke sèk la lè Bondye reponn yon lapriyè. Li ale nan **Reponn**.
-- **Priye youn apre lòt** montre yon pwen alafwa. Glise pou pwochen an.
+- Tcheke sèk la lè Bondye reponn yon lapriyè. Li ale nan **Bondye reponn**.
+- **Priye youn apre lòt** montre yon sijè alafwa. Glise pou pwochen an.
 
 ## Bibliyotèk
 
-- Onglè yo chwazi Bib, Kòmantè, Diksyonè oswa Liv. Referans kwa yo avèk kòmantè yo, leksik yo avèk diksyonè yo, epi kat ak devosyonèl yo avèk liv yo.
+- Onglè yo chwazi Bib, Kòmantè, Diksyonè oswa Liv. Referans kwaze yo avèk kòmantè yo, leksik yo avèk diksyonè yo, epi kat ak devosyonèl yo avèk liv yo.
 - **Sou telefòn sa a**: sa ou genyen. Poubèl la retire yon modil.
 - **Pou telechaje**: plis modil gratis. Touche flèch la.
 - **ⓘ**: Konsènan yon modil: kouvèti li, sous li ak kondisyon li.

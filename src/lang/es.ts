@@ -1064,10 +1064,10 @@ const es: Record<keyof typeof en, Entry> = {
   "The address must start with https://": "La dirección debe empezar por https://",
   "The assistant is writing the overview…": "El asistente está escribiendo el resumen…",
   "The blessing closes: no AI assistant is set up to choose a verse.":
-    "La bendición se cierra: no hay ningún asistente de AI configurado para elegir un versículo.",
-  "The blessing closes: the assistant's choice couldn't be read.": "La bendición se cierra: no se pudo leer la elección del asistente.",
-  "The blessing closes: {error}": "La bendición se cierra: {error}",
-  "The blessing closes: {ref} isn't in this Bible.": "La bendición se cierra: {ref} no está en esta Biblia.",
+    "Se cierra con la bendición: no hay ningún asistente de AI configurado para elegir un versículo.",
+  "The blessing closes: the assistant's choice couldn't be read.": "Se cierra con la bendición: no se pudo leer la elección del asistente.",
+  "The blessing closes: {error}": "Se cierra con la bendición: {error}",
+  "The blessing closes: {ref} isn't in this Bible.": "Se cierra con la bendición: {ref} no está en esta Biblia.",
   "The computer couldn't read its journal, so nothing was synced.": "El equipo no pudo leer su diario, así que no se sincronizó nada.",
   "The computer couldn't read its saved data, so nothing was synced.":
     "El equipo no pudo leer sus datos guardados, así que no se sincronizó nada.",
@@ -1125,7 +1125,7 @@ const es: Record<keyof typeof en, Entry> = {
   "Through the Bible": "A través de la Biblia",
   Thu: "Jue",
   "Tick a point when God answers it. It comes here, with the day, to look back on.":
-    "Marca un punto cuando Dios lo responda. Queda aquí, con la fecha, para poder repasarlo.",
+    "Marca un motivo cuando Dios lo responda. Queda aquí, con la fecha, para poder repasarlo.",
   Title: "Título",
   To: "A",
   "To come back to it, open the help (press ? or click ? at the top right) and click Getting started at the top.":

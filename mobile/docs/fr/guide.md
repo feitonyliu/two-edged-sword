@@ -144,7 +144,7 @@ Un mot affiche son sens, comment la KJV le traduit, ses articles dans vos lexiqu
 
 ### Étapes
 
-- **Étapes** liste le Temps avec Dieu dans l'ordre : la prière, la lecture, les dévotions, un passage favori, un temps pour être en repos. Elles se synchronisent avec l'ordinateur.
+- **Étapes** liste le Temps avec Dieu dans l'ordre : la prière, la lecture, les méditations, un passage favori, un temps pour être en repos. Elles se synchronisent avec l'ordinateur.
 - Touchez une étape pour la modifier. **Ajouter une étape** en ajoute une. **Ou partir de** les remplace par un ordre tout prêt.
 - **Modifier** affiche une corbeille pour retirer une étape et une poignée pour la déplacer.
 - Chaque étape indique sa durée approximative.
@@ -167,33 +167,33 @@ Un mot affiche son sens, comment la KJV le traduit, ses articles dans vos lexiqu
 - L'écran reste allumé dans Lecture et pendant tout le Temps avec Dieu, jusqu'à dix minutes sans toucher l'écran.
 <!-- /android -->
 
-## Dévotions en ligne
+## Méditations en ligne
 
-Our Daily Bread, Heartlight et vos propres sites peuvent constituer une étape Dévotion.
+Our Daily Bread, Heartlight et vos propres sites peuvent constituer une étape Méditation.
 
 - **Écouter** : touchez le haut-parleur, puis l'endroit où la lecture doit commencer. Avec **Lire avec audio**, Our Daily Bread et Heartlight se lisent d'eux-mêmes.
 - Avec le thème sombre, la page est assombrie. La lune désactive cela pour un site déjà sombre.
 - **Aa** règle la taille du texte de chaque site.
-- **Ajouter un site…**, parmi les choix d'une étape Dévotion, ajoute le vôtre. Pour une adresse qui change chaque jour, mettez `{yyyy}`, `{mm}` et `{dd}` à la place de la date.
+- **Ajouter un site…**, parmi les choix d'une étape Méditation, ajoute le vôtre. Pour une adresse qui change chaque jour, mettez `{yyyy}`, `{mm}` et `{dd}` à la place de la date.
 - Un site qui ne s'affiche pas dans l'application s'ouvre en plein écran. **Terminé** le ferme.
 
 ## Prière
 
 - Gardez les personnes et les sujets pour lesquels vous priez, dans des catégories à vous.
-- **Nouvelle catégorie** en ajoute une. **Ajouter un point** y ajoute un sujet de prière.
-- Touchez un point pour ajouter une note et des versets sur lesquels prier.
-- Touchez longuement un point pour le faire glisser, ou faites glisser une catégorie par son en-tête.
+- **Nouvelle catégorie** en ajoute une. **Ajouter un sujet** y ajoute un sujet de prière.
+- Touchez un sujet pour ajouter une note et des versets sur lesquels prier.
+- Touchez longuement un sujet pour le faire glisser, ou faites glisser une catégorie par son en-tête.
 - Touchez le nom d'une catégorie pour la replier. **⋯** la renomme, change sa couleur ou la supprime.
 - Cochez le cercle quand une prière est exaucée. Elle passe dans **Exaucé**.
-- **Prier pour tout** affiche un point à la fois. Balayez pour passer au suivant.
+- **Prier pour tout** affiche un sujet à la fois. Balayez pour passer au suivant.
 
 ## Bibliothèque
 
-- Les onglets choisissent Bibles, Commentaires, Dictionnaires ou Livres. Les références croisées sont avec les commentaires, les lexiques avec les dictionnaires, et les cartes et les dévotions avec les livres.
+- Les onglets choisissent Bibles, Commentaires, Dictionnaires ou Livres. Les références croisées sont avec les commentaires, les lexiques avec les dictionnaires, et les cartes et les méditations avec les livres.
 - **Sur ce téléphone** : ce que vous avez. La corbeille retire un module.
 - **À télécharger** : d'autres modules gratuits. Touchez la flèche.
 - **ⓘ** : la rubrique À propos d'un module : sa couverture, sa source et ses conditions.
-- **Lecture** ouvre un livre ou une dévotion. Touchez le nom du chapitre pour aller ailleurs.
+- **Lecture** ouvre un livre ou une méditation. Touchez le nom du chapitre pour aller ailleurs.
 - Dans un livre, touchez un paragraphe pour le choisir, comme pour les versets : surligner, mettre en favori, noter et copier. La copie ajoute le livre, le chapitre et le paragraphe.
 - Le bouton de note à côté du titre d'un chapitre permet d'écrire sur le chapitre entier.
 
@@ -241,7 +241,7 @@ Sur une tablette tenue à l'horizontale, c'est un arbre avec des lignes entre le
 
 ## Synchroniser avec votre ordinateur
 
-Les favoris, les surlignages, le journal, la liste de prières, les plans et les étapes, les sites de dévotion, les récents et votre position dans chaque livre restent identiques à ceux de votre ordinateur.
+Les favoris, les surlignages, le journal, la liste de prières, les plans et les étapes, les sites de méditations, les récents et votre position dans chaque livre restent identiques à ceux de votre ordinateur.
 
 1. Sur l'ordinateur, ouvrez Réglages › Téléphones et tablettes et cliquez sur **Afficher un code d'association**.
 2. Ici, allez dans Réglages › Synchronisation, touchez **Associer à votre ordinateur**, et saisissez le code dans les 2 minutes.

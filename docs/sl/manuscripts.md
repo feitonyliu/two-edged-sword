@@ -10,7 +10,7 @@
 
 ## Razlike od KJV
 
-Kadar so verzi vsak v svoji vrstici (**Verz**, ob **Odstavek** v bralniku), **≠** ob verzu označi, kje se prevod po pomenu razlikuje od KJV, na primer izpuščena besedna zveza ali spremenjeno Božje ime. Bled ≠ označi manjšo razliko. V osredotočenem načinu je ≠ skrit.
+Kadar je vsaka vrstica v svoji vrsti (**Vrstica**, ob **Odstavek** v bralniku), **≠** ob vrstici označi, kje se prevod po pomenu razlikuje od KJV, na primer izpuščena besedna zveza ali spremenjeno Božje ime. Bled ≠ označi manjšo razliko. V osredotočenem načinu je ≠ skrit.
 
 Kliknite ga, da vidite obe branji, kaj se je spremenilo in zakaj (navadno po katerih rokopisih se ravna vsak).
 
@@ -52,6 +52,6 @@ Legenda na vrhu pove, kaj pomeni vsaka oznaka in znak.
 
 Ko jih zgradite iz Sefarie ([Izdelava modulov](library.md#building-modules)):
 
-- **Targumi** se berejo in primerjajo ob KJV, verz za verzom.
+- **Targumi** se berejo in primerjajo ob KJV, vrstico za vrstico.
 - **Talmud** je knjiga za vsak traktat, poglavje za vsako stran (daf), v angleščini z aramejščino.
-- Vprašaj najde odlomke Talmuda, ki navajajo verze, o katerih sprašujete.
+- Vprašaj najde odlomke Talmuda, ki navajajo vrstice, o katerih sprašujete.

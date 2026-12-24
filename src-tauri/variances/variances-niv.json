@@ -1,7 +1,7 @@
 {
  "module": "niv",
  "base": "kjv",
- "updated": "2026-09-27",
+ "updated": "2026-12-24",
  "records": [
   {
    "book": 1,
@@ -1720,7 +1720,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Omits the closing doxology \"for thine is the kingdom...\"",
-   "note": "The doxology is absent from the oldest manuscripts (Sinaiticus, Vaticanus) and is widely regarded as a liturgical addition that entered the Byzantine text and Textus Receptus. Its sentiment matches 1 Chronicles 29:11 even though it is not original to the Lord's Prayer here."
+   "note": "The doxology is in the Byzantine majority and the Textus Receptus but not in Sinaiticus or Vaticanus, which the NIV follows. David's prayer in 1 Chronicles 29:11 praises God in the same words."
   },
   {
    "book": 40,
@@ -1756,7 +1756,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Whole verse omitted: prayer and fasting needed",
-   "note": "The verse is absent from the earliest manuscripts and is generally held to be a scribal harmonization from the parallel at Mark 9:29 (where some manuscripts also add \"and fasting\"); the NIV follows the shorter text. The general teaching that some things require prayer is not in doubt elsewhere in the Gospels."
+   "note": "The verse is in the Byzantine majority and the Textus Receptus but not in the first hand of Sinaiticus or Vaticanus, which the NIV follows. Mark 9:29 still speaks of prayer, and Jesus teaches fasting in Matthew 6:16-18."
   },
   {
    "book": 40,
@@ -1792,7 +1792,7 @@
    "kind": "salvation",
    "weight": "major",
    "change": "Drops \"for many be called, but few chosen\"",
-   "note": "The clause is present in the Byzantine text and Textus Receptus but is regarded by critical editors as a scribal addition harmonizing this verse to Matthew 22:14, where the wording is undisputed; the NIV follows the shorter, earlier text. The same statement about few being chosen stands unaffected at 22:14."
+   "note": "The clause is in the Byzantine majority and the Textus Receptus but not in Sinaiticus or Vaticanus, which the NIV follows. The same words stand in Matthew 22:14."
   },
   {
    "book": 40,
@@ -1801,7 +1801,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Drops the clause about being baptized with his baptism",
-   "note": "The baptism clause is in the Textus Receptus but is considered a scribal harmonization to the fuller parallel in Mark 10:38-39, and is missing from the earliest manuscripts the NIV follows. The same saying, in full, is preserved in Mark's account."
+   "note": "The clause is in the Byzantine majority and the Textus Receptus but not in Sinaiticus or Vaticanus, which the NIV follows. The same saying stands in full in Mark 10:38-39."
   },
   {
    "book": 40,
@@ -1927,7 +1927,7 @@
    "kind": "other",
    "weight": "major",
    "change": "Drops \"and fasting\" from \"prayer and fasting\"",
-   "note": "\"And fasting\" is present in the Byzantine text but absent from the earliest manuscripts, which the NIV follows; many take the addition as a later scribal reflection of church fasting practice. The NIV keeps prayer as what enables this deliverance."
+   "note": "\"And fasting\" is in the Byzantine majority and the Textus Receptus but not in the first hand of Sinaiticus or Vaticanus, which the NIV follows. Prayer is kept here, and Jesus teaches fasting in Matthew 6:16-18."
   },
   {
    "book": 41,
@@ -1963,7 +1963,7 @@
    "kind": "other",
    "weight": "major",
    "change": "Omits \"take up the cross\"",
-   "note": "The call to \"take up the cross\" is present in the Textus Receptus but absent from the earliest manuscripts, which the NIV follows; it is widely thought to be a scribal harmonization with Mark 8:34. The call to leave everything and follow Jesus remains."
+   "note": "The words are in the Byzantine majority and the Textus Receptus but not in Sinaiticus or Vaticanus, which the NIV follows. Jesus gives the same call in Mark 8:34."
   },
   {
    "book": 41,
@@ -2089,7 +2089,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Long ending of Mark marked as not in earliest manuscripts",
-   "note": "The NIV sets Mark 16:9-20 apart (in italics here) with a note that the earliest manuscripts and some other ancient witnesses do not have them; Sinaiticus and Vaticanus end at 16:8, while the Byzantine majority and the Textus Receptus include the long ending."
+   "note": "The NIV sets Mark 16:9-20 apart (in italics here) with a note that the earliest manuscripts and some other ancient witnesses do not have them; Sinaiticus and Vaticanus end at 16:8, while the Byzantine majority and the Textus Receptus include the long ending. Casting out demons and speaking in tongues are also in Acts 16:18 and 2:4."
   },
   {
    "book": 41,
@@ -2098,7 +2098,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Long ending of Mark marked as not in earliest manuscripts",
-   "note": "The NIV sets Mark 16:9-20 apart (in italics here) with a note that the earliest manuscripts and some other ancient witnesses do not have them; Sinaiticus and Vaticanus end at 16:8, while the Byzantine majority and the Textus Receptus include the long ending."
+   "note": "The NIV sets Mark 16:9-20 apart (in italics here) with a note that the earliest manuscripts and some other ancient witnesses do not have them; Sinaiticus and Vaticanus end at 16:8, while the Byzantine majority and the Textus Receptus include the long ending. Paul unharmed by a snake and healing by the laying on of hands are also in Acts 28:3-8."
   },
   {
    "book": 41,
@@ -2115,8 +2115,8 @@
    "verse": 20,
    "kind": "omission",
    "weight": "major",
-   "change": "In Mark 16:9–20, set apart as not original",
-   "note": "The NIV sets Mark 16:9–20 apart as not original: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it. This e-Sword copy prints the passage in italics."
+   "change": "In Mark 16:9–20, set apart; omits the closing \"Amen\"",
+   "note": "The NIV sets Mark 16:9–20 apart: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it. This e-Sword copy prints the passage in italics."
   },
   {
    "book": 42,
@@ -2215,7 +2215,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Omits \"what manner of spirit ye are of\"",
-   "note": "This rebuke is absent from the earliest manuscripts (P45, P75, Sinaiticus, Vaticanus) and is widely regarded, including by the NIV, as a later addition. Most modern translations footnote it as not found in the earliest copies."
+   "note": "The rebuke is in many later manuscripts and the Textus Receptus but not in P45, P75, Sinaiticus or Vaticanus, which the NIV follows. That Jesus rebuked them is in both."
   },
   {
    "book": 42,
@@ -2395,7 +2395,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Whole verse dropped (angel troubling the pool)",
-   "note": "The account of an angel stirring the water at Bethesda is absent from the oldest manuscripts and is widely regarded as a later scribal addition, so the NIV omits it. It affects a narrative detail, not a doctrine."
+   "note": "The verse is in Alexandrinus, the Byzantine majority and the Textus Receptus but not in P66, P75, Sinaiticus or Vaticanus, which the NIV follows. Verse 7 still speaks of the water being stirred."
   },
   {
    "book": 43,
@@ -2520,8 +2520,8 @@
    "verse": 10,
    "kind": "omission",
    "weight": "major",
-   "change": "In John 7:53–8:11, set apart as not original",
-   "note": "The NIV sets John 7:53–8:11, the woman taken in adultery, apart as not original: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it. This e-Sword copy prints the passage in italics."
+   "change": "In John 7:53–8:11, set apart",
+   "note": "The NIV sets John 7:53–8:11, the woman taken in adultery, apart: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it. This e-Sword copy prints the passage in italics."
   },
   {
    "book": 43,
@@ -2602,7 +2602,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Drops closing \"Amen\"",
-   "note": "As at the end of Luke, the closing \"Amen\" is a scribal addition found in the Byzantine/Textus Receptus tradition but not in the earliest manuscripts, which the NIV follows."
+   "note": "The closing \"Amen\" is in the Byzantine majority and the Textus Receptus but not in Sinaiticus or Vaticanus, which the NIV follows. The meaning is unchanged."
   },
   {
    "book": 44,
@@ -2710,7 +2710,7 @@
    "kind": "deity",
    "weight": "major",
    "change": "Verse omitted: the eunuch's confession \"Jesus Christ is the Son of God\"",
-   "note": "The verse is absent from the earliest Greek manuscripts and from most Byzantine ones, and is widely held to be a later addition reflecting an early baptismal confession; the NIV omits it, leaving the verse number blank. Jesus is confessed as Son of God many times elsewhere in Acts and the Gospels."
+   "note": "The verse is in some later manuscripts, the Latin, Irenaeus and the Textus Receptus but not in P45, P74, Sinaiticus, Vaticanus or the Byzantine majority; the NIV leaves the verse number blank. Faith before baptism is still the pattern of Acts 8:12, and Jesus is preached as the Son of God in 9:20."
   },
   {
    "book": 44,
@@ -2818,7 +2818,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Verse omitted: \"it pleased Silas to abide there still\"",
-   "note": "This verse is absent from the best early manuscripts and is generally regarded as a scribal addition explaining how Silas came to be with Paul in the next chapter. No doctrine is involved."
+   "note": "The verse is in some manuscripts, the Latin and the Textus Receptus but not in P74, Sinaiticus, Vaticanus or the Byzantine majority. Silas is with Paul again in 15:40."
   },
   {
    "book": 44,
@@ -2953,7 +2953,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Omits the verse: the Jews' departure and dispute",
-   "note": "The verse is missing from the earliest manuscripts and is judged by most textual critics to be a later scribal addition; it records a narrative detail, not doctrine."
+   "note": "The verse is in the Byzantine majority and the Textus Receptus but not in P74, Sinaiticus or Vaticanus, which the NIV follows. Verses 24-25 still tell of their disagreement."
   },
   {
    "book": 45,
@@ -2989,7 +2989,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Omits \"who walk not after the flesh, but after the Spirit\"",
-   "note": "This clause is absent from the earliest manuscripts and is thought to be a scribal addition copied from verse 4. The NIV's verse rests on being \"in Christ Jesus\", and walking by the Spirit is still described in 8:4."
+   "note": "The clause is in the Byzantine majority and the Textus Receptus but not in the first hand of Sinaiticus or Vaticanus, which the NIV follows. The same words stand in 8:4."
   },
   {
    "book": 45,
@@ -3007,7 +3007,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Omits \"otherwise work is no more work\"",
-   "note": "This clause restates the verse's first half and is missing from the earliest manuscripts, likely a scribal expansion; the point that grace and works are mutually exclusive still stands."
+   "note": "The second half of the verse is in the Byzantine majority and the Textus Receptus but not in P46, the first hand of Sinaiticus or Alexandrinus. The first half still sets grace against works."
   },
   {
    "book": 45,
@@ -3052,7 +3052,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Omits \"Christ\" and the closing \"Amen\"",
-   "note": "The earliest manuscripts read \"our Lord Jesus\" without \"Christ\" and lack the final \"Amen,\" which is widely regarded as a later liturgical addition."
+   "note": "\"Christ\" is in the Byzantine majority and the Textus Receptus but not in P46, Sinaiticus or Vaticanus, which the NIV follows. The closing \"Amen\" is in the Textus Receptus but not in most manuscripts."
   },
   {
    "book": 45,
@@ -3097,7 +3097,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Omits \"and in your spirit, which are God's\"",
-   "note": "This clause is absent from the earliest manuscripts and thought to be a later addition paralleling \"in your body\"; the call to honor God with the body remains."
+   "note": "The clause is in the Byzantine majority and the Textus Receptus but not in P46, Sinaiticus or Vaticanus, which the NIV follows. The call to glorify God in the body remains."
   },
   {
    "book": 46,
@@ -3133,7 +3133,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Omits \"for the earth is the Lord's, and the fulness thereof\"",
-   "note": "This quotation of Psalm 24:1 is absent from the earliest manuscripts and generally judged a scribal addition harmonizing with verse 26; the instruction about eating for conscience' sake stands without it."
+   "note": "The clause is in the Byzantine majority and the Textus Receptus but not in Sinaiticus or Vaticanus, which the NIV follows. The same words from Psalm 24:1 stand in verse 26."
   },
   {
    "book": 46,
@@ -3250,7 +3250,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Omits closing \"Amen\" and the scribal subscription",
-   "note": "The final \"Amen\" and the note naming Titus and Luke as bearers of the letter are absent from the earliest manuscripts; both are widely regarded as later liturgical or scribal additions."
+   "note": "The \"Amen\" is in the Byzantine majority and the Textus Receptus but not in P46, Sinaiticus or Vaticanus, which the NIV follows. The note naming Titus and Luke is a copyist's subscription, not part of the letter."
   },
   {
    "book": 48,
@@ -3304,7 +3304,7 @@
    "kind": "deity",
    "weight": "major",
    "change": "Omits \"by Jesus Christ\" as creation's agent",
-   "note": "The clause \"by Jesus Christ\" is absent from the earliest manuscripts and thought to be a later addition; Christ's role in creation is still affirmed elsewhere, e.g. Colossians 1:16 and John 1:3."
+   "note": "\"By Jesus Christ\" is in the Byzantine majority and the Textus Receptus but not in P46, Sinaiticus or Vaticanus, which the NIV follows. That all things were created by Christ is still stated in Colossians 1:16 and John 1:3."
   },
   {
    "book": 49,
@@ -3367,7 +3367,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Omits \"by the same rule, mind the same thing\"",
-   "note": "The earliest manuscripts lack this clause, thought to be a scribal addition echoing Galatians 6:16 and Philippians 2:2; the exhortation to live up to what has already been attained is retained."
+   "note": "The clause is in the Byzantine majority and the Textus Receptus but not in P46, Sinaiticus or Vaticanus, which the NIV follows. The same call to one mind stands in Philippians 2:2."
   },
   {
    "book": 50,
@@ -3745,7 +3745,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"Damnation\" becomes \"destruction\"",
-   "note": "The Greek word (apōleia) is more literally \"destruction\" or \"perdition\" than the KJV's strong \"damnation.\" This is a translation choice rather than a manuscript difference, and doesn't by itself settle the question of eternal conscious punishment versus annihilation."
+   "note": "A translation choice: the Greek apōleia means \"destruction\" or \"perdition\", and the KJV has \"damnation\". The punishment of the lost is still everlasting in Matthew 25:46 and Revelation 20:10-15."
   },
   {
    "book": 61,
@@ -3799,7 +3799,7 @@
    "kind": "trinity",
    "weight": "major",
    "change": "Drops the Trinitarian formula \"Father, Word, Holy Ghost... one\"",
-   "note": "This sentence, the \"Comma Johanneum,\" is absent from every early Greek manuscript and first appears in a handful of late medieval copies before entering the Textus Receptus; textual scholars near-universally regard it as a later addition, not part of John's original letter. The Trinity is taught elsewhere in Scripture without depending on this verse."
+   "note": "The words (the Johannine Comma) are in the Textus Receptus, the Latin tradition and a few late Greek manuscripts but not in the early Greek ones. The Trinity is still taught in Matthew 28:19 and 2 Corinthians 13:14."
   },
   {
    "book": 62,

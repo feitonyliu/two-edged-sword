@@ -10,7 +10,7 @@
 
 ## Twoja lista modlitewna
 
-Modlitwa (⌘7) przechowuje osoby i sprawy, w których intencji się modlisz, we własnych kategoriach: Rodzina, Praca, Kościół lub cokolwiek innego.
+Modlitwa (⌘7) przechowuje osoby i sprawy, za które się modlisz, we własnych kategoriach: Rodzina, Praca, Kościół lub cokolwiek innego.
 
 - **Nowa kategoria** dodaje kategorię. Wpisz jej nazwę i naciśnij Return; od razu możesz dodać pierwszą intencję.
 - **Dodaj intencję** na dole kategorii dodaje intencję modlitewną. Return dodaje ją i zostawia pole otwarte na następną.
@@ -38,7 +38,7 @@ Przeciągnij intencję, aby przesunąć ją w górę lub w dół albo do innej k
 
 ## Wysłuchane
 
-Karty u góry przełączają między **Modlitwa w intencji** (Twoja lista) a **Wysłuchane**, każda z liczbą intencji.
+Karty u góry przełączają między **Modlę się o** (Twoja lista) a **Wysłuchane**, każda z liczbą intencji.
 
 Zaznacz kółko obok intencji, gdy zostanie wysłuchana. Przechodzi ona do **Wysłuchane** z datą. Tam możesz wspominać, co uczynił Bóg, użyć **Módl się ponownie**, aby przywrócić intencję do jej kategorii, albo ją usunąć.
 
@@ -50,4 +50,4 @@ Zaznacz kółko obok intencji, gdy zostanie wysłuchana. Przechodzi ona do **Wys
 - **Wysłuchane** oznacza intencję jako wysłuchaną i idzie dalej.
 - **Zakończ** przy ostatniej intencji kończy listę. Potem **Zacznij od nowa** wraca do pierwszej intencji, a **Zamknij** zamyka.
 
-Aby modlić się po kolei za swoją listę w czasie wyciszenia, dodaj krok **Modlitwa** do [kroków](quiet-time.md#steps) planu.
+Aby modlić się po kolei według swojej listy w czasie wyciszenia, dodaj krok **Modlitwa** do [kroków](quiet-time.md#steps) planu.

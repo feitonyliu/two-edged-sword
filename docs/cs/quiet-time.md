@@ -62,7 +62,7 @@ Stránka plánu uvádí kroky Tichého času v pořadí, v jakém přicházejí.
 
 | Krok | Co dělá |
 |---|---|
-| Modlitba | Modlitba za celý váš modlitební seznam |
+| Modlitba | Projít v modlitbě celý svůj modlitební seznam |
 | Uctívání | Písně chvály nebo uctívání z vaší hudební knihovny, vybrané k dnešnímu čtení |
 | Čtení | Dnešní čtení z plánu: celé, nebo jedna část |
 | Pobožnost | Čtení z pobožnosti na daný den, z vaší knihovny nebo online |
@@ -122,7 +122,7 @@ Poprvé se macOS zeptá, zda smí aplikace ovládat Hudbu.
 
 ## Modlitba
 
-Přidejte krok **Modlitba** do [kroků](#steps) plánu a modlete se každý den za svůj [modlitební seznam](prayer.md): jeden záměr po druhém, s tlačítky **Další**, **Zpět** a **Vyslyšeno**. **Pokračovat** na konci pokračuje Tichým časem.
+Přidejte krok **Modlitba** do [kroků](#steps) plánu a každý den projděte v modlitbě svůj [modlitební seznam](prayer.md): jeden námět po druhém, s tlačítky **Další**, **Zpět** a **Vyslyšeno**. **Pokračovat** na konci pokračuje Tichým časem.
 
 ## Závěrečný verš
 

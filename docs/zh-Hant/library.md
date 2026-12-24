@@ -53,7 +53,7 @@
 | 附 Strong's 編號的 King James Version（KJV+） | eBible.org 與 CrossWire |
 | Strong's Hebrew and Greek Dictionaries | Open Scriptures |
 | King James Concordance（KJC） | 依 KJV+ 統計 |
-| Treasury of Scripture Knowledge（TSK），平行經文 | CrossWire |
+| Treasury of Scripture Knowledge（TSK），串珠 | CrossWire |
 | Matthew Henry's Commentary on the Whole Bible | CrossWire，取自 Christian Classics Ethereal Library |
 | Easton's Bible Dictionary | CrossWire，取自 Christian Classics Ethereal Library |
 | American Standard Version（ASV，1901） | eBible.org |

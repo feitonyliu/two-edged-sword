@@ -12,7 +12,7 @@ Une application d'étude biblique pour macOS et Windows, pour lire des Bibles, d
 |---|---|
 | [Premiers pas](getting-started.md) | Des visites guidées, étape par étape, de tout ce que fait l'application |
 | [Tutoriels](https://two-edged-sword.davies.co.za/tutorials/) | Sur le site : cinq tutoriels, chacun une vraie tâche, avec une image pour chaque étape |
-| [Lecture](reading.md) | Lire avec le volet d'étude, livres et dévotions, Écouter, chants pour le chapitre |
+| [Lecture](reading.md) | Lire avec le volet d'étude, livres et méditations, Écouter, chants pour le chapitre |
 | [Étude](study.md) | Comparer des traductions, Rechercher, Étude de mots |
 | [Traductions et manuscrits](manuscripts.md) | Différences avec la KJV, grec et hébreu, Histoire de la KJV, les Targums et le Talmud |
 | [Journal](journal.md) | Des entrées liées à des versets, tenues à jour avec les applications de notes Markdown comme [Brainstead](https://brainstead.davies.co.za/), et imprimées en PDF |
@@ -129,7 +129,7 @@ L'application pour téléphone, sur iPhone, iPad et Android, garde ces élément
 - le journal : les entrées écrites ou modifiées sur un téléphone sont enregistrées dans vos fichiers de journal ici
 - la liste de prière
 - les plans de lecture, les jours cochés et les étapes du Temps avec Dieu
-- les sites de dévotion que vous avez ajoutés
+- les sites de méditations que vous avez ajoutés
 - Récents, et le chapitre où vous en êtes dans chaque livre
 
 Les chants d'adoration et le verset de clôture du jour, choisis ici, sont envoyés au téléphone pour y être écoutés et lus.

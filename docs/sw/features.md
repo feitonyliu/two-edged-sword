@@ -17,7 +17,7 @@ Programu ya kujifunza Biblia kwa macOS na Windows, ya kusoma Biblia, fafanuzi, k
 | [Tafsiri na miswada](manuscripts.md) | Tofauti na KJV, Kigiriki na Kiebrania, Historia ya KJV, Targumu na Talmud |
 | [Shajara](journal.md) | Maingizo yaliyounganishwa na mistari, yanayolingana na programu za madokezo za Markdown kama [Brainstead](https://brainstead.davies.co.za/), na kuchapishwa kama PDF |
 | [Muda wa Kimya](quiet-time.md) | Mipango ya kusoma, muziki wa ibada, kikumbusho, upau wa menyu |
-| [Sala](prayer.md) | Orodha yako ya sala: makundi, mambo ya sala, sala zilizojibiwa, kusalia hadi mwisho |
+| [Sala](prayer.md) | Orodha yako ya sala: makundi, mambo ya sala, sala zilizojibiwa, kuombea yote |
 | [Uliza](ask.md) | Msaidizi wa AI na kile anachotuma |
 | [Maktaba](library.md) | Moduli zako, kuongeza na kuunda zaidi |
 

@@ -131,7 +131,7 @@
 | `.dcti` | Речници |
 | `.lexi` | Лексикони |
 | `.refi` | Приручне књиге, као и карте и хронологије |
-| `.devi` | Духовни записи |
+| `.devi` | Духовна размишљања |
 
 Екран Библиотека даје картама и хронологијама сопствену картицу, као и трактатима Талмуда.
 
@@ -183,7 +183,7 @@
 - Vincent's Word Studies (e-Sword): белешке о грчким речима, стих по стих. Robertson's Word Pictures (e-Sword) је сличан, али није цео у јавном власништву: његова последња два тома су у САД заштићена ауторским правом до 2028. и 2029.
 - The Cambridge Bible, Bullinger's Companion Bible и MacLaren's Expositions (e-Sword); Lange и Meyer (Bible Support).
 
-**Књиге и духовни записи**
+**Књиге и духовна размишљања**
 
 - The Ante-Nicene Fathers, Calvin's Institutes и Schaff's History of the Christian Church (e-Sword).
 - Spurgeon's Faith's Checkbook и његове проповеди (Bible Support).

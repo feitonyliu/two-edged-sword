@@ -62,7 +62,7 @@ Ukurasa wa mpango huorodhesha hatua za Muda wa Kimya kwa mpangilio zinavyokuja. 
 
 | Hatua | Kinachofanya |
 |---|---|
-| Sala | Salia orodha yako ya sala |
+| Sala | Ombea mambo yote katika orodha yako ya sala |
 | Ibada | Nyimbo za sifa au ibada kutoka maktaba yako ya Music, zilizochaguliwa kwa somo la leo |
 | Kusoma | Somo la leo kutoka kwa mpango: lote, au sehemu moja |
 | Tafakari | Somo la siku la tafakari, kutoka maktaba yako au mtandaoni |
@@ -122,7 +122,7 @@ Mara ya kwanza, macOS huuliza kama programu inaweza kudhibiti Music.
 
 ## Sala
 
-Ongeza hatua ya **Sala** kwenye [hatua](#steps) za mpango ili kusalia [orodha yako ya sala](prayer.md) kila siku: jambo moja kwa wakati, pamoja na **Ifuatayo**, **Rudi nyuma** na **Limejibiwa**. **Endelea** mwishoni huendeleza Muda wa Kimya.
+Ongeza hatua ya **Sala** kwenye [hatua](#steps) za mpango ili kuombea [orodha yako ya sala](prayer.md) kila siku: jambo moja kwa wakati, pamoja na **Ifuatayo**, **Rudi nyuma** na **Limejibiwa**. **Endelea** mwishoni huendeleza Muda wa Kimya.
 
 ## Mstari wa kufunga
 

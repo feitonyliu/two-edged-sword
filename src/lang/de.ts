@@ -708,7 +708,7 @@ const de: Record<keyof typeof en, Entry> = {
   "Note: a journal entry on these verses (N)": "Notiz: ein Tagebucheintrag zu diesen Versen (N)",
   "Note: a journal entry quoting this, linked to it": "Notiz: ein Tagebucheintrag, der dies zitiert, damit verknüpft",
   Notes: "Notizen",
-  "Nothing answered yet": "Noch nichts beantwortet",
+  "Nothing answered yet": "Noch nichts erhört",
   "Nothing here.": "Nichts vorhanden.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "Weder die KJV noch das Lexikon passen zu „{q}“.",
   "Nothing in the help matches “{q}”. Ask can look further.": "Nichts in der Hilfe passt zu „{q}“. Ask kann weiter suchen.",
@@ -1075,10 +1075,11 @@ const de: Record<keyof typeof en, Entry> = {
   "The address must start with https://": "Die Adresse muss mit https:// beginnen",
   "The assistant is writing the overview…": "Der Assistent schreibt den Überblick…",
   "The blessing closes: no AI assistant is set up to choose a verse.":
-    "Der Segen endet: Es ist kein AI-Assistent eingerichtet, um einen Vers zu wählen.",
-  "The blessing closes: the assistant's choice couldn't be read.": "Der Segen endet: Die Wahl des Assistenten konnte nicht gelesen werden.",
-  "The blessing closes: {error}": "Der Segen endet: {error}",
-  "The blessing closes: {ref} isn't in this Bible.": "Der Segen endet: {ref} ist nicht in dieser Bibel.",
+    "Zum Abschluss der Segen: Es ist kein AI-Assistent eingerichtet, um einen Vers zu wählen.",
+  "The blessing closes: the assistant's choice couldn't be read.":
+    "Zum Abschluss der Segen: Die Wahl des Assistenten konnte nicht gelesen werden.",
+  "The blessing closes: {error}": "Zum Abschluss der Segen: {error}",
+  "The blessing closes: {ref} isn't in this Bible.": "Zum Abschluss der Segen: {ref} ist nicht in dieser Bibel.",
   "The computer couldn't read its journal, so nothing was synced.":
     "Der Computer konnte sein Tagebuch nicht lesen, daher wurde nichts synchronisiert.",
   "The computer couldn't read its saved data, so nothing was synced.":
@@ -1138,7 +1139,7 @@ const de: Record<keyof typeof en, Entry> = {
   "Through the Bible": "Quer durch die Bibel",
   Thu: "Do",
   "Tick a point when God answers it. It comes here, with the day, to look back on.":
-    "Haken Sie einen Punkt ab, wenn Gott ihn erhört hat. Zusammen mit dem Tag bleibt er hier zum Zurückblicken.",
+    "Haken Sie ein Anliegen ab, wenn Gott es erhört hat. Zusammen mit dem Datum bleibt es hier zum Zurückblicken.",
   Title: "Titel",
   To: "Bis",
   "To come back to it, open the help (press ? or click ? at the top right) and click Getting started at the top.":
@@ -1198,7 +1199,7 @@ const de: Record<keyof typeof en, Entry> = {
   Wed: "Mi",
   "Weekdays only": "Nur Werktage",
   "Welcome to Two-edged Sword": "Willkommen bei Two-edged Sword",
-  "What Scriptures support this?": "Welche Schriften stützen das?",
+  "What Scriptures support this?": "Welche Bibelstellen stützen das?",
   "What background helps me understand this?": "Welcher Hintergrund hilft mir, das zu verstehen?",
   "What each colour stands for, such as a theme. The highlight pickers show the names; leave one blank to keep the colour's own name.":
     "Wofür jede Farbe steht, z. B. ein Thema. Die Markierungsauswahlen zeigen die Namen; lassen Sie ein Feld leer, um den Namen der Farbe zu behalten.",
@@ -1215,7 +1216,7 @@ const de: Record<keyof typeof en, Entry> = {
   "Where the King James Version came from": "Woher die King James Version stammt",
   "Where the King James Version came from, and which of its sources you have":
     "Woher die King James Version stammt und welche ihrer Quellen Sie haben",
-  "Which Scriptures does this chapter lean on most?": "Auf welche Schriften stützt sich dieses Kapitel am meisten?",
+  "Which Scriptures does this chapter lean on most?": "Auf welche Bibelstellen stützt sich dieses Kapitel am meisten?",
   "While a song plays": "Während ein Lied läuft",
   "While reading aloud": "Während des Vorlesens",
   "Who and what do you pray for?": "Für wen und was beten Sie?",

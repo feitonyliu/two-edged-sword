@@ -119,7 +119,7 @@ const et: Record<keyof typeof en, Entry> = {
   "Back to your default translation, {abbrev} (set in Settings)": "Tagasi sinu vaikimisi tõlke juurde, {abbrev} (määratud seadetes)",
   "Back to {chapter}:{verse}": "Tagasi {chapter}:{verse}",
   "Be still": "Ole vaikne",
-  "Be still, and know that I am God. Psalm 46:10": "Ole vaikne ja tea, et mina olen Jumal. Lp 46:10",
+  "Be still, and know that I am God. Psalm 46:10": "Ole vaikne ja tea, et mina olen Jumal. Ps 46:11",
   "Before the KJV": "Enne KJV-d",
   "Behind on a reading plan": "Lugemiskavast maha jäänud",
   "Behind the words on the Lyrics page, in the artwork's colours.": "Laulusõnade lehel sõnade taga, kujunduse värvides.",
@@ -672,9 +672,9 @@ const et: Record<keyof typeof en, Entry> = {
   "No suggestions": "Pakkumisi pole",
   "No verses linked": "Salme pole seotud",
   "No worship songs in your Music folder (Christian, gospel or worship genres).":
-    "Sinu Muusika kaustas pole jumalateenistuslaule (ristiusu, gospel või jumalateenimise žanrid).",
+    "Sinu Muusika kaustas pole ülistuslaule (žanrid Christian, gospel või worship).",
   "No worship songs in your Music library (Christian, gospel or worship genres).":
-    "Sinu muusikakogus pole jumalateenistuslaule (ristiusu, gospel või jumalateenimise žanrid).",
+    "Sinu muusikakogus pole ülistuslaule (žanrid Christian, gospel või worship).",
   "Non-commercial": "Mitterahaline",
   None: "Puudub",
   "None in {module} for this verse.": "Moodulis {module} selle salmi kohta midagi pole.",
@@ -786,7 +786,7 @@ const et: Record<keyof typeof en, Entry> = {
   "Possible grammar problem": "Võimalik grammatikaprobleem",
   Praise: "Kiitus",
   "Praise songs are upbeat and celebrate God; worship songs are slower and quieter. The assistant tells them apart from what it knows of each song.":
-    "Kiituslaulud on rütmikad ja ülistavad Jumalat; jumalateenistuslaulud on aeglasemad ja vaiksemad. Assistent eristab neid selle põhjal, mida ta kummagi laulu kohta teab.",
+    "Kiituslaulud on rütmikad ja rõõmsad ning kiidavad Jumalat; ülistuslaulud on aeglasemad ja vaiksemad. Assistent eristab neid selle põhjal, mida ta iga laulu kohta teab.",
   "Pray again": "Palveta uuesti",
   "Pray for…": "Palveta…",
   "Pray through": "Palveta läbi",
@@ -973,7 +973,7 @@ const et: Record<keyof typeof en, Entry> = {
   "Songs chosen for today's reading": "Tänase lugemise jaoks valitud laulud",
   "Songs for this chapter": "Selle peatüki laulud",
   "Songs for this chapter: worship songs from Music that relate to it":
-    "Selle peatüki laulud: jumalateenistuslaulud Muusikast, mis sellele vastavad",
+    "Selle peatüki laulud: ülistuslaulud Muusikast, mis sellele vastavad",
   "Songs for {what}": "Laulud selle jaoks: {what}",
   "Songs, reading, songs": "Laulud, lugemine, laulud",
   "Sounds like “{q}”": "Kõlab nagu „{q}“",
@@ -1052,7 +1052,7 @@ const et: Record<keyof typeof en, Entry> = {
   "The AI assistant picks songs from your Music library to suit the day's reading. Each Worship step gets different songs. They start by themselves after a countdown, which leaves time to read why each was chosen.":
     "Tehisintellekti assistent valib laulud sinu muusikakogust vastavalt päeva lugemisele. Iga Ülistuse samm saab teised laulud. Need algavad iseenesest pärast tagasilugemist, mis jätab aega lugemaks, miks igaüks valiti.",
   "The AI assistant picks them from the worship songs in your Music library.":
-    "Tehisintellekti assistent valib need sinu muusikakogu jumalateenistuslaulude hulgast.",
+    "Tehisintellekti assistent valib need sinu muusikakogu ülistuslaulude hulgast.",
   "The English Bibles since the King James": "Inglisekeelsed Piiblid pärast KJV-d",
   "The Gospels, a chapter a day": "Evangeeliumid, üks peatükk päevas",
   "The Greek and Hebrew words the KJV most often translates “{word}”:":
@@ -1060,10 +1060,10 @@ const et: Record<keyof typeof en, Entry> = {
   "The address must start with https://": "Aadress peab algama https://",
   "The assistant is writing the overview…": "Assistent kirjutab ülevaadet…",
   "The blessing closes: no AI assistant is set up to choose a verse.":
-    "Õnnistus lõpeb: ühtki tehisintellekti assistenti pole salmi valimiseks seadistatud.",
-  "The blessing closes: the assistant's choice couldn't be read.": "Õnnistus lõpeb: assistendi valikut ei õnnestunud lugeda.",
-  "The blessing closes: {error}": "Õnnistus lõpeb: {error}",
-  "The blessing closes: {ref} isn't in this Bible.": "Õnnistus lõpeb: {ref} pole selles Piiblis.",
+    "Lõpetame õnnistusega: ühtki tehisintellekti assistenti pole salmi valimiseks seadistatud.",
+  "The blessing closes: the assistant's choice couldn't be read.": "Lõpetame õnnistusega: assistendi valikut ei õnnestunud lugeda.",
+  "The blessing closes: {error}": "Lõpetame õnnistusega: {error}",
+  "The blessing closes: {ref} isn't in this Bible.": "Lõpetame õnnistusega: {ref} pole selles Piiblis.",
   "The computer couldn't read its journal, so nothing was synced.": "Arvuti ei suutnud lugeda oma päevikut, nii et midagi ei sünkroonitud.",
   "The computer couldn't read its saved data, so nothing was synced.":
     "Arvuti ei suutnud lugeda oma salvestatud andmeid, nii et midagi ei sünkroonitud.",
@@ -1313,7 +1313,7 @@ const et: Record<keyof typeof en, Entry> = {
   "version unknown": "versioon teadmata",
   "vs {name}": "vs {name}",
   "whole chapter": "terve peatükk",
-  worship: "jumalateenimine",
+  worship: "ülistus",
   "your modules folder": "sinu moodulite kaust",
   "{at} of {total}": "{at} / {total}",
   "{book} is licensed, so its text isn't sent (Settings › AI assistant › Licensed text). Ask general questions, or turn that on.":

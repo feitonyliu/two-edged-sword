@@ -5,49 +5,49 @@
 <sub>[Fonksyonalite](features.md) › Lapriyè</sub>
 
 <!-- github -->
-**Sa ki ladan l:** [Lis lapriyè ou](#your-prayer-list) · [Deplase bagay yo](#move-things) · [Reponn](#answered) · [Priye youn apre lòt](#pray-through)
+**Sa ki ladan l:** [Lis lapriyè ou](#your-prayer-list) · [Deplase bagay yo](#move-things) · [Bondye reponn](#answered) · [Priye youn apre lòt](#pray-through)
 <!-- /github -->
 
 ## Lis lapriyè ou
 
 Lapriyè (⌘7) kenbe moun ak bagay ou priye pou yo, nan kategori pa ou: Fanmi, Travay, Legliz, oswa nenpòt lòt bagay.
 
-- **Nouvo kategori** ajoute youn. Tape non li epi peze Retou; li pare pou premye pwen li.
-- **Ajoute yon pwen** anba yon kategori ajoute yon pwen lapriyè. Retou ajoute l epi li kite bwat la louvri pou pwochen an.
-- Klike sou yon pwen pou chanje l. Yon pwen ka gen yon ti nòt ak vèsè pou priye sou yo: tape youn tankou `Phil 4:6` nan **Ajoute yon vèsè** epi peze Retou. **Fini** anrejistre pwen an; Esc kite l jan li te ye a.
-- Klike sou yon vèsè ki sou yon pwen pou li l.
-- **⋯** yon kategori chanje non li, chanje koulè li, oswa efase l ansanm ak pwen li yo.
+- **Nouvo kategori** ajoute youn. Tape non li epi peze Retou; li pare pou premye sijè lapriyè li.
+- **Ajoute yon sijè lapriyè** anba yon kategori ajoute yon sijè lapriyè. Retou ajoute l epi li kite bwat la louvri pou pwochen an.
+- Klike sou yon sijè pou chanje l. Yon sijè ka gen yon ti nòt ak vèsè pou priye sou yo: tape youn tankou `Phil 4:6` nan **Ajoute yon vèsè** epi peze Retou. **Fini** anrejistre sijè a; Esc kite l jan li te ye a.
+- Klike sou yon vèsè ki nan yon sijè pou li l.
+- **⋯** yon kategori chanje non li, chanje koulè li, oswa efase l ansanm ak sijè lapriyè li yo.
 - Klike sou non yon kategori, oswa sou flèch li, pou pliye l. Sa ou pliye kenbe sou chak aparèy.
-- Pànye fatra bò kote yon pwen efase l, yon fwa ou di **Efase** pou kesyon ki parèt nan plas li a.
-- Apre ou efase yon kategori, oswa ou koche yon pwen kòm reponn, **Defèt** mennen l tounen pandan kèk segonn.
+- Pànye fatra bò kote yon sijè efase l, yon fwa ou di **Efase** pou kesyon ki parèt nan plas li a.
+- Apre ou efase yon kategori, oswa ou koche yon sijè kòm reponn, **Defèt** mennen l tounen pandan kèk segonn.
 
 Lis la rete menm jan ak aplikasyon telefòn nan lè yo konekte.
 
 ## Deplase bagay yo
 
-Trennen yon pwen pou deplase l monte oswa desann, oswa nan yon lòt kategori, menm yon kategori ki pliye. Trennen yon kategori pa antèt li pou chanje lòd la: kat yo pliye jis nan non yo pandan w ap fè sa.
+Trennen yon sijè lapriyè pou deplase l monte oswa desann, oswa nan yon lòt kategori, menm yon kategori ki pliye. Trennen yon kategori pa antèt li pou chanje lòd la: kat yo pliye jis nan non yo pandan w ap fè sa.
 
 | Kijan | Sa li fè |
 |---|---|
-| Trennen ak sourit la | Deplase yon pwen, oswa yon kategori pa antèt li |
+| Trennen ak sourit la | Deplase yon sijè lapriyè, oswa yon kategori pa antèt li |
 | Touche epi kenbe, apre sa trennen | Menm bagay la sou yon telefòn oswa yon tablèt; manch ⠿ a trennen touswit |
-| ↑ ak ↓ sou manch yon pwen | Deplase l monte oswa desann, epi jis nan pwochen kategori a |
-| ← ak → sou manch yon pwen | Deplase l nan kategori anvan an oswa apre a |
+| ↑ ak ↓ sou manch yon sijè lapriyè | Deplase l monte oswa desann, epi jis nan pwochen kategori a |
+| ← ak → sou manch yon sijè lapriyè | Deplase l nan kategori anvan an oswa apre a |
 | Touch flèch sou manch yon kategori | Deplase kategori a |
 | Esc pandan w ap trennen | Remete l nan plas li |
 
-## Reponn
+## Bondye reponn
 
-Onglè ki anwo yo chanje ant **Ap priye pou** (lis ou) ak **Reponn**, chak ak kantite li.
+Onglè ki anwo yo chanje ant **Ap priye pou** (lis ou) ak **Bondye reponn**, chak ak kantite li.
 
-Koche ti sèk ki bò kote yon pwen lè li jwenn repons. Li ale nan **Reponn** ak dat la. La a, ou ka gade dèyè pou wè sa Bondye fè, **Priye ankò** pou remete yon pwen nan kategori li, oswa efase l.
+Koche ti sèk ki bò kote yon sijè lapriyè lè li jwenn repons. Li ale nan **Bondye reponn** ak dat la. La a, ou ka gade dèyè pou wè sa Bondye fè, **Priye ankò** pou remete yon sijè nan kategori li, oswa efase l.
 
 ## Priye youn apre lòt
 
-**Priye youn apre lòt** montre pwen yo youn pa youn, kategori pa kategori, pou ou ka priye pou chak youn apre lòt. Vèsè yon pwen parèt nèt, nan Bib w ap li a; klike sou yon referans pou li l nan kontèks li.
+**Priye youn apre lòt** montre sijè yo youn pa youn, kategori pa kategori, pou ou ka priye pou chak youn apre lòt. Vèsè yon sijè parèt nèt, nan Bib w ap li a; klike sou yon referans pou li l nan kontèks li.
 
 - **Pwochen** ak **Retounen**, → ak ←, oswa glise agoch oswa adwat sou yon telefòn oswa yon tablèt, fè w pase youn apre lòt. Esc fèmen.
-- **Reponn** make pwen an kòm reponn epi li kontinye.
-- **Fini**, sou dènye pwen an, fini lis la. Apre sa, **Kòmanse ankò** retounen nan premye pwen an, epi **Fèmen** fèmen.
+- **Bondye reponn** make sijè a kòm reponn epi li kontinye.
+- **Fini**, sou dènye sijè a, fini lis la. Apre sa, **Kòmanse ankò** retounen nan premye sijè a, epi **Fèmen** fèmen.
 
 Pou priye pou lis ou nan Tan kalm, ajoute yon etap **Lapriyè** nan [etap](quiet-time.md#steps) yon plan.

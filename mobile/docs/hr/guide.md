@@ -180,12 +180,12 @@ Our Daily Bread, Heartlight i tvoje vlastite web-stranice mogu biti korak Razmi�
 ## Molitva
 
 - Čuvaj ljude i stvari za koje se moliš, u vlastitim kategorijama.
-- **Nova kategorija** dodaje jednu. **Dodaj nakanu** dodaje u nju molitvenu nakanu.
-- Dodirni nakanu da dodaš bilješku i retke nad kojima ćeš moliti.
-- Dodirni i zadrži nakanu da je povučeš ili povuci kategoriju za njezino zaglavlje.
+- **Nova kategorija** dodaje jednu. **Dodaj molitvenu potrebu** dodaje u nju molitvenu potrebu.
+- Dodirni molitvenu potrebu da dodaš bilješku i retke nad kojima ćeš moliti.
+- Dodirni i zadrži potrebu da je povučeš ili povuci kategoriju za njezino zaglavlje.
 - Dodirni naziv kategorije da je sklopiš. **⋯** je preimenuje, mijenja joj boju ili je briše.
 - Označi kružić kad je molitva uslišana. Premješta se u **Uslišeno**.
-- **Moli se redom** prikazuje jednu po jednu nakanu. Povuci za sljedeću.
+- **Moli se redom** prikazuje jednu po jednu molitvenu potrebu. Povuci za sljedeću.
 
 ## Knjižnica
 

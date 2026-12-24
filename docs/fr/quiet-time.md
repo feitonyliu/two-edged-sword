@@ -19,7 +19,7 @@ Choisissez un plan de lecture :
 - Through the Bible Day by Day de F. B. Meyer, si ses notes sont dans votre bibliothèque.
 - **Composer un plan…** : le vôtre. Choisissez les livres, une date de début, le rythme (de 1 à 6 chapitres par jour, une date de fin, ou des jours égaux d'environ 85 versets), l'ordre (l'ordre de la Bible, ou un chapitre de l'Ancien et un du Nouveau Testament chaque jour) et **Jours ouvrés uniquement**.
 
-Vous pouvez ajouter des dévotions de votre bibliothèque, ou Our Daily Bread et Heartlight en ligne.
+Vous pouvez ajouter des méditations de votre bibliothèque, ou Our Daily Bread et Heartlight en ligne.
 
 - **Lecture** ouvre tour à tour chacune des lectures du jour. Une fois qu'une partie du jour est cochée, le bouton devient **Poursuivre la lecture** et commence à la première partie non lue.
 - **Lire avec audio** les lit à voix haute, l'une après l'autre.
@@ -48,11 +48,11 @@ Quand vous manquez des jours, le plan indique combien de lectures vous avez en r
 
 **Toujours faire ainsi** fait de votre choix le choix par défaut. Changez-le dans Réglages › Temps avec Dieu › **Quand je prends du retard**. Psaume, Proverbe et un autre ne prend jamais de retard.
 
-### Dévotions en ligne
+### Méditations en ligne
 
-- **Ajouter un site…**, sous En ligne dans la liste des dévotions, ajoute un site de votre choix : un nom et son adresse. Pour une page dont l'adresse change chaque jour, mettez `{yyyy}`, `{mm}` et `{dd}` à la place de la date. × en retire un.
-- Une dévotion en ligne s'affiche dans la colonne de lecture. Un site qui refuse de s'afficher dans l'application s'ouvre dans sa propre fenêtre ; **Ouvrir dans une fenêtre** fait de même pour n'importe quel site.
-- Avec le thème sombre, les couleurs de la page sont inversées, mais ses images gardent leurs couleurs. Le bouton lune, dans la liste des dévotions et au-dessus de la page, désactive cela pour un site déjà sombre.
+- **Ajouter un site…**, sous En ligne dans la liste des méditations, ajoute un site de votre choix : un nom et son adresse. Pour une page dont l'adresse change chaque jour, mettez `{yyyy}`, `{mm}` et `{dd}` à la place de la date. × en retire un.
+- Une méditation en ligne s'affiche dans la colonne de lecture. Un site qui refuse de s'afficher dans l'application s'ouvre dans sa propre fenêtre ; **Ouvrir dans une fenêtre** fait de même pour n'importe quel site.
+- Avec le thème sombre, les couleurs de la page sont inversées, mais ses images gardent leurs couleurs. Le bouton lune, dans la liste des méditations et au-dessus de la page, désactive cela pour un site déjà sombre.
 - Avec l'audio, Our Daily Bread et Heartlight sont lus à voix haute d'eux-mêmes. Pour les autres sites, cliquez sur **Écouter** au-dessus de la page, puis cliquez là où la lecture doit commencer. Échap annule.
 - ⌘+ et ⌘− agrandissent ou réduisent la page. Chaque site garde sa propre taille.
 
@@ -65,7 +65,7 @@ La page d'un plan liste les étapes du Temps avec Dieu dans leur ordre. Vous pou
 | Prière | Prier pour toute votre liste de prière |
 | Adoration | Des chants de louange ou d'adoration de votre bibliothèque Music, choisis pour la lecture du jour |
 | Lecture | La lecture du jour tirée du plan : en entier, ou une partie |
-| Dévotion | La lecture du jour d'une dévotion, de votre bibliothèque ou en ligne |
+| Méditation | La lecture du jour d'une méditation, de votre bibliothèque ou en ligne |
 | Verset de clôture | Un verset choisi pour récapituler la journée |
 | Passage favori | Le même passage chaque jour |
 | Soyez en repos | Une pause silencieuse de 1 à 10 minutes, terminée par une cloche |
@@ -73,7 +73,7 @@ La page d'un plan liste les étapes du Temps avec Dieu dans leur ordre. Vous pou
 - **Ajouter une étape** place la nouvelle étape après celle qui est choisie.
 - Faites glisser une étape par sa poignée pour la déplacer. Avec la poignée sélectionnée, ↑ et ↓ la déplacent aussi.
 - La corbeille d'une étape la supprime.
-- Cliquez sur une étape pour la modifier dans le panneau à côté de la liste : combien de chants, quelle lecture, quelle dévotion, quel passage, quelle durée de pause.
+- Cliquez sur une étape pour la modifier dans le panneau à côté de la liste : combien de chants, quelle lecture, quelle méditation, quel passage, quelle durée de pause.
 - **Commencer à partir de…** remplace les étapes par un ordre tout prêt.
 - **Durée totale**, sous les étapes, indique à peu près combien de temps dure le Temps avec Dieu.
 - Une étape Lecture peut être une seule partie du jour, pour placer des chants ou une prière entre les lectures. Les parties qu'aucune étape Lecture ne reprend sont lues après la dernière.

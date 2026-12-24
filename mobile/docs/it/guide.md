@@ -180,12 +180,12 @@ Our Daily Bread, Heartlight e siti tuoi possono essere un passo Meditazione.
 ## Preghiera
 
 - Tieni le persone e le cose per cui preghi, in categorie tue.
-- **Nuova categoria** ne aggiunge una. **Aggiungi un punto** le aggiunge un punto di preghiera.
-- Tocca un punto per aggiungere una nota e dei versetti su cui pregare.
-- Tieni premuto un punto per trascinarlo, oppure trascina una categoria dalla sua intestazione.
+- **Nuova categoria** ne aggiunge una. **Aggiungi un motivo** le aggiunge un motivo di preghiera.
+- Tocca un motivo di preghiera per aggiungere una nota e dei versetti su cui pregare.
+- Tieni premuto un motivo per trascinarlo, oppure trascina una categoria dalla sua intestazione.
 - Tocca il nome di una categoria per chiuderla. **⋯** la rinomina, ne cambia il colore o la elimina.
 - Spunta il cerchio quando una preghiera è esaudita. Passa in **Esauditi**.
-- **Prega su tutto** mostra un punto alla volta. Scorri per il successivo.
+- **Prega su tutto** mostra un motivo di preghiera alla volta. Scorri per il successivo.
 
 ## Libreria
 

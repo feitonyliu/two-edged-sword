@@ -41,7 +41,7 @@ Nato se prijavite: `claude`, `agy`, `codex login` ali `copilot` (vtipkajte `/log
 
 ## Odgovori iz vaše knjižnice
 
-Pri vprašanju o odlomku aplikacija da pomočniku gradivo vaše knjižnice o njem: komentarje, odlomek v vsaki Bibliji, vnose v leksikonih, slovarje, razlike od KJV in priročnike, ki navajajo verze.
+Pri vprašanju o odlomku aplikacija da pomočniku gradivo vaše knjižnice o njem: komentarje, odlomek v vsaki Bibliji, vnose v leksikonih, slovarje, razlike od KJV in priročnike, ki navajajo vrstice.
 
 - Pomočnik sam odloči, kaj potrebuje. Na hitro vprašanje odgovori takoj; »v čem se komentatorji razlikujejo?« ga pripravi do tega, da jih prebere in primerja.
 - Naročeno mu je, naj za vsako trditev navede vir in pove, kadar vaša knjižnica nima ničesar.

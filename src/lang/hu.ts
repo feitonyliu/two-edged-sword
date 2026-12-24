@@ -121,7 +121,7 @@ const hu: Record<keyof typeof en, Entry> = {
     "Vissza az alapértelmezett fordításra, {abbrev} (a Beállításokban adható meg)",
   "Back to {chapter}:{verse}": "Vissza ide: {chapter}:{verse}",
   "Be still": "Csendesedj el",
-  "Be still, and know that I am God. Psalm 46:10": "Csendesedjetek el, és tudjátok, hogy én vagyok az Isten. Zs 46:10",
+  "Be still, and know that I am God. Psalm 46:10": "Csendesedjetek el, és tudjátok meg, hogy én vagyok az Isten! Zsolt 46:11",
   "Before the KJV": "A KJV előtt",
   "Behind on a reading plan": "Lemaradt egy olvasási tervből",
   "Behind the words on the Lyrics page, in the artwork's colours.": "A dalszöveg oldal szavai mögött, a borító színeiben.",
@@ -1068,10 +1068,10 @@ const hu: Record<keyof typeof en, Entry> = {
   "The address must start with https://": "A címnek https:// kezdetűnek kell lennie",
   "The assistant is writing the overview…": "Az asszisztens írja az áttekintést…",
   "The blessing closes: no AI assistant is set up to choose a verse.":
-    "Az áldás lezárult: nincs beállítva AI-asszisztens ige kiválasztásához.",
-  "The blessing closes: the assistant's choice couldn't be read.": "Az áldás lezárult: nem sikerült beolvasni az asszisztens választását.",
-  "The blessing closes: {error}": "Az áldás lezárult: {error}",
-  "The blessing closes: {ref} isn't in this Bible.": "Az áldás lezárult: {ref} nincs ebben a Bibliában.",
+    "Áldással zárunk: nincs beállítva AI-asszisztens ige kiválasztásához.",
+  "The blessing closes: the assistant's choice couldn't be read.": "Áldással zárunk: nem sikerült beolvasni az asszisztens választását.",
+  "The blessing closes: {error}": "Áldással zárunk: {error}",
+  "The blessing closes: {ref} isn't in this Bible.": "Áldással zárunk: {ref} nincs ebben a Bibliában.",
   "The computer couldn't read its journal, so nothing was synced.":
     "A számítógép nem tudta beolvasni a naplóját, ezért semmi sem szinkronizálódott.",
   "The computer couldn't read its saved data, so nothing was synced.":

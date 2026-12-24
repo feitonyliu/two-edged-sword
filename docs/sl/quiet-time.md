@@ -5,7 +5,7 @@
 <sub>[Funkcije](features.md) › Tihi čas</sub>
 
 <!-- github -->
-**Vsebina:** [Načrti](#plans) · [Koraki](#steps) · [Glasba za čaščenje](#worship-music) · [Molitev](#prayer) · [Zaključni verz](#closing-verse) · [Najljubši odlomek](#favourite-passage) · [Dnevno opozorilo](#daily-reminder) · [Menijska vrstica](#menu-bar)
+**Vsebina:** [Načrti](#plans) · [Koraki](#steps) · [Glasba za čaščenje](#worship-music) · [Molitev](#prayer) · [Zaključna vrstica](#closing-verse) · [Najljubši odlomek](#favourite-passage) · [Dnevno opozorilo](#daily-reminder) · [Menijska vrstica](#menu-bar)
 <!-- /github -->
 
 ## Načrti
@@ -17,7 +17,7 @@ Izberite bralni načrt:
 - Nova zaveza v 90 dneh.
 - Evangeliji, poglavje na dan.
 - Through the Bible Day by Day F. B. Meyerja, ko so njegove opombe v vaši knjižnici.
-- **Naredi načrt…**: vaš lasten. Izberite knjige, začetni datum, tempo (1 do 6 poglavij na dan, datum, do katerega želite končati, ali enakomerni dnevi po približno 85 verzov), vrstni red (po vrsti Svetega pisma ali eno poglavje Stare in eno Nove zaveze na dan) in **Samo delovni dnevi**.
+- **Naredi načrt…**: vaš lasten. Izberite knjige, začetni datum, tempo (1 do 6 poglavij na dan, datum, do katerega želite končati, ali enakomerni dnevi po približno 85 vrstic), vrstni red (po vrsti Svetega pisma ali eno poglavje Stare in eno Nove zaveze na dan) in **Samo delovni dnevi**.
 
 Dodate lahko premišljevanja iz svoje knjižnice ali Our Daily Bread in Heartlight na spletu.
 
@@ -66,7 +66,7 @@ Stran načrta našteje korake Tihega časa v vrstnem redu, v katerem si sledijo.
 | Čaščenje | Hvalnice ali pesmi za čaščenje iz vaše glasbene knjižnice, izbrane za današnje branje |
 | Branje | Današnje branje iz načrta: vse ali en del |
 | Premišljevanje | Dnevno branje premišljevanja, iz vaše knjižnice ali s spleta |
-| Zaključni verz | Verz, izbran, da povzame dan |
+| Zaključna vrstica | Vrstica, izbrana, da povzame dan |
 | Najljubši odlomek | Isti odlomek vsak dan |
 | Bodi tiho | Tihi premor od 1 do 10 minut, ki ga konča zvonček |
 
@@ -77,7 +77,7 @@ Stran načrta našteje korake Tihega časa v vrstnem redu, v katerem si sledijo.
 - **Začni od…** zamenja korake z vnaprej pripravljenim vrstnim redom.
 - **Skupni čas** pod koraki je približno, koliko traja Tihi čas.
 - Korak Branje je lahko en del dneva, tako da so lahko pesmi ali molitev med branji. Deli, ki jih nima noben korak Branje, se preberejo za zadnjim.
-- Čaščenje in Zaključni verz izbirata iz dnevnega branja: brez koraka Branje to povesta.
+- Čaščenje in Zaključna vrstica izbirata iz dnevnega branja: brez koraka Branje to povesta.
 - Molitev izpade, dokler je vaš molitveni seznam prazen.
 - Koraki so shranjeni z načrtom in se z njim sinhronizirajo v aplikacijo za telefon.
 
@@ -105,7 +105,7 @@ Med predvajanjem pesmi se njihova besedila prikazujejo v stolpcu za branje. Ime 
 
 - Kadar je besedilo časovno usklajeno, je vrstica, ki se poje, osvetljena in ostaja na pogledu.
 - Pesem brez besedila dobi namesto tega nežno goreče plamene, ki se gibljejo v tempu pesmi.
-- Ob besedilu prihajajo in odhajajo blede slike, vsaka z verzom. Nastavitve › Poslušanje › **Med predvajanjem pesmi** jih ali njihove verze izklopi; **Verzi iz** izbere Biblijo.
+- Ob besedilu prihajajo in odhajajo blede slike, vsaka z vrstico. Nastavitve › Poslušanje › **Med predvajanjem pesmi** jih ali njihove vrstice izklopi; **Vrstice iz** izbere Biblijo.
 - Vrstica Tihega časa pokaže, koliko pesmi je že minilo.
 - ⌘. je osredotočeni način: pesem čez celo okno. Esc ga zapusti.
 - **Besedila pesmi** v vrstici vrne besedilo, če ste šli drugam.
@@ -122,17 +122,17 @@ macOS ob prvem predvajanju vpraša, ali sme aplikacija upravljati Music.
 
 ## Molitev
 
-[Korakom](#steps) načrta dodajte korak **Molitev**, da vsak dan molite po svojem [molitvenem seznamu](prayer.md): eno točko za drugo, z **Naprej**, **Nazaj** in **Odgovorjeno**. **Nadaljuj** na koncu nadaljuje s Tihim časom.
+[Korakom](#steps) načrta dodajte korak **Molitev**, da vsak dan molite po svojem [molitvenem seznamu](prayer.md): eno potrebo za drugo, z **Naprej**, **Nazaj** in **Uslišano**. **Nadaljuj** na koncu nadaljuje s Tihim časom.
 
-## Zaključni verz
+## Zaključna vrstica
 
-[Korakom](#steps) načrta dodajte korak **Zaključni verz**. To je verz ali kratek odlomek, ki ga izbere AI-pomočnik, da povzame, kar je učilo dnevno branje.
+[Korakom](#steps) načrta dodajte korak **Zaključna vrstica**. To je vrstica ali kratek odlomek, ki ga izbere AI-pomočnik, da povzame, kar je učilo dnevno branje.
 
 - Odlomek se odpre v bralniku Svetega pisma, poudarjen, s kartico, ki pove, kako povzema dan.
 - Z zvokom se prebere na glas po odštevanju. **Beri zdaj** preskoči čakanje.
 - Kot zadnji korak ostane odprt, ko je končan, **Končaj** pa konča Tihi čas.
 - Brez AI-pomočnika dan namesto tega sklene blagoslov iz 4 Mz 6,24–26.
-- Sinhroniziran telefon ali tablica prikaže isti zaključni verz.
+- Sinhroniziran telefon ali tablica prikaže isto zaključno vrstico.
 
 ## Najljubši odlomek
 

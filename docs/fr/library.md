@@ -131,7 +131,7 @@ L'application lit les formats Mac d'e-Sword X :
 | `.dcti` | Dictionnaires |
 | `.lexi` | Lexiques |
 | `.refi` | Ouvrages de référence, ainsi que cartes et chronologies |
-| `.devi` | Dévotions |
+| `.devi` | Méditations |
 
 L'écran Bibliothèque donne aux cartes et aux chronologies une fiche à part, ainsi qu'aux traités du Talmud.
 
@@ -183,7 +183,7 @@ Ils sont dans le domaine public. Ceux marqués e-Sword viennent de la fenêtre d
 - Vincent's Word Studies (e-Sword) : des notes sur les mots grecs, verset par verset. Robertson's Word Pictures (e-Sword) est semblable, mais pas entièrement dans le domaine public : ses deux derniers volumes sont protégés par le droit d'auteur aux États-Unis jusqu'en 2028 et 2029.
 - La Cambridge Bible, la Companion Bible de Bullinger et les Expositions de MacLaren (e-Sword) ; Lange et Meyer (Bible Support).
 
-**Livres et dévotions**
+**Livres et méditations**
 
 - Les Pères anténicéens, l'Institution de Calvin et l'History of the Christian Church de Schaff (e-Sword).
 - Faith's Checkbook de Spurgeon et ses sermons (Bible Support).

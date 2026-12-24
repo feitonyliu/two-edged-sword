@@ -5,7 +5,7 @@
 <sub>[Fonctionnalités](features.md) › Lecture</sub>
 
 <!-- github -->
-**Sommaire :** [Lire](#read) · [Livres et dévotions](#books-and-devotionals) · [Écouter](#listen) · [Chants pour le chapitre](#songs-for-the-chapter)
+**Sommaire :** [Lire](#read) · [Livres et méditations](#books-and-devotionals) · [Écouter](#listen) · [Chants pour le chapitre](#songs-for-the-chapter)
 <!-- /github -->
 
 ## Lire
@@ -76,9 +76,9 @@ Les marques sont masquées en mode concentration.
 
 Les Bibles qui les contiennent (la Douay-Rheims, les Vulgates, la Bishops' Bible et les Septantes) affichent une section Apocryphes dans le sélecteur de passage, entre les deux Testaments. Les chapitres des Apocryphes sont marqués en jaune partout où ils apparaissent.
 
-## Livres et dévotions
+## Livres et méditations
 
-Le menu **Livres**, à côté du sélecteur de Bible, ouvre un ouvrage de référence ou une dévotion. Les chapitres sont sur le côté ; une dévotion s'ouvre sur la lecture du jour. Dans un long livre, tapez dans le champ au-dessus des chapitres pour les filtrer. L'application est livrée avec une étagère de livres (le [guide de la Bibliothèque](library.md#built-in-modules) en donne la liste). Cliquez sur une référence biblique dans un livre pour l'ouvrir.
+Le menu **Livres**, à côté du sélecteur de Bible, ouvre un ouvrage de référence ou une méditation. Les chapitres sont sur le côté ; une méditation s'ouvre sur la lecture du jour. Dans un long livre, tapez dans le champ au-dessus des chapitres pour les filtrer. L'application est livrée avec une étagère de livres (le [guide de la Bibliothèque](library.md#built-in-modules) en donne la liste). Cliquez sur une référence biblique dans un livre pour l'ouvrir.
 
 Les paragraphes fonctionnent comme les versets : cliquez sur l'un d'eux pour le surligner, le mettre en favori, ajouter une note, écouter à partir de là, poser une question à son sujet ou le copier. Pour mettre tout le chapitre en favori, cliquez sur le signet à côté de son titre.
 
@@ -94,7 +94,7 @@ Sur une carte de Bible Maps, cliquez sur le point ou le nom d'un lieu pour liste
 
 ## Écouter
 
-**Écouter** (Espace ou ⌘P) lit le chapitre à voix haute en surlignant chaque mot, et continue dans le chapitre suivant. Il en va de même pour les livres, les dévotions et les entrées de journal, et dans Comparer pour la première colonne. Dans un livre, Écouter commence au paragraphe que vous avez sélectionné. Le lecteur audio règle la vitesse (de 0,75× à 2×) et un minuteur de veille.
+**Écouter** (Espace ou ⌘P) lit le chapitre à voix haute en surlignant chaque mot, et continue dans le chapitre suivant. Il en va de même pour les livres, les méditations et les entrées de journal, et dans Comparer pour la première colonne. Dans un livre, Écouter commence au paragraphe que vous avez sélectionné. Le lecteur audio règle la vitesse (de 0,75× à 2×) et un minuteur de veille.
 
 | Touches | Action |
 |---|---|
@@ -157,7 +157,7 @@ Pendant l'écoute, le bouton **Exporter l'audio** du lecteur audio écrit le cha
 
 ## Chants pour le chapitre
 
-Le bouton ♫ dans la barre du haut demande à l'assistant IA de choisir dans votre bibliothèque Music des chants d'adoration adaptés au chapitre que vous lisez, dans la Bible ou dans un livre ou une dévotion.
+Le bouton ♫ dans la barre du haut demande à l'assistant IA de choisir dans votre bibliothèque Music des chants d'adoration adaptés au chapitre que vous lisez, dans la Bible ou dans un livre ou une méditation.
 
 1. Cliquez sur ♫ et choisissez le nombre de chants.
 2. Cliquez sur **Choisir des chants**. Une fiche indique de quoi parle le chapitre et pourquoi chaque chant lui correspond.

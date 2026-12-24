@@ -17,7 +17,7 @@ Applicatio ad Bibliam studendam pro macOS et Windows: in ea Biblias, commentario
 | [Translationes et codices](manuscripts.md) | Differentiae a KJV, graeca et hebraica, Historia KJV, Targumim et Talmud |
 | [Ephemeris](journal.md) | Annotationes versibus iunctae, concordes cum applicationibus notationum Markdown velut [Brainstead](https://brainstead.davies.co.za/), et ut PDF impressae |
 | [Spatium quietum](quiet-time.md) | Rationes legendi, musica adorationis, commonitatio, tabula menuum |
-| [Oratio](prayer.md) | Index orationum tuarum: genera, puncta, orationes exauditae, orare per singula |
+| [Oratio](prayer.md) | Index orationum tuarum: genera, petitiones, orationes exauditae, orare per singula |
 | [Interroga](ask.md) | Adiutor AI et quae mittit |
 | [Bibliotheca](library.md) | Moduli tui, quomodo plures addas et struas |
 

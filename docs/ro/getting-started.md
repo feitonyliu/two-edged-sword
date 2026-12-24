@@ -236,11 +236,11 @@ Lista dumneavoastră de rugăciune, în categorii proprii. [Rugăciune](prayer.m
 
 [Deschideți Rugăciune](app:prayer)
 
-**Categorie nouă** adaugă o categorie; **Adaugă un punct** îi adaugă un punct de rugăciune. Bifați un punct când primește răspuns.
+**Categorie nouă** adaugă o categorie; **Adaugă un motiv de rugăciune** îi adaugă un motiv de rugăciune. Bifați un motiv când primește răspuns.
 
 ### Rugăciune pentru toate
 
-**Rugăciune pentru toate** arată punctele unul câte unul, ca să vă puteți ruga pentru fiecare pe rând.
+**Rugăciune pentru toate** arată motivele de rugăciune unul câte unul, ca să vă puteți ruga pentru fiecare pe rând.
 
 ## Întrebați despre Scriptură
 

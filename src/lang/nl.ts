@@ -751,7 +751,7 @@ const nl: Record<keyof typeof en, Entry> = {
   "Open {title}": "{title} openen",
   "Open {title} at this section": "{title} openen op dit onderdeel",
   "Open {url} in your browser": "{url} openen in uw browser",
-  "Opens Pray through, one point at a time.": "Opent Alles afbidden, punt voor punt.",
+  "Opens Pray through, one point at a time.": "Opent Voor alles bidden, punt voor punt.",
   Orange: "Oranje",
   Order: "Volgorde",
   Overview: "Overzicht",
@@ -793,9 +793,9 @@ const nl: Record<keyof typeof en, Entry> = {
     "Lofsliederen zijn levendig en prijzen God; aanbiddingsliederen zijn langzamer en stiller. De assistent onderscheidt ze op basis van wat hij over elk lied weet.",
   "Pray again": "Bid opnieuw",
   "Pray for…": "Bid voor…",
-  "Pray through": "Alles afbidden",
-  "Pray through your prayer list": "Bid uw gebedslijst af",
-  "Pray through {n} point": { one: "{n} punt afbidden", other: "{n} punten afbidden" },
+  "Pray through": "Voor alles bidden",
+  "Pray through your prayer list": "Bid voor elk punt op uw gebedslijst",
+  "Pray through {n} point": { one: "Voor {n} punt bidden", other: "Voor {n} punten bidden" },
   Prayer: "Gebed",
   "Prayer and reading": "Gebed en lezen",
   "Prayer point": "Gebedspunt",
@@ -1064,11 +1064,11 @@ const nl: Record<keyof typeof en, Entry> = {
   "The address must start with https://": "Het adres moet beginnen met https://",
   "The assistant is writing the overview…": "De assistent schrijft het overzicht…",
   "The blessing closes: no AI assistant is set up to choose a verse.":
-    "De zegen wordt afgesloten: er is geen AI-assistent ingesteld om een vers te kiezen.",
+    "We sluiten af met de zegen: er is geen AI-assistent ingesteld om een vers te kiezen.",
   "The blessing closes: the assistant's choice couldn't be read.":
-    "De zegen wordt afgesloten: de keuze van de assistent kon niet gelezen worden.",
-  "The blessing closes: {error}": "De zegen wordt afgesloten: {error}",
-  "The blessing closes: {ref} isn't in this Bible.": "De zegen wordt afgesloten: {ref} staat niet in deze bijbel.",
+    "We sluiten af met de zegen: de keuze van de assistent kon niet gelezen worden.",
+  "The blessing closes: {error}": "We sluiten af met de zegen: {error}",
+  "The blessing closes: {ref} isn't in this Bible.": "We sluiten af met de zegen: {ref} staat niet in deze bijbel.",
   "The computer couldn't read its journal, so nothing was synced.":
     "De computer kon zijn dagboek niet lezen, dus er is niets gesynchroniseerd.",
   "The computer couldn't read its saved data, so nothing was synced.":
@@ -1127,7 +1127,7 @@ const nl: Record<keyof typeof en, Entry> = {
   "Through the Bible": "Door de Bijbel",
   Thu: "do",
   "Tick a point when God answers it. It comes here, with the day, to look back on.":
-    "Vink een punt aan als God het verhoort. Het verschijnt hier, bij de dag, om op terug te kijken.",
+    "Vink een punt aan als God het verhoort. Het verschijnt hier, met de datum, om op terug te kijken.",
   Title: "Titel",
   To: "Tot",
   "To come back to it, open the help (press ? or click ? at the top right) and click Getting started at the top.":
@@ -1236,7 +1236,7 @@ const nl: Record<keyof typeof en, Entry> = {
   Yellow: "Geel",
   "You can pause or move a plan later without losing progress.":
     "U kunt een leesplan later pauzeren of verplaatsen zonder voortgang te verliezen.",
-  "You have prayed through your list.": "U heeft uw hele lijst afgebeden.",
+  "You have prayed through your list.": "U heeft voor alles op uw lijst gebeden.",
   "You have {current}{released}.": "U heeft {current}{released}.",
   "You're up to date": "U heeft de nieuwste versie",
   "You're up to date. Nothing to move.": "U bent bij. Niets om te verplaatsen.",
@@ -1855,7 +1855,7 @@ const nl: Record<keyof typeof en, Entry> = {
   "Nothing written yet.": "Nog niets geschreven.",
   "opens on its own": "opent vanzelf",
   "Opens Pray through, one point at a time. Left out while your prayer list is empty.":
-    "Opent Alles afbidden, punt voor punt. Wordt overgeslagen zolang uw gebedslijst leeg is.",
+    "Opent Voor alles bidden, punt voor punt. Wordt overgeslagen zolang uw gebedslijst leeg is.",
   "Or start from": "Of begin met",
   "Parts of the day no Reading step has are read after the last one.":
     "Delen van de dag die geen leesstap heeft, worden na de laatste gelezen.",

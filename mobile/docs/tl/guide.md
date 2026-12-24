@@ -11,7 +11,7 @@ I-tap ang ☰ sa kaliwang itaas ng anumang screen para sa menu.
 - **Palitan ang Bibliya**: i-tap ang pangalan nito sa itaas.
 - **Pabalik at pasulong**: ang ‹ at › sa tabi ng ☰, gaya sa web browser.
 - **Mga talata o parapo**: nagpapalit ang button sa itaas.
-- **Ang Mga Deuterokanoniko**, sa Bibliyang mayroon nito, ay may dilaw na marka sa pagitan ng mga Tipan. Gayundin ang mga kabanatang idinagdag sa Ester, Daniel at Mga Awit.
+- **Ang Apokripa**, sa Bibliyang mayroon nito, ay may dilaw na marka sa pagitan ng mga Tipan. Gayundin ang mga kabanatang idinagdag sa Ester, Daniel at Mga Awit.
 - Sinasabi ng isang kabanatang wala sa Bibliya na wala ito, at kung bakit.
 - **Ang mga interlinear na Bibliya** ay nagpapakita ng bawat orihinal na salita sa ibabaw ng English nito at numero ng Strong's.
 
@@ -103,7 +103,7 @@ Isang paghahanap ang tumitingin sa isang Bibliya, sa inyong mga komentaryo, diks
 Pinakikitid ito ng hanay sa ilalim ng kahon:
 
 - **Bibliya**: ang hahanapan.
-- **Saklaw**: ang buong Bibliya, isang Tipan, ang Mga Deuterokanoniko, o isang bahagi tulad ng mga Ebanghelyo.
+- **Saklaw**: ang buong Bibliya, isang Tipan, ang Apokripa, o isang bahagi tulad ng mga Ebanghelyo.
 - **Tugma**: ang eksaktong parirala, lahat ng salita, o alinman.
 - **Buong mga salita lamang**: kapag naka-off, nahahanap din ng "tithe" ang "tithes".
 
@@ -185,7 +185,7 @@ Ang Our Daily Bread, Heartlight at sarili ninyong mga website ay maaaring maging
 - Pindutin nang matagal ang isang panalangin para i-drag ito, o i-drag ang isang kategorya sa header nito.
 - I-tap ang pangalan ng kategorya para itiklop ito. Pinapalitan ng **⋯** ang pangalan o kulay nito, o binubura ito.
 - I-tsek ang bilog kapag sinagot na ang isang panalangin. Lilipat ito sa **Sinagot**.
-- Ipinapakita ng **Ipanalangin lahat** ang isang panalangin bawat oras. Mag-swipe para sa susunod.
+- Ipinapakita ng **Ipanalangin lahat** nang paisa-isa ang mga panalangin. Mag-swipe para sa susunod.
 
 ## Aklatan
 
@@ -222,7 +222,7 @@ Ang family tree ng KJV: **Bago ang KJV** (mga manuskrito, nakalimbag na edisyon 
 | Amber na label | Ang pinakamalapit na kapalit na nasa inyo |
 | Asul na label | Isang kaugnay na module |
 | **+** | Ang parehong Bibliya na may numero ng Strong's, glosa o tala |
-| **A** | May Mga Deuterokanoniko |
+| **A** | May Apokripa |
 | **TR**, **MT**, **CT** | Ang Griyego ng Bagong Tipan nito: Textus Receptus (ang sa KJV), Majority Text o critical text |
 | **vs KJV** | Inihahambing ito sa Bibliyang pinagmulan nito, o sa KJV |
 

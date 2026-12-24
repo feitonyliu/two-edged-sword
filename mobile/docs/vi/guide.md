@@ -148,7 +148,7 @@ Một từ hiển thị ý nghĩa, cách bản KJV dịch nó, các mục trong 
 - Chạm vào một bước để thay đổi. **Thêm một bước** để thêm. **Hoặc bắt đầu từ** thay các bước bằng một thứ tự soạn sẵn.
 - **Sửa** hiển thị thùng rác để xóa một bước và tay cầm để di chuyển bước đó.
 - Mỗi bước cho biết khoảng thời gian cần.
-- Các bước **Thờ phượng** và **Câu kết** được thêm trên máy tính, nơi chọn các bài hát và câu Kinh Thánh. Chúng hiện ở đây sau khi đã đồng bộ.
+- Các bước **Thờ phượng** và **Câu Kinh Thánh để kết thúc** được thêm trên máy tính, nơi chọn các bài hát và câu Kinh Thánh. Chúng hiện ở đây sau khi đã đồng bộ.
 <!-- ios -->
 - **Thờ phượng** phát các bài hát hôm nay trong Music, kèm lý do mỗi bài phù hợp với phần đọc và lời bài hát chạy theo nhạc. Các bài bắt đầu sau một đoạn đếm ngược ngắn, hoặc chạm **Phát các bài hát**. Những bài không có trong thư viện của bạn cần gói đăng ký Apple Music. Lần đầu, hãy cho phép ứng dụng dùng Apple Music.
 <!-- /ios -->
@@ -156,7 +156,7 @@ Một từ hiển thị ý nghĩa, cách bản KJV dịch nó, các mục trong 
 - **Thờ phượng** phát các bài hát hôm nay trong Apple Music, kèm lý do mỗi bài phù hợp với phần đọc và lời bài hát chạy theo nhạc. Các bài bắt đầu sau một đoạn đếm ngược ngắn, hoặc chạm **Phát các bài hát**. Cần đăng nhập Apple Music và có gói đăng ký.
 - Lần đầu, hãy chạm **Bật quyền truy cập thông báo…** rồi bật Two-edged Sword. Quyền này chỉ được dùng để bắt đầu và theo dõi các bài hát.
 <!-- /android -->
-- **Câu kết** hiển thị phân đoạn được chọn để khép lại một ngày. Khi bật âm thanh, câu đó được đọc to, hoặc chạm **Đọc ngay**. **Hoàn thành** kết thúc Thời gian tĩnh nguyện.
+- **Câu Kinh Thánh để kết thúc** hiển thị phân đoạn được chọn để khép lại một ngày. Khi bật âm thanh, câu đó được đọc to, hoặc chạm **Đọc ngay**. **Hoàn thành** kết thúc Thời gian tĩnh nguyện.
 
 ### Các kế hoạch
 

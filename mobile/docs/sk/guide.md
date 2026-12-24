@@ -180,12 +180,12 @@ Our Daily Bread, Heartlight a tvoje vlastné webové stránky môžu byť krokom
 ## Modlitba
 
 - Uchovávaj si ľudí a veci, za ktoré sa modlíš, vo vlastných kategóriách.
-- **Nová kategória** pridá kategóriu. **Pridať zámer** do nej pridá modlitebný zámer.
-- Ťuknutím na zámer k nemu pridáš poznámku a verše, ktorými sa môžeš modliť.
-- Podržaním zámeru ho môžeš potiahnuť, kategóriu potiahneš za jej hlavičku.
+- **Nová kategória** pridá kategóriu. **Pridať modlitebný námet** do nej pridá modlitebný námet.
+- Ťuknutím na námet k nemu pridáš poznámku a verše, ktorými sa môžeš modliť.
+- Podržaním námetu ho môžeš potiahnuť, kategóriu potiahneš za jej hlavičku.
 - Ťuknutím na názov kategórie ju zbalíš. **⋯** ju premenuje, zmení jej farbu alebo ju odstráni.
 - Keď je modlitba vyslyšaná, zaškrtni krúžok. Presunie sa do časti **Vyslyšané**.
-- **Modlitba celým zoznamom** ukazuje jeden zámer naraz. Na ďalší potiahni.
+- **Modlitba celým zoznamom** ukazuje jeden námet naraz. Na ďalší potiahni.
 
 ## Knižnica
 

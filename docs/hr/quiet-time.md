@@ -63,7 +63,7 @@ Stranica plana navodi korake Tihog vremena redoslijedom kojim dolaze. Možeš do
 | Korak | Što radi |
 |---|---|
 | Molitva | Moli se redom kroz svoj molitveni popis |
-| Štovanje | Pjesme hvale ili štovanja iz tvoje knjižnice Glazbe, odabrane za današnje čitanje |
+| Štovanje | Pjesme slavljenja ili štovanja iz tvoje knjižnice Glazbe, odabrane za današnje čitanje |
 | Čitanje | Današnje čitanje iz plana: cijelo ili jedan dio |
 | Razmišljanje | Čitanje iz razmišljanja za taj dan, iz tvoje knjižnice ili s interneta |
 | Završni redak | Redak odabran da sažme dan |
@@ -88,7 +88,7 @@ Stranica plana navodi korake Tihog vremena redoslijedom kojim dolaze. Možeš do
 Dodaj korak **Štovanje** u [korake](#steps) plana. AI pomoćnik bira pjesme iz tvoje knjižnice Glazbe koje pristaju današnjim čitanjima, a kartica objašnjava svaki izbor. **Reproduciraj pjesme** ih reproducira. Inače počinju same nakon odbrojavanja.
 
 - Svaki korak Štovanje ima vlastiti broj pjesama, od 1 do 5, i reproducira različite pjesme.
-- **Vrsta pjesama** bira pjesme hvale (živahne), pjesme štovanja (sporije i tiše) ili bilo koje.
+- **Vrsta pjesama** bira pjesme slavljenja (živahne), pjesme štovanja (sporije i tiše) ili bilo koje.
 - Biraju se samo pjesme žanra Christian, Gospel, Worship, Praise, Religious, Inspirational, CCM ili Messianic.
 - Pjesma koju je Tiho vrijeme reproduciralo ne bira se ponovno 14 dana.
 - Tijekom koraka Štovanje razmaknica ili F8 pauzira pjesme, a F9 ide na sljedeću.
@@ -122,7 +122,7 @@ Prvi put macOS pita smije li aplikacija upravljati Glazbom.
 
 ## Molitva
 
-Dodaj korak **Molitva** u [korake](#steps) plana da se svaki dan moliš redom kroz svoj [molitveni popis](prayer.md): jednu po jednu nakanu, s **Dalje**, **Natrag** i **Uslišeno**. **Nastavi** na kraju nastavlja s Tihim vremenom.
+Dodaj korak **Molitva** u [korake](#steps) plana da se svaki dan moliš redom kroz svoj [molitveni popis](prayer.md): jednu po jednu molitvenu potrebu, s **Dalje**, **Natrag** i **Uslišeno**. **Nastavi** na kraju nastavlja s Tihim vremenom.
 
 ## Završni redak
 

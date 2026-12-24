@@ -8,14 +8,14 @@
 
 ## Primerjaj
 
-Primerjaj prikaže poljubno število prevodov drug ob drugem, verz za verzom.
+Primerjaj prikaže poljubno število prevodov drug ob drugem, vrstico za vrstico.
 
 - **+ Dodaj** doda prevod.
 - Začne s KJV s številkami Strong's, ASV, BSB in WEB.
 - **Poudari razlike** označi besede, ki se razlikujejo od prvega stolpca. Besede prvega stolpca so označene tam, kjer se razlikujejo od drugega.
-- **Enako kot** pod verzom pomeni, da se bere natanko tako kot v prvem stolpcu.
+- **Enako kot** pod vrstico pomeni, da se bere natanko tako kot v prvem stolpcu.
 - **Številke Strong's** jih prikaže za Biblije, ki jih imajo.
-- **Poslušaj** (⌘P ali F8) prebere prvi stolpec na glas, od verza, ki ste ga izbrali.
+- **Poslušaj** (⌘P ali F8) prebere prvi stolpec na glas, od vrstice, ki ste jo izbrali.
 - Kliknite besedo, da jo poiščete.
 - ← in → obračata stran.
 
@@ -28,13 +28,13 @@ Iskanje hkrati preišče Biblijo, vse komentarje in slovarje, vaše knjige in pr
 - Iščite natančno frazo, vse ali katero koli od besed ali samo cele besede.
 - Brez možnosti samo cele besede beseda najde tudi besede, ki se z njo začnejo: "tithe" najde "tithes" in "tithed". V komentarjih in slovarjih ne najde besed, ki jo le vsebujejo ("antithesis").
 - Vezaji znotraj besed niso pomembni: "Bethel" najde "Beth-el" v KJV, "Beth-el" pa najde "Bethel".
-- Poiščite številko Strong's, kot je `G26`, da najdete vsak verz, ki uporablja to besedo, ne glede na to, kako je prevedena.
+- Poiščite številko Strong's, kot je `G26`, da najdete vsako vrstico, ki uporablja to besedo, ne glede na to, kako je prevedena.
 
 Izberite zadetek, da ga preberete v kontekstu. Vprašaj lahko povzame, kaj pravijo zadetki.
 
 ## Študij besed
 
-Vse o eni grški ali hebrejski besedi: njen vnos v Strong's, njeni vnosi v vaših drugih leksikonih (kot je Brown-Driver-Briggs), kje se uporablja, vsak verz v kontekstu, sorodne besede in članki o njej v vaši knjižnici.
+Vse o eni grški ali hebrejski besedi: njen vnos v Strong's, njeni vnosi v vaših drugih leksikonih (kot je Brown-Driver-Briggs), kje se uporablja, vsaka vrstica v kontekstu, sorodne besede in članki o njej v vaši knjižnici.
 
 V njegovo iskalno polje vtipkajte številko Strong's, angleško besedo ("love") ali prečrkovanje ("agape").
 
@@ -42,7 +42,7 @@ V njegovo iskalno polje vtipkajte številko Strong's, angleško besedo ("love") 
 - **Angleška beseda** našteje grške in hebrejske besede, iz katerih jo KJV prevaja, najpogostejše najprej, s tem, kako pogosto. Kliknite eno, da jo preučite.
 - Dolg vnos v leksikonu pokaže svoj začetek; **Prikaži vse** pokaže preostanek.
 - **Prečrkovanje** našteje besede, ki zvenijo podobno.
-- **V kontekstu** označi besedo v vsakem verzu. Kliknite stolpec knjige, da se prikažejo samo verzi te knjige.
+- **V kontekstu** označi besedo v vsaki vrstici. Kliknite stolpec knjige, da se prikažejo samo vrstice te knjige.
 - **Sorodne besede** so besede, na katere kaže vnos.
 - **V vaši knjižnici** našteje slovarske članke, v vrstnem redu vaših slovarjev.
 - **Vprašaj** odgovarja na vprašanja o besedi ([Vprašaj](ask.md)).

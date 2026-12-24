@@ -34,7 +34,7 @@ Zgjidhni një rezultat për ta lexuar në kontekst. Pyet mund të përmbledhë �
 
 ## Studim fjale
 
-Gjithçka rreth një fjale greke ose hebraike: zëri i saj te Strong's, zërat e saj në leksikonet e tjera që keni (si Brown-Driver-Briggs), ku përdoret, çdo varg në kontekst, fjalët e lidhura dhe artikujt për të në librarinë tuaj.
+Gjithçka rreth një fjale greke ose hebraike: zëri i saj te Strong's, zërat e saj në leksikonet e tjera që keni (si Brown-Driver-Briggs), ku përdoret, çdo varg në kontekst, fjalët e lidhura dhe artikujt për të në bibliotekën tuaj.
 
 Në kutinë e kërkimit, shkruani një numër Strong's, një fjalë angleze ("love") ose një transliterim ("agape").
 
@@ -44,7 +44,7 @@ Në kutinë e kërkimit, shkruani një numër Strong's, një fjalë angleze ("lo
 - **Një transliterim** rendit fjalët që tingëllojnë si ai.
 - **Në kontekst** e shënon fjalën në çdo varg. Klikoni shiritin e një libri për të renditur vetëm vargjet e atij libri.
 - **Fjalë të lidhura** janë fjalët te të cilat të çon zëri.
-- **Në librarinë tuaj** rendit artikujt e fjalorëve, sipas rendit të fjalorëve tuaj.
+- **Në bibliotekën tuaj** rendit artikujt e fjalorëve, sipas rendit të fjalorëve tuaj.
 - **Pyet** u përgjigjet pyetjeve për fjalën ([Pyet](ask.md)).
 
 Globi pranë një numri Strong's hap faqen e asaj fjale në Blue Letter Bible: audio nga folës vendas, etimologjia dhe çdo zë fjalori. E njëjta lidhje gjendet te karta e fjalës që hapet kur klikoni një fjalë gjatë leximit.

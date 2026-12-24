@@ -62,7 +62,7 @@ Pagina unui plan enumeră pașii Timpului de liniște în ordinea în care vin. 
 
 | Pas | Ce face |
 |---|---|
-| Rugăciune | Rugăciune pentru fiecare punct din lista de rugăciune |
+| Rugăciune | Rugăciune pentru fiecare motiv din lista de rugăciune |
 | Închinare | Cântece de laudă sau de închinare din biblioteca Music, alese pentru citirea de azi |
 | Citire | Citirea de azi din plan: toată sau o parte |
 | Meditațiune | Citirea zilei dintr-o meditațiune, din biblioteca dumneavoastră sau online |
@@ -122,7 +122,7 @@ Prima dată, macOS întreabă dacă aplicația poate controla Music.
 
 ## Rugăciune
 
-Adăugați un pas **Rugăciune** la [pașii](#steps) unui plan pentru a vă ruga în fiecare zi pentru [lista de rugăciune](prayer.md): câte un punct, cu **Următorul**, **Înapoi** și **Cu răspuns**. **Continuă** de la sfârșit merge mai departe cu Timpul de liniște.
+Adăugați un pas **Rugăciune** la [pașii](#steps) unui plan pentru a vă ruga în fiecare zi pentru [lista de rugăciune](prayer.md): câte un motiv pe rând, cu **Următorul**, **Înapoi** și **Cu răspuns**. **Continuă** de la sfârșit merge mai departe cu Timpul de liniște.
 
 ## Versetul de încheiere
 

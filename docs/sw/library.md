@@ -63,8 +63,8 @@ Programu inakuja na hizi, kwa hiyo inafanya kazi bila kusakinisha kitu kingine c
 | Webster's Bible (1833) | eBible.org |
 | Revised Version (RV, 1885) | eBible.org |
 | Weymouth New Testament (1912) | CrossWire |
-| Septuaginta ya Kiingereza ya Brenton (1844), pamoja na Vitabu vya Nyongeza | eBible.org |
-| Septuaginta ya Kigiriki ya Brenton (1844), pamoja na Vitabu vya Nyongeza | eBible.org |
+| Septuaginta ya Kiingereza ya Brenton (1844), pamoja na Apokrifa | eBible.org |
+| Septuaginta ya Kigiriki ya Brenton (1844), pamoja na Apokrifa | eBible.org |
 | Biblia ya Tyndale (1526–1534) | CrossWire, kutoka Wikisource |
 | Geneva Bible (1599) | CrossWire |
 | Douay-Rheims Bible (marekebisho ya Challoner) | CrossWire |
@@ -77,7 +77,7 @@ Programu inakuja na hizi, kwa hiyo inafanya kazi bila kusakinisha kitu kingine c
 | Targum Pseudo-Jonathan (Kiaramu) | Sefaria, kutoka Torat Emet |
 | Targum Pseudo-Jonathan (Kiingereza): tafsiri ya Etheridge (1862) | Sefaria; mstari mmoja kutoka Community Translation yake (CC0) |
 | Targum+ na Ps-Jon+: Targum ya Kiaramu na Targum Pseudo-Jonathan neno kwa neno, pamoja na nambari za Strong na Kiingereza. **Kwa matumizi yasiyo ya kibiashara pekee** (CC BY-NC) | Kiingereza na nambari kutoka WLC+ (STEPBible, CC BY) pale neno linapolingana na Kiebrania, vinginevyo kutoka kamusi ya Jastrow (nakala ya kidijitali ya Sefaria, CC BY-NC) |
-| LXX-Brenton+: Septuaginta ya Kigiriki neno kwa neno, pamoja na Vitabu vya Nyongeza, nambari za Strong na Kiingereza | GLAUx (CC BY-SA), STEPBible (CC BY) |
+| LXX-Brenton+: Septuaginta ya Kigiriki neno kwa neno, pamoja na Apokrifa, nambari za Strong na Kiingereza | GLAUx (CC BY-SA), STEPBible (CC BY) |
 | Vulg-C+: Vulgata ya Clementine neno kwa neno, pamoja na nambari za Strong na Kiingereza. **Kwa matumizi yasiyo ya kibiashara pekee** (CC BY-NC-SA) | Kiweka lebo cha Stanza, kilichofunzwa kwa PROIEL treebank (CC BY-NC-SA); Whitaker's WORDS; nambari kutoka WLC+, Byz+ na LXX-Brenton+ |
 | Peshitta+: Peshitta ya Kisiria neno kwa neno, Kiingereza chake na nambari za Strong kutoka Kigiriki | Byz+ na STEPBible (CC BY), tafsiri za Murdock na Etheridge |
 | Greek NT: Byzantine Majority Text (Byz, 2018) | Robinson na Pierpont |

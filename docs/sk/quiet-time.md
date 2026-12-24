@@ -68,7 +68,7 @@ Stránka plánu uvádza kroky Tichého času v poradí, v akom idú. Môžeš pr
 | Pobožnosť | Čítanie pobožnosti na daný deň, z tvojej knižnice alebo online |
 | Záverečný verš | Verš vybraný tak, aby zhrnul celý deň |
 | Obľúbená pasáž | Rovnaká pasáž každý deň |
-| Buď ticho | Tichá chvíľa na 1 až 10 minút, ktorú ukončí zvonček |
+| Stíšenie | Tichá chvíľa na 1 až 10 minút, ktorú ukončí zvonček |
 
 - **Pridať krok** vloží nový krok za vybraný.
 - Krok presunieš potiahnutím za úchyt. Keď je úchyt vybraný, presúvajú ho aj ↑ a ↓.
@@ -122,7 +122,7 @@ Pri prvom raze sa macOS opýta, či aplikácia smie ovládať Hudbu.
 
 ## Modlitba
 
-Pridaj do [krokov](#steps) plánu krok **Modlitba** a každý deň sa modli celým svojím [modlitebným zoznamom](prayer.md): jeden zámer za druhým, s **Ďalej**, **Späť** a **Vyslyšané**. **Ďalej** na konci pokračuje v Tichom čase.
+Pridaj do [krokov](#steps) plánu krok **Modlitba** a každý deň sa modli celým svojím [modlitebným zoznamom](prayer.md): jeden námet za druhým, s **Ďalej**, **Späť** a **Vyslyšané**. **Ďalej** na konci pokračuje v Tichom čase.
 
 ## Záverečný verš
 

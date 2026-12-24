@@ -1,7 +1,7 @@
 {
  "module": "esv",
  "base": "kjv",
- "updated": "2026-09-27",
+ "updated": "2026-12-24",
  "records": [
   {
    "book": 1,
@@ -1791,7 +1791,7 @@
    "verse": 10,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed as not original, with Mark 16:9–20",
+   "change": "Bracketed, with Mark 16:9–20",
    "note": "The ESV keeps the text but encloses Mark 16:9–20 in double brackets, marking it as absent from the earliest manuscripts (Sinaiticus and Vaticanus end at 16:8); it is in the great majority of manuscripts and the Textus Receptus."
   },
   {
@@ -1800,7 +1800,7 @@
    "verse": 11,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed as not original, with Mark 16:9–20",
+   "change": "Bracketed, with Mark 16:9–20",
    "note": "Part of the longer ending the ESV encloses in double brackets, since Sinaiticus and Vaticanus end at 16:8; the majority of manuscripts and the Textus Receptus include it."
   },
   {
@@ -1809,7 +1809,7 @@
    "verse": 12,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed as not original, with Mark 16:9–20",
+   "change": "Bracketed, with Mark 16:9–20",
    "note": "Part of the longer ending the ESV encloses in double brackets, since Sinaiticus and Vaticanus end at 16:8. The appearance to two disciples is also told in Luke 24:13–35."
   },
   {
@@ -1818,7 +1818,7 @@
    "verse": 13,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed as not original, with Mark 16:9–20",
+   "change": "Bracketed, with Mark 16:9–20",
    "note": "Part of the longer ending the ESV encloses in double brackets, since Sinaiticus and Vaticanus end at 16:8; the majority of manuscripts and the Textus Receptus include it."
   },
   {
@@ -1827,7 +1827,7 @@
    "verse": 14,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed as not original, with Mark 16:9–20",
+   "change": "Bracketed, with Mark 16:9–20",
    "note": "Part of the longer ending the ESV encloses in double brackets, since Sinaiticus and Vaticanus end at 16:8. Jesus' appearance to the eleven is also told in Luke 24:36–43 and John 20:19–29."
   },
   {
@@ -1836,7 +1836,7 @@
    "verse": 15,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed as not original, with Mark 16:9–20",
+   "change": "Bracketed, with Mark 16:9–20",
    "note": "Part of the longer ending the ESV encloses in double brackets, since Sinaiticus and Vaticanus end at 16:8. The commission to preach to all nations is also in Matthew 28:19–20 and Luke 24:47."
   },
   {
@@ -1845,7 +1845,7 @@
    "verse": 16,
    "kind": "salvation",
    "weight": "major",
-   "change": "Bracketed as not original, with Mark 16:9–20",
+   "change": "Bracketed, with Mark 16:9–20",
    "note": "Part of the longer ending the ESV encloses in double brackets, since Sinaiticus and Vaticanus end at 16:8. Salvation by believing and condemnation for unbelief are also stated in John 3:18, 36."
   },
   {
@@ -1854,8 +1854,8 @@
    "verse": 17,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed as not original, with Mark 16:9–20",
-   "note": "Part of the longer ending the ESV encloses in double brackets, since Sinaiticus and Vaticanus end at 16:8; the majority of manuscripts and the Textus Receptus include it."
+   "change": "Bracketed, with Mark 16:9–20",
+   "note": "Part of the longer ending the ESV encloses in double brackets, since Sinaiticus and Vaticanus end at 16:8; the majority of manuscripts and the Textus Receptus include it. Casting out demons and speaking in tongues are also in Acts 16:18 and 2:4."
   },
   {
    "book": 41,
@@ -1863,8 +1863,8 @@
    "verse": 18,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed as not original, with Mark 16:9–20",
-   "note": "Part of the longer ending the ESV encloses in double brackets, since Sinaiticus and Vaticanus end at 16:8; the majority of manuscripts and the Textus Receptus include it."
+   "change": "Bracketed, with Mark 16:9–20",
+   "note": "Part of the longer ending the ESV encloses in double brackets, since Sinaiticus and Vaticanus end at 16:8; the majority of manuscripts and the Textus Receptus include it. Paul unharmed by a snake and healing by the laying on of hands are also in Acts 28:3-8."
   },
   {
    "book": 41,
@@ -1872,7 +1872,7 @@
    "verse": 19,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed as not original, with Mark 16:9–20",
+   "change": "Bracketed, with Mark 16:9–20",
    "note": "Part of the longer ending the ESV encloses in double brackets, since Sinaiticus and Vaticanus end at 16:8 (it also reads \"the Lord Jesus\" with some manuscripts). The ascension is also told in Luke 24:51 and Acts 1:9."
   },
   {
@@ -2466,7 +2466,7 @@
    "verse": 53,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed as not original, with John 7:53–8:11",
+   "change": "Bracketed, with John 7:53–8:11",
    "note": "The ESV encloses the account of the woman taken in adultery in double brackets, marking it as absent from the earliest manuscripts (P66, P75, Sinaiticus, Vaticanus); it is in D, the Byzantine majority and the Textus Receptus."
   },
   {
@@ -2475,7 +2475,7 @@
    "verse": 1,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed as not original, with John 7:53–8:11",
+   "change": "Bracketed, with John 7:53–8:11",
    "note": "Part of the passage the ESV encloses in double brackets, as absent from P66, P75, Sinaiticus and Vaticanus; it is in D, the Byzantine majority and the Textus Receptus."
   },
   {
@@ -2484,7 +2484,7 @@
    "verse": 2,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed as not original, with John 7:53–8:11",
+   "change": "Bracketed, with John 7:53–8:11",
    "note": "Part of the passage the ESV encloses in double brackets, as absent from P66, P75, Sinaiticus and Vaticanus; it is in D, the Byzantine majority and the Textus Receptus."
   },
   {
@@ -2493,7 +2493,7 @@
    "verse": 3,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed as not original, with John 7:53–8:11",
+   "change": "Bracketed, with John 7:53–8:11",
    "note": "Part of the passage the ESV encloses in double brackets, as absent from P66, P75, Sinaiticus and Vaticanus; it is in D, the Byzantine majority and the Textus Receptus."
   },
   {
@@ -2502,7 +2502,7 @@
    "verse": 4,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed as not original, with John 7:53–8:11",
+   "change": "Bracketed, with John 7:53–8:11",
    "note": "Part of the passage the ESV encloses in double brackets, as absent from P66, P75, Sinaiticus and Vaticanus; it is in D, the Byzantine majority and the Textus Receptus."
   },
   {
@@ -2511,7 +2511,7 @@
    "verse": 5,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed as not original, with John 7:53–8:11",
+   "change": "Bracketed, with John 7:53–8:11",
    "note": "Part of the passage the ESV encloses in double brackets, as absent from P66, P75, Sinaiticus and Vaticanus; it is in D, the Byzantine majority and the Textus Receptus."
   },
   {
@@ -2520,7 +2520,7 @@
    "verse": 6,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed as not original; omits \"as though he heard them not\"",
+   "change": "Bracketed; omits \"as though he heard them not\"",
    "note": "Part of the passage the ESV encloses in double brackets, as absent from P66, P75, Sinaiticus and Vaticanus. The closing phrase is in some later manuscripts behind the Textus Receptus but not in most copies of the passage."
   },
   {
@@ -2529,7 +2529,7 @@
    "verse": 7,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed as not original, with John 7:53–8:11",
+   "change": "Bracketed, with John 7:53–8:11",
    "note": "Part of the passage the ESV encloses in double brackets, as absent from P66, P75, Sinaiticus and Vaticanus; it is in D, the Byzantine majority and the Textus Receptus."
   },
   {
@@ -2538,7 +2538,7 @@
    "verse": 8,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed as not original, with John 7:53–8:11",
+   "change": "Bracketed, with John 7:53–8:11",
    "note": "Part of the passage the ESV encloses in double brackets, as absent from P66, P75, Sinaiticus and Vaticanus; it is in D, the Byzantine majority and the Textus Receptus."
   },
   {
@@ -2547,7 +2547,7 @@
    "verse": 9,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed as not original; omits \"convicted by their own conscience\"",
+   "change": "Bracketed; omits \"convicted by their own conscience\"",
    "note": "Part of the passage the ESV encloses in double brackets, as absent from P66, P75, Sinaiticus and Vaticanus. The phrase about conscience is in the Textus Receptus and some manuscripts but not in D or most copies of the passage."
   },
   {
@@ -2565,7 +2565,7 @@
    "verse": 11,
    "kind": "omission",
    "weight": "major",
-   "change": "Bracketed as not original, with John 7:53–8:11",
+   "change": "Bracketed, with John 7:53–8:11",
    "note": "Part of the passage the ESV encloses in double brackets, as absent from P66, P75, Sinaiticus and Vaticanus; it is in D, the Byzantine majority and the Textus Receptus."
   },
   {

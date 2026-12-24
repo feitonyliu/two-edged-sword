@@ -5,7 +5,7 @@
 <sub>[Tính năng](features.md) › Thời gian tĩnh nguyện</sub>
 
 <!-- github -->
-**Mục lục:** [Kế hoạch](#plans) · [Các bước](#steps) · [Nhạc thờ phượng](#worship-music) · [Cầu nguyện](#prayer) · [Câu kết](#closing-verse) · [Phân đoạn yêu thích](#favourite-passage) · [Nhắc nhở mỗi ngày](#daily-reminder) · [Thanh menu](#menu-bar)
+**Mục lục:** [Kế hoạch](#plans) · [Các bước](#steps) · [Nhạc thờ phượng](#worship-music) · [Cầu nguyện](#prayer) · [Câu Kinh Thánh để kết thúc](#closing-verse) · [Phân đoạn yêu thích](#favourite-passage) · [Nhắc nhở mỗi ngày](#daily-reminder) · [Thanh menu](#menu-bar)
 <!-- /github -->
 
 ## Kế hoạch
@@ -66,7 +66,7 @@ Trang của một kế hoạch liệt kê các bước của Thời gian tĩnh n
 | Thờ phượng | Các bài hát ngợi khen hoặc thờ phượng từ thư viện Music của bạn, được chọn cho phần đọc hôm nay |
 | Phần đọc | Phần đọc hôm nay trong kế hoạch: tất cả, hoặc một phần |
 | Bài suy nguyện | Phần đọc trong ngày của một bài suy nguyện, từ thư viện của bạn hoặc trực tuyến |
-| Câu kết | Một câu Kinh Thánh được chọn để tóm kết cả ngày |
+| Câu Kinh Thánh để kết thúc | Một câu Kinh Thánh được chọn để tóm kết cả ngày |
 | Phân đoạn yêu thích | Cùng một phân đoạn mỗi ngày |
 | Hãy tĩnh lặng | Một khoảng lặng từ 1 đến 10 phút, kết thúc bằng tiếng chuông |
 
@@ -77,7 +77,7 @@ Trang của một kế hoạch liệt kê các bước của Thời gian tĩnh n
 - **Bắt đầu từ…** thay các bước bằng một thứ tự có sẵn.
 - **Tổng thời gian**, dưới các bước, là thời gian ước tính của Thời gian tĩnh nguyện.
 - Một bước Phần đọc có thể chỉ là một phần của ngày, để có thể đặt bài hát hoặc cầu nguyện xen giữa các phần đọc. Những phần không thuộc bước Phần đọc nào sẽ được đọc sau bước cuối cùng.
-- Thờ phượng và Câu kết chọn dựa trên phần đọc trong ngày: nếu không có bước Phần đọc, chúng sẽ báo như vậy.
+- “Thờ phượng” và “Câu Kinh Thánh để kết thúc” chọn dựa trên phần đọc trong ngày: nếu không có bước Phần đọc, chúng sẽ báo như vậy.
 - Bước Cầu nguyện bị bỏ qua khi danh sách cầu nguyện của bạn còn trống.
 - Các bước được lưu cùng kế hoạch, và được đồng bộ sang ứng dụng điện thoại cùng với kế hoạch.
 
@@ -124,9 +124,9 @@ Lần đầu tiên, macOS sẽ hỏi liệu ứng dụng có được điều kh
 
 Thêm một bước **Cầu nguyện** vào [các bước](#steps) của kế hoạch để mỗi ngày cầu nguyện hết [danh sách cầu nguyện](prayer.md) của bạn: từng điều một, với **Tiếp theo**, **Quay lại** và **Đã được đáp lời**. **Tiếp tục** ở cuối sẽ tiếp tục Thời gian tĩnh nguyện.
 
-## Câu kết
+## Câu Kinh Thánh để kết thúc
 
-Thêm một bước **Câu kết** vào [các bước](#steps) của kế hoạch. Đó là một câu hoặc phân đoạn ngắn, do trợ lý AI chọn để tóm kết những gì phần đọc trong ngày đã dạy.
+Thêm một bước **Câu Kinh Thánh để kết thúc** vào [các bước](#steps) của kế hoạch. Đó là một câu hoặc phân đoạn ngắn, do trợ lý AI chọn để tóm kết những gì phần đọc trong ngày đã dạy.
 
 - Phân đoạn mở trong trình đọc Kinh Thánh, được tô sáng, kèm một thẻ cho biết nó tóm kết cả ngày như thế nào.
 - Khi có âm thanh, phân đoạn được đọc to sau một lần đếm ngược. **Đọc ngay** bỏ qua thời gian chờ.

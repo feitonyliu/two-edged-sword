@@ -131,7 +131,7 @@ Bættu **Lokavers**-skrefi við [skref](#steps) áætlunar. Það er vers eða s
 - Textinn opnast í Biblíulesaranum, auðkenndur, með spjaldi sem segir hvernig hann dregur daginn saman.
 - Með hljóði er hann lesinn upphátt eftir niðurtalningu. **Lesa núna** sleppir biðinni.
 - Sem síðasta skref helst hann opinn þegar honum er lokið, og **Ljúka** lýkur kyrrðartímanum.
-- Án gervigreindaraðstoðar lýkur blessunin í 4. Mósebók 6:24–26 í staðinn.
+- Án gervigreindaraðstoðar er endað á blessuninni í 4. Mósebók 6:24–26 í staðinn.
 - Samstilltur sími eða spjaldtölva sýnir sama lokavers.
 
 ## Uppáhaldstexti

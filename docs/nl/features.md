@@ -17,7 +17,7 @@ Een app voor bijbelstudie op macOS en Windows, om bijbels, commentaren, woordenb
 | [Vertalingen en handschriften](manuscripts.md) | Verschillen met de KJV, Grieks en Hebreeuws, Geschiedenis van de KJV, de Targums en de Talmud |
 | [Dagboek](journal.md) | Items gekoppeld aan versen, gelijk gehouden met Markdown-notitieapps zoals [Brainstead](https://brainstead.davies.co.za/), en afgedrukt als pdf |
 | [Stille tijd](quiet-time.md) | Leesplannen, aanbiddingsmuziek, de herinnering, de menubalk |
-| [Gebed](prayer.md) | Uw gebedslijst: categorieën, gebedspunten, verhoorde gebeden, alles afbidden |
+| [Gebed](prayer.md) | Uw gebedslijst: categorieën, gebedspunten, verhoorde gebeden, voor alles bidden |
 | [Vragen](ask.md) | De AI-assistent en wat die verstuurt |
 | [Bibliotheek](library.md) | Uw modules, en meer toevoegen en bouwen |
 

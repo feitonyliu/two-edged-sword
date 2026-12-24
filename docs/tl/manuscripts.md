@@ -25,7 +25,7 @@ Ipinapakita ng mga Bibliyang salita-por-salita ang bawat orihinal na salita sa i
 - Itapat ang mouse sa isang salita para sa grammar nito, o sa isang numero para sa entry nito sa diksyunaryo. I-click ang isang salita para hanapin ito.
 - Ang mga Bibliyang Griyego at Hebreo na walang sariling Ingles ay binibigyan ng pinakakaraniwang salin ng KJV sa bawat salita. I-off ito sa Mga Setting › Itsura.
 - Binabasa ang Hebreo at Siriaco mula kanan pakaliwa.
-- Built-in: Byz+ (Bagong Tipan sa Griyego), WLC+, Ginsburg+ at MAM+ (Hebreo), LXX-Brenton+ (ang Septuagint, kasama ang Mga Deuterokanoniko), Vulg-C+ (ang Vulgate sa Latin) at Peshitta+ (ang Bagong Tipan sa Siriaco).
+- Built-in: Byz+ (Bagong Tipan sa Griyego), WLC+, Ginsburg+ at MAM+ (Hebreo), LXX-Brenton+ (ang Septuagint, kasama ang Apokripa), Vulg-C+ (ang Vulgate sa Latin) at Peshitta+ (ang Bagong Tipan sa Siriaco).
 - Sa Vulg-C+ at Peshitta+, ang numero ng Strong's ng isang salita ay ang salitang Hebreo o Griyego na isinasalin nito, kaya binubuksan nito ang entry ng salitang iyon. Ang Ingles ng Peshitta+ ay ang sa Griyego, o kina Murdock at Etheridge kung saan hindi tugma ang Griyego; itapat ang mouse sa isang salita para makita kung alin.
 
 ### Mga pagbasa ng ibang edisyon

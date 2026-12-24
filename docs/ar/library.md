@@ -63,8 +63,8 @@
 | Webster's Bible (1833) | eBible.org |
 | Revised Version (RV، 1885) | eBible.org |
 | Weymouth New Testament (1912) | CrossWire |
-| Brenton's English Septuagint (1844)، مع الأسفار القانونية الثانية | eBible.org |
-| Brenton's Greek Septuagint (1844)، مع الأسفار القانونية الثانية | eBible.org |
+| Brenton's English Septuagint (1844)، مع الأبوكريفا | eBible.org |
+| Brenton's Greek Septuagint (1844)، مع الأبوكريفا | eBible.org |
 | Tyndale's Bible (1526–1534) | CrossWire، من ويكي مصدر |
 | Geneva Bible (1599) | CrossWire |
 | Douay-Rheims Bible (تنقيح Challoner) | CrossWire |
@@ -77,7 +77,7 @@
 | ترجوم يوناثان المنحول (بالآرامية) | Sefaria، من Torat Emet |
 | ترجوم يوناثان المنحول (بالإنجليزية): ترجمة Etheridge (1862) | Sefaria؛ وآية من Community Translation الخاصة به (CC0) |
 | Targum+ وPs-Jon+: الترجوم الآرامي وترجوم يوناثان المنحول كلمةً كلمة، مع أرقام Strong والإنجليزية. **للاستخدام غير التجاري فقط** (CC BY-NC) | الإنجليزية والأرقام من WLC+ (STEPBible، CC BY) حيث تقابل الكلمة العبرية، وإلا فمن قاموس Jastrow (رقمنة Sefaria، CC BY-NC) |
-| LXX-Brenton+: السبعينية اليونانية كلمةً كلمة، مع الأسفار القانونية الثانية وأرقام Strong والإنجليزية | GLAUx (CC BY-SA)، وSTEPBible (CC BY) |
+| LXX-Brenton+: السبعينية اليونانية كلمةً كلمة، مع الأبوكريفا وأرقام Strong والإنجليزية | GLAUx (CC BY-SA)، وSTEPBible (CC BY) |
 | Vulg-C+: الفولجاتا الكليمنتية كلمةً كلمة، مع أرقام Strong والإنجليزية. **للاستخدام غير التجاري فقط** (CC BY-NC-SA) | أداة الوسم Stanza، المدرَّبة على شجرة PROIEL النحوية (CC BY-NC-SA)؛ وWhitaker's WORDS؛ والأرقام من WLC+ وByz+ وLXX-Brenton+ |
 | Peshitta+: البشيطا السريانية كلمةً كلمة، وإنجليزيتها وأرقام Strong فيها من اليونانية | Byz+ وSTEPBible (CC BY)، وترجمتا Murdock وEtheridge |
 | Greek NT: Byzantine Majority Text (Byz، 2018) | Robinson وPierpont |

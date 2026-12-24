@@ -236,11 +236,11 @@ Váš modlitební seznam, ve vlastních kategoriích. Více v části [Modlitba]
 
 [Otevřít Modlitbu](app:prayer)
 
-**Nová kategorie** přidá kategorii; **Přidat záměr** do ní přidá modlitební záměr. Když je záměr vyslyšen, zaškrtněte ho.
+**Nová kategorie** přidá kategorii; **Přidat modlitební námět** do ní přidá modlitební námět. Když je modlitba vyslyšena, námět zaškrtněte.
 
 ### Modlitba za vše
 
-**Modlit se vše** ukazuje záměry jeden po druhém, abyste se mohli postupně modlit za každý z nich.
+**Modlit se vše** ukazuje náměty jeden po druhém, abyste se mohli postupně modlit za každý z nich.
 
 ## Otázky k Písmu
 

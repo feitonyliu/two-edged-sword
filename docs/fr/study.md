@@ -21,7 +21,7 @@ Comparer affiche autant de traductions que vous voulez côte à côte, verset pa
 
 ## Rechercher
 
-Rechercher parcourt en une fois une Bible, tous les commentaires et dictionnaires, vos livres et dévotions, et votre journal.
+Rechercher parcourt en une fois une Bible, tous les commentaires et dictionnaires, vos livres et méditations, et votre journal.
 
 - **Rechercher dans** liste Tout, la Bible, les commentaires, les dictionnaires, les livres et votre journal, avec le nombre de résultats de chacun. Cliquez sur l'un d'eux pour ne voir que ceux-là.
 - Restreignez la recherche à une partie de la Bible, comme les Évangiles ou les Épîtres.

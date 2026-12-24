@@ -95,7 +95,7 @@ Klike sou yon vèsè (pa sou yon mo) pou chwazi l. Panèl etid la adwat montre s
 
 ### Onglè panèl etid la
 
-- **Kòmantè**: chak kòmantè sou vèsè a, epi referans kwa li yo.
+- **Kòmantè**: chak kòmantè sou vèsè a, epi referans kwaze li yo.
 - **Diksyonè**: chèche yon mo oswa yon non nan tout diksyonè ou yo an menm tan.
 - **Nòt**: antre jounal ou sou vèsè a.
 - **Kat**: kat kote vèsè a nonmen yo.
@@ -203,7 +203,7 @@ Chwazi yon plan, tankou Bib la nan yon ane, oswa **Fè yon plan…** pa ou.
 
 ### Òganize Tan kalm ou
 
-**Ajoute yon etap** ajoute lapriyè, chante adorasyon, yon lekti, yon devosyonèl, yon vèsè fèmti, yon pasaj prefere oswa yon poz pou rete trankil. Trennen yon etap pou deplase l.
+**Ajoute yon etap** ajoute lapriyè, chante adorasyon, yon lekti, yon devosyonèl, yon dènye vèsè, yon pasaj prefere oswa yon poz pou rete trankil. Trennen yon etap pou deplase l.
 
 ### Li chak jou
 
@@ -236,11 +236,11 @@ Lis lapriyè ou, nan kategori pa ou. [Lapriyè](prayer.md) gen plis.
 
 [Louvri Lapriyè](app:prayer)
 
-**Nouvo kategori** ajoute youn; **Ajoute yon pwen** ajoute yon pwen lapriyè ladan l. Koche yon pwen lè li jwenn repons.
+**Nouvo kategori** ajoute youn; **Ajoute yon sijè lapriyè** ajoute yon sijè lapriyè ladan l. Koche yon sijè lè li jwenn repons.
 
 ### Priye youn apre lòt
 
-**Priye youn apre lòt** montre pwen yo youn pa youn, pou ou ka priye pou chak youn apre lòt.
+**Priye youn apre lòt** montre sijè yo youn pa youn, pou ou ka priye pou chak youn apre lòt.
 
 ## Poze kesyon sou Ekriti yo
 

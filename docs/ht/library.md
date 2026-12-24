@@ -53,7 +53,7 @@ Aplikasyon an vini ak modil sa yo, kidonk li mache san ou pa bezwen enstale anye
 | King James Version ak nimewo Strong (KJV+) | eBible.org ak CrossWire |
 | Strong's Hebrew and Greek Dictionaries | Open Scriptures |
 | King James Concordance (KJC) | Konte apati KJV+ |
-| Treasury of Scripture Knowledge (TSK), referans kwa yo | CrossWire |
+| Treasury of Scripture Knowledge (TSK), referans kwaze yo | CrossWire |
 | Matthew Henry's Commentary on the Whole Bible | CrossWire, soti nan Christian Classics Ethereal Library |
 | Easton's Bible Dictionary | CrossWire, soti nan Christian Classics Ethereal Library |
 | American Standard Version (ASV, 1901) | eBible.org |

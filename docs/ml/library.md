@@ -75,7 +75,7 @@ Windows-ൽ, ആപ്പ് ബൈബിളുകളും പുസ്തക�
 | Miqra according to the Masorah (MAM): Aleppo Codex-ന്റെ എബ്രായ പഴയ നിയമം, വാക്കുവാക്കായ MAM+-ഉം | Hebrew Wikisource (CC BY-SA); MAM+-ന്റെ ഇംഗ്ലീഷ് WLC+-ൽനിന്ന് |
 | Targum (അരാമ്യ): തോറയെക്കുറിച്ച് Onkelos, പ്രവാചകന്മാരെക്കുറിച്ച് Jonathan, എഴുത്തുകളുടെ തർഗൂമുകൾ | Sefaria: Torat Emet-ന്റെ Onkelos, Mikraot Gedolot, Wikisource-ന്റെ ദിനവൃത്താന്തങ്ങൾ |
 | Targum Pseudo-Jonathan (അരാമ്യ) | Sefaria, Torat Emet-ൽനിന്ന് |
-| Targum Pseudo-Jonathan (ഇംഗ്ലീഷ്): Etheridge-ന്റെ വിവർത്തനം (1862) | Sefaria; അതിന്റെ Community Translation-ൽനിന്ന് ഒരു വചനം (CC0) |
+| Targum Pseudo-Jonathan (ഇംഗ്ലീഷ്): Etheridge-ന്റെ വിവർത്തനം (1862) | Sefaria; അതിന്റെ Community Translation-ൽനിന്ന് ഒരു വാക്യം (CC0) |
 | Targum+, Ps-Jon+: അരാമ്യ തർഗൂമും Targum Pseudo-Jonathan-ഉം വാക്കുവാക്കായി, Strong's നമ്പറുകളും ഇംഗ്ലീഷും സഹിതം. **Non-commercial use only** (വാണിജ്യേതര ഉപയോഗത്തിന് മാത്രം, CC BY-NC) | ഒരു വാക്ക് എബ്രായവുമായി ജോടി ചേരുന്നിടത്ത് ഇംഗ്ലീഷും നമ്പറുകളും WLC+-ൽനിന്ന് (STEPBible, CC BY), അല്ലാത്തിടത്ത് Jastrow-ന്റെ നിഘണ്ടുവിൽനിന്ന് (Sefaria-യുടെ ഡിജിറ്റൽ പതിപ്പ്, CC BY-NC) |
 | LXX-Brenton+: ഗ്രീക്ക് സെപ്റ്റുവജിന്റ് വാക്കുവാക്കായി, അപ്പോക്രിഫയും Strong's നമ്പറുകളും ഇംഗ്ലീഷും സഹിതം | GLAUx (CC BY-SA), STEPBible (CC BY) |
 | Vulg-C+: Clementine Vulgate വാക്കുവാക്കായി, Strong's നമ്പറുകളും ഇംഗ്ലീഷും സഹിതം. **Non-commercial use only** (വാണിജ്യേതര ഉപയോഗത്തിന് മാത്രം, CC BY-NC-SA) | PROIEL treebank-ൽ (CC BY-NC-SA) പരിശീലിപ്പിച്ച Stanza-യുടെ ടാഗർ; Whitaker's WORDS; നമ്പറുകൾ WLC+, Byz+, LXX-Brenton+ എന്നിവയിൽനിന്ന് |
@@ -99,7 +99,7 @@ Windows-ൽ, ആപ്പ് ബൈബിളുകളും പുസ്തക�
 | International Standard Bible Encyclopedia (ISBE) | CrossWire |
 | Torrey's Topical Textbook | CrossWire |
 | Hitchcock's Bible Names | CrossWire, Christian Classics Ethereal Library-ൽനിന്ന് |
-| Bible Places: ഓരോ സ്ഥലവും എവിടെയാണ്, അതിന്റെ പേര് പറയുന്ന വചനങ്ങൾ | OpenBible.info (CC BY) |
+| Bible Places: ഓരോ സ്ഥലവും എവിടെയാണ്, അതിന്റെ പേര് പറയുന്ന വാക്യങ്ങൾ | OpenBible.info (CC BY) |
 | Webster's Dictionary (1828) | CrossWire, Akai Tsurugi-യുടെ പതിപ്പ് (CC BY-SA) |
 | Brown-Driver-Briggs Hebrew Lexicon (BDB), സംക്ഷേപിക്കാത്തത് | Eliran Wong-ന്റെ പതിപ്പ് |
 | Abbott-Smith's Manual Greek Lexicon | CrossWire |
@@ -154,7 +154,7 @@ Windows-നുള്ള e-Sword-ന്റെ ഫോർമാറ്റുകൾ (
 
 ## മൊഡ്യൂളുകൾ നിർമ്മിക്കൽ
 
-ചില പാഠങ്ങൾ e-Sword ഡൗൺലോഡുകളല്ല. ആപ്പിന്റെ സോഴ്സ് കോഡിലെ (ആപ്പിലല്ല) സ്ക്രിപ്റ്റുകൾ സൗജന്യ ഉറവിടങ്ങളിൽനിന്ന് അവ നിർമ്മിക്കുന്നു. അവയ്ക്ക് Mac-ലോ Windows-ലോ Python 3 വേണം. നിർമ്മിച്ച മൊഡ്യൂൾ നിങ്ങളുടെ മൊഡ്യൂൾ ഫോൾഡറിൽ ഇട്ടാൽ **വീണ്ടും സ്കാൻ ചെയ്യുക**-ക്കു ശേഷം അത് കാണിക്കും. അവയുടെ വചനങ്ങൾ KJV-യുടേതുപോലെ നമ്പർ ചെയ്തിരിക്കുന്നു, അതിനാൽ താരതമ്യത്തിൽ അവ അതിനരികിൽ ഒത്തുനിൽക്കും.
+ചില പാഠങ്ങൾ e-Sword ഡൗൺലോഡുകളല്ല. ആപ്പിന്റെ സോഴ്സ് കോഡിലെ (ആപ്പിലല്ല) സ്ക്രിപ്റ്റുകൾ സൗജന്യ ഉറവിടങ്ങളിൽനിന്ന് അവ നിർമ്മിക്കുന്നു. അവയ്ക്ക് Mac-ലോ Windows-ലോ Python 3 വേണം. നിർമ്മിച്ച മൊഡ്യൂൾ നിങ്ങളുടെ മൊഡ്യൂൾ ഫോൾഡറിൽ ഇട്ടാൽ **വീണ്ടും സ്കാൻ ചെയ്യുക**-ക്കു ശേഷം അത് കാണിക്കും. അവയുടെ വാക്യങ്ങൾ KJV-യുടേതുപോലെ നമ്പർ ചെയ്തിരിക്കുന്നു, അതിനാൽ താരതമ്യത്തിൽ അവ അതിനരികിൽ ഒത്തുനിൽക്കും.
 
 | പാഠം | ഉറവിടം |
 |---|---|
@@ -180,7 +180,7 @@ Windows-നുള്ള e-Sword-ന്റെ ഫോർമാറ്റുകൾ (
 
 **ഭാഷ്യങ്ങൾ**
 
-- Vincent's Word Studies (e-Sword): ഗ്രീക്ക് വാക്കുകളെക്കുറിച്ചുള്ള കുറിപ്പുകൾ, വചനം തോറും. Robertson's Word Pictures (e-Sword) സമാനമാണ്, എന്നാൽ മുഴുവനും പബ്ലിക് ഡൊമെയ്ൻ അല്ല: അതിന്റെ അവസാന രണ്ട് വാല്യങ്ങൾക്ക് US-ൽ 2028, 2029 വരെ പകർപ്പവകാശമുണ്ട്.
+- Vincent's Word Studies (e-Sword): ഗ്രീക്ക് വാക്കുകളെക്കുറിച്ചുള്ള കുറിപ്പുകൾ, വാക്യം തോറും. Robertson's Word Pictures (e-Sword) സമാനമാണ്, എന്നാൽ മുഴുവനും പബ്ലിക് ഡൊമെയ്ൻ അല്ല: അതിന്റെ അവസാന രണ്ട് വാല്യങ്ങൾക്ക് US-ൽ 2028, 2029 വരെ പകർപ്പവകാശമുണ്ട്.
 - The Cambridge Bible, Bullinger's Companion Bible, MacLaren's Expositions (e-Sword); Lange, Meyer (Bible Support).
 
 **പുസ്തകങ്ങളും ധ്യാനലേഖനങ്ങളും**

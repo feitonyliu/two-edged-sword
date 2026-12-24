@@ -2,7 +2,7 @@
 
 # Karakteristika
 
-Një aplikacion për studimin e Biblës, për macOS dhe Windows, për të lexuar Bibla, komente, fjalorë dhe libra pranë shënimeve tuaja. Vjen me librarinë e vet, ndaj punon pa pasur gjë tjetër të instaluar: [udhëzuesi i Librarisë](library.md#built-in-modules) i rendit ato. Lexon edhe module në formatet e e-Sword X: ato që shtoni vetë, dhe në Mac librarinë e e-Sword X, nëse e keni. Nuk i ndryshon kurrë: ditari, nxjerrjet në pah dhe planet tuaja ruhen veçmas.
+Një aplikacion për studimin e Biblës, për macOS dhe Windows, për të lexuar Bibla, komente, fjalorë dhe libra pranë shënimeve tuaja. Vjen me bibliotekën e vet, ndaj punon pa pasur gjë tjetër të instaluar: [udhëzuesi i Bibliotekës](library.md#built-in-modules) i rendit ato. Lexon edhe module në formatet e e-Sword X: ato që shtoni vetë, dhe në Mac bibliotekën e e-Sword X, nëse e keni. Nuk i ndryshon kurrë: ditari, nxjerrjet në pah dhe planet tuaja ruhen veçmas.
 
 <!-- github -->
 **Përmbajtja:** [Hapja e parë](#first-run) · [Përditësimet](#updates) · [Në Windows](#on-windows) · [Lëvizja në aplikacion](#getting-around) · [Gjuhët](#languages) · [Ndihmoni të kontrollohet një përkthim](#help-check-a-translation) · [Cilësimet](#settings) · [Sinkronizimi me telefonin](#sync-with-your-phone) · [Licenca dhe falënderimet](#licence-and-credits)
@@ -17,9 +17,9 @@ Një aplikacion për studimin e Biblës, për macOS dhe Windows, për të lexuar
 | [Përkthimet dhe dorëshkrimet](manuscripts.md) | Ndryshimet nga KJV, greqishtja dhe hebraishtja, Historia e KJV, Targumet dhe Talmudi |
 | [Ditari](journal.md) | Hyrje të lidhura me vargje, të mbajtura në hap me aplikacione shënimesh Markdown si [Brainstead](https://brainstead.davies.co.za/), dhe të printuara si PDF |
 | [Koha e heshtjes](quiet-time.md) | Planet e leximit, muzika e adhurimit, kujtesa, shiriti i menuve |
-| [Lutja](prayer.md) | Lista juaj e lutjeve: kategoritë, pikat, lutjet e përgjigjura, lutja me radhë |
+| [Lutja](prayer.md) | Lista juaj e lutjeve: kategoritë, kërkesat, lutjet e përgjigjura, lutja me radhë |
 | [Pyet](ask.md) | Asistenti AI dhe çfarë dërgon ai |
-| [Libraria](library.md) | Modulet tuaja, shtimi dhe ndërtimi i të rejave |
+| [Biblioteka](library.md) | Modulet tuaja, shtimi dhe ndërtimi i të rejave |
 
 ## Hapja e parë
 
@@ -30,7 +30,7 @@ Pas kësaj, macOS pyet një herë për secilën gjë që përdor aplikacioni:
 
 | Pyetja | Kur | Për çfarë |
 |---|---|---|
-| Qasje në të dhënat e aplikacioneve të tjera | Hapja e parë, nëse e-Sword X është i instaluar | Leximin e librarisë së e-Sword X |
+| Qasje në të dhënat e aplikacioneve të tjera | Hapja e parë, nëse e-Sword X është i instaluar | Leximin e bibliotekës së e-Sword X |
 | Dosja Documents | Ruajtja e parë në ditar | Ditarin, te Documents › Two-edged Sword |
 | Njoftimet | Kur ndizni kujtesën e përditshme | [Kujtesën](quiet-time.md#daily-reminder) |
 | Kontrolli i Music | Kënga e parë e adhurimit | [Muzikën e adhurimit](quiet-time.md#worship-music) |
@@ -93,7 +93,7 @@ Punon njësoj në Windows, përveç:
 - **Gjuha**, te [Cilësimet](app:settings#appearance), e ndërron ndërfaqen midis anglishtes dhe pesëdhjetë e katër gjuhëve të tjera. Secila renditet me shkrimin e vet: Español, 简体中文, العربية, עברית.
 - Të gjitha janë përkthyer plotësisht, por shumicën ende nuk e ka lexuar nga fillimi në fund dikush që e flet gjuhën, ndaj disa shprehje mund të jenë të çuditshme ose të gabuara. Menuja i shënon ato "ende e pakontrolluar".
 - Emrat e librave në shiritin anësor, në lexues dhe në përzgjedhës shfaqen në gjuhën e ndërfaqes: 創世記 në japonisht, Бытие në rusisht.
-- Ndërrimi i gjuhës e ndërron edhe përkthimin e parazgjedhur me Biblën më të përdorur të asaj gjuhe, kur libraria juaj ka një të tillë.
+- Ndërrimi i gjuhës e ndërron edhe përkthimin e parazgjedhur me Biblën më të përdorur të asaj gjuhe, kur biblioteka juaj ka një të tillë.
 - العربية (arabisht), עברית (hebraisht) dhe ܣܘܪܝܝܐ (sirisht) lexohen nga e djathta në të majtë: e gjithë paraqitja pasqyrohet, ndërsa çdo Bibël ruan drejtimin e vet.
 - Përveç Biblës së parazgjedhur, gjuha e ndërfaqes nuk ndryshon asgjë tjetër. Biblat, komentet dhe ditari juaj mbeten në gjuhët e tyre, dhe ajo që shkruani nuk përkthehet kurrë.
 - Udhëzuesit e ndihmës dhe aplikacioni për telefon shfaqen edhe ata në gjuhën e ndërfaqes; aplikacioni për telefon ndjek gjuhën e vetë telefonit derisa të zgjidhni një tjetër te Cilësimet e tij. Menuja e aplikacionit në Mac është në anglisht për tani.
@@ -166,7 +166,7 @@ Biblat dhe librat ruajnë kushtet e tyre:
 
 | Çfarë | Kushtet |
 |---|---|
-| Modulet e integruara | Në domenin publik, shumica e tyre. Butoni ⓘ i çdo moduli në ekranin Libraria tregon nga vjen. Kopertinat janë vizatuar për aplikacionin, me shkronja nga Google Fonts (SIL Open Font License). Me licencë të hapur: vendet, referencat e kryqëzuara dhe vendet në harta nga OpenBible.info (CC BY), anglishtja fjalë për fjalë e STEPBible (CC BY), format e fjalëve të Septuagintës nga GLAUx te LXX-Brenton+ (CC BY-SA), Bibla hebraike e Ginsburg (Apache 2.0 dhe GPL 3), Miqra sipas Masorës nga Wikisource hebraike (CC BY-SA). Vetëm për përdorim jotregtar: Vulg-C+, etiketimi i së cilës vjen nga një model i trajnuar mbi treebank-un PROIEL (CC BY-NC-SA), dhe Targum+ e Ps-Jon+, anglishtja e të cilave vjen pjesërisht nga një dixhitalizim i fjalorit të Jastrow (CC BY-NC); lërini jashtë të treja nga çdo version që shitet |
+| Modulet e integruara | Në domenin publik, shumica e tyre. Butoni ⓘ i çdo moduli në ekranin Biblioteka tregon nga vjen. Kopertinat janë vizatuar për aplikacionin, me shkronja nga Google Fonts (SIL Open Font License). Me licencë të hapur: vendet, referencat e kryqëzuara dhe vendet në harta nga OpenBible.info (CC BY), anglishtja fjalë për fjalë e STEPBible (CC BY), format e fjalëve të Septuagintës nga GLAUx te LXX-Brenton+ (CC BY-SA), Bibla hebraike e Ginsburg (Apache 2.0 dhe GPL 3), Miqra sipas Masorës nga Wikisource hebraike (CC BY-SA). Vetëm për përdorim jotregtar: Vulg-C+, etiketimi i së cilës vjen nga një model i trajnuar mbi treebank-un PROIEL (CC BY-NC-SA), dhe Targum+ e Ps-Jon+, anglishtja e të cilave vjen pjesërisht nga një dixhitalizim i fjalorit të Jastrow (CC BY-NC); lërini jashtë të treja nga çdo version që shitet |
 | Modulet e ndërtuara me skriptet e kodit burimor | Siç thotë secili skript: shumica në domenin publik ose CC BY (STEPBible, Open Scriptures), disa për studim personal |
 | Modulet e e-Sword X | Licenca e e-Sword: lexohen aty ku i mban e-Sword, nuk kopjohen kurrë |
 | Zërat natyralë pa internet | Kokoro: Apache 2.0 (të dhënat e saj eSpeak NG GPL 3). Hebraishtja (BlueTTS): MIT, dekoduesi i audios BigScience OpenRAIL-M, zanoret nga RenikudPlus (Apache 2.0), zërat nga LibriTTS-R (CC BY 4.0). Greqishtja (Pocket): CC BY 4.0, nga Pocket TTS i Kyutai, zërat nga Mozilla Common Voice (CC0). Nuk duhen përdorur për t'u paraqitur si një person i vërtetë, ose për ta paraqitur atë që thonë si regjistrim të vërtetë |

@@ -131,7 +131,7 @@ Windows पर ऐप दो जगहों से बाइबलें और
 | `.dcti` | अभिधान |
 | `.lexi` | शब्दकोश |
 | `.refi` | संदर्भ पुस्तकें, और मानचित्र और समयरेखाएँ |
-| `.devi` | भक्ति-पाठ |
+| `.devi` | दैनिक मनन |
 
 पुस्तकालय स्क्रीन मानचित्रों और समयरेखाओं को उनका अपना कार्ड देती है, और तल्मुद के ग्रंथों को भी।
 
@@ -183,7 +183,7 @@ Windows पर ऐप दो जगहों से बाइबलें और
 - Vincent's Word Studies (e-Sword): यूनानी शब्दों पर नोट्स, पद-दर-पद। Robertson's Word Pictures (e-Sword) ऐसी ही है, पर पूरी सार्वजनिक क्षेत्र में नहीं: इसके आख़िरी दो खंड अमेरिका में 2028 और 2029 तक कॉपीराइट में हैं।
 - Cambridge Bible, Bullinger की Companion Bible और MacLaren's Expositions (e-Sword); Lange और Meyer (Bible Support)।
 
-**पुस्तकें और भक्ति-पाठ**
+**पुस्तकें और दैनिक मनन**
 
 - Ante-Nicene Fathers, Calvin's Institutes और Schaff's History of the Christian Church (e-Sword)।
 - Spurgeon की Faith's Checkbook और उनके उपदेश (Bible Support)।

@@ -22,16 +22,16 @@ Dy minuta për t'u orientuar.
 
 Two-edged Sword shërben për ta lexuar Biblën me gjithçka që është shkruar për të pranë tekstit: komente, fjalorë, greqishten dhe hebraishten, përkthime të tjera dhe shënimet tuaja.
 
-Vjen me KJV dhe mbi tridhjetë Bibla të tjera, komente, fjalorë, harta dhe libra, ndaj punon pa pasur gjë tjetër të instaluar. [Udhëzuesi i Librarisë](library.md#built-in-modules) i rendit ato.
+Vjen me KJV dhe mbi tridhjetë Bibla të tjera, komente, fjalorë, harta dhe libra, ndaj punon pa pasur gjë tjetër të instaluar. [Udhëzuesi i Bibliotekës](library.md#built-in-modules) i rendit ato.
 
 <!-- mac -->
-Nëse keni e-Sword X, aplikacioni lexon edhe librarinë e tij, pa e ndryshuar.
+Nëse keni e-Sword X, aplikacioni lexon edhe bibliotekën e tij, pa e ndryshuar.
 <!-- /mac -->
 
 ### Lejoni atë që kërkon aplikacioni
 
 <!-- mac -->
-macOS pyet një herë për secilën: për të lexuar librarinë e e-Sword X, për të përdorur dosjen Documents (për ditarin), për të dërguar njoftime (për kujtesën) dhe për të kontrolluar Music (për këngët e adhurimit). Lejojini. Një leje e refuzuar gabimisht mund të jepet te System Settings › Privacy & Security.
+macOS pyet një herë për secilën: për të lexuar bibliotekën e e-Sword X, për të përdorur dosjen Documents (për ditarin), për të dërguar njoftime (për kujtesën) dhe për të kontrolluar Music (për këngët e adhurimit). Lejojini. Një leje e refuzuar gabimisht mund të jepet te System Settings › Privacy & Security.
 <!-- /mac -->
 <!-- windows -->
 Nuk ka asgjë për të lejuar: aplikacioni nuk kërkon leje.
@@ -39,7 +39,7 @@ Nuk ka asgjë për të lejuar: aplikacioni nuk kërkon leje.
 
 ### Lëvizni midis ekraneve
 
-Shiriti anësor ka nëntë ekranet, ⌘1 deri ⌘9: [Lexo](app:read), [Krahaso](app:compare), [Kërko](app:search), [Studim fjale](app:word), [Ditari](app:journal), [Koha e heshtjes](app:plans), [Lutja](app:prayer), [Libraria](app:library) dhe [Historia e KJV](app:history).
+Shiriti anësor ka nëntë ekranet, ⌘1 deri ⌘9: [Lexo](app:read), [Krahaso](app:compare), [Kërko](app:search), [Studim fjale](app:word), [Ditari](app:journal), [Koha e heshtjes](app:plans), [Lutja](app:prayer), [Biblioteka](app:library) dhe [Historia e KJV](app:history).
 
 Poshtë tyre janë faqeruesit tuaj dhe kapitujt e fundit.
 
@@ -135,7 +135,7 @@ Hapet te pjesa që po lexoni. **Shto** vendos një përkthim tjetër pranë; × 
 
 ## Kërko
 
-Një kërkim i vetëm në Bibël, në librarinë tuaj dhe në ditarin tuaj. Më shumë te [Kërko](study.md#search).
+Një kërkim i vetëm në Bibël, në bibliotekën tuaj dhe në ditarin tuaj. Më shumë te [Kërko](study.md#search).
 
 ### Kërkoni diçka
 
@@ -218,7 +218,7 @@ Këngë nga muzika juaj, të zgjedhura që t'i përshtaten asaj që po lexoni. M
 Shtoni një hap **Adhurimi** te Koha e heshtjes. Asistenti AI zgjedh këngë që u përshtaten leximeve të ditës, dhe fjalët e tyre shfaqen në ekran ndërsa luhen.
 
 <!-- mac -->
-Këngët luhen në Apple Music nga libraria juaj.
+Këngët luhen në Apple Music nga biblioteka juaj.
 <!-- /mac -->
 <!-- windows -->
 Këngët janë skedarët muzikorë në dosjen tuaj Music.
@@ -236,15 +236,15 @@ Lista juaj e lutjeve, në kategoritë tuaja. Më shumë te [Lutja](prayer.md).
 
 [Hap Lutjen](app:prayer)
 
-**Kategori e re** shton një kategori; **Shto një pikë** i shton asaj një pikë lutjeje. Shënoni një pikë kur të jetë përgjigjur.
+**Kategori e re** shton një kategori; **Shto një kërkesë lutjeje** i shton asaj një kërkesë lutjeje. Shënoni një kërkesë kur të jetë përgjigjur.
 
 ### Lutu me radhë
 
-**Lutu me radhë** i tregon pikat një nga një, që të luteni për secilën me radhë.
+**Lutu me radhë** i tregon kërkesat një nga një, që të luteni për secilën me radhë.
 
 ## Pyet për Shkrimin
 
-Pyetje që marrin përgjigje nga libraria juaj, nga një mjet AI që e përdorni tashmë. Më shumë te [Pyet](ask.md).
+Pyetje që marrin përgjigje nga biblioteka juaj, nga një mjet AI që e përdorni tashmë. Më shumë te [Pyet](ask.md).
 
 ### Instaloni një mjet AI
 
@@ -294,7 +294,7 @@ Pema familjare e KJV: dorëshkrimet dhe Biblat para saj, dhe Biblat angleze që 
 
 ## Shto module
 
-Sillni më shumë Bibla, komente dhe libra në aplikacion. Më shumë te [Libraria](library.md).
+Sillni më shumë Bibla, komente dhe libra në aplikacion. Më shumë te [Biblioteka](library.md).
 
 ### Shtoni një modul
 
@@ -304,7 +304,7 @@ Aplikacioni lexon formatet e e-Sword X për Mac, si Biblat `.bbli` dhe komentet 
 2. Kopjoni skedarët e modulit në të.
 3. [Riskano](app:rescan).
 
-Udhëzuesi i Librarisë rendit [module falas që ia vlen t'i keni](library.md#free-modules-worth-having).
+Udhëzuesi i Bibliotekës rendit [module falas që ia vlen t'i keni](library.md#free-modules-worth-having).
 
 ## Bëje tëndin
 

@@ -10,17 +10,17 @@
 
 ## Beri
 
-Beri prikazuje poglavje ob področju za študij, ki sledi verzu, ki ga izberete.
+Beri prikazuje poglavje ob področju za študij, ki sledi vrstici, ki jo izberete.
 
 Ohranjevalnik zaslona in zaklepanje se ne vklopita, dokler sta [Beri](app:read) ali [Primerjaj](app:compare) v ospredju, med Tihim časom ali medtem ko se karkoli bere na glas. Pri Beri in Primerjaj to preneha po 10 minutah brez uporabe miške ali tipkovnice.
 
 ### Področje za študij
 
-- **Komentar**: gumb za vsak komentar k verzu, v vrstnem redu, ki ste ga nastavili v [Knjižnici](app:library#commentaries); kliknite enega, da ga preberete. Spodaj so navzkrižni sklici, z gumbom za Treasury of Scripture Knowledge in za OpenBible.info (povezave, ki so jih bralci izglasovali kot koristne).
+- **Komentar**: gumb za vsak komentar k vrstici, v vrstnem redu, ki ste ga nastavili v [Knjižnici](app:library#commentaries); kliknite enega, da ga preberete. Spodaj so navzkrižni sklici, z gumbom za Treasury of Scripture Knowledge in za OpenBible.info (povezave, ki so jih bralci izglasovali kot koristne).
 - **Slovar**: vtipkajte besedo, da jo poiščete v vseh svojih slovarjih.
-- **Opombe**: vaši dnevniški vnosi o verzu.
-- **Zemljevidi** za verz, iz vgrajenih Bible Maps in vseh vaših knjig z zemljevidi. Kliknite zemljevid, da ga povečate, približate in premikate. Na Bible Maps kliknite piko ali ime kraja, da se prikažejo njegovi verzi. Z miško se ustavite nad verzom, da ga preberete; kliknite ga, da ga odprete.
-- **Vprašaj**: vprašanja o verzu ali poglavju ([Vprašaj](ask.md)).
+- **Opombe**: vaši dnevniški vnosi o vrstici.
+- **Zemljevidi** za vrstico, iz vgrajenih Bible Maps in vseh vaših knjig z zemljevidi. Kliknite zemljevid, da ga povečate, približate in premikate. Na Bible Maps kliknite piko ali ime kraja, da se prikažejo njegove vrstice. Z miško se ustavite nad vrstico, da jo preberete; kliknite jo, da jo odprete.
+- **Vprašaj**: vprašanja o vrstici ali poglavju ([Vprašaj](ask.md)).
 - **ⓘ O programu**: Biblija, ki jo berete: njena izdaja, od kod izvira in njeni pogoji, z njeno platnico. Kliknite platnico, da jo vidite čez cel zaslon.
 
 Povlecite ročico ob robu področja, da ga razširite ali zožite.
@@ -31,28 +31,28 @@ Povlecite ročico ob robu področja, da ga razširite ali zožite.
 
 Kliknite katero koli besedo za njeno grščino ali hebrejščino, kako jo prevaja KJV, in slovarske članke. Gumb z zvočnikom ob besedi jo izgovori. To deluje tudi v komentarjih, slovarjih in knjigah.
 
-- **V Bibliji brez številk Strong's** se beseda poišče v istem verzu KJV. Kadar je tam ni, vidite besede, iz katerih jo KJV najpogosteje prevaja.
+- **V Bibliji brez številk Strong's** se beseda poišče v isti vrstici KJV. Kadar je tam ni, vidite besede, iz katerih jo KJV najpogosteje prevaja.
 - **Kjer koli drugje** vidite grške in hebrejske besede, iz katerih jo KJV najpogosteje prevaja.
 - **Iskanje** poišče besedo v Svetem pismu.
 - **Študij besed** odpre številko besede v [Študiju besed](study.md#word-study). Za uganjeno besedo našteje grške in hebrejske besede, med katerimi izberete.
 - **Slovar** poišče besedo v vaših slovarjih.
 - **Vprašaj** vpraša pomočnika, kaj beseda tukaj pomeni ([Vprašaj](ask.md)).
 
-### Izbiranje verzov
+### Izbiranje vrstic
 
-Kliknite verz, da ga izberete, ali z ⇧ in klikom izberite obseg. Orodna vrstica nad njim lahko:
+Kliknite vrstico, da jo izberete, ali z ⇧ in klikom izberite obseg. Orodna vrstica nad njo lahko:
 
-- ga poudari v eni od osmih barv
-- ga zaznamuje
-- doda opombo: dnevniški vnos o verzu (N)
-- primerja, posluša od tu ali o njem vpraša
-- ga kopira (⌘C). Gumb **#** ob Kopiraj vklopi ali izklopi številke verzov v kopiji, kot to naredi Nastavitve › Videz › Kopiranje verzov.
+- jo poudari v eni od osmih barv
+- jo zaznamuje
+- doda opombo: dnevniški vnos o vrstici (N)
+- primerja, posluša od tu ali o njej vpraša
+- jo kopira (⌘C). Gumb **#** ob Kopiraj vklopi ali izklopi številke vrstic v kopiji, kot to naredi Nastavitve › Videz › Kopiranje vrstic.
 
 Gumb z označevalnikom v zgornji vrstici skrije in prikaže vse poudarke. Barvam daste imena, na primer temo, v Nastavitvah › Poudarki › Imena barv.
 
 ### Premikanje
 
-- ← in → obračata stran. Izbiralnik odlomka vpraša za knjigo, nato poglavje, nato verz.
+- ← in → obračata stran. Izbiralnik odlomka vpraša za knjigo, nato poglavje, nato vrstico.
 - Z miško se ustavite nad sklicem ali številko Strong's za predogled.
 - ⌘. vklopi osredotočeni način: besedilo zapolni večino okna. Esc ga zapusti.
 - ⌘+ in ⌘− povečata ali pomanjšata besedilo, kot drsnik **Aa**, tudi v osredotočenem načinu.
@@ -61,13 +61,13 @@ Gumb z označevalnikom v zgornji vrstici skrije in prikaže vse poudarke. Barvam
 
 Biblija, ki jo izberete, velja, dokler ne zaprete okna; nato se vrne vaša privzeta (Nastavitve › Biblije). Do trije priljubljeni prevodi (Nastavitve › Biblije) dobijo gumbe za en klik v zgornji vrstici.
 
-≠ ob verzu označi, kje se prevod razlikuje od KJV ([Prevodi in rokopisi](manuscripts.md)). V osredotočenem načinu je skrit.
+≠ ob vrstici označi, kje se prevod razlikuje od KJV ([Prevodi in rokopisi](manuscripts.md)). V osredotočenem načinu je skrit.
 
 ### Lastne opombe Biblije
 
 Nekatere Biblije imajo lastne opombe (ESV+ jih ima). Majhne oznake v besedilu pokažejo, kje:
 
-- Črke (a, b, …) so navzkrižni sklici. Kliknite eno za seznam; vsak sklic odpre verz.
+- Črke (a, b, …) so navzkrižni sklici. Kliknite eno za seznam; vsak sklic odpre vrstico.
 - Številke so opombe pod črto: druga branja, izvirno besedilo, razlike med rokopisi.
 
 V osredotočenem načinu so oznake skrite.
@@ -80,7 +80,7 @@ Biblije, ki jih vsebujejo (Douay-Rheims, Vulgate, Bishops' Bible in Septuaginte)
 
 Meni **Knjige** ob izbiralniku Biblije odpre priročnik ali premišljevanje. Poglavja so ob strani; premišljevanje se odpre pri današnjem branju. V dolgi knjigi tipkajte v polje nad poglavji, da jih filtrirate. Aplikaciji je priložena polica knjig (našteva jih [vodnik po knjižnici](library.md#built-in-modules)). Kliknite svetopisemski sklic v knjigi, da ga odprete.
 
-Odstavki delujejo kot verzi: kliknite enega, da ga poudarite, zaznamujete, mu dodate opombo, poslušate od tam, o njem vprašate ali ga kopirate. Celotno poglavje zaznamujete s klikom na zaznamek ob njegovem naslovu.
+Odstavki delujejo kot vrstice: kliknite enega, da ga poudarite, zaznamujete, mu dodate opombo, poslušate od tam, o njem vprašate ali ga kopirate. Celotno poglavje zaznamujete s klikom na zaznamek ob njegovem naslovu.
 
 Področje za študij ima vaše opombe k poglavju, slovarje in Vprašaj. **ⓘ** pokaže, kaj je knjiga: njeno platnico, izdajo, vir in pogoje. Kliknite platnico, da jo vidite čez cel zaslon.
 
@@ -90,7 +90,7 @@ Kliknite sliko ali diagram, da ga vidite povečanega. Tam:
 - Povlecite, da ga premikate.
 - Dvokliknite, da ga znova prilagodite; ← → gresta na druge slike poglavja; Esc zapre.
 
-Na zemljevidu v Bible Maps kliknite piko ali ime kraja, da se prikažejo njegovi verzi, kot v zavihku Zemljevidi v področju za študij.
+Na zemljevidu v Bible Maps kliknite piko ali ime kraja, da se prikažejo njegove vrstice, kot v zavihku Zemljevidi v področju za študij.
 
 ## Poslušaj
 

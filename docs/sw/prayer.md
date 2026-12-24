@@ -5,16 +5,16 @@
 <sub>[Vipengele](features.md) › Sala</sub>
 
 <!-- github -->
-**Yaliyomo:** [Orodha yako ya sala](#your-prayer-list) · [Sogeza vitu](#move-things) · [Yaliyojibiwa](#answered) · [Salia hadi mwisho](#pray-through)
+**Yaliyomo:** [Orodha yako ya sala](#your-prayer-list) · [Sogeza vitu](#move-things) · [Yaliyojibiwa](#answered) · [Ombea yote](#pray-through)
 <!-- /github -->
 
 ## Orodha yako ya sala
 
-Sala (⌘7) huhifadhi watu na mambo unayoyasalia, katika makundi yako mwenyewe: Familia, Kazi, Kanisa, au kitu kingine chochote.
+Sala (⌘7) huhifadhi watu na mambo unayoyaombea, katika makundi yako mwenyewe: Familia, Kazi, Kanisa, au kitu kingine chochote.
 
 - **Kundi jipya** huongeza kundi. Andika jina lake na ubonyeze Return; kisha liko tayari kwa jambo lake la kwanza.
 - **Ongeza jambo la sala** chini ya kundi huongeza jambo la sala. Return huliongeza na huacha kisanduku wazi kwa linalofuata.
-- Bofya jambo ili kulibadilisha. Jambo linaweza kuwa na dokezo fupi na mistari ya kusalia: andika mmoja kama `Phil 4:6` katika **Ongeza mstari** na ubonyeze Return. **Nimemaliza** huhifadhi jambo; Esc huliacha kama lilivyokuwa.
+- Bofya jambo ili kulibadilisha. Jambo linaweza kuwa na dokezo fupi na mistari ya kuombea: andika mmoja kama `Phil 4:6` katika **Ongeza mstari** na ubonyeze Return. **Nimemaliza** huhifadhi jambo; Esc huliacha kama lilivyokuwa.
 - Bofya mstari kwenye jambo ili kuusoma.
 - **⋯** ya kundi hulipa jina jipya, hubadilisha rangi yake, au hulifuta pamoja na mambo yake.
 - Bofya jina la kundi, au mshale wake, ili kulikunja. Ukunjaji huhifadhiwa kwenye kila kifaa.
@@ -38,16 +38,16 @@ Buruta jambo ili kulisogeza juu au chini, au kwenye kundi jingine, hata lililoku
 
 ## Yaliyojibiwa
 
-Vichupo vilivyo juu hubadilisha kati ya **Unasalia** (orodha yako) na **Limejibiwa**, kila kimoja na idadi yake.
+Vichupo vilivyo juu hubadilisha kati ya **Unayoombea** (orodha yako) na **Limejibiwa**, kila kimoja na idadi yake.
 
-Weka tiki kwenye duara kando ya jambo linapojibiwa. Huhamia **Limejibiwa** pamoja na tarehe. Huko unaweza kutazama nyuma yale ambayo Mungu ametenda, **Salia tena** ili kurudisha jambo katika kundi lake, au kulifuta.
+Weka tiki kwenye duara kando ya jambo linapojibiwa. Huhamia **Limejibiwa** pamoja na tarehe. Huko unaweza kutazama nyuma yale ambayo Mungu ametenda, **Ombea tena** ili kurudisha jambo katika kundi lake, au kulifuta.
 
-## Salia hadi mwisho
+## Ombea yote
 
-**Salia hadi mwisho** huonyesha mambo moja baada ya jingine, kundi kwa kundi, ili uweze kusalia kila moja kwa zamu. Mistari ya jambo huonyeshwa kikamilifu, katika Biblia unayosoma; bofya rejeo ili kulisoma katika muktadha.
+**Ombea yote** huonyesha mambo moja baada ya jingine, kundi kwa kundi, ili uweze kuombea kila moja kwa zamu. Mistari ya jambo huonyeshwa kikamilifu, katika Biblia unayosoma; bofya rejeo ili kulisoma katika muktadha.
 
 - **Ifuatayo** na **Rudi nyuma**, → na ←, au kutelezesha kushoto au kulia kwenye simu au kompyuta kibao, hupitia mambo hayo. Esc hufunga.
 - **Limejibiwa** huweka alama kwamba jambo limejibiwa na huendelea.
 - **Maliza**, kwenye jambo la mwisho, humaliza orodha. Kisha **Anza tena** hurudi kwenye jambo la kwanza, na **Funga** hufunga.
 
-Ili kusalia orodha yako katika Muda wa Kimya, ongeza hatua ya **Sala** kwenye [hatua](quiet-time.md#steps) za mpango.
+Ili kuombea orodha yako katika Muda wa Kimya, ongeza hatua ya **Sala** kwenye [hatua](quiet-time.md#steps) za mpango.

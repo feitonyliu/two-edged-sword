@@ -16,7 +16,7 @@ Ekonomizè ekran an ak vewouyaj la pa limen pandan [Li](app:read) oswa [Konpare]
 
 ### Panèl etid la
 
-- **Kòmantè**: yon bouton pou chak kòmantè sou vèsè a, nan lòd ou fikse nan [Bibliyotèk](app:library#commentaries) la; klike sou youn pou li l. Anba yo gen referans kwa, ak yon bouton pou chak, Treasury of Scripture Knowledge ak OpenBible.info (lyen lektè yo vote kòm itil).
+- **Kòmantè**: yon bouton pou chak kòmantè sou vèsè a, nan lòd ou fikse nan [Bibliyotèk](app:library#commentaries) la; klike sou youn pou li l. Anba yo gen referans kwaze, ak yon bouton pou chak, Treasury of Scripture Knowledge ak OpenBible.info (lyen lektè yo vote kòm itil).
 - **Diksyonè**: tape yon mo pou chèche l nan tout diksyonè ou yo.
 - **Nòt**: antre jounal ou sou vèsè a.
 - **Kat** pou vèsè a, soti nan Bible Maps entegre a ak nenpòt liv kat pa ou. Klike sou yon kat pou agrandi l, zoume l epi deplase l. Sou Bible Maps, klike sou pwen oswa non yon kote pou wè lis vèsè li yo. Pase sourit la sou yon vèsè pou li l; klike sou li pou louvri l.
@@ -67,7 +67,7 @@ Yon ≠ bò kote yon vèsè make kote tradiksyon an diferan de KJV a ([Tradiksyo
 
 Gen kèk Bib ki gen pwòp nòt yo (ESV+ a genyen). Ti mak nan tèks la montre kote:
 
-- Lèt (a, b, …) se referans kwa. Klike sou youn pou wè lis la; chak referans louvri vèsè a.
+- Lèt (a, b, …) se referans kwaze. Klike sou youn pou wè lis la; chak referans louvri vèsè a.
 - Nimewo se nòt anba paj: lòt fason pou li, mo orijinal yo, diferans ant maniskri.
 
 Mak yo kache nan mòd konsantrasyon.

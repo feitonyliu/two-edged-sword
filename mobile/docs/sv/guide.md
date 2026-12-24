@@ -131,7 +131,7 @@ Ett ord visar sin betydelse, hur KJV översätter det, dess artiklar i dina lexi
 - **Lyssna**: högtalaren läser upp anteckningen. Inställningar kan låta den fortsätta till nästa.
 - **Synk**: en anteckning som ändrats både här och på datorn sparas två gånger; telefonens kopia märks "(from iPhone)" eller med din enhets namn.
 
-## Stillhet
+## Stilla stund
 
 - Dagens passager står högst upp. Tryck på en för att läsa den och bocka för den när den är läst. Bockarna synkas med datorn.
 - **Läs** går igenom stegen i ordning, med **Nästa**. **Läs med ljud** läser upp dem.
@@ -144,7 +144,7 @@ Ett ord visar sin betydelse, hur KJV översätter det, dess artiklar i dina lexi
 
 ### Steg
 
-- **Steg** listar stillheten i ordning: bön, läsningen, andakter, en favoritpassage, en paus för att vara stilla. De synkas med datorn.
+- **Steg** listar den stilla stunden i ordning: bön, läsningen, andakter, en favoritpassage, en paus för att vara stilla. De synkas med datorn.
 - Tryck på ett steg för att ändra det. **Lägg till ett steg** lägger till ett. **Eller börja från** ersätter dem med en färdig ordning.
 - **Redigera** visar en papperskorg för att ta bort ett steg och ett grepp för att flytta det.
 - Varje steg visar ungefär hur lång tid det tar.
@@ -156,7 +156,7 @@ Ett ord visar sin betydelse, hur KJV översätter det, dess artiklar i dina lexi
 - **Tillbedjan** spelar dagens sånger i Apple Music, med varför var och en passar läsningen och deras text i takt. De startar efter en kort nedräkning, eller tryck på **Spela sånger**. Det kräver att du är inloggad i Apple Music, med en prenumeration.
 - Första gången trycker du på **Slå på åtkomst till aviseringar…** och slår på Two-edged Sword. Den används bara för att starta och följa sångerna.
 <!-- /android -->
-- **Avslutande vers** visar passagen som valts för att avsluta dagen. Med ljud läses den upp, eller tryck på **Läs nu**. **Slutför** avslutar stillheten.
+- **Avslutande vers** visar passagen som valts för att avsluta dagen. Med ljud läses den upp, eller tryck på **Läs nu**. **Slutför** avslutar den stilla stunden.
 
 ### Planer
 
@@ -164,7 +164,7 @@ Ett ord visar sin betydelse, hur KJV översätter det, dess artiklar i dina lexi
 - **Alternativ…** ställer in dess startdatum, bibel, endast vardagar och var den börjar.
 - Planer med böcker du själv väljer, kalendern och Kommande finns på datorn.
 <!-- android -->
-- Skärmen förblir på i Läs och genom hela stillheten, tills tio minuter går utan beröring.
+- Skärmen förblir på i Läs och genom hela den stilla stunden, tills tio minuter går utan beröring.
 <!-- /android -->
 
 ## Andakter på nätet
@@ -235,7 +235,7 @@ På en surfplatta som hålls på bredden är det ett träd med linjer mellan bib
 - **Utseende**: tema, språk, lästypsnitt och storlek, Jesu ord i rött och versnummer vid kopiering.
 - **Språk**: appen följer telefonens språk tills du väljer ett annat. Femtiofyra språk utöver engelska; arabiska, hebreiska och syriska läses från höger till vänster.
 - **Uppläsning**: röst, hastighet och om den ska fortsätta till nästa kapitel eller nästa anteckning.
-- **Stillhet**: en daglig påminnelse.
+- **Stilla stund**: en daglig påminnelse.
 - **Synk**: ihopparning med din dator.
 - **Om Two-edged Sword**: version, licens och webbplats.
 

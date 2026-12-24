@@ -185,7 +185,7 @@ Our Daily Bread, Heartlight na tovuti zako mwenyewe zinaweza kuwa hatua ya Tafak
 - Gusa na ushikilie jambo ili kulikokota, au kokota kundi kwa kichwa chake.
 - Gusa jina la kundi ili kulikunja. **⋯** hulipa jina jipya, rangi mpya au hulifuta.
 - Weka alama kwenye duara sala inapojibiwa. Huhamia **Limejibiwa**.
-- **Salia hadi mwisho** huonyesha jambo moja kwa wakati. Telezesha kwa linalofuata.
+- **Ombea yote** huonyesha jambo moja kwa wakati. Telezesha kwa linalofuata.
 
 ## Maktaba
 

@@ -1062,10 +1062,11 @@ const af: Record<keyof typeof en, Entry> = {
   "The address must start with https://": "Die adres moet met https:// begin",
   "The assistant is writing the overview…": "Die assistent skryf die oorsig…",
   "The blessing closes: no AI assistant is set up to choose a verse.":
-    "Die seënstap eindig: daar is geen KI-assistent opgestel om 'n vers te kies nie.",
-  "The blessing closes: the assistant's choice couldn't be read.": "Die seënstap eindig: die assistent se keuse kon nie gelees word nie.",
-  "The blessing closes: {error}": "Die seënstap eindig: {error}",
-  "The blessing closes: {ref} isn't in this Bible.": "Die seënstap eindig: {ref} is nie in hierdie Bybel nie.",
+    "Ons sluit af met die seën: daar is geen KI-assistent opgestel om 'n vers te kies nie.",
+  "The blessing closes: the assistant's choice couldn't be read.":
+    "Ons sluit af met die seën: die assistent se keuse kon nie gelees word nie.",
+  "The blessing closes: {error}": "Ons sluit af met die seën: {error}",
+  "The blessing closes: {ref} isn't in this Bible.": "Ons sluit af met die seën: {ref} is nie in hierdie Bybel nie.",
   "The computer couldn't read its journal, so nothing was synced.":
     "Die rekenaar kon nie sy joernaal lees nie, dus is niks gesinkroniseer nie.",
   "The computer couldn't read its saved data, so nothing was synced.":
@@ -1123,7 +1124,7 @@ const af: Record<keyof typeof en, Entry> = {
   "Through the Bible": "Deur die Bybel",
   Thu: "Do",
   "Tick a point when God answers it. It comes here, with the day, to look back on.":
-    "Merk 'n gebedsonderwerp af wanneer God dit beantwoord. Dit kom dan hierheen, met die datum, om op terug te skakel.",
+    "Merk 'n gebedsonderwerp af wanneer God dit beantwoord. Dit kom dan hierheen, met die datum, om op terug te kyk.",
   Title: "Titel",
   To: "Tot",
   "To come back to it, open the help (press ? or click ? at the top right) and click Getting started at the top.":

@@ -1,7 +1,7 @@
 {
  "module": "darby",
  "base": "kjv",
- "updated": "2026-10-22",
+ "updated": "2026-12-24",
  "records": [
   {
    "book": 1,
@@ -2925,8 +2925,8 @@
    "verse": 8,
    "kind": "trinity",
    "weight": "minor",
-   "change": "Omits \"in earth\", part of the heavenly-witnesses addition",
-   "note": "The words are the second half of the same addition (the Johannine Comma) and are in no early Greek manuscript."
+   "change": "Omits \"in earth\", with the heavenly witnesses of verse 7",
+   "note": "The words belong with the heavenly witnesses of verse 7 (the Johannine Comma) and are in the same manuscripts, not in the early Greek ones."
   },
   {
    "book": 62,

@@ -185,7 +185,7 @@ Our Daily Bread, Heartlight en uw eigen websites kunnen een overdenkingsstap zij
 - Houd een punt ingedrukt om het te slepen, of sleep een categorie aan de kop.
 - Tik op de naam van een categorie om die in te klappen. **⋯** geeft haar een andere naam of kleur, of verwijdert haar.
 - Vink het rondje aan als een gebed verhoord is. Het gaat naar **Beantwoord**.
-- **Alles afbidden** toont één punt tegelijk. Veeg voor het volgende.
+- **Voor alles bidden** toont één punt tegelijk. Veeg voor het volgende.
 
 ## Bibliotheek
 

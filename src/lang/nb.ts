@@ -119,7 +119,7 @@ const nb: Record<keyof typeof en, Entry> = {
     "Tilbake til standardoversettelsen din, {abbrev} (velges i Innstillinger)",
   "Back to {chapter}:{verse}": "Tilbake til {chapter}:{verse}",
   "Be still": "Vær stille",
-  "Be still, and know that I am God. Psalm 46:10": "Vær stille, og kjenn at jeg er Gud. Psalm 46:10",
+  "Be still, and know that I am God. Psalm 46:10": "Vær stille, og kjenn at jeg er Gud. Salme 46:11",
   "Before the KJV": "Før KJV",
   "Behind on a reading plan": "Bakpå i en leseplan",
   "Behind the words on the Lyrics page, in the artwork's colours.": "Bak ordene på sangtekstsiden, i kunstverkets farger.",
@@ -1058,10 +1058,10 @@ const nb: Record<keyof typeof en, Entry> = {
   "The address must start with https://": "Adressen må starte med https://",
   "The assistant is writing the overview…": "Assistenten skriver oversikten…",
   "The blessing closes: no AI assistant is set up to choose a verse.":
-    "Velsignelsen avsluttes: ingen AI-assistent er satt opp til å velge et vers.",
-  "The blessing closes: the assistant's choice couldn't be read.": "Velsignelsen avsluttes: assistentens valg kunne ikke leses.",
-  "The blessing closes: {error}": "Velsignelsen avsluttes: {error}",
-  "The blessing closes: {ref} isn't in this Bible.": "Velsignelsen avsluttes: {ref} finnes ikke i denne bibelen.",
+    "Det avsluttes med velsignelsen: ingen AI-assistent er satt opp til å velge et vers.",
+  "The blessing closes: the assistant's choice couldn't be read.": "Det avsluttes med velsignelsen: assistentens valg kunne ikke leses.",
+  "The blessing closes: {error}": "Det avsluttes med velsignelsen: {error}",
+  "The blessing closes: {ref} isn't in this Bible.": "Det avsluttes med velsignelsen: {ref} finnes ikke i denne bibelen.",
   "The computer couldn't read its journal, so nothing was synced.":
     "Datamaskinen kunne ikke lese dagboken sin, så ingenting ble synkronisert.",
   "The computer couldn't read its saved data, so nothing was synced.":
@@ -1180,7 +1180,7 @@ const nb: Record<keyof typeof en, Entry> = {
   Wed: "Ons",
   "Weekdays only": "Bare hverdager",
   "Welcome to Two-edged Sword": "Velkommen til Two-edged Sword",
-  "What Scriptures support this?": "Hvilke skrifter støtter dette?",
+  "What Scriptures support this?": "Hvilke skriftsteder støtter dette?",
   "What background helps me understand this?": "Hvilken bakgrunn hjelper meg å forstå dette?",
   "What each colour stands for, such as a theme. The highlight pickers show the names; leave one blank to keep the colour's own name.":
     "Hva hver farge står for, for eksempel et tema. Uthevingsvelgerne viser navnene; la ett stå tomt for å beholde fargens eget navn.",
@@ -1197,7 +1197,7 @@ const nb: Record<keyof typeof en, Entry> = {
   "Where the King James Version came from": "Hvor King James-bibelen kom fra",
   "Where the King James Version came from, and which of its sources you have":
     "Hvor King James-bibelen kommer fra, og hvilke av kildene den har",
-  "Which Scriptures does this chapter lean on most?": "Hvilke skrifter lener dette kapittelet seg mest på?",
+  "Which Scriptures does this chapter lean on most?": "Hvilke skriftsteder lener dette kapittelet seg mest på?",
   "While a song plays": "Mens en sang spiller",
   "While reading aloud": "Under opplesing",
   "Who and what do you pray for?": "Hvem og hva ber du for?",

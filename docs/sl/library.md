@@ -75,7 +75,7 @@ Aplikaciji so priloženi ti moduli, zato deluje brez česar koli drugega. Vsi so
 | Miqra according to the Masorah (MAM): hebrejska Stara zaveza po Alepskem kodeksu in MAM+ beseda za besedo | Hebrejski Wikivir (CC BY-SA); angleščina v MAM+ iz WLC+ |
 | Targum (aramejsko): Onkelos k Tori, Jonatan k Prerokom, targumi Spisov | Sefaria: Onkelos iz Torat Emet, Mikraot Gedolot, Kroniki iz Wikivira |
 | Targum Pseudo-Jonatan (aramejsko) | Sefaria, iz Torat Emet |
-| Targum Pseudo-Jonatan (angleško): Etheridgeov prevod (1862) | Sefaria; en verz iz njenega Community Translation (CC0) |
+| Targum Pseudo-Jonatan (angleško): Etheridgeov prevod (1862) | Sefaria; ena vrstica iz njenega Community Translation (CC0) |
 | Targum+ in Ps-Jon+: aramejski Targum in Targum Pseudo-Jonatan beseda za besedo, s številkami Strong's in angleščino. **Samo za nekomercialno rabo** (CC BY-NC) | Angleščina in številke iz WLC+ (STEPBible, CC BY), kjer se beseda ujema s hebrejščino, sicer iz Jastrowovega slovarja (digitalizacija Sefarie, CC BY-NC) |
 | LXX-Brenton+: grška Septuaginta beseda za besedo, z apokrifi, številkami Strong's in angleščino | GLAUx (CC BY-SA), STEPBible (CC BY) |
 | Vulg-C+: klementinska Vulgata beseda za besedo, s številkami Strong's in angleščino. **Samo za nekomercialno rabo** (CC BY-NC-SA) | Označevalnik Stanza, naučen na drevesnici PROIEL (CC BY-NC-SA); Whitaker's WORDS; številke iz WLC+, Byz+ in LXX-Brenton+ |
@@ -99,7 +99,7 @@ Aplikaciji so priloženi ti moduli, zato deluje brez česar koli drugega. Vsi so
 | International Standard Bible Encyclopedia (ISBE) | CrossWire |
 | Torrey's Topical Textbook | CrossWire |
 | Hitchcock's Bible Names | CrossWire, iz Christian Classics Ethereal Library |
-| Bible Places: kje je vsak kraj in verzi, ki ga omenjajo | OpenBible.info (CC BY) |
+| Bible Places: kje je vsak kraj in vrstice, ki ga omenjajo | OpenBible.info (CC BY) |
 | Webster's Dictionary (1828) | CrossWire, izdaja Akai Tsurugi (CC BY-SA) |
 | Brown-Driver-Briggs Hebrew Lexicon (BDB), neskrajšan | Izdaja Elirana Wonga |
 | Abbott-Smith's Manual Greek Lexicon | CrossWire |
@@ -154,7 +154,7 @@ Na telefonu ali tablici odprite ☰ › Knjižnica:
 
 ## Izdelava modulov
 
-Nekatera besedila niso na voljo za prenos v e-Swordu. Skripte v izvorni kodi aplikacije (ne v sami aplikaciji) jih izdelajo iz prostih virov. Potrebujejo Python 3, na Macu ali v sistemu Windows. Izdelan modul postavite v svojo mapo z moduli in prikaže se po **Ponovno preglej**. Njihovi verzi so oštevilčeni kot v KJV, zato se v Primerjaj poravnajo ob njej.
+Nekatera besedila niso na voljo za prenos v e-Swordu. Skripte v izvorni kodi aplikacije (ne v sami aplikaciji) jih izdelajo iz prostih virov. Potrebujejo Python 3, na Macu ali v sistemu Windows. Izdelan modul postavite v svojo mapo z moduli in prikaže se po **Ponovno preglej**. Njihove vrstice so oštevilčene kot v KJV, zato se v Primerjaj poravnajo ob njej.
 
 | Besedilo | Vir |
 |---|---|
@@ -180,7 +180,7 @@ Ti so v javni domeni. Tisti z oznako e-Sword so iz okna Download v e-Sword X; os
 
 **Komentarji**
 
-- Vincent's Word Studies (e-Sword): opombe h grškim besedam, verz za verzom. Robertson's Word Pictures (e-Sword) je podoben, a ni ves v javni domeni: njegova zadnja dva zvezka sta v ZDA avtorsko zaščitena do let 2028 in 2029.
+- Vincent's Word Studies (e-Sword): opombe h grškim besedam, vrstico za vrstico. Robertson's Word Pictures (e-Sword) je podoben, a ni ves v javni domeni: njegova zadnja dva zvezka sta v ZDA avtorsko zaščitena do let 2028 in 2029.
 - The Cambridge Bible, Bullingerjeva Companion Bible in MacLarenove Expositions (e-Sword); Lange in Meyer (Bible Support).
 
 **Knjige in premišljevanja**

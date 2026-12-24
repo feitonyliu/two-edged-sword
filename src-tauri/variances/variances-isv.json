@@ -1,7 +1,7 @@
 {
  "module": "isv",
  "base": "kjv",
- "updated": "2026-09-27",
+ "updated": "2026-12-24",
  "records": [
   {
    "book": 1,
@@ -1432,7 +1432,7 @@
    "kind": "virgin-birth",
    "weight": "major",
    "change": "\"a virgin shall conceive\" becomes \"The young lady is conceiving\"",
-   "note": "Translation choice: the Hebrew 'almah means a young woman of marriageable age; the Septuagint has parthenos, virgin, and Matthew 1:23 quotes the verse of the virgin birth, which is still stated there."
+   "note": "Translation choice for the Hebrew 'almah, a maiden. The Septuagint, translated before Christ, has parthenos, virgin, and Matthew 1:23 quotes the verse of the virgin birth, which Luke 1:34-35 also tells."
   },
   {
    "book": 23,

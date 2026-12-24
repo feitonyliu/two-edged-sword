@@ -17,7 +17,7 @@ Un'app di studio biblico per macOS e Windows, per leggere Bibbie, commenti, dizi
 | [Traduzioni e manoscritti](manuscripts.md) | Differenze dalla KJV, greco ed ebraico, Storia della KJV, i Targum e il Talmud |
 | [Diario](journal.md) | Voci collegate ai versetti, sincronizzate con app di appunti in Markdown come [Brainstead](https://brainstead.davies.co.za/), e stampate in PDF |
 | [Tempo di quiete](quiet-time.md) | Piani di lettura, musica di adorazione, il promemoria, la barra dei menu |
-| [Preghiera](prayer.md) | La tua lista di preghiera: categorie, punti, preghiere esaudite, pregare su tutto |
+| [Preghiera](prayer.md) | La tua lista di preghiera: categorie, motivi di preghiera, preghiere esaudite, pregare su tutto |
 | [Chiedi](ask.md) | L'assistente AI e ciò che invia |
 | [Libreria](library.md) | I tuoi moduli, come aggiungerne e crearne altri |
 

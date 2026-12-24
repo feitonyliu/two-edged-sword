@@ -1,7 +1,7 @@
 {
  "module": "weymouth",
  "base": "kjv",
- "updated": "2026-10-22",
+ "updated": "2026-12-24",
  "records": [
   {
    "book": 40,
@@ -775,7 +775,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Set apart as doubtful, with Mark 16:9-20",
-   "note": "Mark 16:9-20 is in nearly all manuscripts and the Textus Receptus but not in Sinaiticus or Vaticanus, which end at 16:8; Weymouth keeps the passage but sets it apart as doubtful, which this copy shows in italics."
+   "note": "Mark 16:9-20 is in nearly all manuscripts and the Textus Receptus but not in Sinaiticus or Vaticanus, which end at 16:8; Weymouth keeps the passage but sets it apart as doubtful, which this copy shows in italics. Casting out demons and speaking in tongues are also in Acts 16:18 and 2:4."
   },
   {
    "book": 41,
@@ -784,7 +784,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Set apart as doubtful, with Mark 16:9-20",
-   "note": "Mark 16:9-20 is in nearly all manuscripts and the Textus Receptus but not in Sinaiticus or Vaticanus, which end at 16:8; Weymouth keeps the passage but sets it apart as doubtful, which this copy shows in italics."
+   "note": "Mark 16:9-20 is in nearly all manuscripts and the Textus Receptus but not in Sinaiticus or Vaticanus, which end at 16:8; Weymouth keeps the passage but sets it apart as doubtful, which this copy shows in italics. Paul unharmed by a snake and healing by the laying on of hands are also in Acts 28:3-8."
   },
   {
    "book": 41,

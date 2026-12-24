@@ -236,11 +236,11 @@ Index orationum tuarum, in generibus tuis. [Oratio](prayer.md) plura habet.
 
 [Aperi Orationem](app:prayer)
 
-**Novum genus** unum addit; **Adde punctum** punctum orationis ei addit. Punctum nota cum exauditum est.
+**Novum genus** unum addit; **Adde petitionem** petitionem ei addit. Petitionem nota cum exaudita est.
 
 ### Ora per singula
 
-**Ora per singula** puncta singillatim ostendit, ut pro singulis ordine ores.
+**Ora per singula** petitiones singillatim ostendit, ut pro singulis ordine ores.
 
 ## Interroga de Scriptura
 

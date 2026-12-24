@@ -236,11 +236,11 @@ Tvoj molitveni popis, u kategorijama po tvom izboru. [Molitva](prayer.md) ima vi
 
 [Otvori Molitvu](app:prayer)
 
-**Nova kategorija** dodaje kategoriju; **Dodaj nakanu** dodaje joj molitvenu nakanu. Označi nakanu kad je uslišana.
+**Nova kategorija** dodaje kategoriju; **Dodaj molitvenu potrebu** dodaje joj molitvenu potrebu. Označi potrebu kad je molitva uslišana.
 
 ### Moli se redom
 
-**Moli se redom** prikazuje nakane jednu po jednu, da se možeš moliti za svaku redom.
+**Moli se redom** prikazuje molitvene potrebe jednu po jednu, da se možeš moliti za svaku redom.
 
 ## Pitaj o Pismu
 

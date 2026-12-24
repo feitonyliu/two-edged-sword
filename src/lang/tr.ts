@@ -1064,10 +1064,11 @@ const tr: Record<keyof typeof en, Entry> = {
     "KJVnin en sık “{word}” olarak çevirdiği Yunanca ve İbranice kelimeler:",
   "The address must start with https://": "Adres https:// ile başlamalıdır",
   "The assistant is writing the overview…": "Asistan genel bakışı yazıyor…",
-  "The blessing closes: no AI assistant is set up to choose a verse.": "Bereket kapanışı: Bir ayet seçecek yapay zekâ asistanı kurulmamış.",
-  "The blessing closes: the assistant's choice couldn't be read.": "Bereket kapanışı: Asistanın seçimi okunamadı.",
-  "The blessing closes: {error}": "Bereket kapanışı: {error}",
-  "The blessing closes: {ref} isn't in this Bible.": "Bereket kapanışı: {ref} bu Kutsal Kitapta yok.",
+  "The blessing closes: no AI assistant is set up to choose a verse.":
+    "Sessiz zaman bereket duasıyla kapanıyor: Bir ayet seçecek yapay zekâ asistanı kurulmamış.",
+  "The blessing closes: the assistant's choice couldn't be read.": "Sessiz zaman bereket duasıyla kapanıyor: Asistanın seçimi okunamadı.",
+  "The blessing closes: {error}": "Sessiz zaman bereket duasıyla kapanıyor: {error}",
+  "The blessing closes: {ref} isn't in this Bible.": "Sessiz zaman bereket duasıyla kapanıyor: {ref} bu Kutsal Kitapta yok.",
   "The computer couldn't read its journal, so nothing was synced.": "Bilgisayar günlüğünü okuyamadı, bu yüzden hiçbir şey eşitlenmedi.",
   "The computer couldn't read its saved data, so nothing was synced.":
     "Bilgisayar kaydedilmiş verilerini okuyamadı, bu yüzden hiçbir şey eşitlenmedi.",
@@ -1184,7 +1185,7 @@ const tr: Record<keyof typeof en, Entry> = {
   Wed: "Çar",
   "Weekdays only": "Yalnızca iş günleri",
   "Welcome to Two-edged Sword": "Two-edged Sword uygulamasına hoş geldiniz",
-  "What Scriptures support this?": "Kutsal Yazılar bunu nasıl destekliyor?",
+  "What Scriptures support this?": "Kutsal Yazılar'daki hangi ayetler bunu destekliyor?",
   "What background helps me understand this?": "Bunu anlamama hangi arka plan bilgisi yardımcı olur?",
   "What each colour stands for, such as a theme. The highlight pickers show the names; leave one blank to keep the colour's own name.":
     "Her rengin neyi temsil ettiği, ör. bir tema. Vurgu seçicileri adları gösterir; rengin kendi adını korumak için birini boş bırakın.",

@@ -17,7 +17,7 @@ Aplikacija za proučavanje Biblije za macOS i Windows, za čitanje Biblija, kome
 | [Prijevodi i rukopisi](manuscripts.md) | Razlike u odnosu na KJV, grčki i hebrejski, Povijest KJV-a, targumi i Talmud |
 | [Dnevnik](journal.md) | Unosi povezani s recima, usklađeni s aplikacijama za bilješke u Markdownu kao što je [Brainstead](https://brainstead.davies.co.za/), i ispisani kao PDF |
 | [Tiho vrijeme](quiet-time.md) | Planovi čitanja, glazba za štovanje, podsjetnik, traka izbornika |
-| [Molitva](prayer.md) | Tvoj molitveni popis: kategorije, nakane, uslišane molitve, molitva redom |
+| [Molitva](prayer.md) | Tvoj molitveni popis: kategorije, molitvene potrebe, uslišane molitve, molitva redom |
 | [Pitaj](ask.md) | AI pomoćnik i što šalje |
 | [Knjižnica](library.md) | Tvoji moduli, dodavanje i izrada novih |
 

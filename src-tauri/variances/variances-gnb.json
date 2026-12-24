@@ -1,7 +1,7 @@
 {
  "module": "gnb",
  "base": "kjv",
- "updated": "2026-09-27",
+ "updated": "2026-12-24",
  "records": [
   {
    "book": 1,
@@ -4455,8 +4455,8 @@
    "verse": 9,
    "kind": "omission",
    "weight": "major",
-   "change": "In Mark 16:9–20, bracketed as not original",
-   "note": "The GNB sets Mark 16:9–20 apart as not original: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it. Also: Verses 9-20 bracketed as not in the oldest manuscripts."
+   "change": "In Mark 16:9–20, bracketed",
+   "note": "The GNB sets Mark 16:9–20 apart: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it. Also: Verses 9-20 bracketed as not in the oldest manuscripts."
   },
   {
    "book": 41,
@@ -4464,8 +4464,8 @@
    "verse": 10,
    "kind": "omission",
    "weight": "major",
-   "change": "In Mark 16:9–20, bracketed as not original",
-   "note": "The GNB sets Mark 16:9–20 apart as not original: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it."
+   "change": "In Mark 16:9–20, bracketed",
+   "note": "The GNB sets Mark 16:9–20 apart: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it."
   },
   {
    "book": 41,
@@ -4473,8 +4473,8 @@
    "verse": 11,
    "kind": "omission",
    "weight": "major",
-   "change": "In Mark 16:9–20, bracketed as not original",
-   "note": "The GNB sets Mark 16:9–20 apart as not original: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it."
+   "change": "In Mark 16:9–20, bracketed",
+   "note": "The GNB sets Mark 16:9–20 apart: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it."
   },
   {
    "book": 41,
@@ -4482,8 +4482,8 @@
    "verse": 12,
    "kind": "omission",
    "weight": "major",
-   "change": "In Mark 16:9–20, bracketed as not original",
-   "note": "The GNB sets Mark 16:9–20 apart as not original: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it."
+   "change": "In Mark 16:9–20, bracketed",
+   "note": "The GNB sets Mark 16:9–20 apart: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it."
   },
   {
    "book": 41,
@@ -4491,8 +4491,8 @@
    "verse": 13,
    "kind": "omission",
    "weight": "major",
-   "change": "In Mark 16:9–20, bracketed as not original",
-   "note": "The GNB sets Mark 16:9–20 apart as not original: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it."
+   "change": "In Mark 16:9–20, bracketed",
+   "note": "The GNB sets Mark 16:9–20 apart: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it."
   },
   {
    "book": 41,
@@ -4500,8 +4500,8 @@
    "verse": 14,
    "kind": "omission",
    "weight": "major",
-   "change": "In Mark 16:9–20, bracketed as not original",
-   "note": "The GNB sets Mark 16:9–20 apart as not original: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it."
+   "change": "In Mark 16:9–20, bracketed",
+   "note": "The GNB sets Mark 16:9–20 apart: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it."
   },
   {
    "book": 41,
@@ -4509,8 +4509,8 @@
    "verse": 15,
    "kind": "omission",
    "weight": "major",
-   "change": "In Mark 16:9–20, bracketed as not original",
-   "note": "The GNB sets Mark 16:9–20 apart as not original: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it."
+   "change": "In Mark 16:9–20, bracketed",
+   "note": "The GNB sets Mark 16:9–20 apart: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it."
   },
   {
    "book": 41,
@@ -4518,8 +4518,8 @@
    "verse": 16,
    "kind": "omission",
    "weight": "major",
-   "change": "In Mark 16:9–20, bracketed as not original",
-   "note": "The GNB sets Mark 16:9–20 apart as not original: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it."
+   "change": "In Mark 16:9–20, bracketed",
+   "note": "The GNB sets Mark 16:9–20 apart: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it."
   },
   {
    "book": 41,
@@ -4527,8 +4527,8 @@
    "verse": 17,
    "kind": "omission",
    "weight": "major",
-   "change": "In Mark 16:9–20, bracketed as not original",
-   "note": "The GNB sets Mark 16:9–20 apart as not original: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it."
+   "change": "In Mark 16:9–20, bracketed",
+   "note": "The GNB sets Mark 16:9–20 apart: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it. Casting out demons and speaking in tongues are also in Acts 16:18 and 2:4."
   },
   {
    "book": 41,
@@ -4536,8 +4536,8 @@
    "verse": 18,
    "kind": "omission",
    "weight": "major",
-   "change": "In Mark 16:9–20, bracketed as not original",
-   "note": "The GNB sets Mark 16:9–20 apart as not original: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it."
+   "change": "In Mark 16:9–20, bracketed",
+   "note": "The GNB sets Mark 16:9–20 apart: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it. Paul unharmed by a snake and healing by the laying on of hands are also in Acts 28:3-8."
   },
   {
    "book": 41,
@@ -4545,8 +4545,8 @@
    "verse": 19,
    "kind": "omission",
    "weight": "major",
-   "change": "In Mark 16:9–20, bracketed as not original",
-   "note": "The GNB sets Mark 16:9–20 apart as not original: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it."
+   "change": "In Mark 16:9–20, bracketed",
+   "note": "The GNB sets Mark 16:9–20 apart: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it."
   },
   {
    "book": 41,
@@ -4554,8 +4554,8 @@
    "verse": 20,
    "kind": "omission",
    "weight": "major",
-   "change": "In Mark 16:9–20, bracketed as not original",
-   "note": "The GNB sets Mark 16:9–20 apart as not original: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it. Also: Omits the closing \"Amen\"; ending bracketed."
+   "change": "In Mark 16:9–20, bracketed",
+   "note": "The GNB sets Mark 16:9–20 apart: Sinaiticus and Vaticanus end at 16:8; most later manuscripts, the Byzantine majority and the Textus Receptus have it. Also: Omits the closing \"Amen\"; ending bracketed."
   },
   {
    "book": 42,
@@ -5076,8 +5076,8 @@
    "verse": 53,
    "kind": "omission",
    "weight": "major",
-   "change": "In John 7:53–8:11, bracketed as not original",
-   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart as not original: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it."
+   "change": "In John 7:53–8:11, bracketed",
+   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it."
   },
   {
    "book": 43,
@@ -5085,8 +5085,8 @@
    "verse": 1,
    "kind": "omission",
    "weight": "major",
-   "change": "In John 7:53–8:11, bracketed as not original",
-   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart as not original: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it."
+   "change": "In John 7:53–8:11, bracketed",
+   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it."
   },
   {
    "book": 43,
@@ -5094,8 +5094,8 @@
    "verse": 2,
    "kind": "omission",
    "weight": "major",
-   "change": "In John 7:53–8:11, bracketed as not original",
-   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart as not original: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it."
+   "change": "In John 7:53–8:11, bracketed",
+   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it."
   },
   {
    "book": 43,
@@ -5103,8 +5103,8 @@
    "verse": 3,
    "kind": "omission",
    "weight": "major",
-   "change": "In John 7:53–8:11, bracketed as not original",
-   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart as not original: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it."
+   "change": "In John 7:53–8:11, bracketed",
+   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it."
   },
   {
    "book": 43,
@@ -5112,8 +5112,8 @@
    "verse": 4,
    "kind": "omission",
    "weight": "major",
-   "change": "In John 7:53–8:11, bracketed as not original",
-   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart as not original: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it."
+   "change": "In John 7:53–8:11, bracketed",
+   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it."
   },
   {
    "book": 43,
@@ -5121,8 +5121,8 @@
    "verse": 5,
    "kind": "omission",
    "weight": "major",
-   "change": "In John 7:53–8:11, bracketed as not original",
-   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart as not original: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it."
+   "change": "In John 7:53–8:11, bracketed",
+   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it."
   },
   {
    "book": 43,
@@ -5130,8 +5130,8 @@
    "verse": 6,
    "kind": "omission",
    "weight": "major",
-   "change": "In John 7:53–8:11, bracketed as not original",
-   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart as not original: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it."
+   "change": "In John 7:53–8:11, bracketed",
+   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it."
   },
   {
    "book": 43,
@@ -5139,8 +5139,8 @@
    "verse": 7,
    "kind": "omission",
    "weight": "major",
-   "change": "In John 7:53–8:11, bracketed as not original",
-   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart as not original: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it."
+   "change": "In John 7:53–8:11, bracketed",
+   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it."
   },
   {
    "book": 43,
@@ -5148,8 +5148,8 @@
    "verse": 8,
    "kind": "omission",
    "weight": "major",
-   "change": "In John 7:53–8:11, bracketed as not original",
-   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart as not original: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it."
+   "change": "In John 7:53–8:11, bracketed",
+   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it."
   },
   {
    "book": 43,
@@ -5157,8 +5157,8 @@
    "verse": 9,
    "kind": "omission",
    "weight": "major",
-   "change": "In John 7:53–8:11, bracketed as not original",
-   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart as not original: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it. Also: Omits \"being convicted by their own conscience\"."
+   "change": "In John 7:53–8:11, bracketed",
+   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it. Also: Omits \"being convicted by their own conscience\"."
   },
   {
    "book": 43,
@@ -5166,8 +5166,8 @@
    "verse": 10,
    "kind": "omission",
    "weight": "major",
-   "change": "In John 7:53–8:11, bracketed as not original",
-   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart as not original: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it. Also: Omits \"saw none but the woman\" and \"thine accusers\"."
+   "change": "In John 7:53–8:11, bracketed",
+   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it. Also: Omits \"saw none but the woman\" and \"thine accusers\"."
   },
   {
    "book": 43,
@@ -5175,8 +5175,8 @@
    "verse": 11,
    "kind": "omission",
    "weight": "major",
-   "change": "In John 7:53–8:11, bracketed as not original",
-   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart as not original: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it."
+   "change": "In John 7:53–8:11, bracketed",
+   "note": "The GNB sets John 7:53–8:11, the woman taken in adultery, apart: P66, P75, Sinaiticus and Vaticanus lack it; the Byzantine majority and the Textus Receptus have it."
   },
   {
    "book": 43,
@@ -6346,7 +6346,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"The Lord Jesus Christ\" becomes \"The Lord\"; omits subscription",
-   "note": "\"Jesus Christ\" is in the Textus Receptus but not in Sinaiticus (original hand) or others; \"Amen\" and the subscription are later additions. The Lord meant is Christ."
+   "note": "\"Jesus Christ\" is in the Textus Receptus but not in Sinaiticus (original hand) or others; \"Amen\" is in the Byzantine majority, and the subscription is a copyist's note. The Lord meant is Christ."
   },
   {
    "book": 56,
@@ -6661,7 +6661,7 @@
    "kind": "trinity",
    "weight": "major",
    "change": "Omits the heavenly witnesses: Father, Word and Holy Ghost",
-   "note": "The Johannine Comma is in the Textus Receptus and some late Latin witnesses but in no Greek manuscript before the 14th century except as a later addition; the critical text omits it. The Trinity is taught elsewhere, as in Matthew 28:19."
+   "note": "The Johannine Comma is in the Textus Receptus and some late Latin witnesses but in no Greek manuscript before the 14th century except in the margin; the critical text omits it. The Trinity is taught elsewhere, as in Matthew 28:19."
   },
   {
    "book": 62,

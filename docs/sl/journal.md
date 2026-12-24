@@ -8,12 +8,12 @@
 
 ## Pisanje
 
-⌘N začne datiran vnos. Vsak vnos je povezan z verzi, o katerih govori, in se prikaže ob njih v [Beri](app:read).
+⌘N začne datiran vnos. Vsak vnos je povezan z vrsticami, o katerih govori, in se prikaže ob njih v [Beri](app:read).
 
 Orodna vrstica ima naslove, krepko, ležeče, sezname in navedke ter lahko:
 
 - poudari, v istih osmih barvah kot Beri in knjige
-- vstavi verz iz Biblije ali ga poveže
+- vstavi vrstico iz Biblije ali jo poveže
 - doda oznako
 
 Na desni strani orodne vrstice:
@@ -26,11 +26,11 @@ Na desni strani orodne vrstice:
 
 **Oznake.** V vnos vtipkajte #, da s seznama izberete oznako: najprej teme vaših poudarkov, nato oznake, ki jih uporabljate največ. S puščičnimi tipkami in Enter izberete eno.
 
-**Povezave.** Pod naslovom **Povezano z** našteje verze in odstavke knjig, o katerih je vnos. Kliknite enega, da greste tja; × ob njem prekine povezavo.
+**Povezave.** Pod naslovom **Povezano z** našteje vrstice in odstavke knjig, o katerih je vnos. Kliknite enega, da greste tja; × ob njem prekine povezavo.
 
-**Iskanje vnosov.** Oznake nad seznamom vnosov ga filtrirajo: najpogosteje uporabljene so prve, **+n več** pokaže ostale (**Manj** jih skrije). Polje nad njimi filtrira po besedah, oznakah (z # ali brez) ali verzih; Esc ga počisti.
+**Iskanje vnosov.** Oznake nad seznamom vnosov ga filtrirajo: najpogosteje uporabljene so prve, **+n več** pokaže ostale (**Manj** jih skrije). Polje nad njimi filtrira po besedah, oznakah (z # ali brez) ali vrsticah; Esc ga počisti.
 
-**Svetopisemski sklici**, ki jih vtipkate, postanejo povezave. Z miško se ustavite nad enim, da preberete verz; kliknite ga, da ga odprete. Deluje večina načinov zapisa sklica, celo pogoste tipkarske napake ("Isiah").
+**Svetopisemski sklici**, ki jih vtipkate, postanejo povezave. Z miško se ustavite nad enim, da preberete vrstico; kliknite ga, da ga odprete. Deluje večina načinov zapisa sklica, celo pogoste tipkarske napake ("Isiah").
 
 ⌘F išče v vnosu, ⌥⌘F pa zamenjuje.
 
@@ -44,7 +44,7 @@ Na desni strani orodne vrstice:
 
 **Vprašaj** (desno v orodni vrstici) ima dve možnosti:
 
-- **Ta vnos**: o vnosu in njegovih verzih. Najprej izberite nekaj besedila, da vprašate samo o tem. **Vstavi v vnos** doda odgovor.
+- **Ta vnos**: o vnosu in njegovih vrsticah. Najprej izberite nekaj besedila, da vprašate samo o tem. **Vstavi v vnos** doda odgovor.
 - **Ves dnevnik**: o vseh vnosih, ki jih prikazuje seznam, zato ga oznaka ali filter zoži. Na primer: »Katere teme se vedno znova vračajo?«
 
 Odgovor iz Vprašaj kjer koli v aplikaciji lahko z enim klikom dodate v dnevnik.
@@ -54,7 +54,7 @@ Odgovor iz Vprašaj kjer koli v aplikaciji lahko z enim klikom dodate v dnevnik.
 **Natisni** (gumb s tiskalnikom v orodni vrstici) shrani vnose kot PDF ali kot eno datoteko Markdown. Pod **Vnosi** izberite:
 
 - **Ta vnos**.
-- **O** njegovih verzih ali njegovem poglavju: vsi vnosi, napisani o njih.
+- **O** njegovih vrsticah ali njegovem poglavju: vsi vnosi, napisani o njih.
 - **Vnosi na seznamu**: oznaka ali filter jih zoži.
 - **Od** tega meseca, zadnjih 3 mesecev, tega leta ali izbranih datumov.
 
@@ -63,13 +63,13 @@ Naenkrat se natisne do 50 vnosov. Pri 3 ali več se PDF odpre z naslovnico: datu
 | Možnost | Kaj naredi |
 | --- | --- |
 | Vrstni red | Najstarejše ali najnovejše najprej |
-| Skupina | Brez, po oznakah (prva oznaka vsakega vnosa) ali po knjigah (knjiga njegovega prvega verza) |
+| Skupina | Brez, po oznakah (prva oznaka vsakega vnosa) ali po knjigah (knjiga njegove prve vrstice) |
 
 Pod **Vključi** obkljukajte, kaj naj se doda:
 
 | Možnost | Kaj doda |
 | --- | --- |
-| Besedilo verzov vsakega vnosa | Iz Biblije, ki jo berete |
+| Besedilo vrstic vsakega vnosa | Iz Biblije, ki jo berete |
 | Z vašimi besedami | Imena, ki jih uporabljate za Boga, besede in zveze, ki jih ponavljate, kdaj pišete in kaj ste poudarili. Izračunano na vašem računalniku; nič se nikamor ne pošlje |
 | Vsak vnos na novi strani | Stran za vsak vnos |
 | Pregled AI-pomočnika | Kako se vnosi povezujejo in njihove ključne teme |

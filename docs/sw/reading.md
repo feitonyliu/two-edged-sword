@@ -72,9 +72,9 @@ Baadhi ya Biblia zina madokezo yake (ESV+ inayo). Alama ndogo katika maandishi h
 
 Alama hizo hufichwa katika hali ya kulenga.
 
-### Vitabu vya Nyongeza
+### Apokrifa
 
-Biblia zilizo navyo (Douay-Rheims, Vulgata, Bishops' Bible na Septuaginta) huonyesha sehemu ya Vitabu vya Nyongeza katika kichagua kifungu, kati ya Agano la Kale na Agano Jipya. Sura za Vitabu vya Nyongeza huwekewa alama ya manjano popote zinapotokea.
+Biblia zilizo nayo (Douay-Rheims, Vulgata, Bishops' Bible na Septuaginta) huonyesha sehemu ya Apokrifa katika kichagua kifungu, kati ya Agano la Kale na Agano Jipya. Sura za Apokrifa huwekewa alama ya manjano popote zinapotokea.
 
 ## Vitabu na tafakari
 

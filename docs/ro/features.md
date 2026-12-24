@@ -17,7 +17,7 @@ O aplicație de studiu biblic pentru macOS și Windows, pentru citirea Bibliilor
 | [Traduceri și manuscrise](manuscripts.md) | Diferențe față de KJV, greacă și ebraică, Istoricul KJV, Targumurile și Talmudul |
 | [Jurnal](journal.md) | Intrări legate de versete, ținute în pas cu aplicații de note Markdown precum [Brainstead](https://brainstead.davies.co.za/) și tipărite ca PDF |
 | [Timp de liniște](quiet-time.md) | Planuri de citire, muzică de închinare, mementoul, bara de meniu |
-| [Rugăciune](prayer.md) | Lista dumneavoastră de rugăciune: categorii, puncte, rugăciuni cu răspuns, rugăciunea pentru toate |
+| [Rugăciune](prayer.md) | Lista dumneavoastră de rugăciune: categorii, motive de rugăciune, rugăciuni cu răspuns, rugăciunea pentru toate |
 | [Întreabă](ask.md) | Asistentul AI și ce trimite |
 | [Bibliotecă](library.md) | Modulele dumneavoastră, adăugarea și crearea altora |
 

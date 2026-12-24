@@ -122,7 +122,7 @@ La prima volta, macOS chiede se l'app può controllare Music.
 
 ## Preghiera
 
-Aggiungi un passo **Preghiera** ai [passi](#steps) di un piano per pregare ogni giorno sulla tua [lista di preghiera](prayer.md): un punto alla volta, con **Avanti**, **Indietro** ed **Esauditi**. **Continua**, alla fine, prosegue con il Tempo di quiete.
+Aggiungi un passo **Preghiera** ai [passi](#steps) di un piano per pregare ogni giorno sulla tua [lista di preghiera](prayer.md): un motivo alla volta, con **Avanti**, **Indietro** ed **Esauditi**. **Continua**, alla fine, prosegue con il Tempo di quiete.
 
 ## Versetto finale
 

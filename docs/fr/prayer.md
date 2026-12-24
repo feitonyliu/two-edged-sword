@@ -13,7 +13,7 @@
 Prière (⌘7) garde les personnes et les choses pour lesquelles vous priez, dans des catégories que vous créez : Famille, Travail, Église, ou toute autre.
 
 - **Nouvelle catégorie** en ajoute une. Tapez son nom et appuyez sur Retour ; elle est alors prête pour son premier sujet.
-- **Ajouter un point**, en bas d'une catégorie, ajoute un sujet de prière. Retour l'ajoute et laisse le champ ouvert pour le suivant.
+- **Ajouter un sujet**, en bas d'une catégorie, ajoute un sujet de prière. Retour l'ajoute et laisse le champ ouvert pour le suivant.
 - Cliquez sur un sujet pour le modifier. Un sujet peut avoir une courte note et des versets sur lesquels prier : tapez-en un, comme `Phil 4:6`, dans **Ajouter un verset** et appuyez sur Retour. **Terminé** enregistre le sujet ; Échap le laisse tel qu'il était.
 - Cliquez sur un verset d'un sujet pour le lire.
 - Le **⋯** d'une catégorie la renomme, change sa couleur, ou la supprime avec ses sujets.

@@ -236,11 +236,11 @@ Tvoj modlitebný zoznam vo vlastných kategóriách. Viac nájdeš v časti [Mod
 
 [Otvoriť Modlitbu](app:prayer)
 
-**Nová kategória** pridá kategóriu; **Pridať zámer** do nej pridá modlitebný zámer. Keď je zámer vyslyšaný, odškrtni ho.
+**Nová kategória** pridá kategóriu; **Pridať modlitebný námet** do nej pridá modlitebný námet. Keď je modlitba vyslyšaná, odškrtni námet.
 
 ### Modlitba celým zoznamom
 
-**Modlitba celým zoznamom** ukazuje zámery jeden po druhom, aby si sa mohol modliť za každý postupne.
+**Modlitba celým zoznamom** ukazuje námety jeden po druhom, aby si sa mohol modliť za každý postupne.
 
 ## Pýtaj sa na Písmo
 

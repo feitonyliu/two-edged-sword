@@ -12,7 +12,7 @@
 
 Läs visar kapitlet bredvid en studiepanel, som följer den vers du markerar.
 
-Skärmsläckaren och skärmlåset slås inte på medan [Läs](app:read) eller [Jämför](app:compare) ligger främst, under stillheten, eller medan något läses upp. På Läs och Jämför upphör det efter 10 minuter utan att musen eller tangentbordet används.
+Skärmsläckaren och skärmlåset slås inte på medan [Läs](app:read) eller [Jämför](app:compare) ligger främst, under den stilla stunden, eller medan något läses upp. På Läs och Jämför upphör det efter 10 minuter utan att musen eller tangentbordet används.
 
 ### Studiepanelen
 

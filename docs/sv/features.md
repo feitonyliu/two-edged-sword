@@ -16,7 +16,7 @@ En bibelstudieapp för macOS och Windows, där du läser biblar, kommentarer, or
 | [Studium](study.md) | Jämför översättningar, Sök, Ordstudium |
 | [Översättningar och handskrifter](manuscripts.md) | Skillnader mot KJV, grekiska och hebreiska, KJV:s historia, targumerna och Talmud |
 | [Dagbok](journal.md) | Anteckningar kopplade till verser, synkade med Markdown-anteckningsappar som [Brainstead](https://brainstead.davies.co.za/), och utskrivna som PDF |
-| [Stillhet](quiet-time.md) | Läseplaner, tillbedjansmusik, påminnelsen, menyraden |
+| [Stilla stund](quiet-time.md) | Läseplaner, tillbedjansmusik, påminnelsen, menyraden |
 | [Bön](prayer.md) | Din bönelista: kategorier, böneämnen, besvarade böner, att be igenom listan |
 | [Fråga](ask.md) | AI-assistenten och vad den skickar |
 | [Bibliotek](library.md) | Dina moduler, och hur du lägger till och bygger fler |
@@ -117,7 +117,7 @@ Avsnitten i Inställningar, i ordning:
 - **[Uppläsning](app:settings#listening)**: rösten, de naturliga offline-rösterna att ladda ner, de hebreiska, grekiska och latinska rösterna, uttal, hastighet, och vad som gäller under uppläsning: markera varje ord, fortsätt in i nästa kapitel eller anteckning, läs versnummer. Även bilderna som visas medan en sång spelas, med en vers under varje och vilken bibel den kommer från.
 - **[Dagbok](app:settings#journal)**: var anteckningarna sparas, noteringar bredvid verser, och grammatikkontroll.
 - **[AI-assistent](app:settings#ai-assistant)**: vilka verktyg som är installerade, standardmodellen, vad Fråga får läsa och skicka, om den föreslår en nästa fråga, och dina chattar ([Fråga](ask.md)).
-- **[Stillhet](app:settings#quiet-time)**: den dagliga påminnelsen, och vad som ska hända när du hamnar efter.
+- **[Stilla stund](app:settings#quiet-time)**: den dagliga påminnelsen, och vad som ska hända när du hamnar efter.
 - **[Telefoner och surfplattor](app:settings#phones-and-tablets)**: att para ihop en telefon, och de ihopparade enheterna, med när var och en senast synkade ([Synka med telefonen](#sync-with-your-phone)).
 - Längst ned: appens version, dess licens, **Webbplats** och **Sök efter uppdateringar…**.
 
@@ -128,7 +128,7 @@ Telefonappen, för iPhone, iPad och Android, håller detta likadant som på den 
 - bokmärken och markeringar
 - dagboken: anteckningar som skrivs eller ändras på en telefon sparas i dina dagboksfiler här
 - bönelistan
-- läseplaner, de dagar som är avbockade, och stillhetens steg
+- läseplaner, de dagar som är avbockade, och den stilla stundens steg
 - de andaktssidor du har lagt till
 - Senast, och kapitlet du är på i varje bok
 

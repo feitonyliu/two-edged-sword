@@ -17,7 +17,7 @@ Yon aplikasyon pou etidye Bib la sou macOS ak Windows, pou li Bib, kòmantè, di
 | [Tradiksyon ak maniskri](manuscripts.md) | Diferans ak KJV a, grèk ak ebre, Istwa KJV, Targums yo ak Talmud la |
 | [Jounal](journal.md) | Antre ki lye ak vèsè, ki rete menm jan ak aplikasyon nòt Markdown tankou [Brainstead](https://brainstead.davies.co.za/), epi ou ka enprime yo an PDF |
 | [Tan kalm](quiet-time.md) | Plan lekti, mizik adorasyon, rapèl la, ba meni an |
-| [Lapriyè](prayer.md) | Lis lapriyè ou: kategori, pwen, lapriyè ki reponn, priye youn apre lòt |
+| [Lapriyè](prayer.md) | Lis lapriyè ou: kategori, sijè lapriyè, lapriyè Bondye reponn, priye youn apre lòt |
 | [Mande](ask.md) | Asistan AI a ak sa li voye |
 | [Bibliyotèk](library.md) | Modil ou yo, ajoute ak fabrike lòt ankò |
 
@@ -132,7 +132,7 @@ Aplikasyon telefòn nan, pou iPhone, iPad ak Android, kenbe bagay sa yo menm jan
 - sit wèb devosyonèl ou ajoute yo
 - Resan, ak chapit ou rive nan chak liv
 
-Chante adorasyon ak vèsè fèmti jodi a, ki chwazi isit la, ale sou telefòn nan pou li jwe ak li yo.
+Chante adorasyon ak dènye vèsè jodi a, ki chwazi isit la, ale sou telefòn nan pou li jwe ak li yo.
 
 Pou konekte yon telefòn oswa yon tablèt:
 
@@ -166,7 +166,7 @@ Bib ak liv yo kenbe pwòp kondisyon yo:
 
 | Kisa | Kondisyon |
 |---|---|
-| Modil entegre yo | Domèn piblik, pifò ladan yo. ⓘ chak modil sou ekran Bibliyotèk la di ki kote li soti. Kouvèti yo desine pou aplikasyon an, ak polis Google Fonts (SIL Open Font License). Ak lisans ouvè: kote, referans kwa ak kote sou kat OpenBible.info yo (CC BY), angle mo pa mo STEPBible (CC BY), fòm mo Septant GLAUx nan LXX-Brenton+ (CC BY-SA), Bib ebre Ginsburg (Apache 2.0 ak GPL 3), Miqra according to the Masorah soti nan Wikisource ebre (CC BY-SA). Pou itilizasyon ki pa komèsyal sèlman: Vulg-C+, ki gen etikèt ki soti nan yon modèl ki fòme sou treebank PROIEL (CC BY-NC-SA), ak Targum+ ak Ps-Jon+, ki gen yon pati nan angle yo ki soti nan yon vèsyon nimerik diksyonè Jastrow (CC BY-NC); kite twa sa yo deyò nenpòt vèsyon yo vann |
+| Modil entegre yo | Domèn piblik, pifò ladan yo. ⓘ chak modil sou ekran Bibliyotèk la di ki kote li soti. Kouvèti yo desine pou aplikasyon an, ak polis Google Fonts (SIL Open Font License). Ak lisans ouvè: kote, referans kwaze ak kote sou kat OpenBible.info yo (CC BY), angle mo pa mo STEPBible (CC BY), fòm mo Septant GLAUx nan LXX-Brenton+ (CC BY-SA), Bib ebre Ginsburg (Apache 2.0 ak GPL 3), Miqra according to the Masorah soti nan Wikisource ebre (CC BY-SA). Pou itilizasyon ki pa komèsyal sèlman: Vulg-C+, ki gen etikèt ki soti nan yon modèl ki fòme sou treebank PROIEL (CC BY-NC-SA), ak Targum+ ak Ps-Jon+, ki gen yon pati nan angle yo ki soti nan yon vèsyon nimerik diksyonè Jastrow (CC BY-NC); kite twa sa yo deyò nenpòt vèsyon yo vann |
 | Modil yo fabrike ak script kòd sous la | Jan chak script di: pifò domèn piblik oswa CC BY (STEPBible, Open Scriptures), kèk pou etid pèsonèl |
 | Modil e-Sword X yo | Lisans e-Sword: li kote e-Sword kenbe yo, pa janm kopye |
 | Vwa natirèl san entènèt yo | Kokoro: Apache 2.0 (done eSpeak NG li GPL 3). Ebre (BlueTTS): MIT, dekodè odyo li BigScience OpenRAIL-M, vwayèl pa RenikudPlus (Apache 2.0), vwa soti nan LibriTTS-R (CC BY 4.0). Grèk (Pocket): CC BY 4.0, soti nan Pocket TTS Kyutai, vwa soti nan Mozilla Common Voice (CC0). Yo pa dwe itilize yo pou pase pou yon moun ki egziste vre, ni pou fè kwè sa yo di se yon vrè anrejistreman |

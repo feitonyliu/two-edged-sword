@@ -1,7 +1,7 @@
 {
  "module": "bsb",
  "base": "kjv",
- "updated": "2026-10-23",
+ "updated": "2026-12-24",
  "records": [
   {
    "book": 1,
@@ -3556,7 +3556,7 @@
    "kind": "trinity",
    "weight": "minor",
    "change": "Omits \"in earth\" and \"in one\"",
-   "note": "The words belong to the same late addition as verse 7; without it the three witnesses are the Spirit, the water and the blood."
+   "note": "The words belong with the heavenly witnesses of verse 7 and are in the same manuscripts; without it the three witnesses are the Spirit, the water and the blood."
   },
   {
    "book": 62,

@@ -1,6 +1,6 @@
 <!-- source: library.md 2644b0a6e226 -->
 
-# Libraria
+# Biblioteka
 
 <!-- mac -->
 Në Mac, aplikacioni lexon Bibla dhe libra nga tre vende, dhe nuk i ndryshon kurrë:
@@ -9,11 +9,11 @@ Në Mac, aplikacioni lexon Bibla dhe libra nga tre vende, dhe nuk i ndryshon kur
 |---|---|
 | `~/Library/Application Support/Two-edged Sword/Modules/` | Dosja juaj e moduleve: çfarë kopjoni në të, dhe modulet që ndërtoni |
 | Brenda aplikacionit | Modulet e integruara (më poshtë) |
-| `~/Library/Containers/net.e-sword.e-Sword-X/Data/Library/Application Support/` | Libraria e e-Sword X, nëse keni e-Sword X |
+| `~/Library/Containers/net.e-sword.e-Sword-X/Data/Library/Application Support/` | Biblioteka e e-Sword X, nëse keni e-Sword X |
 
 - Kur më shumë se një vend ka të njëjtin modul, përdoret i pari në këtë listë, përveç nëse zgjidhni kopjen e e-Sword X nën **Edhe në e-Sword X**.
 - e-Sword X nuk është i nevojshëm. Pa të, ajo dosje anashkalohet.
-- Për ta lënë jashtë librarinë e e-Sword X, fikni **Lexo me e-Sword X** në ekranin Libraria.
+- Për ta lënë jashtë bibliotekën e e-Sword X, fikni **Lexo me e-Sword X** në ekranin Biblioteka.
 <!-- /mac -->
 
 <!-- windows -->
@@ -28,10 +28,10 @@ Kur të dyja kanë të njëjtin modul, përdoret kopja e dosjes suaj të modulev
 <!-- /windows -->
 
 <!-- github -->
-**Përmbajtja:** [Ekrani Libraria](#the-library-screen) · [Modulet e integruara](#built-in-modules) · [Formatet](#formats) · [Shtimi i moduleve](#adding-modules) · [Ndërtimi i moduleve](#building-modules) · [Module falas që ia vlen t'i keni](#free-modules-worth-having) · [Falënderim për e-Sword](#thanks-to-e-sword)
+**Përmbajtja:** [Ekrani Biblioteka](#the-library-screen) · [Modulet e integruara](#built-in-modules) · [Formatet](#formats) · [Shtimi i moduleve](#adding-modules) · [Ndërtimi i moduleve](#building-modules) · [Module falas që ia vlen t'i keni](#free-modules-worth-having) · [Falënderim për e-Sword](#thanks-to-e-sword)
 <!-- /github -->
 
-## Ekrani Libraria
+## Ekrani Biblioteka
 
 - Rendit çdo modul, me madhësinë dhe veçoritë e tij. ⓘ pranë njërit tregon përshkrimin e tij, kushtet e tij (domen publik, licencë e hapur, përdorim jokomercial ose personal) dhe nga cila dosje erdhi. Modulet që ndërton aplikacioni kanë edhe një histori të shkurtër të punës.
 - **Në përzgjedhës** zgjedh cilat Bibla shfaqen në menunë e Biblës. Menuja i grupon sipas gjuhës: së pari anglisht, pastaj gjuhët e tjera, pastaj gjuhët origjinale.
@@ -39,7 +39,7 @@ Kur të dyja kanë të njëjtin modul, përdoret kopja e dosjes suaj të modulev
 - **Riskano** merr modulet e shtuara që kur u hap aplikacioni.
 - **Shfaq në <!-- mac -->Finder<!-- /mac --><!-- github --> (Mac) ose <!-- /github --><!-- windows -->File Explorer<!-- /windows --><!-- github --> (Windows)<!-- /github -->** hap dosjen tuaj të moduleve.
 <!-- mac -->
-- **Lexo me e-Sword X** e ndez ose e fik librarinë e e-Sword X.
+- **Lexo me e-Sword X** e ndez ose e fik bibliotekën e e-Sword X.
 - [Edhe në e-Sword X](app:library#copies) rendit modulet që i kanë si aplikacioni ashtu edhe e-Sword X, dhe cila kopje lexohet për secilin. Kopja e vetë aplikacionit është e parazgjedhura. ⓘ pranë çdo zgjedhjeje e shpjegon atë.
 <!-- /mac -->
 
@@ -117,7 +117,7 @@ Aplikacioni vjen me këto, ndaj punon pa pasur gjë tjetër të instaluar. Të g
 | Systematic Theology e Strong (1907), të tre vëllimet | Project Gutenberg |
 
 <!-- mac -->
-Nëse e-Sword X ka edhe ai një nga këto, mund të lexoni kopjen e tij: zgjidhni **e-Sword X** pranë tij nën [Edhe në e-Sword X](app:library#copies) në ekranin Libraria. Ajo listë shfaqet vetëm kur **Lexo me e-Sword X** është i ndezur.
+Nëse e-Sword X ka edhe ai një nga këto, mund të lexoni kopjen e tij: zgjidhni **e-Sword X** pranë tij nën [Edhe në e-Sword X](app:library#copies) në ekranin Biblioteka. Ajo listë shfaqet vetëm kur **Lexo me e-Sword X** është i ndezur.
 <!-- /mac -->
 
 ## Formatet
@@ -133,20 +133,20 @@ Aplikacioni lexon formatet e e-Sword X për Mac:
 | `.refi` | Libra referues, dhe harta e kronologji |
 | `.devi` | Meditime |
 
-Ekrani Libraria u jep hartave dhe kronologjive një kartë më vete, dhe po ashtu traktateve të Talmudit.
+Ekrani Biblioteka u jep hartave dhe kronologjive një kartë më vete, dhe po ashtu traktateve të Talmudit.
 
 Nuk lexon formatet e e-Sword për Windows (`.bblx`, `.cmtx` e kështu me radhë), EPUB ose module SWORD. Kur një modul vjen në të dy formatet, merrni atë për Mac, edhe në Windows: e-Sword për Windows e enkripton tekstin e moduleve të veta, ndaj aplikacioni nuk mund ta lexojë.
 
 ## Shtimi i moduleve
 
 <!-- mac -->
-- **Nga e-Sword**: shkarkojini te dritarja Download e e-Sword X. Ato shkojnë në librarinë e tij, të cilën e lexon aplikacioni.
+- **Nga e-Sword**: shkarkojini te dritarja Download e e-Sword X. Ato shkojnë në bibliotekën e tij, të cilën e lexon aplikacioni.
 <!-- /mac -->
-- **Nga vende të tjera**: kopjoni skedarin në dosjen tuaj të moduleve (jo në një nëndosje). **Shfaq në <!-- mac -->Finder<!-- /mac --><!-- github --> (Mac) ose <!-- /github --><!-- windows -->File Explorer<!-- /windows --><!-- github --> (Windows)<!-- /github -->** në ekranin Libraria e hap atë.
+- **Nga vende të tjera**: kopjoni skedarin në dosjen tuaj të moduleve (jo në një nëndosje). **Shfaq në <!-- mac -->Finder<!-- /mac --><!-- github --> (Mac) ose <!-- /github --><!-- windows -->File Explorer<!-- /windows --><!-- github --> (Windows)<!-- /github -->** në ekranin Biblioteka e hap atë.
 
 Pastaj shtypni **Riskano**.
 
-Në telefon ose tablet, hapni ☰ › Libraria:
+Në telefon ose tablet, hapni ☰ › Biblioteka:
 
 - **Për t'u shkarkuar** rendit më shumë module: prekni butonin e shkarkimit pranë njërit.
 - **Shto nga Files** shton një skedar moduli që keni në pajisje.
@@ -194,7 +194,7 @@ Këto janë në domenin publik. Ato të shënuara e-Sword vijnë nga dritarja Do
 
 ## Falënderim për e-Sword
 
-Rick Meyers e ka dhënë e-Sword falas që nga viti 2000, dhe ai ua ka vënë në duar miliona njerëzve fjalën e Perëndisë, bashkë me komente, fjalorë dhe leksikone të një jete të tërë. Ky aplikacion lexon formatet e e-Sword X dhe, nëse keni e-Sword X, librarinë e tij. Këtë ia detyron punës së tij. Faleminderit, Rick.
+Rick Meyers e ka dhënë e-Sword falas që nga viti 2000, dhe ai ua ka vënë në duar miliona njerëzve fjalën e Perëndisë, bashkë me komente, fjalorë dhe leksikone të një jete të tërë. Ky aplikacion lexon formatet e e-Sword X dhe, nëse keni e-Sword X, bibliotekën e tij. Këtë ia detyron punës së tij. Faleminderit, Rick.
 
 - e-Sword është falas, por nuk na takon ne ta ndajmë. Licenca e tij nuk lejon që modulet e tij t'u jepen të tjerëve, ndaj aplikacioni nuk i kopjon kurrë, dhe asgjë nga e-Sword nuk është e integruar në të.
 - Për ta mbështetur punën e tij, shihni [e-sword.net](https://www.e-sword.net/support.html).

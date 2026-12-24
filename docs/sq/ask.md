@@ -10,7 +10,7 @@ Pyet u përgjigjet pyetjeve për çfarëdo që po shikoni: një pjesë, një fja
 - Pyet e njeh edhe këtë udhëzues, ndaj mund të pyesni si bëhet diçka në aplikacion ("si t'i fsheh nxjerrjet e mia në pah?").
 
 <!-- github -->
-**Përmbajtja:** [Claude Code, Codex, Antigravity ose Copilot](#claude-code-codex-antigravity-or-copilot) · [Përgjigje nga libraria juaj](#answers-from-your-library) · [Çfarë dërgohet](#what-is-sent)
+**Përmbajtja:** [Claude Code, Codex, Antigravity ose Copilot](#claude-code-codex-antigravity-or-copilot) · [Përgjigje nga biblioteka juaj](#answers-from-your-library) · [Çfarë dërgohet](#what-is-sent)
 <!-- /github -->
 
 ## Claude Code, Codex, Antigravity ose Copilot
@@ -39,14 +39,14 @@ Në Windows, instaloni çdo mjet në llogarinë e Windows ku përdorni aplikacio
 Pastaj identifikohuni: `claude`, `agy`, `codex login` ose `copilot` (shkruani `/login`). Një terminal i hapur para instalimit mund të mos e gjejë mjetin: dilni nga Windows dhe hyni sërish.
 <!-- /windows -->
 
-## Përgjigje nga libraria juaj
+## Përgjigje nga biblioteka juaj
 
-Për një pyetje rreth një pjese, aplikacioni i jep asistentit materialin e librarisë suaj për të: komentet, pjesën në çdo Bibël, zërat e leksikoneve, fjalorët, ndryshimet nga KJV dhe librat referues që citojnë vargjet.
+Për një pyetje rreth një pjese, aplikacioni i jep asistentit materialin e bibliotekës suaj për të: komentet, pjesën në çdo Bibël, zërat e leksikoneve, fjalorët, ndryshimet nga KJV dhe librat referues që citojnë vargjet.
 
 - Asistenti vendos çfarë i duhet. Një pyetje e shpejtë merr përgjigje menjëherë; "si ndryshojnë komentuesit?" e bën t'i lexojë dhe t'i krahasojë.
-- I thuhet të emërtojë burimin për çdo pikë, dhe të thotë kur libraria juaj nuk ka asgjë.
+- I thuhet të emërtojë burimin për çdo pikë, dhe të thotë kur biblioteka juaj nuk ka asgjë.
 - **Përfshi ditarin tim** (Cilësimet › Asistenti AI, fillimisht i fikur) shton hyrjet tuaja për pjesën.
-- Fikni **Kërko në librarinë time** (Cilësimet › Asistenti AI) për t'i dhënë vetëm tekstin e pjesës.
+- Fikni **Kërko në bibliotekën time** (Cilësimet › Asistenti AI) për t'i dhënë vetëm tekstin e pjesës.
 
 Librat dhe meditimet punojnë në të njëjtën mënyrë: asistenti mund të kërkojë në gjithë librin.
 

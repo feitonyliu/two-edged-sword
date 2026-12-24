@@ -238,9 +238,9 @@ Uw gebedslijst, in categorieën die u zelf maakt. [Gebed](prayer.md) vertelt mee
 
 **Nieuwe categorie** voegt er een toe; **Gebedspunt toevoegen** voegt er een gebedspunt aan toe. Vink een punt aan als het verhoord is.
 
-### Alles afbidden
+### Voor alles bidden
 
-**Alles afbidden** toont de punten een voor een, zodat u voor elk om de beurt kunt bidden.
+**Voor alles bidden** toont de punten een voor een, zodat u voor elk om de beurt kunt bidden.
 
 ## Vragen over de Schrift
 

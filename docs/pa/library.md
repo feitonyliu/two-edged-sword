@@ -131,7 +131,7 @@ Windows ਉੱਤੇ, ਐਪ ਬਾਈਬਲਾਂ ਅਤੇ ਪੁਸਤਕਾ�
 | `.dcti` | ਸ਼ਬਦਕੋਸ਼ |
 | `.lexi` | ਮੂਲ-ਭਾਸ਼ਾ ਕੋਸ਼ |
 | `.refi` | ਹਵਾਲਾ ਪੁਸਤਕਾਂ, ਅਤੇ ਨਕਸ਼ੇ ਅਤੇ ਸਮਾਂ-ਰੇਖਾਵਾਂ |
-| `.devi` | ਭਗਤੀ-ਪਾਠ |
+| `.devi` | ਰੋਜ਼ਾਨਾ ਮਨਨ |
 
 ਲਾਇਬ੍ਰੇਰੀ ਸਕ੍ਰੀਨ ਨਕਸ਼ਿਆਂ ਅਤੇ ਸਮਾਂ-ਰੇਖਾਵਾਂ ਨੂੰ ਆਪਣਾ ਵੱਖਰਾ ਕਾਰਡ ਦਿੰਦੀ ਹੈ, ਅਤੇ ਤਾਲਮੂਦ ਦੇ ਟ੍ਰੈਕਟੇਟਾਂ ਨੂੰ ਵੀ।
 
@@ -183,7 +183,7 @@ Windows ਉੱਤੇ, ਐਪ ਬਾਈਬਲਾਂ ਅਤੇ ਪੁਸਤਕਾ�
 - Vincent's Word Studies (e-Sword): ਯੂਨਾਨੀ ਸ਼ਬਦਾਂ ਉੱਤੇ ਨੋਟ, ਆਇਤ-ਦਰ-ਆਇਤ। Robertson's Word Pictures (e-Sword) ਇਸ ਵਰਗਾ ਹੈ, ਪਰ ਸਾਰਾ ਜਨਤਕ ਖੇਤਰ ਵਿੱਚ ਨਹੀਂ: ਇਸ ਦੀਆਂ ਆਖ਼ਰੀ ਦੋ ਜਿਲਦਾਂ US ਵਿੱਚ 2028 ਅਤੇ 2029 ਤੱਕ ਕਾਪੀਰਾਈਟ ਅਧੀਨ ਹਨ।
 - The Cambridge Bible, Bullinger ਦੀ Companion Bible ਅਤੇ MacLaren ਦੀਆਂ Expositions (e-Sword); Lange ਅਤੇ Meyer (Bible Support)।
 
-**ਪੁਸਤਕਾਂ ਅਤੇ ਭਗਤੀ-ਪਾਠ**
+**ਪੁਸਤਕਾਂ ਅਤੇ ਰੋਜ਼ਾਨਾ ਮਨਨ**
 
 - The Ante-Nicene Fathers, Calvin ਦੀਆਂ Institutes ਅਤੇ Schaff ਦੀ History of the Christian Church (e-Sword)।
 - Spurgeon ਦੀ Faith's Checkbook ਅਤੇ ਉਹਨਾਂ ਦੇ ਉਪਦੇਸ਼ (Bible Support)।

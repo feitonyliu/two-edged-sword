@@ -11,7 +11,7 @@ L'application propose ces visites à chaque ouverture, jusqu'à ce que vous coch
 Les [tutoriels](https://two-edged-sword.davies.co.za/tutorials/) du site suivent cinq vraies tâches du début à la fin, avec une image pour chaque étape.
 
 <!-- github -->
-**Sommaire :** [Commencer ici](#start-here) · [Lire la Bible](#read-the-bible) · [Étudier un verset](#study-a-verse) · [Grec et hébreu](#greek-and-hebrew) · [Comparer des traductions](#compare-translations) · [Rechercher](#search) · [Surlignages, favoris et notes](#highlights-bookmarks-and-notes) · [Écouter](#listen) · [Livres, dévotions et cartes](#books-devotionals-and-maps) · [Tenir un journal](#keep-a-journal) · [Temps avec Dieu](#quiet-time) · [Musique d'adoration](#worship-music) · [Prière](#prayer) · [Interroger l'Écriture](#ask-about-scripture) · [Traductions et manuscrits](#translations-and-manuscripts) · [Ajouter des modules](#add-modules) · [À votre goût](#make-it-yours)
+**Sommaire :** [Commencer ici](#start-here) · [Lire la Bible](#read-the-bible) · [Étudier un verset](#study-a-verse) · [Grec et hébreu](#greek-and-hebrew) · [Comparer des traductions](#compare-translations) · [Rechercher](#search) · [Surlignages, favoris et notes](#highlights-bookmarks-and-notes) · [Écouter](#listen) · [Livres, méditations et cartes](#books-devotionals-and-maps) · [Tenir un journal](#keep-a-journal) · [Temps avec Dieu](#quiet-time) · [Musique d'adoration](#worship-music) · [Prière](#prayer) · [Interroger l'Écriture](#ask-about-scripture) · [Traductions et manuscrits](#translations-and-manuscripts) · [Ajouter des modules](#add-modules) · [À votre goût](#make-it-yours)
 <!-- /github -->
 
 ## Commencer ici
@@ -169,13 +169,13 @@ Appuyez sur ⌘P, ou cliquez sur le haut-parleur dans la barre du haut. Chaque m
 
 Les voix naturelles sont les plus agréables. Téléchargez-les une fois dans Réglages › Écoute, sous **Voix naturelles hors ligne**. [De meilleures voix](reading.md#better-voices) en dit plus.
 
-## Livres, dévotions et cartes
+## Livres, méditations et cartes
 
-Les ouvrages de référence et les dévotions s'ouvrent dans le lecteur, avec les mêmes outils que la Bible. [Livres et dévotions](reading.md#books-and-devotionals) en dit plus.
+Les ouvrages de référence et les méditations s'ouvrent dans le lecteur, avec les mêmes outils que la Bible. [Livres et méditations](reading.md#books-and-devotionals) en dit plus.
 
 ### Ouvrir un livre
 
-Cliquez sur **Livres** à côté du menu des Bibles et choisissez-en un. Une dévotion s'ouvre sur la lecture du jour.
+Cliquez sur **Livres** à côté du menu des Bibles et choisissez-en un. Une méditation s'ouvre sur la lecture du jour.
 
 Cliquez sur un paragraphe pour le surligner, le mettre en favori, l'annoter, l'écouter ou poser une question à son sujet, comme pour un verset. Cliquez sur une image ou une carte pour l'agrandir.
 
@@ -203,7 +203,7 @@ Choisissez un plan, comme la Bible en un an, ou **Composer un plan…** de votre
 
 ### Organiser votre Temps avec Dieu
 
-**Ajouter une étape** ajoute une prière, des chants d'adoration, une lecture, une dévotion, un verset de clôture, un passage favori ou une pause pour se tenir tranquille. Faites glisser une étape pour la déplacer.
+**Ajouter une étape** ajoute une prière, des chants d'adoration, une lecture, une méditation, un verset de clôture, un passage favori ou une pause pour se tenir tranquille. Faites glisser une étape pour la déplacer.
 
 ### Lire chaque jour
 
@@ -236,7 +236,7 @@ Votre liste de prière, dans des catégories que vous créez. [Prière](prayer.m
 
 [Ouvrir Prière](app:prayer)
 
-**Nouvelle catégorie** en ajoute une ; **Ajouter un point** y ajoute un sujet de prière. Cochez un sujet quand la prière est exaucée.
+**Nouvelle catégorie** en ajoute une ; **Ajouter un sujet** y ajoute un sujet de prière. Cochez un sujet quand la prière est exaucée.
 
 ### Prier pour tout
 
