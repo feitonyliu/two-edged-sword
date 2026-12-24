@@ -50,4 +50,4 @@ Zaznacz kółko obok intencji, gdy zostanie wysłuchana. Przechodzi ona do **Wys
 - **Wysłuchane** oznacza intencję jako wysłuchaną i idzie dalej.
 - **Zakończ** przy ostatniej intencji kończy listę. Potem **Zacznij od nowa** wraca do pierwszej intencji, a **Zamknij** zamyka.
 
-Aby modlić się po kolei według swojej listy w czasie wyciszenia, dodaj krok **Modlitwa** do [kroków](quiet-time.md#steps) planu.
+Aby modlić się po kolei według swojej listy w cichym czasie, dodaj krok **Modlitwa** do [kroków](quiet-time.md#steps) planu.

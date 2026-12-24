@@ -119,7 +119,7 @@ const bg: Record<keyof typeof en, Entry> = {
   "Back to your default translation, {abbrev} (set in Settings)": "Обратно към превода ви по подразбиране, {abbrev} (зададено в Настройки)",
   "Back to {chapter}:{verse}": "Обратно към {chapter}:{verse}",
   "Be still": "Утихнете",
-  "Be still, and know that I am God. Psalm 46:10": "Утихнете и знайте, че Аз съм Бог. Пс 46:10",
+  "Be still, and know that I am God. Psalm 46:10": "Млъкнете и знайте, че Аз съм Бог. Пс 46:10",
   "Before the KJV": "Преди KJV",
   "Behind on a reading plan": "Изостанали сте в плана за четене",
   "Behind the words on the Lyrics page, in the artwork's colours.": "Зад думите на страницата с текстове, в цветовете на изображението.",

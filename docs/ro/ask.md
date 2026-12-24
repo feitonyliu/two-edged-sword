@@ -48,7 +48,7 @@ Pentru o întrebare despre un pasaj, aplicația îi dă asistentului materialul 
 - **Include jurnalul meu** (Setări › Asistent AI, dezactivat la început) adaugă intrările dumneavoastră despre pasaj.
 - Dezactivați **Caută în biblioteca mea** (Setări › Asistent AI) pentru a-i da numai textul pasajului.
 
-Cărțile și meditațiunile funcționează la fel: asistentul poate căuta în toată cartea.
+Cărțile și devoționalele funcționează la fel: asistentul poate căuta în toată cartea.
 
 ## Ce se trimite
 

@@ -1,0 +1,55 @@
+[
+  {
+    "topic": "Quiet time",
+    "term": "Csendes idő",
+    "confidence": "medium",
+    "reason": "No question was set. Churches say 'csendesség', 'csendidő' and 'csendes idő' for the same habit, so the current word is understood.",
+    "sources": [
+      {
+        "who": "GotQuestions, Hungarian",
+        "url": "https://www.gotquestions.org/Magyar/csendesseg.html",
+        "quote": "A csendesség a keresztyén élet mindennapjainak szerves része"
+      },
+      {
+        "who": "Gazdagrét Reformed Church",
+        "url": "https://www.gref.hu/hu/igehirdetes/hogyan-tanit-isten-imadkozni/csak-o/",
+        "quote": "A csendidő egy olyan kijelölt idő az ember napjában"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "Devotional",
+    "term": "Elmélkedés",
+    "confidence": "medium",
+    "reason": "Used for daily devotionals.",
+    "sources": [
+      {
+        "who": "Joyce Meyer Ministries, Hungarian",
+        "url": "https://tv.joycemeyer.org/magyar/",
+        "quote": "Napi Elmélkedés"
+      }
+    ],
+    "keys": [
+      "Devotional"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Csendesedjetek el, és tudjátok meg, hogy én vagyok az Isten! Zsolt 46:11",
+    "confidence": "high",
+    "reason": "Matches the RÚF Bible word for word, with the right verse number.",
+    "sources": [
+      {
+        "who": "RÚF 2014, Hungarian Bible Society",
+        "url": "https://abibliamindenkie.hu/uj/PSA/46",
+        "quote": "11 Csendesedjetek el, és tudjátok meg, hogy én vagyok az Isten!"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

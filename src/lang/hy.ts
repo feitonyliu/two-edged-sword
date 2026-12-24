@@ -28,7 +28,7 @@ const hy: Record<keyof typeof en, Entry> = {
   "A picture whose verse isn't in this Bible is shown without one.": "Նկար, որի համարը այս Աստվածաշնչում չկա, ցուցադրվում է առանց համարի։",
   "A quiet pause, with a bell at the end": "Հանգիստ դադար՝ վերջում զանգով",
   "A time to be quiet before God. A bell ends it, and Quiet time goes on.":
-    "Ժամանակ՝ լռելու Աստծո առաջ։ Այն ավարտվում է զանգով, և Հանգիստ ժամը շարունակվում է։",
+    "Ժամանակ՝ լռելու Աստծո առաջ։ Այն ավարտվում է զանգով, և Առանձնության ժամը շարունակվում է։",
   "A verse or short passage, chosen by the AI assistant to gather up what the day's reading taught.":
     "Համար կամ կարճ հատված, ընտրված AI օգնականի կողմից՝ ամփոփելու օրվա ընթերցումից սովորածը։",
   "A verse that gathers up the day": "Համար, որն ամփոփում է օրը",
@@ -76,11 +76,11 @@ const hy: Record<keyof typeof en, Entry> = {
   Answered: "Պատասխանված",
   "Answered {answered} · prayed for since {created}": "Պատասխանված {answered} · աղոթել եմ {created}-ից ի վեր",
   "Any of the words": "Բառերից որևէ մեկը",
-  Apocrypha: "Պարականոն գրքեր",
-  "Apocrypha in {bible}: {books}": "Պարականոն գրքերը {bible}-ում՝ {books}",
-  "Apocrypha · Go to a book, chapter or verse": "Պարականոն գրքեր · Անցնել գրքին, գլխին կամ համարին",
+  Apocrypha: "Երկրորդականոն գրքեր",
+  "Apocrypha in {bible}: {books}": "Երկրորդականոն գրքերը {bible}-ում՝ {books}",
+  "Apocrypha · Go to a book, chapter or verse": "Երկրորդականոն գրքեր · Անցնել գրքին, գլխին կամ համարին",
   "Apocrypha: not in the Protestant canon (the KJV of 1611 printed it between the Testaments)":
-    "Պարականոն գրքեր. բողոքական կանոնում չեն (1611-ի KJV-ն դրանք տպագրել է Կտակարանների միջև)",
+    "Երկրորդականոն գրքեր. բողոքական կանոնում չեն (1611-ի KJV-ն դրանք տպագրել է Կտակարանների միջև)",
   Appearance: "Արտաքին տեսք",
   Apr: "Ապր",
   Arabic: "Արաբերեն",
@@ -119,8 +119,8 @@ const hy: Record<keyof typeof en, Entry> = {
   "Back to your default translation, {abbrev} (set in Settings)":
     "Վերադառնալ ձեր լռելյայն թարգմանությանը՝ {abbrev} (սահմանված է Կարգավորումներում)",
   "Back to {chapter}:{verse}": "Վերադառնալ {chapter}:{verse}",
-  "Be still": "Լռե՛ք",
-  "Be still, and know that I am God. Psalm 46:10": "Լռե՛ք և իմացե՛ք, որ ես եմ Աստված։ Սաղմոս 46:10",
+  "Be still": "Հանդարտ մնացեք",
+  "Be still, and know that I am God. Psalm 46:10": "Հանդա՛րտ մնացեք և ճանաչե՛ք, որ ես եմ Աստվածը։ Սաղմոս 46:10",
   "Before the KJV": "KJV-ից առաջ",
   "Behind on a reading plan": "Հետ եք մնացել ընթերցման պլանից",
   "Behind the words on the Lyrics page, in the artwork's colours.": "Երգի տեքստի էջի բառերի հետևում՝ շապիկի նկարի գույներով։",
@@ -313,7 +313,7 @@ const hy: Record<keyof typeof en, Entry> = {
   Earlier: "Ավելի վաղ",
   Either: "Կամ",
   "Elsewhere in {book} {chapter}": "Այլ տեղերում՝ {book} {chapter}-ում",
-  "End quiet time": "Ավարտել Հանգիստ ժամը",
+  "End quiet time": "Ավարտել Առանձնության ժամը",
   English: "Անգլերեն",
   "English under each word": "Անգլերեն յուրաքանչյուր բառի տակ",
   Entries: "Գրառումներ",
@@ -368,7 +368,7 @@ const hy: Record<keyof typeof en, Entry> = {
   Finish: "Ավարտել",
   "Finish by": "Ավարտել մինչև",
   "Finish this walk-through and mark it done": "Ավարտել այս շրջայցը և նշել որպես ավարտված",
-  "Finish today's quiet time (F9)": "Ավարտել այսօրվա Հանգիստ ժամը (F9)",
+  "Finish today's quiet time (F9)": "Ավարտել այսօրվա Առանձնության ժամը (F9)",
   Finished: "Ավարտված",
   Finnish: "Ֆիններեն",
   "First chapter": "Առաջին գլուխ",
@@ -395,7 +395,7 @@ const hy: Record<keyof typeof en, Entry> = {
     "Եբրայերեն Աստվածաշունչների և Targum-ների համար։ macOS-ի եբրայերեն ձայները (Carmit) խոսում են ժամանակակից արտասանությամբ։",
   "For the KJV": "KJV-ի համար",
   "For the Latin Vulgates. An Italian voice ({names}) says Church Latin the way it is said.":
-    "Լատիներեն Vulgate-ների համար։ Իտալերեն ձայնը ({names}) արտասանում է եկեղեցական լատիներենն այնպես, ինչպես այն ասվում է։",
+    "Լատիներեն Վուլգատաների համար։ Իտալերեն ձայնը ({names}) արտասանում է եկեղեցական լատիներենն այնպես, ինչպես այն ասվում է։",
   "For those with Strong's numbers but no English of their own, such as Hebrew OT+ and Greek NT BYZ+: each word's commonest rendering in the KJV, from your concordance.":
     "Այն Աստվածաշունչների համար, որոնք ունեն Strong's համարներ, բայց չունեն իրենց անգլերենը, ինչպես Hebrew OT+-ը և Greek NT BYZ+-ը. յուրաքանչյուր բառի ամենատարածված թարգմանությունը KJV-ում՝ ձեր համաբարբառից։",
   Forget: "Մոռանալ",
@@ -424,7 +424,7 @@ const hy: Record<keyof typeof en, Entry> = {
   "Go on": "Շարունակել",
   "Go on to {label} (F9)": "Անցնել {label}-ին (F9)",
   "Go through today's Quiet time, without ticking anything off or marking the day read":
-    "Անցնել այսօրվա Հանգիստ ժամով՝ առանց որևէ բան նշելու կամ օրը կարդացված համարելու",
+    "Անցնել այսօրվա Առանձնության ժամով՝ առանց որևէ բան նշելու կամ օրը կարդացված համարելու",
   "Go to": "Անցնել",
   "Go to a book, chapter or verse": "Անցնել գրքին, գլխին կամ համարին",
   "Go to or search": "Անցնել կամ որոնել",
@@ -439,7 +439,7 @@ const hy: Record<keyof typeof en, Entry> = {
   Group: "Խումբ",
   Gujarati: "Գուջարաթի",
   Haitian: "Հաիթերեն",
-  "Has the Apocrypha (hover for which)": "Ունի պարականոն գրքեր (պահեք մկնիկը վրան՝ տեսնելու համար, թե որոնք)",
+  "Has the Apocrypha (hover for which)": "Ունի երկրորդականոն գրքեր (պահեք մկնիկը վրան՝ տեսնելու համար, թե որոնք)",
   Heading: "Վերնագիր",
   Hebrew: "Եբրայերեն",
   "Hebrew & Aramaic": "Եբրայերեն և արամեերեն",
@@ -782,7 +782,7 @@ const hy: Record<keyof typeof en, Entry> = {
   "Play a song in Music and its words show here.": "Նվագարկեք երգ Music-ում, և դրա բառերը կհայտնվեն այստեղ։",
   "Play songs": "Նվագարկել երգերը",
   "Play songs from Quiet time or Songs for the chapter, and their words show here.":
-    "Նվագարկեք երգերը «Հանգիստ ժամ»-ից կամ «Երգեր գլխի համար»-ից, և դրանց բառերը կհայտնվեն այստեղ։",
+    "Նվագարկեք երգերը «Առանձնության ժամ»-ից կամ «Երգեր գլխի համար»-ից, և դրանց բառերը կհայտնվեն այստեղ։",
   "Play these songs": "Նվագարկել այս երգերը",
   "Play these songs in Music": "Նվագարկել այս երգերը Music-ում",
   "Play today's songs": "Նվագարկել այսօրվա երգերը",
@@ -828,9 +828,9 @@ const hy: Record<keyof typeof en, Entry> = {
   Purple: "Մանուշակագույն",
   "Put this in simpler words": "Ասա ավելի պարզ բառերով",
   Question: "Հարց",
-  "Quiet time": "Հանգիստ ժամ",
-  "Quiet time done": "Հանգիստ ժամն ավարտված է",
-  "Quiet time's steps": "«Հանգիստ ժամ»-ի քայլերը",
+  "Quiet time": "Առանձնության ժամ",
+  "Quiet time done": "Առանձնության ժամն ավարտված է",
+  "Quiet time's steps": "«Առանձնության ժամ»-ի քայլերը",
   Quit: "Դուրս գալ",
   Quote: "Մեջբերում",
   Range: "Շրջանակ",
@@ -988,9 +988,9 @@ const hy: Record<keyof typeof en, Entry> = {
   Speed: "Արագություն",
   "Speed and voice": "Արագություն և ձայն",
   Start: "Սկսել",
-  "Start Quiet time": "Սկսել Հանգիստ ժամը",
-  "Start Quiet time read with audio": "Սկսել Հանգիստ ժամը՝ աուդիոյով ընթերցմամբ",
-  "Start Quiet time read with audio (⌥↩)": "Սկսել Հանգիստ ժամը՝ աուդիոյով ընթերցմամբ (⌥↩)",
+  "Start Quiet time": "Սկսել Առանձնության ժամը",
+  "Start Quiet time read with audio": "Սկսել Առանձնության ժամը՝ աուդիոյով ընթերցմամբ",
+  "Start Quiet time read with audio (⌥↩)": "Սկսել Առանձնության ժամը՝ աուդիոյով ընթերցմամբ (⌥↩)",
   "Start a list": "Սկսել ցանկ",
   "Start again": "Սկսել նորից",
   "Start from a ready-made order": "Սկսել պատրաստի կարգից",
@@ -1066,11 +1066,11 @@ const hy: Record<keyof typeof en, Entry> = {
   "The address must start with https://": "Հասցեն պետք է սկսվի https://-ով",
   "The assistant is writing the overview…": "Օգնականը գրում է ակնարկը…",
   "The blessing closes: no AI assistant is set up to choose a verse.":
-    "Հանգիստ ժամն ավարտվում է օրհնությամբ. AI օգնական կարգավորված չէ, որ համար ընտրի։",
+    "Առանձնության ժամն ավարտվում է օրհնությամբ. AI օգնական կարգավորված չէ, որ համար ընտրի։",
   "The blessing closes: the assistant's choice couldn't be read.":
-    "Հանգիստ ժամն ավարտվում է օրհնությամբ. օգնականի ընտրությունը չհաջողվեց կարդալ։",
-  "The blessing closes: {error}": "Հանգիստ ժամն ավարտվում է օրհնությամբ. {error}",
-  "The blessing closes: {ref} isn't in this Bible.": "Հանգիստ ժամն ավարտվում է օրհնությամբ. {ref}-ը այս Աստվածաշնչում չկա։",
+    "Առանձնության ժամն ավարտվում է օրհնությամբ. օգնականի ընտրությունը չհաջողվեց կարդալ։",
+  "The blessing closes: {error}": "Առանձնության ժամն ավարտվում է օրհնությամբ. {error}",
+  "The blessing closes: {ref} isn't in this Bible.": "Առանձնության ժամն ավարտվում է օրհնությամբ. {ref}-ը այս Աստվածաշնչում չկա։",
   "The computer couldn't read its journal, so nothing was synced.": "Համակարգիչը չկարողացավ կարդալ իր օրագիրը, ուստի ոչինչ չհամաժամեցվեց։",
   "The computer couldn't read its saved data, so nothing was synced.":
     "Համակարգիչը չկարողացավ կարդալ իր պահված տվյալները, ուստի ոչինչ չհամաժամեցվեց։",
@@ -1107,7 +1107,7 @@ const hy: Record<keyof typeof en, Entry> = {
   "The {label}.": "{label}-ը։",
   "The {name} has no verse {verse} in {place}.": "{name}-ը {place}-ում {verse} համար չունի։",
   "The {name} has no {place}.": "{name}-ը չունի {place}։",
-  "The {name} has no {place}. It doesn't have the Apocrypha.": "{name}-ը չունի {place}։ Այն չունի պարականոն գրքեր։",
+  "The {name} has no {place}. It doesn't have the Apocrypha.": "{name}-ը չունի {place}։ Այն չունի երկրորդականոն գրքեր։",
   "The {name} has no {place}. It doesn't include {book}.": "{name}-ը չունի {place}։ Այն չի ներառում {book}-ը։",
   "The {name} has no {place}. It has only the New Testament.": "{name}-ը չունի {place}։ Այն ունի միայն Նոր Կտակարանը։",
   "The {name} has no {place}. It has only the Old Testament.": "{name}-ը չունի {place}։ Այն ունի միայն Հին Կտակարանը։",
@@ -1138,7 +1138,7 @@ const hy: Record<keyof typeof en, Entry> = {
   "Today's reading": "Այսօրվա ընթերցումը",
   "Today's reading is done": "Այսօրվա ընթերցումն ավարտված է",
   "Today's reading {n}": "Այսօրվա ընթերցում {n}",
-  "Today's readings in Quiet time": "Այսօրվա ընթերցումները Հանգիստ ժամին",
+  "Today's readings in Quiet time": "Այսօրվա ընթերցումները Առանձնության ժամին",
   "Total time": "Ընդհանուր ժամանակ",
   "Translated “{q}” in the KJV · {total} times": "«{q}»-ը KJV-ում թարգմանված է · {total} անգամ",
   Translation: "Թարգմանություն",
@@ -1147,7 +1147,7 @@ const hy: Record<keyof typeof en, Entry> = {
   "Try it now": "Փորձել հիմա",
   "Try it with audio": "Փորձել աուդիոյով",
   "Try today's Quiet time in this order, without ticking anything off or marking the day read.":
-    "Փորձել այսօրվա Հանգիստ ժամը այս հերթականությամբ՝ առանց որևէ բան նշելու կամ օրը կարդացված համարելու։",
+    "Փորձել այսօրվա Առանձնության ժամը այս հերթականությամբ՝ առանց որևէ բան նշելու կամ օրը կարդացված համարելու։",
   Tue: "Երք",
   Turkish: "Թուրքերեն",
   "Two-edged Sword has its own copy of these, and e-Sword X has one. Choose which is read.":
@@ -1335,11 +1335,11 @@ const hy: Record<keyof typeof en, Entry> = {
   "{label} (the help stays open)": "{label} (օգնությունը բաց է մնում)",
   "{label} in Read": "{label}՝ «Կարդալ» էկրանում",
   "{label}: show it on the screen": "{label}՝ ցուցադրել էկրանին",
-  "{name} (Apocrypha)": "{name} (Պարականոն)",
+  "{name} (Apocrypha)": "{name} (Երկրորդականոն)",
   "{name} (site uncertain)": "{name} (տեղը անորոշ է)",
   "{name} deleted.": "{name}-ը ջնջվել է։",
   "{name} {version} is available": "{name} {version}-ը հասանելի է",
-  "{name}: Apocrypha, not in the Protestant canon": "{name}՝ պարականոն, բողոքական կանոնում չկա",
+  "{name}: Apocrypha, not in the Protestant canon": "{name}՝ երկրորդականոն, բողոքական կանոնում չկա",
   "{name}: more": "{name}՝ ավելին",
   "{num}: not in your lexicon.": "{num}՝ ձեր բառարանում չկա։",
   "{n} Bible": { one: "{n} Աստվածաշունչ", other: "{n} Աստվածաշունչ" },
@@ -1409,7 +1409,7 @@ const hy: Record<keyof typeof en, Entry> = {
   "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
     "Եբրայերեն Հին Կտակարանն այն տեսքով, որով մասորեթները ամրագրեցին դրա տառերը, ձայնավորները և շեշտերը։ KJV-ի Հին Կտակարանը հետևում է դրան։",
   "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
-    "KJV-ի Հին Կտակարանը թարգմանված է դրանից՝ տպագիր ռաբբինական Աստվածաշնչի միջոցով։ Որտեղ KJV-ի Հին Կտակարանը տարբերվում է Septuagint-ից կամ Vulgate-ից, սովորաբար հետևում է մասորեթական տեքստին։",
+    "KJV-ի Հին Կտակարանը թարգմանված է դրանից՝ տպագիր ռաբբինական Աստվածաշնչի միջոցով։ Որտեղ KJV-ի Հին Կտակարանը տարբերվում է Յոթանասնից թարգմանությունից կամ Վուլգատայից, սովորաբար հետևում է մասորեթական տեքստին։",
   "copies c. 400–1500": "օրինակներ մոտ. 400–1500",
   "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
     "Հունարեն Նոր Կտակարանն այն տեսքով, որով այն տալիս են պահպանված ձեռագրերի մեծ մասը։ 1500-ականների տպագիր հունարեն հրատարակությունները պատրաստվել են ուշ բյուզանդական մի քանի օրինակներից։",
@@ -1419,9 +1419,9 @@ const hy: Record<keyof typeof en, Entry> = {
   "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
     "Արևմտյան եկեղեցու լատիներեն Աստվածաշունչը հազար տարի. թարգմանիչները դրան դիմել են սկզբից մինչև վերջ։",
   "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
-    "Թարգմանիչները կարդացել են այն եբրայերենի և հունարենի կողքին, և դրա շատ բառեր KJV են հասել ավելի վաղ անգլերեն Աստվածաշունչների միջոցով։ Erasmus-ն օգտագործել է այն իր հունարենի բացերը լրացնելու համար, ուստի Vulgate-ի մի քանի ընթերցումներ (Հայտնության վերջին համարները) կան KJV-ում։",
+    "Թարգմանիչները կարդացել են այն եբրայերենի և հունարենի կողքին, և դրա շատ բառեր KJV են հասել ավելի վաղ անգլերեն Աստվածաշունչների միջոցով։ Erasmus-ն օգտագործել է այն իր հունարենի բացերը լրացնելու համար, ուստի Վուլգատայի մի քանի ընթերցումներ (Հայտնության վերջին համարները) կան KJV-ում։",
   "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
-    "Jerome-ի տեքստի ժամանակակից քննական հրատարակություն, ոչ թե այն Clementine-ը, որը թարգմանիչները ճանաչում էին (դրանում չկան 1 Հովհաննես 5:7-ը և Գործք 8:37-ը)։",
+    "Jerome-ի տեքստի ժամանակակից քննական հրատարակություն, ոչ թե այն Կլեմենտյանը, որը թարգմանիչները ճանաչում էին (դրանում չկան 1 Հովհաննես 5:7-ը և Գործք 8:37-ը)։",
   "Greek, c. 250–100 BC": "Հունարեն, մոտ. մ.թ.ա. 250–100",
   "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
     "Հունարեն Հին Կտակարանը, որից մեջբերել են առաքյալները։ Դիմել են դրան դժվար եբրայերեն հատվածների համար։",
@@ -1476,15 +1476,15 @@ const hy: Record<keyof typeof en, Entry> = {
   "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
     "Դիմել են Հին Կտակարանի համար, հատկապես դժվար եբրայերենի լատիներեն թարգմանության պատճառով. KJV-ի որոշ ձևակերպումներ հետևում են դրա իմաստին։",
   "Rome, 1587": "Հռոմ, 1587",
-  "The Septuagint printed from Codex Vaticanus.": "Septuagint-ը, տպագրված Codex Vaticanus-ից։",
+  "The Septuagint printed from Codex Vaticanus.": "Յոթանասնից թարգմանությունը, տպագրված Codex Vaticanus-ից։",
   "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
-    "Այն ժամանակվա ստանդարտ տպագիր Septuagint-ը, որն օգտագործվում էր հունարեն Հին Կտակարանը եբրայերենի հետ համեմատելու համար։",
+    "Այն ժամանակվա ստանդարտ տպագիր Յոթանասնից թարգմանությունը, որն օգտագործվում էր հունարեն Հին Կտակարանը եբրայերենի հետ համեմատելու համար։",
   "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
     "Brenton-ի անգլերենը (1844) թարգմանում է Sixtine-ից սերած տեքստ. Rahlfs-ի հունարենը (1935) նույնպես հիմնականում հենվում է Vaticanus-ի վրա։",
-  "The Vulgate as revised under Pope Clement VIII.": "Vulgate-ը, ինչպես վերանայվել է Clement VIII պապի օրոք։",
+  "The Vulgate as revised under Pope Clement VIII.": "Վուլգատան, ինչպես վերանայվել է Clement VIII պապի օրոք։",
   "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
-    "Vulgate-ը, ինչպես այն ճանաչում էին թարգմանիչները (1592), և Rheims Նոր Կտակարանի հետևում կանգնած լատիներենը, որին նրանք նույնպես դիմել են։",
-  "A modern critical edition of the Vulgate, not the Clementine.": "Vulgate-ի ժամանակակից քննական հրատարակություն, ոչ թե Clementine-ը։",
+    "Վուլգատան, ինչպես այն ճանաչում էին թարգմանիչները (1592), և Rheims Նոր Կտակարանի հետևում կանգնած լատիներենը, որին նրանք նույնպես դիմել են։",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Վուլգատայի ժամանակակից քննական հրատարակություն, ոչ թե Կլեմենտյանը։",
   "English Bibles before it": "Դրանից առաջ եղած անգլերեն Աստվածաշնչերը",
   "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
     "Կանոն 1. հետևել Bishops' Bible-ին՝ «որքան հնարավոր է քիչ փոփոխված, որքան թույլ է տալիս բնագրի ճշմարտությունը»",
@@ -1514,7 +1514,7 @@ const hy: Record<keyof typeof en, Entry> = {
   "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
     "KJV-ն ձևականորեն դրա վերանայումն է. թարգմանիչների կանոնները պահանջում էին հետևել դրան և փոխել միայն այնտեղ, որտեղ պահանջում էր բնագիրը։",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
-    "Կաթոլիկ անգլերեն Նոր Կտակարանը Vulgate-ից. թարգմանիչները փոխառել են դրա որոշ բառեր։",
+    "Կաթոլիկ անգլերեն Նոր Կտակարանը Վուլգատայից. թարգմանիչները փոխառել են դրա որոշ բառեր։",
   "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
     "Կաթոլիկ մրցակից, բայց թարգմանիչները դիմել են դրան և վերցրել դրա լատիներենից սերած որոշ բառեր։",
   "Challoner's 1750 revision of the Douay-Rheims.": "Challoner-ի 1750 թվականի վերանայումը Douay-Rheims-ի։",
@@ -1722,7 +1722,7 @@ const hy: Record<keyof typeof en, Entry> = {
   "Delete plan": "Ջնջել պլանը",
   "Delete “{name}” and its progress?": "Ջնջե՞լ «{name}»-ը և դրա առաջընթացը",
   "Download F. B. Meyer's notes in the Library first": "Նախ ներբեռնեք F. B. Meyer-ի նշումները Գրադարանում",
-  "Finished. Well done! Choose a new plan under Quiet time.": "Ավարտված է։ Ապրե՛ք։ Ընտրեք նոր պլան Հանգիստ ժամ բաժնում։",
+  "Finished. Well done! Choose a new plan under Quiet time.": "Ավարտված է։ Ապրե՛ք։ Ընտրեք նոր պլան Առանձնության ժամ բաժնում։",
   "First other chapter": "Առաջին այլ գլուխը",
   "Free software under the GNU General Public License, version 3 or later. Its Bibles, commentaries, dictionaries and books are in the public domain.":
     "Ազատ ծրագիր՝ GNU General Public License-ի ներքո, տարբերակ 3 կամ ավելի նոր։ Դրա Աստվածաշնչերը, մեկնությունները, բառարաններն ու գրքերը հանրային սեփականություն են։",
@@ -1800,7 +1800,7 @@ const hy: Record<keyof typeof en, Entry> = {
     "Այս պլանշետը եբրայերեն ձայն չունի, ուստի եբրայերենն ու ասորերենը կարդացվում են անգլերենով։",
   "This tablet has no Italian voice, so Latin is read in English.":
     "Այս պլանշետը իտալերեն ձայն չունի, ուստի լատիներենը կարդացվում է անգլերենով։",
-  "Time for your Quiet Time.": "Ձեր Հանգիստ ժամի պահն է։",
+  "Time for your Quiet Time.": "Ձեր Առանձնության ժամի պահն է։",
   "Today: {reading}": "Այսօր՝ {reading}",
   "Try again": "Կրկին փորձել",
   "Weekdays only is for plans with an end. The first psalm and other chapter are for Psalm, Proverb and one more.":
@@ -1822,7 +1822,7 @@ const hy: Record<keyof typeof en, Entry> = {
   "{n} behind · catch up…": { one: "{n} հետ · լրացնել բացը…", other: "{n} հետ · լրացնել բացը…" },
   "{n} module on this phone.": { one: "{n} մոդուլ այս հեռախոսում։", other: "{n} մոդուլ այս հեռախոսում։" },
   "{n} module on this tablet.": { one: "{n} մոդուլ այս պլանշետում։", other: "{n} մոդուլ այս պլանշետում։" },
-  "Quiet Time": "Հանգիստ ժամ",
+  "Quiet Time": "Առանձնության ժամ",
   "A verse chosen by your computer's AI assistant to gather up the day. Once it has chosen today's and it has synced, it's shown here (and read aloud with audio); until then this step is left out.":
     "Համար, որը ձեր համակարգչի AI օգնականն է ընտրել՝ օրն ամփոփելու համար։ Երբ այն ընտրի այսօրվանը և համաժամեցվի, այն կցուցադրվի այստեղ (և ձայնով կկարդացվի). մինչ այդ այս քայլը բաց է թողնվում։",
   "Add a verse, like John 3:16": "Ավելացնել համար, օրինակ՝ John 3:16",
@@ -1833,7 +1833,7 @@ const hy: Record<keyof typeof en, Entry> = {
   "Couldn't save the journal: {error}": "Չհաջողվեց պահել օրագիրը՝ {error}",
   "Delete this entry": "Ջնջել այս գրառումը",
   Edit: "Խմբագրել",
-  "End Quiet time": "Ավարտել Հանգիստ ժամը",
+  "End Quiet time": "Ավարտել Առանձնության ժամը",
   Entry: "Գրառում",
   "Journal entries on {name}": "Օրագրի գրառումներ {name}-ի վերաբերյալ",
   "Journal entry": "Օրագրի գրառում",
@@ -1856,7 +1856,7 @@ const hy: Record<keyof typeof en, Entry> = {
   "Songs chosen from your computer's Music library by its AI assistant. Once it has chosen today's and they've synced, they play here in {app}; until then this step is left out.":
     "Երգեր, որոնք ձեր համակարգչի AI օգնականն է ընտրել նրա Music գրադարանից։ Երբ այն ընտրի այսօրվանները և դրանք համաժամեցվեն, դրանք կնվագարկվեն այստեղ՝ {app}-ում. մինչ այդ այս քայլը բաց է թողնվում։",
   "Songs chosen from your computer's Music library by its AI assistant. They play when you go through Quiet time on your computer; here this step is left out.":
-    "Երգեր, որոնք ձեր համակարգչի AI օգնականն է ընտրել նրա Music գրադարանից։ Դրանք նվագարկվում են, երբ Հանգիստ ժամն անցկացնում եք ձեր համակարգչում. այստեղ այս քայլը բաց է թողնվում։",
+    "Երգեր, որոնք ձեր համակարգչի AI օգնականն է ընտրել նրա Music գրադարանից։ Դրանք նվագարկվում են, երբ Առանձնության ժամն անցկացնում եք ձեր համակարգչում. այստեղ այս քայլը բաց է թողնվում։",
   "Starting in {app}…": "Մեկնարկում է {app}-ում…",
   Steps: "Քայլեր",
   Tags: "Պիտակներ",
@@ -1971,7 +1971,7 @@ const hy: Record<keyof typeof en, Entry> = {
   Downloaded: "Ներբեռնված",
   "Fewer books": "Ավելի քիչ գրքեր",
   "Go to {ref}": "Անցնել {ref}-ին",
-  "Has the Apocrypha": "Ունի պարականոն գրքեր",
+  "Has the Apocrypha": "Ունի երկրորդականոն գրքեր",
   "In this verse": "Այս համարում",
   Keep: "Պահել",
   "Led to": "Հանգեցրել է",

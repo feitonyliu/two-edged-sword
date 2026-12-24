@@ -131,7 +131,7 @@ Orð sýnir merkingu sína, hvernig KJV þýðir það, greinar þess í lexíko
 - **Hlusta**: hátalarinn les færsluna. Stillingar geta látið hann halda áfram í þá næstu.
 - **Samstilling**: færsla sem var breytt bæði hér og á tölvunni er geymd tvisvar; afrit símans er merkt „(from iPhone)“ eða með heiti tækisins þíns.
 
-## Kyrrðartími
+## Kyrrðarstund
 
 - Ritningarstaðir dagsins eru efst. Ýttu á einn til að lesa hann, og hakaðu við hann þegar hann er lesinn. Hökin samstillast við tölvuna.
 - **Lesa** fer í gegnum skrefin í röð, með **Næst**. **Lesa með hljóði** les þau upphátt.
@@ -144,7 +144,7 @@ Orð sýnir merkingu sína, hvernig KJV þýðir það, greinar þess í lexíko
 
 ### Skref
 
-- **Skref** telur upp kyrrðartímann í röð: bæn, lesninguna, hugvekjur, uppáhaldstexta, stund til að vera kyrr. Þau samstillast við tölvuna.
+- **Skref** telur upp kyrrðarstundina í röð: bæn, lesninguna, hugvekjur, uppáhaldstexta, stund til að vera kyrr. Þau samstillast við tölvuna.
 - Ýttu á skref til að breyta því. **Bæta við skrefi** bætir einu við. **Eða byrja út frá** setur tilbúna röð í stað þeirra.
 - **Breyta** sýnir ruslafötu til að fjarlægja skref og grip til að færa það.
 - Hvert skref sýnir um það bil hve langan tíma það tekur.
@@ -156,7 +156,7 @@ Orð sýnir merkingu sína, hvernig KJV þýðir það, greinar þess í lexíko
 - **Tilbeiðsla** spilar lög dagsins í Apple Music, með skýringu á því hvers vegna hvert þeirra hæfir lesningunni og textana í takt. Þau hefjast eftir stutta niðurtalningu, eða ýttu á **Spila lög**. Það þarf að vera skráð inn í Apple Music, með áskrift.
 - Í fyrsta skiptið skaltu ýta á **Kveikja á aðgangi að tilkynningum…** og kveikja á Two-edged Sword. Hann er aðeins notaður til að ræsa lögin og fylgjast með þeim.
 <!-- /android -->
-- **Lokavers** sýnir ritningarstaðinn sem var valinn til að ljúka deginum. Með hljóði er hann lesinn upphátt, eða ýttu á **Lesa núna**. **Ljúka** lýkur kyrrðartímanum.
+- **Lokavers** sýnir ritningarstaðinn sem var valinn til að ljúka deginum. Með hljóði er hann lesinn upphátt, eða ýttu á **Lesa núna**. **Ljúka** lýkur kyrrðarstundinni.
 
 ### Áætlanir
 
@@ -164,7 +164,7 @@ Orð sýnir merkingu sína, hvernig KJV þýðir það, greinar þess í lexíko
 - **Valkostir…** stillir upphafsdag hennar, Biblíu, aðeins virka daga, og hvar hún hefst.
 - Áætlanir úr bókum að eigin vali, dagatalið og Fram undan eru á tölvunni.
 <!-- android -->
-- Skjárinn helst kveiktur í Lesa og í gegnum kyrrðartímann, þar til tíu mínútur líða án snertingar.
+- Skjárinn helst kveiktur í Lesa og í gegnum kyrrðarstundina, þar til tíu mínútur líða án snertingar.
 <!-- /android -->
 
 ## Hugvekjur á netinu
@@ -235,7 +235,7 @@ Einingar sem bætt hefur verið við eru merktar **Bætt við**. Eining með sam
 - **Útlit**: þema, tungumál, letur og stærð í lestri, orð Jesú á rauðu, og versatölur við afritun.
 - **Tungumál**: forritið fylgir tungumáli símans þar til þú velur annað. Fimmtíu og fjögur tungumál auk ensku; arabíska, hebreska og sýrlenska eru lesnar frá hægri til vinstri.
 - **Hlustun**: talsrödd, hraði, og hvort halda eigi áfram í næsta kafla eða næstu dagbókarfærslu.
-- **Kyrrðartími**: dagleg áminning.
+- **Kyrrðarstund**: dagleg áminning.
 - **Samstilling**: pörun við tölvuna þína.
 - **Um Two-edged Sword**: útgáfa, notkunarleyfi og vefsvæði.
 

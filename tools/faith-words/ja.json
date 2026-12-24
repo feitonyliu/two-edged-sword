@@ -1,0 +1,65 @@
+[
+  {
+    "topic": "Quiet time",
+    "term": "静思の時",
+    "confidence": "high",
+    "reason": "Not among the questions, but the sources all give 静思の時 as the set name, and none uses 静まる時. デボーション is the other common name and is already used for the devotional.",
+    "sources": [
+      {
+        "who": "横浜JOYバプテスト教会",
+        "url": "https://joychapel.com/2026/09/13/%E3%83%87%E3%83%9C%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/",
+        "quote": "これを「静思の時」または「クワイエットタイム"
+      },
+      {
+        "who": "黒部カリス・アガペー教会",
+        "url": "https://king-lord.org/3-recommended-daily-devotionals-for-consistency/",
+        "quote": "「静思の時」とも呼ばれます"
+      },
+      {
+        "who": "Christian Today Japan",
+        "url": "https://www.christiantoday.co.jp/articles/25111/20180309/quiet-time-devotion-three-tips.htm",
+        "quote": "この鍛錬は「静思の時」または「ディボーション」などと呼ばれ"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "静まって、わたしこそ神であることを知れ。詩篇 46:10",
+    "confidence": "medium",
+    "reason": "The current line matches none of the editions opened. The 口語訳 is a published Protestant Bible and keeps the same \"be still\" sense.",
+    "sources": [
+      {
+        "who": "口語訳, YouVersion",
+        "url": "https://www.bible.com/ja/bible/1820/PSA.46.10",
+        "quote": "「静まって、わたしこそ神であることを知れ。"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  },
+  {
+    "topic": "Devotional",
+    "term": "デボーション",
+    "confidence": "high",
+    "reason": "Churches write both デボーション and ディボーション; both churches opened use デボーション.",
+    "sources": [
+      {
+        "who": "横浜JOYバプテスト教会",
+        "url": "https://joychapel.com/2026/09/13/%E3%83%87%E3%83%9C%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/",
+        "quote": "デボーションを大切にします"
+      },
+      {
+        "who": "黒部カリス・アガペー教会",
+        "url": "https://king-lord.org/3-recommended-daily-devotionals-for-consistency/",
+        "quote": "毎日続けられるデボーション本おすすめ3選"
+      }
+    ],
+    "keys": [
+      "Devotional"
+    ]
+  }
+]

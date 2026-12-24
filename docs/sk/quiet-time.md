@@ -14,7 +14,7 @@ Vyber si plán čítania:
 
 - Žalm, Príslovie a ešte jedna: tri kapitoly denne.
 - Celá Biblia za rok.
-- Nová zmluva za 90 dní.
+- Nový zákon za 90 dní.
 - Evanjeliá, jedna kapitola denne.
 - Through the Bible Day by Day od F. B. Meyera, keď máš jeho poznámky v knižnici.
 - **Vytvoriť plán…**: tvoj vlastný. Vyber knihy, dátum začiatku, tempo (1 až 6 kapitol denne, dátum, do ktorého skončiť, alebo vyrovnané dni s asi 85 veršami), poradie (biblické poradie, alebo jedna kapitola zo Starého a jedna z Nového zákona denne) a **Len pracovné dni**.

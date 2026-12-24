@@ -1,0 +1,81 @@
+[
+  {
+    "topic": "Quiet time",
+    "term": "शांत समय",
+    "confidence": "medium",
+    "reason": "GotQuestions has a whole page defining Quiet time as शान्त समय, and Karuna Sadan, a separate ministry, writes शांत समय for time in God's presence. GotQuestions uses मौन समय once on another page, so the old word isn't unknown, but मौन means keeping silence. शान्त and शांत are two spellings of one word.",
+    "sources": [
+      {
+        "who": "GotQuestions.org, Hindi (evangelical)",
+        "url": "https://www.gotquestions.org/Hindi/Hindi-quiet-time.html",
+        "quote": "शान्त समय एक मसीही के प्रतिदिन के जीवन का एक महत्वपूर्ण भाग है"
+      },
+      {
+        "who": "Karuna Sadan (Mumbai), Hindi Daily Manna",
+        "url": "https://karunasadan.com/hi/daily-manna/8196",
+        "quote": "उनकी उपस्थिति में शांत समय बिताकर शुरुआत करें"
+      },
+      {
+        "who": "GotQuestions.org, Hindi (evangelical), evidence for the current word",
+        "url": "https://www.gotquestions.org/Hindi/Hindi-now-what.html",
+        "quote": "कुछ लोग इसे \"मौन समय\" कहते हैं"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "Commentary",
+    "term": "टिप्पणी",
+    "confidence": "medium",
+    "reason": "A Protestant commentary series names itself with this word in Hindi. No source was found that names a Bible commentary व्याख्या.",
+    "sources": [
+      {
+        "who": "Free Bible Commentary (Bob Utley, Baptist), Hindi",
+        "url": "https://www.freebiblecommentary.org/hindi_bible_study.htm",
+        "quote": "मुफ्त बाइबल टिप्पणी"
+      }
+    ],
+    "keys": [
+      "Commentary"
+    ]
+  },
+  {
+    "topic": "Worship",
+    "term": "आराधना",
+    "confidence": "high",
+    "reason": "Four published Hindi Bibles have आराधना in John 4:24, and churches use it; उपासना did not appear in the church books checked.",
+    "sources": [
+      {
+        "who": "Hindi O.V. (BSI), John 4:24",
+        "url": "https://www.bible.com/bible/1683/JHN.4.24",
+        "quote": "उसकी आराधना करनेवाले आत्मा और सच्‍चाई से आराधना करें"
+      },
+      {
+        "who": "All Peoples Church, Bangalore (Pentecostal/charismatic), Hindi book",
+        "url": "https://apcwo.org/books/hindi/open-heavens-hindi",
+        "quote": "प्रार्थना, स्तुति और आराधना के द्वारा"
+      }
+    ],
+    "keys": [
+      "Worship"
+    ]
+  },
+  {
+    "topic": "Devotional",
+    "term": "दैनिक मनन",
+    "confidence": "medium",
+    "reason": "Rick Warren's Hindi ministry calls its daily devotional exactly this.",
+    "sources": [
+      {
+        "who": "Pastor Rick Warren's Daily Hope, Hindi",
+        "url": "https://rickwarren.org/hi/devotional/",
+        "quote": "पास्टर रिक वॉरेन का दैनिक मनन"
+      }
+    ],
+    "keys": [
+      "Devotional"
+    ]
+  }
+]

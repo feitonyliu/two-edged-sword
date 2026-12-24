@@ -27,7 +27,7 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "A picture whose verse isn't in this Bible is shown without one.": "若圖片對應的經文不在這本聖經中，則不附經文顯示。",
   "A quiet pause, with a bell at the end": "一段安靜的停留，結尾有一聲鈴響",
   "A time to be quiet before God. A bell ends it, and Quiet time goes on.":
-    "一段在神面前靜默的時光。鈴聲響起即結束靜默，安靜等候繼續進行。",
+    "一段在神面前靜默的時光。鈴聲響起即結束靜默，靈修時間繼續進行。",
   "A verse or short passage, chosen by the AI assistant to gather up what the day's reading taught.":
     "AI 助理選出的一節經文或短段落，彙聚當日閱讀所教導的。",
   "A verse that gathers up the day": "為一天收尾的一節經文",
@@ -303,7 +303,7 @@ const zhHant: Record<keyof typeof en, Entry> = {
   Earlier: "較早",
   Either: "任一",
   "Elsewhere in {book} {chapter}": "在{book} {chapter} 的其他地方",
-  "End quiet time": "結束安靜等候",
+  "End quiet time": "結束靈修時間",
   English: "英語",
   "English under each word": "每個單字下方顯示英文",
   Entries: "條目",
@@ -358,7 +358,7 @@ const zhHant: Record<keyof typeof en, Entry> = {
   Finish: "完成",
   "Finish by": "完成於",
   "Finish this walk-through and mark it done": "完成此導覽並標記為完成",
-  "Finish today's quiet time (F9)": "結束今日的安靜等候（F9）",
+  "Finish today's quiet time (F9)": "結束今日的靈修時間（F9）",
   Finished: "已完成",
   Finnish: "芬蘭語",
   "First chapter": "第一章",
@@ -412,7 +412,7 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "Go on": "繼續",
   "Go on to {label} (F9)": "繼續至 {label}（F9）",
   "Go through today's Quiet time, without ticking anything off or marking the day read":
-    "進行今日的安靜等候，不必勾選任何項目，也不標記本日已讀",
+    "進行今日的靈修，不必勾選任何項目，也不標記本日已讀",
   "Go to": "前往",
   "Go to a book, chapter or verse": "前往卷、章或節",
   "Go to or search": "前往或搜尋",
@@ -762,7 +762,7 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "Play a song in Music and its words show here.": "在 Music 中播放詩歌，歌詞就會顯示於此。",
   "Play songs": "播放詩歌",
   "Play songs from Quiet time or Songs for the chapter, and their words show here.":
-    "播放「安靜等候」或「本章詩歌」中的詩歌，歌詞就會顯示於此。",
+    "播放「靈修時間」或「本章詩歌」中的詩歌，歌詞就會顯示於此。",
   "Play these songs": "播放這些詩歌",
   "Play these songs in Music": "在 Music 中播放這些詩歌",
   "Play today's songs": "播放今日詩歌",
@@ -808,9 +808,9 @@ const zhHant: Record<keyof typeof en, Entry> = {
   Purple: "紫色",
   "Put this in simpler words": "用更淺顯的話說明這段",
   Question: "問題",
-  "Quiet time": "安靜等候",
-  "Quiet time done": "安靜等候已完成",
-  "Quiet time's steps": "安靜等候的步驟",
+  "Quiet time": "靈修時間",
+  "Quiet time done": "靈修時間已完成",
+  "Quiet time's steps": "靈修時間的步驟",
   Quit: "結束",
   Quote: "引用",
   Range: "範圍",
@@ -964,9 +964,9 @@ const zhHant: Record<keyof typeof en, Entry> = {
   Speed: "速度",
   "Speed and voice": "速度與語音",
   Start: "開始",
-  "Start Quiet time": "開始安靜等候",
-  "Start Quiet time read with audio": "開始安靜等候，搭配語音閱讀",
-  "Start Quiet time read with audio (⌥↩)": "開始安靜等候，搭配語音閱讀（⌥↩）",
+  "Start Quiet time": "開始靈修時間",
+  "Start Quiet time read with audio": "開始靈修時間，搭配語音閱讀",
+  "Start Quiet time read with audio (⌥↩)": "開始靈修時間，搭配語音閱讀（⌥↩）",
   "Start a list": "建立清單",
   "Start again": "重新開始",
   "Start from a ready-made order": "從內建順序開始",
@@ -1105,7 +1105,7 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "Today's reading": "今日閱讀",
   "Today's reading is done": "今日閱讀已完成",
   "Today's reading {n}": "今日閱讀 {n}",
-  "Today's readings in Quiet time": "安靜等候中的今日閱讀",
+  "Today's readings in Quiet time": "靈修時間中的今日閱讀",
   "Total time": "總時數",
   "Translated “{q}” in the KJV · {total} times": "在 KJV 中譯作「{q}」· 共 {total} 次",
   Translation: "譯本",
@@ -1114,7 +1114,7 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "Try it now": "立即試試",
   "Try it with audio": "搭配語音試試看",
   "Try today's Quiet time in this order, without ticking anything off or marking the day read.":
-    "按此順序試試今日的安靜等候，不必勾選任何項目，也不標記本日已讀。",
+    "按此順序試試今日的靈修，不必勾選任何項目，也不標記本日已讀。",
   Tue: "週二",
   Turkish: "土耳其語",
   "Two-edged Sword has its own copy of these, and e-Sword X has one. Choose which is read.":
@@ -1665,7 +1665,7 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "Delete plan": "刪除計畫",
   "Delete “{name}” and its progress?": "要刪除「{name}」及其進度嗎？",
   "Download F. B. Meyer's notes in the Library first": "請先在書庫中下載 F. B. Meyer 的註釋",
-  "Finished. Well done! Choose a new plan under Quiet time.": "已完成，做得好！請在「安靜等候」中選擇新的計畫。",
+  "Finished. Well done! Choose a new plan under Quiet time.": "已完成，做得好！請在「靈修時間」中選擇新的計畫。",
   "First other chapter": "另一章起點",
   "Free software under the GNU General Public License, version 3 or later. Its Bibles, commentaries, dictionaries and books are in the public domain.":
     "依 GNU 通用公共授權條款第 3 版或更新版本發布的自由軟體。其中的聖經、註釋、字典與書籍皆屬公共領域。",
@@ -1734,7 +1734,7 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "This tablet has no Hebrew voice, so Hebrew and Syriac are read in English.":
     "這台平板沒有希伯來文語音，因此希伯來文與敘利亞文會以英語朗讀。",
   "This tablet has no Italian voice, so Latin is read in English.": "這台平板沒有義大利語語音，因此拉丁文會以英語朗讀。",
-  "Time for your Quiet Time.": "是安靜等候的時候了。",
+  "Time for your Quiet Time.": "靈修時間到了。",
   "Today: {reading}": "今天：{reading}",
   "Try again": "再試一次",
   "Weekdays only is for plans with an end. The first psalm and other chapter are for Psalm, Proverb and one more.":
@@ -1755,7 +1755,7 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "{n} behind · catch up…": { one: "落後 {n} 篇 · 補讀…", other: "落後 {n} 篇 · 補讀…" },
   "{n} module on this phone.": { one: "這支手機上有 {n} 個模組。", other: "這支手機上有 {n} 個模組。" },
   "{n} module on this tablet.": { one: "這台平板上有 {n} 個模組。", other: "這台平板上有 {n} 個模組。" },
-  "Quiet Time": "安靜等候",
+  "Quiet Time": "靈修時間",
   "A verse chosen by your computer's AI assistant to gather up the day. Once it has chosen today's and it has synced, it's shown here (and read aloud with audio); until then this step is left out.":
     "由您電腦上的 AI 助理挑選的一節經文，為這一天作總結。它選好今天的經文並同步後，就會顯示在這裡（搭配語音時也會朗讀）；在那之前會略過這個步驟。",
   "Add a verse, like John 3:16": "新增經文，例如 John 3:16",
@@ -1765,7 +1765,7 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "Couldn't save the journal: {error}": "無法儲存日記：{error}",
   "Delete this entry": "刪除這個條目",
   Edit: "編輯",
-  "End Quiet time": "結束安靜等候",
+  "End Quiet time": "結束靈修時間",
   Entry: "條目",
   "Journal entries on {name}": "關於 {name} 的日記條目",
   "Journal entry": "日記條目",
@@ -1787,7 +1787,7 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "Songs chosen from your computer's Music library by its AI assistant. Once it has chosen today's and they've synced, they play here in {app}; until then this step is left out.":
     "由您電腦上的 AI 助理從 Music 資料庫中挑選的詩歌。它選好今天的詩歌並同步後，就會在這裡用 {app} 播放；在那之前會略過這個步驟。",
   "Songs chosen from your computer's Music library by its AI assistant. They play when you go through Quiet time on your computer; here this step is left out.":
-    "由您電腦上的 AI 助理從 Music 資料庫中挑選的詩歌。在電腦上進行安靜等候時會播放；在這裡則略過這個步驟。",
+    "由您電腦上的 AI 助理從 Music 資料庫中挑選的詩歌。在電腦上靈修時會播放；在這裡則略過這個步驟。",
   "Starting in {app}…": "正在 {app} 中開始…",
   Steps: "步驟",
   Tags: "標籤",

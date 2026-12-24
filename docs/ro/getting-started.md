@@ -11,7 +11,7 @@ Aplicația oferă aceste prezentări de fiecare dată când se deschide, până 
 [Tutorialele](https://two-edged-sword.davies.co.za/tutorials/) de pe site urmăresc cinci sarcini reale de la început până la sfârșit, cu o imagine pentru fiecare pas.
 
 <!-- github -->
-**Cuprins:** [Începeți aici](#start-here) · [Citiți Biblia](#read-the-bible) · [Studiați un verset](#study-a-verse) · [Greacă și ebraică](#greek-and-hebrew) · [Comparați traduceri](#compare-translations) · [Căutare](#search) · [Evidențieri, marcaje și note](#highlights-bookmarks-and-notes) · [Ascultați](#listen) · [Cărți, meditațiuni și hărți](#books-devotionals-and-maps) · [Țineți un jurnal](#keep-a-journal) · [Timp de liniște](#quiet-time) · [Muzică de închinare](#worship-music) · [Rugăciune](#prayer) · [Întrebați despre Scriptură](#ask-about-scripture) · [Traduceri și manuscrise](#translations-and-manuscripts) · [Adăugați module](#add-modules) · [Faceți-o a dumneavoastră](#make-it-yours)
+**Cuprins:** [Începeți aici](#start-here) · [Citiți Biblia](#read-the-bible) · [Studiați un verset](#study-a-verse) · [Greacă și ebraică](#greek-and-hebrew) · [Comparați traduceri](#compare-translations) · [Căutare](#search) · [Evidențieri, marcaje și note](#highlights-bookmarks-and-notes) · [Ascultați](#listen) · [Cărți, devoționale și hărți](#books-devotionals-and-maps) · [Țineți un jurnal](#keep-a-journal) · [Timp de liniște](#quiet-time) · [Muzică de închinare](#worship-music) · [Rugăciune](#prayer) · [Întrebați despre Scriptură](#ask-about-scripture) · [Traduceri și manuscrise](#translations-and-manuscripts) · [Adăugați module](#add-modules) · [Faceți-o a dumneavoastră](#make-it-yours)
 <!-- /github -->
 
 ## Începeți aici
@@ -169,13 +169,13 @@ Apăsați ⌘P sau faceți clic pe difuzorul din bara de sus. Fiecare cuvânt se
 
 Vocile naturale sună cel mai bine. Descărcați-le o dată în Setări › Ascultare, la **Voci naturale offline**. [Voci mai bune](reading.md#better-voices) are mai multe.
 
-## Cărți, meditațiuni și hărți
+## Cărți, devoționale și hărți
 
-Cărțile de referință și meditațiunile se deschid în cititor, cu aceleași instrumente ca Biblia. [Cărți și meditațiuni](reading.md#books-and-devotionals) are mai multe.
+Cărțile de referință și devoționalele se deschid în cititor, cu aceleași instrumente ca Biblia. [Cărți și devoționale](reading.md#books-and-devotionals) are mai multe.
 
 ### Deschideți o carte
 
-Faceți clic pe **Cărți** lângă meniul Bibliei și alegeți una. O meditațiune se deschide la citirea de azi.
+Faceți clic pe **Cărți** lângă meniul Bibliei și alegeți una. Un devoțional se deschide la citirea de azi.
 
 Faceți clic pe un paragraf pentru a-l evidenția, marca, nota, asculta sau pentru a întreba despre el, ca la un verset. Faceți clic pe o imagine sau o hartă pentru a o mări.
 
@@ -203,7 +203,7 @@ Alegeți un plan, cum ar fi Biblia într-un an, sau **Creează un plan…** prop
 
 ### Alcătuiți-vă Timpul de liniște
 
-**Adaugă un pas** adaugă rugăciune, cântece de închinare, o citire, o meditațiune, un verset de încheiere, un pasaj preferat sau o pauză de liniște. Trageți un pas pentru a-l muta.
+**Adaugă un pas** adaugă rugăciune, cântece de închinare, o citire, un devoțional, un verset de încheiere, un pasaj preferat sau o pauză de liniște. Trageți un pas pentru a-l muta.
 
 ### Citiți în fiecare zi
 

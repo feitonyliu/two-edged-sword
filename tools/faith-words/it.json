@@ -1,0 +1,60 @@
+[
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Fermatevi e riconoscete che io sono Dio. Salmo 46,10",
+    "confidence": "high",
+    "reason": "Not asked: the present wording (\"sappiate\") belongs to a Bible that numbers the verse 11. The Nuova Riveduta, the Protestant Bible, says \"riconoscete\" and numbers it 10. The inserted \"dice\" is left out.",
+    "sources": [
+      {
+        "who": "Nuova Riveduta 2006",
+        "url": "https://www.biblegateway.com/passage/?search=Psalm+46&version=NR2006",
+        "quote": "10 «Fermatevi», dice, «e riconoscete che io sono Dio."
+      },
+      {
+        "who": "Same wording as the app's, numbered 11",
+        "url": "https://dailyverses.net/it/salmi/46/10",
+        "quote": "Fermatevi e sappiate che io sono Dio, eccelso tra le genti, eccelso sulla terra. Salmo 46:11"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  },
+  {
+    "topic": "Quiet time",
+    "term": "Tempo di quiete",
+    "confidence": "low",
+    "reason": "No settled Italian term: GotQuestions alone uses three. The current word is close to one of them and does not mislead.",
+    "sources": [
+      {
+        "who": "GotQuestions, Italian",
+        "url": "https://www.gotquestions.org/Italiano/e-adesso.html",
+        "quote": "Alcuni lo definiscono un “tempo tranquillo”. Altri lo chiamano “devozionale”"
+      },
+      {
+        "who": "GotQuestions, Italian",
+        "url": "https://www.gotquestions.org/Italiano/tempo-comunione-personale.html",
+        "quote": "Il tempo per la comunione personale è una parte importante"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "Devotional",
+    "term": "Meditazione",
+    "confidence": "low",
+    "reason": "GotQuestions calls its devotionals \"devozionali\", but that is one source, so not enough to change.",
+    "sources": [
+      {
+        "who": "GotQuestions, Italian",
+        "url": "https://www.gotquestions.org/Italiano/e-adesso.html",
+        "quote": "scaricare sei devozionali per la costruzione delle fondamenta per i nuovi cristiani"
+      }
+    ],
+    "keys": [
+      "Devotional"
+    ]
+  }
+]

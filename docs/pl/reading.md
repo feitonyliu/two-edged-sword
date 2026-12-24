@@ -12,7 +12,7 @@
 
 Widok Czytaj pokazuje rozdział obok panelu studium, który podąża za zaznaczonym wersetem.
 
-Wygaszacz ekranu i blokada nie włączają się, gdy na wierzchu jest [Czytaj](app:read) lub [Porównaj](app:compare), podczas czasu wyciszenia ani gdy cokolwiek jest czytane na głos. W widokach Czytaj i Porównaj przestaje to działać po 10 minutach bez używania myszy lub klawiatury.
+Wygaszacz ekranu i blokada nie włączają się, gdy na wierzchu jest [Czytaj](app:read) lub [Porównaj](app:compare), podczas cichego czasu ani gdy cokolwiek jest czytane na głos. W widokach Czytaj i Porównaj przestaje to działać po 10 minutach bez używania myszy lub klawiatury.
 
 ### Panel studium
 

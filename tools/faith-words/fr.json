@@ -1,0 +1,49 @@
+[
+  {
+    "topic": "Devotional",
+    "term": "Méditation",
+    "confidence": "high",
+    "reason": "TopChrétien and readers of La Bonne Semence use \"méditations\" for daily readings. GotQuestions says \"dévotions\"; no publisher was found calling the genre \"dévotionnel\".",
+    "sources": [
+      {
+        "who": "TopChrétien (Spurgeon daily readings)",
+        "url": "https://www.topchretien.com/topmessages/",
+        "quote": "un recueil de 366 méditations bibliques du célèbre prédicateur Charles Spurgeon"
+      },
+      {
+        "who": "Lecture Biblique France, book title (seen in search results)",
+        "url": "https://export.side.fr/en/9782850319198-parcourir-la-bible-en-365-m%C3%A9ditations",
+        "quote": "parcourir la bible en 365 méditations"
+      },
+      {
+        "who": "La Bonne Semence app, reader review",
+        "url": "https://play.google.com/store/apps/details?id=app.bs&hl=fr",
+        "quote": "les méditations très riches et très édifiante"
+      }
+    ],
+    "keys": [
+      "Devotional"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Arrêtez, et sachez que je suis Dieu. Psaume 46:11",
+    "confidence": "high",
+    "reason": "Not asked: the published Segond wording is \"Arrêtez\", not \"Arrêtez-vous\", and current French Bibles number it 11. Some online Segond 1910 texts number it 10, as does the app's Ostervald.",
+    "sources": [
+      {
+        "who": "Segond 21",
+        "url": "https://www.bibleserver.com/S21.BDS/Psaume46",
+        "quote": "11 «Arrêtez, et sachez que je suis Dieu!"
+      },
+      {
+        "who": "Louis Segond 1910",
+        "url": "https://www.bibleserver.com/LSG/Psaume46",
+        "quote": "11 Arrêtez, et sachez que je suis Dieu"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

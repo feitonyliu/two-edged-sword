@@ -131,7 +131,7 @@ Uygulama e-Sword X'in Mac biçimlerini okur:
 | `.dcti` | Sözlükler |
 | `.lexi` | Lügatler |
 | `.refi` | Başvuru kitapları, haritalar ve zaman çizelgeleri |
-| `.devi` | Tefekkürler |
+| `.devi` | Günlük ruhsal okumalar |
 
 Kütüphane ekranı haritalara ve zaman çizelgelerine, Talmud'un risalelerine de kendi kartlarını verir.
 
@@ -183,7 +183,7 @@ Bunlar kamu malıdır. e-Sword işaretli olanlar e-Sword X'in İndirme penceresi
 - Vincent's Word Studies (e-Sword): Yunanca kelimeler üzerine ayet ayet notlar. Robertson's Word Pictures (e-Sword) benzerdir, ama tamamı kamu malı değildir: son iki cildi ABD'de 2028 ve 2029'a kadar telif hakkı altındadır.
 - The Cambridge Bible, Bullinger'ın Companion Bible'ı ve MacLaren's Expositions (e-Sword); Lange ve Meyer (Bible Support).
 
-**Kitaplar ve tefekkürler**
+**Kitaplar ve ruhsal okumalar**
 
 - The Ante-Nicene Fathers, Calvin's Institutes ve Schaff's History of the Christian Church (e-Sword).
 - Spurgeon'ın Faith's Checkbook'u ve vaazları (Bible Support).

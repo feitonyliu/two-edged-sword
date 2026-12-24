@@ -118,7 +118,7 @@ const hr: Record<keyof typeof en, Entry> = {
   "Back to your default translation, {abbrev} (set in Settings)": "Natrag na tvoj zadani prijevod, {abbrev} (postavlja se u Postavkama)",
   "Back to {chapter}:{verse}": "Natrag na {chapter}:{verse}",
   "Be still": "Utihni",
-  "Be still, and know that I am God. Psalm 46:10": "Utihnite i znajte da sam ja Bog. Psalam 46:11",
+  "Be still, and know that I am God. Psalm 46:10": "Prestanite i znajte da sam ja Bog. Psalam 46:11",
   "Before the KJV": "Prije KJV-a",
   "Behind on a reading plan": "Zaostatak u planu čitanja",
   "Behind the words on the Lyrics page, in the artwork's colours.": "Iza riječi na stranici s tekstom pjesme, u bojama omota.",

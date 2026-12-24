@@ -5,7 +5,7 @@
 <sub>[Özellikler](features.md) › Okuma</sub>
 
 <!-- github -->
-**İçindekiler:** [Oku](#read) · [Kitaplar ve tefekkürler](#books-and-devotionals) · [Dinleme](#listen) · [Bölüm için şarkılar](#songs-for-the-chapter)
+**İçindekiler:** [Oku](#read) · [Kitaplar ve ruhsal okumalar](#books-and-devotionals) · [Dinleme](#listen) · [Bölüm için şarkılar](#songs-for-the-chapter)
 <!-- /github -->
 
 ## Oku
@@ -76,9 +76,9 @@ Bazı Kutsal Kitaplar kendi notlarını taşır (ESV+ gibi). Metindeki küçük 
 
 Apokrifa'yı içeren Kutsal Kitaplar (Douay-Rheims, Vulgatalar, Bishops' Bible ve Septuagintalar) kıta seçicide, iki Ahit arasında bir Apokrifa bölümü gösterir. Apokrifa bölümleri göründükleri her yerde sarıyla işaretlenir.
 
-## Kitaplar ve tefekkürler
+## Kitaplar ve ruhsal okumalar
 
-Kutsal Kitap seçicinin yanındaki **Kitaplar** menüsü bir başvuru kitabı veya tefekkür açar. Bölümler yan taraftadır; bir tefekkür bugünün okumasında açılır. Uzun bir kitapta, bölümleri süzmek için üstlerindeki kutuya yazın. Uygulama bir raf dolusu kitapla gelir ([Kütüphane kılavuzu](library.md#built-in-modules) bunları listeler). Açmak için bir kitaptaki Kutsal Kitap referansına tıklayın.
+Kutsal Kitap seçicinin yanındaki **Kitaplar** menüsü bir başvuru kitabı veya ruhsal okuma kitabı açar. Bölümler yan taraftadır; bir ruhsal okuma kitabı bugünün okumasında açılır. Uzun bir kitapta, bölümleri süzmek için üstlerindeki kutuya yazın. Uygulama bir raf dolusu kitapla gelir ([Kütüphane kılavuzu](library.md#built-in-modules) bunları listeler). Açmak için bir kitaptaki Kutsal Kitap referansına tıklayın.
 
 Paragraflar ayetler gibi çalışır: vurgulamak, yer imi koymak, not eklemek, oradan dinlemek, onun hakkında sormak veya kopyalamak için birine tıklayın. Bölümün tamamına yer imi koymak için başlığının yanındaki yer imine tıklayın.
 
@@ -94,7 +94,7 @@ Bible Maps'teki bir haritada, çalışma bölmesinin Haritalar sekmesinde olduğ
 
 ## Dinleme
 
-**Dinle** (Boşluk veya ⌘P) bölümü her kelimeyi vurgulayarak sesli okur ve sonraki bölüme devam eder. Aynısı kitaplar, tefekkürler ve günlük maddeleri için, Karşılaştır'da ise ilk sütun için geçerlidir. Bir kitapta Dinle, seçtiğiniz paragraftan başlar. Oynatıcı hızı (0.75× ile 2× arası) ve bir uyku zamanlayıcısını ayarlar.
+**Dinle** (Boşluk veya ⌘P) bölümü her kelimeyi vurgulayarak sesli okur ve sonraki bölüme devam eder. Aynısı kitaplar, ruhsal okumalar ve günlük maddeleri için, Karşılaştır'da ise ilk sütun için geçerlidir. Bir kitapta Dinle, seçtiğiniz paragraftan başlar. Oynatıcı hızı (0.75× ile 2× arası) ve bir uyku zamanlayıcısını ayarlar.
 
 | Tuşlar | Ne yapar |
 |---|---|
@@ -157,15 +157,15 @@ Dinlerken oynatıcının **Sesi dışa aktar** düğmesi okunan bölümü bir WA
 
 ## Bölüm için şarkılar
 
-Üst çubuktaki ♫ düğmesi, yapay zekâ asistanına Müzik kütüphanenizden, Kutsal Kitapta veya bir kitapta ya da tefekkürde okuduğunuz bölüme uygun ibadet şarkıları seçtirir.
+Üst çubuktaki ♫ düğmesi, yapay zekâ asistanına Müzik kütüphanenizden, Kutsal Kitapta veya bir kitapta ya da ruhsal okumada okuduğunuz bölüme uygun tapınma şarkıları seçtirir.
 
 1. ♫'ye tıklayın ve kaç şarkı istediğinizi seçin.
 2. **Şarkıları seç**'e tıklayın. Bir kart, bölümün neyle ilgili olduğunu ve her şarkının neden ona uyduğunu söyler.
-3. Müzik'te çalmak için **Şarkıları çal**'a tıklayın. Sözleri, [İbadet müziği](quiet-time.md#worship-music)'nde olduğu gibi okuma sütununda görünür. Sesli okuma durur. Bir şarkı çalarken adı ve bir duraklatma düğmesi her ekranda üst çubukta durur. Sözlere dönmek için ada tıklayın.
+3. Müzik'te çalmak için **Şarkıları çal**'a tıklayın. Sözleri, [Tapınma müziği](quiet-time.md#worship-music)'nde olduğu gibi okuma sütununda görünür. Sesli okuma durur. Bir şarkı çalarken adı ve bir duraklatma düğmesi her ekranda üst çubukta durur. Sözlere dönmek için ada tıklayın.
 
 - **Tekrar seç** farklı şarkılar seçer.
 - **Tüm şarkılara göz at** kütüphanenin tamamını listeler: sıralayın, türe, on yıla veya bir kelimeye göre daraltın ve çalmak için bir şarkıya tıklayın.
 - Bir asistan kurulmamışsa şarkılar rastgele seçilir.
 <!-- windows -->
-- Windows'ta şarkılar Müzik klasörünüzden gelir: bkz. [İbadet müziği](quiet-time.md#worship-music).
+- Windows'ta şarkılar Müzik klasörünüzden gelir: bkz. [Tapınma müziği](quiet-time.md#worship-music).
 <!-- /windows -->

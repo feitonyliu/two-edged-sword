@@ -105,7 +105,7 @@
 | Abbott-Smith's Manual Greek Lexicon | CrossWire |
 | Spurgeon's Morning and Evening | CrossWire, מתוך Christian Classics Ethereal Library |
 | Daily Light on the Daily Path | CrossWire |
-| Bible Maps: חמש־עשרה מפות, מהאבות, יציאת מצרים והשבטים, דרך ממלכת דוד, הממלכות המפולגות והאימפריות האשורית, הבבלית והפרסית, ועד ארצו ושירותו של ישוע, מסעות פאולוס, שבע הקהילות והאימפריה הרומית, עם תוכניות של ירושלים בימי הברית הישנה ובימי ישוע | צוירו בשביל האפליקציה, מתוך OpenBible.info (CC BY), נתוני פני השטח של NASA ו־USGS ו־Natural Earth |
+| Bible Maps: חמש־עשרה מפות, מהאבות, יציאת מצרים והשבטים, דרך ממלכת דוד, הממלכות המפולגות והאימפריות האשורית, הבבלית והפרסית, ועד ארצו ושירותו של ישוע, מסעות פאולוס, שבע הקהילות והאימפריה הרומית, עם תוכניות של ירושלים בימי התנ״ך ובימי ישוע | צוירו בשביל האפליקציה, מתוך OpenBible.info (CC BY), נתוני פני השטח של NASA ו־USGS ו־Natural Earth |
 | The Works of Flavius Josephus (התרגום של Whiston): חייו, קדמוניות היהודים, מלחמות היהודים, נגד אפיון | Christian Classics Ethereal Library |
 | The Life and Times of Jesus the Messiah של Edersheim | Christian Classics Ethereal Library |
 | Fox's Book of Martyrs (המהדורה של Forbush, 1926) | Project Gutenberg |
@@ -131,7 +131,7 @@
 | `.dcti` | מילונים |
 | `.lexi` | לקסיקונים |
 | `.refi` | ספרי עיון, וגם מפות וצירי זמן |
-| `.devi` | התבוננויות |
+| `.devi` | הגות יומית |
 
 מסך הספרייה נותן למפות ולצירי זמן כרטיס משלהם, וגם למסכתות התלמוד.
 
@@ -176,14 +176,14 @@
 
 - Greek NT INT+ (e-Sword): הכלי הבודד הטוב ביותר ליוונית שמאחורי ה־KJV והתרגומים המודרניים.
 - Greek NT TR+ ו־WH+ (e-Sword): עוד שני נוסחים יווניים עם מספרי Strong's ודקדוק.
-- Greek OT+ ו־Hebrew OT+ (e-Sword): הברית הישנה ביוונית ובעברית, עם מספרי Strong's.
+- Greek OT+ ו־Hebrew OT+ (e-Sword): התנ״ך ביוונית ובעברית, עם מספרי Strong's.
 
 **פירושים**
 
 - Vincent's Word Studies (e-Sword): הערות על המילים היווניות, פסוק אחר פסוק. Robertson's Word Pictures (e-Sword) דומה, אבל לא כולו נחלת הכלל: שני הכרכים האחרונים שלו מוגנים בזכויות יוצרים בארה״ב עד 2028 ו־2029.
 - The Cambridge Bible, Companion Bible של Bullinger ו־Expositions של MacLaren (e-Sword); Lange ו־Meyer (Bible Support).
 
-**ספרים והתבוננויות**
+**ספרים והגות יומית**
 
 - The Ante-Nicene Fathers, Institutes של קלווין ו־History of the Christian Church של Schaff (e-Sword).
 - Faith's Checkbook של Spurgeon והדרשות שלו (Bible Support).

@@ -120,7 +120,7 @@ const da: Record<keyof typeof en, Entry> = {
     "Tilbage til din standardoversættelse, {abbrev} (indstillet i Indstillinger)",
   "Back to {chapter}:{verse}": "Tilbage til {chapter}:{verse}",
   "Be still": "Vær stille",
-  "Be still, and know that I am God. Psalm 46:10": "Vær stille, og se at jeg er Gud. Sl 46,10",
+  "Be still, and know that I am God. Psalm 46:10": "Vær stille, og se at jeg er Gud. Sl 46,11",
   "Before the KJV": "Før KJV",
   "Behind on a reading plan": "Bagud i en læseplan",
   "Behind the words on the Lyrics page, in the artwork's colours.": "Bag teksten på siden Sangtekster, i kunstværkets farver.",

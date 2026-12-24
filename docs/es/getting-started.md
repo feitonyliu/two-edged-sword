@@ -11,7 +11,7 @@ La app ofrece estos recorridos cada vez que se abre, hasta que marques **No volv
 Los [tutoriales](https://two-edged-sword.davies.co.za/tutorials/) del sitio web siguen cinco tareas reales de principio a fin, con una imagen para cada paso.
 
 <!-- github -->
-**Contenido:** [Empieza aquí](#start-here) · [Leer la Biblia](#read-the-bible) · [Estudiar un versículo](#study-a-verse) · [Griego y hebreo](#greek-and-hebrew) · [Comparar traducciones](#compare-translations) · [Buscar](#search) · [Resaltados, marcadores y notas](#highlights-bookmarks-and-notes) · [Escuchar](#listen) · [Libros, devocionales y mapas](#books-devotionals-and-maps) · [Llevar un diario](#keep-a-journal) · [Tiempo a solas](#quiet-time) · [Música de adoración](#worship-music) · [Oración](#prayer) · [Preguntar sobre las Escrituras](#ask-about-scripture) · [Traducciones y manuscritos](#translations-and-manuscripts) · [Añadir módulos](#add-modules) · [Hazla tuya](#make-it-yours)
+**Contenido:** [Empieza aquí](#start-here) · [Leer la Biblia](#read-the-bible) · [Estudiar un versículo](#study-a-verse) · [Griego y hebreo](#greek-and-hebrew) · [Comparar traducciones](#compare-translations) · [Buscar](#search) · [Resaltados, marcadores y notas](#highlights-bookmarks-and-notes) · [Escuchar](#listen) · [Libros, devocionales y mapas](#books-devotionals-and-maps) · [Llevar un diario](#keep-a-journal) · [Tiempo a solas con Dios](#quiet-time) · [Música de adoración](#worship-music) · [Oración](#prayer) · [Preguntar sobre las Escrituras](#ask-about-scripture) · [Traducciones y manuscritos](#translations-and-manuscripts) · [Añadir módulos](#add-modules) · [Hazla tuya](#make-it-yours)
 <!-- /github -->
 
 ## Empieza aquí
@@ -39,7 +39,7 @@ No hay nada que permitir: la app no pide ningún permiso.
 
 ### Moverse entre pantallas
 
-La barra lateral tiene las nueve pantallas, de ⌘1 a ⌘9: [Leer](app:read), [Comparar](app:compare), [Buscar](app:search), [Estudio de palabras](app:word), [Diario](app:journal), [Tiempo a solas](app:plans), [Oración](app:prayer), [Biblioteca](app:library) e [Historia de la KJV](app:history).
+La barra lateral tiene las nueve pantallas, de ⌘1 a ⌘9: [Leer](app:read), [Comparar](app:compare), [Buscar](app:search), [Estudio de palabras](app:word), [Diario](app:journal), [Tiempo a solas con Dios](app:plans), [Oración](app:prayer), [Biblioteca](app:library) e [Historia de la KJV](app:history).
 
 Debajo están tus marcadores y capítulos recientes.
 
@@ -191,31 +191,31 @@ Tus notas sobre las Escrituras, vinculadas a los versículos de los que tratan. 
 
 Las entradas son archivos Markdown en Documentos › Two-edged Sword, así que una app de notas también puede usarlas.
 
-## Tiempo a solas
+## Tiempo a solas con Dios
 
-Un plan de lectura diario, leído o escuchado. [Tiempo a solas](quiet-time.md) tiene más.
+Un plan de lectura diario, leído o escuchado. [Tiempo a solas con Dios](quiet-time.md) tiene más.
 
 ### Elige un plan
 
-[Abrir Tiempo a solas](app:plans)
+[Abrir Tiempo a solas con Dios](app:plans)
 
 Elige un plan, como la Biblia en un año, o **Crear un plan…** propio.
 
-### Organiza tu Tiempo a solas
+### Organiza tu Tiempo a solas con Dios
 
 **Añadir un paso** añade oración, cantos de adoración, una lectura, un devocional, un versículo final, un pasaje favorito o una pausa para estar en quietud. Arrastra un paso para moverlo.
 
 ### Lee cada día
 
-**Leer** recorre los pasos; **Leer con audio** los lee en voz alta. Ajustes › Tiempo a solas puede recordártelo cada día.
+**Leer** recorre los pasos; **Leer con audio** los lee en voz alta. Ajustes › Tiempo a solas con Dios puede recordártelo cada día.
 
 ## Música de adoración
 
 Cantos de tu propia música, elegidos según lo que estás leyendo. [Música de adoración](quiet-time.md#worship-music) tiene más.
 
-### Adoración en el Tiempo a solas
+### Adoración en el Tiempo a solas con Dios
 
-Añade un paso **Adoración** al Tiempo a solas. El asistente de IA elige cantos acordes con las lecturas del día, y su letra aparece en pantalla mientras suenan.
+Añade un paso **Adoración** al Tiempo a solas con Dios. El asistente de IA elige cantos acordes con las lecturas del día, y su letra aparece en pantalla mientras suenan.
 
 <!-- mac -->
 Los cantos se reproducen en Apple Music desde tu biblioteca.

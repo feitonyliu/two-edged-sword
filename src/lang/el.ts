@@ -29,7 +29,7 @@ const el: Record<keyof typeof en, Entry> = {
     "Μια εικόνα της οποίας ο στίχος δεν υπάρχει σε αυτήν τη Βίβλο εμφανίζεται χωρίς στίχο.",
   "A quiet pause, with a bell at the end": "Μια ήσυχη παύση, με ένα καμπανάκι στο τέλος",
   "A time to be quiet before God. A bell ends it, and Quiet time goes on.":
-    "Ένας χρόνος ησυχίας ενώπιον του Θεού. Ένα καμπανάκι τον ολοκληρώνει και η Ώρα με τον Θεό συνεχίζεται.",
+    "Ένας χρόνος ησυχίας ενώπιον του Θεού. Ένα καμπανάκι τον ολοκληρώνει και η Ήσυχη ώρα συνεχίζεται.",
   "A verse or short passage, chosen by the AI assistant to gather up what the day's reading taught.":
     "Ένας στίχος ή σύντομο χωρίο, που επιλέγει ο βοηθός ΤΝ για να συνοψίσει όσα δίδαξε η ανάγνωση της ημέρας.",
   "A verse that gathers up the day": "Ένας στίχος που συνοψίζει την ημέρα",
@@ -119,8 +119,8 @@ const el: Record<keyof typeof en, Entry> = {
   "Back to your default translation, {abbrev} (set in Settings)":
     "Επιστροφή στην προεπιλεγμένη μετάφρασή σας, {abbrev} (ορίζεται στις Ρυθμίσεις)",
   "Back to {chapter}:{verse}": "Επιστροφή στο {chapter}:{verse}",
-  "Be still": "Ησυχάσατε",
-  "Be still, and know that I am God. Psalm 46:10": "Ησυχήστε και γνωρίστε ότι είμαι ο Θεός. Ψαλμός 46:10",
+  "Be still": "Ησυχάστε",
+  "Be still, and know that I am God. Psalm 46:10": "Ησυχάστε, και γνωρίστε ότι εγώ είμαι ο Θεός. Ψαλμός 46:10",
   "Before the KJV": "Πριν την KJV",
   "Behind on a reading plan": "Καθυστερείτε σε ένα σχέδιο ανάγνωσης",
   "Behind the words on the Lyrics page, in the artwork's colours.": "Πίσω από τους στίχους στη σελίδα «Στίχοι», στα χρώματα της εικόνας.",
@@ -314,7 +314,7 @@ const el: Record<keyof typeof en, Entry> = {
   Earlier: "Νωρίτερα",
   Either: "Το ένα ή το άλλο",
   "Elsewhere in {book} {chapter}": "Αλλού στο {book} {chapter}",
-  "End quiet time": "Λήξη της Ώρας με τον Θεό",
+  "End quiet time": "Λήξη της Ήσυχης ώρας",
   English: "αγγλικά",
   "English under each word": "Αγγλικά κάτω από κάθε λέξη",
   Entries: "Καταχωρήσεις",
@@ -369,7 +369,7 @@ const el: Record<keyof typeof en, Entry> = {
   Finish: "Ολοκλήρωση",
   "Finish by": "Ολοκλήρωση έως",
   "Finish this walk-through and mark it done": "Ολοκλήρωση αυτής της ξενάγησης και σήμανση ως ολοκληρωμένη",
-  "Finish today's quiet time (F9)": "Ολοκλήρωση της σημερινής Ώρας με τον Θεό (F9)",
+  "Finish today's quiet time (F9)": "Ολοκλήρωση της σημερινής Ήσυχης ώρας (F9)",
   Finished: "Ολοκληρώθηκε",
   Finnish: "φινλανδικά",
   "First chapter": "Πρώτο κεφάλαιο",
@@ -425,7 +425,7 @@ const el: Record<keyof typeof en, Entry> = {
   "Go on": "Προχωρήστε",
   "Go on to {label} (F9)": "Συνέχεια στο {label} (F9)",
   "Go through today's Quiet time, without ticking anything off or marking the day read":
-    "Κάντε τη σημερινή Ώρα με τον Θεό, χωρίς να σημειώσετε τίποτα ή να χαρακτηρίσετε την ημέρα ως διαβασμένη",
+    "Κάντε τη σημερινή Ήσυχη ώρα, χωρίς να σημειώσετε τίποτα ή να χαρακτηρίσετε την ημέρα ως διαβασμένη",
   "Go to": "Μετάβαση",
   "Go to a book, chapter or verse": "Μετάβαση σε βιβλίο, κεφάλαιο ή στίχο",
   "Go to or search": "Μετάβαση ή αναζήτηση",
@@ -787,7 +787,7 @@ const el: Record<keyof typeof en, Entry> = {
   "Play a song in Music and its words show here.": "Παίξτε ένα τραγούδι στη Μουσική και οι στίχοι του θα εμφανιστούν εδώ.",
   "Play songs": "Αναπαραγωγή τραγουδιών",
   "Play songs from Quiet time or Songs for the chapter, and their words show here.":
-    "Παίξτε τραγούδια από την Ώρα με τον Θεό ή τα «Τραγούδια για το κεφάλαιο», και οι στίχοι τους θα εμφανιστούν εδώ.",
+    "Παίξτε τραγούδια από την Ήσυχη ώρα ή τα «Τραγούδια για το κεφάλαιο», και οι στίχοι τους θα εμφανιστούν εδώ.",
   "Play these songs": "Αναπαραγωγή αυτών των τραγουδιών",
   "Play these songs in Music": "Αναπαραγωγή αυτών των τραγουδιών στην εφαρμογή Μουσική",
   "Play today's songs": "Αναπαραγωγή των σημερινών τραγουδιών",
@@ -833,9 +833,9 @@ const el: Record<keyof typeof en, Entry> = {
   Purple: "Μωβ",
   "Put this in simpler words": "Διατυπώστε το με απλούστερους όρους",
   Question: "Ερώτηση",
-  "Quiet time": "Ώρα με τον Θεό",
-  "Quiet time done": "Η Ώρα με τον Θεό ολοκληρώθηκε",
-  "Quiet time's steps": "Τα βήματα της Ώρας με τον Θεό",
+  "Quiet time": "Ήσυχη ώρα",
+  "Quiet time done": "Η Ήσυχη ώρα ολοκληρώθηκε",
+  "Quiet time's steps": "Τα βήματα της Ήσυχης ώρας",
   Quit: "Έξοδος",
   Quote: "Παράθεση",
   Range: "Εύρος",
@@ -993,9 +993,9 @@ const el: Record<keyof typeof en, Entry> = {
   Speed: "Ταχύτητα",
   "Speed and voice": "Ταχύτητα και φωνή",
   Start: "Έναρξη",
-  "Start Quiet time": "Έναρξη της Ώρας με τον Θεό",
-  "Start Quiet time read with audio": "Έναρξη της Ώρας με τον Θεό, με ανάγνωση και ήχο",
-  "Start Quiet time read with audio (⌥↩)": "Έναρξη της Ώρας με τον Θεό, με ανάγνωση και ήχο (⌥↩)",
+  "Start Quiet time": "Έναρξη της Ήσυχης ώρας",
+  "Start Quiet time read with audio": "Έναρξη της Ήσυχης ώρας, με ανάγνωση και ήχο",
+  "Start Quiet time read with audio (⌥↩)": "Έναρξη της Ήσυχης ώρας, με ανάγνωση και ήχο (⌥↩)",
   "Start a list": "Ξεκινήστε μια λίστα",
   "Start again": "Έναρξη από την αρχή",
   "Start from a ready-made order": "Ξεκινήστε από μια έτοιμη σειρά",
@@ -1146,7 +1146,7 @@ const el: Record<keyof typeof en, Entry> = {
   "Today's reading": "Η σημερινή ανάγνωση",
   "Today's reading is done": "Η σημερινή ανάγνωση ολοκληρώθηκε",
   "Today's reading {n}": "Η σημερινή ανάγνωση {n}",
-  "Today's readings in Quiet time": "Οι σημερινές αναγνώσεις στην Ώρα με τον Θεό",
+  "Today's readings in Quiet time": "Οι σημερινές αναγνώσεις στην Ήσυχη ώρα",
   "Total time": "Συνολικός χρόνος",
   "Translated “{q}” in the KJV · {total} times": "Αποδόθηκε «{q}» στην KJV · {total} φορές",
   Translation: "Μετάφραση",
@@ -1155,7 +1155,7 @@ const el: Record<keyof typeof en, Entry> = {
   "Try it now": "Δοκιμάστε το τώρα",
   "Try it with audio": "Δοκιμάστε το με ήχο",
   "Try today's Quiet time in this order, without ticking anything off or marking the day read.":
-    "Δοκιμάστε τη σημερινή Ώρα με τον Θεό με αυτήν τη σειρά, χωρίς να σημειώσετε τίποτα ή να χαρακτηρίσετε την ημέρα ως διαβασμένη.",
+    "Δοκιμάστε τη σημερινή Ήσυχη ώρα με αυτήν τη σειρά, χωρίς να σημειώσετε τίποτα ή να χαρακτηρίσετε την ημέρα ως διαβασμένη.",
   Tue: "Τρ",
   Turkish: "τουρκικά",
   "Two-edged Sword has its own copy of these, and e-Sword X has one. Choose which is read.":
@@ -1420,7 +1420,7 @@ const el: Record<keyof typeof en, Entry> = {
   "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
     "Η Παλαιά Διαθήκη στα εβραϊκά, όπως οι Μασορίτες καθόρισαν τα γράμματα, τα φωνήεντα και τους τόνους της. Η Παλαιά Διαθήκη της KJV την ακολουθεί.",
   "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
-    "Η Παλαιά Διαθήκη της KJV μεταφράστηκε από αυτό, μέσω της έντυπης Ραβινικής Βίβλου. Όπου η Παλαιά Διαθήκη της KJV διαφέρει από την Septuagint ή τη Vulgate, συνήθως ακολουθεί το Μασορητικό κείμενο.",
+    "Η Παλαιά Διαθήκη της KJV μεταφράστηκε από αυτό, μέσω της έντυπης Ραβινικής Βίβλου. Όπου η Παλαιά Διαθήκη της KJV διαφέρει από τους Εβδομήκοντα ή τη Βουλγάτα, συνήθως ακολουθεί το Μασορητικό κείμενο.",
   "copies c. 400–1500": "αντίγραφα π. 400–1500",
   "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
     "Η Καινή Διαθήκη στα ελληνικά, όπως τη δίνουν τα περισσότερα σωζόμενα χειρόγραφα. Οι έντυπες ελληνικές εκδόσεις του 1500 έγιναν από λίγα όψιμα βυζαντινά αντίγραφα.",
@@ -1430,9 +1430,9 @@ const el: Record<keyof typeof en, Entry> = {
   "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
     "Η λατινική Βίβλος της Δυτικής εκκλησίας επί χίλια χρόνια· οι μεταφραστές τη συμβουλεύονταν σε όλη τη διάρκεια.",
   "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
-    "Οι μεταφραστές τη διάβαζαν δίπλα στο εβραϊκό και το ελληνικό κείμενο, και πολλές από τις λέξεις της έφτασαν στην KJV μέσω παλαιότερων αγγλικών Βίβλων. Ο Erasmus τη χρησιμοποίησε για να συμπληρώσει κενά στο ελληνικό του κείμενο, και έτσι μερικές αναγνώσεις της Vulgate (οι τελευταίοι στίχοι της Αποκάλυψης) βρίσκονται στην KJV.",
+    "Οι μεταφραστές τη διάβαζαν δίπλα στο εβραϊκό και το ελληνικό κείμενο, και πολλές από τις λέξεις της έφτασαν στην KJV μέσω παλαιότερων αγγλικών Βίβλων. Ο Erasmus τη χρησιμοποίησε για να συμπληρώσει κενά στο ελληνικό του κείμενο, και έτσι μερικές αναγνώσεις της Βουλγάτας (οι τελευταίοι στίχοι της Αποκάλυψης) βρίσκονται στην KJV.",
   "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
-    "Μια σύγχρονη κριτική έκδοση του κειμένου του Ιερωνύμου, όχι η Clementine που γνώριζαν οι μεταφραστές (της λείπουν το 1 Ιωάννη 5:7 και οι Πράξεις 8:37).",
+    "Μια σύγχρονη κριτική έκδοση του κειμένου του Ιερωνύμου, όχι η Κλημεντίνεια που γνώριζαν οι μεταφραστές (της λείπουν το 1 Ιωάννη 5:7 και οι Πράξεις 8:37).",
   "Greek, c. 250–100 BC": "Ελληνικά, π. 250–100 π.Χ.",
   "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
     "Η Παλαιά Διαθήκη στα ελληνικά, την οποία παραθέτουν οι απόστολοι. Συμβουλευόταν για δύσκολα εβραϊκά χωρία.",
@@ -1488,15 +1488,15 @@ const el: Record<keyof typeof en, Entry> = {
   "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
     "Συμβουλευόταν για την Παλαιά Διαθήκη, ιδίως για τα λατινικά της σε δύσκολα εβραϊκά χωρία· κάποιες διατυπώσεις της KJV ακολουθούν το νόημά της.",
   "Rome, 1587": "Ρώμη, 1587",
-  "The Septuagint printed from Codex Vaticanus.": "Η Septuagint τυπωμένη από τον Codex Vaticanus.",
+  "The Septuagint printed from Codex Vaticanus.": "Οι Εβδομήκοντα, τυπωμένοι από τον Codex Vaticanus.",
   "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
-    "Η καθιερωμένη έντυπη Septuagint της εποχής, που χρησιμοποιούνταν για να συγκριθεί η ελληνική Παλαιά Διαθήκη με την εβραϊκή.",
+    "Η καθιερωμένη έντυπη έκδοση των Εβδομήκοντα της εποχής, που χρησιμοποιούνταν για να συγκριθεί η ελληνική Παλαιά Διαθήκη με την εβραϊκή.",
   "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
     "Η αγγλική του Brenton (1844) μεταφράζει ένα κείμενο που προέρχεται από την Sixtine· και το ελληνικό του Rahlfs (1935) στηρίζεται κυρίως στον Vaticanus.",
-  "The Vulgate as revised under Pope Clement VIII.": "Η Vulgate όπως αναθεωρήθηκε επί Πάπα Κλήμεντος Η΄.",
+  "The Vulgate as revised under Pope Clement VIII.": "Η Βουλγάτα όπως αναθεωρήθηκε επί Πάπα Κλήμεντος Η΄.",
   "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
-    "Η Vulgate όπως τη γνώριζαν οι μεταφραστές (1592), και τα λατινικά πίσω από την Καινή Διαθήκη της Ρεμς που επίσης συμβουλεύτηκαν.",
-  "A modern critical edition of the Vulgate, not the Clementine.": "Μια σύγχρονη κριτική έκδοση της Vulgate, όχι η Clementine.",
+    "Η Βουλγάτα όπως τη γνώριζαν οι μεταφραστές (1592), και τα λατινικά πίσω από την Καινή Διαθήκη της Ρεμς που επίσης συμβουλεύτηκαν.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Μια σύγχρονη κριτική έκδοση της Βουλγάτας, όχι η Κλημεντίνεια.",
   "English Bibles before it": "Οι αγγλικές Βίβλοι πριν από αυτήν",
   "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
     "Κανόνας 1: ακολουθήστε τη Bishops' Bible, «όσο λιγότερο αλλαγμένη επιτρέπει η αλήθεια του πρωτοτύπου»",
@@ -1526,7 +1526,7 @@ const el: Record<keyof typeof en, Entry> = {
   "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
     "Η KJV είναι επίσημα αναθεώρησή της: οι κανόνες των μεταφραστών τούς όριζαν να την ακολουθούν και να την αλλάζουν μόνο όπου το απαιτούσε το πρωτότυπο.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
-    "Η καθολική αγγλική Καινή Διαθήκη από τη Vulgate· οι μεταφραστές δανείστηκαν κάποιες από τις λέξεις της.",
+    "Η καθολική αγγλική Καινή Διαθήκη από τη Βουλγάτα· οι μεταφραστές δανείστηκαν κάποιες από τις λέξεις της.",
   "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
     "Ένας καθολικός αντίπαλος, ωστόσο οι μεταφραστές τη συμβουλεύτηκαν και πήραν μερικές λέξεις της λατινικής προέλευσης.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Η αναθεώρηση του Challoner το 1750 της Douay-Rheims.",
@@ -1737,7 +1737,7 @@ const el: Record<keyof typeof en, Entry> = {
   "Delete plan": "Διαγραφή σχεδίου",
   "Delete “{name}” and its progress?": "Διαγραφή του «{name}» και της προόδου του;",
   "Download F. B. Meyer's notes in the Library first": "Κατεβάστε πρώτα τις σημειώσεις του F. B. Meyer από τη Βιβλιοθήκη",
-  "Finished. Well done! Choose a new plan under Quiet time.": "Ολοκληρώθηκε. Μπράβο! Επιλέξτε νέο σχέδιο στην Ώρα με τον Θεό.",
+  "Finished. Well done! Choose a new plan under Quiet time.": "Ολοκληρώθηκε. Μπράβο! Επιλέξτε νέο σχέδιο στην Ήσυχη ώρα.",
   "First other chapter": "Πρώτο άλλο κεφάλαιο",
   "Free software under the GNU General Public License, version 3 or later. Its Bibles, commentaries, dictionaries and books are in the public domain.":
     "Ελεύθερο λογισμικό με την άδεια GNU General Public License, έκδοση 3 ή νεότερη. Οι Βίβλοι, οι ερμηνείες, τα λεξικά και τα βιβλία του ανήκουν στον δημόσιο τομέα.",
@@ -1818,7 +1818,7 @@ const el: Record<keyof typeof en, Entry> = {
     "Αυτό το tablet δεν έχει εβραϊκή φωνή, γι’ αυτό τα εβραϊκά και τα συριακά διαβάζονται με αγγλική.",
   "This tablet has no Italian voice, so Latin is read in English.":
     "Αυτό το tablet δεν έχει ιταλική φωνή, γι’ αυτό τα λατινικά διαβάζονται με αγγλική.",
-  "Time for your Quiet Time.": "Ώρα για τον χρόνο σας με τον Θεό.",
+  "Time for your Quiet Time.": "Ήρθε η ώρα για την Ήσυχη ώρα σας.",
   "Today: {reading}": "Σήμερα: {reading}",
   "Try again": "Δοκιμάστε ξανά",
   "Weekdays only is for plans with an end. The first psalm and other chapter are for Psalm, Proverb and one more.":
@@ -1842,7 +1842,7 @@ const el: Record<keyof typeof en, Entry> = {
   "{n} behind · catch up…": { one: "Καθυστέρηση {n} · αναπλήρωση…", other: "Καθυστέρηση {n} · αναπλήρωση…" },
   "{n} module on this phone.": { one: "{n} πρόσθετο σε αυτό το κινητό.", other: "{n} πρόσθετα σε αυτό το κινητό." },
   "{n} module on this tablet.": { one: "{n} πρόσθετο σε αυτό το tablet.", other: "{n} πρόσθετα σε αυτό το tablet." },
-  "Quiet Time": "Ώρα με τον Θεό",
+  "Quiet Time": "Ήσυχη ώρα",
   "A verse chosen by your computer's AI assistant to gather up the day. Once it has chosen today's and it has synced, it's shown here (and read aloud with audio); until then this step is left out.":
     "Ένας στίχος που επιλέγει ο βοηθός ΤΝ του υπολογιστή σας για να συνοψίσει την ημέρα. Μόλις επιλέξει τον σημερινό και συγχρονιστεί, εμφανίζεται εδώ (και διαβάζεται φωναχτά με ήχο)· ως τότε αυτό το βήμα παραλείπεται.",
   "Add a verse, like John 3:16": "Προσθήκη στίχου, π.χ. John 3:16",
@@ -1853,7 +1853,7 @@ const el: Record<keyof typeof en, Entry> = {
   "Couldn't save the journal: {error}": "Δεν ήταν δυνατή η αποθήκευση του ημερολογίου: {error}",
   "Delete this entry": "Διαγραφή αυτής της καταχώρησης",
   Edit: "Επεξεργασία",
-  "End Quiet time": "Τέλος της Ώρας με τον Θεό",
+  "End Quiet time": "Τέλος της Ήσυχης ώρας",
   Entry: "Καταχώρηση",
   "Journal entries on {name}": "Καταχωρήσεις ημερολογίου για {name}",
   "Journal entry": "Καταχώρηση ημερολογίου",
@@ -1876,7 +1876,7 @@ const el: Record<keyof typeof en, Entry> = {
   "Songs chosen from your computer's Music library by its AI assistant. Once it has chosen today's and they've synced, they play here in {app}; until then this step is left out.":
     "Τραγούδια από τη βιβλιοθήκη Μουσικής του υπολογιστή σας, που επιλέγει ο βοηθός ΤΝ του. Μόλις επιλέξει τα σημερινά και συγχρονιστούν, παίζουν εδώ στο {app}· ως τότε αυτό το βήμα παραλείπεται.",
   "Songs chosen from your computer's Music library by its AI assistant. They play when you go through Quiet time on your computer; here this step is left out.":
-    "Τραγούδια από τη βιβλιοθήκη Μουσικής του υπολογιστή σας, που επιλέγει ο βοηθός ΤΝ του. Παίζουν όταν κάνετε την Ώρα με τον Θεό στον υπολογιστή σας· εδώ αυτό το βήμα παραλείπεται.",
+    "Τραγούδια από τη βιβλιοθήκη Μουσικής του υπολογιστή σας, που επιλέγει ο βοηθός ΤΝ του. Παίζουν όταν κάνετε την Ήσυχη ώρα στον υπολογιστή σας· εδώ αυτό το βήμα παραλείπεται.",
   "Starting in {app}…": "Έναρξη στο {app}…",
   Steps: "Βήματα",
   Tags: "Ετικέτες",

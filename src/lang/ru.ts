@@ -811,7 +811,7 @@ const ru: Record<keyof typeof en, Entry> = {
   },
   Prayer: "Молитва",
   "Prayer and reading": "Молитва и чтение",
-  "Prayer point": "Пункт молитвы",
+  "Prayer point": "Молитвенная нужда",
   "Praying for": "Молимся о",
   Preview: "Предпросмотр",
   "Preview done · nothing was marked": "Просмотр завершён · ничего не отмечено",

@@ -131,7 +131,7 @@ Windows లో, యాప్ బైబిళ్ళను, పుస్తకా�
 | `.dcti` | నిఘంటువులు |
 | `.lexi` | పదకోశాలు |
 | `.refi` | సంప్రదింపు పుస్తకాలు, పటాలు, కాలక్రమాలు |
-| `.devi` | భక్తి పాఠాలు |
+| `.devi` | అనుదిన ధ్యానాలు |
 
 లైబ్రరీ స్క్రీన్ పటాలకు, కాలక్రమాలకు, తల్ముద్ గ్రంథభాగాలకు కూడా వాటి సొంత కార్డు ఇస్తుంది.
 
@@ -183,7 +183,7 @@ Windows లో, యాప్ బైబిళ్ళను, పుస్తకా�
 - Vincent's Word Studies (e-Sword): గ్రీకీ పదాలపై గమనికలు, వచనం వచనంగా. Robertson's Word Pictures (e-Sword) ఇలాంటిదే, కానీ అంతా పబ్లిక్ డొమైన్ కాదు: దాని చివరి రెండు సంపుటాలు అమెరికాలో 2028, 2029 వరకు కాపీరైట్‌లో ఉన్నాయి.
 - The Cambridge Bible, Bullinger's Companion Bible, MacLaren's Expositions (e-Sword); Lange మరియు Meyer (Bible Support).
 
-**పుస్తకాలు, భక్తి పాఠాలు**
+**పుస్తకాలు, అనుదిన ధ్యానాలు**
 
 - The Ante-Nicene Fathers, Calvin's Institutes, Schaff's History of the Christian Church (e-Sword).
 - Spurgeon's Faith's Checkbook, ఆయన ప్రసంగాలు (Bible Support).

@@ -69,7 +69,7 @@ Aplikácia ich obsahuje, takže funguje bez inštalácie čohokoľvek ďalšieho
 | Ženevská Biblia (1599) | CrossWire |
 | Douay-Rheims Bible (Challonerova revízia) | CrossWire |
 | Latinská Vulgáta (klementínska, 1592) | Clementine Vulgate Project |
-| Sýrska Pešitta, Nová zmluva (1905) | CrossWire |
+| Sýrska Pešitta, Nový zákon (1905) | CrossWire |
 | Murdockov a Etheridgeov anglický preklad Nového zákona Pešitty | CrossWire |
 | Ginsburgova hebrejská Biblia (1894) a Ginsburg+ slovo po slove | Ginsburg Hebrew Bible project (Apache-2.0 a GPL-3.0); angličtina Ginsburg+ z WLC+ |
 | Miqra podľa masory (MAM): hebrejský Starý zákon Aleppského kódexu a MAM+ slovo po slove | Hebrejský Wikizdroj (CC BY-SA); angličtina MAM+ z WLC+ |
@@ -81,7 +81,7 @@ Aplikácia ich obsahuje, takže funguje bez inštalácie čohokoľvek ďalšieho
 | Vulg-C+: klementínska Vulgáta slovo po slove, so Strongovými číslami a angličtinou. **Len na nekomerčné použitie** (CC BY-NC-SA) | Značkovač Stanza, natrénovaný na treebanku PROIEL (CC BY-NC-SA); Whitaker's WORDS; čísla z WLC+, Byz+ a LXX-Brenton+ |
 | Peshitta+: sýrska Pešitta slovo po slove, jej angličtina a Strongove čísla z gréčtiny | Byz+ a STEPBible (CC BY), Murdockov a Etheridgeov preklad |
 | Greek NT: byzantský väčšinový text (Byz, 2018) | Robinson a Pierpont |
-| Byz+: byzantská grécka Nová zmluva slovo po slove | Robinson a Pierpont; angličtina zo STEPBible (CC BY) |
+| Byz+: byzantský grécky Nový zákon slovo po slove | Robinson a Pierpont; angličtina zo STEPBible (CC BY) |
 | Leningradský kódex vo vydaní Westminster (WLC), hebrejský Starý zákon, a WLC+ slovo po slove | Open Scriptures; angličtina WLC+ zo STEPBible (CC BY) |
 | Webster's Bible so Strongovými číslami (Webster+) | eBible.org; čísla prenesené z KJV+ |
 | Berean Standard Bible (BSB), so slovami Krista červeným písmom | berean.bible |
@@ -159,11 +159,11 @@ Niektoré texty nie sú na stiahnutie v e-Sword. Skripty v zdrojovom kóde aplik
 | Text | Zdroj |
 |---|---|
 | Targum (angličtina), Babylonský Talmud. Aramejský Targum a Pseudo-Jonatan sú vstavané; vytvor ich, len ak chceš namiesto toho zlúčený text Sefarie | Sefaria |
-| Bézova grécka Nová zmluva (1598) a Beza 1598+ slovo po slove | textus-receptus.com, STEPBible |
+| Bézov grécky Nový zákon (1598) a Beza 1598+ slovo po slove | textus-receptus.com, STEPBible |
 | Latin+, Hieronymova Vulgáta slovo po slove, so Strongovými číslami (potrebuje Latin Vulgate z e-Sword) | Stanza, Whitaker's WORDS, STEPBible |
 | Targum+ a Ps-Jon+, slovo po slove. Obe sú vstavané; vytvor ich, len ak ich chceš namiesto toho zo zlúčeného textu Sefarie | Sefaria, Jastrow |
 | Peshitta SEDRA: Pešitta slovo po slove, so sýrskymi glosami a gramatikou zo SEDRA | ETCBC, SEDRA |
-| Rheimská Nová zmluva (1582), prečítaná z naskenovanej knihy | Internet Archive |
+| Rheimský Nový zákon (1582), prečítaný z naskenovanej knihy | Internet Archive |
 | Textus Receptus od Stephana (1550), TR 1550+ slovo po slove a Greenova Modern King James Version v texte z roku 1993 ako MKJV 1993 (MKJV v e-Sword je jeho revízia z roku 1998); každý má vlastné rozdiely oproti KJV | CrossWire, STEPBible |
 
 Všetky sú voľné dielo alebo s otvorenou licenciou, okrem niektorých prekladov Sefarie, glos SEDRA, Jastrowovho slovníka a Textus Receptus, ktoré sú len na nekomerčné použitie, a Modern King James Version, ktorá je chránená autorským právom. Na osobné štúdium je to v poriadku.

@@ -53,7 +53,7 @@
 | King James Version مع أرقام Strong (KJV+) | eBible.org وCrossWire |
 | Strong's Hebrew and Greek Dictionaries | Open Scriptures |
 | King James Concordance (KJC) | محسوب من KJV+ |
-| Treasury of Scripture Knowledge (TSK)، الشواهد المتقاطعة | CrossWire |
+| Treasury of Scripture Knowledge (TSK)، الشواهد الكتابية | CrossWire |
 | Matthew Henry's Commentary on the Whole Bible | CrossWire، من Christian Classics Ethereal Library |
 | Easton's Bible Dictionary | CrossWire، من Christian Classics Ethereal Library |
 | American Standard Version (ASV، 1901) | eBible.org |

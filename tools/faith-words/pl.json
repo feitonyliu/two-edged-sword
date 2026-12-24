@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Quiet time",
+    "term": "Cichy czas",
+    "confidence": "high",
+    "reason": "Polish evangelicals call the daily time with God 'cichy czas': it is the name in GotQuestions, an evangelical Bible course and a Reformed evangelical pastor's blog. No Protestant source was found using 'czas wyciszenia', which reads as winding down.",
+    "avoid": [
+      {
+        "word": "Czas wyciszenia",
+        "why": "winding down; no Protestant source uses it"
+      }
+    ],
+    "sources": [
+      {
+        "who": "GotQuestions, Polish",
+        "url": "https://www.gotquestions.org/Polski/cichy-czas.html",
+        "quote": "Cichy czas jest ważną częścią codziennego życia chrześcijan"
+      },
+      {
+        "who": "Fundacja Ewangeliczna, Bible course by Manfred Röseler",
+        "url": "https://www.jezus.pl/uploads/1/3/4/6/13469490/kurs_4_cichy_czas.pdf",
+        "quote": "“Cichy czas” to czas spędzany każdego dnia z Bogiem"
+      },
+      {
+        "who": "Pastor Paweł Bartosik's blog (evangelical)",
+        "url": "http://www.pbartosik.pl/2022/01/cichy-czas-z-bogiem.html",
+        "quote": "codzienny cichy czas z Bogiem przeznaczony na rozważanie Słowa Bożego i modlitwę"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "Prayer point",
+    "term": "Intencja modlitewna",
+    "confidence": "medium",
+    "reason": "Open Doors Poland, an evangelical ministry, heads its prayer lists with 'intencje' and writes 'intencji modlitewnych', so it isn't only Catholic. YWAM's Polish letter says 'temat modlitwy' and a Pentecostal church 'potrzeby modlitewne': usage is divided and the current word wins. The four questions on this word fall away; 'Odmów' is already gone.",
+    "sources": [
+      {
+        "who": "Open Doors Polska",
+        "url": "https://www.opendoors.pl/wiadomosci/najnowsze-informacje/5-intencji-do-modlitwy-za-afganistan",
+        "quote": "kilka konkretnych intencji modlitewnych"
+      },
+      {
+        "who": "YWAM, Polish prayer letter (other word)",
+        "url": "https://ywam.org/wp-content/uploads/2023/08/The-Invitation-2023-8-Pray-for-YWAMs-broader-family-Pol.pdf",
+        "quote": "temat modlitwy w tym miesiącu"
+      },
+      {
+        "who": "Zbór Betezda, Szczecin (other word)",
+        "url": "https://betezda.org.pl/",
+        "quote": "Potrzeby modlitewne"
+      }
+    ],
+    "keys": [
+      "Prayer point"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Uspokójcie się i uznajcie, że ja jestem Bogiem. Ps 46,10",
+    "confidence": "high",
+    "reason": "Exact wording and number of the Updated Gdańsk Bible. (The Warsaw Bible numbers it 46:11.)",
+    "sources": [
+      {
+        "who": "Uwspółcześniona Biblia Gdańska",
+        "url": "https://ebible.org/polubg/PSA046.htm",
+        "quote": "Uspokójcie się i uznajcie, że ja jestem Bogiem"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

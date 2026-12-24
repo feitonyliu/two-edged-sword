@@ -131,7 +131,7 @@ Yon mo montre siyifikasyon li, kijan KJV a tradwi l, antre li yo nan leksik ak d
 - **Koute**: wopalè a li antre a. Paramèt ka fè l kontinye nan pwochen an.
 - **Senkronizasyon**: yon antre ki chanje ni isit la ni sou òdinatè a kenbe de fwa; kopi telefòn nan make "(from iPhone)" oswa non aparèy ou.
 
-## Tan kalm
+## Moman meditasyon
 
 - Pasaj jodi a yo anwo a. Touche youn pou li l, epi tcheke l lè w fin li. Tcheke yo senkronize ak òdinatè a.
 - **Li** pase nan etap yo nan lòd, ak **Pwochen**. **Li ak odyo** li yo awotvwa.
@@ -144,7 +144,7 @@ Yon mo montre siyifikasyon li, kijan KJV a tradwi l, antre li yo nan leksik ak d
 
 ### Etap
 
-- **Etap** bay lis Tan kalm nan lòd: lapriyè, lekti a, devosyonèl, yon pasaj prefere, yon poz pou rete trankil. Yo senkronize ak òdinatè a.
+- **Etap** bay lis Moman meditasyon nan lòd: lapriyè, lekti a, devosyonèl, yon pasaj prefere, yon poz pou rete trankil. Yo senkronize ak òdinatè a.
 - Touche yon etap pou chanje l. **Ajoute yon etap** ajoute youn. **Oswa kòmanse apati** ranplase yo ak yon lòd ki pare deja.
 - **Modifye** montre yon poubèl pou retire yon etap ak yon manch pou deplase l.
 - Chak etap montre apeprè konbyen tan li pran.
@@ -156,7 +156,7 @@ Yon mo montre siyifikasyon li, kijan KJV a tradwi l, antre li yo nan leksik ak d
 - **Adorasyon** jwe chante jodi a nan Apple Music, ak poukisa chak ale ak lekti a epi pawòl yo nan bon moman. Yo kòmanse apre yon ti kontay, oswa touche **Jwe chante**. Li bezwen Apple Music konekte, ak yon abònman.
 - Premye fwa a, touche **Limen aksè a notifikasyon…** epi limen Two-edged Sword. Li sèvi sèlman pou demarre epi swiv chante yo.
 <!-- /android -->
-- **Dènye vèsè** montre pasaj yo chwazi pou fèmen jounen an. Ak odyo yo li l awotvwa, oswa touche **Li kounye a**. **Fini** fini Tan kalm.
+- **Dènye vèsè** montre pasaj yo chwazi pou fèmen jounen an. Ak odyo yo li l awotvwa, oswa touche **Li kounye a**. **Fini** fini Moman meditasyon.
 
 ### Plan
 
@@ -164,7 +164,7 @@ Yon mo montre siyifikasyon li, kijan KJV a tradwi l, antre li yo nan leksik ak d
 - **Opsyon…** fikse dat kòmansman li, Bib li, jou lasemèn sèlman, ak kote li kòmanse.
 - Plan ak liv ou chwazi tèt ou, kalandriye a ak K ap vini yo sou òdinatè a.
 <!-- android -->
-- Ekran an rete limen nan Li ak pandan tout Tan kalm, jiskaske dis minit pase san yo pa manyen l.
+- Ekran an rete limen nan Li ak pandan tout Moman meditasyon, jiskaske dis minit pase san yo pa manyen l.
 <!-- /android -->
 
 ## Devosyonèl sou entènèt
@@ -180,12 +180,12 @@ Our Daily Bread, Heartlight ak sit wèb pa w ka yon etap Devosyonèl.
 ## Lapriyè
 
 - Kenbe moun ak bagay w ap priye pou yo, nan kategori pa w.
-- **Nouvo kategori** ajoute youn. **Ajoute yon sijè lapriyè** ajoute yon sijè lapriyè ladan l.
-- Touche yon sijè lapriyè pou ajoute yon nòt ak vèsè pou priye sou yo.
-- Touche epi kenbe yon sijè lapriyè pou trennen l, oswa trennen yon kategori pa antèt li.
+- **Nouvo kategori** ajoute youn. **Ajoute yon demann lapriyè** ajoute yon demann lapriyè ladan l.
+- Touche yon demann lapriyè pou ajoute yon nòt ak vèsè pou priye sou yo.
+- Touche epi kenbe yon demann lapriyè pou trennen l, oswa trennen yon kategori pa antèt li.
 - Touche non yon kategori pou ploye l. **⋯** chanje non l, chanje koulè l oswa efase l.
 - Tcheke sèk la lè Bondye reponn yon lapriyè. Li ale nan **Bondye reponn**.
-- **Priye youn apre lòt** montre yon sijè alafwa. Glise pou pwochen an.
+- **Priye youn apre lòt** montre yon demann alafwa. Glise pou pwochen an.
 
 ## Bibliyotèk
 
@@ -235,7 +235,7 @@ Sou yon tablèt ou kenbe sou kote, se yon pyebwa ak liy ant Bib yo. Touche yon k
 - **Aparans**: tèm, lang, polis lekti ak gwosè, pawòl Jezi an wouj, ak nimewo vèsè lè w ap kopye.
 - **Lang**: aplikasyon an swiv lang telefòn ou jiskaske ou chwazi yon lòt. Senkannkat lang anplis anglè; arab, ebre ak siryak li de dwat a goch.
 - **Koute**: vwa, vitès, epi si pou kontinye nan pwochen chapit la oswa pwochen antre jounal la.
-- **Tan kalm**: yon rapèl chak jou.
+- **Moman meditasyon**: yon rapèl chak jou.
 - **Senkronizasyon**: pè ak òdinatè ou.
 - **Konsènan Two-edged Sword**: vèsyon, lisans ak sit wèb.
 

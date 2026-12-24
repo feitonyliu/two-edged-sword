@@ -21,7 +21,7 @@ Ketuk sebuah kata untuk melihat kata Yunani atau Ibraninya, artinya, cara KJV me
 
 - **Kajian kata** membukanya di Kajian Kata. **Kaji ayat ini** membuka Kajian. **Cari** mencarinya di Alkitab. **Kamus** mencarinya di kamus.
 - Dalam Alkitab tanpa nomor Strong's, kata itu dicari di ayat yang sama dalam KJV. Jika tidak ada di sana, Anda melihat kata-kata yang paling sering diterjemahkan KJV menjadi kata itu, dan **Kajian kata** mendaftarkannya untuk dipilih.
-- Ini juga berfungsi di komentar, kamus, dan buku.
+- Ini juga berfungsi di tafsiran, kamus, dan buku.
 
 ### Memilih ayat
 
@@ -35,14 +35,14 @@ Pilih sebuah ayat, lalu ketuk Kajian (topi wisuda) di baris di bawah teks. Ketuk
 
 | Tab | Isinya |
 |---|---|
-| **Komentar** | Satu komentar. Ketuk namanya untuk memilih yang lain; yang punya catatan tentang ayat itu tampil lebih dulu |
+| **Tafsiran** | Satu tafsiran. Ketuk namanya untuk memilih yang lain; yang punya catatan tentang ayat itu tampil lebih dulu |
 | **Ref. silang** | Ayat-ayat terkait, dari Treasury of Scripture Knowledge (**TSK**) atau **OpenBible**. Ketuk sebuah ayat untuk membukanya |
 | **Kamus** | Kata-kata ayat itu yang punya entri; atau cari kata apa pun |
 | **Peta** | Peta tempat-tempat dalam ayat itu lebih dulu, lalu peta pasal dan kitabnya |
 
-Komentar:
+Tafsiran:
 
-- Jika komentar Anda tidak membahas suatu ayat, komentar pertama yang membahasnya ditampilkan. Komentar Anda kembali pada ayat berikutnya yang dibahasnya.
+- Jika tafsiran Anda tidak membahas suatu ayat, tafsiran pertama yang membahasnya ditampilkan. Tafsiran Anda kembali pada ayat berikutnya yang dibahasnya.
 - **Pendahuluan pasal** dan **Pendahuluan kitab** menampilkan pendahuluannya. Ketuk lagi untuk kembali ke ayat.
 - Ketuk referensi "lihat pada" untuk membaca catatan itu. **Kembali** membawa Anda kembali.
 
@@ -94,7 +94,7 @@ Di Kajian, nomor Strong's membuka Kajian Kata.
 
 ## Cari
 
-Satu pencarian menelusuri Alkitab, komentar, kamus, buku, dan jurnal Anda.
+Satu pencarian menelusuri Alkitab, tafsiran, kamus, buku, dan jurnal Anda.
 
 - Ketik kata-kata lalu ketuk Cari di papan ketik.
 - Referensi seperti `rom 8 28` langsung membukanya.
@@ -107,7 +107,7 @@ Baris di bawah kotak mempersempitnya:
 - **Cocok**: frasa persis, semua kata, atau salah satu kata.
 - **Hanya kata utuh**: jika mati, "tithe" juga menemukan "tithes".
 
-Di atas hasil, pilih **Semua**, **Alkitab**, **Komentar**, **Kamus**, **Buku**, atau **Jurnal**. Ketuk sebuah hasil untuk membukanya di tempat kata-kata itu berada.
+Di atas hasil, pilih **Semua**, **Alkitab**, **Tafsiran**, **Kamus**, **Buku**, atau **Jurnal**. Ketuk sebuah hasil untuk membukanya di tempat kata-kata itu berada.
 
 ## Kajian Kata
 
@@ -189,7 +189,7 @@ Our Daily Bread, Heartlight, dan situs web Anda sendiri dapat menjadi langkah Re
 
 ## Pustaka
 
-- Tab-tabnya memilih Alkitab, Komentar, Kamus, atau Buku. Referensi silang ada bersama komentar, leksikon bersama kamus, dan peta serta renungan bersama buku.
+- Tab-tabnya memilih Alkitab, Tafsiran, Kamus, atau Buku. Referensi silang ada bersama tafsiran, leksikon bersama kamus, dan peta serta renungan bersama buku.
 - **Di ponsel ini**: yang Anda miliki. Tempat sampah menghapus modul.
 - **Untuk diunduh**: modul gratis lainnya. Ketuk panahnya.
 - **ⓘ**: Tentang sebuah modul: sampul, sumber, dan ketentuannya.

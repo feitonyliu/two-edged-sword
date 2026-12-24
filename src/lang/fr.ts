@@ -76,7 +76,7 @@ const fr: Record<keyof typeof en, Entry> = {
   "An overview by the AI assistant: how the entries relate, and their key themes":
     "Une vue d'ensemble par l'assistant AI : comment les entrées sont liées, et leurs thèmes clés",
   Answered: "Exaucé",
-  "Answered {answered} · prayed for since {created}": "{answered} exaucés · priés depuis {created}",
+  "Answered {answered} · prayed for since {created}": "Exaucé le {answered} · prié depuis le {created}",
   "Any of the words": "L'un des mots",
   Apocrypha: "Apocryphes",
   "Apocrypha in {bible}: {books}": "Apocryphes dans {bible} : {books}",
@@ -122,7 +122,7 @@ const fr: Record<keyof typeof en, Entry> = {
   "Back to your default translation, {abbrev} (set in Settings)": "Revenir à votre traduction par défaut, {abbrev} (définie dans Réglages)",
   "Back to {chapter}:{verse}": "Retour à {chapter}:{verse}",
   "Be still": "Soyez en repos",
-  "Be still, and know that I am God. Psalm 46:10": "Arrêtez-vous, et sachez que je suis Dieu. Psaume 46:10",
+  "Be still, and know that I am God. Psalm 46:10": "Arrêtez, et sachez que je suis Dieu. Psaume 46:11",
   "Before the KJV": "Avant la KJV",
   "Behind on a reading plan": "En retard dans un plan de lecture",
   "Behind the words on the Lyrics page, in the artwork's colours.":
@@ -1174,7 +1174,7 @@ const fr: Record<keyof typeof en, Entry> = {
   "Type a tag": "Saisissez une étiquette",
   Ukrainian: "ukrainien",
   Undo: "Annuler",
-  "Undo answered": "Revenir sur « répondu »",
+  "Undo answered": "Revenir sur « exaucé »",
   "Undo today's mark: the plan goes back to where it was": "Annuler la marque du jour : le plan revient où il en était",
   "Unlink {ref}": "Détacher {ref}",
   Untitled: "Sans titre",

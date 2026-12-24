@@ -120,7 +120,7 @@ const nl: Record<keyof typeof en, Entry> = {
     "Terug naar uw standaardvertaling, {abbrev} (in te stellen bij Instellingen)",
   "Back to {chapter}:{verse}": "Terug naar {chapter}:{verse}",
   "Be still": "Wees stil",
-  "Be still, and know that I am God. Psalm 46:10": "Wees stil, en weet dat Ik God ben. Psalm 46:10",
+  "Be still, and know that I am God. Psalm 46:10": "Wees stil, en weet dat Ik God ben. Psalm 46:11",
   "Before the KJV": "Vóór de KJV",
   "Behind on a reading plan": "Achterstand op een leesplan",
   "Behind the words on the Lyrics page, in the artwork's colours.": "Achter de woorden op de pagina Songtekst, in de kleuren van de hoes.",
@@ -1410,7 +1410,7 @@ const nl: Record<keyof typeof en, Entry> = {
   "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
     "Het Hebreeuwse Oude Testament zoals de masoreten de letters, klinkers en accenten vastlegden. Het Oude Testament van de KJV volgt deze tekst.",
   "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
-    "Het Oude Testament van de KJV is hieruit vertaald, via de gedrukte Rabbinic Bible. Waar het Oude Testament van de KJV afwijkt van de Septuagint of de Vulgate, volgt het meestal de masoretische tekst.",
+    "Het Oude Testament van de KJV is hieruit vertaald, via de gedrukte Rabbinic Bible. Waar het Oude Testament van de KJV afwijkt van de Septuagint of de Vulgaat, volgt het meestal de masoretische tekst.",
   "copies c. 400–1500": "afschriften ca. 400–1500",
   "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
     "Het Griekse Nieuwe Testament zoals de meeste overgeleverde handschriften het geven. De gedrukte Griekse uitgaven uit de zestiende eeuw zijn gemaakt naar een handvol late Byzantijnse afschriften.",
@@ -1420,7 +1420,7 @@ const nl: Record<keyof typeof en, Entry> = {
   "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
     "De Latijnse bijbel van de westerse kerk gedurende duizend jaar; de vertalers raadpleegden hem voortdurend.",
   "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
-    "De vertalers lazen hem naast het Hebreeuws en het Grieks, en veel van zijn woorden kwamen via eerdere Engelse bijbels in de KJV. Erasmus gebruikte hem om hiaten in zijn Griekse tekst op te vullen, dus enkele lezingen van de Vulgate (de laatste verzen van Openbaring) staan in de KJV.",
+    "De vertalers lazen hem naast het Hebreeuws en het Grieks, en veel van zijn woorden kwamen via eerdere Engelse bijbels in de KJV. Erasmus gebruikte hem om hiaten in zijn Griekse tekst op te vullen, dus enkele lezingen van de Vulgaat (de laatste verzen van Openbaring) staan in de KJV.",
   "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
     "Een moderne kritische uitgave van de tekst van Hieronymus, niet de Clementine die de vertalers kenden (daarin ontbreken 1 Joh. 5:7 en Hand. 8:37).",
   "Greek, c. 250–100 BC": "Grieks, ca. 250–100 v.Chr.",
@@ -1484,10 +1484,10 @@ const nl: Record<keyof typeof en, Entry> = {
     "De gedrukte standaard-Septuagint van die tijd, gebruikt om het Griekse Oude Testament met het Hebreeuwse te vergelijken.",
   "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
     "Brentons Engels (1844) vertaalt een tekst die van de Sixtine afstamt; ook Rahlfs' Grieks (1935) rust vooral op de Vaticanus.",
-  "The Vulgate as revised under Pope Clement VIII.": "De Vulgate zoals herzien onder paus Clemens VIII.",
+  "The Vulgate as revised under Pope Clement VIII.": "De Vulgaat zoals herzien onder paus Clemens VIII.",
   "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
-    "De Vulgate zoals de vertalers haar kenden (1592), en het Latijn achter het Rheims New Testament dat ze ook raadpleegden.",
-  "A modern critical edition of the Vulgate, not the Clementine.": "Een moderne kritische uitgave van de Vulgate, niet de Clementine.",
+    "De Vulgaat zoals de vertalers haar kenden (1592), en het Latijn achter het Rheims New Testament dat ze ook raadpleegden.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Een moderne kritische uitgave van de Vulgaat, niet de Clementine.",
   "English Bibles before it": "Engelse bijbels van vóór de KJV",
   "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
     "Regel 1: volg de Bishops' Bible, “zo weinig gewijzigd als de waarheid van de grondtekst toestaat”",
@@ -1516,7 +1516,7 @@ const nl: Record<keyof typeof en, Entry> = {
   "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
     "De KJV is formeel een herziening ervan: de regels van de vertalers schreven voor hem te volgen en alleen te wijzigen waar de grondtekst dat vereiste.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
-    "Het katholieke Engelse Nieuwe Testament uit de Vulgate; de vertalers namen enkele van zijn woorden over.",
+    "Het katholieke Engelse Nieuwe Testament uit de Vulgaat; de vertalers namen enkele van zijn woorden over.",
   "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
     "Een katholieke concurrent, maar de vertalers raadpleegden hem en namen enkele van zijn van het Latijn afgeleide woorden over.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Challoners herziening uit 1750 van de Douay-Rheims.",

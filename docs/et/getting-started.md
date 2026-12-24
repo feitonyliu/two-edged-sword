@@ -236,11 +236,11 @@ Sinu palvenimekiri, sinu enda kategooriates. [Palve](prayer.md) räägib lähema
 
 [Ava Palve](app:prayer)
 
-**Uus kategooria** lisab kategooria; **Lisa palvepunkt** lisab sellesse palvepunkti. Märgi palvepunkt, kui palvele on vastatud.
+**Uus kategooria** lisab kategooria; **Lisa palvesoov** lisab sellesse palvesoovi. Märgi palvesoov, kui palvele on vastatud.
 
 ### Palveta läbi
 
-**Palveta läbi** näitab palvepunkte ükshaaval, et saaksid igaühe eest kordamööda palvetada.
+**Palveta läbi** näitab palvesoove ükshaaval, et saaksid igaühe eest kordamööda palvetada.
 
 ## Küsi Pühakirja kohta
 

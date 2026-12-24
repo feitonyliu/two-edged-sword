@@ -1,0 +1,92 @@
+[
+  {
+    "topic": "Hebrew",
+    "term": "иврит",
+    "confidence": "medium",
+    "reason": "GotQuestions' Russian article on the biblical language is headed 'библейский иврит' and says the Old Testament was written 'на иврите'; it also uses 'древнееврейский'. In a Bible app nobody would take it for modern Hebrew only.",
+    "sources": [
+      {
+        "who": "GotQuestions, Russian",
+        "url": "https://www.gotquestions.org/Russian/Russian-Biblical-Hebrew.html",
+        "quote": "Почему Ветхий Завет был написан на иврите?"
+      },
+      {
+        "who": "GotQuestions, Russian (Old Testament survey), seen in search results",
+        "url": "https://www.gotquestions.org/Russian/Russian-Old-Testament-Survey.html",
+        "quote": "в основном, на иврите"
+      }
+    ],
+    "keys": [
+      "Hebrew"
+    ]
+  },
+  {
+    "topic": "Prayer point",
+    "term": "Молитвенная нужда",
+    "confidence": "high",
+    "reason": "Baptist unions head their prayer lists 'Молитвенные нужды'; 'пункт молитвы' was found nowhere. The computer guides already say 'молитвенную нужду'. Plain 'пункт' for an item on the list, as in 'Добавить пункт', is ordinary app wording and can stay.",
+    "avoid": [
+      {
+        "word": "Пункт молитвы",
+        "why": "a numbered clause, not a need"
+      }
+    ],
+    "sources": [
+      {
+        "who": "Baptist Union in Belarus, prayer sheet",
+        "url": "https://baptist.by/molitvennyj-listok-ijul-avgust-2023-god/",
+        "quote": "Молитвенные нужды 1. За беженцев"
+      },
+      {
+        "who": "Russian-Ukrainian Evangelical Baptist Union, USA",
+        "url": "https://ruebu.net/ru/prayer-list-bmenu",
+        "quote": "Пусть эти молитвенные нужды нашего союза"
+      },
+      {
+        "who": "Russian Baptist missionary paper",
+        "url": "https://baptist.org.ru/wp-content/uploads/2026/02/m_westi_041732014.pdf",
+        "quote": "присылать новости, свидетельства, молитвенные нужды"
+      },
+      {
+        "who": "Pentecostal union RCHVE (a near synonym)",
+        "url": "https://vk.ru/@rchve-15-yanvarya-sreda-den-3",
+        "quote": "Молитвенные просьбы руководителя"
+      }
+    ],
+    "keys": [
+      "Prayer point"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Остановитесь и познайте, что Я — Бог. Пс 45:11",
+    "confidence": "high",
+    "reason": "Exact words and number of the Synodal Bible.",
+    "sources": [
+      {
+        "who": "Синодальный перевод, YouVersion",
+        "url": "https://www.bible.com/ru/bible/400/PSA.45.11",
+        "quote": "Остановитесь и познайте, что Я — Бог"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  },
+  {
+    "topic": "Apocrypha",
+    "term": "Апокрифы",
+    "confidence": "medium",
+    "reason": "GotQuestions calls these books the Apocrypha in the Protestant sense.",
+    "sources": [
+      {
+        "who": "GotQuestions, Russian",
+        "url": "https://www.gotquestions.org/Russian/Russian-apocrypha-deuterocanonical.html",
+        "quote": "Эти книги называются апокрифами или второканоническими книгами"
+      }
+    ],
+    "keys": [
+      "Apocrypha"
+    ]
+  }
+]

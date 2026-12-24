@@ -1,0 +1,54 @@
+[
+  {
+    "topic": "Apocrypha",
+    "term": "Ngụy Kinh",
+    "confidence": "high",
+    "reason": "Two Vietnamese Protestant sites use Ngụy Kinh for exactly these books. One explains Thứ Kinh as the word for the Deuterocanon, the Catholic and Orthodox view of them. Usage is not uniform: GotQuestions gives Kinh Ngụy Thư or \"Thứ Kinh\", and Nguồn Hy Vọng prefers Ẩn Kinh.",
+    "sources": [
+      {
+        "who": "Hướng Đi Ministries",
+        "url": "https://huongdionline.com/2018/02/05/cac-sach-nguy-kinh/",
+        "quote": "Sau đây là các sách ngụy kinh: I Esdras; I Maccabees"
+      },
+      {
+        "who": "Nguồn Hy Vọng",
+        "url": "https://nguonhyvong.com/thu-vien/hoc-kinh-thanh/lich-su-cua-quyen-kinh-thanh",
+        "quote": "Deuterocanon, có nghĩa là Thứ Kinh (secondary canon)"
+      },
+      {
+        "who": "GotQuestions Vietnamese (divided)",
+        "url": "https://www.gotquestions.org/Viet/Nguy-thu-quran-mormon.html",
+        "quote": "người Tin Lành gọi là Kinh Ngụy Thư, hoặc “Thứ Kinh”"
+      }
+    ],
+    "keys": [
+      "Apocrypha"
+    ]
+  },
+  {
+    "topic": "Quiet time",
+    "term": "Thời gian tĩnh nguyện",
+    "confidence": "medium",
+    "reason": "Tĩnh nguyện is the church word for it; giờ tĩnh nguyện is the commoner phrase but means the same.",
+    "sources": [
+      {
+        "who": "VietChristian, sermon outlines",
+        "url": "https://vietchristian.com/bhkt/reader.asp?pid=%2Csrc%3D%2Fbhkt%2Fthanhoc.txt%2Cname%3DBai%2Cenc%3D2%2Cnl%3D1%2Cid%3D57%2Cmax%3D0",
+        "quote": "giờ tĩnh nguyện là bí quyết của đời sống hằng ngày"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "Closing verse",
+    "term": "Câu Kinh Thánh để kết thúc",
+    "confidence": "low",
+    "reason": "Long but clear; no published label for such a step was found.",
+    "sources": [],
+    "keys": [
+      "Closing verse"
+    ]
+  }
+]

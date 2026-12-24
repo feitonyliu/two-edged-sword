@@ -1,0 +1,23 @@
+[
+  {
+    "topic": "Apocrypha",
+    "term": "အပိုကျမ်း",
+    "confidence": "low",
+    "reason": "No Protestant page was found. Burmese Wikipedia glosses apocrypha as ကျမ်းပို, the same words in the other order; it also says Protestant churches usually say အာပိုခရိဖာ, and that အပယ်ခံကျမ်း was used formerly. The evidence is one open wiki and divided, and the current word doesn't mislead.",
+    "sources": [
+      {
+        "who": "Burmese Wikipedia, သမ္မာကျမ်းစာ",
+        "url": "https://my.wikipedia.org/wiki/သမ္မာကျမ်းစာ",
+        "quote": "ကျမ်းပို (apocrypha)"
+      },
+      {
+        "who": "Burmese Wikipedia, same article",
+        "url": "https://my.wikipedia.org/wiki/သမ္မာကျမ်းစာ",
+        "quote": "\"အာပိုခရိဖာ\" (Apocrypha)"
+      }
+    ],
+    "keys": [
+      "Apocrypha"
+    ]
+  }
+]

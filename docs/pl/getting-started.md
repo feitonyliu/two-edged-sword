@@ -11,7 +11,7 @@ Aplikacja proponuje te przewodniki przy każdym uruchomieniu, dopóki nie zaznac
 [Samouczki](https://two-edged-sword.davies.co.za/tutorials/) na stronie internetowej prowadzą przez pięć prawdziwych zadań od początku do końca, z obrazkiem do każdego kroku.
 
 <!-- github -->
-**Spis treści:** [Zacznij tutaj](#start-here) · [Czytanie Biblii](#read-the-bible) · [Studium wersetu](#study-a-verse) · [Grecki i hebrajski](#greek-and-hebrew) · [Porównywanie przekładów](#compare-translations) · [Wyszukiwanie](#search) · [Podświetlenia, zakładki i notatki](#highlights-bookmarks-and-notes) · [Słuchanie](#listen) · [Książki, rozważania i mapy](#books-devotionals-and-maps) · [Prowadzenie dziennika](#keep-a-journal) · [Czas wyciszenia](#quiet-time) · [Muzyka uwielbienia](#worship-music) · [Modlitwa](#prayer) · [Pytania o Pismo Święte](#ask-about-scripture) · [Przekłady i rękopisy](#translations-and-manuscripts) · [Dodawanie modułów](#add-modules) · [Dopasuj do siebie](#make-it-yours)
+**Spis treści:** [Zacznij tutaj](#start-here) · [Czytanie Biblii](#read-the-bible) · [Studium wersetu](#study-a-verse) · [Grecki i hebrajski](#greek-and-hebrew) · [Porównywanie przekładów](#compare-translations) · [Wyszukiwanie](#search) · [Podświetlenia, zakładki i notatki](#highlights-bookmarks-and-notes) · [Słuchanie](#listen) · [Książki, rozważania i mapy](#books-devotionals-and-maps) · [Prowadzenie dziennika](#keep-a-journal) · [Cichy czas](#quiet-time) · [Muzyka uwielbienia](#worship-music) · [Modlitwa](#prayer) · [Pytania o Pismo Święte](#ask-about-scripture) · [Przekłady i rękopisy](#translations-and-manuscripts) · [Dodawanie modułów](#add-modules) · [Dopasuj do siebie](#make-it-yours)
 <!-- /github -->
 
 ## Zacznij tutaj
@@ -39,7 +39,7 @@ Nie trzeba na nic zezwalać: aplikacja nie prosi o żadne uprawnienia.
 
 ### Przechodzenie między ekranami
 
-Pasek boczny ma dziewięć ekranów, od ⌘1 do ⌘9: [Czytaj](app:read), [Porównaj](app:compare), [Szukaj](app:search), [Studium słowa](app:word), [Dziennik](app:journal), [Czas wyciszenia](app:plans), [Modlitwa](app:prayer), [Biblioteka](app:library) i [Historia KJV](app:history).
+Pasek boczny ma dziewięć ekranów, od ⌘1 do ⌘9: [Czytaj](app:read), [Porównaj](app:compare), [Szukaj](app:search), [Studium słowa](app:word), [Dziennik](app:journal), [Cichy czas](app:plans), [Modlitwa](app:prayer), [Biblioteka](app:library) i [Historia KJV](app:history).
 
 Pod nimi są Twoje zakładki i ostatnio czytane rozdziały.
 
@@ -191,31 +191,31 @@ Twoje notatki o Piśmie Świętym, powiązane z wersetami, których dotyczą. Wi
 
 Wpisy to pliki Markdown w Dokumenty › Two-edged Sword, więc może z nich korzystać także aplikacja do notatek.
 
-## Czas wyciszenia
+## Cichy czas
 
-Codzienny plan czytania, do czytania lub słuchania. Więcej w części [Czas wyciszenia](quiet-time.md).
+Codzienny plan czytania, do czytania lub słuchania. Więcej w części [Cichy czas](quiet-time.md).
 
 ### Wybór planu
 
-[Otwórz Czas wyciszenia](app:plans)
+[Otwórz Cichy czas](app:plans)
 
 Wybierz plan, np. Biblię w rok, albo **Utwórz plan…** własny.
 
-### Układanie czasu wyciszenia
+### Układanie cichego czasu
 
 **Dodaj krok** dodaje modlitwę, pieśni uwielbienia, czytanie, rozważanie, werset kończący, ulubiony fragment lub chwilę ciszy. Przeciągnij krok, aby go przenieść.
 
 ### Codzienne czytanie
 
-**Czytaj** przechodzi przez kroki; **Czytaj z audio** czyta je na głos. Ustawienia › Czas wyciszenia mogą Ci codziennie przypominać.
+**Czytaj** przechodzi przez kroki; **Czytaj z audio** czyta je na głos. Ustawienia › Cichy czas mogą Ci codziennie przypominać.
 
 ## Muzyka uwielbienia
 
 Pieśni z Twojej własnej muzyki, dobrane do tego, co czytasz. Więcej w części [Muzyka uwielbienia](quiet-time.md#worship-music).
 
-### Uwielbienie w czasie wyciszenia
+### Uwielbienie w cichym czasie
 
-Dodaj krok **Uwielbienie** do czasu wyciszenia. Asystent AI wybiera pieśni pasujące do dzisiejszych czytań, a ich słowa pojawiają się na ekranie podczas odtwarzania.
+Dodaj krok **Uwielbienie** do cichego czasu. Asystent AI wybiera pieśni pasujące do dzisiejszych czytań, a ich słowa pojawiają się na ekranie podczas odtwarzania.
 
 <!-- mac -->
 Pieśni są odtwarzane w Apple Music z Twojej biblioteki.

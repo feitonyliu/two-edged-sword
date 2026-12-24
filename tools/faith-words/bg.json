@@ -1,0 +1,44 @@
+[
+  {
+    "topic": "Hebrew",
+    "term": "иврит",
+    "confidence": "medium",
+    "reason": "The Bulgarian Bible Society itself says 'На иврит' of an Old Testament word. GotQuestions says 'староеврейски' and an evangelical pastor's site 'еврейски': all are understood, so the current word stays.",
+    "sources": [
+      {
+        "who": "Bulgarian Bible Society",
+        "url": "https://biblesociety.bg/blog/view/140/zavetyt-na-vqrnost",
+        "quote": "На иврит с термина"
+      },
+      {
+        "who": "GotQuestions, Bulgarian (other word)",
+        "url": "https://www.gotquestions.org/bulgarian/Bulgarian-Old-Testament-Survey.html",
+        "quote": "предимно на староеврейски"
+      }
+    ],
+    "keys": [
+      "Hebrew"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Млъкнете и знайте, че Аз съм Бог. Пс 46:10",
+    "confidence": "high",
+    "reason": "Both Protestant Bibles checked open the verse with 'Млъкнете'; 'Утихнете' was found in none. The number is right. The step's name 'Утихнете' can stay.",
+    "sources": [
+      {
+        "who": "Bulgarian Bible 1940",
+        "url": "https://www.bible.com/bg/bible/1950/PSA.46.10",
+        "quote": "Млъкнете и знайте, че Аз съм Бог"
+      },
+      {
+        "who": "Библия, ревизирано издание",
+        "url": "https://www.bibleserver.com/BPB/Psalm46",
+        "quote": "Млъкнете и знайте, че Аз съм Бог"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

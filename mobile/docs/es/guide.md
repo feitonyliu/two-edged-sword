@@ -131,7 +131,7 @@ Una palabra muestra su significado, cómo la traduce la KJV, sus entradas en tus
 - **Escuchar**: el altavoz lee la entrada. En Ajustes puedes hacer que siga con la siguiente.
 - **Sincronización**: una entrada cambiada aquí y en el equipo se guarda dos veces; la copia del teléfono se marca "(from iPhone)" o con el nombre de tu dispositivo.
 
-## Tiempo a solas
+## Tiempo a solas con Dios
 
 - Los pasajes de hoy están arriba. Toca uno para leerlo y márcalo cuando lo hayas leído. Las marcas se sincronizan con el equipo.
 - **Leer** recorre los pasos en orden, con **Siguiente**. **Leer con audio** los lee en voz alta.
@@ -144,7 +144,7 @@ Una palabra muestra su significado, cómo la traduce la KJV, sus entradas en tus
 
 ### Pasos
 
-- **Pasos** enumera el Tiempo a solas en orden: oración, la lectura, devocionales, un pasaje favorito, una pausa para estar en quietud. Se sincronizan con el equipo.
+- **Pasos** enumera el Tiempo a solas con Dios en orden: oración, la lectura, devocionales, un pasaje favorito, una pausa para estar en quietud. Se sincronizan con el equipo.
 - Toca un paso para cambiarlo. **Añadir un paso** añade uno. **O empieza desde** los sustituye por un orden ya preparado.
 - **Editar** muestra una papelera para quitar un paso y un tirador para moverlo.
 - Cada paso muestra cuánto dura aproximadamente.
@@ -156,7 +156,7 @@ Una palabra muestra su significado, cómo la traduce la KJV, sus entradas en tus
 - **Adoración** reproduce los cantos de hoy en Apple Music, con por qué cada uno encaja con la lectura y su letra sincronizada. Empiezan tras una breve cuenta atrás, o toca **Reproducir cantos**. Necesita Apple Music con la sesión iniciada y una suscripción.
 - La primera vez, toca **Activar el acceso a las notificaciones…** y activa Two-edged Sword. Solo se usa para iniciar y seguir los cantos.
 <!-- /android -->
-- **Versículo final** muestra el pasaje elegido para cerrar el día. Con audio se lee en voz alta, o toca **Leer ahora**. **Terminar** cierra el Tiempo a solas.
+- **Versículo final** muestra el pasaje elegido para cerrar el día. Con audio se lee en voz alta, o toca **Leer ahora**. **Terminar** cierra el Tiempo a solas con Dios.
 
 ### Planes
 
@@ -164,7 +164,7 @@ Una palabra muestra su significado, cómo la traduce la KJV, sus entradas en tus
 - **Opciones…** fija su fecha de inicio, la Biblia, solo días laborables y dónde empieza.
 - Los planes con libros de tu elección, el calendario y Próximamente están en el equipo.
 <!-- android -->
-- La pantalla sigue encendida en Leer y durante el Tiempo a solas, hasta que pasan diez minutos sin tocarla.
+- La pantalla sigue encendida en Leer y durante el Tiempo a solas con Dios, hasta que pasan diez minutos sin tocarla.
 <!-- /android -->
 
 ## Devocionales en línea
@@ -235,7 +235,7 @@ En una tableta en horizontal es un árbol con líneas entre las Biblias. Toca un
 - **Apariencia**: tema, idioma, fuente y tamaño de lectura, palabras de Jesús en rojo y números de versículo al copiar.
 - **Idioma**: la app sigue el idioma de tu teléfono hasta que elijas otro. Cincuenta y cuatro idiomas además del inglés; el árabe, el hebreo y el siríaco se leen de derecha a izquierda.
 - **Escucha**: voz, velocidad y si seguir con el capítulo o la entrada del diario siguiente.
-- **Tiempo a solas**: un recordatorio diario.
+- **Tiempo a solas con Dios**: un recordatorio diario.
 - **Sincronización**: el emparejamiento con tu equipo.
 - **Acerca de Two-edged Sword**: versión, licencia y sitio web.
 

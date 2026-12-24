@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Quiet time",
+    "term": "เฝ้าเดี่ยว",
+    "confidence": "high",
+    "reason": "Thai Protestant and Pentecostal churches call the daily time alone with God (การ)เฝ้าเดี่ยว; the literal เวลาสงบ only says 'calm time'. It stays distinct from Devotional, บทเฝ้าเดี่ยว (the reading). The noun การเฝ้าเดี่ยว is used inside sentences.",
+    "sources": [
+      {
+        "who": "Jaisamarn Full Gospel Church, Bangkok (Pentecostal)",
+        "url": "https://jaisamarnchurch.org/media/articles/quiet-time/",
+        "quote": "การเฝ้าเดี่ยว เปรียบเหมือนการใช้เวลากับคนรัก"
+      },
+      {
+        "who": "Our Daily Bread Ministries, Thai site",
+        "url": "https://www.odbm.org/th/today",
+        "quote": "เฝ้าเดี่ยววันนี้ | พันธกิจมานาประจำวัน"
+      },
+      {
+        "who": "GotQuestions, Thai page on quiet time",
+        "url": "https://www.gotquestions.org/Thai/Thai-quiet-time.html",
+        "quote": "การเฝ้าเดี่ยวคืออะไร?"
+      },
+      {
+        "who": "CHRISTLIKE (Thai evangelical resources)",
+        "url": "https://christlike.co/resource/soap-guideline/",
+        "quote": "ชำระใจด้วยการเฝ้าเดี่ยวแบบ SOAP"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "Devotional",
+    "term": "บทเฝ้าเดี่ยว",
+    "confidence": "medium",
+    "reason": "Built on the same attested word; Our Daily Bread's Thai site heads its daily reading เฝ้าเดี่ยววันนี้.",
+    "sources": [
+      {
+        "who": "Our Daily Bread Ministries, Thai site",
+        "url": "https://www.odbm.org/th/today",
+        "quote": "เฝ้าเดี่ยววันนี้"
+      }
+    ],
+    "keys": [
+      "Devotional"
+    ]
+  },
+  {
+    "topic": "Apocrypha",
+    "term": "อะพอคริฟา",
+    "confidence": "low",
+    "reason": "Thai Wikipedia gives อธิกธรรม as the Catholic and Orthodox name and says most Protestants class the books as คัมภีร์นอกสารบบ (outside the canon). No Protestant source found for either; the transliteration doesn't mislead.",
+    "sources": [
+      {
+        "who": "Thai Wikipedia, คัมภีร์อธิกธรรม (seen in search results)",
+        "url": "https://th.wikipedia.org/wiki/%E0%B8%84%E0%B8%B1%E0%B8%A1%E0%B8%A0%E0%B8%B5%E0%B8%A3%E0%B9%8C%E0%B8%AD%E0%B8%98%E0%B8%B4%E0%B8%81%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1",
+        "quote": "ถือว่าเป็นคัมภีร์นอกสารบบ"
+      }
+    ],
+    "keys": [
+      "Apocrypha"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "จงนิ่งเสีย และรู้เถิดว่าเราคือพระเจ้า สดุดี 46:10",
+    "confidence": "low",
+    "reason": "Matches the published wording, and the verse is numbered 10.",
+    "sources": [],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

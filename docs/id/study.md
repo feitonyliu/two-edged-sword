@@ -21,12 +21,12 @@ Bandingkan menampilkan sebanyak mungkin terjemahan berdampingan, ayat demi ayat.
 
 ## Cari
 
-Cari menelusuri satu Alkitab, semua komentar dan kamus, buku dan renungan Anda, serta jurnal Anda sekaligus.
+Cari menelusuri satu Alkitab, semua tafsiran dan kamus, buku dan renungan Anda, serta jurnal Anda sekaligus.
 
-- **Cari di** mendaftarkan Semua, Alkitab, komentar, kamus, buku, dan jurnal Anda, beserta jumlah hasil masing-masing. Klik salah satu untuk melihat hasil itu saja.
+- **Cari di** mendaftarkan Semua, Alkitab, tafsiran, kamus, buku, dan jurnal Anda, beserta jumlah hasil masing-masing. Klik salah satu untuk melihat hasil itu saja.
 - Persempit ke bagian Alkitab tertentu, seperti Injil atau Surat-surat.
 - Cocokkan frasa persis, semua atau salah satu kata, atau hanya kata utuh.
-- Tanpa "hanya kata utuh", sebuah kata juga menemukan kata yang diawalinya: "tithe" menemukan "tithes" dan "tithed". Di komentar dan kamus, kata itu tidak menemukan kata yang hanya memuatnya ("antithesis").
+- Tanpa "hanya kata utuh", sebuah kata juga menemukan kata yang diawalinya: "tithe" menemukan "tithes" dan "tithed". Di tafsiran dan kamus, kata itu tidak menemukan kata yang hanya memuatnya ("antithesis").
 - Tanda hubung di dalam kata tidak berpengaruh: "Bethel" menemukan "Beth-el" dalam KJV, dan "Beth-el" menemukan "Bethel".
 - Cari nomor Strong's seperti `G26` untuk menemukan setiap ayat yang memakai kata itu, bagaimanapun kata itu diterjemahkan.
 

@@ -29,7 +29,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
     "Quando o versículo de uma imagem não está nesta Bíblia, ela é mostrada sem versículo.",
   "A quiet pause, with a bell at the end": "Uma pausa silenciosa, com um sino no final",
   "A time to be quiet before God. A bell ends it, and Quiet time goes on.":
-    "Um tempo de silêncio diante de Deus. Um sino o encerra, e o Tempo a sós continua.",
+    "Um tempo de silêncio diante de Deus. Um sino o encerra, e o Tempo a sós com Deus continua.",
   "A verse or short passage, chosen by the AI assistant to gather up what the day's reading taught.":
     "Um versículo ou passagem curta, escolhido pelo assistente de IA para resumir o que a leitura do dia ensinou.",
   "A verse that gathers up the day": "Um versículo que reúne o dia",
@@ -76,7 +76,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "An overview by the AI assistant: how the entries relate, and their key themes":
     "Uma visão geral pelo assistente de IA: como as entradas se relacionam e seus temas principais",
   Answered: "Respondido",
-  "Answered {answered} · prayed for since {created}": "Respondidos {answered} · em oração desde {created}",
+  "Answered {answered} · prayed for since {created}": "Respondido em {answered} · em oração desde {created}",
   "Any of the words": "Qualquer uma das palavras",
   Apocrypha: "Apócrifos",
   "Apocrypha in {bible}: {books}": "Apócrifos na {bible}: {books}",
@@ -121,7 +121,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "Back to your default translation, {abbrev} (set in Settings)": "Voltar à sua tradução padrão, {abbrev} (definida em Configurações)",
   "Back to {chapter}:{verse}": "Voltar para {chapter}:{verse}",
   "Be still": "Aquiete-se",
-  "Be still, and know that I am God. Psalm 46:10": "Aquiete-se e saiba que eu sou Deus. Salmo 46:10",
+  "Be still, and know that I am God. Psalm 46:10": "Aquietai-vos e sabei que eu sou Deus. Salmo 46:10",
   "Before the KJV": "Antes da KJV",
   "Behind on a reading plan": "Atrasado em um plano de leitura",
   "Behind the words on the Lyrics page, in the artwork's colours.": "Atrás das palavras na página de Letras, nas cores da arte.",
@@ -313,7 +313,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
   Earlier: "Mais cedo",
   Either: "Qualquer um",
   "Elsewhere in {book} {chapter}": "Em outras passagens de {book} {chapter}",
-  "End quiet time": "Encerrar o Tempo a sós",
+  "End quiet time": "Encerrar o Tempo a sós com Deus",
   English: "inglês",
   "English under each word": "Inglês sob cada palavra",
   Entries: "Entradas",
@@ -368,7 +368,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
   Finish: "Concluir",
   "Finish by": "Concluir até",
   "Finish this walk-through and mark it done": "Concluir este tour e marcá-lo como concluído",
-  "Finish today's quiet time (F9)": "Concluir o Tempo a sós de hoje (F9)",
+  "Finish today's quiet time (F9)": "Concluir o Tempo a sós com Deus de hoje (F9)",
   Finished: "Concluído",
   Finnish: "finlandês",
   "First chapter": "Primeiro capítulo",
@@ -424,7 +424,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "Go on": "Continuar",
   "Go on to {label} (F9)": "Seguir para {label} (F9)",
   "Go through today's Quiet time, without ticking anything off or marking the day read":
-    "Percorra o Tempo a sós de hoje, sem marcar nada como feito nem marcar o dia como lido",
+    "Percorra o Tempo a sós com Deus de hoje, sem marcar nada como feito nem marcar o dia como lido",
   "Go to": "Ir para",
   "Go to a book, chapter or verse": "Ir para um livro, capítulo ou versículo",
   "Go to or search": "Ir para ou pesquisar",
@@ -780,7 +780,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "Play a song in Music and its words show here.": "Toque uma música no Music e a letra aparecerá aqui.",
   "Play songs": "Tocar músicas",
   "Play songs from Quiet time or Songs for the chapter, and their words show here.":
-    "Toque músicas do Tempo a sós ou de Músicas para o capítulo, e a letra aparecerá aqui.",
+    "Toque músicas do Tempo a sós com Deus ou de Músicas para o capítulo, e a letra aparecerá aqui.",
   "Play these songs": "Tocar estas músicas",
   "Play these songs in Music": "Tocar estas músicas no Music",
   "Play today's songs": "Tocar as músicas de hoje",
@@ -826,9 +826,9 @@ const ptBR: Record<keyof typeof en, Entry> = {
   Purple: "Roxo",
   "Put this in simpler words": "Dizer isso com palavras mais simples",
   Question: "Pergunta",
-  "Quiet time": "Tempo a sós",
-  "Quiet time done": "Tempo a sós concluído",
-  "Quiet time's steps": "Etapas do Tempo a sós",
+  "Quiet time": "Tempo a sós com Deus",
+  "Quiet time done": "Tempo a sós com Deus concluído",
+  "Quiet time's steps": "Etapas do Tempo a sós com Deus",
   Quit: "Encerrar",
   Quote: "Citar",
   Range: "Intervalo",
@@ -985,9 +985,9 @@ const ptBR: Record<keyof typeof en, Entry> = {
   Speed: "Velocidade",
   "Speed and voice": "Velocidade e voz",
   Start: "Começar",
-  "Start Quiet time": "Começar o Tempo a sós",
-  "Start Quiet time read with audio": "Começar o Tempo a sós com leitura em áudio",
-  "Start Quiet time read with audio (⌥↩)": "Começar o Tempo a sós com leitura em áudio (⌥↩)",
+  "Start Quiet time": "Começar o Tempo a sós com Deus",
+  "Start Quiet time read with audio": "Começar o Tempo a sós com Deus com leitura em áudio",
+  "Start Quiet time read with audio (⌥↩)": "Começar o Tempo a sós com Deus com leitura em áudio (⌥↩)",
   "Start a list": "Começar uma lista",
   "Start again": "Começar de novo",
   "Start from a ready-made order": "Começar com uma ordem pronta",
@@ -1136,7 +1136,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "Today's reading": "Leitura de hoje",
   "Today's reading is done": "A leitura de hoje está concluída",
   "Today's reading {n}": "Leitura {n} de hoje",
-  "Today's readings in Quiet time": "As leituras de hoje no Tempo a sós",
+  "Today's readings in Quiet time": "As leituras de hoje no Tempo a sós com Deus",
   "Total time": "Tempo total",
   "Translated “{q}” in the KJV · {total} times": "Traduz “{q}” na KJV · {total} vezes",
   Translation: "Tradução",
@@ -1145,7 +1145,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "Try it now": "Experimente agora",
   "Try it with audio": "Experimente com áudio",
   "Try today's Quiet time in this order, without ticking anything off or marking the day read.":
-    "Experimente o Tempo a sós de hoje nesta ordem, sem marcar nada como feito nem marcar o dia como lido.",
+    "Experimente o Tempo a sós com Deus de hoje nesta ordem, sem marcar nada como feito nem marcar o dia como lido.",
   Tue: "Ter",
   Turkish: "turco",
   "Two-edged Sword has its own copy of these, and e-Sword X has one. Choose which is read.":
@@ -1409,7 +1409,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
     "O Antigo Testamento hebraico, com as letras, vogais e acentos fixados pelos massoretas. O Antigo Testamento da KJV o segue.",
   "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
-    "O Antigo Testamento da KJV é traduzido dele, por meio da Bíblia Rabínica impressa. Onde o Antigo Testamento da KJV difere da Septuagint ou da Vulgate, em geral está seguindo o texto massorético.",
+    "O Antigo Testamento da KJV é traduzido dele, por meio da Bíblia Rabínica impressa. Onde o Antigo Testamento da KJV difere da Septuagint ou da Vulgata, em geral está seguindo o texto massorético.",
   "copies c. 400–1500": "cópias c. 400–1500",
   "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
     "O Novo Testamento grego como a maioria dos manuscritos existentes o apresenta. As edições gregas impressas do século XVI foram feitas a partir de um punhado de cópias bizantinas tardias.",
@@ -1419,7 +1419,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
     "A Bíblia latina da Igreja do Ocidente por mil anos; os tradutores a consultaram o tempo todo.",
   "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
-    "Os tradutores a liam ao lado do hebraico e do grego, e muitas de suas palavras chegaram à KJV por meio de Bíblias inglesas anteriores. Erasmus a usou para preencher lacunas em seu grego, de modo que algumas leituras da Vulgate (os últimos versículos do Apocalipse) estão na KJV.",
+    "Os tradutores a liam ao lado do hebraico e do grego, e muitas de suas palavras chegaram à KJV por meio de Bíblias inglesas anteriores. Erasmus a usou para preencher lacunas em seu grego, de modo que algumas leituras da Vulgata (os últimos versículos do Apocalipse) estão na KJV.",
   "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
     "Uma edição crítica moderna do texto de Jerônimo, não a Clementina que os tradutores conheciam (ela não traz 1 João 5:7 nem Atos 8:37).",
   "Greek, c. 250–100 BC": "grego, c. 250–100 a.C.",
@@ -1481,10 +1481,10 @@ const ptBR: Record<keyof typeof en, Entry> = {
     "A Septuagint impressa padrão da época, usada para comparar o Antigo Testamento grego com o hebraico.",
   "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
     "O inglês de Brenton (1844) traduz um texto descendente da Sixtina; o grego de Rahlfs (1935) também se apoia principalmente no Vaticanus.",
-  "The Vulgate as revised under Pope Clement VIII.": "A Vulgate revisada sob o papa Clemente VIII.",
+  "The Vulgate as revised under Pope Clement VIII.": "A Vulgata revisada sob o papa Clemente VIII.",
   "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
-    "A Vulgate como os tradutores a conheciam (1592), e o latim por trás do Novo Testamento de Reims, que eles também consultaram.",
-  "A modern critical edition of the Vulgate, not the Clementine.": "Uma edição crítica moderna da Vulgate, não a Clementina.",
+    "A Vulgata como os tradutores a conheciam (1592), e o latim por trás do Novo Testamento de Reims, que eles também consultaram.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Uma edição crítica moderna da Vulgata, não a Clementina.",
   "English Bibles before it": "Bíblias inglesas anteriores",
   "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
     "Regra 1: seguir a Bishops' Bible, “tão pouco alterada quanto a verdade do original permitir”",
@@ -1513,7 +1513,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
     "A KJV é formalmente uma revisão dela: as regras dos tradutores mandavam segui-la e alterá-la apenas onde o original exigisse.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
-    "O Novo Testamento inglês católico a partir da Vulgate; os tradutores tomaram emprestadas algumas de suas palavras.",
+    "O Novo Testamento inglês católico a partir da Vulgata; os tradutores tomaram emprestadas algumas de suas palavras.",
   "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
     "Uma rival católica, mas os tradutores a consultaram e adotaram algumas de suas palavras de origem latina.",
   "Challoner's 1750 revision of the Douay-Rheims.": "A revisão de Challoner (1750) da Douay-Rheims.",
@@ -1724,7 +1724,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "Delete plan": "Excluir plano",
   "Delete “{name}” and its progress?": "Excluir “{name}” e o seu progresso?",
   "Download F. B. Meyer's notes in the Library first": "Baixe primeiro as notas de F. B. Meyer na Biblioteca",
-  "Finished. Well done! Choose a new plan under Quiet time.": "Concluído. Muito bem! Escolha um novo plano em Tempo a sós.",
+  "Finished. Well done! Choose a new plan under Quiet time.": "Concluído. Muito bem! Escolha um novo plano em Tempo a sós com Deus.",
   "First other chapter": "Primeiro outro capítulo",
   "Free software under the GNU General Public License, version 3 or later. Its Bibles, commentaries, dictionaries and books are in the public domain.":
     "Software livre sob a GNU General Public License, versão 3 ou posterior. Suas Bíblias, comentários, dicionários e livros são de domínio público.",
@@ -1797,7 +1797,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "This tablet has no Hebrew voice, so Hebrew and Syriac are read in English.":
     "Este tablet não tem voz em hebraico, então o hebraico e o siríaco são lidos em inglês.",
   "This tablet has no Italian voice, so Latin is read in English.": "Este tablet não tem voz em italiano, então o latim é lido em inglês.",
-  "Time for your Quiet Time.": "Hora do seu Tempo a sós.",
+  "Time for your Quiet Time.": "Hora do seu Tempo a sós com Deus.",
   "Today: {reading}": "Hoje: {reading}",
   "Try again": "Tentar de novo",
   "Weekdays only is for plans with an end. The first psalm and other chapter are for Psalm, Proverb and one more.":
@@ -1821,7 +1821,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "{n} behind · catch up…": { one: "{n} atrasada · recuperar o atraso…", other: "{n} atrasadas · recuperar o atraso…" },
   "{n} module on this phone.": { one: "{n} módulo neste celular.", other: "{n} módulos neste celular." },
   "{n} module on this tablet.": { one: "{n} módulo neste tablet.", other: "{n} módulos neste tablet." },
-  "Quiet Time": "Tempo a sós",
+  "Quiet Time": "Tempo a sós com Deus",
   "A verse chosen by your computer's AI assistant to gather up the day. Once it has chosen today's and it has synced, it's shown here (and read aloud with audio); until then this step is left out.":
     "Um versículo escolhido pelo assistente de IA do seu computador para resumir o dia. Depois que ele escolher o de hoje e a sincronização acontecer, ele aparece aqui (e é lido em voz alta com o áudio); até lá, esta etapa fica de fora.",
   "Add a verse, like John 3:16": "Adicionar um versículo, como John 3:16",
@@ -1832,7 +1832,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "Couldn't save the journal: {error}": "Não foi possível salvar o diário: {error}",
   "Delete this entry": "Excluir esta entrada",
   Edit: "Editar",
-  "End Quiet time": "Encerrar o Tempo a sós",
+  "End Quiet time": "Encerrar o Tempo a sós com Deus",
   Entry: "Entrada",
   "Journal entries on {name}": "Entradas do diário sobre {name}",
   "Journal entry": "Entrada do diário",
@@ -1855,7 +1855,7 @@ const ptBR: Record<keyof typeof en, Entry> = {
   "Songs chosen from your computer's Music library by its AI assistant. Once it has chosen today's and they've synced, they play here in {app}; until then this step is left out.":
     "Músicas escolhidas da biblioteca do Music do seu computador pelo assistente de IA dele. Depois que ele escolher as de hoje e a sincronização acontecer, elas tocam aqui no {app}; até lá, esta etapa fica de fora.",
   "Songs chosen from your computer's Music library by its AI assistant. They play when you go through Quiet time on your computer; here this step is left out.":
-    "Músicas escolhidas da biblioteca do Music do seu computador pelo assistente de IA dele. Elas tocam quando você faz o Tempo a sós no computador; aqui esta etapa fica de fora.",
+    "Músicas escolhidas da biblioteca do Music do seu computador pelo assistente de IA dele. Elas tocam quando você faz o Tempo a sós com Deus no computador; aqui esta etapa fica de fora.",
   "Starting in {app}…": "Abrindo no {app}…",
   Steps: "Etapas",
   Tags: "Tags",

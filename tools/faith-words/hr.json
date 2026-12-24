@@ -1,0 +1,102 @@
+[
+  {
+    "topic": "Worship",
+    "term": "Štovanje",
+    "confidence": "high",
+    "reason": "Croatian evangelical and Pentecostal writers use 'štovanje' for worship. 'Slavljenje' is their word for sung praise, so Slavljenje / Štovanje is a fair pair for Praise / Worship. No Protestant source opened called a kind of song 'klanjanje'.",
+    "sources": [
+      {
+        "who": "Kairos, Evangelical theological journal, Zagreb (2024)",
+        "url": "https://hrcak.srce.hr/file/458479",
+        "quote": "pjevanja pjesama slavljenja i življenja života u štovanju Boga"
+      },
+      {
+        "who": "Kristova pentekostna crkva",
+        "url": "http://pentekost.hr/zivot-krscana/",
+        "quote": "osobno i javno štovanje/zahvaljivanje"
+      },
+      {
+        "who": "GotQuestions, Croatian",
+        "url": "https://www.gotquestions.org/Hrvatski/bogosluzje.html",
+        "quote": "pjevanje je važan dio štovanja"
+      }
+    ],
+    "keys": [
+      "Worship"
+    ]
+  },
+  {
+    "topic": "Prayer point",
+    "term": "Molitvena potreba",
+    "confidence": "high",
+    "reason": "Baptist churches head their prayer lists 'molitvene potrebe'. No Protestant source opened used 'nakana'. Open Doors uses 'molitvena tema' and 'molitveni zahtjev', which are also fine.",
+    "avoid": [
+      {
+        "word": "nakan",
+        "why": "a Catholic prayer intention"
+      }
+    ],
+    "sources": [
+      {
+        "who": "Baptist church Dubrava, Baptist Union of Croatia",
+        "url": "https://www.baptist.hr/novosti/1449-povezni-molitvom-bc-dubrava",
+        "quote": "Naše molitvene potrebe su"
+      },
+      {
+        "who": "Baptist church Split",
+        "url": "https://www.baptist.hr/novosti/1440-povezani-molitvom-bc-split",
+        "quote": "Molitvene potrebe BC Split"
+      },
+      {
+        "who": "GotQuestions, Croatian",
+        "url": "https://www.gotquestions.org/Hrvatski/molitveni-hod.html",
+        "quote": "razumijevanja molitvenih potreba"
+      }
+    ],
+    "keys": [
+      "Prayer point"
+    ]
+  },
+  {
+    "topic": "Quiet time",
+    "term": "Tiho vrijeme",
+    "confidence": "high",
+    "reason": "The name Croatian evangelicals use.",
+    "sources": [
+      {
+        "who": "GotQuestions, Croatian",
+        "url": "https://www.gotquestions.org/Hrvatski/tiho-vrijeme.html",
+        "quote": "Što je tiho vrijeme?"
+      },
+      {
+        "who": "EUROliber, Christian bookshop",
+        "url": "https://euroliber.hr/tiho-vrijeme-zivot-s-isusom/",
+        "quote": "U mnogim evanđeoskim crkvama takozvano „tiho vrijeme“"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Prestanite i znajte da sam ja Bog. Psalam 46:11",
+    "confidence": "high",
+    "reason": "The current wording is in none of the Croatian Bibles found; they open with 'Prestanite'. Verse number 11 is right for them.",
+    "sources": [
+      {
+        "who": "Croatian Bible (Hrvatska Biblija 1988)",
+        "url": "https://beblia.com/Bible?Book=19&Chapter=46&Language=Croatian",
+        "quote": "11 Prestanite i znajte da sam ja Bog"
+      },
+      {
+        "who": "Kruh naš svagdašnji, Croatian daily devotional",
+        "url": "https://duhovna-stvarnost.hr/2025/03/23/smiriti-se-pred-bogom/",
+        "quote": "Prestanite i spoznajte da sam ja Bog!"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

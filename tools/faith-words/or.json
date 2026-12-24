@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Worship",
+    "term": "ଆରାଧନା",
+    "confidence": "medium",
+    "reason": "GotQuestions names worship with it. The Bibles have ଉପାସନା in John 4:24, which is also fine.",
+    "sources": [
+      {
+        "who": "GotQuestions.org, Odia (evangelical)",
+        "url": "https://www.gotquestions.org/Oriya/Oriya-now-what.html",
+        "quote": "ମଣ୍ଡଳୀର ତୃତୀୟ ଉଦ୍ଦେଶ୍ୟ ହେଉଛି ଆରାଧନା"
+      },
+      {
+        "who": "Odia O.V. (BSI), John 4:24",
+        "url": "https://www.bible.com/bible/1749/JHN.4.24",
+        "quote": "ଆତ୍ମାରେ ଓ ସତ୍ୟରେ ଉପାସନା କରିବା"
+      }
+    ],
+    "keys": [
+      "Worship"
+    ]
+  },
+  {
+    "topic": "Quiet time",
+    "term": "ଶାନ୍ତ ସମୟ",
+    "confidence": "low",
+    "reason": "The one source found says ନୀରବ ସମୟ (or ଧ୍ୟାନର ସମୟ). ଶାନ୍ତ ସମୟ, peaceful time, isn't misleading, so one source isn't enough to change it.",
+    "sources": [
+      {
+        "who": "GotQuestions.org, Odia (evangelical)",
+        "url": "https://www.gotquestions.org/Oriya/Oriya-now-what.html",
+        "quote": "କେତେକ ଲୋକ ଏହାକୁ “ନୀରବ ସମୟ” କହନ୍ତି"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  }
+]

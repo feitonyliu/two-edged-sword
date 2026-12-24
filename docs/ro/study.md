@@ -21,7 +21,7 @@ Comparare arată oricâte traduceri una lângă alta, verset cu verset.
 
 ## Căutare
 
-Căutare caută deodată într-o Biblie, în fiecare comentariu și dicționar, în cărți și meditațiuni și în jurnal.
+Căutare caută deodată într-o Biblie, în fiecare comentariu și dicționar, în cărți și devoționale și în jurnal.
 
 - **Caută în** enumeră Tot, Biblia, comentariile, dicționarele, cărțile și jurnalul, cu numărul de rezultate pentru fiecare. Faceți clic pe unul pentru a le vedea numai pe acelea.
 - Restrângeți căutarea la o parte a Bibliei, cum ar fi Evangheliile sau Epistolele.

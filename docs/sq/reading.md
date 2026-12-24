@@ -12,7 +12,7 @@
 
 Lexo tregon kapitullin pranë një paneli studimi, i cili ndjek vargun që zgjidhni.
 
-Mbrojtësi i ekranit dhe kyçja nuk ndizen ndërsa [Lexo](app:read) ose [Krahaso](app:compare) është përpara, gjatë Kohës së heshtjes, ose ndërsa diçka lexohet me zë. Te Lexo dhe Krahaso kjo pushon pas 10 minutash pa përdorur miun ose tastierën.
+Mbrojtësi i ekranit dhe kyçja nuk ndizen ndërsa [Lexo](app:read) ose [Krahaso](app:compare) është përpara, gjatë Kohës së qetë, ose ndërsa diçka lexohet me zë. Te Lexo dhe Krahaso kjo pushon pas 10 minutash pa përdorur miun ose tastierën.
 
 ### Paneli i studimit
 

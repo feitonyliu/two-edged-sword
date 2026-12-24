@@ -1,0 +1,81 @@
+[
+  {
+    "topic": "Devotional",
+    "term": "అనుదిన ధ్యానం",
+    "confidence": "high",
+    "reason": "CFC India's Telugu series and a Telugu Bible site both call daily devotionals అనుదిన ధ్యానాలు / ధ్యానములు, and GotQuestions renders devotions as ధ్యానములు. భక్తి పాఠం was found nowhere.",
+    "sources": [
+      {
+        "who": "Telugu Bible Universe (Telugu Bible and Christian hymn site)",
+        "url": "https://telugubibleuniverse.com/",
+        "quote": "30-రోజుల అనుదిన ధ్యానాలు"
+      },
+      {
+        "who": "Christian Fellowship Church (CFC India), Telugu; seen in search results, the site refused the page",
+        "url": "https://telugu.cfcindia.com/te/sermon/set-the-lord-before-you-always",
+        "quote": "అనుదిన ధ్యానములు"
+      },
+      {
+        "who": "GotQuestions.org, Telugu (evangelical)",
+        "url": "https://www.gotquestions.org/Telugu/Telugu-now-what.html",
+        "quote": "మరికొందరు దీనిని “ధ్యానములు” అని అంటారు"
+      }
+    ],
+    "keys": [
+      "Devotional"
+    ]
+  },
+  {
+    "topic": "Quiet time",
+    "term": "ప్రశాంత సమయం",
+    "confidence": "low",
+    "reason": "The one source found says ఏకాంత సమయం, time alone. ప్రశాంత సమయం, peaceful time, isn't misleading, so one source isn't enough to change it.",
+    "sources": [
+      {
+        "who": "GotQuestions.org, Telugu (evangelical)",
+        "url": "https://www.gotquestions.org/Telugu/Telugu-now-what.html",
+        "quote": "కొందరు దీనిని “ఏకాంత సమయం” అని అంటారు"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "Worship",
+    "term": "ఆరాధన",
+    "confidence": "high",
+    "reason": "Published Bibles have it in John 4:24 and churches use it.",
+    "sources": [
+      {
+        "who": "Telugu O.V. (BSI), John 4:24",
+        "url": "https://www.bible.com/bible/1787/JHN.4.24",
+        "quote": "ఆయనను ఆరాధించు వారు ఆత్మతోను సత్యముతోను"
+      },
+      {
+        "who": "GotQuestions.org, Telugu (evangelical)",
+        "url": "https://www.gotquestions.org/Telugu/Telugu-now-what.html",
+        "quote": "సంఘము యొక్క మూడవ ఉద్దేశము ఆరాధన"
+      }
+    ],
+    "keys": [
+      "Worship"
+    ]
+  },
+  {
+    "topic": "Commentary",
+    "term": "వ్యాఖ్యానం",
+    "confidence": "medium",
+    "reason": "A Protestant commentary series names itself with this word.",
+    "sources": [
+      {
+        "who": "Free Bible Commentary (Bob Utley, Baptist), Telugu",
+        "url": "https://www.freebiblecommentary.org/telugu_bible_study.htm",
+        "quote": "ఉచిత బైబిలు వ్యాఖ్యానము"
+      }
+    ],
+    "keys": [
+      "Commentary"
+    ]
+  }
+]

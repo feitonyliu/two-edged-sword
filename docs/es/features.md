@@ -16,7 +16,7 @@ Una app de estudio bíblico para macOS y Windows, para leer Biblias, comentarios
 | [Estudio](study.md) | Comparar traducciones, Buscar, Estudio de palabras |
 | [Traducciones y manuscritos](manuscripts.md) | Diferencias con la KJV, griego y hebreo, Historia de la KJV, los Targumes y el Talmud |
 | [Diario](journal.md) | Entradas vinculadas a versículos, sincronizadas con apps de notas en Markdown como [Brainstead](https://brainstead.davies.co.za/) e impresas como PDF |
-| [Tiempo a solas](quiet-time.md) | Planes de lectura, música de adoración, el recordatorio, la barra de menús |
+| [Tiempo a solas con Dios](quiet-time.md) | Planes de lectura, música de adoración, el recordatorio, la barra de menús |
 | [Oración](prayer.md) | Tu lista de oración: categorías, motivos, oraciones respondidas, orar por todo |
 | [Preguntas](ask.md) | El asistente de IA y lo que envía |
 | [Biblioteca](library.md) | Tus módulos, cómo añadir y crear más |
@@ -117,7 +117,7 @@ Las secciones de Ajustes, en orden:
 - **[Escucha](app:settings#listening)**: la voz, las voces naturales sin conexión que se pueden descargar, las voces de hebreo, griego y latín, las pronunciaciones, la velocidad y, durante la lectura en voz alta: resaltar cada palabra, seguir con el capítulo o la entrada del diario siguiente, leer los números de versículo. También las imágenes que se muestran mientras suena un canto, con un versículo debajo de cada una y la Biblia de la que procede.
 - **[Diario](app:settings#journal)**: dónde se guardan las entradas, las notas junto a los versículos y la revisión gramatical.
 - **[Asistente de IA](app:settings#ai-assistant)**: qué herramientas están instaladas, el modelo predeterminado, qué puede leer y enviar Preguntas, si sugiere una siguiente pregunta, y tus chats ([Preguntas](ask.md)).
-- **[Tiempo a solas](app:settings#quiet-time)**: el recordatorio diario y qué hacer cuando te atrasas.
+- **[Tiempo a solas con Dios](app:settings#quiet-time)**: el recordatorio diario y qué hacer cuando te atrasas.
 - **[Teléfonos y tabletas](app:settings#phones-and-tablets)**: emparejar un teléfono y los dispositivos emparejados, con la última vez que cada uno se sincronizó ([Sincronizar con el teléfono](#sync-with-your-phone)).
 - Al final: la versión de la app, su licencia, **Sitio web** y **Buscar actualizaciones…**.
 
@@ -128,7 +128,7 @@ La app del teléfono, para iPhone, iPad y Android, mantiene igual que en este eq
 - los marcadores y los resaltados
 - el diario: las entradas escritas o cambiadas en un teléfono se guardan aquí en los archivos de tu diario
 - la lista de oración
-- los planes de lectura, los días marcados y los pasos del Tiempo a solas
+- los planes de lectura, los días marcados y los pasos del Tiempo a solas con Dios
 - los sitios web de devocionales que hayas añadido
 - Recientes y el capítulo en el que vas en cada libro
 

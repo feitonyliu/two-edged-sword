@@ -1,0 +1,91 @@
+[
+  {
+    "topic": "Quiet time",
+    "term": "Wakati wa Utulivu",
+    "confidence": "high",
+    "reason": "Not on the question list, but three evangelical sources all call the daily time with God wakati wa utulivu, and none has muda wa kimya, which means a time of silence.",
+    "sources": [
+      {
+        "who": "GotQuestions, Swahili",
+        "url": "https://www.gotquestions.org/Kiswahili/wakati-wa-utulivu.html",
+        "quote": "Kila mwamini anahitaji wakati wa utulivu na Bwana"
+      },
+      {
+        "who": "New Life Discipleship, Swahili vol. 1",
+        "url": "https://newlifediscipleship.com/wp-content/uploads/Swahili-vol-1.pdf",
+        "quote": "Watu wengine wanauita “wakati wa utulivu”"
+      },
+      {
+        "who": "BiblicalTraining, Life is a Journey, Swahili (rough translation)",
+        "url": "https://th100.biblicaltraining.org/Life_is_a_Journey-transcription-Swahili.pdf",
+        "quote": "\"wakati wa utulivu.\""
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Tulieni, mjue ya kwamba mimi ndimi Mungu. Zaburi 46:10",
+    "confidence": "high",
+    "reason": "The current line mixes two published Bibles. This is the Kiswahili Contemporary Version exactly, and keeps Tulieni to match the step name Tulia; the Union Version has Acheni.",
+    "sources": [
+      {
+        "who": "Kiswahili Contemporary Version (eBible.org text, swhonen)",
+        "url": "https://ebible.org/swhonen/PSA046.htm",
+        "quote": "Tulieni, mjue ya kwamba mimi ndimi Mungu"
+      },
+      {
+        "who": "Swahili Union Version",
+        "url": "https://www.wordproject.org/bibles/sw/19/46.htm",
+        "quote": "Acheni, mjue ya kuwa Mimi ni Mungu"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  },
+  {
+    "topic": "Worship",
+    "term": "Ibada",
+    "confidence": "medium",
+    "reason": "Teachers use both nyimbo za Sifa na Ibada and nyimbo za Sifa na Kuabudu for praise and worship songs, so beside Sifa the current word is understood. Kuabudu would also be fine.",
+    "sources": [
+      {
+        "who": "Strictly Gospel, Swahili evangelical blog",
+        "url": "https://strictlygospel.wordpress.com/2011/02/13/kusifu-na-kuabudu/",
+        "quote": "aweke nyimbo za Sifa na Ibada moyoni mwake"
+      },
+      {
+        "who": "Strictly Gospel, same article",
+        "url": "https://strictlygospel.wordpress.com/2011/02/13/kusifu-na-kuabudu/",
+        "quote": "nyimbo za Sifa na Kuabudu"
+      }
+    ],
+    "keys": [
+      "Worship"
+    ]
+  },
+  {
+    "topic": "Prayer point",
+    "term": "Jambo la sala",
+    "confidence": "low",
+    "reason": "Guides found speak of mahitaji ya maombi (prayer needs), and maombi is commoner than sala in them, but both words are used and the current one is clear.",
+    "sources": [
+      {
+        "who": "Ten Days of Prayer 2025, Swahili (Seventh-day Adventist)",
+        "url": "https://cdn.ministerialassociation.org/docs/tendaysofprayer2025/Languages/MAOMBI%20YA%20SIKU%2010%202025-Kiswahili.pdf",
+        "quote": "orodha yote ya mahitaji ya maombi"
+      },
+      {
+        "who": "Dar es Salaam Pentecostal Church (uses sala too)",
+        "url": "https://dpc.or.tz/",
+        "quote": "sala Yesu aliyowafundisha wanafunzi wake"
+      }
+    ],
+    "keys": [
+      "Prayer point"
+    ]
+  }
+]

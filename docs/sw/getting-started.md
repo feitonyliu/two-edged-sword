@@ -11,7 +11,7 @@ Programu hutoa maelekezo haya kila inapofunguliwa, hadi uweke tiki kwenye **Usin
 [Mafunzo](https://two-edged-sword.davies.co.za/tutorials/) ya tovuti hufuata kazi tano halisi kuanzia mwanzo hadi mwisho, yakiwa na picha kwa kila hatua.
 
 <!-- github -->
-**Yaliyomo:** [Anza hapa](#start-here) · [Soma Biblia](#read-the-bible) · [Chunguza mstari](#study-a-verse) · [Kigiriki na Kiebrania](#greek-and-hebrew) · [Linganisha tafsiri](#compare-translations) · [Tafuta](#search) · [Viangazio, alama za ukurasa na madokezo](#highlights-bookmarks-and-notes) · [Sikiliza](#listen) · [Vitabu, tafakari na ramani](#books-devotionals-and-maps) · [Andika shajara](#keep-a-journal) · [Muda wa Kimya](#quiet-time) · [Muziki wa ibada](#worship-music) · [Sala](#prayer) · [Uliza kuhusu Maandiko](#ask-about-scripture) · [Tafsiri na miswada](#translations-and-manuscripts) · [Ongeza moduli](#add-modules) · [Ifanye iwe yako](#make-it-yours)
+**Yaliyomo:** [Anza hapa](#start-here) · [Soma Biblia](#read-the-bible) · [Chunguza mstari](#study-a-verse) · [Kigiriki na Kiebrania](#greek-and-hebrew) · [Linganisha tafsiri](#compare-translations) · [Tafuta](#search) · [Viangazio, alama za ukurasa na madokezo](#highlights-bookmarks-and-notes) · [Sikiliza](#listen) · [Vitabu, tafakari na ramani](#books-devotionals-and-maps) · [Andika shajara](#keep-a-journal) · [Wakati wa Utulivu](#quiet-time) · [Muziki wa ibada](#worship-music) · [Sala](#prayer) · [Uliza kuhusu Maandiko](#ask-about-scripture) · [Tafsiri na miswada](#translations-and-manuscripts) · [Ongeza moduli](#add-modules) · [Ifanye iwe yako](#make-it-yours)
 <!-- /github -->
 
 ## Anza hapa
@@ -39,7 +39,7 @@ Hakuna cha kuruhusu: programu haiombi ruhusa yoyote.
 
 ### Hama kati ya skrini
 
-Utepe wa kando una skrini tisa, ⌘1 hadi ⌘9: [Soma](app:read), [Linganisha](app:compare), [Tafuta](app:search), [Uchunguzi wa Neno](app:word), [Shajara](app:journal), [Muda wa Kimya](app:plans), [Sala](app:prayer), [Maktaba](app:library) na [Historia ya KJV](app:history).
+Utepe wa kando una skrini tisa, ⌘1 hadi ⌘9: [Soma](app:read), [Linganisha](app:compare), [Tafuta](app:search), [Uchunguzi wa Neno](app:word), [Shajara](app:journal), [Wakati wa Utulivu](app:plans), [Sala](app:prayer), [Maktaba](app:library) na [Historia ya KJV](app:history).
 
 Chini yake kuna alama zako za ukurasa na sura za hivi karibuni.
 
@@ -191,31 +191,31 @@ Madokezo yako juu ya Maandiko, yakiunganishwa na mistari yanayoihusu. Zaidi kati
 
 Maingizo ni faili za Markdown katika Documents › Two-edged Sword, kwa hiyo programu ya madokezo inaweza kuyatumia pia.
 
-## Muda wa Kimya
+## Wakati wa Utulivu
 
-Mpango wa kusoma wa kila siku, unaosomwa au kusikilizwa. Zaidi katika [Muda wa Kimya](quiet-time.md).
+Mpango wa kusoma wa kila siku, unaosomwa au kusikilizwa. Zaidi katika [Wakati wa Utulivu](quiet-time.md).
 
 ### Chagua mpango
 
-[Fungua Muda wa Kimya](app:plans)
+[Fungua Wakati wa Utulivu](app:plans)
 
 Chagua mpango, kama Biblia kwa mwaka mmoja, au **Unda mpango…** wako mwenyewe.
 
-### Panga Muda wako wa Kimya
+### Panga Wakati wako wa Utulivu
 
 **Ongeza hatua** huongeza sala, nyimbo za ibada, somo, tafakari, mstari wa kufunga, kifungu pendwa au kimya cha kutulia. Buruta hatua ili kuisogeza.
 
 ### Soma kila siku
 
-**Soma** hupitia hatua; **Soma kwa sauti** huzisoma kwa sauti. Mipangilio › Muda wa Kimya inaweza kukukumbusha kila siku.
+**Soma** hupitia hatua; **Soma kwa sauti** huzisoma kwa sauti. Mipangilio › Wakati wa Utulivu inaweza kukukumbusha kila siku.
 
 ## Muziki wa ibada
 
 Nyimbo kutoka kwa muziki wako mwenyewe, zilizochaguliwa kulingana na unachosoma. Zaidi katika [Muziki wa ibada](quiet-time.md#worship-music).
 
-### Ibada katika Muda wa Kimya
+### Ibada katika Wakati wa Utulivu
 
-Ongeza hatua ya **Ibada** kwenye Muda wa Kimya. Msaidizi wa AI huchagua nyimbo zinazoendana na masomo ya siku, na maneno yake huonekana kwenye skrini zinapocheza.
+Ongeza hatua ya **Ibada** kwenye Wakati wa Utulivu. Msaidizi wa AI huchagua nyimbo zinazoendana na masomo ya siku, na maneno yake huonekana kwenye skrini zinapocheza.
 
 <!-- mac -->
 Nyimbo hucheza katika Apple Music kutoka maktaba yako.

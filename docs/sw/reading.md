@@ -12,7 +12,7 @@
 
 Soma huonyesha sura kando ya paneli ya uchunguzi, ambayo hufuata mstari unaouchagua.
 
-Kiokoa skrini na kufunga skrini havijitokezi wakati [Soma](app:read) au [Linganisha](app:compare) iko mbele, wakati wa Muda wa Kimya, au wakati chochote kinasomwa kwa sauti. Kwenye Soma na Linganisha hili hukoma baada ya dakika 10 bila kutumia kipanya au kibodi.
+Kiokoa skrini na kufunga skrini havijitokezi wakati [Soma](app:read) au [Linganisha](app:compare) iko mbele, unapokuwa katika Wakati wa Utulivu, au wakati chochote kinasomwa kwa sauti. Kwenye Soma na Linganisha hili hukoma baada ya dakika 10 bila kutumia kipanya au kibodi.
 
 ### Paneli ya uchunguzi
 

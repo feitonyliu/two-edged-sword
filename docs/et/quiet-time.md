@@ -122,7 +122,7 @@ Esimesel korral küsib macOS, kas rakendus võib Muusikat juhtida.
 
 ## Palve
 
-Lisa lugemiskava [sammudele](#steps) samm **Palve**, et palvetada iga päev läbi oma [palvenimekiri](prayer.md): üks palvepunkt korraga, nuppudega **Järgmine**, **Tagasi** ja **Vastatud**. Lõpus olev **Jätka** jätkab Vaikse ajaga.
+Lisa lugemiskava [sammudele](#steps) samm **Palve**, et palvetada iga päev läbi oma [palvenimekiri](prayer.md): üks palvesoov korraga, nuppudega **Järgmine**, **Tagasi** ja **Vastatud**. Lõpus olev **Jätka** jätkab Vaikse ajaga.
 
 ## Lõpusalm
 

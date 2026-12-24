@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Quiet time",
+    "term": "Koha e qetë",
+    "confidence": "high",
+    "reason": "Albanian evangelical and Pentecostal writers say 'koha e qetë' / 'një kohë të qetë me Perëndinë'. No source called it a time of 'heshtje'.",
+    "sources": [
+      {
+        "who": "GotQuestions, Albanian",
+        "url": "https://www.gotquestions.org/Shqip/po-tani.html",
+        "quote": "Disa njerëz e quajnë këtë kohë “koha e qetë”"
+      },
+      {
+        "who": "Dag Heward-Mills (charismatic pastor), Albanian book; title seen in search results",
+        "url": "https://www.kobo.com/us/en/ebook/si-mund-te-kaloni-nje-kohe-te-qete-efektive-cdo-dite-me-perendine",
+        "quote": "Si mund të kaloni një kohë të “qetë” efektive çdo ditë me Perëndinë"
+      },
+      {
+        "who": "Mësime Biblike në Shqip (Bible lessons; denomination not stated)",
+        "url": "https://mesimebiblikeneshqip.blogspot.com/p/tekaluarit-kohe-me-zotin-teqenet-vete_25.html",
+        "quote": "të kaluarit një kohë të qetë me Zotin"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "Devotional",
+    "term": "Meditimi",
+    "confidence": "medium",
+    "reason": "Joyce Meyer Ministries heads its Albanian devotionals 'Meditime'. GotQuestions gives 'përkushtim' as another name for the quiet time itself, not for a reading. 'Devocion' is also seen.",
+    "sources": [
+      {
+        "who": "Joyce Meyer Ministries, Albanian",
+        "url": "https://tv.joycemeyer.org/shqip/",
+        "quote": "Meditime"
+      },
+      {
+        "who": "GotQuestions, Albanian",
+        "url": "https://www.gotquestions.org/Shqip/po-tani.html",
+        "quote": "Disa të tjerë e quajnë “përkushtim”"
+      },
+      {
+        "who": "Kisha Shqiptare, Canada",
+        "url": "https://kishashqiptare.ca/nje-bibel-ne-shqip-per-ty/",
+        "quote": "devocione ditore"
+      }
+    ],
+    "keys": [
+      "Devotional"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Ndaluni dhe pranoni që jam Perëndi. Psalmet 46:10",
+    "confidence": "high",
+    "reason": "The current wording is in no Albanian Bible found. This is the text of the modern Albanian Bible, and verse 10 is right.",
+    "sources": [
+      {
+        "who": "Albanian Bible, on StudyBible.info",
+        "url": "https://studybible.info/compare/Psalms%2046:10",
+        "quote": "10 Ndaluni dhe pranoni që jam Perëndi"
+      },
+      {
+        "who": "Albanian Bible, on bible.com; seen in search results",
+        "url": "https://www.bible.com/bible/7/PSA.46.10",
+        "quote": "Ndaluni dhe pranoni që jam Perëndi"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

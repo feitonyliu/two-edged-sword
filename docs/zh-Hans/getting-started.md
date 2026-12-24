@@ -11,7 +11,7 @@
 网站上的[教程](https://two-edged-sword.davies.co.za/tutorials/)从头到尾演示五项实际任务，每一步都配有图片。
 
 <!-- github -->
-**目录：** [从这里开始](#start-here) · [阅读圣经](#read-the-bible) · [研读一节经文](#study-a-verse) · [希腊文和希伯来文](#greek-and-hebrew) · [对比译本](#compare-translations) · [搜索](#search) · [高亮、书签和笔记](#highlights-bookmarks-and-notes) · [收听](#listen) · [书籍、灵修和地图](#books-devotionals-and-maps) · [写日记](#keep-a-journal) · [安静等候](#quiet-time) · [敬拜音乐](#worship-music) · [祷告](#prayer) · [询问关于圣经的问题](#ask-about-scripture) · [译本与抄本](#translations-and-manuscripts) · [添加模块](#add-modules) · [按您的习惯设置](#make-it-yours)
+**目录：** [从这里开始](#start-here) · [阅读圣经](#read-the-bible) · [研读一节经文](#study-a-verse) · [希腊文和希伯来文](#greek-and-hebrew) · [对比译本](#compare-translations) · [搜索](#search) · [高亮、书签和笔记](#highlights-bookmarks-and-notes) · [收听](#listen) · [书籍、灵修和地图](#books-devotionals-and-maps) · [写日记](#keep-a-journal) · [灵修时间](#quiet-time) · [敬拜音乐](#worship-music) · [祷告](#prayer) · [询问关于圣经的问题](#ask-about-scripture) · [译本与抄本](#translations-and-manuscripts) · [添加模块](#add-modules) · [按您的习惯设置](#make-it-yours)
 <!-- /github -->
 
 ## 从这里开始
@@ -39,7 +39,7 @@ macOS 会分别询问一次：是否允许读取 e-Sword X 的图书馆、使用
 
 ### 在页面之间切换
 
-侧边栏中有九个页面，对应 ⌘1 到 ⌘9：[阅读](app:read)、[对比](app:compare)、[搜索](app:search)、[字词研究](app:word)、[日记](app:journal)、[安静等候](app:plans)、[祷告](app:prayer)、[图书馆](app:library)和[KJV 历史](app:history)。
+侧边栏中有九个页面，对应 ⌘1 到 ⌘9：[阅读](app:read)、[对比](app:compare)、[搜索](app:search)、[字词研究](app:word)、[日记](app:journal)、[灵修时间](app:plans)、[祷告](app:prayer)、[图书馆](app:library)和[KJV 历史](app:history)。
 
 页面下方是您的书签和最近阅读的章。
 
@@ -191,31 +191,31 @@ macOS 会分别询问一次：是否允许读取 e-Sword X 的图书馆、使用
 
 条目是保存在 Documents › Two-edged Sword 中的 Markdown 文件，所以笔记应用也能使用它们。
 
-## 安静等候
+## 灵修时间
 
-每天的读经计划，可以阅读，也可以收听。详见[安静等候](quiet-time.md)。
+每天的读经计划，可以阅读，也可以收听。详见[灵修时间](quiet-time.md)。
 
 ### 选择一个计划
 
-[打开安静等候](app:plans)
+[打开灵修时间](app:plans)
 
 选择一个计划，例如一年读完圣经，或者用 **制定计划…** 制定您自己的计划。
 
-### 安排您的安静等候
+### 安排您的灵修时间
 
 **添加步骤** 可以加入祷告、敬拜诗歌、读经、灵修、结束经文、喜爱的经文，或安静片刻的停顿。拖动步骤可调整其位置。
 
 ### 每天阅读
 
-**阅读** 会依次进行各个步骤；**配合音频阅读** 会把它们朗读出来。设置 › 安静等候可以每天提醒您。
+**阅读** 会依次进行各个步骤；**配合音频阅读** 会把它们朗读出来。设置 › 灵修时间可以每天提醒您。
 
 ## 敬拜音乐
 
 从您自己的音乐中选出与所读内容相配的诗歌。详见[敬拜音乐](quiet-time.md#worship-music)。
 
-### 在安静等候中敬拜
+### 在灵修时间中敬拜
 
-在安静等候中添加一个 **敬拜** 步骤。AI 助手会选出与当天经文相配的诗歌，播放时歌词会显示在屏幕上。
+在灵修时间中添加一个 **敬拜** 步骤。AI 助手会选出与当天经文相配的诗歌，播放时歌词会显示在屏幕上。
 
 <!-- mac -->
 诗歌通过 Apple Music 从您的曲库中播放。

@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Commentary",
+    "term": "Tafsiran",
+    "confidence": "high",
+    "reason": "Published commentaries and the main Indonesian Bible study site call them tafsiran. Komentar is also the everyday word for a remark or online comment.",
+    "sources": [
+      {
+        "who": "Alkitab SABDA",
+        "url": "https://alkitab.sabda.org/features.php",
+        "quote": "Anda dapat menemukan catatan/tafsiran ayat alkitab dari berbagai sumber"
+      },
+      {
+        "who": "Tafsiran Alkitab Abad ke-21 (D.A. Carson and others), Gramedia",
+        "url": "https://www.gramedia.com/products/tafsiran-alkitab-abad-ke-21-jilid-1",
+        "quote": "Tafsiran Alkitab Abad Ke-21, Jilid 1"
+      }
+    ],
+    "keys": [
+      "Commentary"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Diamlah dan ketahuilah, bahwa Akulah Allah! Mazmur 46:11",
+    "confidence": "high",
+    "reason": "The words are the Terjemahan Baru's, which numbers the verse 46:11; the AYT marks it (46-11) too. The comma and exclamation mark follow the published text.",
+    "sources": [
+      {
+        "who": "Terjemahan Baru, YouVersion",
+        "url": "https://www.bible.com/id/bible/306/PSA.46.11",
+        "quote": "Diamlah dan ketahuilah, bahwa Akulah Allah!"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

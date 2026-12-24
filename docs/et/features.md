@@ -17,7 +17,7 @@ Piibliuurimise rakendus macOS-ile ja Windowsile, et lugeda Piibleid, kommentaare
 | [Tõlked ja käsikirjad](manuscripts.md) | Erinevused KJV-st, kreeka ja heebrea keel, KJV ajalugu, targumid ja Talmud |
 | [Päevik](journal.md) | Salmidega seotud kirjed, mida hoitakse kooskõlas Markdowni märkmerakendustega, nagu [Brainstead](https://brainstead.davies.co.za/), ja mida saab trükkida PDF-ina |
 | [Vaikne aeg](quiet-time.md) | Lugemiskavad, ülistusmuusika, meeldetuletus, menüüriba |
-| [Palve](prayer.md) | Sinu palvenimekiri: kategooriad, palvepunktid, vastatud palved, läbipalvetamine |
+| [Palve](prayer.md) | Sinu palvenimekiri: kategooriad, palvesoovid, vastatud palved, läbipalvetamine |
 | [Küsi](ask.md) | Tehisintellekti assistent ja see, mida ta saadab |
 | [Raamatukogu](library.md) | Sinu moodulid, uute lisamine ja koostamine |
 

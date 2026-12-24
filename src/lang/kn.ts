@@ -668,9 +668,9 @@ const kn: Record<keyof typeof en, Entry> = {
   "No suggestions": "ಸೂಚನೆಗಳಿಲ್ಲ",
   "No verses linked": "ವಚನಗಳು ಸಂಪರ್ಕಗೊಂಡಿಲ್ಲ",
   "No worship songs in your Music folder (Christian, gospel or worship genres).":
-    "ನಿಮ್ಮ ಸಂಗೀತ ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ಆರಾಧನಾ ಹಾಡುಗಳಿಲ್ಲ (ಕ್ರೈಸ್ತ, ಸುವಾರ್ತೆ ಅಥವಾ ಆರಾಧನಾ ಶೈಲಿಗಳು).",
+    "ನಿಮ್ಮ ಸಂಗೀತ ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ಆರಾಧನಾ ಹಾಡುಗಳಿಲ್ಲ (Christian, gospel ಅಥವಾ worship ಶೈಲಿಗಳು).",
   "No worship songs in your Music library (Christian, gospel or worship genres).":
-    "ನಿಮ್ಮ ಸಂಗೀತ ಪುಸ್ತಕಾಲಯದಲ್ಲಿ ಆರಾಧನಾ ಹಾಡುಗಳಿಲ್ಲ (ಕ್ರೈಸ್ತ, ಸುವಾರ್ತೆ ಅಥವಾ ಆರಾಧನಾ ಶೈಲಿಗಳು).",
+    "ನಿಮ್ಮ ಸಂಗೀತ ಲೈಬ್ರರಿಯಲ್ಲಿ ಆರಾಧನಾ ಹಾಡುಗಳಿಲ್ಲ (Christian, gospel ಅಥವಾ worship ಶೈಲಿಗಳು).",
   "Non-commercial": "ವಾಣಿಜ್ಯೇತರ",
   None: "ಯಾವುದೂ ಇಲ್ಲ",
   "None in {module} for this verse.": "ಈ ವಚನಕ್ಕೆ {module} ನಲ್ಲಿ ಯಾವುದೂ ಇಲ್ಲ.",
@@ -1044,9 +1044,9 @@ const kn: Record<keyof typeof en, Entry> = {
   "That's {n} entries. Print up to {max} at a time: narrow it by tag, filter or dates.":
     "ಅದು {n} ನಮೂದುಗಳು. ಒಮ್ಮೆಗೆ ಗರಿಷ್ಠ {max} ಮುದ್ರಿಸಿ: ಟ್ಯಾಗ್, ಫಿಲ್ಟರ್ ಅಥವಾ ದಿನಾಂಕಗಳ ಮೂಲಕ ಅದನ್ನು ಕುಗ್ಗಿಸಿ.",
   "The AI assistant picks songs from your Music library to suit the day's reading. Each Worship step gets different songs. They start by themselves after a countdown, which leaves time to read why each was chosen.":
-    "AI ಸಹಾಯಕರು ಇಂದಿನ ಓದುವಿಕೆಗೆ ತಕ್ಕಂತೆ ನಿಮ್ಮ Music ಪುಸ್ತಕಾಲಯದಿಂದ ಹಾಡುಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡುತ್ತಾರೆ. ಪ್ರತಿಯೊಂದು ಆರಾಧನೆ ಹಂತಕ್ಕೂ ವಿಭಿನ್ನ ಹಾಡುಗಳು ಸಿಗುತ್ತವೆ. ಪ್ರತಿಯೊಂದನ್ನು ಏಕೆ ಆಯ್ಕೆ ಮಾಡಲಾಗಿದೆ ಎಂಬುದನ್ನು ಓದಲು ಸಮಯ ಸಿಗುವಂತೆ, ಕೌಂಟ್‌ಡೌನ್ ನಂತರ ಅವು ತಾವೇ ಪ್ರಾರಂಭವಾಗುತ್ತವೆ.",
+    "AI ಸಹಾಯಕರು ಇಂದಿನ ಓದುವಿಕೆಗೆ ತಕ್ಕಂತೆ ನಿಮ್ಮ Music ಲೈಬ್ರರಿಯಿಂದ ಹಾಡುಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡುತ್ತಾರೆ. ಪ್ರತಿಯೊಂದು ಆರಾಧನೆ ಹಂತಕ್ಕೂ ವಿಭಿನ್ನ ಹಾಡುಗಳು ಸಿಗುತ್ತವೆ. ಪ್ರತಿಯೊಂದನ್ನು ಏಕೆ ಆಯ್ಕೆ ಮಾಡಲಾಗಿದೆ ಎಂಬುದನ್ನು ಓದಲು ಸಮಯ ಸಿಗುವಂತೆ, ಕೌಂಟ್‌ಡೌನ್ ನಂತರ ಅವು ತಾವೇ ಪ್ರಾರಂಭವಾಗುತ್ತವೆ.",
   "The AI assistant picks them from the worship songs in your Music library.":
-    "ನಿಮ್ಮ Music ಪುಸ್ತಕಾಲಯದಲ್ಲಿರುವ ಆರಾಧನಾ ಹಾಡುಗಳಿಂದ ಅವುಗಳನ್ನು AI ಸಹಾಯಕರು ಆಯ್ಕೆ ಮಾಡುತ್ತಾರೆ.",
+    "ನಿಮ್ಮ Music ಲೈಬ್ರರಿಯಲ್ಲಿರುವ ಆರಾಧನಾ ಹಾಡುಗಳಿಂದ ಅವುಗಳನ್ನು AI ಸಹಾಯಕರು ಆಯ್ಕೆ ಮಾಡುತ್ತಾರೆ.",
   "The English Bibles since the King James": "ಕಿಂಗ್ ಜೇಮ್ಸ್‌ನಿಂದ ಇಲ್ಲಿಯವರೆಗಿನ ಇಂಗ್ಲಿಷ್ ಬೈಬಲ್‌ಗಳು",
   "The Gospels, a chapter a day": "ಸುವಾರ್ತೆಗಳು, ದಿನಕ್ಕೆ ಒಂದು ಅಧ್ಯಾಯ",
   "The Greek and Hebrew words the KJV most often translates “{word}”:": "KJV ಯು “{word}” ಎಂದು ಅನುವಾದಿಸುವ ಗ್ರೀಕ್ ಮತ್ತು ಹೀಬ್ರೂ ಪದಗಳು:",

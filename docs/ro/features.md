@@ -12,7 +12,7 @@ O aplicație de studiu biblic pentru macOS și Windows, pentru citirea Bibliilor
 |---|---|
 | [Primi pași](getting-started.md) | Ghiduri pas cu pas pentru tot ce face aplicația |
 | [Tutoriale](https://two-edged-sword.davies.co.za/tutorials/) | Pe site: cinci tutoriale, fiecare o sarcină reală, cu o imagine pentru fiecare pas |
-| [Citire](reading.md) | Citirea cu panoul de studiu, cărți și meditațiuni, Ascultă, cântece pentru capitol |
+| [Citire](reading.md) | Citirea cu panoul de studiu, cărți și devoționale, Ascultă, cântece pentru capitol |
 | [Studiu](study.md) | Compararea traducerilor, Căutare, Studiu de cuvânt |
 | [Traduceri și manuscrise](manuscripts.md) | Diferențe față de KJV, greacă și ebraică, Istoricul KJV, Targumurile și Talmudul |
 | [Jurnal](journal.md) | Intrări legate de versete, ținute în pas cu aplicații de note Markdown precum [Brainstead](https://brainstead.davies.co.za/) și tipărite ca PDF |
@@ -129,7 +129,7 @@ Aplicația pentru telefon, pentru iPhone, iPad și Android, păstrează acestea 
 - jurnalul: intrările scrise sau modificate pe un telefon sunt salvate aici, în fișierele jurnalului
 - lista de rugăciune
 - planurile de citire, zilele bifate și pașii din Timp de liniște
-- site-urile de meditațiuni pe care le-ați adăugat
+- site-urile de devoționale pe care le-ați adăugat
 - Recente și capitolul la care ați ajuns în fiecare carte
 
 Cântecele de închinare și versetul de încheiere de azi, alese aici, sunt trimise telefonului pentru a fi redate și citite.

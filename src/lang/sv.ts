@@ -74,7 +74,7 @@ const sv: Record<keyof typeof en, Entry> = {
   "An overview by the AI assistant: how the entries relate, and their key themes":
     "En översikt av AI-assistenten: hur inläggen hänger ihop och deras huvudteman",
   Answered: "Besvarad",
-  "Answered {answered} · prayed for since {created}": "Besvarade {answered} · bett för sedan {created}",
+  "Answered {answered} · prayed for since {created}": "Besvarad {answered} · bett för sedan {created}",
   "Any of the words": "Något av orden",
   Apocrypha: "Apokryferna",
   "Apocrypha in {bible}: {books}": "Apokryferna i {bible}: {books}",
@@ -119,7 +119,7 @@ const sv: Record<keyof typeof en, Entry> = {
     "Tillbaka till din standardöversättning, {abbrev} (anges i Inställningar)",
   "Back to {chapter}:{verse}": "Tillbaka till {chapter}:{verse}",
   "Be still": "Var stilla",
-  "Be still, and know that I am God. Psalm 46:10": "Var stilla och vet att jag är Gud. Psaltaren 46:10",
+  "Be still, and know that I am God. Psalm 46:10": "Bli stilla och besinna att jag är Gud. Psaltaren 46:11",
   "Before the KJV": "Före KJV",
   "Behind on a reading plan": "Ligger efter i en läseplan",
   "Behind the words on the Lyrics page, in the artwork's colours.": "Bak orden på sångtextsidan, i omslagsbildens färger.",
@@ -1400,7 +1400,7 @@ const sv: Record<keyof typeof en, Entry> = {
   "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
     "Det hebreiska Gamla testamentet, med bokstäver, vokaler och accenter fastställda av masoreterna. KJV:s Gamla testamente följer det.",
   "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
-    "KJV:s Gamla testamente är översatt från den, via den tryckta rabbinska bibeln. Där KJV:s Gamla testamente skiljer sig från Septuagint eller Vulgate följer det oftast den masoretiska texten.",
+    "KJV:s Gamla testamente är översatt från den, via den tryckta rabbinska bibeln. Där KJV:s Gamla testamente skiljer sig från Septuagint eller Vulgata följer det oftast den masoretiska texten.",
   "copies c. 400–1500": "kopior ca 400–1500",
   "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
     "Det grekiska Nya testamentet så som de flesta bevarade handskrifter återger det. De tryckta grekiska utgåvorna på 1500-talet gjordes efter en handfull sena bysantinska kopior.",
@@ -1410,7 +1410,7 @@ const sv: Record<keyof typeof en, Entry> = {
   "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
     "Västkyrkans latinska bibel i tusen år; översättarna rådfrågade den hela tiden.",
   "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
-    "Översättarna läste den vid sidan av hebreiskan och grekiskan, och många av dess ord nådde KJV genom tidigare engelska biblar. Erasmus använde den för att fylla luckor i sin grekiska text, så några läsarter från Vulgate (de sista verserna i Uppenbarelseboken) finns i KJV.",
+    "Översättarna läste den vid sidan av hebreiskan och grekiskan, och många av dess ord nådde KJV genom tidigare engelska biblar. Erasmus använde den för att fylla luckor i sin grekiska text, så några läsarter från Vulgata (de sista verserna i Uppenbarelseboken) finns i KJV.",
   "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
     "En modern kritisk utgåva av Hieronymus text, inte den klementinska som översättarna kände till (den saknar 1 Joh 5:7 och Apg 8:37).",
   "Greek, c. 250–100 BC": "grekiska, ca 250–100 f.Kr.",
@@ -1473,10 +1473,10 @@ const sv: Record<keyof typeof en, Entry> = {
     "Tidens vanliga tryckta Septuagint, som användes för att jämföra det grekiska Gamla testamentet med det hebreiska.",
   "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
     "Brentons engelska (1844) översätter en text som härstammar från den sixtinska; Rahlfs grekiska (1935) vilar också huvudsakligen på Vaticanus.",
-  "The Vulgate as revised under Pope Clement VIII.": "Vulgate reviderad under påve Clemens VIII.",
+  "The Vulgate as revised under Pope Clement VIII.": "Vulgata reviderad under påve Clemens VIII.",
   "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
-    "Vulgate så som översättarna kände den (1592), och latinet bakom det Nya testamentet från Reims som de också rådfrågade.",
-  "A modern critical edition of the Vulgate, not the Clementine.": "En modern kritisk utgåva av Vulgate, inte den klementinska.",
+    "Vulgata så som översättarna kände den (1592), och latinet bakom det Nya testamentet från Reims som de också rådfrågade.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "En modern kritisk utgåva av Vulgata, inte den klementinska.",
   "English Bibles before it": "Engelska biblar före den",
   "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
     "Regel 1: följ Bishops' Bible, ”så lite ändrad som originalets sanning tillåter”",
@@ -1505,7 +1505,7 @@ const sv: Record<keyof typeof en, Entry> = {
   "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
     "KJV är formellt en revidering av den: översättarnas regler sade att de skulle följa den och ändra den bara där originalet krävde det.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
-    "Det katolska engelska Nya testamentet efter Vulgate; översättarna lånade en del av dess ord.",
+    "Det katolska engelska Nya testamentet efter Vulgata; översättarna lånade en del av dess ord.",
   "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
     "En katolsk rival, men översättarna rådfrågade den och tog en del av dess latinska ord.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Challoners revidering från 1750 av Douay-Rheims.",

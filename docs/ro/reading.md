@@ -5,7 +5,7 @@
 <sub>[Funcții](features.md) › Citire</sub>
 
 <!-- github -->
-**Cuprins:** [Citire](#read) · [Cărți și meditațiuni](#books-and-devotionals) · [Ascultă](#listen) · [Cântece pentru capitol](#songs-for-the-chapter)
+**Cuprins:** [Citire](#read) · [Cărți și devoționale](#books-and-devotionals) · [Ascultă](#listen) · [Cântece pentru capitol](#songs-for-the-chapter)
 <!-- /github -->
 
 ## Citire
@@ -76,9 +76,9 @@ Semnele sunt ascunse în modul concentrare.
 
 Bibliile care le conțin (Douay-Rheims, Vulgatele, Bishops' Bible și Septuagintele) arată o secțiune Apocrife în selectorul de pasaje, între Testamente. Capitolele apocrife sunt marcate cu galben oriunde apar.
 
-## Cărți și meditațiuni
+## Cărți și devoționale
 
-Meniul **Cărți**, lângă selectorul de Biblie, deschide o carte de referință sau o meditațiune. Capitolele sunt pe margine; o meditațiune se deschide la citirea de azi. Într-o carte lungă, tastați în caseta de deasupra capitolelor pentru a le filtra. Aplicația vine cu un raft de cărți ([ghidul Bibliotecii](library.md#built-in-modules) le enumeră). Faceți clic pe o referință biblică dintr-o carte pentru a o deschide.
+Meniul **Cărți**, lângă selectorul de Biblie, deschide o carte de referință sau un devoțional. Capitolele sunt pe margine; un devoțional se deschide la citirea de azi. Într-o carte lungă, tastați în caseta de deasupra capitolelor pentru a le filtra. Aplicația vine cu un raft de cărți ([ghidul Bibliotecii](library.md#built-in-modules) le enumeră). Faceți clic pe o referință biblică dintr-o carte pentru a o deschide.
 
 Paragrafele funcționează ca versetele: faceți clic pe unul pentru a-l evidenția, a-l marca, a adăuga o notă, a asculta de acolo, a întreba despre el sau a-l copia. Pentru a marca tot capitolul, faceți clic pe marcajul de lângă titlul lui.
 
@@ -94,7 +94,7 @@ Pe o hartă din Bible Maps, faceți clic pe punctul sau numele unui loc pentru a
 
 ## Ascultă
 
-**Ascultă** (Spațiu sau ⌘P) citește capitolul cu voce tare, evidențiind fiecare cuvânt, și continuă în capitolul următor. La fel pentru cărți, meditațiuni și intrări de jurnal, iar în Comparare pentru prima coloană. Într-o carte, Ascultă începe la paragraful selectat. Playerul stabilește viteza (0,75× până la 2×) și un cronometru de oprire.
+**Ascultă** (Spațiu sau ⌘P) citește capitolul cu voce tare, evidențiind fiecare cuvânt, și continuă în capitolul următor. La fel pentru cărți, devoționale și intrări de jurnal, iar în Comparare pentru prima coloană. Într-o carte, Ascultă începe la paragraful selectat. Playerul stabilește viteza (0,75× până la 2×) și un cronometru de oprire.
 
 | Taste | Ce face |
 |---|---|
@@ -157,7 +157,7 @@ Dacă o voce pronunță greșit un nume, scrieți-l cum ar trebui rostit în Set
 
 ## Cântece pentru capitol
 
-Butonul ♫ din bara de sus îl pune pe asistentul AI să aleagă cântece de închinare din biblioteca Music, potrivite pentru capitolul pe care îl citiți, în Biblie sau într-o carte ori meditațiune.
+Butonul ♫ din bara de sus îl pune pe asistentul AI să aleagă cântece de închinare din biblioteca Music, potrivite pentru capitolul pe care îl citiți, în Biblie sau într-o carte ori într-un devoțional.
 
 1. Faceți clic pe ♫ și alegeți câte cântece.
 2. Faceți clic pe **Alege cântecele**. O fișă spune despre ce este capitolul și de ce se potrivește fiecare cântec.

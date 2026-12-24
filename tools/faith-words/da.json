@@ -1,0 +1,23 @@
+[
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Vær stille, og se at jeg er Gud. Sl 46,11",
+    "confidence": "high",
+    "reason": "Danish Bibles number it 11. The wording is a paraphrase (published ones say \"Hold inde\" or \"Stop\"), left because the step is about being quiet.",
+    "sources": [
+      {
+        "who": "Danish Bible 1931/33",
+        "url": "https://www.biblegateway.com/passage/?search=Psalm+46&version=DN1933",
+        "quote": "11 Hold inde og kend, at jeg er Gud"
+      },
+      {
+        "who": "Bibelen på hverdagsdansk",
+        "url": "https://www.bibleserver.com/BPH/Salme46",
+        "quote": "11 „Stop,” råber han. „Accepter, at jeg er Gud!"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

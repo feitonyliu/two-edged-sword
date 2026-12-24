@@ -16,7 +16,7 @@ Programu ya kujifunza Biblia kwa macOS na Windows, ya kusoma Biblia, fafanuzi, k
 | [Uchunguzi](study.md) | Kulinganisha tafsiri, Tafuta, Uchunguzi wa Neno |
 | [Tafsiri na miswada](manuscripts.md) | Tofauti na KJV, Kigiriki na Kiebrania, Historia ya KJV, Targumu na Talmud |
 | [Shajara](journal.md) | Maingizo yaliyounganishwa na mistari, yanayolingana na programu za madokezo za Markdown kama [Brainstead](https://brainstead.davies.co.za/), na kuchapishwa kama PDF |
-| [Muda wa Kimya](quiet-time.md) | Mipango ya kusoma, muziki wa ibada, kikumbusho, upau wa menyu |
+| [Wakati wa Utulivu](quiet-time.md) | Mipango ya kusoma, muziki wa ibada, kikumbusho, upau wa menyu |
 | [Sala](prayer.md) | Orodha yako ya sala: makundi, mambo ya sala, sala zilizojibiwa, kuombea yote |
 | [Uliza](ask.md) | Msaidizi wa AI na kile anachotuma |
 | [Maktaba](library.md) | Moduli zako, kuongeza na kuunda zaidi |
@@ -117,7 +117,7 @@ Sehemu za Mipangilio, kwa mpangilio:
 - **[Kusikiliza](app:settings#listening)**: sauti, sauti asilia za nje ya mtandao za kupakua, sauti za Kiebrania, Kigiriki na Kilatini, matamshi, kasi, na wakati wa kusoma kwa sauti: kuangazia kila neno, kuendelea hadi sura au ingizo la shajara linalofuata, kusoma nambari za mistari. Pia picha zinazoonyeshwa wimbo unapocheza, zikiwa na mstari chini ya kila moja na Biblia ulikotoka.
 - **[Shajara](app:settings#journal)**: mahali maingizo yanapohifadhiwa, madokezo kando ya mistari, na ukaguzi wa sarufi.
 - **[Msaidizi wa AI](app:settings#ai-assistant)**: zana zipi zimesakinishwa, modeli chaguo-msingi, kile Uliza inachoweza kusoma na kutuma, kama inapendekeza swali linalofuata, na mazungumzo yako ([Uliza](ask.md)).
-- **[Muda wa Kimya](app:settings#quiet-time)**: kikumbusho cha kila siku, na la kufanya unapobaki nyuma.
+- **[Wakati wa Utulivu](app:settings#quiet-time)**: kikumbusho cha kila siku, na la kufanya unapobaki nyuma.
 - **[Simu na kompyuta kibao](app:settings#phones-and-tablets)**: kuunganisha simu, na vifaa vilivyounganishwa, pamoja na lini kila kimoja kilisawazishwa mara ya mwisho ([Sawazisha na simu yako](#sync-with-your-phone)).
 - Chini kabisa: toleo la programu, leseni yake, **Tovuti** na **Tafuta Sasisho…**.
 
@@ -128,7 +128,7 @@ Programu ya simu, kwa iPhone, iPad na Android, huweka vitu hivi sawa na kwenye k
 - alama za ukurasa na viangazio
 - shajara: maingizo yaliyoandikwa au kubadilishwa kwenye simu huhifadhiwa katika faili zako za shajara hapa
 - orodha ya sala
-- mipango ya kusoma, siku zilizowekwa tiki, na hatua za Muda wa Kimya
+- mipango ya kusoma, siku zilizowekwa tiki, na hatua za Wakati wa Utulivu
 - tovuti za tafakari ulizoongeza
 - Hivi karibuni, na sura uliyofikia katika kila kitabu
 

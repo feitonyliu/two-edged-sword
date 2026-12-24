@@ -1,0 +1,41 @@
+[
+  {
+    "topic": "gospel (Music genre)",
+    "term": "gospel",
+    "confidence": "low",
+    "reason": "The words in brackets are the genre tags the app looks for (src/worship.ts matches Christian, gospel, worship), and the translation says 'the Gospel message'. Left in English, as hi, te and bn do. This rests on what the string means, not on a published source. The 'Music library' string also carries the library change below, so both entries give the same final text.",
+    "sources": []
+  },
+  {
+    "topic": "Devotional",
+    "term": "ಅನುದಿನದ ಧ್ಯಾನ",
+    "confidence": "low",
+    "reason": "No Kannada Protestant page was opened that names a devotional. A Kannada ministry uses ಅನುದಿನದ for its daily prayers, so the phrase reads naturally; keep it in full, since bare ಧ್ಯಾನ is just meditation.",
+    "sources": [
+      {
+        "who": "Manna Ministry, Kannada (title seen in search results)",
+        "url": "https://mannaministry.in/daily-prayer/",
+        "quote": "ಅನುದಿನದ ಪ್ರಾರ್ಥನೆ - Daily Prayer"
+      }
+    ],
+    "keys": [
+      "Devotional"
+    ]
+  },
+  {
+    "topic": "Quiet time",
+    "term": "ಶಾಂತ ಸಮಯ",
+    "confidence": "low",
+    "reason": "The one source found says ಮೌನ ಸಮಯ (silent time). It is a single translated page, and the current word means the same and doesn't mislead.",
+    "sources": [
+      {
+        "who": "GotQuestions, Kannada",
+        "url": "https://www.gotquestions.org/Kannada/Kannada-now-what.html",
+        "quote": "ಕೆಲವು ಜನರು ಇದನ್ನು “ಮೌನ ಸಮಯ” ಎಂದು ಕರೆಯುತ್ತಾರೆ"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  }
+]

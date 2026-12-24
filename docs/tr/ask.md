@@ -48,7 +48,7 @@ Bir kıta hakkındaki soru için uygulama, asistana kütüphanenizin o kıtayla 
 - **Günlüğümü dahil et** (Ayarlar › Yapay zekâ asistanı, başta kapalı) kıta üzerine maddelerinizi ekler.
 - Ona yalnızca kıtanın metnini vermek için **Kütüphanemi ara**'yı (Ayarlar › Yapay zekâ asistanı) kapatın.
 
-Kitaplar ve tefekkürler de aynı şekilde çalışır: asistan kitabın tamamında arama yapabilir.
+Kitaplar ve ruhsal okumalar de aynı şekilde çalışır: asistan kitabın tamamında arama yapabilir.
 
 ## Neler gönderilir
 

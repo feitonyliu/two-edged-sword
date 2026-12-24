@@ -28,7 +28,7 @@ const is: Record<keyof typeof en, Entry> = {
   "A picture whose verse isn't in this Bible is shown without one.": "Mynd sem á vers sem er ekki í þessari Biblíu er birt án þess.",
   "A quiet pause, with a bell at the end": "Rólegt hlé, með bjöllu í lokin",
   "A time to be quiet before God. A bell ends it, and Quiet time goes on.":
-    "Stund til að vera kyrr frammi fyrir Guði. Bjalla lýkur henni, og kyrrðartíminn heldur áfram.",
+    "Stund til að vera kyrr frammi fyrir Guði. Bjalla lýkur henni, og kyrrðarstundin heldur áfram.",
   "A verse or short passage, chosen by the AI assistant to gather up what the day's reading taught.":
     "Vers eða stuttur texti, valinn af gervigreindaraðstoðinni til að draga saman það sem lestur dagsins kenndi.",
   "A verse that gathers up the day": "Vers sem dregur daginn saman",
@@ -118,7 +118,7 @@ const is: Record<keyof typeof en, Entry> = {
   "Back to your default translation, {abbrev} (set in Settings)": "Aftur í sjálfgilda þýðingu, {abbrev} (stillt í Stillingum)",
   "Back to {chapter}:{verse}": "Aftur í {chapter}:{verse}",
   "Be still": "Kyrrð",
-  "Be still, and know that I am God. Psalm 46:10": "Hættið og vitið að ég er Guð. Sálm 46:10",
+  "Be still, and know that I am God. Psalm 46:10": "Hættið og játið að ég er Guð. Sálmur 46:11",
   "Before the KJV": "Fyrir KJV",
   "Behind on a reading plan": "Á eftir í lestraráætlun",
   "Behind the words on the Lyrics page, in the artwork's colours.": "Á bak við orðin á lagatextasíðunni, í litum kápumyndarinnar.",
@@ -311,7 +311,7 @@ const is: Record<keyof typeof en, Entry> = {
   Earlier: "Eldri",
   Either: "Hvort sem er",
   "Elsewhere in {book} {chapter}": "Annars staðar í {book} {chapter}",
-  "End quiet time": "Ljúka kyrrðartíma",
+  "End quiet time": "Ljúka kyrrðarstund",
   English: "enska",
   "English under each word": "Enska undir hverju orði",
   Entries: "Færslur",
@@ -366,7 +366,7 @@ const is: Record<keyof typeof en, Entry> = {
   Finish: "Ljúka",
   "Finish by": "Ljúka fyrir",
   "Finish this walk-through and mark it done": "Ljúka þessari leiðsögn og merkja hana lokna",
-  "Finish today's quiet time (F9)": "Ljúka kyrrðartímanum í dag (F9)",
+  "Finish today's quiet time (F9)": "Ljúka kyrrðarstundinni í dag (F9)",
   Finished: "Lokið",
   Finnish: "finnska",
   "First chapter": "Fyrsti kafli",
@@ -421,7 +421,7 @@ const is: Record<keyof typeof en, Entry> = {
   "Go on": "Halda áfram",
   "Go on to {label} (F9)": "Halda áfram í {label} (F9)",
   "Go through today's Quiet time, without ticking anything off or marking the day read":
-    "Fara í gegnum kyrrðartímann í dag, án þess að haka neitt við eða merkja daginn lesinn",
+    "Fara í gegnum kyrrðarstundina í dag, án þess að haka neitt við eða merkja daginn lesinn",
   "Go to": "Fara í",
   "Go to a book, chapter or verse": "Fara í bók, kafla eða vers",
   "Go to or search": "Fara í eða leita",
@@ -743,7 +743,7 @@ const is: Record<keyof typeof en, Entry> = {
   "Open the Two-edged Sword website": "Opna vefsvæði Two-edged Sword",
   "Open the ⌘K box: go to a passage, a word or a command": "Opna ⌘K-reitinn: farðu í texta, orð eða skipun",
   "Open this commentary's note": "Opna skýringu þessa skýringarrits",
-  "Open today's": "Opna kyrrðartímann í dag",
+  "Open today's": "Opna kyrrðarstundina í dag",
   "Open {name}": "Opna {name}",
   "Open {ref} in the {bible}": "Opna {ref} í {bible}",
   "Open {title}": "Opna {title}",
@@ -778,7 +778,7 @@ const is: Record<keyof typeof en, Entry> = {
   "Play a song in Music and its words show here.": "Spilaðu lag í Music og texti þess birtist hér.",
   "Play songs": "Spila lög",
   "Play songs from Quiet time or Songs for the chapter, and their words show here.":
-    "Spilaðu lög úr kyrrðartíma eða Lög fyrir kaflann, og texti þeirra birtist hér.",
+    "Spilaðu lög úr kyrrðarstund eða Lög fyrir kaflann, og texti þeirra birtist hér.",
   "Play these songs": "Spila þessi lög",
   "Play these songs in Music": "Spila þessi lög í Music",
   "Play today's songs": "Spila lögin í dag",
@@ -824,9 +824,9 @@ const is: Record<keyof typeof en, Entry> = {
   Purple: "Fjólublár",
   "Put this in simpler words": "Setja þetta fram í einfaldari orðum",
   Question: "Spurning",
-  "Quiet time": "Kyrrðartími",
-  "Quiet time done": "Kyrrðartíma lokið",
-  "Quiet time's steps": "Skref kyrrðartímans",
+  "Quiet time": "Kyrrðarstund",
+  "Quiet time done": "Kyrrðarstund lokið",
+  "Quiet time's steps": "Skref kyrrðarstundarinnar",
   Quit: "Hætta",
   Quote: "Tilvitnun",
   Range: "Svæði",
@@ -982,9 +982,9 @@ const is: Record<keyof typeof en, Entry> = {
   Speed: "Hraði",
   "Speed and voice": "Hraði og talsrödd",
   Start: "Byrja",
-  "Start Quiet time": "Hefja kyrrðartíma",
-  "Start Quiet time read with audio": "Hefja kyrrðartíma með upplestri",
-  "Start Quiet time read with audio (⌥↩)": "Hefja kyrrðartíma með upplestri (⌥↩)",
+  "Start Quiet time": "Hefja kyrrðarstund",
+  "Start Quiet time read with audio": "Hefja kyrrðarstund með upplestri",
+  "Start Quiet time read with audio (⌥↩)": "Hefja kyrrðarstund með upplestri (⌥↩)",
   "Start a list": "Hefja lista",
   "Start again": "Byrja aftur",
   "Start from a ready-made order": "Byrja á tilbúinni röð",
@@ -1132,7 +1132,7 @@ const is: Record<keyof typeof en, Entry> = {
   "Today's reading": "Lesningin í dag",
   "Today's reading is done": "Lesningunni í dag er lokið",
   "Today's reading {n}": "Lesning {n} í dag",
-  "Today's readings in Quiet time": "Lesningarnar í dag í kyrrðartíma",
+  "Today's readings in Quiet time": "Lesningarnar í dag í kyrrðarstund",
   "Total time": "Heildartími",
   "Translated “{q}” in the KJV · {total} times": "Þýtt „{q}“ í KJV · {total} sinnum",
   Translation: "Þýðing",
@@ -1141,7 +1141,7 @@ const is: Record<keyof typeof en, Entry> = {
   "Try it now": "Prófaðu núna",
   "Try it with audio": "Prófaðu með hljóði",
   "Try today's Quiet time in this order, without ticking anything off or marking the day read.":
-    "Prófaðu kyrrðartímann í dag í þessari röð, án þess að haka neitt við eða merkja daginn lesinn.",
+    "Prófaðu kyrrðarstundina í dag í þessari röð, án þess að haka neitt við eða merkja daginn lesinn.",
   Tue: "Þri",
   Turkish: "tyrkneska",
   "Two-edged Sword has its own copy of these, and e-Sword X has one. Choose which is read.":
@@ -1403,7 +1403,7 @@ const is: Record<keyof typeof en, Entry> = {
   "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
     "Hebreska Gamla testamentið eins og masóretarnir festu stafi þess, sérhljóða og áherslumerki. Gamla testamenti KJV fylgir því.",
   "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
-    "Gamla testamenti KJV er þýtt úr því, í gegnum prentuðu Rabbinic Bible. Þar sem Gamla testamenti KJV víkur frá Septuagint eða Vulgate fylgir það yfirleitt masóretatextanum.",
+    "Gamla testamenti KJV er þýtt úr því, í gegnum prentuðu Rabbinic Bible. Þar sem Gamla testamenti KJV víkur frá Sjötíumannaþýðingunni eða Vulgata fylgir það yfirleitt masóretatextanum.",
   "copies c. 400–1500": "afrit um 400–1500",
   "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
     "Gríska Nýja testamentið eins og flest varðveitt handrit gefa það. Prentuðu grísku útgáfurnar á 16. öld voru gerðar eftir örfáum síðbýsönskum afritum.",
@@ -1413,9 +1413,9 @@ const is: Record<keyof typeof en, Entry> = {
   "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
     "Latneska Biblía vestrænu kirkjunnar í þúsund ár; þýðendurnir höfðu hana til hliðsjónar allan tímann.",
   "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
-    "Þýðendurnir lásu hana við hlið hebresku og grísku, og mörg orð hennar bárust í KJV með fyrri enskum biblíum. Erasmus notaði hana til að fylla í eyður í grískum texta sínum, svo nokkur lesbrigði úr Vulgate (síðustu vers Opinberunarbókarinnar) eru í KJV.",
+    "Þýðendurnir lásu hana við hlið hebresku og grísku, og mörg orð hennar bárust í KJV með fyrri enskum biblíum. Erasmus notaði hana til að fylla í eyður í grískum texta sínum, svo nokkur lesbrigði úr Vulgata (síðustu vers Opinberunarbókarinnar) eru í KJV.",
   "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
-    "Gagnrýnin nútímaútgáfa af texta Híerónýmusar, ekki Clementine sem þýðendurnir þekktu (hana vantar 1Jóh 5:7 og Post 8:37).",
+    "Gagnrýnin nútímaútgáfa af texta Híerónýmusar, ekki Clementina sem þýðendurnir þekktu (hana vantar 1Jóh 5:7 og Post 8:37).",
   "Greek, c. 250–100 BC": "Gríska, um 250–100 f.Kr.",
   "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
     "Gríska Gamla testamentið, sem postularnir vitna í. Haft til hliðsjónar við erfiða hebreska kafla.",
@@ -1469,15 +1469,15 @@ const is: Record<keyof typeof en, Entry> = {
   "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
     "Höfð til hliðsjónar við Gamla testamentið, einkum latnesk þýðing hennar á erfiðri hebresku; sumt orðalag KJV fylgir merkingu hennar.",
   "Rome, 1587": "Róm, 1587",
-  "The Septuagint printed from Codex Vaticanus.": "Septuagint prentuð eftir Codex Vaticanus.",
+  "The Septuagint printed from Codex Vaticanus.": "Sjötíumannaþýðingin prentuð eftir Codex Vaticanus.",
   "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
-    "Hin prentaða staðal-Septuagint þess tíma, notuð til að bera gríska Gamla testamentið saman við það hebreska.",
+    "Hin prentaða staðalútgáfa Sjötíumannaþýðingarinnar á þeim tíma, notuð til að bera gríska Gamla testamentið saman við það hebreska.",
   "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
     "Enska Brentons (1844) þýðir texta sem er kominn af Sixtine; gríski texti Rahlfs (1935) byggist einnig aðallega á Vaticanus.",
-  "The Vulgate as revised under Pope Clement VIII.": "Vulgate eins og hún var endurskoðuð undir stjórn Klemens VIII páfa.",
+  "The Vulgate as revised under Pope Clement VIII.": "Vulgata eins og hún var endurskoðuð undir stjórn Klemens VIII páfa.",
   "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
-    "Vulgate eins og þýðendurnir þekktu hana (1592), og latínan að baki Rheims New Testament sem þeir höfðu einnig til hliðsjónar.",
-  "A modern critical edition of the Vulgate, not the Clementine.": "Gagnrýnin nútímaútgáfa af Vulgate, ekki Clementine.",
+    "Vulgata eins og þýðendurnir þekktu hana (1592), og latínan að baki Rheims New Testament sem þeir höfðu einnig til hliðsjónar.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Gagnrýnin nútímaútgáfa af Vulgata, ekki Clementina.",
   "English Bibles before it": "Enskar biblíur á undan henni",
   "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
     "Regla 1: fylgja Bishops' Bible, „breyttri eins lítið og sannleikur frumtextans leyfir“",
@@ -1506,7 +1506,7 @@ const is: Record<keyof typeof en, Entry> = {
   "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
     "KJV er formlega endurskoðun hennar: reglur þýðendanna sögðu þeim að fylgja henni og breyta henni aðeins þar sem frumtextinn krafðist þess.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
-    "Kaþólska enska Nýja testamentið úr Vulgate; þýðendurnir fengu nokkur orð að láni úr því.",
+    "Kaþólska enska Nýja testamentið úr Vulgata; þýðendurnir fengu nokkur orð að láni úr því.",
   "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
     "Kaþólskur keppinautur, en þýðendurnir höfðu hana þó til hliðsjónar og tóku upp nokkur orð hennar af latneskum uppruna.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Endurskoðun Challoners frá 1750 á Douay-Rheims.",
@@ -1713,7 +1713,7 @@ const is: Record<keyof typeof en, Entry> = {
   "Delete plan": "Eyða áætlun",
   "Delete “{name}” and its progress?": "Eyða „{name}“ og framvindu hennar?",
   "Download F. B. Meyer's notes in the Library first": "Sæktu skýringar F. B. Meyer í safninu fyrst",
-  "Finished. Well done! Choose a new plan under Quiet time.": "Lokið. Vel gert! Veldu nýja áætlun undir Kyrrðartími.",
+  "Finished. Well done! Choose a new plan under Quiet time.": "Lokið. Vel gert! Veldu nýja áætlun undir Kyrrðarstund.",
   "First other chapter": "Fyrsti aukakafli",
   "Free software under the GNU General Public License, version 3 or later. Its Bibles, commentaries, dictionaries and books are in the public domain.":
     "Frjáls hugbúnaður samkvæmt GNU General Public License, útgáfu 3 eða nýrri. Biblíur hans, skýringarrit, orðabækur og bækur eru almenningseign.",
@@ -1787,7 +1787,7 @@ const is: Record<keyof typeof en, Entry> = {
     "Þessi spjaldtölva er ekki með hebreska talsrödd, svo hebreska og sýrlenska eru lesnar á ensku.",
   "This tablet has no Italian voice, so Latin is read in English.":
     "Þessi spjaldtölva er ekki með ítalska talsrödd, svo latína er lesin á ensku.",
-  "Time for your Quiet Time.": "Tími fyrir kyrrðartímann þinn.",
+  "Time for your Quiet Time.": "Tími fyrir kyrrðarstundina þína.",
   "Today: {reading}": "Í dag: {reading}",
   "Try again": "Reyna aftur",
   "Weekdays only is for plans with an end. The first psalm and other chapter are for Psalm, Proverb and one more.":
@@ -1809,7 +1809,7 @@ const is: Record<keyof typeof en, Entry> = {
   "{n} behind · catch up…": { one: "{n} á eftir · ná upp…", other: "{n} á eftir · ná upp…" },
   "{n} module on this phone.": { one: "{n} eining í þessum síma.", other: "{n} einingar í þessum síma." },
   "{n} module on this tablet.": { one: "{n} eining í þessari spjaldtölvu.", other: "{n} einingar í þessari spjaldtölvu." },
-  "Quiet Time": "Kyrrðartími",
+  "Quiet Time": "Kyrrðarstund",
   "A verse chosen by your computer's AI assistant to gather up the day. Once it has chosen today's and it has synced, it's shown here (and read aloud with audio); until then this step is left out.":
     "Vers sem gervigreindaraðstoð tölvunnar þinnar velur til að draga daginn saman. Þegar hún hefur valið vers dagsins og það hefur verið samstillt birtist það hér (og er lesið upphátt með hljóði); þangað til er þessu skrefi sleppt.",
   "Add a verse, like John 3:16": "Bæta við versi, t.d. John 3:16",
@@ -1820,7 +1820,7 @@ const is: Record<keyof typeof en, Entry> = {
   "Couldn't save the journal: {error}": "Gat ekki vistað dagbókina: {error}",
   "Delete this entry": "Eyða þessari færslu",
   Edit: "Breyta",
-  "End Quiet time": "Ljúka kyrrðartíma",
+  "End Quiet time": "Ljúka kyrrðarstund",
   Entry: "Færsla",
   "Journal entries on {name}": "Dagbókarfærslur um {name}",
   "Journal entry": "Dagbókarfærsla",
@@ -1843,7 +1843,7 @@ const is: Record<keyof typeof en, Entry> = {
   "Songs chosen from your computer's Music library by its AI assistant. Once it has chosen today's and they've synced, they play here in {app}; until then this step is left out.":
     "Lög sem gervigreindaraðstoð tölvunnar þinnar velur úr Music-safni hennar. Þegar hún hefur valið lög dagsins og þau hafa verið samstillt spilast þau hér í {app}; þangað til er þessu skrefi sleppt.",
   "Songs chosen from your computer's Music library by its AI assistant. They play when you go through Quiet time on your computer; here this step is left out.":
-    "Lög sem gervigreindaraðstoð tölvunnar þinnar velur úr Music-safni hennar. Þau spilast þegar þú ferð í gegnum kyrrðartíma á tölvunni þinni; hér er þessu skrefi sleppt.",
+    "Lög sem gervigreindaraðstoð tölvunnar þinnar velur úr Music-safni hennar. Þau spilast þegar þú ferð í gegnum kyrrðarstund á tölvunni þinni; hér er þessu skrefi sleppt.",
   "Starting in {app}…": "Ræsi í {app}…",
   Steps: "Skref",
   Tags: "Merki",

@@ -72,17 +72,17 @@
 | Syriac Peshitta New Testament (1905) | CrossWire |
 | Мердоков и Етериџов енглески превод Пешите Новог завета | CrossWire |
 | Ginsburg's Hebrew Bible (1894) и Ginsburg+ реч по реч | Пројекат Ginsburg Hebrew Bible (Apache-2.0 и GPL-3.0); енглески у Ginsburg+ из WLC+ |
-| Miqra according to the Masorah (MAM): јеврејски Стари завет Алепског кодекса, и MAM+ реч по реч | Јеврејски Викизворник (CC BY-SA); енглески у MAM+ из WLC+ |
+| Miqra according to the Masorah (MAM): хебрејски Стари завет Алепског кодекса, и MAM+ реч по реч | Хебрејски Викизворник (CC BY-SA); енглески у MAM+ из WLC+ |
 | Таргум (арамејски): Онкелос на Тору, Јонатан на Пророке, таргуми Списа | Sefaria: Онкелос из Torat Emet, Mikraot Gedolot, Летописи из Wikisource |
 | Targum Pseudo-Jonathan (арамејски) | Sefaria, из Torat Emet |
 | Targum Pseudo-Jonathan (енглески): Етериџов превод (1862) | Sefaria; један стих из њеног Community Translation (CC0) |
-| Targum+ и Ps-Jon+: арамејски Таргум и Targum Pseudo-Jonathan реч по реч, са Strong-овим бројевима и енглеским. **Само за некомерцијалну употребу** (CC BY-NC) | Енглески и бројеви из WLC+ (STEPBible, CC BY) где се реч поклапа са јеврејском, иначе из Јастровљевог речника (Sefaria-ина дигитализација, CC BY-NC) |
+| Targum+ и Ps-Jon+: арамејски Таргум и Targum Pseudo-Jonathan реч по реч, са Strong-овим бројевима и енглеским. **Само за некомерцијалну употребу** (CC BY-NC) | Енглески и бројеви из WLC+ (STEPBible, CC BY) где се реч поклапа са хебрејском, иначе из Јастровљевог речника (Sefaria-ина дигитализација, CC BY-NC) |
 | LXX-Brenton+: грчка Септуагинта реч по реч, са апокрифима, Strong-овим бројевима и енглеским | GLAUx (CC BY-SA), STEPBible (CC BY) |
 | Vulg-C+: Клементинска Вулгата реч по реч, са Strong-овим бројевима и енглеским. **Само за некомерцијалну употребу** (CC BY-NC-SA) | Stanza-ин означивач, обучен на PROIEL treebank-у (CC BY-NC-SA); Whitaker's WORDS; бројеви из WLC+, Byz+ и LXX-Brenton+ |
 | Peshitta+: сиријска Пешита реч по реч, њен енглески и Strong-ови бројеви из грчког | Byz+ и STEPBible (CC BY), Мердоков и Етериџов превод |
 | Greek NT: Byzantine Majority Text (Byz, 2018) | Робинсон и Пирпонт |
 | Byz+: византијски грчки Нови завет реч по реч | Робинсон и Пирпонт; енглески из STEPBible (CC BY) |
-| Westminster Leningrad Codex (WLC), јеврејски Стари завет, и WLC+ реч по реч | Open Scriptures; енглески у WLC+ из STEPBible (CC BY) |
+| Westminster Leningrad Codex (WLC), хебрејски Стари завет, и WLC+ реч по реч | Open Scriptures; енглески у WLC+ из STEPBible (CC BY) |
 | Webster's Bible са Strong-овим бројевима (Webster+) | eBible.org; бројеви пренети из KJV+ |
 | Berean Standard Bible (BSB), са Христовим речима у црвеном | berean.bible |
 | Berean Standard Bible са Strong-овим бројевима (BSB+) | berean.bible, из њених табела превода |
@@ -176,7 +176,7 @@
 
 - Greek NT INT+ (e-Sword): најбољи појединачни алат за грчки текст иза KJV-а и савремених превода.
 - Greek NT TR+ и WH+ (e-Sword): још два грчка текста са Strong-овим бројевима и граматиком.
-- Greek OT+ и Hebrew OT+ (e-Sword): Стари завет на грчком и јеврејском, са Strong-овим бројевима.
+- Greek OT+ и Hebrew OT+ (e-Sword): Стари завет на грчком и хебрејском, са Strong-овим бројевима.
 
 **Коментари**
 

@@ -1,0 +1,23 @@
+[
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Vær stille, og kjenn at jeg er Gud. Salme 46:11",
+    "confidence": "high",
+    "reason": "Already numbered as Norwegian Bibles do; the wording is a paraphrase, not a published one.",
+    "sources": [
+      {
+        "who": "Norwegian Bible 1930",
+        "url": "https://www.biblegateway.com/passage/?search=Psalm+46&version=DNB1930",
+        "quote": "11 Hold op og kjenn at jeg er Gud!"
+      },
+      {
+        "who": "Norwegian Bible on DailyVerses",
+        "url": "https://dailyverses.net/nb/salmene/46/11",
+        "quote": "Hold opp! Kjenn at jeg er Gud."
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

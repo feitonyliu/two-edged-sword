@@ -1,0 +1,87 @@
+[
+  {
+    "topic": "Prayer point",
+    "term": "ஜெபக்குறிப்பு",
+    "confidence": "high",
+    "reason": "Tamil evangelical and Assemblies of God pages call items to pray for ஜெபக்குறிப்பு / ஜெபக் குறிப்புகள்; no source was found using ஜெபப் பொருள், which can also read as 'the meaning of prayer'.",
+    "sources": [
+      {
+        "who": "Sathiya Vasanam (Back to the Bible India), daily prayer page",
+        "url": "https://sathiyavasanam.in/?cat=6",
+        "quote": "இன்றைய ஜெபக்குறிப்பு"
+      },
+      {
+        "who": "Nesarin Thottam AG (Assemblies of God)",
+        "url": "https://nesarin.blogspot.com/2015/09/blog-post_12.html",
+        "quote": "ஆண்களுக்கான ஜெபக் குறிப்புகள்"
+      },
+      {
+        "who": "Tamil Vetham blog, prayer points for churches (page title)",
+        "url": "http://tamilvetham1.blogspot.com/2014/07/blog-post_9546.html",
+        "quote": "சபைகளுக்கு தினமும் ஜெபிக்க விசேஷ ஜெப குறிப்புகள்"
+      }
+    ],
+    "keys": [
+      "Prayer point"
+    ]
+  },
+  {
+    "topic": "Apocrypha",
+    "term": "தள்ளுபடி ஆகமங்கள்",
+    "confidence": "high",
+    "reason": "Tamil Protestants have their own established name for these books, 'the rejected books'; the transliteration was found in no Tamil source.",
+    "sources": [
+      {
+        "who": "Nesarin Thottam AG (Assemblies of God)",
+        "url": "https://nesarin.blogspot.com/2019/03/blog-post_30.html",
+        "quote": "14 புத்தகங்கள் தள்ளுபடி ஆகமங்கள் ( APOCRYPHAL BOOKS) என்று அழைக்கப்படுகின்றன"
+      },
+      {
+        "who": "Sathiya Vasanam (Back to the Bible India)",
+        "url": "https://sathiyavasanam.in/?p=52065",
+        "quote": "தள்ளுபடியாகம நூல்கள்"
+      },
+      {
+        "who": "Charles MSK, Bible introduction (blog)",
+        "url": "https://charlesmsk.blogspot.com/2017/08/blog-post_84.html",
+        "quote": "தள்ளுபடி ஆகமங்கள் (THE APOCRYPHAL BOOKS)"
+      }
+    ],
+    "keys": [
+      "Apocrypha"
+    ]
+  },
+  {
+    "topic": "gospel (Music genre)",
+    "term": "gospel",
+    "confidence": "low",
+    "reason": "The words in brackets are the genre tags the app looks for (src/worship.ts matches Christian, gospel, worship), and the translation says 'the Gospel message'. Left in English, as hi, te and bn do. This rests on what the string means, not on a published source.",
+    "sources": []
+  },
+  {
+    "topic": "Pray through",
+    "term": "ஜெபப் பட்டியல் வழியாக ஜெபி",
+    "confidence": "low",
+    "reason": "No source shows a set phrase for this. The label is understandable, and the longer string already says 'pray for each one'.",
+    "sources": [],
+    "keys": [
+      "Pray through"
+    ]
+  },
+  {
+    "topic": "Quiet time",
+    "term": "அமைதியான நேரம்",
+    "confidence": "medium",
+    "reason": "One evangelical article uses both தியான நேரம் and அமைதியான நேரம் for Quiet Time, so the current word is recognised.",
+    "sources": [
+      {
+        "who": "Bible-Based Hope, Tamil (How To Have A Meaningful Quiet Time With The Lord)",
+        "url": "https://tamil.biblebasedhope.com/%E0%AE%95%E0%AE%B0%E0%AF%8D%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%B0%E0%AF%81%E0%AE%9F%E0%AE%A9%E0%AF%8D-%E0%AE%85%E0%AE%B0%E0%AF%8D%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AF%81%E0%AE%B3%E0%AF%8D%E0%AE%B3/",
+        "quote": "ஒருவர் ஏன் அமைதியான நேரத்தைக் கடைப்பிடிக்க வேண்டும்?"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  }
+]

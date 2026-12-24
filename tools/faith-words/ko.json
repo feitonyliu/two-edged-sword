@@ -1,0 +1,41 @@
+[
+  {
+    "topic": "Quiet time",
+    "term": "경건의 시간",
+    "confidence": "high",
+    "reason": "경건의 시간 is the name used in the main discipleship course and by GotQuestions; 큐티(QT) is just as well known and means the same, but 경건의 시간 reads clearly in a sentence and needs no abbreviation. The literal 고요한 시간 was not found as a name for it. \"{n} minute of quiet\" (the silent step) keeps 고요한.",
+    "sources": [
+      {
+        "who": "GotQuestions Korean",
+        "url": "https://www.gotquestions.org/Korean/Korean-quiet-time.html",
+        "quote": "경건의 시간은 그리스도인의 일상의 중요한 부분입니다"
+      },
+      {
+        "who": "국제제자훈련원 (DMI, discipleship training)",
+        "url": "https://www.disciplen.com/View.asp?BID=295&PageNo=18",
+        "quote": "제자훈련 1권 3과 경건의 시간을 진행할때"
+      },
+      {
+        "who": "Duranno, 생명의 삶 (shows 큐티/QT is the other common name)",
+        "url": "https://apps.apple.com/KR/app/id443357676",
+        "quote": "한국 교회의 말씀 묵상을 이끌어 온 대표적인 QT지입니다"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "The blessing closes",
+    "term": "마무리 축복",
+    "confidence": "medium",
+    "reason": "축도 names the benediction an ordained pastor pronounces at the end of a service; 축복 is the general word for a blessing. The one source that explains the rule is a general blog citing the Presbyterian constitutions, so medium.",
+    "sources": [
+      {
+        "who": "FoxCG blog citing the 통합 and 합동 constitutions (not a church site)",
+        "url": "https://foxcg.com/blessing-in-the-lords-name/",
+        "quote": "주일 공예배 마지막 축도는 안수받은 목사만 합니다"
+      }
+    ]
+  }
+]

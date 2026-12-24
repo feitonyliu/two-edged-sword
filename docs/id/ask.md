@@ -2,7 +2,7 @@
 
 # Tanya
 
-Tanya menjawab pertanyaan tentang apa pun yang sedang Anda lihat: bacaan Alkitab, kata, hasil pencarian, entri jurnal, atau buku. Jawabannya diambil dari komentar, leksikon, dan kamus Anda sendiri, dan sumbernya disebutkan.
+Tanya menjawab pertanyaan tentang apa pun yang sedang Anda lihat: bacaan Alkitab, kata, hasil pencarian, entri jurnal, atau buku. Jawabannya diambil dari tafsiran, leksikon, dan kamus Anda sendiri, dan sumbernya disebutkan.
 
 - Chat tetap tersimpan di komputer Anda: temukan di bawah **Terbaru** di panel Tanya mana pun. Membuka salah satunya membawa Anda kembali ke tempat chat itu dimulai.
 - **Tambahkan ke jurnal**, di bawah jawaban, menyimpannya sebagai entri jurnal baru.
@@ -41,7 +41,7 @@ Lalu masuk: `claude`, `agy`, `codex login`, atau `copilot` (ketik `/login`). Ter
 
 ## Jawaban dari pustaka Anda
 
-Untuk pertanyaan tentang suatu bacaan, aplikasi memberikan kepada asisten bahan dari pustaka Anda tentang bacaan itu: komentar, bacaan itu dalam setiap Alkitab, entri leksikon, kamus, perbedaan dari KJV, dan buku referensi yang mengutip ayat-ayatnya.
+Untuk pertanyaan tentang suatu bacaan, aplikasi memberikan kepada asisten bahan dari pustaka Anda tentang bacaan itu: tafsiran, bacaan itu dalam setiap Alkitab, entri leksikon, kamus, perbedaan dari KJV, dan buku referensi yang mengutip ayat-ayatnya.
 
 - Asisten memutuskan apa yang dibutuhkannya. Pertanyaan singkat langsung dijawab; "apa perbedaan pendapat para penafsir?" membuatnya membaca dan membandingkan mereka.
 - Asisten diminta menyebutkan sumber untuk setiap poin, dan memberi tahu jika pustaka Anda tidak memiliki apa pun.
@@ -54,6 +54,6 @@ Buku dan renungan bekerja dengan cara yang sama: asisten dapat mencari di seluru
 
 Pertanyaan pertama dikirim bersama apa yang sedang Anda lihat, seperti bacaan Alkitab atau entri jurnal yang terbuka. Setelah itu, hanya yang dipilih asisten untuk dibaca yang dikirim.
 
-- **Teks berlisensi**: matikan di Pengaturan › Asisten AI, maka tidak ada teks modul berhak cipta yang dikirim. Alkitab berlisensi diganti dengan Alkitab domain publik, dan komentar, kamus, serta buku berlisensi tidak disertakan.
+- **Teks berlisensi**: matikan di Pengaturan › Asisten AI, maka tidak ada teks modul berhak cipta yang dikirim. Alkitab berlisensi diganti dengan Alkitab domain publik, dan tafsiran, kamus, serta buku berlisensi tidak disertakan.
 - Setiap alat AI hanya diizinkan membaca dan mencari. Tidak satu pun dapat mengubah file.
 - Setiap alat menyimpan riwayat pertanyaan Anda sendiri, sama seperti saat Anda memakainya sendiri.

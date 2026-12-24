@@ -1,0 +1,23 @@
+[
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Wees stil, en weet dat Ik God ben. Psalm 46:11",
+    "confidence": "high",
+    "reason": "Dutch Bibles number it 11. No Bible opened has exactly \"Wees stil\"; the wording is left because the step is about being quiet.",
+    "sources": [
+      {
+        "who": "Statenvertaling",
+        "url": "https://www.statenvertaling.net/bijbel/psal/46.html",
+        "quote": "11 Laat af, en weet, dat Ik God ben"
+      },
+      {
+        "who": "Herziene Statenvertaling",
+        "url": "https://dailyverses.net/nl/psalmen/46/11",
+        "quote": "Geef het op en weet dat Ik God ben"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

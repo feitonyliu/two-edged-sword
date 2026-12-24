@@ -1,8 +1,8 @@
 <!-- source: quiet-time.md babb0549f410 -->
 
-# Czas wyciszenia
+# Cichy czas
 
-<sub>[Funkcje](features.md) › Czas wyciszenia</sub>
+<sub>[Funkcje](features.md) › Cichy czas</sub>
 
 <!-- github -->
 **Spis treści:** [Plany](#plans) · [Kroki](#steps) · [Muzyka uwielbienia](#worship-music) · [Modlitwa](#prayer) · [Werset kończący](#closing-verse) · [Ulubiony fragment](#favourite-passage) · [Codzienne przypomnienie](#daily-reminder) · [Pasek menu](#menu-bar)
@@ -46,7 +46,7 @@ Gdy opuścisz dni, plan pokazuje, o ile czytań jesteś do tyłu. Kliknij to alb
 - **Nadrób**: zachowaj daty i czytaj opuszczone dni razem z dzisiejszym.
 - **Pomiń je**: oznacz opuszczone czytania jako pominięte. Zostają w kalendarzu, by przeczytać je w dowolnym momencie.
 
-**Zawsze tak rób** ustawia Twój wybór jako domyślny. Zmienisz go w Ustawienia › Czas wyciszenia › **Gdy się spóźniam**. Plan „Psalm, Przysłów i jeszcze jeden” nigdy nie ma zaległości.
+**Zawsze tak rób** ustawia Twój wybór jako domyślny. Zmienisz go w Ustawienia › Cichy czas › **Gdy się spóźniam**. Plan „Psalm, Przysłów i jeszcze jeden” nigdy nie ma zaległości.
 
 ### Rozważania online
 
@@ -58,7 +58,7 @@ Gdy opuścisz dni, plan pokazuje, o ile czytań jesteś do tyłu. Kliknij to alb
 
 ## Kroki
 
-Strona planu wymienia kroki czasu wyciszenia w kolejności, w jakiej następują. Możesz dodać dowolny krok, ile razy chcesz, w dowolnej kolejności.
+Strona planu wymienia kroki cichego czasu w kolejności, w jakiej następują. Możesz dodać dowolny krok, ile razy chcesz, w dowolnej kolejności.
 
 | Krok | Co robi |
 |---|---|
@@ -75,13 +75,13 @@ Strona planu wymienia kroki czasu wyciszenia w kolejności, w jakiej następują
 - Kosz przy kroku go usuwa.
 - Kliknij krok, aby zmienić go w panelu obok listy: ile pieśni, które czytanie, które rozważanie, który fragment, jak długa cisza.
 - **Zacznij od…** zastępuje kroki gotową kolejnością.
-- **Łączny czas** pod krokami to przybliżony czas trwania czasu wyciszenia.
+- **Łączny czas** pod krokami to przybliżony czas trwania cichego czasu.
 - Krok Czytanie może być jedną częścią dnia, więc pieśni lub modlitwa mogą przypaść między czytaniami. Części, których nie ma żaden krok Czytanie, są czytane po ostatnim z nich.
 - Uwielbienie i Werset kończący wybierają z dzisiejszego czytania: bez kroku Czytanie informują o tym.
 - Modlitwa jest pomijana, dopóki Twoja lista modlitewna jest pusta.
 - Kroki są przechowywane razem z planem i synchronizowane z nim do aplikacji na telefon.
 
-**Wypróbuj teraz** pod krokami uruchamia dzisiejszy czas wyciszenia bez oznaczania czegokolwiek jako przeczytanego. **Wypróbuj z audio** robi to samo, czytając na głos.
+**Wypróbuj teraz** pod krokami uruchamia dzisiejszy cichy czas bez oznaczania czegokolwiek jako przeczytanego. **Wypróbuj z audio** robi to samo, czytając na głos.
 
 ## Muzyka uwielbienia
 
@@ -90,10 +90,10 @@ Dodaj krok **Uwielbienie** do [kroków](#steps) planu. Asystent AI wybiera pieś
 - Każdy krok Uwielbienie ma własną liczbę pieśni, od 1 do 5, i odtwarza inne pieśni.
 - **Rodzaj pieśni** wybiera pieśni chwały (żywe), pieśni uwielbienia (wolniejsze i spokojniejsze) albo jedne i drugie.
 - Wybierane są tylko pieśni z gatunkiem Christian, Gospel, Worship, Praise, Religious, Inspirational, CCM lub Messianic.
-- Pieśń odtworzona w czasie wyciszenia nie zostanie wybrana ponownie przez 14 dni.
+- Pieśń odtworzona w cichym czasie nie zostanie wybrana ponownie przez 14 dni.
 - Podczas kroku Uwielbienie Spacja lub F8 wstrzymuje pieśni, a F9 przechodzi do następnej.
 - Podczas odtwarzania pieśni jej tytuł i przycisk pauzy są na górnym pasku na każdym ekranie.
-- Zsynchronizowany telefon lub tablet odtwarza te same pieśni we własnym czasie wyciszenia, gdy zostaną tu wybrane. iPhone lub iPad odtwarza je w aplikacji Muzyka; urządzenie z Androidem w Apple Music.
+- Zsynchronizowany telefon lub tablet odtwarza te same pieśni we własnym cichym czasie, gdy zostaną tu wybrane. iPhone lub iPad odtwarza je w aplikacji Muzyka; urządzenie z Androidem w Apple Music.
 <!-- mac -->
 - Nie są wybierane pieśni, których Muzyka nie może odtworzyć: te, których Apple Music już nie ma, i te odznaczone w Muzyce.
 <!-- /mac -->
@@ -106,7 +106,7 @@ Podczas odtwarzania pieśni ich słowa pojawiają się w kolumnie czytania. Tytu
 - Gdy tekst ma znaczniki czasu, śpiewany wiersz jest podświetlony i pozostaje widoczny.
 - Pieśń bez tekstu dostaje w zamian łagodnie płonące płomienie, poruszające się w tempie pieśni.
 - Obok słów pojawiają się i znikają blade obrazy, każdy z wersetem. Ustawienia › Słuchanie › **Podczas odtwarzania pieśni** wyłącza je lub ich wersety; **Wersety z** wybiera Biblię.
-- Pasek czasu wyciszenia pokazuje, jaka część pieśni już minęła.
+- Pasek cichego czasu pokazuje, jaka część pieśni już minęła.
 - ⌘. to tryb skupienia: pieśń na całe okno. Esc go opuszcza.
 - **Tekst pieśni** na pasku przywraca słowa, jeśli przeszedłeś gdzie indziej.
 <!-- mac -->
@@ -122,7 +122,7 @@ Za pierwszym razem macOS zapyta, czy aplikacja może sterować Muzyką.
 
 ## Modlitwa
 
-Dodaj krok **Modlitwa** do [kroków](#steps) planu, aby codziennie modlić się po kolei według swojej [listy modlitewnej](prayer.md): jedna intencja naraz, z przyciskami **Dalej**, **Wstecz** i **Wysłuchane**. **Dalej** na końcu kontynuuje czas wyciszenia.
+Dodaj krok **Modlitwa** do [kroków](#steps) planu, aby codziennie modlić się po kolei według swojej [listy modlitewnej](prayer.md): jedna intencja naraz, z przyciskami **Dalej**, **Wstecz** i **Wysłuchane**. **Dalej** na końcu kontynuuje cichy czas.
 
 ## Werset kończący
 
@@ -130,7 +130,7 @@ Dodaj krok **Werset kończący** do [kroków](#steps) planu. To werset lub krót
 
 - Fragment otwiera się w czytniku Biblii, podświetlony, z kartą, która mówi, jak podsumowuje dzień.
 - Z audio jest czytany na głos po odliczaniu. **Czytaj teraz** pomija czekanie.
-- Jako ostatni krok pozostaje otwarty po zakończeniu, a **Zakończ** kończy czas wyciszenia.
+- Jako ostatni krok pozostaje otwarty po zakończeniu, a **Zakończ** kończy cichy czas.
 - Bez asystenta AI na zakończenie pojawia się błogosławieństwo z Księgi Liczb 6,24–26.
 - Zsynchronizowany telefon lub tablet pokazuje ten sam werset kończący.
 
@@ -139,11 +139,11 @@ Dodaj krok **Werset kończący** do [kroków](#steps) planu. To werset lub krót
 Twój własny fragment, np. Przysłów 3,5–6, czytany każdego dnia. Dodaj krok **Ulubiony fragment** do [kroków](#steps) planu, w dowolnym miejscu.
 
 - Wpisz fragment i kliknij **Zmień**.
-- Jako ostatni krok pozostaje otwarty po zakończeniu, a **Zakończ** kończy czas wyciszenia.
+- Jako ostatni krok pozostaje otwarty po zakończeniu, a **Zakończ** kończy cichy czas.
 
 ## Codzienne przypomnienie
 
-Włącz je w Ustawienia › Czas wyciszenia. O wybranej godzinie, jeśli jeszcze nie czytałeś, wysyła powiadomienie z dzisiejszymi czytaniami.
+Włącz je w Ustawienia › Cichy czas. O wybranej godzinie, jeśli jeszcze nie czytałeś, wysyła powiadomienie z dzisiejszymi czytaniami.
 
 <!-- mac -->
 Po włączeniu od razu wysyła jedno powiadomienie, aby macOS poprosił Cię o zgodę na powiadomienia. Jeśli żadne nie dochodzą, zezwól na nie aplikacji Two-edged Sword w Ustawienia systemowe › Powiadomienia.
@@ -157,7 +157,7 @@ Zamknięcie okna zostawia aplikację w <!-- mac -->pasku menu<!-- /mac --><!-- g
 
 - Dzisiejsze czytanie, plan i postęp w nim. Pokazuje, gdy dzisiejsze czytanie jest skończone.
 - **Seria dni**, **W tym tygodniu** i **Plan**: dni czytania z rzędu, dni czytania z ostatnich siedmiu i postęp planu. Kliknij dowolne z nich, aby otworzyć Plany.
-- **Rozpocznij czas wyciszenia** (↩). Przycisk z głośnikiem obok (⌥↩) uruchamia go z czytaniem na głos. Gdy dzisiejsze czytanie jest skończone, przycisk ma napis **Zobacz plan**, a bez planu **Wybierz plan**.
+- **Rozpocznij cichy czas** (↩). Przycisk z głośnikiem obok (⌥↩) uruchamia go z czytaniem na głos. Gdy dzisiejsze czytanie jest skończone, przycisk ma napis **Zobacz plan**, a bez planu **Wybierz plan**.
 - **Kontynuuj czytanie** od miejsca, w którym skończyłeś (⌘R), **Nowy wpis w dzienniku** (⌘J) i **Szukaj w Biblii** (⌘F).
 - **Codzienne przypomnienie**, aby je włączyć lub wyłączyć.
 - **Otwieraj przy logowaniu**, aby uruchamiać aplikację w pasku menu po zalogowaniu.

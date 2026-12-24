@@ -29,7 +29,7 @@ const pl: Record<keyof typeof en, Entry> = {
     "Obraz, którego wersetu nie ma w tym przekładzie, jest pokazywany bez wersetu.",
   "A quiet pause, with a bell at the end": "Chwila ciszy, na koniec dzwonek",
   "A time to be quiet before God. A bell ends it, and Quiet time goes on.":
-    "Czas ciszy przed Bogiem. Dzwonek go kończy, a czas wyciszenia trwa dalej.",
+    "Czas ciszy przed Bogiem. Dzwonek go kończy, a cichy czas trwa dalej.",
   "A verse or short passage, chosen by the AI assistant to gather up what the day's reading taught.":
     "Werset lub krótki fragment wybrany przez asystenta AI, który zbiera to, czego nauczyło dzisiejsze czytanie.",
   "A verse that gathers up the day": "Werset, który zbiera cały dzień",
@@ -312,7 +312,7 @@ const pl: Record<keyof typeof en, Entry> = {
   Earlier: "Wcześniejsze",
   Either: "Dowolna",
   "Elsewhere in {book} {chapter}": "Gdzie indziej w {book} {chapter}",
-  "End quiet time": "Zakończ czas wyciszenia",
+  "End quiet time": "Zakończ cichy czas",
   English: "angielski",
   "English under each word": "Angielski pod każdym słowem",
   Entries: "Wpisy",
@@ -372,7 +372,7 @@ const pl: Record<keyof typeof en, Entry> = {
   Finish: "Zakończ",
   "Finish by": "Zakończ do",
   "Finish this walk-through and mark it done": "Zakończ ten przewodnik i oznacz go jako ukończony",
-  "Finish today's quiet time (F9)": "Zakończ dzisiejszy czas wyciszenia (F9)",
+  "Finish today's quiet time (F9)": "Zakończ dzisiejszy cichy czas (F9)",
   Finished: "Zakończony",
   Finnish: "fiński",
   "First chapter": "Pierwszy rozdział",
@@ -428,7 +428,7 @@ const pl: Record<keyof typeof en, Entry> = {
   "Go on": "Dalej",
   "Go on to {label} (F9)": "Przejdź do: {label} (F9)",
   "Go through today's Quiet time, without ticking anything off or marking the day read":
-    "Przejdź dzisiejszy czas wyciszenia, bez odhaczania czegokolwiek ani oznaczania dnia jako przeczytanego",
+    "Przejdź dzisiejszy cichy czas, bez odhaczania czegokolwiek ani oznaczania dnia jako przeczytanego",
   "Go to": "Przejdź do",
   "Go to a book, chapter or verse": "Przejdź do księgi, rozdziału lub wersetu",
   "Go to or search": "Przejdź albo szukaj",
@@ -790,7 +790,7 @@ const pl: Record<keyof typeof en, Entry> = {
   "Play a song in Music and its words show here.": "Odtwórz pieśń w aplikacji Muzyka, a jej tekst pojawi się tutaj.",
   "Play songs": "Odtwórz pieśni",
   "Play songs from Quiet time or Songs for the chapter, and their words show here.":
-    "Odtwarzaj pieśni z „Czasu wyciszenia” albo „Pieśni do rozdziału”, a ich teksty pojawią się tutaj.",
+    "Odtwarzaj pieśni z „Cichego czasu” albo „Pieśni do rozdziału”, a ich teksty pojawią się tutaj.",
   "Play these songs": "Odtwórz te pieśni",
   "Play these songs in Music": "Odtwórz te pieśni w aplikacji Muzyka",
   "Play today's songs": "Odtwórz dzisiejsze pieśni",
@@ -841,9 +841,9 @@ const pl: Record<keyof typeof en, Entry> = {
   Purple: "fioletowy",
   "Put this in simpler words": "Przełóż to prostszymi słowami",
   Question: "Pytanie",
-  "Quiet time": "Czas wyciszenia",
-  "Quiet time done": "Czas wyciszenia zakończony",
-  "Quiet time's steps": "Kroki czasu wyciszenia",
+  "Quiet time": "Cichy czas",
+  "Quiet time done": "Cichy czas zakończony",
+  "Quiet time's steps": "Kroki cichego czasu",
   Quit: "Zakończ",
   Quote: "Cytat",
   Range: "Zakres",
@@ -1000,9 +1000,9 @@ const pl: Record<keyof typeof en, Entry> = {
   Speed: "Prędkość",
   "Speed and voice": "Prędkość i głos",
   Start: "Rozpocznij",
-  "Start Quiet time": "Rozpocznij czas wyciszenia",
-  "Start Quiet time read with audio": "Rozpocznij czas wyciszenia z odczytywaniem na głos",
-  "Start Quiet time read with audio (⌥↩)": "Rozpocznij czas wyciszenia z odczytywaniem na głos (⌥↩)",
+  "Start Quiet time": "Rozpocznij cichy czas",
+  "Start Quiet time read with audio": "Rozpocznij cichy czas z odczytywaniem na głos",
+  "Start Quiet time read with audio (⌥↩)": "Rozpocznij cichy czas z odczytywaniem na głos (⌥↩)",
   "Start a list": "Zacznij listę",
   "Start again": "Zacznij od nowa",
   "Start from a ready-made order": "Zacznij od gotowej kolejności",
@@ -1159,7 +1159,7 @@ const pl: Record<keyof typeof en, Entry> = {
   "Today's reading": "Dzisiejsze czytanie",
   "Today's reading is done": "Dzisiejsze czytanie zakończone",
   "Today's reading {n}": "Dzisiejsze czytanie {n}",
-  "Today's readings in Quiet time": "Dzisiejsze czytania w Czasie wyciszenia",
+  "Today's readings in Quiet time": "Dzisiejsze czytania w Cichym czasie",
   "Total time": "Łączny czas",
   "Translated “{q}” in the KJV · {total} times": "KJV tłumaczy to jako „{q}” · {total} razy",
   Translation: "Przekład",
@@ -1168,7 +1168,7 @@ const pl: Record<keyof typeof en, Entry> = {
   "Try it now": "Wypróbuj teraz",
   "Try it with audio": "Wypróbuj z audio",
   "Try today's Quiet time in this order, without ticking anything off or marking the day read.":
-    "Wypróbuj dzisiejszy czas wyciszenia w tej kolejności, bez odhaczania czegokolwiek ani oznaczania dnia jako przeczytanego.",
+    "Wypróbuj dzisiejszy cichy czas w tej kolejności, bez odhaczania czegokolwiek ani oznaczania dnia jako przeczytanego.",
   Tue: "wt",
   Turkish: "turecki",
   "Two-edged Sword has its own copy of these, and e-Sword X has one. Choose which is read.":
@@ -1826,7 +1826,7 @@ const pl: Record<keyof typeof en, Entry> = {
   "Delete plan": "Usuń plan",
   "Delete “{name}” and its progress?": "Usunąć „{name}” wraz z postępem?",
   "Download F. B. Meyer's notes in the Library first": "Najpierw pobierz notatki F. B. Meyera w Bibliotece",
-  "Finished. Well done! Choose a new plan under Quiet time.": "Ukończono. Brawo! Wybierz nowy plan w czasie wyciszenia.",
+  "Finished. Well done! Choose a new plan under Quiet time.": "Ukończono. Brawo! Wybierz nowy plan w cichym czasie.",
   "First other chapter": "Pierwszy inny rozdział",
   "Free software under the GNU General Public License, version 3 or later. Its Bibles, commentaries, dictionaries and books are in the public domain.":
     "Wolne oprogramowanie na licencji GNU General Public License w wersji 3 lub nowszej. Jego Biblie, komentarze, słowniki i książki należą do domeny publicznej.",
@@ -1904,7 +1904,7 @@ const pl: Record<keyof typeof en, Entry> = {
     "Ten tablet nie ma głosu hebrajskiego, więc hebrajski i syryjski są czytane po angielsku.",
   "This tablet has no Italian voice, so Latin is read in English.":
     "Ten tablet nie ma głosu włoskiego, więc łacina jest czytana po angielsku.",
-  "Time for your Quiet Time.": "Pora na Twój czas wyciszenia.",
+  "Time for your Quiet Time.": "Pora na Twój cichy czas.",
   "Today: {reading}": "Dziś: {reading}",
   "Try again": "Spróbuj ponownie",
   "Weekdays only is for plans with an end. The first psalm and other chapter are for Psalm, Proverb and one more.":
@@ -1947,7 +1947,7 @@ const pl: Record<keyof typeof en, Entry> = {
     many: "{n} modułów w tym tablecie.",
     other: "{n} modułu w tym tablecie.",
   },
-  "Quiet Time": "Czas wyciszenia",
+  "Quiet Time": "Cichy czas",
   "A verse chosen by your computer's AI assistant to gather up the day. Once it has chosen today's and it has synced, it's shown here (and read aloud with audio); until then this step is left out.":
     "Werset wybrany przez asystenta AI na Twoim komputerze, który zbiera cały dzień. Gdy wybierze dzisiejszy i zostanie on zsynchronizowany, pojawi się tutaj (i zostanie odczytany na głos przy czytaniu z audio); do tego czasu ten krok jest pomijany.",
   "Add a verse, like John 3:16": "Dodaj werset, np. John 3:16",
@@ -1958,7 +1958,7 @@ const pl: Record<keyof typeof en, Entry> = {
   "Couldn't save the journal: {error}": "Nie udało się zapisać dziennika: {error}",
   "Delete this entry": "Usuń ten wpis",
   Edit: "Edytuj",
-  "End Quiet time": "Zakończ czas wyciszenia",
+  "End Quiet time": "Zakończ cichy czas",
   Entry: "Wpis",
   "Journal entries on {name}": "Wpisy w dzienniku o {name}",
   "Journal entry": "Wpis w dzienniku",
@@ -1981,7 +1981,7 @@ const pl: Record<keyof typeof en, Entry> = {
   "Songs chosen from your computer's Music library by its AI assistant. Once it has chosen today's and they've synced, they play here in {app}; until then this step is left out.":
     "Pieśni wybrane z biblioteki Muzyki na Twoim komputerze przez jego asystenta AI. Gdy wybierze dzisiejsze i zostaną zsynchronizowane, będą odtwarzane tutaj w {app}; do tego czasu ten krok jest pomijany.",
   "Songs chosen from your computer's Music library by its AI assistant. They play when you go through Quiet time on your computer; here this step is left out.":
-    "Pieśni wybrane z biblioteki Muzyki na Twoim komputerze przez jego asystenta AI. Są odtwarzane, gdy przechodzisz czas wyciszenia na komputerze; tutaj ten krok jest pomijany.",
+    "Pieśni wybrane z biblioteki Muzyki na Twoim komputerze przez jego asystenta AI. Są odtwarzane, gdy przechodzisz cichy czas na komputerze; tutaj ten krok jest pomijany.",
   "Starting in {app}…": "Uruchamianie w {app}…",
   Steps: "Kroki",
   Tags: "Tagi",

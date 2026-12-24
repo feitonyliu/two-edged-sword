@@ -123,7 +123,7 @@ const de: Record<keyof typeof en, Entry> = {
     "Zurück zu Ihrer Standardübersetzung {abbrev} (in den Einstellungen festgelegt)",
   "Back to {chapter}:{verse}": "Zurück zu {chapter}:{verse}",
   "Be still": "Stille werden",
-  "Be still, and know that I am God. Psalm 46:10": "Seid still und erkennt, dass ich Gott bin. Psalm 46:10",
+  "Be still, and know that I am God. Psalm 46:10": "Seid still und erkennt, dass ich Gott bin. Psalm 46:11",
   "Before the KJV": "Vor der KJV",
   "Behind on a reading plan": "Bei einem Leseplan im Rückstand",
   "Behind the words on the Lyrics page, in the artwork's colours.": "Hinter den Worten auf der Liedtextseite, in den Farben des Covers.",

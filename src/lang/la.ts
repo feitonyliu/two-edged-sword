@@ -118,7 +118,7 @@ const la: Record<keyof typeof en, Entry> = {
   "Back to your default translation, {abbrev} (set in Settings)": "Redi ad versionem tuam praefixam, {abbrev} (constitutum in Optionibus)",
   "Back to {chapter}:{verse}": "Redi ad {chapter}:{verse}",
   "Be still": "Quiesce",
-  "Be still, and know that I am God. Psalm 46:10": "Quiescite et videte quoniam ego sum Deus. Ps 46:10",
+  "Be still, and know that I am God. Psalm 46:10": "Vacate et videte quoniam ego sum Deus. Ps 45:11",
   "Before the KJV": "Ante KJV",
   "Behind on a reading plan": "Retro in ratione legendi",
   "Behind the words on the Lyrics page, in the artwork's colours.": "Post verba in pagina Canticorum, coloribus imaginis.",
@@ -1399,7 +1399,7 @@ const la: Record<keyof typeof en, Entry> = {
   "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
     "Testamentum Vetus Hebraicum, ut Masoretae litteras, vocales accentusque eius constituerunt. Testamentum Vetus KJV eum sequitur.",
   "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
-    "Testamentum Vetus KJV ex eo translatum est, per Rabbinic Bible impressam. Ubi Testamentum Vetus KJV a Septuagint vel Vulgate discrepat, plerumque textum Masoreticum sequitur.",
+    "Testamentum Vetus KJV ex eo translatum est, per Rabbinic Bible impressam. Ubi Testamentum Vetus KJV a Septuaginta vel Vulgata discrepat, plerumque textum Masoreticum sequitur.",
   "copies c. 400–1500": "exempla c. 400–1500",
   "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
     "Testamentum Novum Graecum, ut plurimi codices superstites id praebent. Editiones Graecae impressae saeculi sexti decimi ex paucis exemplis Byzantinis serioribus factae sunt.",
@@ -1409,9 +1409,9 @@ const la: Record<keyof typeof en, Entry> = {
   "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
     "Biblia Latina ecclesiae occidentalis per mille annos; interpretes eam per totum opus consuluerunt.",
   "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
-    "Interpretes eam una cum Hebraeo et Graeco legerunt, et multa eius verba per Biblia Anglica priora ad KJV pervenerunt. Erasmus ea usus est ad lacunas textus sui Graeci supplendas, itaque paucae lectiones Vulgate (ultimi versus Apocalypsis) in KJV inveniuntur.",
+    "Interpretes eam una cum Hebraeo et Graeco legerunt, et multa eius verba per Biblia Anglica priora ad KJV pervenerunt. Erasmus ea usus est ad lacunas textus sui Graeci supplendas, itaque paucae lectiones Vulgatae (ultimi versus Apocalypsis) in KJV inveniuntur.",
   "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
-    "Editio critica recens textus Hieronymiani, non Clementine quam interpretes noverunt (ei desunt 1 Ioannis 5:7 et Actuum 8:37).",
+    "Editio critica recens textus Hieronymiani, non Clementina quam interpretes noverunt (ei desunt 1 Ioannis 5:7 et Actuum 8:37).",
   "Greek, c. 250–100 BC": "Graece, c. 250–100 a.C.n.",
   "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
     "Testamentum Vetus Graecum, ab apostolis citatum. Ad loca Hebraica difficilia consultum.",
@@ -1466,15 +1466,15 @@ const la: Record<keyof typeof en, Entry> = {
   "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
     "Ad Testamentum Vetus consulta, praesertim eius Latinum Hebraei difficilis; quaedam KJV verba sensum eius sequuntur.",
   "Rome, 1587": "Roma, 1587",
-  "The Septuagint printed from Codex Vaticanus.": "Septuagint ex Codice Vaticano impressa.",
+  "The Septuagint printed from Codex Vaticanus.": "Septuaginta ex Codice Vaticano impressa.",
   "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
-    "Septuagint impressa illius aetatis communis, ad Testamentum Vetus Graecum cum Hebraeo comparandum adhibita.",
+    "Septuaginta impressa illius aetatis communis, ad Testamentum Vetus Graecum cum Hebraeo comparandum adhibita.",
   "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
     "Anglice Brentonis (1844) textum ex Sixtine oriundum vertit; Graece Rahlfsii (1935) quoque maxime Vaticano innititur.",
-  "The Vulgate as revised under Pope Clement VIII.": "Vulgate ut sub Clemente VIII papa recensita est.",
+  "The Vulgate as revised under Pope Clement VIII.": "Vulgata ut sub Clemente VIII papa recensita est.",
   "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
-    "Vulgate ut interpretes eam noverunt (1592), et Latinum quod subest Rheims New Testament quod etiam consuluerunt.",
-  "A modern critical edition of the Vulgate, not the Clementine.": "Editio critica recens Vulgate, non Clementine.",
+    "Vulgata ut interpretes eam noverunt (1592), et Latinum quod subest Rheims New Testament quod etiam consuluerunt.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Editio critica recens Vulgatae, non Clementinae.",
   "English Bibles before it": "Biblia Anglica priora",
   "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
     "Regula 1: Bishops' Bible sequi, «quam minime mutatam quantum veritas originalis permittat»",
@@ -1503,7 +1503,7 @@ const la: Record<keyof typeof en, Entry> = {
   "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
     "KJV formaliter eius recensio est: regulae interpretum eam sequi iubebant et mutare solum ubi originale id requireret.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
-    "Testamentum Novum Anglicum Catholicum ex Vulgate; interpretes quaedam eius verba mutuati sunt.",
+    "Testamentum Novum Anglicum Catholicum ex Vulgata; interpretes quaedam eius verba mutuati sunt.",
   "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
     "Aemula Catholica, tamen interpretes eam consuluerunt et quaedam verba ex Latino derivata sumpserunt.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Recensio Challoner anni 1750 Douay-Rheims.",

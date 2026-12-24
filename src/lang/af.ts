@@ -119,7 +119,7 @@ const af: Record<keyof typeof en, Entry> = {
   "Back to your default translation, {abbrev} (set in Settings)": "Terug na jou standaardvertaling, {abbrev} (ingestel in Instellings)",
   "Back to {chapter}:{verse}": "Terug na {chapter}:{verse}",
   "Be still": "Wees stil",
-  "Be still, and know that I am God. Psalm 46:10": "Wees stil, en weet dat Ek God is. Psalm 46:10",
+  "Be still, and know that I am God. Psalm 46:10": "Wees stil, en weet dat Ek God is. Psalm 46:11",
   "Before the KJV": "Voor die KJV",
   "Behind on a reading plan": "Agter op 'n leesplan",
   "Behind the words on the Lyrics page, in the artwork's colours.": "Agter die woorde op die Liedtekspagina, in die kunswerk se kleure.",

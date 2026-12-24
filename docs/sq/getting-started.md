@@ -11,7 +11,7 @@ Aplikacioni i ofron këto udhëzime sa herë që hapet, derisa të shënoni **Mo
 [Mësimet](https://two-edged-sword.davies.co.za/tutorials/) në faqen e internetit ndjekin pesë detyra të vërteta nga fillimi në fund, me një figurë për çdo hap.
 
 <!-- github -->
-**Përmbajtja:** [Fillo këtu](#start-here) · [Lexo Biblën](#read-the-bible) · [Studio një varg](#study-a-verse) · [Greqishtja dhe hebraishtja](#greek-and-hebrew) · [Krahaso përkthimet](#compare-translations) · [Kërko](#search) · [Nxjerrjet në pah, faqeruesit dhe shënimet](#highlights-bookmarks-and-notes) · [Dëgjo](#listen) · [Librat, meditimet dhe hartat](#books-devotionals-and-maps) · [Mbaj një ditar](#keep-a-journal) · [Koha e heshtjes](#quiet-time) · [Muzika e adhurimit](#worship-music) · [Lutja](#prayer) · [Pyet për Shkrimin](#ask-about-scripture) · [Përkthimet dhe dorëshkrimet](#translations-and-manuscripts) · [Shto module](#add-modules) · [Bëje tëndin](#make-it-yours)
+**Përmbajtja:** [Fillo këtu](#start-here) · [Lexo Biblën](#read-the-bible) · [Studio një varg](#study-a-verse) · [Greqishtja dhe hebraishtja](#greek-and-hebrew) · [Krahaso përkthimet](#compare-translations) · [Kërko](#search) · [Nxjerrjet në pah, faqeruesit dhe shënimet](#highlights-bookmarks-and-notes) · [Dëgjo](#listen) · [Librat, meditimet dhe hartat](#books-devotionals-and-maps) · [Mbaj një ditar](#keep-a-journal) · [Koha e qetë](#quiet-time) · [Muzika e adhurimit](#worship-music) · [Lutja](#prayer) · [Pyet për Shkrimin](#ask-about-scripture) · [Përkthimet dhe dorëshkrimet](#translations-and-manuscripts) · [Shto module](#add-modules) · [Bëje tëndin](#make-it-yours)
 <!-- /github -->
 
 ## Fillo këtu
@@ -39,7 +39,7 @@ Nuk ka asgjë për të lejuar: aplikacioni nuk kërkon leje.
 
 ### Lëvizni midis ekraneve
 
-Shiriti anësor ka nëntë ekranet, ⌘1 deri ⌘9: [Lexo](app:read), [Krahaso](app:compare), [Kërko](app:search), [Studim fjale](app:word), [Ditari](app:journal), [Koha e heshtjes](app:plans), [Lutja](app:prayer), [Biblioteka](app:library) dhe [Historia e KJV](app:history).
+Shiriti anësor ka nëntë ekranet, ⌘1 deri ⌘9: [Lexo](app:read), [Krahaso](app:compare), [Kërko](app:search), [Studim fjale](app:word), [Ditari](app:journal), [Koha e qetë](app:plans), [Lutja](app:prayer), [Biblioteka](app:library) dhe [Historia e KJV](app:history).
 
 Poshtë tyre janë faqeruesit tuaj dhe kapitujt e fundit.
 
@@ -191,31 +191,31 @@ Shënimet tuaja për Shkrimin, të lidhura me vargjet për të cilat flasin. Më
 
 Hyrjet janë skedarë Markdown te Documents › Two-edged Sword, ndaj mund t'i përdorë edhe një aplikacion shënimesh.
 
-## Koha e heshtjes
+## Koha e qetë
 
-Një plan leximi i përditshëm, i lexuar ose i dëgjuar. Më shumë te [Koha e heshtjes](quiet-time.md).
+Një plan leximi i përditshëm, i lexuar ose i dëgjuar. Më shumë te [Koha e qetë](quiet-time.md).
 
 ### Zgjidhni një plan
 
-[Hap Kohën e heshtjes](app:plans)
+[Hap Kohën e qetë](app:plans)
 
 Zgjidhni një plan, si Bibla në një vit, ose **Krijo një plan…** tuajin.
 
-### Rregulloni Kohën tuaj të heshtjes
+### Rregulloni Kohën tuaj të qetë
 
 **Shto një hap** shton lutje, këngë adhurimi, një lexim, një meditim, një varg mbylljeje, një pjesë të preferuar ose një pushim për të qenë i qetë. Tërhiqni një hap për ta zhvendosur.
 
 ### Lexoni çdo ditë
 
-**Lexo** kalon nëpër hapat; **Lexo me audio** i lexon me zë. Cilësimet › Koha e heshtjes mund t'jua kujtojnë çdo ditë.
+**Lexo** kalon nëpër hapat; **Lexo me audio** i lexon me zë. Cilësimet › Koha e qetë mund t'jua kujtojnë çdo ditë.
 
 ## Muzika e adhurimit
 
 Këngë nga muzika juaj, të zgjedhura që t'i përshtaten asaj që po lexoni. Më shumë te [Muzika e adhurimit](quiet-time.md#worship-music).
 
-### Adhurimi në Kohën e heshtjes
+### Adhurimi në Kohën e qetë
 
-Shtoni një hap **Adhurimi** te Koha e heshtjes. Asistenti AI zgjedh këngë që u përshtaten leximeve të ditës, dhe fjalët e tyre shfaqen në ekran ndërsa luhen.
+Shtoni një hap **Adhurimi** te Koha e qetë. Asistenti AI zgjedh këngë që u përshtaten leximeve të ditës, dhe fjalët e tyre shfaqen në ekran ndërsa luhen.
 
 <!-- mac -->
 Këngët luhen në Apple Music nga biblioteka juaj.

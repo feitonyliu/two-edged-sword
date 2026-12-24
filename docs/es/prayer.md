@@ -50,4 +50,4 @@ Marca el círculo junto a un motivo cuando haya sido respondido. Pasa a **Respon
 - **Respondido** marca el motivo como respondido y sigue.
 - **Terminar**, en el último motivo, acaba la lista. Luego **Empezar de nuevo** vuelve al primer motivo, y **Cerrar** cierra.
 
-Para orar por toda tu lista en el Tiempo a solas, añade un paso **Oración** a los [pasos](quiet-time.md#steps) de un plan.
+Para orar por toda tu lista en el Tiempo a solas con Dios, añade un paso **Oración** a los [pasos](quiet-time.md#steps) de un plan.

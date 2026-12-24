@@ -123,7 +123,7 @@ const it: Record<keyof typeof en, Entry> = {
     "Torna alla tua traduzione predefinita, {abbrev} (impostata in Impostazioni)",
   "Back to {chapter}:{verse}": "Torna a {chapter}:{verse}",
   "Be still": "Resta in silenzio",
-  "Be still, and know that I am God. Psalm 46:10": "Fermatevi e sappiate che io sono Dio. Salmo 46,10",
+  "Be still, and know that I am God. Psalm 46:10": "Fermatevi e riconoscete che io sono Dio. Salmo 46,10",
   "Before the KJV": "Prima della KJV",
   "Behind on a reading plan": "Indietro con un piano di lettura",
   "Behind the words on the Lyrics page, in the artwork's colours.": "Dietro le parole nella pagina dei testi, nei colori dell'immagine.",
@@ -1427,7 +1427,7 @@ const it: Record<keyof typeof en, Entry> = {
   "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
     "L'Antico Testamento ebraico come i masoreti ne fissarono le lettere, le vocali e gli accenti. L'Antico Testamento della KJV lo segue.",
   "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
-    "L'Antico Testamento della KJV è tradotto da questo testo, attraverso la Rabbinic Bible a stampa. Dove l'Antico Testamento della KJV differisce dalla Septuagint o dalla Vulgate, di solito segue il testo masoretico.",
+    "L'Antico Testamento della KJV è tradotto da questo testo, attraverso la Rabbinic Bible a stampa. Dove l'Antico Testamento della KJV differisce dalla Septuagint o dalla Vulgata, di solito segue il testo masoretico.",
   "copies c. 400–1500": "copie ca. 400–1500",
   "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
     "Il Nuovo Testamento greco come lo tramandano la maggior parte dei manoscritti conservati. Le edizioni greche a stampa del Cinquecento furono fatte su una manciata di copie bizantine tarde.",
@@ -1437,7 +1437,7 @@ const it: Record<keyof typeof en, Entry> = {
   "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
     "La Bibbia latina della Chiesa d'Occidente per mille anni; i traduttori la consultarono di continuo.",
   "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
-    "I traduttori la leggevano accanto all'ebraico e al greco, e molte sue parole giunsero alla KJV attraverso le precedenti Bibbie inglesi. Erasmo la usò per colmare lacune nel suo greco, così alcune lezioni della Vulgate (gli ultimi versetti dell'Apocalisse) sono nella KJV.",
+    "I traduttori la leggevano accanto all'ebraico e al greco, e molte sue parole giunsero alla KJV attraverso le precedenti Bibbie inglesi. Erasmo la usò per colmare lacune nel suo greco, così alcune lezioni della Vulgata (gli ultimi versetti dell'Apocalisse) sono nella KJV.",
   "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
     "Un'edizione critica moderna del testo di Girolamo, non la Clementine che i traduttori conoscevano (manca di 1 Giovanni 5:7 e Atti 8:37).",
   "Greek, c. 250–100 BC": "Greco, ca. 250–100 a.C.",
@@ -1498,10 +1498,10 @@ const it: Record<keyof typeof en, Entry> = {
     "La Septuagint a stampa di riferimento dell'epoca, usata per confrontare l'Antico Testamento greco con l'ebraico.",
   "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
     "L'inglese di Brenton (1844) traduce un testo discendente dalla Sixtine; anche il greco di Rahlfs (1935) poggia soprattutto sul Vaticanus.",
-  "The Vulgate as revised under Pope Clement VIII.": "La Vulgate rivista sotto papa Clemente VIII.",
+  "The Vulgate as revised under Pope Clement VIII.": "La Vulgata rivista sotto papa Clemente VIII.",
   "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
-    "La Vulgate come la conoscevano i traduttori (1592), e il latino alla base del Rheims New Testament, che consultarono anch'essi.",
-  "A modern critical edition of the Vulgate, not the Clementine.": "Un'edizione critica moderna della Vulgate, non la Clementine.",
+    "La Vulgata come la conoscevano i traduttori (1592), e il latino alla base del Rheims New Testament, che consultarono anch'essi.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "Un'edizione critica moderna della Vulgata, non la Clementine.",
   "English Bibles before it": "Le Bibbie inglesi precedenti",
   "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
     "Regola 1: seguire la Bishops' Bible, «alterata il meno possibile, compatibilmente con la verità dell'originale»",
@@ -1530,7 +1530,7 @@ const it: Record<keyof typeof en, Entry> = {
   "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
     "La KJV ne è formalmente una revisione: le regole dei traduttori dicevano di seguirla e di modificarla solo dove l'originale lo richiedeva.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
-    "Il Nuovo Testamento inglese cattolico dalla Vulgate; i traduttori ne presero in prestito alcune parole.",
+    "Il Nuovo Testamento inglese cattolico dalla Vulgata; i traduttori ne presero in prestito alcune parole.",
   "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
     "Una rivale cattolica, eppure i traduttori la consultarono e ne presero alcune parole di derivazione latina.",
   "Challoner's 1750 revision of the Douay-Rheims.": "La revisione di Challoner (1750) della Douay-Rheims.",

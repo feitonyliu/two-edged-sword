@@ -22,12 +22,12 @@ const syc: Record<keyof typeof en, Entry> = {
   "A Greek or Hebrew word: its meaning and every use": "ܡܠܬܐ ܝܘܢܝܬܐ ܐܘ ܥܒܪܝܬܐ: ܣܘܟܠܗ̇ ܘܟܠ ܚܫܚܬܗ̇",
   "A note (optional)": "ܥܘܗܕܢܐ (ܐܢ ܨܒܝܬ)",
   "A notification at this time if today's reading isn't done. The app keeps running in the menu bar after its window is closed; it can't remind you once you quit it.":
-    "ܡܘܕܥܢܘܬܐ ܒܗܢܐ ܥܕܢܐ ܐܢ ܩܪܝܢܐ ܕܝܘܡܢܐ ܠܐ ܫܠܡ. ܡܦܠܚܢܘܬܐ ܡܐܡܢܐ ܠܡܦܠܚ ܒܣܪܛܐ ܕܪ̈ܫܝܡܬܐ ܒܬܪ ܕܟܘܬܬܗ̇ ܡܬܬܚܕܐ؛ ܠܐ ܡܫܟܚܐ ܕܬܥܗܕܟ ܡܐ ܕܦܩܬ ܡܢܗ̇.",
+    "ܡܘܕܥܢܘܬܐ ܒܗܢܐ ܥܕܢܐ ܐܢ ܩܪܝܢܐ ܕܝܘܡܢܐ ܠܐ ܫܠܡ. ܡܦܠܚܢܘܬܐ ܡܬܐܡܢܐ ܠܡܦܠܚ ܒܣܪܛܐ ܕܪ̈ܫܝܡܬܐ ܒܬܪ ܕܟܘܬܬܗ̇ ܡܬܬܚܕܐ؛ ܠܐ ܡܫܟܚܐ ܕܬܥܗܕܟ ܡܐ ܕܦܩܬ ܡܢܗ̇.",
   "A notification at this time if today's reading isn't done. The app keeps running in the notification area after its window is closed; it can't remind you once you quit it.":
-    "ܡܘܕܥܢܘܬܐ ܒܗܢܐ ܥܕܢܐ ܐܢ ܩܪܝܢܐ ܕܝܘܡܢܐ ܠܐ ܫܠܡ. ܡܦܠܚܢܘܬܐ ܡܐܡܢܐ ܠܡܦܠܚ ܒܕܘܟܬܐ ܕܡܘܕܥ̈ܢܘܬܐ ܒܬܪ ܕܟܘܬܬܗ̇ ܡܬܬܚܕܐ؛ ܠܐ ܡܫܟܚܐ ܕܬܥܗܕܟ ܡܐ ܕܦܩܬ ܡܢܗ̇.",
+    "ܡܘܕܥܢܘܬܐ ܒܗܢܐ ܥܕܢܐ ܐܢ ܩܪܝܢܐ ܕܝܘܡܢܐ ܠܐ ܫܠܡ. ܡܦܠܚܢܘܬܐ ܡܬܐܡܢܐ ܠܡܦܠܚ ܒܕܘܟܬܐ ܕܡܘܕܥ̈ܢܘܬܐ ܒܬܪ ܕܟܘܬܬܗ̇ ܡܬܬܚܕܐ؛ ܠܐ ܡܫܟܚܐ ܕܬܥܗܕܟ ܡܐ ܕܦܩܬ ܡܢܗ̇.",
   "A picture whose verse isn't in this Bible is shown without one.": "ܨܘܪܬܐ ܕܦܣܘܩܗ̇ ܠܝܬܘܗܝ ܒܗܢܐ ܟܬܒܐ ܩܕܝܫܐ ܡܬܚܙܝܐ ܕܠܐ ܦܣܘܩܐ.",
   "A quiet pause, with a bell at the end": "ܫܠܝܐ ܕܫܬܩܐ، ܥܡ ܢܩܘܫܐ ܒܫܘܠܡܗ",
-  "A time to be quiet before God. A bell ends it, and Quiet time goes on.": "ܥܕܢܐ ܠܡܫܬܩ ܩܕܡ ܐܠܗܐ. ܢܩܘܫܐ ܡܫܠܡ ܠܗ، ܘܙܒܢܐ ܕܫܠܝܐ ܡܐܡܢ.",
+  "A time to be quiet before God. A bell ends it, and Quiet time goes on.": "ܥܕܢܐ ܠܡܫܬܩ ܩܕܡ ܐܠܗܐ. ܢܩܘܫܐ ܡܫܠܡ ܠܗ، ܘܙܒܢܐ ܕܫܠܝܐ ܡܬܐܡܢ.",
   "A verse or short passage, chosen by the AI assistant to gather up what the day's reading taught.":
     "ܦܣܘܩܐ ܐܘ ܡܢܬܐ ܙܥܘܪܬܐ، ܓܒܝܐ ܡܢ ܡܥܕܪܢܐ ܕܗܘܢܐ ܐܘܡܢܝܐ ܠܡܟܢܫ ܡܐ ܕܐܠܦ ܩܪܝܢܐ ܕܝܘܡܢܐ.",
   "A verse that gathers up the day": "ܦܣܘܩܐ ܕܟܢܫ ܝܘܡܐ",
@@ -701,7 +701,7 @@ const syc: Record<keyof typeof en, Entry> = {
   Oct: "ܬܫܪܝ ܐ",
   Odia: "ܐܘܕܝܐ",
   Off: "ܒܛܝܠ",
-  "Off. Reading carries on until you stop it.": "ܒܛܝܠ. ܩܪܝܢܐ ܡܐܡܢ ܥܕܡܐ ܕܬܫܠܐ ܠܗ.",
+  "Off. Reading carries on until you stop it.": "ܒܛܝܠ. ܩܪܝܢܐ ܡܬܐܡܢ ܥܕܡܐ ܕܬܫܠܐ ܠܗ.",
   "Old Testament": "ܕܝܬܩܐ ܥܬܝܩܬܐ",
   "Old Testament · click a bar to list its verses": "ܕܝܬܩܐ ܥܬܝܩܬܐ · ܢܩܘܫ ܥܠ ܥܡܘܕܐ ܠܡܚܙܐ ܦܣܘ̈ܩܘܗܝ",
   "Oldest first": "ܥܬܝ̈ܩܬܐ ܠܘܩܕܡ",
@@ -1045,10 +1045,11 @@ const syc: Record<keyof typeof en, Entry> = {
   "The Greek and Hebrew words the KJV most often translates “{word}”:": "ܡ̈ܠܐ ܝܘܢ̈ܝܬܐ ܘܥܒܪ̈ܝܬܐ ܕKJV ܝܬܝܪ ܡܬܪܓܡ “{word}”:",
   "The address must start with https://": "ܡܘܢܥܐ ܘܠܐ ܕܢܫܪܐ ܒhttps://",
   "The assistant is writing the overview…": "ܡܥܕܪܢܐ ܟܬܒ ܚܙܘܐ ܟܠܢܝܐ…",
-  "The blessing closes: no AI assistant is set up to choose a verse.": "ܒܘܪܟܬܐ ܡܫܬܠܡܐ: ܠܐ ܐܬܛܝܒ ܡܥܕܪܢܐ ܕܗܘܢܐ ܐܘܡܢܝܐ ܠܡܓܒܐ ܦܣܘܩܐ.",
-  "The blessing closes: the assistant's choice couldn't be read.": "ܒܘܪܟܬܐ ܡܫܬܠܡܐ: ܓܒܝܬܐ ܕܡܥܕܪܢܐ ܠܐ ܐܬܩܪܝܬ.",
-  "The blessing closes: {error}": "ܒܘܪܟܬܐ ܡܫܬܠܡܐ: {error}",
-  "The blessing closes: {ref} isn't in this Bible.": "ܒܘܪܟܬܐ ܡܫܬܠܡܐ: {ref} ܠܝܬܘܗܝ ܒܗܢܐ ܟܬܒܐ ܩܕܝܫܐ.",
+  "The blessing closes: no AI assistant is set up to choose a verse.":
+    "ܒܘܪܟܬܐ ܡܫܠܡܐ ܠܙܒܢܐ ܕܫܠܝܐ: ܠܐ ܐܬܛܝܒ ܡܥܕܪܢܐ ܕܗܘܢܐ ܐܘܡܢܝܐ ܠܡܓܒܐ ܦܣܘܩܐ.",
+  "The blessing closes: the assistant's choice couldn't be read.": "ܒܘܪܟܬܐ ܡܫܠܡܐ ܠܙܒܢܐ ܕܫܠܝܐ: ܓܒܝܬܐ ܕܡܥܕܪܢܐ ܠܐ ܐܬܩܪܝܬ.",
+  "The blessing closes: {error}": "ܒܘܪܟܬܐ ܡܫܠܡܐ ܠܙܒܢܐ ܕܫܠܝܐ: {error}",
+  "The blessing closes: {ref} isn't in this Bible.": "ܒܘܪܟܬܐ ܡܫܠܡܐ ܠܙܒܢܐ ܕܫܠܝܐ: {ref} ܠܝܬܘܗܝ ܒܗܢܐ ܟܬܒܐ ܩܕܝܫܐ.",
   "The computer couldn't read its journal, so nothing was synced.": "ܡܚܫܒܢܐ ܠܐ ܐܫܟܚ ܠܡܩܪܐ ܟܬܒܐ ܕܝܘܡܬܗ، ܘܡܛܠ ܗܢܐ ܡܕܡ ܠܐ ܐܫܬܘܝ.",
   "The computer couldn't read its saved data, so nothing was synced.": "ܡܚܫܒܢܐ ܠܐ ܐܫܟܚ ܠܡܩܪܐ ܝܕ̈ܥܬܐ ܢܛܝܪ̈ܬܐ ܕܝܠܗ، ܘܡܛܠ ܗܢܐ ܡܕܡ ܠܐ ܐܫܬܘܝ.",
   "The computer couldn't read its sync records, so nothing was synced.": "ܡܚܫܒܢܐ ܠܐ ܐܫܟܚ ܠܡܩܪܐ ܪ̈ܫܘܡܐ ܕܫܘܝܘܬܗ، ܘܡܛܠ ܗܢܐ ܡܕܡ ܠܐ ܐܫܬܘܝ.",
@@ -1097,7 +1098,7 @@ const syc: Record<keyof typeof en, Entry> = {
   "This is the first step": "ܗܢܐ ܗܘ ܕܪܓܐ ܩܕܡܝܐ",
   "This week": "ܗܢܐ ܫܒܘܥܐ",
   "Three chapters a day. Proverbs follows the date. Psalms and the other chapter carry on in order and start again at the beginning when they run out.":
-    "ܬܠܬܐ ܨܚܚ̈ܐ ܒܝܘܡܐ. ܡܬ̈ܠܐ ܐܙܠܝܢ ܠܦܘܬ ܝܘܡܐ ܕܝܪܚܐ. ܡܙܡ̈ܘܪܐ ܘܨܚܚܐ ܐܚܪܢܐ ܡܐܡܢܝܢ ܒܛܟܣܐ ܘܡܫܪܝܢ ܬܘܒ ܡܢ ܪܝܫ ܡܐ ܕܫܠܡܘ.",
+    "ܬܠܬܐ ܨܚܚ̈ܐ ܒܝܘܡܐ. ܡܬ̈ܠܐ ܐܙܠܝܢ ܠܦܘܬ ܝܘܡܐ ܕܝܪܚܐ. ܡܙܡ̈ܘܪܐ ܘܨܚܚܐ ܐܚܪܢܐ ܡܬܐܡܢܝܢ ܒܛܟܣܐ ܘܡܫܪܝܢ ܬܘܒ ܡܢ ܪܝܫ ܡܐ ܕܫܠܡܘ.",
   "Through the Bible": "ܒܟܠܗ ܟܬܒܐ ܩܕܝܫܐ",
   Thu: "ܚܡܫ",
   "Tick a point when God answers it. It comes here, with the day, to look back on.":
@@ -1483,7 +1484,7 @@ const syc: Record<keyof typeof en, Entry> = {
   "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
     "KJV ܒܡܠܬܐ ܗܝ ܬܘܩܢܐ ܕܝܠܗ: ܢܡܘܣܐ ܕܡܬܪܓܡܢܐ ܐܡܪܘ ܠܗܘܢ ܕܢܐܙܠܘܢ ܒܬܪܗ ܘܠܐ ܢܫܢܘܢ ܐܠܐ ܒܐܬܪܐ ܕܩܕܡܝܬܐ ܒܥܝܐ.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
-    "ܕܝܬܩܐ ܚܕܬܐ ܐܢܓܠܝܬܐ ܩܬܘܠܝܩܝܬܐ ܡܢ Vulgate، ܡܬܪܓܡܢܐ ܐܣܬܥܠܘ ܡܢܗ ܡܠܐ.",
+    "ܕܝܬܩܐ ܚܕܬܐ ܐܢܓܠܝܬܐ ܩܬܘܠܝܩܝܬܐ ܡܢ Vulgate، ܡܬܪ̈ܓܡܢܐ ܢܣܒܘ ܡܢ ܡ̈ܠܝܗ̇.",
   "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
     "ܚܪܝܦܐ ܩܬܘܠܝܩܝܐ، ܐܠܐ ܡܬܪܓܡܢܐ ܒܚܪܘ ܒܗ ܘܢܣܒܘ ܡܢܗ ܡܠܐ ܕܠܛܝܢܝܐ.",
   "Challoner's 1750 revision of the Douay-Rheims.": "ܬܘܩܢܐ ܕChalloner ܕܫܢܬ 1750 ܕDouay-Rheims.",

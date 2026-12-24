@@ -1,0 +1,50 @@
+[
+  {
+    "topic": "Quiet time",
+    "term": "Tiempo a solas con Dios",
+    "confidence": "high",
+    "reason": "Sources name God when they name the practice, and GotQuestions also uses \"a solas\" for parents and children, so the bare phrase is open to misreading (above all in the reminder). GotQuestions does have one page titled just \"tiempo a solas\". The Be still step's minutes become \"en silencio\", since they are a pause, not the whole Quiet time.",
+    "sources": [
+      {
+        "who": "GotQuestions, Spanish",
+        "url": "https://www.gotquestions.org/espanol/solo-con-Dios.html",
+        "quote": "¿Por qué es importante pasar tiempo a solas con Dios?"
+      },
+      {
+        "who": "Bibliaon, Spanish",
+        "url": "https://www.bibliaon.com/es/versiculos_para_devocional_a_solas_con_dios/",
+        "quote": "El devocional, o tiempo a solas con Dios, es un momento reservado"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "Be still",
+    "term": "Estad quietos",
+    "confidence": "high",
+    "reason": "\"Tranquilízate\" reads as \"calm down\". This is the Reina-Valera wording, already quoted on the same screen.",
+    "avoid": [
+      {
+        "word": "Tranquilízate",
+        "why": "“calm down”"
+      }
+    ],
+    "sources": [
+      {
+        "who": "Reina-Valera 1960",
+        "url": "https://www.biblegateway.com/passage/?search=Psalm+46&version=RVR1960",
+        "quote": "10 Estad quietos, y conoced que yo soy Dios"
+      },
+      {
+        "who": "GotQuestions, Spanish (NBLA)",
+        "url": "https://www.gotquestions.org/Espanol/Esten-quietos-sepan-que-Yo-soy-Dios.html",
+        "quote": "Estén quietos, y sepan que Yo soy Dios"
+      }
+    ],
+    "keys": [
+      "Be still"
+    ]
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Vacate et videte quoniam ego sum Deus. Ps 45:11",
+    "confidence": "high",
+    "reason": "Both the Clementine Vulgate and the Nova Vulgata have \"Vacate et videte\". The Vulgate counts it as Psalm 45, verse 11 (the Nova Vulgata heads it 46 (45)), and \"Ps 46:10\" in the Clementine text is another psalm.",
+    "sources": [
+      {
+        "who": "Clementine Vulgate, Psalm 45:11",
+        "url": "https://ebible.org/latVUC/PSA045.htm",
+        "quote": "Vacate, et videte quoniam ego sum Deus"
+      },
+      {
+        "who": "Nova Vulgata, Psalm 46 (45):11",
+        "url": "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_vt_psalmorum_lt.html",
+        "quote": "Vacate et videte quoniam ego sum Deus"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  },
+  {
+    "topic": "Prayer point",
+    "term": "Petitio",
+    "confidence": "high",
+    "reason": "The Vulgate's own word for a request made to God in prayer.",
+    "sources": [
+      {
+        "who": "Clementine Vulgate, Philippians 4:6",
+        "url": "https://ebible.org/latVUC/PHP04.htm",
+        "quote": "petitiones vestræ innotescant apud Deum"
+      },
+      {
+        "who": "Nova Vulgata, Philippians 4:6",
+        "url": "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_nt_epist-philippenses_lt.html",
+        "quote": "petitiones vestrae innotescant apud Deum"
+      }
+    ],
+    "keys": [
+      "Prayer point"
+    ]
+  },
+  {
+    "topic": "Be still",
+    "term": "Quiesce",
+    "confidence": "low",
+    "reason": "The Vulgate's verb here is \"vacate\" (be free, be at leisure). Alone on a button \"Vaca\" would be unclear, and \"Quiesce\" says what the step is.",
+    "sources": [],
+    "keys": [
+      "Be still"
+    ]
+  }
+]

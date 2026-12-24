@@ -663,9 +663,9 @@ const pa: Record<keyof typeof en, Entry> = {
   "No suggestions": "ਕੋਈ ਸੁਝਾਅ ਨਹੀਂ",
   "No verses linked": "ਕੋਈ ਆਇਤ ਜੁੜੀ ਨਹੀਂ",
   "No worship songs in your Music folder (Christian, gospel or worship genres).":
-    "ਤੁਹਾਡੇ Music ਫੋਲਡਰ ਵਿੱਚ ਬੰਦਗੀ ਦੇ ਗੀਤ ਨਹੀਂ (ਮਸੀਹੀ, ਖੁਸ਼ਖਬਰੀ ਜਾਂ ਬੰਦਗੀ ਸ਼ੈਲੀਆਂ)।",
+    "ਤੁਹਾਡੇ Music ਫੋਲਡਰ ਵਿੱਚ ਅਰਾਧਨਾ ਦੇ ਗੀਤ ਨਹੀਂ (Christian, gospel ਜਾਂ worship ਸ਼ੈਲੀਆਂ)।",
   "No worship songs in your Music library (Christian, gospel or worship genres).":
-    "ਤੁਹਾਡੀ Music ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਬੰਦਗੀ ਦੇ ਗੀਤ ਨਹੀਂ (ਮਸੀਹੀ, ਖੁਸ਼ਖਬਰੀ ਜਾਂ ਬੰਦਗੀ ਸ਼ੈਲੀਆਂ)।",
+    "ਤੁਹਾਡੀ Music ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਅਰਾਧਨਾ ਦੇ ਗੀਤ ਨਹੀਂ (Christian, gospel ਜਾਂ worship ਸ਼ੈਲੀਆਂ)।",
   "Non-commercial": "ਗੈਰ-ਵਪਾਰਕ",
   None: "ਕੋਈ ਨਹੀਂ",
   "None in {module} for this verse.": "{module} ਵਿੱਚ ਇਸ ਆਇਤ ਲਈ ਕੋਈ ਨਹੀਂ।",
@@ -777,7 +777,7 @@ const pa: Record<keyof typeof en, Entry> = {
   "Possible grammar problem": "ਸੰਭਾਵੀ ਵਿਆਕਰਨ ਸਮੱਸਿਆ",
   Praise: "ਉਸਤਤ",
   "Praise songs are upbeat and celebrate God; worship songs are slower and quieter. The assistant tells them apart from what it knows of each song.":
-    "ਉਸਤਤ ਦੇ ਗੀਤ ਉਤਸ਼ਾਹੀ ਹੁੰਦੇ ਹਨ ਅਤੇ ਪਰਮੇਸ਼ੁਰ ਦੀ ਵਡਿਆਈ ਕਰਦੇ ਹਨ; ਬੰਦਗੀ ਦੇ ਗੀਤ ਹੌਲੀ ਅਤੇ ਸ਼ਾਂਤ ਹੁੰਦੇ ਹਨ। ਸਹਾਇਕ ਇਹਨਾਂ ਨੂੰ ਹਰ ਗੀਤ ਬਾਰੇ ਆਪਣੀ ਜਾਣਕਾਰੀ ਤੋਂ ਵੱਖਰਾ ਕਰਦਾ ਹੈ।",
+    "ਉਸਤਤ ਦੇ ਗੀਤ ਉਤਸ਼ਾਹੀ ਹੁੰਦੇ ਹਨ ਅਤੇ ਪਰਮੇਸ਼ੁਰ ਦੀ ਵਡਿਆਈ ਕਰਦੇ ਹਨ; ਅਰਾਧਨਾ ਦੇ ਗੀਤ ਹੌਲੀ ਅਤੇ ਸ਼ਾਂਤ ਹੁੰਦੇ ਹਨ। ਸਹਾਇਕ ਇਹਨਾਂ ਨੂੰ ਹਰ ਗੀਤ ਬਾਰੇ ਆਪਣੀ ਜਾਣਕਾਰੀ ਤੋਂ ਵੱਖਰਾ ਕਰਦਾ ਹੈ।",
   "Pray again": "ਦੁਬਾਰਾ ਪ੍ਰਾਰਥਨਾ ਕਰੋ",
   "Pray for…": "ਕਿਸ ਲਈ ਪ੍ਰਾਰਥਨਾ ਕਰਨੀ ਹੈ…",
   "Pray through": "ਇੱਕ-ਇੱਕ ਕਰਕੇ ਪ੍ਰਾਰਥਨਾ ਕਰੋ",
@@ -963,7 +963,7 @@ const pa: Record<keyof typeof en, Entry> = {
   Songs: "ਗੀਤ",
   "Songs chosen for today's reading": "ਅੱਜ ਦੀ ਪੜ੍ਹਤ ਲਈ ਚੁਣੇ ਗੀਤ",
   "Songs for this chapter": "ਇਸ ਅਧਿਆਇ ਲਈ ਗੀਤ",
-  "Songs for this chapter: worship songs from Music that relate to it": "ਇਸ ਅਧਿਆਇ ਲਈ ਗੀਤ: Music ਤੋਂ ਬੰਦਗੀ ਦੇ ਗੀਤ ਜੋ ਇਸ ਨਾਲ ਸੰਬੰਧਿਤ ਹਨ",
+  "Songs for this chapter: worship songs from Music that relate to it": "ਇਸ ਅਧਿਆਇ ਲਈ ਗੀਤ: Music ਤੋਂ ਅਰਾਧਨਾ ਦੇ ਗੀਤ ਜੋ ਇਸ ਨਾਲ ਸੰਬੰਧਿਤ ਹਨ",
   "Songs for {what}": "{what} ਲਈ ਗੀਤ",
   "Songs, reading, songs": "ਗੀਤ, ਪੜ੍ਹਤ, ਗੀਤ",
   "Sounds like “{q}”": "“{q}” ਵਰਗੀ ਧੁਨੀ ਵਾਲੇ",
@@ -1039,11 +1039,11 @@ const pa: Record<keyof typeof en, Entry> = {
   "That's {n} entries. Print up to {max} at a time: narrow it by tag, filter or dates.":
     "ਇਹ {n} ਐਂਟਰੀਆਂ ਹਨ। ਇੱਕ ਵਾਰ ਵਿੱਚ ਵੱਧ ਤੋਂ ਵੱਧ {max} ਛਾਪੋ: ਟੈਗ, ਫਿਲਟਰ ਜਾਂ ਤਾਰੀਖ਼ਾਂ ਨਾਲ ਇਸ ਨੂੰ ਛੋਟਾ ਕਰੋ।",
   "The AI assistant picks songs from your Music library to suit the day's reading. Each Worship step gets different songs. They start by themselves after a countdown, which leaves time to read why each was chosen.":
-    "AI ਸਹਾਇਕ ਦਿਨ ਦੀ ਪੜ੍ਹਤ ਦੇ ਅਨੁਕੂਲ ਤੁਹਾਡੀ Music ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚੋਂ ਗੀਤ ਚੁਣਦਾ ਹੈ। ਹਰ ਬੰਦਗੀ ਕਦਮ ਨੂੰ ਵੱਖਰੇ ਗੀਤ ਮਿਲਦੇ ਹਨ। ਉਹ ਇੱਕ ਉਲਟੀ ਗਿਣਤੀ ਤੋਂ ਬਾਅਦ ਆਪਣੇ ਆਪ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ, ਜਿਸ ਨਾਲ ਇਹ ਪੜ੍ਹਨ ਦਾ ਸਮਾਂ ਮਿਲਦਾ ਹੈ ਕਿ ਹਰ ਗੀਤ ਕਿਉਂ ਚੁਣਿਆ ਗਿਆ।",
+    "AI ਸਹਾਇਕ ਦਿਨ ਦੀ ਪੜ੍ਹਤ ਦੇ ਅਨੁਕੂਲ ਤੁਹਾਡੀ Music ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚੋਂ ਗੀਤ ਚੁਣਦਾ ਹੈ। ਹਰ ਅਰਾਧਨਾ ਕਦਮ ਨੂੰ ਵੱਖਰੇ ਗੀਤ ਮਿਲਦੇ ਹਨ। ਉਹ ਇੱਕ ਉਲਟੀ ਗਿਣਤੀ ਤੋਂ ਬਾਅਦ ਆਪਣੇ ਆਪ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ, ਜਿਸ ਨਾਲ ਇਹ ਪੜ੍ਹਨ ਦਾ ਸਮਾਂ ਮਿਲਦਾ ਹੈ ਕਿ ਹਰ ਗੀਤ ਕਿਉਂ ਚੁਣਿਆ ਗਿਆ।",
   "The AI assistant picks them from the worship songs in your Music library.":
-    "AI ਸਹਾਇਕ ਉਹਨਾਂ ਨੂੰ ਤੁਹਾਡੀ Music ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚੋਂ ਬੰਦਗੀ ਦੇ ਗੀਤਾਂ ਵਿੱਚੋਂ ਚੁਣਦਾ ਹੈ।",
+    "AI ਸਹਾਇਕ ਉਹਨਾਂ ਨੂੰ ਤੁਹਾਡੀ Music ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚੋਂ ਅਰਾਧਨਾ ਦੇ ਗੀਤਾਂ ਵਿੱਚੋਂ ਚੁਣਦਾ ਹੈ।",
   "The English Bibles since the King James": "King James ਤੋਂ ਬਾਅਦ ਦੀਆਂ ਅੰਗਰੇਜ਼ੀ ਬਾਈਬਲਾਂ",
-  "The Gospels, a chapter a day": "ਖੁਸ਼ਖਬਰੀਆਂ, ਰੋਜ਼ ਇੱਕ ਅਧਿਆਇ",
+  "The Gospels, a chapter a day": "ਇੰਜੀਲਾਂ, ਰੋਜ਼ ਇੱਕ ਅਧਿਆਇ",
   "The Greek and Hebrew words the KJV most often translates “{word}”:": "ਉਹ ਯੂਨਾਨੀ ਅਤੇ ਇਬਰਾਨੀ ਸ਼ਬਦ ਜਿਨ੍ਹਾਂ ਦਾ KJV ਅਕਸਰ “{word}” ਅਨੁਵਾਦ ਕਰਦਾ ਹੈ:",
   "The address must start with https://": "ਪਤਾ https:// ਨਾਲ ਸ਼ੁਰੂ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ",
   "The assistant is writing the overview…": "ਸਹਾਇਕ ਸਾਰ ਲਿਖ ਰਿਹਾ ਹੈ…",
@@ -1204,7 +1204,7 @@ const pa: Record<keyof typeof en, Entry> = {
     "ਉਹ ਸ਼ਬਦ ਜੋ ਆਵਾਜ਼ਾਂ ਗਲਤ ਬੋਲਦੀਆਂ ਹਨ, ਉਹਨਾਂ ਨੂੰ ਉਸ ਤਰ੍ਹਾਂ ਲਿਖੋ ਜਿਵੇਂ ਉਹ ਸਹੀ ਬੋਲਦੀਆਂ ਹਨ — ਹਰ ਲਾਈਨ ਵਿੱਚ ਇੱਕ “ਸ਼ਬਦ = ਕਿਵੇਂ ਕਹਿਣਾ ਹੈ”।",
   "Words, a phrase, or a Strong's number like G509": "ਸ਼ਬਦ, ਇੱਕ ਵਾਕਾਂਸ਼, ਜਾਂ G509 ਵਰਗਾ Strong's ਨੰਬਰ",
   Work: "ਕੰਮ",
-  Worship: "ਬੰਦਗੀ",
+  Worship: "ਅਰਾਧਨਾ",
   "Write here…": "ਇੱਥੇ ਲਿਖੋ…",
   Year: "ਸਾਲ",
   Yellow: "ਪੀਲਾ",
@@ -1294,7 +1294,7 @@ const pa: Record<keyof typeof en, Entry> = {
   "version unknown": "ਸੰਸਕਰਣ ਅਣਜਾਣ",
   "vs {name}": "ਬਨਾਮ {name}",
   "whole chapter": "ਪੂਰਾ ਅਧਿਆਇ",
-  worship: "ਬੰਦਗੀ",
+  worship: "ਅਰਾਧਨਾ",
   "your modules folder": "ਤੁਹਾਡਾ ਮੌਡਿਊਲ ਫੋਲਡਰ",
   "{at} of {total}": "{total} ਵਿੱਚੋਂ {at}",
   "{book} is licensed, so its text isn't sent (Settings › AI assistant › Licensed text). Ask general questions, or turn that on.":
@@ -1631,7 +1631,7 @@ const pa: Record<keyof typeof en, Entry> = {
   "Sort by year": "ਸਾਲ ਅਨੁਸਾਰ ਤਰਤੀਬ ਦਿਓ",
   "Sort by type": "ਕਿਸਮ ਅਨੁਸਾਰ ਤਰਤੀਬ ਦਿਓ",
   "{n} praise song for today's reading": { one: "ਅੱਜ ਦੀ ਪੜ੍ਹਤ ਲਈ {n} ਉਸਤਤ ਗੀਤ", other: "ਅੱਜ ਦੀ ਪੜ੍ਹਤ ਲਈ {n} ਉਸਤਤ ਗੀਤ" },
-  "{n} worship song for today's reading": { one: "ਅੱਜ ਦੀ ਪੜ੍ਹਤ ਲਈ {n} ਬੰਦਗੀ ਗੀਤ", other: "ਅੱਜ ਦੀ ਪੜ੍ਹਤ ਲਈ {n} ਬੰਦਗੀ ਗੀਤ" },
+  "{n} worship song for today's reading": { one: "ਅੱਜ ਦੀ ਪੜ੍ਹਤ ਲਈ {n} ਅਰਾਧਨਾ ਗੀਤ", other: "ਅੱਜ ਦੀ ਪੜ੍ਹਤ ਲਈ {n} ਅਰਾਧਨਾ ਗੀਤ" },
   "About this book: its edition, source and terms": "ਇਸ ਪੁਸਤਕ ਬਾਰੇ: ਇਸ ਦਾ ਸੰਸਕਰਣ, ਸਰੋਤ ਅਤੇ ਸ਼ਰਤਾਂ",
   "About this devotional: its edition, source and terms": "ਇਸ ਰੋਜ਼ਾਨਾ ਮਨਨ ਬਾਰੇ: ਇਸ ਦਾ ਸੰਸਕਰਣ, ਸਰੋਤ ਅਤੇ ਸ਼ਰਤਾਂ",
   "Ask about this chapter, answered from the book": "ਇਸ ਅਧਿਆਇ ਬਾਰੇ ਪੁੱਛੋ, ਜਵਾਬ ਪੁਸਤਕ ਤੋਂ",
@@ -1820,7 +1820,7 @@ const pa: Record<keyof typeof en, Entry> = {
     "Apple Music ਵਿੱਚ ਗੀਤ ਸ਼ੁਰੂ ਕਰਨ ਲਈ, Two-edged Sword ਨੂੰ ਨੋਟੀਫਿਕੇਸ਼ਨ ਪਹੁੰਚ ਦੀ ਲੋੜ ਹੈ। ਇਹ ਇਸਨੂੰ ਸਿਰਫ਼ ਗੀਤ ਸ਼ੁਰੂ ਕਰਨ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਨਾਲ ਚੱਲਣ ਲਈ ਵਰਤਦਾ ਹੈ; ਇਹ ਤੁਹਾਡੀਆਂ ਨੋਟੀਫਿਕੇਸ਼ਨਾਂ ਨਹੀਂ ਪੜ੍ਹਦਾ।",
   "Turn on notification access…": "ਨੋਟੀਫਿਕੇਸ਼ਨ ਪਹੁੰਚ ਚਾਲੂ ਕਰੋ…",
   "Worship and Closing verse are added on your computer: they need its Music library and AI assistant.":
-    "ਬੰਦਗੀ ਅਤੇ ਸਮਾਪਤੀ ਆਇਤ ਤੁਹਾਡੇ ਕੰਪਿਊਟਰ ਉੱਤੇ ਜੋੜੇ ਜਾਂਦੇ ਹਨ: ਉਨ੍ਹਾਂ ਨੂੰ ਉਸ ਦੀ Music ਲਾਇਬ੍ਰੇਰੀ ਅਤੇ AI ਸਹਾਇਕ ਦੀ ਲੋੜ ਹੈ।",
+    "ਅਰਾਧਨਾ ਅਤੇ ਸਮਾਪਤੀ ਆਇਤ ਤੁਹਾਡੇ ਕੰਪਿਊਟਰ ਉੱਤੇ ਜੋੜੇ ਜਾਂਦੇ ਹਨ: ਉਨ੍ਹਾਂ ਨੂੰ ਉਸ ਦੀ Music ਲਾਇਬ੍ਰੇਰੀ ਅਤੇ AI ਸਹਾਇਕ ਦੀ ਲੋੜ ਹੈ।",
   "The newest {max} of {n} shown.": { one: "{n} ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਨਵੀਆਂ {max} ਦਿਖਾਈਆਂ ਗਈਆਂ।", other: "{n} ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਨਵੀਆਂ {max} ਦਿਖਾਈਆਂ ਗਈਆਂ।" },
   "All {n} map": { one: "ਸਾਰੇ {n} ਨਕਸ਼ਾ", other: "ਸਾਰੇ {n} ਨਕਸ਼ੇ" },
   "Bibles to compare": "ਤੁਲਨਾ ਲਈ ਬਾਈਬਲਾਂ",

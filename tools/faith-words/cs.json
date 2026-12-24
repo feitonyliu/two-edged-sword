@@ -1,0 +1,34 @@
+[
+  {
+    "topic": "Prayer point",
+    "term": "Modlitební námět",
+    "confidence": "medium",
+    "reason": "Open Doors' Czech site uses exactly this word.",
+    "sources": [
+      {
+        "who": "Open Doors, Czech",
+        "url": "https://opendoors.cz/",
+        "quote": "modlitební námět na každý den"
+      }
+    ],
+    "keys": [
+      "Prayer point"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Upokojte se a vězte, že já jsem Bůh. Ž 46,11",
+    "confidence": "high",
+    "reason": "The Kralice Bible's words in modern spelling, with its number.",
+    "sources": [
+      {
+        "who": "Bible kralická",
+        "url": "https://www.bibleserver.com/BKR/%C5%BDalm46",
+        "quote": "Upokojtež se, a vězte, žeť jsem já Bůh"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

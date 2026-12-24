@@ -21,7 +21,7 @@ Karşılaştır, istediğiniz sayıda çeviriyi yan yana, ayet ayet gösterir.
 
 ## Ara
 
-Ara; bir Kutsal Kitapta, her yorumda ve sözlükte, kitaplarınızda ve tefekkürlerinizde ve günlüğünüzde aynı anda arar.
+Ara; bir Kutsal Kitapta, her yorumda ve sözlükte, kitaplarınızda ve ruhsal okuma kitaplarınızda ve günlüğünüzde aynı anda arar.
 
 - **Şurada ara**; Her şey, Kutsal Kitap, yorumlar, sözlükler, kitaplar ve günlüğünüz seçeneklerini, her birindeki sonuç sayısıyla listeler. Yalnızca onları görmek için birine tıklayın.
 - Aramayı Kutsal Kitabın bir kısmına, örneğin İncillere veya Mektuplara daraltın.

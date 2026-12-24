@@ -16,8 +16,8 @@ Yon aplikasyon pou etidye Bib la sou macOS ak Windows, pou li Bib, kòmantè, di
 | [Etid](study.md) | Konpare tradiksyon, Chèche, Etid Mo |
 | [Tradiksyon ak maniskri](manuscripts.md) | Diferans ak KJV a, grèk ak ebre, Istwa KJV, Targums yo ak Talmud la |
 | [Jounal](journal.md) | Antre ki lye ak vèsè, ki rete menm jan ak aplikasyon nòt Markdown tankou [Brainstead](https://brainstead.davies.co.za/), epi ou ka enprime yo an PDF |
-| [Tan kalm](quiet-time.md) | Plan lekti, mizik adorasyon, rapèl la, ba meni an |
-| [Lapriyè](prayer.md) | Lis lapriyè ou: kategori, sijè lapriyè, lapriyè Bondye reponn, priye youn apre lòt |
+| [Moman meditasyon](quiet-time.md) | Plan lekti, mizik adorasyon, rapèl la, ba meni an |
+| [Lapriyè](prayer.md) | Lis lapriyè ou: kategori, demann lapriyè, lapriyè Bondye reponn, priye youn apre lòt |
 | [Mande](ask.md) | Asistan AI a ak sa li voye |
 | [Bibliyotèk](library.md) | Modil ou yo, ajoute ak fabrike lòt ankò |
 
@@ -117,7 +117,7 @@ Seksyon Paramèt yo, nan lòd:
 - **[Koute](app:settings#listening)**: vwa a, vwa natirèl san entènèt pou telechaje, vwa ebre, grèk ak laten yo, pwononsyasyon, vitès, ak pandan lekti a wo vwa: make chak mo, kontinye nan pwochen chapit la oswa pwochen antre jounal la, li nimewo vèsè yo. Epitou imaj ki parèt pandan yon chante ap jwe, ak yon vèsè anba chak, ak Bib li soti a.
 - **[Jounal](app:settings#journal)**: ki kote antre yo anrejistre, nòt bò kote vèsè yo, ak verifikasyon gramè.
 - **[Asistan AI](app:settings#ai-assistant)**: ki zouti ki enstale, modèl default la, sa Mande ka li ak voye, si li sijere yon lòt kesyon, ak konvèsasyon ou yo ([Mande](ask.md)).
-- **[Tan kalm](app:settings#quiet-time)**: rapèl chak jou a, ak sa pou fè lè ou retade.
+- **[Moman meditasyon](app:settings#quiet-time)**: rapèl chak jou a, ak sa pou fè lè ou retade.
 - **[Telefòn ak tablèt](app:settings#phones-and-tablets)**: konekte yon telefòn, ak aparèy ki konekte yo, ak kilè chak te senkronize dènye fwa ([Senkronize ak telefòn ou](#sync-with-your-phone)).
 - Anba nèt: vèsyon aplikasyon an, lisans li, **Sit wèb** ak **Tcheke mizajou…**.
 
@@ -128,7 +128,7 @@ Aplikasyon telefòn nan, pou iPhone, iPad ak Android, kenbe bagay sa yo menm jan
 - mak ak souliyaj
 - jounal la: antre ou ekri oswa chanje sou yon telefòn anrejistre nan fichye jounal ou isit la
 - lis lapriyè a
-- plan lekti, jou ou koche yo, ak etap Tan kalm yo
+- plan lekti, jou ou koche yo, ak etap Moman meditasyon yo
 - sit wèb devosyonèl ou ajoute yo
 - Resan, ak chapit ou rive nan chak liv
 

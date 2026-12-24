@@ -1,0 +1,55 @@
+[
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Hættið og játið að ég er Guð. Sálmur 46:11",
+    "confidence": "high",
+    "reason": "The Icelandic Bible Society's Bible (2007) has \"játið\", and counts it as verse 11. \"Sálm\" alone is a case form, not the name. The older 1981 wording, \"Verið kyrrir og viðurkennið, að ég er Guð\", is closer to \"be still\" if that matters more.",
+    "sources": [
+      {
+        "who": "Icelandic Bible Society, Bible of 2007",
+        "url": "https://biblian.is/biblian/salmarnir-46-kafli/",
+        "quote": "Hættið og játið að ég er Guð"
+      },
+      {
+        "who": "Older Icelandic Bible",
+        "url": "https://etabetapi.com/cmp/is/nor1930/Ps/46",
+        "quote": "Verið kyrrir og viðurkennið, að ég er Guð"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  },
+  {
+    "topic": "Quiet time",
+    "term": "Kyrrðarstund",
+    "confidence": "medium",
+    "reason": "GotQuestions, telling a new believer about daily time with God, says this is what some people call it. \"Kyrrðartími\" was not found in Christian use. \"Kyrrðarstund\" is also what some Lutheran parishes call a short midday service.",
+    "sources": [
+      {
+        "who": "GotQuestions, Icelandic",
+        "url": "https://www.gotquestions.org/islenska/hvao-naest.html",
+        "quote": "Sumir kalla það „kyrrðarstund“"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "Prayer point",
+    "term": "Bænarefni",
+    "confidence": "medium",
+    "reason": "Used for a list of things to pray for on each day of the week.",
+    "sources": [
+      {
+        "who": "Lykilorð (Icelandic edition of the Moravian daily texts)",
+        "url": "https://lykilord.is/baen/",
+        "quote": "Gefnar eru hugmyndir fyrir bænarefni hvern dag vikunnar"
+      }
+    ],
+    "keys": [
+      "Prayer point"
+    ]
+  }
+]

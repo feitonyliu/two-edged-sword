@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Be still",
+    "term": "Pomiri se",
+    "confidence": "medium",
+    "reason": "Slovene Bibles use 'pomiriti' for stilling the soul before God; no source used 'bodi tiho' for this. It suits a quiet step and doesn't sound like 'be quiet!'. 'Umiri se' had no Protestant source.",
+    "sources": [
+      {
+        "who": "Slovene Standard Bible (SSP), Ps 62:2",
+        "url": "https://beblia.com/Bible?Book=19&Chapter=62&Language=SlovenianSSP",
+        "quote": "Le k Bogu teži moja duša, da se pomiri"
+      },
+      {
+        "who": "Slovene Standard Bible (SSP), Ps 131:2",
+        "url": "https://beblia.com/Bible?Book=19&Chapter=131&Language=SlovenianSSP",
+        "quote": "potešil in pomiril sem svojo dušo"
+      },
+      {
+        "who": "Older Slovene Bible, Ps 131:2",
+        "url": "https://etabetapi.com/cmp/src/sl/Ps/131",
+        "quote": "pomiril sem in utešil srce svoje"
+      }
+    ],
+    "keys": [
+      "Be still"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Odnehajte in spoznajte, da sem jaz Bog. Psalm 46:11",
+    "confidence": "high",
+    "reason": "The current wording is in neither Slovene Bible found; both read 'Odnehajte in spoznajte'.",
+    "sources": [
+      {
+        "who": "Slovene Standard Bible (SSP)",
+        "url": "https://beblia.com/Bible?Book=19&Chapter=46&Language=SlovenianSSP",
+        "quote": "11 Odnehajte in spoznajte, da sem jaz Bog"
+      },
+      {
+        "who": "Older Slovene Bible",
+        "url": "https://etabetapi.com/cmp/src/sl/Ps/46",
+        "quote": "Odnehajte in spoznajte, da sem jaz Bog!"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  },
+  {
+    "topic": "Quiet time",
+    "term": "Tihi čas",
+    "confidence": "high",
+    "reason": "The name Slovene Pentecostals and evangelicals use.",
+    "sources": [
+      {
+        "who": "Binkoštna cerkev Murska Sobota (Pentecostal)",
+        "url": "https://bcms.si/pot-k-bogu/kako-za-jezusom/",
+        "quote": "To lahko imenuješ ‘tihi čas’"
+      },
+      {
+        "who": "GotQuestions, Slovene",
+        "url": "https://www.gotquestions.org/Slovenscina/kako-pa-naprej.html",
+        "quote": "Nekateri ljudje temu pravijo »tihi čas«"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  }
+]

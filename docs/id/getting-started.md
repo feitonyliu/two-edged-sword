@@ -20,9 +20,9 @@ Dua menit untuk mengenal aplikasi ini.
 
 ### Selamat datang
 
-Two-edged Sword dibuat untuk membaca Alkitab dengan semua yang ditulis tentangnya di samping teks: komentar, kamus, bahasa Yunani dan Ibrani, terjemahan lain, dan catatan Anda sendiri.
+Two-edged Sword dibuat untuk membaca Alkitab dengan semua yang ditulis tentangnya di samping teks: tafsiran, kamus, bahasa Yunani dan Ibrani, terjemahan lain, dan catatan Anda sendiri.
 
-Aplikasi ini sudah membawa KJV dan lebih dari tiga puluh Alkitab lain, komentar, kamus, peta, dan buku, jadi langsung berfungsi tanpa memasang apa pun. [Panduan Pustaka](library.md#built-in-modules) mendaftarkannya.
+Aplikasi ini sudah membawa KJV dan lebih dari tiga puluh Alkitab lain, tafsiran, kamus, peta, dan buku, jadi langsung berfungsi tanpa memasang apa pun. [Panduan Pustaka](library.md#built-in-modules) mendaftarkannya.
 
 <!-- mac -->
 Jika Anda memiliki e-Sword X, aplikasi juga membaca pustakanya, tanpa mengubahnya.
@@ -95,7 +95,7 @@ Klik sebuah ayat (bukan kata) untuk memilihnya. Panel kajian di kanan menampilka
 
 ### Tab panel kajian
 
-- **Komentar**: semua komentar tentang ayat itu, lalu referensi silangnya.
+- **Tafsiran**: semua tafsiran tentang ayat itu, lalu referensi silangnya.
 - **Kamus**: cari kata atau nama di semua kamus Anda sekaligus.
 - **Catatan**: entri jurnal Anda tentang ayat itu.
 - **Peta**: peta tempat-tempat yang disebut dalam ayat itu.
@@ -276,7 +276,7 @@ Lalu buka Pengaturan (⌘,), dan Tanya akan muncul.
 
 [Buka 1 Yohanes 1](app:open/1-john-1)
 
-Pilih sebuah ayat dan buka tab **Tanya** di panel kajian. Cobalah "Apa perbedaan pendapat para penafsir tentang ayat ini?" Jawabannya diambil dari komentar dan kamus Anda, dan sumbernya disebutkan.
+Pilih sebuah ayat dan buka tab **Tanya** di panel kajian. Cobalah "Apa perbedaan pendapat para penafsir tentang ayat ini?" Jawabannya diambil dari tafsiran dan kamus Anda, dan sumbernya disebutkan.
 
 ## Terjemahan dan naskah
 
@@ -294,11 +294,11 @@ Silsilah KJV: naskah dan Alkitab sebelumnya, dan Alkitab bahasa Inggris sesudahn
 
 ## Menambahkan modul
 
-Bawa lebih banyak Alkitab, komentar, dan buku ke dalam aplikasi. [Pustaka](library.md) menjelaskan lebih lanjut.
+Bawa lebih banyak Alkitab, tafsiran, dan buku ke dalam aplikasi. [Pustaka](library.md) menjelaskan lebih lanjut.
 
 ### Menambahkan modul
 
-Aplikasi membaca format Mac e-Sword X, seperti Alkitab `.bbli` dan komentar `.cmti`.
+Aplikasi membaca format Mac e-Sword X, seperti Alkitab `.bbli` dan tafsiran `.cmti`.
 
 1. [Buka folder modul Anda](app:modules).
 2. Salin file modul ke dalamnya.

@@ -1,0 +1,142 @@
+[
+  {
+    "topic": "Quiet time",
+    "term": "Առանձնության ժամ",
+    "confidence": "medium",
+    "reason": "Evangelical writers describe this practice with \"առանձնանալ / առանձնացում\" (withdrawing to be alone with God). \"Հանգիստ\" is their word for rest (the Sabbath rest). The exact two-word name was not found in print, so this is the attested idea put as a label.",
+    "sources": [
+      {
+        "who": "Hisus.am (Jesus.net, Armenian)",
+        "url": "https://hisus.am/miracles/%D5%A1%D5%BD%D5%BF%D5%BE%D5%A1%D5%AE-%D5%B4%D5%AB%D5%B7%D5%BF-%D5%A7-%D5%B0%D5%A1%D5%BD%D5%A1%D5%B6%D5%A5%D5%AC%D5%AB",
+        "quote": "պետք է իր օրը սկսի հոգևոր առանձնացումով"
+      },
+      {
+        "who": "Diario Armenia, advice on reading the Bible (church not stated)",
+        "url": "https://www.diarioarmenia.org.ar/armenian/%D5%AB%D5%B6%D5%B9%D5%BA%D5%A5%D5%9E%D5%BD-%D5%AF%D5%A1%D6%80%D5%A4%D5%A1%D5%AC-%D5%A1%D5%BD%D5%BF%D5%BE%D5%A1%D5%AE%D5%A1%D5%B7%D5%B8%D6%82%D5%B6%D5%B9%D5%A8/",
+        "quote": "Ամեն օր քարորդ ժամ Աստծո հետ լուռ առանձնանալու ժամանակ տրամադրիր"
+      },
+      {
+        "who": "GotQuestions, Armenian",
+        "url": "https://www.gotquestions.org/Armenian/Armenian-Sabbath-day.html",
+        "quote": "յոթերորդ օրը Աստծո հանգիստը"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Հանդա՛րտ մնացեք և ճանաչե՛ք, որ ես եմ Աստվածը։ Սաղմոս 46:10",
+    "confidence": "high",
+    "reason": "The current wording is in neither Armenian Bible checked. The New Ararat translation (NVAA), numbered 46:10, has this wording, and Hisus.am quotes it nearly word for word.",
+    "sources": [
+      {
+        "who": "New Ararat Bible (NVAA), YouVersion, as shown in search results",
+        "url": "https://www.bible.com/bible/2329/psa.46.10.%D5%86%D5%8E%D4%B1%D4%B1",
+        "quote": "Հանդա՛րտ մնացեք և ճանաչե՛ք, որ ես եմ Աստվածը"
+      },
+      {
+        "who": "Hisus.am (Jesus.net, Armenian)",
+        "url": "https://hisus.am/miracles/%D5%B7%D5%A1%D6%80%D5%B8%D6%82%D5%B6%D5%A1%D5%AF%D5%AB%D6%80-%D5%A8%D5%B6%D5%A9%D5%A1%D6%81%D6%84%D5%A4-%D5%B6%D5%A1-%D6%84%D5%A5%D5%A6-%D5%A6%D5%B8%D6%80%D5%A1%D6%81%D5%B6%D5%B8%D5%B2-%D5%BF%D5%A5%D6%80%D5%B6-%D5%A7-1",
+        "quote": "Հանդարտ մնացեք և ճանաչեք, որ Ես եմ Աստված"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  },
+  {
+    "topic": "Apocrypha",
+    "term": "Երկրորդականոն գրքեր",
+    "confidence": "medium",
+    "reason": "Armenian reference works use \"պարականոն\" for the rejected, spurious books and \"երկրորդականոն\" for Tobit, Judith, Maccabees and the rest. GotQuestions' Armenian page uses \"երկրորդականոն\" for them too, so the current word points at the wrong books.",
+    "avoid": [
+      {
+        "word": "Պարականոն",
+        "why": "the rejected, spurious books"
+      }
+    ],
+    "sources": [
+      {
+        "who": "GotQuestions, Armenian",
+        "url": "https://www.gotquestions.org/Armenian/Armenian-Bible-canon.html",
+        "quote": "Ապոկրիֆները կամ երկրորդականոն գրքերը"
+      },
+      {
+        "who": "Armenian Wikipedia, Canonical books",
+        "url": "https://hy.wikipedia.org/wiki/Կանոնական_գրքեր",
+        "quote": "մերժված, անհարազատ, անկանոն կամ պարականոն գրքերի"
+      },
+      {
+        "who": "Armenian Wikipedia, Canonical books",
+        "url": "https://hy.wikipedia.org/wiki/Կանոնական_գրքեր",
+        "quote": "երկրորդականոն գրքերը թվով ինն են"
+      }
+    ],
+    "keys": [
+      "Apocrypha"
+    ]
+  },
+  {
+    "topic": "Prayer point",
+    "term": "Աղոթքի խնդրանք",
+    "confidence": "medium",
+    "reason": "A church in Yerevan uses these words for the prayer requests people send it.",
+    "sources": [
+      {
+        "who": "Word of Life church, Yerevan",
+        "url": "https://www.wolarm.org/en/%D5%A1%D5%B2%D5%B8%D5%A9%D6%84%D5%AB-%D5%BD%D5%A5%D5%B6%D5%B5%D5%A1%D5%AF",
+        "quote": "Աղոթքի խնդրանք"
+      }
+    ],
+    "keys": [
+      "Prayer point"
+    ]
+  },
+  {
+    "topic": "Answered",
+    "term": "Պատասխանված",
+    "confidence": "medium",
+    "reason": "GotQuestions uses the same participle of prayer.",
+    "sources": [
+      {
+        "who": "GotQuestions, Armenian",
+        "url": "https://www.gotquestions.org/Armenian/Armenian-prayer-answered.html",
+        "quote": "պատասխանված աղոթքն այն աղոթքն է"
+      }
+    ],
+    "keys": [
+      "Answered"
+    ]
+  },
+  {
+    "topic": "Devotional",
+    "term": "Հոգևոր ընթերցում",
+    "confidence": "low",
+    "reason": "Joyce Meyer Ministries heads its Armenian devotionals \"Խորհրդածություններ\" (reflections); one source, and the current term is not misleading.",
+    "sources": [
+      {
+        "who": "Joyce Meyer Ministries, Armenian",
+        "url": "https://tv.joycemeyer.org/armenian/devotional/",
+        "quote": "Խորհրդածություններ"
+      }
+    ],
+    "keys": [
+      "Devotional"
+    ]
+  },
+  {
+    "topic": "Scriptures",
+    "term": "Աստվածաշնչի համարներ / հատվածներ",
+    "confidence": "medium",
+    "reason": "Already fixed: \"Գրություններ\" is no longer in the dictionary for Scripture. GotQuestions writes \"Սուրբ Գրվածքներ\" for it.",
+    "sources": [
+      {
+        "who": "GotQuestions, Armenian",
+        "url": "https://www.gotquestions.org/Armenian/Armenian-Bible-canon.html",
+        "quote": "Սուրբ Գրվածքներն"
+      }
+    ]
+  }
+]

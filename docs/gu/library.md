@@ -131,7 +131,7 @@ e-Sword X પાસે પણ આમાંનું કોઈ હોય, તો 
 | `.dcti` | શબ્દકોશો |
 | `.lexi` | લેક્સિકોન |
 | `.refi` | સંદર્ભ પુસ્તકો, અને નકશા અને સમયરેખાઓ |
-| `.devi` | ભક્તિ-લખાણો |
+| `.devi` | દૈનિક મનન |
 
 પુસ્તકાલય સ્ક્રીન નકશા અને સમયરેખાઓને, અને તાલ્મુદના ગ્રંથોને પણ, પોતાનું અલગ કાર્ડ આપે છે.
 
@@ -183,7 +183,7 @@ e-Sword X પાસે પણ આમાંનું કોઈ હોય, તો 
 - Vincent's Word Studies (e-Sword): ગ્રીક શબ્દો પર ટિપ્પણીઓ, કલમવાર. Robertson's Word Pictures (e-Sword) એના જેવું છે, પણ બધું પબ્લિક ડોમેન નથી: તેના છેલ્લા બે ગ્રંથ US માં 2028 અને 2029 સુધી કૉપિરાઇટ હેઠળ છે.
 - Cambridge Bible, Bullingerનું Companion Bible અને MacLarenનું Expositions (e-Sword); Lange અને Meyer (Bible Support).
 
-**પુસ્તકો અને ભક્તિ-લખાણો**
+**પુસ્તકો અને દૈનિક મનન**
 
 - Ante-Nicene Fathers, Calvinનું Institutes અને Schaffનું History of the Christian Church (e-Sword).
 - Spurgeonનું Faith's Checkbook અને તેમના ઉપદેશો (Bible Support).

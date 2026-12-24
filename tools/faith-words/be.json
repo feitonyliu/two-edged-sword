@@ -1,0 +1,81 @@
+[
+  {
+    "topic": "Hebrew",
+    "term": "іўрыт",
+    "confidence": "low",
+    "reason": "No Belarusian Protestant source naming the language was found. A secular paper reporting on the Protestant Bokun Bible uses 'старажытнаяўрэйская'. 'Іўрыт' isn't misleading in a Bible app.",
+    "sources": [
+      {
+        "who": "Nasha Niva (secular), on Pastor Bokun's Bible",
+        "url": "https://nashaniva.com/332296",
+        "quote": "са старажытнаяўрэйскай і старажытнагрэцкай моў"
+      }
+    ],
+    "keys": [
+      "Hebrew"
+    ]
+  },
+  {
+    "topic": "Quiet time",
+    "term": "Ціхі час",
+    "confidence": "low",
+    "reason": "Nothing found in Belarusian either way; only the closely related Ukrainian 'тихий час' is well attested.",
+    "sources": [],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "Verse",
+    "term": "Верш",
+    "confidence": "high",
+    "reason": "YouVersion and GotQuestions both call a Bible verse 'верш' in Belarusian.",
+    "sources": [
+      {
+        "who": "YouVersion, Belarusian",
+        "url": "https://www.bible.com/be",
+        "quote": "Біблейскія вершы пра"
+      },
+      {
+        "who": "GotQuestions, Belarusian",
+        "url": "https://www.gotquestions.org/Belarusian/Belarusian-Jesus-3-days.html",
+        "quote": "сувязь паміж пакутамі Хрыста (верш 18)"
+      }
+    ],
+    "keys": [
+      "Verse"
+    ]
+  },
+  {
+    "topic": "Answered",
+    "term": "Пачутыя",
+    "confidence": "medium",
+    "reason": "The Pentecostal Bokun Bible says prayers are 'heard' with this word.",
+    "sources": [
+      {
+        "who": "Bokun Bible, Acts 10:31",
+        "url": "https://ebible.org/pdf/bel/bel_all.pdf",
+        "quote": "пачутая малітва твая"
+      }
+    ],
+    "keys": [
+      "Answered"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Спыніцеся, пазнайце, што Я — Бог! Пс 46:11",
+    "confidence": "high",
+    "reason": "This is the published wording of the Belarusian Bible made by a Pentecostal church in Minsk. The number is already right.",
+    "sources": [
+      {
+        "who": "Bokun Bible (John the Forerunner Church, Christians of Evangelical Faith)",
+        "url": "https://ebible.org/bel/PSA046.htm",
+        "quote": "Спыніцеся, пазнайце, што Я — Бог!"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

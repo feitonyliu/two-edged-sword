@@ -25,7 +25,7 @@ Biblie slovo po slove ukazujú každé pôvodné slovo nad jeho anglickým prekl
 - Ukáž na slovo a uvidíš jeho gramatiku, alebo na číslo a uvidíš jeho heslo v slovníku. Kliknutím na slovo ho vyhľadáš.
 - Grécke a hebrejské Biblie bez vlastnej angličtiny dostanú najčastejší preklad každého slova z KJV. Vypneš to v Nastavenia › Vzhľad.
 - Hebrejčina a sýrčina sa čítajú sprava doľava.
-- Vstavané: Byz+ (grécka Nová zmluva), WLC+, Ginsburg+ a MAM+ (hebrejčina), LXX-Brenton+ (Septuaginta, s apokryfmi), Vulg-C+ (latinská Vulgáta) a Peshitta+ (sýrska Nová zmluva).
+- Vstavané: Byz+ (grécky Nový zákon), WLC+, Ginsburg+ a MAM+ (hebrejčina), LXX-Brenton+ (Septuaginta, s apokryfmi), Vulg-C+ (latinská Vulgáta) a Peshitta+ (sýrsky Nový zákon).
 - Vo Vulg-C+ a Peshitta+ je Strongovo číslo slova hebrejské alebo grécke slovo, ktoré prekladá, takže otvorí heslo toho slova. Angličtina v Peshitta+ je prevzatá z gréčtiny, alebo od Murdocka a Etheridgea, kde sa gréčtina nezhoduje; ukáž na slovo a uvidíš, ktorá.
 
 ### Znenia iných vydaní

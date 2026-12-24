@@ -131,7 +131,7 @@ Neno huonyesha maana yake, jinsi KJV inavyolitafsiri, maingizo yake katika kamus
 - **Sikiliza**: kipaza sauti husoma ingizo. Mipangilio inaweza kuifanya iendelee kwa linalofuata.
 - **Usawazishaji**: ingizo lililobadilishwa hapa na pia kwenye kompyuta huhifadhiwa mara mbili; nakala ya simu huwekwa alama "(from iPhone)" au jina la kifaa chako.
 
-## Muda wa Kimya
+## Wakati wa Utulivu
 
 - Vifungu vya leo viko juu. Gusa kimoja ili ukisome, na ukiwekee alama ukishakisoma. Alama husawazishwa na kompyuta.
 - **Soma** hupitia hatua kwa mpangilio, kwa **Ifuatayo**. **Soma kwa sauti** huzisoma kwa sauti.
@@ -144,7 +144,7 @@ Neno huonyesha maana yake, jinsi KJV inavyolitafsiri, maingizo yake katika kamus
 
 ### Hatua
 
-- **Hatua** huorodhesha Muda wa Kimya kwa mpangilio: sala, somo, tafakari, kifungu unachokipenda, kimya cha kutulia. Husawazishwa na kompyuta.
+- **Hatua** huorodhesha Wakati wa Utulivu kwa mpangilio: sala, somo, tafakari, kifungu unachokipenda, kimya cha kutulia. Husawazishwa na kompyuta.
 - Gusa hatua ili kuibadilisha. **Ongeza hatua** huongeza moja. **Au anza kutoka** huzibadilisha kwa mpangilio ulio tayari.
 - **Hariri** huonyesha pipa la kuondoa hatua na kishikio cha kuisogeza.
 - Kila hatua huonyesha takriban muda inaochukua.
@@ -156,7 +156,7 @@ Neno huonyesha maana yake, jinsi KJV inavyolitafsiri, maingizo yake katika kamus
 - **Ibada** hucheza nyimbo za leo katika Apple Music, pamoja na sababu kila moja inafaa somo na maneno yake kwa wakati wake. Huanza baada ya kuhesabu kwa muda mfupi, au gusa **Cheza nyimbo**. Inahitaji umeingia katika Apple Music, ukiwa na usajili.
 - Mara ya kwanza, gusa **Washa ruhusa ya arifa…** na uwashe Two-edged Sword. Inatumika tu kuanzisha na kufuatilia nyimbo.
 <!-- /android -->
-- **Mstari wa kufunga** huonyesha kifungu kilichochaguliwa kufunga siku. Kwa sauti husomwa kwa sauti, au gusa **Soma sasa**. **Maliza** humaliza Muda wa Kimya.
+- **Mstari wa kufunga** huonyesha kifungu kilichochaguliwa kufunga siku. Kwa sauti husomwa kwa sauti, au gusa **Soma sasa**. **Maliza** humaliza Wakati wa Utulivu.
 
 ### Mipango
 
@@ -164,7 +164,7 @@ Neno huonyesha maana yake, jinsi KJV inavyolitafsiri, maingizo yake katika kamus
 - **Chaguo…** huweka tarehe yake ya kuanza, Biblia, siku za kazi pekee, na mahali unapoanzia.
 - Mipango kutoka vitabu unavyochagua mwenyewe, kalenda na Yanayokuja iko kwenye kompyuta.
 <!-- android -->
-- Skrini hubaki imewashwa katika Soma na katika Muda wa Kimya wote, hadi dakika kumi zipite bila kuguswa.
+- Skrini hubaki imewashwa katika Soma na katika Wakati wa Utulivu wote, hadi dakika kumi zipite bila kuguswa.
 <!-- /android -->
 
 ## Tafakari za mtandaoni
@@ -235,7 +235,7 @@ Kwenye kompyuta kibao iliyoshikwa kwa ubavu ni mti wenye mistari kati ya Biblia.
 - **Muonekano**: mandhari, lugha, fonti ya usomaji na ukubwa wake, maneno ya Yesu kwa nyekundu, na nambari za mistari wakati wa kunakili.
 - **Lugha**: programu hufuata lugha ya simu yako hadi uchague nyingine. Lugha hamsini na nne zaidi ya Kiingereza; Kiarabu, Kiebrania na Kisiria husomwa kutoka kulia kwenda kushoto.
 - **Kusikiliza**: sauti, kasi, na kama iendelee kwa sura au ingizo la shajara linalofuata.
-- **Muda wa Kimya**: kikumbusho cha kila siku.
+- **Wakati wa Utulivu**: kikumbusho cha kila siku.
 - **Usawazishaji**: kuunganisha na kompyuta yako.
 - **Kuhusu Two-edged Sword**: toleo, leseni na tovuti.
 

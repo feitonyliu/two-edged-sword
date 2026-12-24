@@ -1,8 +1,8 @@
 <!-- source: quiet-time.md babb0549f410 -->
 
-# Tiempo a solas
+# Tiempo a solas con Dios
 
-<sub>[Funciones](features.md) › Tiempo a solas</sub>
+<sub>[Funciones](features.md) › Tiempo a solas con Dios</sub>
 
 <!-- github -->
 **Contenido:** [Planes](#plans) · [Pasos](#steps) · [Música de adoración](#worship-music) · [Oración](#prayer) · [Versículo final](#closing-verse) · [Pasaje favorito](#favourite-passage) · [Recordatorio diario](#daily-reminder) · [Barra de menús](#menu-bar)
@@ -46,7 +46,7 @@ Cuando te saltas días, el plan muestra cuántas lecturas llevas de atraso. Haz 
 - **Ponerse al día**: mantiene las fechas, y lees los días perdidos junto con el de hoy.
 - **Omitirlas**: marca como omitidas las lecturas perdidas. Se quedan en el calendario para leerlas cuando quieras.
 
-**Hacer siempre esto** convierte tu elección en la predeterminada. Cámbiala en Ajustes › Tiempo a solas › **Cuando me atraso**. Un salmo, un proverbio y uno más nunca se atrasa.
+**Hacer siempre esto** convierte tu elección en la predeterminada. Cámbiala en Ajustes › Tiempo a solas con Dios › **Cuando me atraso**. Un salmo, un proverbio y uno más nunca se atrasa.
 
 ### Devocionales en línea
 
@@ -58,7 +58,7 @@ Cuando te saltas días, el plan muestra cuántas lecturas llevas de atraso. Haz 
 
 ## Pasos
 
-La página de un plan enumera los pasos del Tiempo a solas en el orden en que vienen. Puedes añadir cualquier paso, tantas veces como quieras, en cualquier orden.
+La página de un plan enumera los pasos del Tiempo a solas con Dios en el orden en que vienen. Puedes añadir cualquier paso, tantas veces como quieras, en cualquier orden.
 
 | Paso | Qué hace |
 |---|---|
@@ -68,20 +68,20 @@ La página de un plan enumera los pasos del Tiempo a solas en el orden en que vi
 | Devocional | La lectura del día de un devocional, de tu biblioteca o en línea |
 | Versículo final | Un versículo elegido para recoger lo vivido en el día |
 | Pasaje favorito | El mismo pasaje todos los días |
-| Tranquilízate | Una pausa en silencio de 1 a 10 minutos, que termina con una campana |
+| Estad quietos | Una pausa en silencio de 1 a 10 minutos, que termina con una campana |
 
 - **Añadir un paso** pone el paso nuevo después del elegido.
 - Arrastra un paso por su tirador para moverlo. Con el tirador seleccionado, ↑ y ↓ también lo mueven.
 - La papelera de un paso lo quita.
 - Haz clic en un paso para cambiarlo en el panel junto a la lista: cuántos cantos, qué lectura, qué devocional, qué pasaje, cuánto dura una pausa.
 - **Empezar desde…** sustituye los pasos por un orden ya preparado.
-- **Tiempo total**, bajo los pasos, es aproximadamente lo que dura el Tiempo a solas.
+- **Tiempo total**, bajo los pasos, es aproximadamente lo que dura el Tiempo a solas con Dios.
 - Un paso Lectura puede ser una parte del día, para que los cantos o la oración vayan entre lecturas. Las partes que no tiene ningún paso Lectura se leen después del último.
 - Adoración y Versículo final eligen a partir de la lectura del día: sin un paso Lectura, lo indican.
 - Oración se omite mientras tu lista de oración esté vacía.
 - Los pasos se guardan con el plan y se sincronizan con él en la app del teléfono.
 
-**Pruébalo ahora**, bajo los pasos, ejecuta el Tiempo a solas de hoy sin marcar nada como leído. **Pruébalo con audio** hace lo mismo, en voz alta.
+**Pruébalo ahora**, bajo los pasos, ejecuta el Tiempo a solas con Dios de hoy sin marcar nada como leído. **Pruébalo con audio** hace lo mismo, en voz alta.
 
 ## Música de adoración
 
@@ -90,10 +90,10 @@ Añade un paso **Adoración** a los [pasos](#steps) de un plan. El asistente de 
 - Cada paso Adoración tiene su propio número de cantos, de 1 a 5, y reproduce cantos distintos.
 - **Tipo de cantos** elige cantos de alabanza (alegres), de adoración (más lentos y tranquilos) o cualquiera de los dos.
 - Solo se eligen cantos con género Christian, Gospel, Worship, Praise, Religious, Inspirational, CCM o Messianic.
-- Un canto que el Tiempo a solas ya ha reproducido no se vuelve a elegir durante 14 días.
+- Un canto que el Tiempo a solas con Dios ya ha reproducido no se vuelve a elegir durante 14 días.
 - Durante un paso Adoración, Espacio o F8 pausan los cantos y F9 pasa al siguiente.
 - Mientras suena un canto, su nombre y un botón de pausa quedan en la barra superior en todas las pantallas.
-- Un teléfono o tableta sincronizado reproduce los mismos cantos en su propio Tiempo a solas, una vez elegidos aquí. Un iPhone o iPad los reproduce en Music; un dispositivo Android, en Apple Music.
+- Un teléfono o tableta sincronizado reproduce los mismos cantos en su propio Tiempo a solas con Dios, una vez elegidos aquí. Un iPhone o iPad los reproduce en Music; un dispositivo Android, en Apple Music.
 <!-- mac -->
 - No se eligen los cantos que Music no puede reproducir: los que Apple Music ya no tiene y los que están desmarcados en Music.
 <!-- /mac -->
@@ -106,7 +106,7 @@ Mientras suenan los cantos, su letra aparece en la columna de lectura. El nombre
 - Cuando la letra está sincronizada, la línea que se canta se ilumina y se mantiene a la vista.
 - Un canto sin letra muestra en su lugar unas llamas que arden suavemente, al ritmo del canto.
 - Junto a la letra aparecen y desaparecen imágenes tenues, cada una con un versículo. Ajustes › Escucha › **Mientras suena un canto** las desactiva, o desactiva sus versículos; **Versículos de** elige la Biblia.
-- La barra del Tiempo a solas muestra por dónde va el canto.
+- La barra del Tiempo a solas con Dios muestra por dónde va el canto.
 - ⌘. activa el modo de enfoque: el canto ocupa toda la ventana. Esc lo desactiva.
 - **Letras** en la barra vuelve a mostrar la letra si has ido a otro sitio.
 <!-- mac -->
@@ -122,7 +122,7 @@ La primera vez, macOS pregunta si la app puede controlar Music.
 
 ## Oración
 
-Añade un paso **Oración** a los [pasos](#steps) de un plan para orar cada día por toda tu [lista de oración](prayer.md): un motivo cada vez, con **Siguiente**, **Atrás** y **Respondido**. **Continuar**, al final, sigue con el Tiempo a solas.
+Añade un paso **Oración** a los [pasos](#steps) de un plan para orar cada día por toda tu [lista de oración](prayer.md): un motivo cada vez, con **Siguiente**, **Atrás** y **Respondido**. **Continuar**, al final, sigue con el Tiempo a solas con Dios.
 
 ## Versículo final
 
@@ -130,7 +130,7 @@ Añade un paso **Versículo final** a los [pasos](#steps) de un plan. Es un vers
 
 - El pasaje se abre en el lector de la Biblia, resaltado, con una tarjeta que explica cómo resume el día.
 - Con audio, se lee en voz alta tras una cuenta atrás. **Leer ahora** se salta la espera.
-- Como último paso, se queda abierto al terminar, y **Terminar** cierra el Tiempo a solas.
+- Como último paso, se queda abierto al terminar, y **Terminar** cierra el Tiempo a solas con Dios.
 - Sin un asistente de IA, cierra en su lugar la bendición de Números 6:24-26.
 - Un teléfono o tableta sincronizado muestra el mismo versículo final.
 
@@ -139,11 +139,11 @@ Añade un paso **Versículo final** a los [pasos](#steps) de un plan. Es un vers
 Un pasaje propio, como Proverbios 3:5-6, leído todos los días. Añade un paso **Pasaje favorito** a los [pasos](#steps) de un plan, donde quieras.
 
 - Escribe el pasaje y haz clic en **Cambiar**.
-- Como último paso, se queda abierto al terminar, y **Terminar** cierra el Tiempo a solas.
+- Como último paso, se queda abierto al terminar, y **Terminar** cierra el Tiempo a solas con Dios.
 
 ## Recordatorio diario
 
-Actívalo en Ajustes › Tiempo a solas. A la hora que elijas, si aún no has leído, envía una notificación con las lecturas del día.
+Actívalo en Ajustes › Tiempo a solas con Dios. A la hora que elijas, si aún no has leído, envía una notificación con las lecturas del día.
 
 <!-- mac -->
 Al activarlo se envía al instante una notificación, para que macOS te pida permitirlas. Si no llega ninguna, permite Two-edged Sword en Ajustes del Sistema › Notificaciones.
@@ -157,7 +157,7 @@ Al cerrar la ventana, la app se queda en la <!-- mac -->barra de menús<!-- /mac
 
 - La lectura de hoy, el plan y por dónde vas. Indica cuándo has terminado lo de hoy.
 - **Racha**, **Esta semana** y **Plan**: días seguidos leídos, días leídos de los últimos siete y el progreso del plan. Haz clic en cualquiera de ellos para abrir Planes.
-- **Empezar el Tiempo a solas** (↩). El botón del altavoz a su lado (⌥↩) lo empieza con audio. Cuando ya has terminado lo de hoy, dice **Ver el plan**, y sin plan, **Elegir un plan**.
+- **Empezar el Tiempo a solas con Dios** (↩). El botón del altavoz a su lado (⌥↩) lo empieza con audio. Cuando ya has terminado lo de hoy, dice **Ver el plan**, y sin plan, **Elegir un plan**.
 - **Seguir leyendo** donde lo dejaste (⌘R), **Nueva entrada del diario** (⌘J) y **Buscar en la Biblia** (⌘F).
 - **Recordatorio diario**, para activarlo o desactivarlo.
 - **Abrir al iniciar sesión**, para que la app se inicie en la barra de menús al iniciar sesión.

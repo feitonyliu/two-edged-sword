@@ -16,7 +16,7 @@ Biblíuforrit fyrir macOS og Windows, til að lesa Biblíur, skýringarrit, orð
 | [Rannsókn](study.md) | Bera saman þýðingar, Leita, Orðarannsókn |
 | [Þýðingar og handrit](manuscripts.md) | Frávik frá KJV, gríska og hebreska, KJV-saga, Targúmarnir og Talmúd |
 | [Dagbók](journal.md) | Færslur tengdar versum, samstilltar við Markdown-glósuforrit eins og [Brainstead](https://brainstead.davies.co.za/), og prentaðar sem PDF |
-| [Kyrrðartími](quiet-time.md) | Lestraráætlanir, tilbeiðslutónlist, áminningin, valstikan |
+| [Kyrrðarstund](quiet-time.md) | Lestraráætlanir, tilbeiðslutónlist, áminningin, valstikan |
 | [Bæn](prayer.md) | Bænalistinn þinn: flokkar, bænarefni, bænasvör, að biðja í gegnum listann |
 | [Spyrja](ask.md) | Gervigreindaraðstoðin og hvað hún sendir |
 | [Safn](library.md) | Einingarnar þínar, að bæta við fleirum og smíða þær |
@@ -117,7 +117,7 @@ Hlutar Stillinga, í röð:
 - **[Hlustun](app:settings#listening)**: talsröddin, náttúrulegu raddirnar án nettengingar sem á að sækja, hebresku, grísku og latnesku raddirnar, framburður, hraði, og við upplestur: auðkenna hvert orð, halda áfram í næsta kafla eða dagbókarfærslu, lesa versanúmer. Einnig myndirnar sem sýndar eru meðan lag spilar, með versi undir hverri og Biblíunni sem það er úr.
 - **[Dagbók](app:settings#journal)**: hvar færslur eru vistaðar, athugasemdir við hlið versa, og málfarsyfirferð.
 - **[Gervigreindaraðstoð](app:settings#ai-assistant)**: hvaða tól eru uppsett, sjálfgefna líkanið, hvað Spyrja má lesa og senda, hvort hún mælir með næstu spurningu, og spjallið þitt ([Spyrja](ask.md)).
-- **[Kyrrðartími](app:settings#quiet-time)**: daglega áminningin, og hvað gera skal þegar þú dregst aftur úr.
+- **[Kyrrðarstund](app:settings#quiet-time)**: daglega áminningin, og hvað gera skal þegar þú dregst aftur úr.
 - **[Símar og spjaldtölvur](app:settings#phones-and-tablets)**: að para síma, og pöruðu tækin, með því hvenær hvert þeirra samstilltist síðast ([Samstilling við símann](#sync-with-your-phone)).
 - Neðst: útgáfa forritsins, leyfi þess, **Vefsvæði** og **Leita að uppfærslum…**.
 
@@ -128,7 +128,7 @@ Símaforritið, fyrir iPhone, iPad og Android, heldur þessu eins og á þessari
 - bókamerki og auðkenningar
 - dagbókin: færslur sem eru skrifaðar eða breytt í síma eru vistaðar í dagbókarskránum þínum hér
 - bænalistinn
-- lestraráætlanir, dagarnir sem hakað er við, og skref kyrrðartímans
+- lestraráætlanir, dagarnir sem hakað er við, og skref kyrrðarstundarinnar
 - hugvekjuvefsvæðin sem þú hefur bætt við
 - Nýlegt, og kaflinn sem þú ert á í hverri bók
 

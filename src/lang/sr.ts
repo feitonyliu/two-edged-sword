@@ -19,7 +19,7 @@ const sr: Record<keyof typeof en, Entry> = {
   "365 days of similar length": "365 дана сличне дужине",
   "89 days": "89 дана",
   "90 days of similar length": "90 дана сличне дужине",
-  "A Greek or Hebrew word: its meaning and every use": "Грчка или јеврејска реч: њено значење и свака употреба",
+  "A Greek or Hebrew word: its meaning and every use": "Грчка или хебрејска реч: њено значење и свака употреба",
   "A note (optional)": "Белешка (опционо)",
   "A notification at this time if today's reading isn't done. The app keeps running in the menu bar after its window is closed; it can't remind you once you quit it.":
     "Обавештење у ово време ако данашње читање није завршено. Апликација наставља да ради у траци менија и после затварања прозора; не може да вас подсети једном када изађете из ње.",
@@ -28,7 +28,7 @@ const sr: Record<keyof typeof en, Entry> = {
   "A picture whose verse isn't in this Bible is shown without one.": "Слика чији стих није у овој Библији приказује се без стиха.",
   "A quiet pause, with a bell at the end": "Тиха пауза, са звонцем на крају",
   "A time to be quiet before God. A bell ends it, and Quiet time goes on.":
-    "Време да утихнете пред Богом. Звонац га завршава, и Тихо време иде даље.",
+    "Време да утихнете пред Богом. Звонац га завршава, и Тихи час иде даље.",
   "A verse or short passage, chosen by the AI assistant to gather up what the day's reading taught.":
     "Стих или кратак одломак, који AI асистент бира да сабере оно што је данашње читање научило.",
   "A verse that gathers up the day": "Стих који сабере дан",
@@ -309,7 +309,7 @@ const sr: Record<keyof typeof en, Entry> = {
   Earlier: "Раније",
   Either: "Било које",
   "Elsewhere in {book} {chapter}": "На другом месту у {book} {chapter}",
-  "End quiet time": "Завршите тихо време",
+  "End quiet time": "Завршите тихи час",
   English: "енглески",
   "English under each word": "Енглески испод сваке речи",
   Entries: "Уноси",
@@ -364,7 +364,7 @@ const sr: Record<keyof typeof en, Entry> = {
   Finish: "Завршите",
   "Finish by": "Завршите до",
   "Finish this walk-through and mark it done": "Завршите овај обилазак и означите га као завршен",
-  "Finish today's quiet time (F9)": "Завршите данашње тихо време (F9)",
+  "Finish today's quiet time (F9)": "Завршите данашњи тихи час (F9)",
   Finished: "Завршено",
   Finnish: "фински",
   "First chapter": "Прво поглавље",
@@ -385,9 +385,9 @@ const sr: Record<keyof typeof en, Entry> = {
   "For the Greek Bibles. macOS's Greek voices (Melina) speak the modern pronunciation.":
     "За грчке Библије. Грчки гласови на macOS-у (Melina) изговарају савременим изговором.",
   "For the Hebrew Bibles and the Targums. Windows' Hebrew voice (Asaf) speaks the modern pronunciation.":
-    "За јеврејске Библије и таргуме. Јеврејски глас на Windows-у (Asaf) изговара савременим изговором.",
+    "За хебрејске Библије и таргуме. Хебрејски глас на Windows-у (Asaf) изговара савременим изговором.",
   "For the Hebrew Bibles and the Targums. macOS's Hebrew voices (Carmit) speak the modern pronunciation.":
-    "За јеврејске Библије и таргуме. Јеврејски гласови на macOS-у (Carmit) изговарају савременим изговором.",
+    "За хебрејске Библије и таргуме. Хебрејски гласови на macOS-у (Carmit) изговарају савременим изговором.",
   "For the KJV": "За KJV",
   "For the Latin Vulgates. An Italian voice ({names}) says Church Latin the way it is said.":
     "За латинске Вулгате. Италијански глас ({names}) изговара црквени латински онако како се он изговара.",
@@ -419,7 +419,7 @@ const sr: Record<keyof typeof en, Entry> = {
   "Go on": "Наставите",
   "Go on to {label} (F9)": "Идите на {label} (F9)",
   "Go through today's Quiet time, without ticking anything off or marking the day read":
-    "Проиђите данашње Тихо време, без штиклирања и означавања дана као прочитаног",
+    "Проиђите данашњи Тихи час, без штиклирања и означавања дана као прочитаног",
   "Go to": "Идите на",
   "Go to a book, chapter or verse": "Идите на књигу, поглавље или стих",
   "Go to or search": "Идите на или претражујте",
@@ -427,7 +427,7 @@ const sr: Record<keyof typeof en, Entry> = {
   "Go to {book} {chapter}:{verse}": "Идите на {book} {chapter}:{verse}",
   Gold: "Златна",
   Greek: "грчки",
-  "Greek and Hebrew Bibles": "Грчке и јеврејске Библије",
+  "Greek and Hebrew Bibles": "Грчке и хебрејске Библије",
   "Greek voice": "Грчки глас",
   Green: "Зелена",
   Grey: "Сива",
@@ -436,9 +436,9 @@ const sr: Record<keyof typeof en, Entry> = {
   Haitian: "хаитијски",
   "Has the Apocrypha (hover for which)": "Садржи Апокрифе (пређите мишем да видите које)",
   Heading: "Наслов",
-  Hebrew: "јеврејски",
-  "Hebrew & Aramaic": "јеврејски и арамејски",
-  "Hebrew voice": "Јеврејски глас",
+  Hebrew: "хебрејски",
+  "Hebrew & Aramaic": "хебрејски и арамејски",
+  "Hebrew voice": "Хебрејски глас",
   "Making the audio…": "Правим звук…",
   "Natural (needs internet)": "Природни (захтева интернет)",
   "Built-in (offline)": "Уграђени (офлајн)",
@@ -654,7 +654,7 @@ const sr: Record<keyof typeof en, Entry> = {
   "Next ⌘G": "Следеће ⌘G",
   "Next: {label}": "Следеће: {label}",
   "No Bibles found": "Није пронађена ниједна Библија",
-  "No Greek or Hebrew word found for “{word}”.": "Није пронађена грчка ни јеврејска реч за „{word}“.",
+  "No Greek or Hebrew word found for “{word}”.": "Није пронађена грчка ни хебрејска реч за „{word}“.",
   "No chats yet.": "Још нема ћаскања.",
   "No commentary in your library covers {ref}.": "Ниједан коментар у вашој библиотеци не покрива {ref}.",
   "No entries yet. Start one with New entry, or press N on a verse.":
@@ -781,7 +781,7 @@ const sr: Record<keyof typeof en, Entry> = {
   "Play a song in Music and its words show here.": "пустите песму у програму Music и њен текст ће се појавити овде.",
   "Play songs": "Пустите песме",
   "Play songs from Quiet time or Songs for the chapter, and their words show here.":
-    "пустите песме из Тихог времена или „Песме за поглавље“, и њихови текстови ће се појавити овде.",
+    "пустите песме из Тихог часа или „Песме за поглавље“, и њихови текстови ће се појавити овде.",
   "Play these songs": "Пустите ове песме",
   "Play these songs in Music": "Пустите ове песме у програму Music",
   "Play today's songs": "Пустите данашње песме",
@@ -831,9 +831,9 @@ const sr: Record<keyof typeof en, Entry> = {
   Purple: "Љубичаста",
   "Put this in simpler words": "Преведите ово једноставнијим речима",
   Question: "Питање",
-  "Quiet time": "Тихо време",
-  "Quiet time done": "Тихо време завршено",
-  "Quiet time's steps": "Кораци Тихог времена",
+  "Quiet time": "Тихи час",
+  "Quiet time done": "Тихи час завршен",
+  "Quiet time's steps": "Кораци Тихог часа",
   Quit: "Изађите",
   Quote: "Цитат",
   Range: "Опсег",
@@ -991,9 +991,9 @@ const sr: Record<keyof typeof en, Entry> = {
   Speed: "Брзина",
   "Speed and voice": "Брзина и глас",
   Start: "Почните",
-  "Start Quiet time": "Започните Тихо време",
-  "Start Quiet time read with audio": "Започните Тихо време са читањем наглас",
-  "Start Quiet time read with audio (⌥↩)": "Започните Тихо време са читањем наглас (⌥↩)",
+  "Start Quiet time": "Започните Тихи час",
+  "Start Quiet time read with audio": "Започните Тихи час са читањем наглас",
+  "Start Quiet time read with audio (⌥↩)": "Започните Тихи час са читањем наглас (⌥↩)",
   "Start a list": "Започните листу",
   "Start again": "Почните поново",
   "Start from a ready-made order": "Почните од готовог реда",
@@ -1066,7 +1066,7 @@ const sr: Record<keyof typeof en, Entry> = {
     "AI асистент их бира међу песмама за поклоњење у вашој музичкој библиотеци.",
   "The English Bibles since the King James": "Енглеске Библије од King James-а",
   "The Gospels, a chapter a day": "Јеванђеља, по поглавље дневно",
-  "The Greek and Hebrew words the KJV most often translates “{word}”:": "Грчке и јеврејске речи које KJV најчешће преводи са „{word}“:",
+  "The Greek and Hebrew words the KJV most often translates “{word}”:": "Грчке и хебрејске речи које KJV најчешће преводи са „{word}“:",
   "The address must start with https://": "Адреса мора почети са https://",
   "The assistant is writing the overview…": "Асистент пише преглед…",
   "The blessing closes: no AI assistant is set up to choose a verse.": "Завршавамо благословом: AI асистент није подешен да бира стих.",
@@ -1087,7 +1087,7 @@ const sr: Record<keyof typeof en, Entry> = {
   "The devotional's reading for the day.": "Читање дана из духовног размишљања.",
   "The diagram's history and your library's sources go with the question.": "Историја дијаграма и извори из ваше библиотеке иду уз питање.",
   "The entries from {when}.": "Уноси из {when}.",
-  "The interface language; Arabic and Hebrew read right to left.": "Језик сучеља; арапски и јеврејски се читају здесна налево.",
+  "The interface language; Arabic and Hebrew read right to left.": "Језик сучеља; арапски и хебрејски се читају здесна налево.",
   "not yet checked": "још није проверено",
   "This translation hasn't yet been read through by someone who speaks the language. Corrections are welcome on GitHub.":
     "Овај превод још није прочитао неко ко говори тај језик. Исправке су добродошле на GitHub-у.",
@@ -1139,7 +1139,7 @@ const sr: Record<keyof typeof en, Entry> = {
   "Today's reading": "Данашње читање",
   "Today's reading is done": "Данашње читање је завршено",
   "Today's reading {n}": "Данашње читање {n}",
-  "Today's readings in Quiet time": "Данашња читања у Тихом времену",
+  "Today's readings in Quiet time": "Данашња читања у Тихом часу",
   "Total time": "Укупно време",
   "Translated “{q}” in the KJV · {total} times": "У KJV-у преведено са „{q}“ · {total} пута",
   Translation: "Превод",
@@ -1148,7 +1148,7 @@ const sr: Record<keyof typeof en, Entry> = {
   "Try it now": "Пробајте одмах",
   "Try it with audio": "Пробајте уз звук",
   "Try today's Quiet time in this order, without ticking anything off or marking the day read.":
-    "Пробајте данашње Тихо време овим редом, без штиклирања и означавања дана као прочитаног.",
+    "Пробајте данашњи Тихи час овим редом, без штиклирања и означавања дана као прочитаног.",
   Tue: "уто",
   Turkish: "турски",
   "Two-edged Sword has its own copy of these, and e-Sword X has one. Choose which is read.":
@@ -1653,7 +1653,7 @@ const sr: Record<keyof typeof en, Entry> = {
   "Bookmark this chapter": "Обележите ово поглавље",
   "Bookmark this reading": "Обележите ово читање",
   "This computer has no Hebrew voice, so Hebrew and Syriac are read in your English voice.":
-    "Овај рачунар нема глас за јеврејски, па се јеврејски и сиријски читају вашим енглеским гласом.",
+    "Овај рачунар нема глас за хебрејски, па се хебрејски и сиријски читају вашим енглеским гласом.",
   "This computer has no Greek voice, so Greek is read in your English voice.":
     "Овај рачунар нема глас за грчки, па се грчки чита вашим енглеским гласом.",
   "This computer has no Italian voice, so Latin is read in your English voice.":
@@ -1734,7 +1734,7 @@ const sr: Record<keyof typeof en, Entry> = {
   "Delete plan": "Обришите план",
   "Delete “{name}” and its progress?": "Обрисати „{name}“ и његов напредак?",
   "Download F. B. Meyer's notes in the Library first": "Прво преузмите белешке Ф. Б. Мајера у Библиотеци",
-  "Finished. Well done! Choose a new plan under Quiet time.": "Завршено. Браво! Изаберите нови план под Тихим временом.",
+  "Finished. Well done! Choose a new plan under Quiet time.": "Завршено. Браво! Изаберите нови план под Тихим часом.",
   "First other chapter": "Прво друго поглавље",
   "Free software under the GNU General Public License, version 3 or later. Its Bibles, commentaries, dictionaries and books are in the public domain.":
     "Слободан софтвер под лиценцом GNU General Public License, верзија 3 или новија. Њене Библије, коментари, речници и књиге су у јавном власништву.",
@@ -1797,17 +1797,17 @@ const sr: Record<keyof typeof en, Entry> = {
     "Записе о синхронизацији на овом уређају није било могуће прочитати, па ништа није синхронизовано.",
   "This iPad has no Greek voice, so Greek is read in English.": "Овај iPad нема грчки глас, па се грчки чита на енглеском.",
   "This iPad has no Hebrew voice, so Hebrew and Syriac are read in English.":
-    "Овај iPad нема јеврејски глас, па се јеврејски и сиријски читају на енглеском.",
+    "Овај iPad нема хебрејски глас, па се хебрејски и сиријски читају на енглеском.",
   "This iPad has no Italian voice, so Latin is read in English.": "Овај iPad нема италијански глас, па се латински чита на енглеском.",
   "This phone has no Greek voice, so Greek is read in English.": "Овај телефон нема грчки глас, па се грчки чита на енглеском.",
   "This phone has no Hebrew voice, so Hebrew and Syriac are read in English.":
-    "Овај телефон нема јеврејски глас, па се јеврејски и сиријски читају на енглеском.",
+    "Овај телефон нема хебрејски глас, па се хебрејски и сиријски читају на енглеском.",
   "This phone has no Italian voice, so Latin is read in English.": "Овај телефон нема италијански глас, па се латински чита на енглеском.",
   "This tablet has no Greek voice, so Greek is read in English.": "Овај таблет нема грчки глас, па се грчки чита на енглеском.",
   "This tablet has no Hebrew voice, so Hebrew and Syriac are read in English.":
-    "Овај таблет нема јеврејски глас, па се јеврејски и сиријски читају на енглеском.",
+    "Овај таблет нема хебрејски глас, па се хебрејски и сиријски читају на енглеском.",
   "This tablet has no Italian voice, so Latin is read in English.": "Овај таблет нема италијански глас, па се латински чита на енглеском.",
-  "Time for your Quiet Time.": "Време је за ваше Тихо време.",
+  "Time for your Quiet Time.": "Време је за ваш Тихи час.",
   "Today: {reading}": "Данас: {reading}",
   "Try again": "Покушајте поново",
   "Weekdays only is for plans with an end. The first psalm and other chapter are for Psalm, Proverb and one more.":
@@ -1842,7 +1842,7 @@ const sr: Record<keyof typeof en, Entry> = {
     few: "{n} модула на овом таблету.",
     other: "{n} модула на овом таблету.",
   },
-  "Quiet Time": "Тихо време",
+  "Quiet Time": "Тихи час",
   "A verse chosen by your computer's AI assistant to gather up the day. Once it has chosen today's and it has synced, it's shown here (and read aloud with audio); until then this step is left out.":
     "Стих који AI асистент на вашем рачунару бира да сабере дан. Када изабере данашњи и он се синхронизује, приказује се овде (и чита наглас уз звук); дотле се овај корак изоставља.",
   "Add a verse, like John 3:16": "Додајте стих, као John 3:16",
@@ -1853,7 +1853,7 @@ const sr: Record<keyof typeof en, Entry> = {
   "Couldn't save the journal: {error}": "Није било могуће сачувати дневник: {error}",
   "Delete this entry": "Обришите овај унос",
   Edit: "Уредите",
-  "End Quiet time": "Завршите Тихо време",
+  "End Quiet time": "Завршите Тихи час",
   Entry: "Унос",
   "Journal entries on {name}": "Уноси у дневнику за {name}",
   "Journal entry": "Унос у дневнику",
@@ -1876,7 +1876,7 @@ const sr: Record<keyof typeof en, Entry> = {
   "Songs chosen from your computer's Music library by its AI assistant. Once it has chosen today's and they've synced, they play here in {app}; until then this step is left out.":
     "Песме које AI асистент бира из библиотеке Music на вашем рачунару. Када изабере данашње и оне се синхронизују, пуштају се овде у {app}; дотле се овај корак изоставља.",
   "Songs chosen from your computer's Music library by its AI assistant. They play when you go through Quiet time on your computer; here this step is left out.":
-    "Песме које AI асистент бира из библиотеке Music на вашем рачунару. Пуштају се када пролазите кроз Тихо време на рачунару; овде се овај корак изоставља.",
+    "Песме које AI асистент бира из библиотеке Music на вашем рачунару. Пуштају се када пролазите кроз Тихи час на рачунару; овде се овај корак изоставља.",
   "Starting in {app}…": "Покретање у {app}…",
   Steps: "Кораци",
   Tags: "Ознаке",

@@ -117,7 +117,7 @@ const sk: Record<keyof typeof en, Entry> = {
   "Back to your default translation, {abbrev} (set in Settings)": "Späť na tvoj predvolený preklad, {abbrev} (nastavíš v Nastaveniach)",
   "Back to {chapter}:{verse}": "Späť na {chapter}:{verse}",
   "Be still": "Stíšenie",
-  "Be still, and know that I am God. Psalm 46:10": "Utíšte sa a vedzte, že ja som Boh. Žalm 46:11",
+  "Be still, and know that I am God. Psalm 46:10": "Utíchnite a poznajte, že ja som Boh. Žalm 46:11",
   "Before the KJV": "Pred KJV",
   "Behind on a reading plan": "Meškanie v pláne čítania",
   "Behind the words on the Lyrics page, in the artwork's colours.": "Za slovami na stránke s textom piesne, v farbách obrázka.",

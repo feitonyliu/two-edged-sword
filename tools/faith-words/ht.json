@@ -1,0 +1,91 @@
+[
+  {
+    "topic": "Prayer point",
+    "term": "Demann lapriyè",
+    "confidence": "high",
+    "reason": "Three independent evangelical sources call the thing you bring to God in prayer a \"demann\" (request), two of them in this exact phrase. \"Sijè lapriyè\" was not found.",
+    "sources": [
+      {
+        "who": "Church of the Nazarene, 108 lessons",
+        "url": "https://whdl.org/sites/default/files/resource/4567776/108%20Lessons%20Haitian.pdf?language=ht",
+        "quote": "Lapriyè pou demann lapriyè yo"
+      },
+      {
+        "who": "Shepherds Global Classroom",
+        "url": "https://cdn.shepherdsglobal.org/courses/haitian-creole/ICW-4E-ht.pdf",
+        "quote": "Lè nou tande demann lapriyè"
+      },
+      {
+        "who": "Nouvo Lavi a nan Kris, volume 1",
+        "url": "https://nuevavidaencristo.org/wp-content/uploads/haiti-vol-1.pdf",
+        "quote": "yon lis demand priyè"
+      }
+    ],
+    "keys": [
+      "Prayer point"
+    ]
+  },
+  {
+    "topic": "Quiet time",
+    "term": "Moman meditasyon",
+    "confidence": "medium",
+    "reason": "An evangelical discipleship course explains exactly this practice under this name, and says many call it \"Tan rekèyman\". \"Tan kalm\" was not found.",
+    "sources": [
+      {
+        "who": "Nouvo Lavi a nan Kris, volume 1",
+        "url": "https://nuevavidaencristo.org/wp-content/uploads/haiti-vol-1.pdf",
+        "quote": "Yon moman meditasyon se yon randevou chak jou avèk Bondye"
+      },
+      {
+        "who": "Nouvo Lavi a nan Kris, volume 1",
+        "url": "https://nuevavidaencristo.org/wp-content/uploads/haiti-vol-1.pdf",
+        "quote": "Anpil moun rele li “Tan rekèyman,”"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "Answered",
+    "term": "Bondye reponn",
+    "confidence": "medium",
+    "reason": "The usual way evangelical teaching says it.",
+    "sources": [
+      {
+        "who": "Shepherds Global Classroom",
+        "url": "https://cdn.shepherdsglobal.org/courses/haitian-creole/BED-3E-ht.pdf",
+        "quote": "nou sèten Bondye ap reponn lapriyè sa a"
+      }
+    ],
+    "keys": [
+      "Answered"
+    ]
+  },
+  {
+    "topic": "Be still",
+    "term": "Rete trankil",
+    "confidence": "medium",
+    "reason": "Published Haitian Bibles word the verse differently from each other, and teaching on it uses \"trankil\".",
+    "sources": [
+      {
+        "who": "Shepherds Global Classroom",
+        "url": "https://cdn.shepherdsglobal.org/courses/haitian-creole/CF-1E-ht.pdf",
+        "quote": "nou dwe aprann kenbe kalm ak trankil devan Bondye"
+      }
+    ],
+    "keys": [
+      "Be still"
+    ]
+  },
+  {
+    "topic": "Devotional",
+    "term": "Devosyonèl",
+    "confidence": "low",
+    "reason": "Shepherds uses \"devosyon\" for the practice and \"devosyonèl\" as the adjective; the current word is understood.",
+    "sources": [],
+    "keys": [
+      "Devotional"
+    ]
+  }
+]

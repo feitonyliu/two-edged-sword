@@ -16,7 +16,7 @@ Screensaver dan kunci layar tidak menyala selama [Baca](app:read) atau [Bandingk
 
 ### Panel kajian
 
-- **Komentar**: tombol untuk setiap komentar tentang ayat itu, dalam urutan yang Anda atur di [Pustaka](app:library#commentaries); klik salah satu untuk membacanya. Di bawahnya ada referensi silang, dengan tombol masing-masing untuk Treasury of Scripture Knowledge dan OpenBible.info (tautan yang dinilai bermanfaat oleh para pembaca).
+- **Tafsiran**: tombol untuk setiap tafsiran tentang ayat itu, dalam urutan yang Anda atur di [Pustaka](app:library#commentaries); klik salah satu untuk membacanya. Di bawahnya ada referensi silang, dengan tombol masing-masing untuk Treasury of Scripture Knowledge dan OpenBible.info (tautan yang dinilai bermanfaat oleh para pembaca).
 - **Kamus**: ketik sebuah kata untuk mencarinya di semua kamus Anda.
 - **Catatan**: entri jurnal Anda tentang ayat itu.
 - **Peta** untuk ayat itu, dari Bible Maps bawaan dan buku peta Anda sendiri. Klik peta untuk memperbesarnya, lalu zoom dan geser. Di Bible Maps, klik titik atau nama suatu tempat untuk mendaftarkan ayat-ayatnya. Arahkan penunjuk ke sebuah ayat untuk membacanya; klik untuk membukanya.
@@ -29,7 +29,7 @@ Seret pegangan di tepi panel untuk membuatnya lebih lebar atau lebih sempit.
 
 ### Mencari arti kata
 
-Klik kata mana pun untuk melihat kata Yunani atau Ibraninya, cara KJV menerjemahkannya, dan artikel kamus. Tombol speaker di samping kata mengucapkannya. Ini juga berfungsi di komentar, kamus, dan buku.
+Klik kata mana pun untuk melihat kata Yunani atau Ibraninya, cara KJV menerjemahkannya, dan artikel kamus. Tombol speaker di samping kata mengucapkannya. Ini juga berfungsi di tafsiran, kamus, dan buku.
 
 - **Dalam Alkitab tanpa nomor Strong's**, kata itu dicari di ayat yang sama dalam KJV. Jika tidak ada di sana, Anda melihat kata-kata yang paling sering diterjemahkan KJV menjadi kata itu.
 - **Di tempat lain**, Anda melihat kata-kata Yunani dan Ibrani yang paling sering diterjemahkan KJV menjadi kata itu.

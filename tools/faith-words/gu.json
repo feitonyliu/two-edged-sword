@@ -1,0 +1,56 @@
+[
+  {
+    "topic": "Worship",
+    "term": "આરાધના",
+    "confidence": "high",
+    "reason": "GotQuestions names the church's purpose of worship આરાધના, and Pentecostal church books write સ્તુતિ આરાધના for praise and worship, including the songs. The Bibles use the verb ભજવું / ભજન in John 4:24, but ભજન also means a hymn, so it would not separate worship songs from others.",
+    "sources": [
+      {
+        "who": "GotQuestions.org, Gujarati (evangelical)",
+        "url": "https://www.gotquestions.org/Gujarati/Gujarati-now-what.html",
+        "quote": "મંડળીનો ત્રીજો ઉદેશ્ય આરાધના છે"
+      },
+      {
+        "who": "All Peoples Church, Bangalore (Pentecostal/charismatic), Gujarati book",
+        "url": "https://apcwo.org/books/gujarati/ancient-landmarks-gujarati",
+        "quote": "સમકાલીન સ્તુતિ આરાધનાના ગીતોમાં"
+      },
+      {
+        "who": "Gujarati O.V. (BSI), John 4:24",
+        "url": "https://www.bible.com/bible/1691/JHN.4.24",
+        "quote": "તેમનું ભજન કરવું જોઈએ"
+      }
+    ],
+    "keys": [
+      "Worship"
+    ]
+  },
+  {
+    "topic": "Devotional",
+    "term": "દૈનિક મનન",
+    "confidence": "high",
+    "reason": "YouVersion's Gujarati app says દૈનિક મનન for daily devotionals and a Pentecostal church book calls a devotional book દૈનિક મનન પુસ્તક. ભક્તિ-લખાણ was found nowhere. (This wasn't one of the questions.)",
+    "sources": [
+      {
+        "who": "YouVersion, reading plans page",
+        "url": "https://www.bible.com/gu/reading-plans",
+        "quote": "બાઇબલ વાંચન યોજના અને દૈનિક મનન"
+      },
+      {
+        "who": "All Peoples Church, Bangalore (Pentecostal/charismatic), Gujarati book (PDF; stray spaces in its text removed)",
+        "url": "https://apcwo.org/books/gujarati/speak-your-faith-gujarati",
+        "quote": "દૈનિક મનન પુસ્તકની જેમ"
+      }
+    ],
+    "keys": [
+      "Devotional"
+    ]
+  },
+  {
+    "topic": "First psalm",
+    "term": "પહેલું ગીત (ગીતશાસ્ત્ર)",
+    "confidence": "low",
+    "reason": "No published wording for \"first psalm\" was found. The bracket makes the meaning clear, so it stays.",
+    "sources": []
+  }
+]

@@ -12,11 +12,11 @@ macOS ve Windows için bir Kutsal Kitap çalışma uygulaması: Kutsal Kitaplar�
 |---|---|
 | [Başlarken](getting-started.md) | Uygulamanın yaptığı her şeyin adım adım anlatımı |
 | [Eğitimler](https://two-edged-sword.davies.co.za/tutorials/) | Web sitesinde: beş eğitim, her biri gerçek bir görev ve her adım için bir resim |
-| [Okuma](reading.md) | Çalışma bölmesiyle okuma, kitaplar ve tefekkürler, Dinle, bölüm için şarkılar |
+| [Okuma](reading.md) | Çalışma bölmesiyle okuma, kitaplar ve ruhsal okumalar, Dinle, bölüm için şarkılar |
 | [Çalışma](study.md) | Çevirileri karşılaştırma, Ara, Kelime Çalışması |
 | [Çeviriler ve el yazmaları](manuscripts.md) | KJV'den farklar, Yunanca ve İbranice, KJV Geçmişi, Targumlar ve Talmud |
 | [Günlük](journal.md) | Ayetlere bağlı maddeler; [Brainstead](https://brainstead.davies.co.za/) gibi Markdown not uygulamalarıyla eşit tutulur ve PDF olarak yazdırılır |
-| [Sessiz zaman](quiet-time.md) | Okuma planları, ibadet müziği, hatırlatma, menü çubuğu |
+| [Sessiz zaman](quiet-time.md) | Okuma planları, tapınma müziği, hatırlatma, menü çubuğu |
 | [Dua](prayer.md) | Dua listeniz: kategoriler, dua konuları, cevaplanan dualar, baştan sona dua etme |
 | [Sor](ask.md) | Yapay zekâ asistanı ve gönderdikleri |
 | [Kütüphane](library.md) | Modülleriniz, yenilerini ekleme ve oluşturma |
@@ -33,7 +33,7 @@ Bundan sonra macOS, uygulamanın kullandığı her şey için bir kez izin ister
 | Diğer uygulamalardaki verilere erişim | İlk açılışta, e-Sword X yüklüyse | e-Sword X'in kütüphanesini okumak |
 | Belgeler klasörü | Günlüğe ilk kayıtta | Belgeler › Two-edged Sword içindeki günlük |
 | Bildirimler | Günlük hatırlatma açıldığında | [Hatırlatma](quiet-time.md#daily-reminder) |
-| Müzik'i denetleme | İlk ibadet şarkısında | [İbadet müziği](quiet-time.md#worship-music) |
+| Müzik'i denetleme | İlk tapınma şarkısında | [Tapınma müziği](quiet-time.md#worship-music) |
 
 Yanlışlıkla reddedilen bir izin, Sistem Ayarları › Gizlilik ve Güvenlik'ten verilebilir.
 <!-- /mac -->
@@ -62,7 +62,7 @@ Windows'ta da aynı şekilde çalışır; şunlar dışında:
 | Verileriniz | `%APPDATA%\Two-edged Sword` içinde. **Uygulama verilerini sil** işaretliyken kaldırmak bunları siler; Belgeler'deki günlüğünüz kalır |
 | Sesler | Windows'un kendi sesleri: İbranice ve Yunanca dahil daha fazlasını [Daha iyi sesler](reading.md#better-voices) bölümünde anlatıldığı gibi ekleyin |
 | Yazım | Windows'un kendi yazım denetleyicisi. Dil bilgisi, Mac'te olduğu gibi Harper ile denetlenir |
-| İbadet şarkıları | Müzik klasörünüzdeki müzik dosyaları, uygulama tarafından çalınır ([İbadet müziği](quiet-time.md#worship-music)) |
+| Tapınma şarkıları | Müzik klasörünüzdeki müzik dosyaları, uygulama tarafından çalınır ([Tapınma müziği](quiet-time.md#worship-music)) |
 | Pencere | Başlık çubuğu yoktur: simge durumuna küçültme, ekranı kaplama ve kapatma sağ üsttedir. Pencereyi taşımak için üst çubuğun boş kısmını sürükleyin; ekranı kaplatmak için çift tıklayın. Windows 11'in ekran düzenleri için fareyi ekranı kaplama düğmesinin üzerinde tutun |
 | Menü çubuğu simgesi | Bildirim alanında, saatin yanında; Yardım ve Güncellemeleri Denetle… ile |
 | Sor | Her yapay zekâ aracı Windows hesabınıza yüklenir ([Sor](ask.md#claude-code-codex-antigravity-or-copilot)) |
@@ -129,10 +129,10 @@ iPhone, iPad ve Android için telefon uygulaması şunları bu bilgisayardakiyle
 - günlük: telefonda yazılan veya değiştirilen maddeler buradaki günlük dosyalarınıza kaydedilir
 - dua listesi
 - okuma planları, işaretlenen günler ve Sessiz zaman'ın adımları
-- eklediğiniz tefekkür web siteleri
+- eklediğiniz günlük ruhsal okuma siteleri
 - Son kullanılanlar ve her kitapta bulunduğunuz bölüm
 
-Burada seçilen bugünün ibadet şarkıları ve kapanış ayeti, çalınmak ve okunmak üzere telefona gönderilir.
+Burada seçilen bugünün tapınma şarkıları ve kapanış ayeti, çalınmak ve okunmak üzere telefona gönderilir.
 
 Bir telefon veya tablet eşleştirmek için:
 

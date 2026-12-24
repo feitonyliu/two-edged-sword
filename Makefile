@@ -33,6 +33,7 @@ check:
 	node --experimental-strip-types tools/plans_test.ts
 	node --experimental-strip-types tools/searching_test.ts
 	python3 tools/dictcheck.py validate
+	python3 tools/faithwords.py check
 
 test: check
 

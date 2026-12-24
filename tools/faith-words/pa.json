@@ -1,0 +1,67 @@
+[
+  {
+    "topic": "Worship",
+    "term": "ਅਰਾਧਨਾ",
+    "confidence": "high",
+    "reason": "GotQuestions, a Pentecostal church's books and Christianity Today all write ਅਰਾਧਨਾ for church worship, and a song index lists worship songs under ਆਰਾਧਨਾ (another spelling). The Bibles are divided in John 4:24 (ਬੰਦਗੀ, ਭਗਤੀ, ਉਪਾਸਨਾ), so ਬੰਦਗੀ isn't wrong, but no church source checked uses it for worship songs.",
+    "sources": [
+      {
+        "who": "GotQuestions.org, Punjabi (evangelical)",
+        "url": "https://www.gotquestions.org/I-Punjabi/Punjabi-now-what.html",
+        "quote": "ਕਲੀਸਿਯਾ ਦਾ ਤੀਜਾ ਉਦੇਸ਼ ਅਰਾਧਨਾ ਕਰਨਾ ਹੈ"
+      },
+      {
+        "who": "All Peoples Church, Bangalore (Pentecostal/charismatic), Punjabi book",
+        "url": "https://apcwo.org/books/punjabi/ancient-landmarks-punjabi",
+        "quote": "ਉਸਤਤ ਅਤੇ ਅਰਾਧਨਾ ਦੇ ਤਤਕਾਲੀਨ ਗੀਤ"
+      },
+      {
+        "who": "Christianity Today, Punjabi",
+        "url": "https://www.christianitytoday.com/2024/01/lohri-sin-sesame-sikh-punjab-christians-winter-festival-pa/",
+        "quote": "ਪੰਜਾਬੀਆਂ ਲਈ ਅਰਾਧਨਾ ਸਭਾ ਚਲਾਈ ਜਾਂਦੀ ਹੈ"
+      },
+      {
+        "who": "Punjabi O.V. (BSI), John 4:24, evidence against",
+        "url": "https://www.bible.com/bible/1687/JHN.4.24",
+        "quote": "ਆਤਮਾ ਅਤੇ ਸਚਿਆਈ ਨਾਲ ਭਗਤੀ ਕਰਨ"
+      }
+    ],
+    "keys": [
+      "Worship"
+    ]
+  },
+  {
+    "topic": "The Gospels",
+    "term": "ਇੰਜੀਲਾਂ",
+    "confidence": "high",
+    "reason": "The published Punjabi Bible titles the book ਮੱਤੀ ਦੀ ਇੰਜੀਲ and calls it ਇੰਜੀਲ in its introduction; ਖੁਸ਼ਖਬਰੀ is its word for the good news itself (Mark 1:1). The phone guide already says ਇੰਜੀਲਾਂ.",
+    "sources": [
+      {
+        "who": "Punjabi Indian Revised Version, Matthew",
+        "url": "https://ebible.org/pan/MAT01.htm",
+        "quote": "ਮੱਤੀ ਦੀ ਇੰਜੀਲ"
+      }
+    ]
+  },
+  {
+    "topic": "Devotional",
+    "term": "ਰੋਜ਼ਾਨਾ ਮਨਨ",
+    "confidence": "low",
+    "reason": "Evidence is thin and divided: YouVersion says ਰੋਜ਼ਾਨਾ ਭਗਤੀ, but the BSI Bible uses ਭਗਤੀ for worship itself. ਮਨਨ is what a Pentecostal book tells readers to do with a passage, so the current word is understood. Nothing was found for ਮਨਨ ਪੁਸਤਕ or for how devotionals are counted.",
+    "sources": [
+      {
+        "who": "YouVersion, reading plans page",
+        "url": "https://www.bible.com/pa/reading-plans",
+        "quote": "ਬਾਈਬਲ ਰੀਡਿੰਗ ਪਲਾਨ ਅਤੇ ਰੋਜ਼ਾਨਾ ਭਗਤੀ"
+      },
+      {
+        "who": "All Peoples Church, Bangalore (Pentecostal/charismatic), Punjabi book",
+        "url": "https://apcwo.org/books/punjabi/the-fathers-love-punjabi",
+        "quote": "ਮਨਨ ਕਰੋ ਅਤੇ ਵਿਚਾਰ ਕਰੋ"
+      }
+    ],
+    "keys": [
+      "Devotional"
+    ]
+  }
+]

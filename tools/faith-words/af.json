@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Wees stil, en weet dat Ek God is. Psalm 46:11",
+    "confidence": "high",
+    "reason": "Not asked, but the same fault: Afrikaans Bibles number it 11. The wording stays close to the Nuwe Lewende Vertaling.",
+    "sources": [
+      {
+        "who": "Afrikaans Bible on DailyVerses",
+        "url": "https://dailyverses.net/af/psalms/46",
+        "quote": "Laat staan en weet dat Ek God is; Ek sal hoog wees onder die nasies, hoog op die aarde. Psalm 46:11"
+      },
+      {
+        "who": "Nuwe Lewende Vertaling (quoted in search results, page not opened)",
+        "url": "https://www.bible.com/bible/117/PSA.46.11.NLV",
+        "quote": "Wees stil en weet Ek is God!"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  },
+  {
+    "topic": "Quiet time",
+    "term": "Stiltetyd",
+    "confidence": "medium",
+    "reason": "GotQuestions' Afrikaans page uses this word for exactly this practice.",
+    "sources": [
+      {
+        "who": "GotQuestions, Afrikaans",
+        "url": "https://www.gotquestions.org/Afrikaans/daaglikse-stiltetyd.html",
+        "quote": "Is dit belangrik vir 'n Christen om daaglikse stiltetyd te hê?"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  }
+]

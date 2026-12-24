@@ -1,0 +1,49 @@
+[
+  {
+    "topic": "Quiet time",
+    "term": "নীরব সময়",
+    "confidence": "medium",
+    "reason": "GotQuestions gives exactly this as the name Christians use.",
+    "sources": [
+      {
+        "who": "GotQuestions.org, Bengali (evangelical)",
+        "url": "https://www.gotquestions.org/Bengali/Bengali-now-what.html",
+        "quote": "কোন কোন লোক এই সময়কে বলে থাকেন, “নীরব সময়”"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "Worship",
+    "term": "উপাসনা",
+    "confidence": "high",
+    "reason": "Published Bibles have it in John 4:24 and GotQuestions names worship with it. A Pentecostal church's books say আরাধনা, which is also fine.",
+    "sources": [
+      {
+        "who": "Bengali Contemporary Version, John 4:24",
+        "url": "https://www.bible.com/bible/2412/JHN.4.24",
+        "quote": "তাদেরকে আত্মায় ও সত্যে উপাসনা করতে হবে"
+      },
+      {
+        "who": "GotQuestions.org, Bengali (evangelical)",
+        "url": "https://www.gotquestions.org/Bengali/Bengali-now-what.html",
+        "quote": "তৃতীয় উদ্দেশ্য হচ্ছে উপাসনা করা"
+      }
+    ],
+    "keys": [
+      "Worship"
+    ]
+  },
+  {
+    "topic": "Answered",
+    "term": "উত্তর পাওয়া গেছে",
+    "confidence": "low",
+    "reason": "The doubt was about উত্তরিত, which has already been replaced by the plain wording. No published prayer-list label was looked for.",
+    "sources": [],
+    "keys": [
+      "Answered"
+    ]
+  }
+]

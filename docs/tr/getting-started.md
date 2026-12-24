@@ -11,7 +11,7 @@ Uygulama, **Bana tekrar sorma** işaretlenene kadar her açılışta bu anlatım
 Web sitesindeki [eğitimler](https://two-edged-sword.davies.co.za/tutorials/), her adım için bir resimle beş gerçek görevi baştan sona izler.
 
 <!-- github -->
-**İçindekiler:** [Buradan başlayın](#start-here) · [Kutsal Kitabı okuyun](#read-the-bible) · [Bir ayeti inceleyin](#study-a-verse) · [Yunanca ve İbranice](#greek-and-hebrew) · [Çevirileri karşılaştırın](#compare-translations) · [Arama](#search) · [Vurgular, yer imleri ve notlar](#highlights-bookmarks-and-notes) · [Dinleme](#listen) · [Kitaplar, tefekkürler ve haritalar](#books-devotionals-and-maps) · [Günlük tutun](#keep-a-journal) · [Sessiz zaman](#quiet-time) · [İbadet müziği](#worship-music) · [Dua](#prayer) · [Kutsal Yazılar hakkında sorun](#ask-about-scripture) · [Çeviriler ve el yazmaları](#translations-and-manuscripts) · [Modül ekleyin](#add-modules) · [Kendinize göre ayarlayın](#make-it-yours)
+**İçindekiler:** [Buradan başlayın](#start-here) · [Kutsal Kitabı okuyun](#read-the-bible) · [Bir ayeti inceleyin](#study-a-verse) · [Yunanca ve İbranice](#greek-and-hebrew) · [Çevirileri karşılaştırın](#compare-translations) · [Arama](#search) · [Vurgular, yer imleri ve notlar](#highlights-bookmarks-and-notes) · [Dinleme](#listen) · [Kitaplar, ruhsal okumalar ve haritalar](#books-devotionals-and-maps) · [Günlük tutun](#keep-a-journal) · [Sessiz zaman](#quiet-time) · [Tapınma müziği](#worship-music) · [Dua](#prayer) · [Kutsal Yazılar hakkında sorun](#ask-about-scripture) · [Çeviriler ve el yazmaları](#translations-and-manuscripts) · [Modül ekleyin](#add-modules) · [Kendinize göre ayarlayın](#make-it-yours)
 <!-- /github -->
 
 ## Buradan başlayın
@@ -31,7 +31,7 @@ e-Sword X'iniz varsa, uygulama onun kütüphanesini de değiştirmeden okur.
 ### Uygulamanın istediği izinleri verin
 
 <!-- mac -->
-macOS her biri için bir kez sorar: e-Sword X'in kütüphanesini okumak, Belgeler klasörünü kullanmak (günlük için), bildirim göndermek (hatırlatma için) ve Müzik'i denetlemek (ibadet şarkıları için). İzin verin. Yanlışlıkla reddedilen bir izin, Sistem Ayarları › Gizlilik ve Güvenlik'ten verilebilir.
+macOS her biri için bir kez sorar: e-Sword X'in kütüphanesini okumak, Belgeler klasörünü kullanmak (günlük için), bildirim göndermek (hatırlatma için) ve Müzik'i denetlemek (tapınma şarkıları için). İzin verin. Yanlışlıkla reddedilen bir izin, Sistem Ayarları › Gizlilik ve Güvenlik'ten verilebilir.
 <!-- /mac -->
 <!-- windows -->
 Verilecek izin yok: uygulama hiçbir izin istemez.
@@ -169,13 +169,13 @@ Kutsal Kitap, kitaplar ve günlüğünüz, sesli okunur. [Dinle](reading.md#list
 
 En iyi sesler doğal seslerdir. Bunları Ayarlar › Dinleme'de, **Doğal çevrimdışı sesler** altında bir kez indirin. [Daha iyi sesler](reading.md#better-voices) bölümünde daha fazlası var.
 
-## Kitaplar, tefekkürler ve haritalar
+## Kitaplar, ruhsal okumalar ve haritalar
 
-Başvuru kitapları ve tefekkürler, Kutsal Kitapla aynı araçlarla okuyucuda açılır. [Kitaplar ve tefekkürler](reading.md#books-and-devotionals) bölümünde daha fazlası var.
+Başvuru kitapları ve ruhsal okumalar, Kutsal Kitapla aynı araçlarla okuyucuda açılır. [Kitaplar ve ruhsal okumalar](reading.md#books-and-devotionals) bölümünde daha fazlası var.
 
 ### Bir kitap açın
 
-Kutsal Kitap menüsünün yanındaki **Kitaplar**'a tıklayın ve birini seçin. Bir tefekkür bugünün okumasında açılır.
+Kutsal Kitap menüsünün yanındaki **Kitaplar**'a tıklayın ve birini seçin. Bir ruhsal okuma kitabı bugünün okumasında açılır.
 
 Bir paragrafı vurgulamak, yer imi koymak, not almak, dinlemek veya onun hakkında sormak için, ayette olduğu gibi ona tıklayın. Büyütmek için bir resme veya haritaya tıklayın.
 
@@ -203,19 +203,19 @@ Bir yılda Kutsal Kitap gibi bir plan seçin ya da **Plan oluştur…** ile kend
 
 ### Sessiz zamanınızı düzenleyin
 
-**Adım ekle** dua, ibadet şarkıları, bir okuma, bir tefekkür, bir kapanış ayeti, favori bir kıta veya sessizce durmak için bir ara ekler. Bir adımı taşımak için sürükleyin.
+**Adım ekle** dua, tapınma şarkıları, bir okuma, bir ruhsal okuma, bir kapanış ayeti, favori bir kıta veya sessizce durmak için bir ara ekler. Bir adımı taşımak için sürükleyin.
 
 ### Her gün okuyun
 
 **Oku** adımlardan geçer; **Sesli oku** onları sesli okur. Ayarlar › Sessiz zaman size her gün hatırlatabilir.
 
-## İbadet müziği
+## Tapınma müziği
 
-Kendi müziğinizden, okuduğunuza uygun seçilmiş şarkılar. [İbadet müziği](quiet-time.md#worship-music) bölümünde daha fazlası var.
+Kendi müziğinizden, okuduğunuza uygun seçilmiş şarkılar. [Tapınma müziği](quiet-time.md#worship-music) bölümünde daha fazlası var.
 
-### Sessiz zamanda ibadet
+### Sessiz zamanda tapınma
 
-Sessiz zaman'a bir **İbadet** adımı ekleyin. Yapay zekâ asistanı günün okumalarına uygun şarkılar seçer ve sözleri çalarken ekranda görünür.
+Sessiz zaman'a bir **Tapınma** adımı ekleyin. Yapay zekâ asistanı günün okumalarına uygun şarkılar seçer ve sözleri çalarken ekranda görünür.
 
 <!-- mac -->
 Şarkılar kütüphanenizden Apple Music'te çalar.

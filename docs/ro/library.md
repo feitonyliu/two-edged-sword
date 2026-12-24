@@ -131,7 +131,7 @@ Aplicația citește formatele Mac ale e-Sword X:
 | `.dcti` | Dicționare |
 | `.lexi` | Lexicoane |
 | `.refi` | Cărți de referință, hărți și cronologii |
-| `.devi` | Meditațiuni |
+| `.devi` | Devoționale |
 
 Ecranul Bibliotecă dă hărților și cronologiilor o fișă proprie, la fel și tratatelor Talmudului.
 
@@ -183,7 +183,7 @@ Acestea sunt în domeniul public. Cele marcate cu e-Sword provin din fereastra D
 - Vincent's Word Studies (e-Sword): note despre cuvintele grecești, verset cu verset. Word Pictures de Robertson (e-Sword) este asemănător, dar nu în întregime în domeniul public: ultimele două volume sunt protejate de drepturi de autor în SUA până în 2028 și 2029.
 - Cambridge Bible, Companion Bible de Bullinger și Expositions de MacLaren (e-Sword); Lange și Meyer (Bible Support).
 
-**Cărți și meditațiuni**
+**Cărți și devoționale**
 
 - Părinții antiniceeni (Ante-Nicene Fathers), Institutele lui Calvin și History of the Christian Church de Schaff (e-Sword).
 - Faith's Checkbook de Spurgeon și predicile lui (Bible Support).

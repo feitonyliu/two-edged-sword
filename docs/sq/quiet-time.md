@@ -1,8 +1,8 @@
 <!-- source: quiet-time.md babb0549f410 -->
 
-# Koha e heshtjes
+# Koha e qetë
 
-<sub>[Karakteristika](features.md) › Koha e heshtjes</sub>
+<sub>[Karakteristika](features.md) › Koha e qetë</sub>
 
 <!-- github -->
 **Përmbajtja:** [Planet](#plans) · [Hapat](#steps) · [Muzika e adhurimit](#worship-music) · [Lutja](#prayer) · [Vargu i mbylljes](#closing-verse) · [Pjesa e preferuar](#favourite-passage) · [Kujtesa e përditshme](#daily-reminder) · [Shiriti i menuve](#menu-bar)
@@ -46,7 +46,7 @@ Kur humbisni ditë, plani tregon sa lexime keni mbetur pas. Klikojeni, ose **Sht
 - **Arri planin**: mbani datat, dhe lexoni ditët e humbura bashkë me të sotmen.
 - **Kapërce ato**: shënoni leximet e humbura si të kapërcyera. Ato mbeten në kalendar për t'i lexuar kur të doni.
 
-**Bëje gjithmonë këtë** e bën zgjedhjen tuaj të parazgjedhur. Ndryshojeni te Cilësimet › Koha e heshtjes › **Kur mbetem pas**. Psalmi, Proverbja dhe një tjetër nuk mbetet kurrë pas.
+**Bëje gjithmonë këtë** e bën zgjedhjen tuaj të parazgjedhur. Ndryshojeni te Cilësimet › Koha e qetë › **Kur mbetem pas**. Psalmi, Proverbja dhe një tjetër nuk mbetet kurrë pas.
 
 ### Meditimet në internet
 
@@ -58,7 +58,7 @@ Kur humbisni ditë, plani tregon sa lexime keni mbetur pas. Klikojeni, ose **Sht
 
 ## Hapat
 
-Faqja e një plani rendit hapat e Kohës së heshtjes sipas radhës që vijnë. Mund të shtoni çdo hap, sa herë të doni, me çdo radhë.
+Faqja e një plani rendit hapat e Kohës së qetë sipas radhës që vijnë. Mund të shtoni çdo hap, sa herë të doni, me çdo radhë.
 
 | Hapi | Çfarë bën |
 |---|---|
@@ -75,13 +75,13 @@ Faqja e një plani rendit hapat e Kohës së heshtjes sipas radhës që vijnë. 
 - Koshi në një hap e heq atë.
 - Klikoni një hap për ta ndryshuar në panelin pranë listës: sa këngë, cili lexim, cili meditim, cila pjesë, sa i gjatë pushimi.
 - **Fillo nga…** i zëvendëson hapat me një radhë të gatshme.
-- **Koha gjithsej**, nën hapat, është afërsisht sa zgjat Koha e heshtjes.
+- **Koha gjithsej**, nën hapat, është afërsisht sa zgjat Koha e qetë.
 - Një hap Leximi mund të jetë një pjesë e ditës, që këngët ose lutja të vendosen midis leximeve. Pjesët që nuk i ka asnjë hap Leximi lexohen pas të fundit.
 - Adhurimi dhe Vargu i mbylljes zgjedhin nga leximi i ditës: pa një hap Leximi, e thonë këtë.
 - Lutja lihet jashtë kur lista juaj e lutjeve është bosh.
 - Hapat ruhen me planin, dhe sinkronizohen me të në aplikacionin e telefonit.
 
-**Provoje tani**, nën hapat, e kryen Kohën e heshtjes së sotme pa shënuar asgjë si të lexuar. **Provoje me audio** bën të njëjtën gjë, me zë.
+**Provoje tani**, nën hapat, e kryen Kohën e qetë të sotme pa shënuar asgjë si të lexuar. **Provoje me audio** bën të njëjtën gjë, me zë.
 
 ## Muzika e adhurimit
 
@@ -90,10 +90,10 @@ Shtoni një hap **Adhurimi** te [hapat](#steps) e një plani. Asistenti AI zgjed
 - Çdo hap Adhurimi ka numrin e vet të këngëve, 1 deri 5, dhe luan këngë të ndryshme.
 - **Lloji i këngëve** zgjedh këngë lëvdimi (të gjalla), këngë adhurimi (më të ngadalta dhe më të qeta), ose cilëndo.
 - Zgjidhen vetëm këngë me zhanër Christian, Gospel, Worship, Praise, Religious, Inspirational, CCM ose Messianic.
-- Një këngë që ka luajtur Koha e heshtjes nuk zgjidhet sërish për 14 ditë.
+- Një këngë që ka luajtur Koha e qetë nuk zgjidhet sërish për 14 ditë.
 - Gjatë një hapi Adhurimi, Space ose F8 i ndal këngët dhe F9 shkon te tjetra.
 - Ndërsa luhet një këngë, emri i saj dhe një buton pauze qëndrojnë në shiritin e sipërm në çdo ekran.
-- Një telefon ose tablet i sinkronizuar luan të njëjtat këngë në Kohën e vet të heshtjes, pasi të jenë zgjedhur këtu. Një iPhone ose iPad i luan në Music; një pajisje Android i luan në Apple Music.
+- Një telefon ose tablet i sinkronizuar luan të njëjtat këngë në Kohën e vet të qetë, pasi të jenë zgjedhur këtu. Një iPhone ose iPad i luan në Music; një pajisje Android i luan në Apple Music.
 <!-- mac -->
 - Nuk zgjidhen këngët që Music nuk mund t'i luajë: ato që Apple Music nuk i ka më, dhe ato të pashënuara në Music.
 <!-- /mac -->
@@ -106,7 +106,7 @@ Ndërsa luhen këngët, fjalët e tyre shfaqen në kolonën e leximit. Emri i k�
 - Kur teksti ka kohë të caktuara, rreshti që po këndohet ndriçohet dhe mbahet në pamje.
 - Një këngë pa tekst merr në vend të tij flakë që digjen butë, duke lëvizur sipas ritmit të këngës.
 - Figura të zbehta vijnë e shkojnë pranë fjalëve, secila me një varg. Cilësimet › Dëgjimi › **Gjatë luajtjes së një kënge** i fik ato, ose vargjet e tyre; **Vargje nga** zgjedh Biblën.
-- Shiriti i Kohës së heshtjes tregon sa keni ecur në këngë.
+- Shiriti i Kohës së qetë tregon sa keni ecur në këngë.
 - ⌘. është modaliteti i përqendrimit: kënga në gjithë dritaren. Esc del prej tij.
 - **Teksti i këngës** në shirit i kthen fjalët nëse keni shkuar gjetkë.
 <!-- mac -->
@@ -122,7 +122,7 @@ Herën e parë, macOS pyet nëse aplikacioni mund ta kontrollojë Music.
 
 ## Lutja
 
-Shtoni një hap **Lutja** te [hapat](#steps) e një plani për t'u lutur çdo ditë me radhë për [listën tuaj të lutjeve](prayer.md): kërkesat një nga një, me **Tjetri**, **Prapa** dhe **I përgjigjur**. **Vazhdo** në fund vazhdon me Kohën e heshtjes.
+Shtoni një hap **Lutja** te [hapat](#steps) e një plani për t'u lutur çdo ditë me radhë për [listën tuaj të lutjeve](prayer.md): kërkesat një nga një, me **Tjetri**, **Prapa** dhe **I përgjigjur**. **Vazhdo** në fund vazhdon me Kohën e qetë.
 
 ## Vargu i mbylljes
 
@@ -130,7 +130,7 @@ Shtoni një hap **Vargu i mbylljes** te [hapat](#steps) e një plani. Është nj
 
 - Pjesa hapet në lexuesin e Biblës, e nxjerrë në pah, me një kartë që tregon si e përmbledh ditën.
 - Me audio, lexohet me zë pas një numërimi mbrapsht. **Lexo tani** e kapërcen pritjen.
-- Si hapi i fundit, mbetet e hapur kur mbaron, dhe **Përfundo** e mbyll Kohën e heshtjes.
+- Si hapi i fundit, mbetet e hapur kur mbaron, dhe **Përfundo** e mbyll Kohën e qetë.
 - Pa asistent AI, mbyll në vend të tij bekimi i Numrave 6:24–26.
 - Një telefon ose tablet i sinkronizuar tregon të njëjtin varg mbylljeje.
 
@@ -139,11 +139,11 @@ Shtoni një hap **Vargu i mbylljes** te [hapat](#steps) e një plani. Është nj
 Një pjesë që zgjidhni vetë, si Proverbet 3:5–6, e lexuar çdo ditë. Shtoni një hap **Pjesa e preferuar** te [hapat](#steps) e një plani, kudo që ta doni.
 
 - Shkruani pjesën dhe klikoni **Ndrysho**.
-- Si hapi i fundit, mbetet e hapur kur mbaron, dhe **Përfundo** e mbyll Kohën e heshtjes.
+- Si hapi i fundit, mbetet e hapur kur mbaron, dhe **Përfundo** e mbyll Kohën e qetë.
 
 ## Kujtesa e përditshme
 
-Ndizeni te Cilësimet › Koha e heshtjes. Në orën që zgjidhni, nëse nuk keni lexuar ende, dërgon një njoftim me leximet e ditës.
+Ndizeni te Cilësimet › Koha e qetë. Në orën që zgjidhni, nëse nuk keni lexuar ende, dërgon një njoftim me leximet e ditës.
 
 <!-- mac -->
 Kur e ndizni, dërgon menjëherë një njoftim, që macOS t'ju kërkojë t'i lejoni njoftimet. Nëse nuk vjen asnjë, lejojeni Two-edged Sword te System Settings › Notifications.
@@ -157,7 +157,7 @@ Mbyllja e dritares e lë aplikacionin në <!-- mac -->shiritin e menuve<!-- /mac
 
 - Leximi i sotëm, plani dhe sa keni ecur në të. Tregon kur e sotmja është kryer.
 - **Ditë rresht**, **Këtë javë** dhe **Plani**: ditët e lexuara njëra pas tjetrës, ditët e lexuara nga shtatë të fundit, dhe ecuria e planit. Klikoni cilindo prej tyre për të hapur Planet.
-- **Fillo Kohën e heshtjes** (↩). Butoni i altoparlantit pranë (⌥↩) e nis me audio. Pasi e sotmja të jetë kryer, thotë **Shiko planin**, dhe pa plan **Zgjidhni një plan**.
+- **Fillo Kohën e qetë** (↩). Butoni i altoparlantit pranë (⌥↩) e nis me audio. Pasi e sotmja të jetë kryer, thotë **Shiko planin**, dhe pa plan **Zgjidhni një plan**.
 - **Vazhdo leximin** aty ku e latë (⌘R), **Hyrje e re në ditar** (⌘J) dhe **Kërko në Bibël** (⌘F).
 - **Kujtesja e përditshme**, për ta ndezur ose fikur.
 - **Hap gjatë hyrjes**, për ta nisur aplikacionin në shiritin e menuve kur hyni në llogari.

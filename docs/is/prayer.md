@@ -50,4 +50,4 @@ Hakaðu í hringinn við hlið bænarefnis þegar bæninni er svarað. Það fæ
 - **Svarað** merkir bænarefnið sem svarað og heldur áfram.
 - **Ljúka**, á síðasta bænarefninu, lýkur listanum. Þá fer **Byrja aftur** aftur á fyrsta bænarefnið, og **Loka** lokar.
 
-Til að biðja í gegnum listann þinn í kyrrðartímanum skaltu bæta **Bæn**-skrefi við [skref](quiet-time.md#steps) áætlunar.
+Til að biðja í gegnum listann þinn í kyrrðarstundinni skaltu bæta **Bæn**-skrefi við [skref](quiet-time.md#steps) áætlunar.

@@ -16,7 +16,7 @@ Um app de estudo bíblico para macOS e Windows, para ler Bíblias, comentários,
 | [Estudo](study.md) | Comparar traduções, Pesquisar, Estudo de palavras |
 | [Traduções e manuscritos](manuscripts.md) | Diferenças em relação à KJV, grego e hebraico, História da KJV, os Targuns e o Talmude |
 | [Diário](journal.md) | Entradas vinculadas a versículos, mantidas em sincronia com apps de notas em Markdown como o [Brainstead](https://brainstead.davies.co.za/) e impressas em PDF |
-| [Tempo a sós](quiet-time.md) | Planos de leitura, música de adoração, o lembrete, a barra de menus |
+| [Tempo a sós com Deus](quiet-time.md) | Planos de leitura, música de adoração, o lembrete, a barra de menus |
 | [Oração](prayer.md) | Sua lista de oração: categorias, pedidos, orações respondidas, orar por tudo |
 | [Perguntas](ask.md) | O assistente de IA e o que ele envia |
 | [Biblioteca](library.md) | Seus módulos, como adicionar e criar outros |
@@ -117,7 +117,7 @@ As seções das Configurações, em ordem:
 - **[Escuta](app:settings#listening)**: a voz, as vozes naturais offline para baixar, as vozes em hebraico, grego e latim, pronúncias, velocidade e, durante a leitura em voz alta: destacar cada palavra, seguir para o próximo capítulo ou entrada do diário, ler os números dos versículos. Também as imagens mostradas enquanto uma música toca, com um versículo sob cada uma e a Bíblia de onde ele vem.
 - **[Diário](app:settings#journal)**: onde as entradas são salvas, notas ao lado dos versículos e verificação gramatical.
 - **[Assistente de IA](app:settings#ai-assistant)**: quais ferramentas estão instaladas, o modelo padrão, o que Perguntas pode ler e enviar, se ele sugere a próxima pergunta, e suas conversas ([Perguntas](ask.md)).
-- **[Tempo a sós](app:settings#quiet-time)**: o lembrete diário e o que fazer quando você ficar atrasado.
+- **[Tempo a sós com Deus](app:settings#quiet-time)**: o lembrete diário e o que fazer quando você ficar atrasado.
 - **[Celulares e tablets](app:settings#phones-and-tablets)**: parear um celular e os aparelhos pareados, com a última sincronização de cada um ([Sincronizar com o celular](#sync-with-your-phone)).
 - No final: a versão do app, a licença, **Site** e **Verificar se há atualizações…**.
 
@@ -128,7 +128,7 @@ O app do celular, para iPhone, iPad e Android, mantém estes itens iguais aos de
 - marcadores e destaques
 - o diário: entradas escritas ou alteradas no celular são salvas nos arquivos do seu diário aqui
 - a lista de oração
-- planos de leitura, os dias marcados e as etapas do Tempo a sós
+- planos de leitura, os dias marcados e as etapas do Tempo a sós com Deus
 - os sites devocionais que você adicionou
 - Recentes, e o capítulo em que você está em cada livro
 

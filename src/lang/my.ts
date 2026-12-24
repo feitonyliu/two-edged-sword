@@ -118,7 +118,7 @@ const my: Record<keyof typeof en, Entry> = {
   "Back to your default translation, {abbrev} (set in Settings)": "သင့်ပုံသေ ဘာသာပြန် {abbrev} သို့ ပြန်သွားရန် (ဆက်တင်များတွင် သတ်မှတ်ထားသည်)",
   "Back to {chapter}:{verse}": "{chapter}:{verse} သို့ ပြန်သွားရန်",
   "Be still": "ငြိမ်သက်ပါ",
-  "Be still, and know that I am God. Psalm 46:10": "ငြိမ်ဝပ်စွာနေ၍ ငါသည် ဘုရားသခင်ဖြစ်ကြောင်းကို သိမှတ်ကြလော့။ ဆာလံ ၄၆:၁၀",
+  "Be still, and know that I am God. Psalm 46:10": "ငြိမ်ဝပ်လျက်နေကြလော့။ ငါကား ဘုရားသခင်ဖြစ်သည်ဟု သိမှတ်ကြလော့။ ဆာလံ ၄၆:၁၀",
   "Before the KJV": "KJV မတိုင်မီ",
   "Behind on a reading plan": "ဖတ်ရှုရေးအစီအစဉ်တွင် နောက်ကျနေသည်",
   "Behind the words on the Lyrics page, in the artwork's colours.": "သီချင်းစာသားစာမျက်နှာရှိ စာသားများနောက်တွင်၊ ပုံ၏အရောင်များထဲတွင်။",
@@ -670,7 +670,7 @@ const my: Record<keyof typeof en, Entry> = {
   "No worship songs in your Music folder (Christian, gospel or worship genres).":
     "သင့် Music ဖိုလ်ဒါတွင် ခရစ်ယာန်၊ ဂေါစပယ် သို့မဟုတ် ကိုးကွယ်ရေးသီချင်းများ မရှိပါ။",
   "No worship songs in your Music library (Christian, gospel or worship genres).":
-    "သင့် Music စာကြည့်တိုက်တွင် ခရစ်ယာန်၊ ဂေါစပယ် သို့မဟုတ် ကိုးကွယ်ရေးသီချင်းများ မရှိပါ။",
+    "သင့် Music ဒစ်ဂျစ်တိုက်တွင် ခရစ်ယာန်၊ ဂေါစပယ် သို့မဟုတ် ကိုးကွယ်ရေးသီချင်းများ မရှိပါ။",
   "Non-commercial": "စီးပွားဖြစ် မဟုတ်",
   None: "မရှိပါ",
   "None in {module} for this verse.": "ဤကျမ်းပိုဒ်အတွက် {module} တွင် မရှိပါ။",
@@ -1043,8 +1043,8 @@ const my: Record<keyof typeof en, Entry> = {
   "That's {n} entries. Print up to {max} at a time: narrow it by tag, filter or dates.":
     "မှတ်တမ်း {n} ခု ဖြစ်နေသည်။ တစ်ကြိမ်လျှင် {max} ခုအထိသာ ပရင့်ထုတ်နိုင်သည် - အညွှန်း၊ စစ်ထုတ်ချက် သို့မဟုတ် ရက်စွဲများဖြင့် ကျဉ်းအောင် လုပ်ပါ။",
   "The AI assistant picks songs from your Music library to suit the day's reading. Each Worship step gets different songs. They start by themselves after a countdown, which leaves time to read why each was chosen.":
-    "AI အကူသည် ယနေ့ဖတ်စာနှင့် လိုက်ဖက်သော သီချင်းများကို သင့် Music စာကြည့်တိုက်မှ ရွေးသည်။ “ကိုးကွယ်မှု” အဆင့်တစ်ခုစီသည် မတူသော သီချင်းများ ရသည်။ သီချင်းတစ်ပုဒ်စီ ရွေးရသည့် အကြောင်းကို ဖတ်ရန် အချိန်ပေးသည့် နောက်ပြန်ရေတွက်ပြီးနောက် ၎င်းတို့ အလိုအလျောက် စသည်။",
-  "The AI assistant picks them from the worship songs in your Music library.": "AI အကူသည် သင့် Music စာကြည့်တိုက်ရှိ ကိုးကွယ်မှု သီချင်းများမှ ရွေးချယ်သည်။",
+    "AI အကူသည် ယနေ့ဖတ်စာနှင့် လိုက်ဖက်သော သီချင်းများကို သင့် Music ဒစ်ဂျစ်တိုက်မှ ရွေးသည်။ “ကိုးကွယ်မှု” အဆင့်တစ်ခုစီသည် မတူသော သီချင်းများ ရသည်။ သီချင်းတစ်ပုဒ်စီ ရွေးရသည့် အကြောင်းကို ဖတ်ရန် အချိန်ပေးသည့် နောက်ပြန်ရေတွက်ပြီးနောက် ၎င်းတို့ အလိုအလျောက် စသည်။",
+  "The AI assistant picks them from the worship songs in your Music library.": "AI အကူသည် သင့် Music ဒစ်ဂျစ်တိုက်ရှိ ကိုးကွယ်မှု သီချင်းများမှ ရွေးချယ်သည်။",
   "The English Bibles since the King James": "King James မှစ၍ အင်္ဂလိပ် သမ္မာကျမ်းစာများ",
   "The Gospels, a chapter a day": "ခရစ်ဝင်ကျမ်းများ၊ တစ်နေ့လျှင် တစ်ခန်း",
   "The Greek and Hebrew words the KJV most often translates “{word}”:": "KJV တွင် “{word}” ဟု အများဆုံး ဘာသာပြန်ဆိုထားသော ဂရိနှင့် ဟေဗြဲ စကားလုံးများ -",
@@ -1803,9 +1803,9 @@ const my: Record<keyof typeof en, Entry> = {
   "Plays on your computer": "သင့်ကွန်ပျူတာတွင် ဖွင့်သည်",
   "Show more": "ပိုပြရန်",
   "Songs chosen from your computer's Music library by its AI assistant. Once it has chosen today's and they've synced, they play here in {app}; until then this step is left out.":
-    "သင့်ကွန်ပျူတာ၏ AI အကူက ၎င်း၏ Music စာကြည့်တိုက်မှ ရွေးထားသော သီချင်းများ။ ယနေ့အတွက် ရွေးပြီး ထပ်တူပြုပြီးသည်နှင့် ဤနေရာတွင် {app} ဖြင့် ဖွင့်မည်; ထိုအချိန်အထိ ဤအဆင့်ကို ချန်လှပ်ထားသည်။",
+    "သင့်ကွန်ပျူတာ၏ AI အကူက ၎င်း၏ Music ဒစ်ဂျစ်တိုက်မှ ရွေးထားသော သီချင်းများ။ ယနေ့အတွက် ရွေးပြီး ထပ်တူပြုပြီးသည်နှင့် ဤနေရာတွင် {app} ဖြင့် ဖွင့်မည်; ထိုအချိန်အထိ ဤအဆင့်ကို ချန်လှပ်ထားသည်။",
   "Songs chosen from your computer's Music library by its AI assistant. They play when you go through Quiet time on your computer; here this step is left out.":
-    "သင့်ကွန်ပျူတာ၏ AI အကူက ၎င်း၏ Music စာကြည့်တိုက်မှ ရွေးထားသော သီချင်းများ။ သင့်ကွန်ပျူတာတွင် တိတ်ဆိတ်ချိန်ကို ပြုလုပ်သည့်အခါ ဖွင့်သည်; ဤနေရာတွင် ဤအဆင့်ကို ချန်လှပ်ထားသည်။",
+    "သင့်ကွန်ပျူတာ၏ AI အကူက ၎င်း၏ Music ဒစ်ဂျစ်တိုက်မှ ရွေးထားသော သီချင်းများ။ သင့်ကွန်ပျူတာတွင် တိတ်ဆိတ်ချိန်ကို ပြုလုပ်သည့်အခါ ဖွင့်သည်; ဤနေရာတွင် ဤအဆင့်ကို ချန်လှပ်ထားသည်။",
   "Starting in {app}…": "{app} တွင် စတင်နေသည်…",
   Steps: "အဆင့်များ",
   Tags: "အညွှန်းများ",
@@ -1813,13 +1813,13 @@ const my: Record<keyof typeof en, Entry> = {
     "နေ့စဉ်မှတ်တမ်းကို ဖတ်၍မရသဖြင့် အသစ်တစ်ခု စတင်ခဲ့သည်။ ဖိုင်ဟောင်းကို {file} အဖြစ် သိမ်းထားသည်။",
   "The journal couldn't be read: {error}": "နေ့စဉ်မှတ်တမ်းကို ဖတ်၍မရပါ: {error}",
   "These songs couldn't be played here. Allow Two-edged Sword to use Apple Music in Settings, and check they're in your library or that you have Apple Music.":
-    "ဤသီချင်းများကို ဤနေရာတွင် ဖွင့်၍မရပါ။ Settings တွင် Two-edged Sword ကို Apple Music သုံးခွင့်ပြုပါ၊ ထို့နောက် ၎င်းတို့ သင့်စာကြည့်တိုက်တွင် ရှိကြောင်း သို့မဟုတ် သင့်တွင် Apple Music ရှိကြောင်း စစ်ဆေးပါ။",
+    "ဤသီချင်းများကို ဤနေရာတွင် ဖွင့်၍မရပါ။ Settings တွင် Two-edged Sword ကို Apple Music သုံးခွင့်ပြုပါ၊ ထို့နောက် ၎င်းတို့ သင့်ဒစ်ဂျစ်တိုက်တွင် ရှိကြောင်း သို့မဟုတ် သင့်တွင် Apple Music ရှိကြောင်း စစ်ဆေးပါ။",
   "These songs weren't found in Apple Music.": "ဤသီချင်းများကို Apple Music တွင် မတွေ့ပါ။",
   "To start songs in Apple Music, Two-edged Sword needs notification access. It uses it only to start and follow the songs; it doesn't read your notifications.":
     "Apple Music တွင် သီချင်းများ စတင်ရန် Two-edged Sword သည် အသိပေးချက် ဝင်ရောက်ခွင့် လိုသည်။ ၎င်းကို သီချင်းများ စတင်ရန်နှင့် လိုက်ကြည့်ရန်သာ သုံးသည်; သင့်အသိပေးချက်များကို မဖတ်ပါ။",
   "Turn on notification access…": "အသိပေးချက် ဝင်ရောက်ခွင့် ဖွင့်ရန်…",
   "Worship and Closing verse are added on your computer: they need its Music library and AI assistant.":
-    "ကိုးကွယ်မှုနှင့် နိဂုံး ကျမ်းပိုဒ်ကို သင့်ကွန်ပျူတာတွင် ထည့်ရသည်: ၎င်းတို့သည် ကွန်ပျူတာ၏ Music စာကြည့်တိုက်နှင့် AI အကူကို လိုအပ်သည်။",
+    "ကိုးကွယ်မှုနှင့် နိဂုံး ကျမ်းပိုဒ်ကို သင့်ကွန်ပျူတာတွင် ထည့်ရသည်: ၎င်းတို့သည် ကွန်ပျူတာ၏ Music ဒစ်ဂျစ်တိုက်နှင့် AI အကူကို လိုအပ်သည်။",
   "The newest {max} of {n} shown.": { one: "{n} ခုအနက် အသစ်ဆုံး {max} ခုကို ပြထားသည်။", other: "{n} ခုအနက် အသစ်ဆုံး {max} ခုကို ပြထားသည်။" },
   "All {n} map": { one: "မြေပုံ {n} ခု အားလုံး", other: "မြေပုံ {n} ခု အားလုံး" },
   "Bibles to compare": "နှိုင်းယှဉ်မည့် သမ္မာကျမ်းစာများ",

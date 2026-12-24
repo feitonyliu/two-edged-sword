@@ -19,7 +19,7 @@ Alegeți un plan de citire:
 - Through the Bible Day by Day de F. B. Meyer, când notele lui sunt în biblioteca dumneavoastră.
 - **Creează un plan…**: propriul plan. Alegeți cărțile, o dată de început, ritmul (1 până la 6 capitole pe zi, o dată până la care să terminați sau zile egale de aproximativ 85 de versete), ordinea (ordinea Bibliei sau câte un capitol din Vechiul și unul din Noul Testament pe zi) și **Numai zilele lucrătoare**.
 
-Puteți adăuga meditațiuni din biblioteca dumneavoastră sau Our Daily Bread și Heartlight online.
+Puteți adăuga devoționale din biblioteca dumneavoastră sau Our Daily Bread și Heartlight online.
 
 - **Citire** deschide pe rând fiecare citire a zilei. După ce o parte a zilei este bifată, butonul spune **Continuă citirea** și pornește de la prima parte necitită.
 - **Citește cu audio** le citește cu voce tare, una după alta.
@@ -48,11 +48,11 @@ Când pierdeți zile, planul arată cu câte citiri ați rămas în urmă. Face�
 
 **Fă mereu aceasta** face din alegerea dumneavoastră opțiunea implicită. O puteți schimba în Setări › Timp de liniște › **Când rămân în urmă**. Psalmul, Proverbul și încă unul nu rămâne niciodată în urmă.
 
-### Meditațiuni online
+### Devoționale online
 
-- **Adaugă un site…**, la Online în lista de meditațiuni, adaugă un site propriu: un nume și adresa lui. Pentru o pagină a cărei adresă se schimbă în fiecare zi, puneți `{yyyy}`, `{mm}` și `{dd}` acolo unde vine data. × elimină unul.
-- O meditațiune online apare în coloana de citire. Un site care nu se poate afișa în aplicație se deschide în propria fereastră; **Deschide în fereastră** face aceasta pentru orice site.
-- În tema întunecată, culorile paginii sunt inversate, dar imaginile își păstrează culorile. Butonul lună, din lista de meditațiuni și de deasupra paginii, dezactivează aceasta pentru un site care este deja întunecat.
+- **Adaugă un site…**, la Online în lista de devoționale, adaugă un site propriu: un nume și adresa lui. Pentru o pagină a cărei adresă se schimbă în fiecare zi, puneți `{yyyy}`, `{mm}` și `{dd}` acolo unde vine data. × elimină unul.
+- Un devoțional online apare în coloana de citire. Un site care nu se poate afișa în aplicație se deschide în propria fereastră; **Deschide în fereastră** face aceasta pentru orice site.
+- În tema întunecată, culorile paginii sunt inversate, dar imaginile își păstrează culorile. Butonul lună, din lista de devoționale și de deasupra paginii, dezactivează aceasta pentru un site care este deja întunecat.
 - Cu audio, Our Daily Bread și Heartlight sunt citite cu voce tare de la sine. Pentru alte site-uri, faceți clic pe **Ascultă** deasupra paginii, apoi faceți clic acolo unde trebuie să înceapă citirea. Esc anulează.
 - ⌘+ și ⌘− măresc sau micșorează pagina. Fiecare site își păstrează propria mărime.
 
@@ -65,7 +65,7 @@ Pagina unui plan enumeră pașii Timpului de liniște în ordinea în care vin. 
 | Rugăciune | Rugăciune pentru fiecare motiv din lista de rugăciune |
 | Închinare | Cântece de laudă sau de închinare din biblioteca Music, alese pentru citirea de azi |
 | Citire | Citirea de azi din plan: toată sau o parte |
-| Meditațiune | Citirea zilei dintr-o meditațiune, din biblioteca dumneavoastră sau online |
+| Devoțional | Citirea zilei dintr-un devoțional, din biblioteca dumneavoastră sau online |
 | Versetul de încheiere | Un verset ales pentru a încheia ziua |
 | Pasaj preferat | Același pasaj în fiecare zi |
 | Liniște | O pauză de liniște de 1 până la 10 minute, încheiată de un clopoțel |
@@ -73,7 +73,7 @@ Pagina unui plan enumeră pașii Timpului de liniște în ordinea în care vin. 
 - **Adaugă un pas** pune pasul nou după cel ales.
 - Trageți un pas de mâner pentru a-l muta. Cu mânerul selectat, ↑ și ↓ îl mută și ele.
 - Coșul de pe un pas îl elimină.
-- Faceți clic pe un pas pentru a-l schimba în panoul de lângă listă: câte cântece, ce citire, ce meditațiune, ce pasaj, cât de lungă este pauza.
+- Faceți clic pe un pas pentru a-l schimba în panoul de lângă listă: câte cântece, ce citire, ce devoțional, ce pasaj, cât de lungă este pauza.
 - **Începeți de la…** înlocuiește pașii cu o ordine gata făcută.
 - **Timp total**, sub pași, arată cam cât durează Timpul de liniște.
 - Un pas Citire poate fi o parte a zilei, astfel încât cântecele sau rugăciunea să poată veni între citiri. Părțile pe care nu le are niciun pas Citire sunt citite după ultimul.

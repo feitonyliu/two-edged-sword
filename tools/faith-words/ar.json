@@ -1,0 +1,71 @@
+[
+  {
+    "topic": "Cross-references",
+    "term": "الشواهد الكتابية",
+    "confidence": "high",
+    "reason": "Arabic Bibles with cross-references are sold as \"with شواهد\"; the Bible Society and booksellers both use it. The app already counts them as شاهد/شواهد. الروابط المتقاطعة reads as web links.",
+    "sources": [
+      {
+        "who": "Bible Society of Egypt",
+        "url": "https://www.biblesocietyegypt.com/catalog/cross-reference-bible",
+        "quote": "الكتاب المقدس بالشواهد"
+      },
+      {
+        "who": "Livre Plus, bookshop, Tunisia (general bookshop)",
+        "url": "https://www.livreplus.tn/product/detail/alktab-almkds-balshoahd-alktaby",
+        "quote": "الكتاب المقدس بالشواهد الكتابية"
+      }
+    ],
+    "keys": [
+      "Cross-references"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "كفوا واعلموا أني أنا الله. مزمور 46:10",
+    "confidence": "high",
+    "reason": "The Van Dyck Bible, the usual Arabic Protestant Bible, has كفوا; the current wording was not found in a published Bible.",
+    "sources": [
+      {
+        "who": "Van Dyck Bible (eBible.org text, arb-vd)",
+        "url": "https://ebible.org/arb-vd/PSA046.htm",
+        "quote": "كُفُّوا وَٱعْلَمُوا أَنِّي أَنَا ٱللهُ"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  },
+  {
+    "topic": "Lyrics",
+    "term": "كلمات الترانيم",
+    "confidence": "medium",
+    "reason": "Arabic Christian sites use exactly this for the words of Christian songs, and that is what the page shows.",
+    "sources": [
+      {
+        "who": "Arab Church forums (interdenominational)",
+        "url": "https://arabchurch.com/forums/threads/%D9%83%D9%84-%D9%83%D9%84%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%86%D9%8A%D9%85-%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%AA%D8%B1%D8%A7%D9%86%D9%8A%D9%85.49302/",
+        "quote": "كل كلمات الترانيم"
+      }
+    ],
+    "keys": [
+      "Lyrics"
+    ]
+  },
+  {
+    "topic": "Apocrypha",
+    "term": "الأبوكريفا",
+    "confidence": "medium",
+    "reason": "GotQuestions uses it for these books.",
+    "sources": [
+      {
+        "who": "GotQuestions, Arabic (evangelical)",
+        "url": "https://www.gotquestions.org/Arabic/Arabic-apocrypha-deuterocanonical.html",
+        "quote": "تُعرف هذه الأسفار بالأبوكريفا"
+      }
+    ],
+    "keys": [
+      "Apocrypha"
+    ]
+  }
+]

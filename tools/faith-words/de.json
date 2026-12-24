@@ -1,0 +1,23 @@
+[
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Seid still und erkennt, dass ich Gott bin. Psalm 46:11",
+    "confidence": "high",
+    "reason": "The wording is already Schlachter 2000's, and Luther, Elberfelder, Schlachter, Hoffnung für alle and Neues Leben all number it 11. The app's own Luther 1912 text numbers it 10.",
+    "sources": [
+      {
+        "who": "Schlachter 2000",
+        "url": "https://www.bibleserver.com/SLT.EU/Psalm46",
+        "quote": "11 »Seid still und erkennt, dass ich Gott bin"
+      },
+      {
+        "who": "Lutherbibel 2017",
+        "url": "https://www.bibleserver.com/LUT.ELB/Psalm46",
+        "quote": "11 Seid stille und erkennet, dass ich Gott bin!"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

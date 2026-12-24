@@ -63,8 +63,8 @@ Windows-ում հավելվածը կարդում է Աստվածաշունչնե
 | Webster's Bible (1833) | eBible.org |
 | Revised Version (RV, 1885) | eBible.org |
 | Weymouth New Testament (1912) | CrossWire |
-| Brenton-ի անգլերեն Յոթանասնիցը (1844)՝ Պարականոն գրքերով | eBible.org |
-| Brenton-ի հունարեն Յոթանասնիցը (1844)՝ Պարականոն գրքերով | eBible.org |
+| Brenton-ի անգլերեն Յոթանասնիցը (1844)՝ Երկրորդականոն գրքերով | eBible.org |
+| Brenton-ի հունարեն Յոթանասնիցը (1844)՝ Երկրորդականոն գրքերով | eBible.org |
 | Tyndale's Bible (1526–1534) | CrossWire, Wikisource-ից |
 | Geneva Bible (1599) | CrossWire |
 | Douay-Rheims Bible (Challoner-ի խմբագրությունը) | CrossWire |
@@ -77,7 +77,7 @@ Windows-ում հավելվածը կարդում է Աստվածաշունչնե
 | Թարգում Կեղծ-Հովնաթան (արամեերեն) | Sefaria, Torat Emet-ից |
 | Թարգում Կեղծ-Հովնաթան (անգլերեն)՝ Etheridge-ի թարգմանությունը (1862) | Sefaria. մեկ համար՝ դրա Community Translation-ից (CC0) |
 | Targum+ և Ps-Jon+՝ արամեերեն Թարգումը և Թարգում Կեղծ-Հովնաթանը բառ առ բառ՝ Strong's համարներով և անգլերենով։ **Միայն ոչ առևտրային օգտագործման համար** (CC BY-NC) | Անգլերենը և համարները՝ WLC+-ից (STEPBible, CC BY), որտեղ բառը համընկնում է եբրայերենի հետ, այլապես՝ Jastrow-ի բառարանից (Sefaria-ի թվայնացում, CC BY-NC) |
-| LXX-Brenton+՝ հունարեն Յոթանասնիցը բառ առ բառ՝ Պարականոն գրքերով, Strong's համարներով և անգլերենով | GLAUx (CC BY-SA), STEPBible (CC BY) |
+| LXX-Brenton+՝ հունարեն Յոթանասնիցը բառ առ բառ՝ Երկրորդականոն գրքերով, Strong's համարներով և անգլերենով | GLAUx (CC BY-SA), STEPBible (CC BY) |
 | Vulg-C+՝ Կլեմենտյան Վուլգատան բառ առ բառ՝ Strong's համարներով և անգլերենով։ **Միայն ոչ առևտրային օգտագործման համար** (CC BY-NC-SA) | Stanza-ի նշագրիչը՝ ուսուցանված PROIEL treebank-ով (CC BY-NC-SA). Whitaker's WORDS. համարները՝ WLC+-ից, Byz+-ից և LXX-Brenton+-ից |
 | Peshitta+՝ ասորական Պեշիտտան բառ առ բառ, դրա անգլերենը և Strong's համարները՝ հունարենից | Byz+ և STEPBible (CC BY), Murdock-ի և Etheridge-ի թարգմանությունները |
 | Հունարեն ՆԿ՝ Byzantine Majority Text (Byz, 2018) | Robinson և Pierpont |

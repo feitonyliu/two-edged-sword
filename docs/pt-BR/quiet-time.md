@@ -1,8 +1,8 @@
 <!-- source: quiet-time.md babb0549f410 -->
 
-# Tempo a sós
+# Tempo a sós com Deus
 
-<sub>[Recursos](features.md) › Tempo a sós</sub>
+<sub>[Recursos](features.md) › Tempo a sós com Deus</sub>
 
 <!-- github -->
 **Conteúdo:** [Planos](#plans) · [Etapas](#steps) · [Música de adoração](#worship-music) · [Oração](#prayer) · [Versículo final](#closing-verse) · [Passagem favorita](#favourite-passage) · [Lembrete diário](#daily-reminder) · [Barra de menus](#menu-bar)
@@ -46,7 +46,7 @@ Quando você perde dias, o plano mostra quantas leituras estão atrasadas. Cliqu
 - **Recuperar o atraso**: manter as datas e ler os dias perdidos junto com os de hoje.
 - **Pulá-las**: marcar as leituras perdidas como puladas. Elas continuam no calendário para ler quando quiser.
 
-**Sempre fazer isso** torna a sua escolha o padrão. Mude isso em Configurações › Tempo a sós › **Quando eu ficar atrasado**. Salmo, Provérbio e mais um nunca fica atrasado.
+**Sempre fazer isso** torna a sua escolha o padrão. Mude isso em Configurações › Tempo a sós com Deus › **Quando eu ficar atrasado**. Salmo, Provérbio e mais um nunca fica atrasado.
 
 ### Devocionais online
 
@@ -58,7 +58,7 @@ Quando você perde dias, o plano mostra quantas leituras estão atrasadas. Cliqu
 
 ## Etapas
 
-A página de um plano lista as etapas do Tempo a sós na ordem em que vêm. Você pode adicionar qualquer etapa, quantas vezes quiser, em qualquer ordem.
+A página de um plano lista as etapas do Tempo a sós com Deus na ordem em que vêm. Você pode adicionar qualquer etapa, quantas vezes quiser, em qualquer ordem.
 
 | Etapa | O que faz |
 |---|---|
@@ -75,13 +75,13 @@ A página de um plano lista as etapas do Tempo a sós na ordem em que vêm. Voc�
 - A lixeira em uma etapa a remove.
 - Clique em uma etapa para alterá-la no painel ao lado da lista: quantas músicas, qual leitura, qual devocional, qual passagem, quanto tempo de pausa.
 - **Começar de…** substitui as etapas por uma ordem pronta.
-- **Tempo total**, sob as etapas, é mais ou menos quanto tempo o Tempo a sós leva.
+- **Tempo total**, sob as etapas, é mais ou menos quanto tempo o Tempo a sós com Deus leva.
 - Uma etapa Leitura pode ser uma parte do dia, para que músicas ou oração fiquem entre as leituras. As partes que nenhuma etapa Leitura tem são lidas depois da última.
 - Adoração e Versículo final escolhem a partir da leitura do dia: sem uma etapa Leitura, elas avisam isso.
 - Oração fica de fora enquanto a sua lista de oração estiver vazia.
 - As etapas são guardadas com o plano e sincronizadas com o app do celular junto com ele.
 
-**Experimente agora**, sob as etapas, faz o Tempo a sós de hoje sem marcar nada como lido. **Experimente com áudio** faz o mesmo, em voz alta.
+**Experimente agora**, sob as etapas, faz o Tempo a sós com Deus de hoje sem marcar nada como lido. **Experimente com áudio** faz o mesmo, em voz alta.
 
 ## Música de adoração
 
@@ -90,10 +90,10 @@ Adicione uma etapa **Adoração** às [etapas](#steps) de um plano. O assistente
 - Cada etapa Adoração tem o próprio número de músicas, de 1 a 5, e toca músicas diferentes.
 - **Tipo de músicas** escolhe músicas de louvor (animadas), de adoração (mais lentas e calmas) ou qualquer uma.
 - Só são escolhidas músicas com gênero Christian, Gospel, Worship, Praise, Religious, Inspirational, CCM ou Messianic.
-- Uma música que o Tempo a sós tocou não é escolhida de novo por 14 dias.
+- Uma música que o Tempo a sós com Deus tocou não é escolhida de novo por 14 dias.
 - Durante uma etapa Adoração, Espaço ou F8 pausa as músicas e F9 vai para a próxima.
 - Enquanto uma música toca, o nome dela e um botão de pausa ficam na barra superior em todas as telas.
-- Um celular ou tablet sincronizado toca as mesmas músicas no próprio Tempo a sós, depois que elas forem escolhidas aqui. Um iPhone ou iPad as toca no Music; um aparelho Android as toca no Apple Music.
+- Um celular ou tablet sincronizado toca as mesmas músicas no próprio Tempo a sós com Deus, depois que elas forem escolhidas aqui. Um iPhone ou iPad as toca no Music; um aparelho Android as toca no Apple Music.
 <!-- mac -->
 - Músicas que o Music não consegue tocar não são escolhidas: as que o Apple Music não tem mais e as desmarcadas no Music.
 <!-- /mac -->
@@ -106,7 +106,7 @@ Enquanto as músicas tocam, as letras aparecem na coluna de leitura. O nome da m
 - Quando a letra é sincronizada, a linha que está sendo cantada fica acesa e sempre visível.
 - Uma música sem letra ganha chamas que ardem suavemente, no ritmo da música.
 - Imagens suaves aparecem e somem ao lado da letra, cada uma com um versículo. Configurações › Escuta › **Enquanto uma música toca** as desativa, ou desativa os versículos; **Versículos de** escolhe a Bíblia.
-- A barra do Tempo a sós mostra em que ponto da música você está.
+- A barra do Tempo a sós com Deus mostra em que ponto da música você está.
 - ⌘. é o modo foco: a música ocupa a janela inteira. Esc sai dele.
 - **Letras** na barra traz a letra de volta se você foi para outro lugar.
 <!-- mac -->
@@ -122,7 +122,7 @@ Na primeira vez, o macOS pergunta se o app pode controlar o Music.
 
 ## Oração
 
-Adicione uma etapa **Oração** às [etapas](#steps) de um plano para orar pela sua [lista de oração](prayer.md) todos os dias: um pedido de cada vez, com **Próximo**, **Voltar** e **Respondido**. **Continuar**, no final, segue com o Tempo a sós.
+Adicione uma etapa **Oração** às [etapas](#steps) de um plano para orar pela sua [lista de oração](prayer.md) todos os dias: um pedido de cada vez, com **Próximo**, **Voltar** e **Respondido**. **Continuar**, no final, segue com o Tempo a sós com Deus.
 
 ## Versículo final
 
@@ -130,7 +130,7 @@ Adicione uma etapa **Versículo final** às [etapas](#steps) de um plano. É um 
 
 - A passagem abre no leitor da Bíblia, destacada, com um cartão que diz como ela resume o dia.
 - Com áudio, ela é lida em voz alta depois de uma contagem regressiva. **Ler agora** pula a espera.
-- Como última etapa, ela continua aberta depois de terminar, e **Concluir** encerra o Tempo a sós.
+- Como última etapa, ela continua aberta depois de terminar, e **Concluir** encerra o Tempo a sós com Deus.
 - Sem um assistente de IA, a bênção de Números 6:24–26 encerra no lugar dela.
 - Um celular ou tablet sincronizado mostra o mesmo versículo final.
 
@@ -139,11 +139,11 @@ Adicione uma etapa **Versículo final** às [etapas](#steps) de um plano. É um 
 Uma passagem sua, como Provérbios 3:5–6, lida todos os dias. Adicione uma etapa **Passagem favorita** às [etapas](#steps) de um plano, onde quiser.
 
 - Digite a passagem e clique em **Mudar**.
-- Como última etapa, ela continua aberta depois de terminar, e **Concluir** encerra o Tempo a sós.
+- Como última etapa, ela continua aberta depois de terminar, e **Concluir** encerra o Tempo a sós com Deus.
 
 ## Lembrete diário
 
-Ative-o em Configurações › Tempo a sós. No horário que você escolher, se você ainda não tiver lido, ele envia uma notificação com as leituras do dia.
+Ative-o em Configurações › Tempo a sós com Deus. No horário que você escolher, se você ainda não tiver lido, ele envia uma notificação com as leituras do dia.
 
 <!-- mac -->
 Ao ativá-lo, uma notificação é enviada na hora, para que o macOS peça a sua permissão. Se nenhuma chegar, permita o Two-edged Sword em Ajustes do Sistema › Notificações.
@@ -157,7 +157,7 @@ Fechar a janela deixa o app na <!-- mac -->barra de menus<!-- /mac --><!-- githu
 
 - A leitura de hoje, o plano e quanto dele você já fez. Ela avisa quando o dia de hoje está concluído.
 - **Sequência**, **Esta semana** e **Plano**: dias lidos seguidos, dias lidos dos últimos sete e o progresso do plano. Clique em qualquer um deles para abrir Planos.
-- **Começar o Tempo a sós** (↩). O botão de alto-falante ao lado (⌥↩) o começa com áudio. Quando o dia de hoje estiver concluído, ele diz **Ver o plano** e, sem plano, **Escolher um plano**.
+- **Começar o Tempo a sós com Deus** (↩). O botão de alto-falante ao lado (⌥↩) o começa com áudio. Quando o dia de hoje estiver concluído, ele diz **Ver o plano** e, sem plano, **Escolher um plano**.
 - **Continuar a leitura** de onde você parou (⌘R), **Nova entrada de diário** (⌘J) e **Pesquisar na Bíblia** (⌘F).
 - **Lembrete diário**, para ativá-lo ou desativá-lo.
 - **Abrir ao iniciar a sessão**, para abrir o app na barra de menus quando você iniciar a sessão.

@@ -29,7 +29,7 @@ const sw: Record<keyof typeof en, Entry> = {
     "Picha ambayo mstari wake haupo katika Biblia hii huonyeshwa bila mstari.",
   "A quiet pause, with a bell at the end": "Kimya kidogo, na kengele mwishoni",
   "A time to be quiet before God. A bell ends it, and Quiet time goes on.":
-    "Wakati wa kunyamaza mbele za Mungu. Kengele huumaliza, na Muda wa Kimya huendelea.",
+    "Wakati wa kunyamaza mbele za Mungu. Kengele huumaliza, na Wakati wa Utulivu huendelea.",
   "A verse or short passage, chosen by the AI assistant to gather up what the day's reading taught.":
     "Mstari au kifungu kifupi, kilichochaguliwa na msaidizi wa AI ili kujumlisha mafundisho ya somo la siku.",
   "A verse that gathers up the day": "Mstari unaokusanya siku yote",
@@ -120,7 +120,7 @@ const sw: Record<keyof typeof en, Entry> = {
     "Rudi kwenye tafsiri yako chaguo-msingi, {abbrev} (iliyowekwa katika Mipangilio)",
   "Back to {chapter}:{verse}": "Rudi kwa {chapter}:{verse}",
   "Be still": "Tulia",
-  "Be still, and know that I am God. Psalm 46:10": "Tulieni, mjue ya kuwa mimi ni Mungu. Zaburi 46:10",
+  "Be still, and know that I am God. Psalm 46:10": "Tulieni, mjue ya kwamba mimi ndimi Mungu. Zaburi 46:10",
   "Before the KJV": "Kabla ya KJV",
   "Behind on a reading plan": "Umebaki nyuma kwenye mpango wa kusoma",
   "Behind the words on the Lyrics page, in the artwork's colours.":
@@ -313,7 +313,7 @@ const sw: Record<keyof typeof en, Entry> = {
   Earlier: "Mapema zaidi",
   Either: "Yoyote",
   "Elsewhere in {book} {chapter}": "Kwingine katika {book} {chapter}",
-  "End quiet time": "Maliza muda wa kimya",
+  "End quiet time": "Maliza wakati wa utulivu",
   English: "Kiingereza",
   "English under each word": "Kiingereza chini ya kila neno",
   Entries: "Maingizo",
@@ -368,7 +368,7 @@ const sw: Record<keyof typeof en, Entry> = {
   Finish: "Maliza",
   "Finish by": "Kamilisha ifikapo",
   "Finish this walk-through and mark it done": "Maliza mwongozo huu na ulitie alama kwamba umekamilika",
-  "Finish today's quiet time (F9)": "Maliza muda wa kimya wa leo (F9)",
+  "Finish today's quiet time (F9)": "Maliza wakati wa utulivu wa leo (F9)",
   Finished: "Imekamilika",
   Finnish: "Kifini",
   "First chapter": "Sura ya kwanza",
@@ -424,7 +424,7 @@ const sw: Record<keyof typeof en, Entry> = {
   "Go on": "Endelea",
   "Go on to {label} (F9)": "Endelea kwa {label} (F9)",
   "Go through today's Quiet time, without ticking anything off or marking the day read":
-    "Pitia Muda wa Kimya wa leo, bila kutia alama yoyote wala kuweka alama kwamba siku imesomwa",
+    "Pitia Wakati wa Utulivu wa leo, bila kutia alama yoyote wala kuweka alama kwamba siku imesomwa",
   "Go to": "Nenda kwa",
   "Go to a book, chapter or verse": "Nenda kwa kitabu, sura au mstari",
   "Go to or search": "Nenda kwa au tafuta",
@@ -781,7 +781,7 @@ const sw: Record<keyof typeof en, Entry> = {
   "Play a song in Music and its words show here.": "Cheza wimbo katika Music na maneno yake yataonekana hapa.",
   "Play songs": "Cheza nyimbo",
   "Play songs from Quiet time or Songs for the chapter, and their words show here.":
-    "Cheza nyimbo kutoka Muda wa Kimya au Nyimbo za sura, na maneno yake yataonekana hapa.",
+    "Cheza nyimbo kutoka Wakati wa Utulivu au Nyimbo za sura, na maneno yake yataonekana hapa.",
   "Play these songs": "Cheza nyimbo hizi",
   "Play these songs in Music": "Cheza nyimbo hizi katika Music",
   "Play today's songs": "Cheza nyimbo za leo",
@@ -827,9 +827,9 @@ const sw: Record<keyof typeof en, Entry> = {
   Purple: "Zambarau",
   "Put this in simpler words": "Taja hili kwa maneno rahisi",
   Question: "Swali",
-  "Quiet time": "Muda wa Kimya",
-  "Quiet time done": "Muda wa Kimya umekamilika",
-  "Quiet time's steps": "Hatua za Muda wa Kimya",
+  "Quiet time": "Wakati wa Utulivu",
+  "Quiet time done": "Wakati wa Utulivu umekamilika",
+  "Quiet time's steps": "Hatua za Wakati wa Utulivu",
   Quit: "Ondoka",
   Quote: "Nukuu",
   Range: "Wigo",
@@ -986,9 +986,9 @@ const sw: Record<keyof typeof en, Entry> = {
   Speed: "Kasi",
   "Speed and voice": "Kasi na sauti",
   Start: "Anza",
-  "Start Quiet time": "Anza Muda wa Kimya",
-  "Start Quiet time read with audio": "Anza Muda wa Kimya usome kwa sauti",
-  "Start Quiet time read with audio (⌥↩)": "Anza Muda wa Kimya usome kwa sauti (⌥↩)",
+  "Start Quiet time": "Anza Wakati wa Utulivu",
+  "Start Quiet time read with audio": "Anza Wakati wa Utulivu usome kwa sauti",
+  "Start Quiet time read with audio (⌥↩)": "Anza Wakati wa Utulivu usome kwa sauti (⌥↩)",
   "Start a list": "Anza orodha",
   "Start again": "Anza tena",
   "Start from a ready-made order": "Anza kwa mpangilio ulio tayari",
@@ -1065,10 +1065,11 @@ const sw: Record<keyof typeof en, Entry> = {
   "The address must start with https://": "Anwani lazima ianze na https://",
   "The assistant is writing the overview…": "Msaidizi anaandika muhtasari…",
   "The blessing closes: no AI assistant is set up to choose a verse.":
-    "Baraka inafunga Muda wa Kimya: hakuna msaidizi wa AI aliyewekwa wa kuchagua mstari.",
-  "The blessing closes: the assistant's choice couldn't be read.": "Baraka inafunga Muda wa Kimya: chaguo la msaidizi halikuweza kusomwa.",
-  "The blessing closes: {error}": "Baraka inafunga Muda wa Kimya: {error}",
-  "The blessing closes: {ref} isn't in this Bible.": "Baraka inafunga Muda wa Kimya: {ref} haipo katika Biblia hii.",
+    "Baraka inafunga Wakati wa Utulivu: hakuna msaidizi wa AI aliyewekwa wa kuchagua mstari.",
+  "The blessing closes: the assistant's choice couldn't be read.":
+    "Baraka inafunga Wakati wa Utulivu: chaguo la msaidizi halikuweza kusomwa.",
+  "The blessing closes: {error}": "Baraka inafunga Wakati wa Utulivu: {error}",
+  "The blessing closes: {ref} isn't in this Bible.": "Baraka inafunga Wakati wa Utulivu: {ref} haipo katika Biblia hii.",
   "The computer couldn't read its journal, so nothing was synced.":
     "Kompyuta haikuweza kusoma shajara yake, kwa hivyo hakuna kilichosawazishwa.",
   "The computer couldn't read its saved data, so nothing was synced.":
@@ -1138,7 +1139,7 @@ const sw: Record<keyof typeof en, Entry> = {
   "Today's reading": "Somo la leo",
   "Today's reading is done": "Somo la leo limekamilika",
   "Today's reading {n}": "Somo la leo {n}",
-  "Today's readings in Quiet time": "Masomo ya leo katika Muda wa Kimya",
+  "Today's readings in Quiet time": "Masomo ya leo katika Wakati wa Utulivu",
   "Total time": "Muda wote",
   "Translated “{q}” in the KJV · {total} times": "Ilitafsiriwa “{q}” katika KJV · mara {total}",
   Translation: "Tafsiri",
@@ -1147,7 +1148,7 @@ const sw: Record<keyof typeof en, Entry> = {
   "Try it now": "Ijaribu sasa",
   "Try it with audio": "Ijaribu kwa sauti",
   "Try today's Quiet time in this order, without ticking anything off or marking the day read.":
-    "Jaribu Muda wa Kimya wa leo kwa mpangilio huu, bila kutia alama yoyote wala kuweka alama kwamba siku imesomwa.",
+    "Jaribu Wakati wa Utulivu wa leo kwa mpangilio huu, bila kutia alama yoyote wala kuweka alama kwamba siku imesomwa.",
   Tue: "Jumanne",
   Turkish: "Kituruki",
   "Two-edged Sword has its own copy of these, and e-Sword X has one. Choose which is read.":
@@ -1720,7 +1721,7 @@ const sw: Record<keyof typeof en, Entry> = {
   "Delete plan": "Futa mpango",
   "Delete “{name}” and its progress?": "Ufute “{name}” na maendeleo yake?",
   "Download F. B. Meyer's notes in the Library first": "Pakua madokezo ya F. B. Meyer katika Maktaba kwanza",
-  "Finished. Well done! Choose a new plan under Quiet time.": "Umemaliza. Hongera! Chagua mpango mpya chini ya Muda wa Kimya.",
+  "Finished. Well done! Choose a new plan under Quiet time.": "Umemaliza. Hongera! Chagua mpango mpya chini ya Wakati wa Utulivu.",
   "First other chapter": "Sura nyingine ya kwanza",
   "Free software under the GNU General Public License, version 3 or later. Its Bibles, commentaries, dictionaries and books are in the public domain.":
     "Programu huria chini ya GNU General Public License, toleo la 3 au la baadaye. Biblia, fafanuzi, kamusi na vitabu vyake viko katika uwanja wa umma.",
@@ -1801,7 +1802,7 @@ const sw: Record<keyof typeof en, Entry> = {
     "Kompyuta kibao hii haina sauti ya Kiebrania, kwa hivyo Kiebrania na Kisiria husomwa kwa Kiingereza.",
   "This tablet has no Italian voice, so Latin is read in English.":
     "Kompyuta kibao hii haina sauti ya Kiitaliano, kwa hivyo Kilatini husomwa kwa Kiingereza.",
-  "Time for your Quiet Time.": "Ni wakati wa Muda wako wa Kimya.",
+  "Time for your Quiet Time.": "Ni wakati wako wa utulivu.",
   "Today: {reading}": "Leo: {reading}",
   "Try again": "Jaribu tena",
   "Weekdays only is for plans with an end. The first psalm and other chapter are for Psalm, Proverb and one more.":
@@ -1824,7 +1825,7 @@ const sw: Record<keyof typeof en, Entry> = {
   "{n} behind · catch up…": { one: "{n} nyuma · fidia masomo…", other: "{n} nyuma · fidia masomo…" },
   "{n} module on this phone.": { one: "Moduli {n} kwenye simu hii.", other: "Moduli {n} kwenye simu hii." },
   "{n} module on this tablet.": { one: "Moduli {n} kwenye kompyuta kibao hii.", other: "Moduli {n} kwenye kompyuta kibao hii." },
-  "Quiet Time": "Muda wa Kimya",
+  "Quiet Time": "Wakati wa Utulivu",
   "A verse chosen by your computer's AI assistant to gather up the day. Once it has chosen today's and it has synced, it's shown here (and read aloud with audio); until then this step is left out.":
     "Mstari uliochaguliwa na msaidizi wa AI wa kompyuta yako ili kukusanya siku yote. Ukishachagua wa leo na umesawazishwa, huonyeshwa hapa (na kusomwa kwa sauti pamoja na sauti); mpaka hapo hatua hii huachwa.",
   "Add a verse, like John 3:16": "Ongeza mstari, kama John 3:16",
@@ -1834,7 +1835,7 @@ const sw: Record<keyof typeof en, Entry> = {
   "Couldn't save the journal: {error}": "Haikuweza kuhifadhi shajara: {error}",
   "Delete this entry": "Futa ingizo hili",
   Edit: "Hariri",
-  "End Quiet time": "Maliza Muda wa Kimya",
+  "End Quiet time": "Maliza Wakati wa Utulivu",
   Entry: "Ingizo",
   "Journal entries on {name}": "Maingizo ya shajara kuhusu {name}",
   "Journal entry": "Ingizo la shajara",
@@ -1857,7 +1858,7 @@ const sw: Record<keyof typeof en, Entry> = {
   "Songs chosen from your computer's Music library by its AI assistant. Once it has chosen today's and they've synced, they play here in {app}; until then this step is left out.":
     "Nyimbo zilizochaguliwa kutoka maktaba ya Music ya kompyuta yako na msaidizi wake wa AI. Ukishachagua za leo na zimesawazishwa, huchezwa hapa katika {app}; mpaka hapo hatua hii huachwa.",
   "Songs chosen from your computer's Music library by its AI assistant. They play when you go through Quiet time on your computer; here this step is left out.":
-    "Nyimbo zilizochaguliwa kutoka maktaba ya Music ya kompyuta yako na msaidizi wake wa AI. Huchezwa unapopitia Muda wa Kimya kwenye kompyuta yako; hapa hatua hii huachwa.",
+    "Nyimbo zilizochaguliwa kutoka maktaba ya Music ya kompyuta yako na msaidizi wake wa AI. Huchezwa unapopitia Wakati wa Utulivu kwenye kompyuta yako; hapa hatua hii huachwa.",
   "Starting in {app}…": "Inaanza katika {app}…",
   Steps: "Hatua",
   Tags: "Lebo",

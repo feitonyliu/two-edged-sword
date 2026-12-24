@@ -43,7 +43,7 @@ const he: Record<keyof typeof en, Entry> = {
   "About {title}": "אודות {title}",
   Add: "הוספה",
   "Add a Reading step: this one chooses from the day's reading.": "הוספת צעד קריאה: צעד זה בוחר מתוך קריאת היום.",
-  "Add a devotional website of your own": "הוספת אתר התבוננות משלך",
+  "Add a devotional website of your own": "הוספת אתר הגות יומית משלך",
   "Add a point": "הוספת נושא תפילה",
   "Add a step": "הוספת צעד",
   "Add a tag": "הוספת תגית",
@@ -73,7 +73,7 @@ const he: Record<keyof typeof en, Entry> = {
   "An overview by the AI assistant: how the entries relate, and their key themes":
     "סקירה של עוזר ה־AI: איך הרשומות קשורות זו לזו, והנושאים המרכזיים שבהן",
   Answered: "נענה",
-  "Answered {answered} · prayed for since {created}": "נענו {answered} · מתפללים מאז {created}",
+  "Answered {answered} · prayed for since {created}": "נענה {answered} · מתפללים מאז {created}",
   "Any of the words": "כל אחת מהמילים",
   Apocrypha: "ספרים חיצונים",
   "Apocrypha in {bible}: {books}": "ספרים חיצונים ב{bible}: {books}",
@@ -285,9 +285,9 @@ const he: Record<keyof typeof en, Entry> = {
   "Delete {name}{points}?": "למחוק את {name}{points}?",
   "Delete “{title}”": 'מחיקת "{title}"',
   "Delete “{title}”?": 'למחוק את "{title}"?',
-  Devotional: "התבוננות",
-  Devotionals: "התבוננויות",
-  "Devotionals · today": "התבוננויות · היום",
+  Devotional: "הגות יומית",
+  Devotionals: "הגות יומית",
+  "Devotionals · today": "הגות יומית · היום",
   Dictionaries: "מילונים",
   Dictionary: "מילון",
   "Dictionary and encyclopedia articles": "ערכי מילון ואנציקלופדיה",
@@ -346,8 +346,8 @@ const he: Record<keyof typeof en, Entry> = {
   "Find a Bible": "מציאת כתב קודש",
   "Find a Bible, commentary or book in the library": "חיפוש כתב קודש, פירוש או ספר בספרייה",
   "Find a book": "מציאת ספר",
-  "Find a book or devotional": "מציאת ספר או התבוננות",
-  "Find a devotional": "מציאת התבוננות",
+  "Find a book or devotional": "מציאת ספר או הגות יומית",
+  "Find a devotional": "מציאת הגות יומית",
   "Find a picture": "חיפוש תמונה",
   "Find a topic": "מציאת נושא",
   "Find a translation to add": "מציאת תרגום להוספה",
@@ -705,8 +705,8 @@ const he: Record<keyof typeof en, Entry> = {
   Odia: "אודיה",
   Off: "כבוי",
   "Off. Reading carries on until you stop it.": "כבוי. הקריאה נמשכת עד שתעצור אותה.",
-  "Old Testament": "הברית הישנה",
-  "Old Testament · click a bar to list its verses": "הברית הישנה · לחץ על מוט כדי לראות את פסוקיו",
+  "Old Testament": "התנ״ך",
+  "Old Testament · click a bar to list its verses": "התנ״ך · לחץ על מוט כדי לראות את פסוקיו",
   "Oldest first": "הישנים תחילה",
   "On Blue Letter Bible": "ב-Blue Letter Bible",
   "On track": "במסלול",
@@ -714,10 +714,10 @@ const he: Record<keyof typeof en, Entry> = {
   "On “{picked}”": 'על "{picked}"',
   "One Markdown file per month, e.g. 2026-09.md. Choose a folder your Markdown notes app (such as Brainstead) uses, and the entries show there too.":
     "קובץ Markdown אחד לחודש, למשל 2026-09.md. בחר תיקייה שאפליקציית רשומות ה־Markdown שלך (כגון Brainstead) משתמשת בה, והרשומות יופיעו גם שם.",
-  "One Old and one New Testament chapter a day": "פרק אחד מהברית הישנה ופרק אחד מהחדשה, ביום",
+  "One Old and one New Testament chapter a day": "פרק אחד מהתנ״ך ופרק אחד מהברית החדשה, ביום",
   "One per line": "אחד בכל שורה",
   Online: "מקוון",
-  "Online devotional": "התבוננות מקוונת",
+  "Online devotional": "הגות יומית מקוונת",
   "Only in: {editions}": "רק ב: {editions}",
   Open: "פתיחה",
   "Open Getting started": "פתיחת ״מדריך הפתיחה״",
@@ -777,9 +777,9 @@ const he: Record<keyof typeof en, Entry> = {
   Polish: "פולנית",
   Portuguese: "פורטוגזית",
   "Possible grammar problem": "בעיית דקדוק אפשרית",
-  Praise: "תהילה",
+  Praise: "הלל",
   "Praise songs are upbeat and celebrate God; worship songs are slower and quieter. The assistant tells them apart from what it knows of each song.":
-    "שירי תהילה קצביים ומאדירים את אלוהים; שירי השתחוויה איטיים ושקטים יותר. העוזר מבחין בין אלה לאלה לפי מה שהוא יודע על כל שיר.",
+    "שירי הלל קצביים ומאדירים את אלוהים; שירי השתחוויה איטיים ושקטים יותר. העוזר מבחין בין אלה לאלה לפי מה שהוא יודע על כל שיר.",
   "Pray again": "להתפלל שוב",
   "Pray for…": "להתפלל בעד…",
   "Pray through": "להתפלל על כל הרשימה",
@@ -837,7 +837,7 @@ const he: Record<keyof typeof en, Entry> = {
     "לקרוא את כל כתבי הקודש, מקצתם, או פרק תהילים, משלי ועוד פרק אחד בכל יום.",
   "Read today": "נקרא היום",
   "Read today to keep it going": "קרא היום כדי לשמור על הרצף",
-  "Read today's readings and devotionals aloud, one after another": "קרא בקול את קריאות והתבוננויות היום, אחד אחרי השני",
+  "Read today's readings and devotionals aloud, one after another": "קרא בקול את הקריאות וההגות היומית של היום, בזו אחר זו",
   "Read verse numbers": "לקרוא מספרי פסוקים",
   "Read verse numbers aloud": "לקרוא מספרי פסוקים בקול",
   "Read with audio": "קריאה עם שמע",
@@ -853,7 +853,7 @@ const he: Record<keyof typeof en, Entry> = {
   "Reading font": "גופן הקריאה",
   "Reading font and text size (⌘+ bigger, ⌘− smaller)": "גופן הקריאה וגודל הטקסט (⌘+ הגדלה, ⌘− הקטנה)",
   "Reading only": "לקריאה בלבד",
-  "Reading plans and devotionals for today": "תוכניות קריאה והתבוננויות להיום",
+  "Reading plans and devotionals for today": "תוכניות קריאה והגות יומית להיום",
   "Reading text size": "גודל הטקסט בקריאה",
   "Reading the verses…": "קורא את הפסוקים…",
   "Reading your default translation": "קריאה בתרגום ברירת המחדל שלך",
@@ -985,7 +985,7 @@ const he: Record<keyof typeof en, Entry> = {
   "Started {start} · no end: it goes round again": "התחיל {start} · בלי סיום: זה חוזר חלילה",
   "Starting in {n}s": "מתחיל בעוד {n} שניות",
   "Starting…": "מתחיל…",
-  "Step through today's readings and devotionals": "צעד אחר צעד דרך קריאות והתבוננויות היום",
+  "Step through today's readings and devotionals": "צעד אחר צעד דרך הקריאות וההגות היומית של היום",
   "Step {step} of {n}": "צעד {step} מתוך {n}",
   "Step-by-step walk-throughs of everything the app does": "הדרכות צעד אחר צעד על כל מה שהאפליקציה עושה",
   Stop: "עצירה",
@@ -1062,7 +1062,7 @@ const he: Record<keyof typeof en, Entry> = {
     "המחשב לא הצליח לשמור את היומן שלו, ולכן הסנכרון לא הושלם: {error}",
   "The computer couldn't sync.": "המחשב לא הצליח לסנכרן.",
   "The cover of {title}": "הכריכה של {title}",
-  "The devotional's reading for the day.": "הקריאה של ההתבוננות להיום.",
+  "The devotional's reading for the day.": "הקריאה להיום מתוך ההגות היומית.",
   "The diagram's history and your library's sources go with the question.": "תולדות התרשים והמקורות שבספרייה שלך נשלחים יחד עם השאלה.",
   "The entries from {when}.": "הרשומות מ־{when}.",
   "The interface language; Arabic and Hebrew read right to left.": "שפת הממשק; ערבית ועברית נקראות מימין לשמאל.",
@@ -1089,7 +1089,7 @@ const he: Record<keyof typeof en, Entry> = {
   "The {name} has no {place}. It doesn't have the Apocrypha.": "ל{name} אין {place}. אין בו ספרים חיצונים.",
   "The {name} has no {place}. It doesn't include {book}.": "ל{name} אין {place}. הוא אינו כולל את {book}.",
   "The {name} has no {place}. It has only the New Testament.": "ל{name} אין {place}. יש בו רק את הברית החדשה.",
-  "The {name} has no {place}. It has only the Old Testament.": "ל{name} אין {place}. יש בו רק את הברית הישנה.",
+  "The {name} has no {place}. It has only the Old Testament.": "ל{name} אין {place}. יש בו רק את התנ״ך.",
   Theme: "ערכת נושא",
   "Theme, reading, voice and the AI assistant": "ערכת נושא, קריאה, קול ועוזר ה־AI",
   "There are two copies of this: {which}, and one in e-Sword X’s library. The one chosen here is the one read everywhere: in the reader, the study pane, Search and Ask.":
@@ -1178,7 +1178,7 @@ const he: Record<keyof typeof en, Entry> = {
     "כשהאפשרות כבויה, לא נשלח טקסט של מודול המוגן בזכויות יוצרים: שאלות על NIV, ESV ותנ״כים מורשים אחרים שולחות במקומם טקסט ברשות הציבור, ופירושים, לקסיקונים, מילונים וספרים מורשים אינם נכללים.",
   "Where else does the Bible say something like this?": "איפה עוד כתבי הקודש אומרים דבר כזה?",
   "Where else does the book discuss this?": "איפה עוד הספר דן בזה?",
-  "Where else does this devotional touch on this?": "היכן עוד ההתבוננות הזאת נוגעת בזה?",
+  "Where else does this devotional touch on this?": "היכן עוד ההגות היומית הזאת נוגעת בזה?",
   "Where the King James Version came from": "מאין הגיעה מהדורת המלך יעקב",
   "Where the King James Version came from, and which of its sources you have": "מאין הגיעה מהדורת המלך יעקב, ואלה ממקורותיה שיש ברשותך",
   "Which Scriptures does this chapter lean on most?": "על אילו קטעים מכתבי הקודש הפרק הזה נשען ביותר?",
@@ -1270,7 +1270,7 @@ const he: Record<keyof typeof en, Entry> = {
   passing: "חולף",
   "pink and gold": "ורוד וזהב",
   "plan's Bible": "כתב הקודש של התוכנית",
-  praise: "תהילה",
+  praise: "הלל",
   "read today": "נקרא היום",
   "reads e-Sword’s copy instead, as e-Sword has it: its text, notes and title may differ.":
     "קורא במקום זאת את העותק של e-Sword, כפי שהוא אצלו: הטקסט, ההערות והכותרת עשויים להיות שונים.",
@@ -1330,7 +1330,7 @@ const he: Record<keyof typeof en, Entry> = {
   "{n} day ago": { one: "לפני {n} יום", two: "לפני {n} ימים", other: "לפני {n} ימים" },
   "{n} day behind": { one: "{n} יום מאחור", two: "{n} ימים מאחור", other: "{n} ימים מאחור" },
   "{n} day in a row · {plan}": { one: "{n} יום ברציפות · {plan}", two: "{n} ימים ברציפות · {plan}", other: "{n} ימים ברציפות · {plan}" },
-  "{n} devotional": { one: "{n} התבוננות", two: "{n} התבוננויות", other: "{n} התבוננויות" },
+  "{n} devotional": { one: "{n} ספר הגות יומית", two: "{n} ספרי הגות יומית", other: "{n} ספרי הגות יומית" },
   "{n} dictionary": { one: "{n} מילון", two: "{n} מילונים", other: "{n} מילונים" },
   "{n} entry": { one: "{n} רשומה", two: "{n} רשומות", other: "{n} רשומות" },
   "{n} h ago": { one: "לפני {n} שעה", two: "לפני {n} שעות", other: "לפני {n} שעות" },
@@ -1387,9 +1387,9 @@ const he: Record<keyof typeof en, Entry> = {
   "The handwritten copies behind the printed texts": "ההעתקים בכתב יד שמאחורי הטקסטים המודפסים",
   "copies c. 900–1500": "עותקים בערך 900–1500",
   "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
-    "הברית הישנה בעברית כפי שבעלי המסורה קבעו את אותיותיה, תנועותיה וטעמיה. הברית הישנה של ה־KJV הולכת אחריה.",
+    "התנ״ך בעברית כפי שבעלי המסורה קבעו את אותיותיו, תנועותיו וטעמיו. התנ״ך של ה־KJV הולך אחריו.",
   "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
-    "הברית הישנה של ה־KJV תורגמה ממנה, דרך המקרא הרבני המודפס. במקום שבו הברית הישנה של ה־KJV שונה מה־Septuagint או מה־Vulgate, היא הולכת בדרך כלל אחר נוסח המסורה.",
+    "התנ״ך של ה־KJV תורגם ממנה, דרך המקרא הרבני המודפס. במקום שבו התנ״ך של ה־KJV שונה מה־Septuagint או מה־Vulgate, הוא הולך בדרך כלל אחר נוסח המסורה.",
   "copies c. 400–1500": "עותקים בערך 400–1500",
   "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
     "הברית החדשה ביוונית כפי שרוב כתבי היד ששרדו מוסרים אותה. המהדורות היווניות המודפסות של המאה ה־16 נעשו מקומץ עותקים ביזנטיים מאוחרים.",
@@ -1404,9 +1404,9 @@ const he: Record<keyof typeof en, Entry> = {
     "מהדורה ביקורתית מודרנית של הנוסח של Jerome, ולא ה־Clementine שהמתרגמים הכירו (חסרים בה יוחנן א' 5:7 ומעשי השליחים 8:37).",
   "Greek, c. 250–100 BC": 'יוונית, בערך 250–100 לפנה"ס',
   "The Greek Old Testament, quoted by the apostles. Consulted for hard Hebrew passages.":
-    "הברית הישנה ביוונית, שהשליחים ציטטו ממנה. עיינו בה במקומות קשים בעברית.",
+    "התנ״ך ביוונית, שהשליחים ציטטו ממנו. עיינו בו במקומות קשים בעברית.",
   "A second witness to the Old Testament: the translators checked it where the Hebrew was obscure. The New Testament often quotes the Old in its wording, so the KJV's quotations sometimes differ from its own Old Testament.":
-    "עד שני לברית הישנה: המתרגמים בדקו אותה במקום שבו העברית הייתה סתומה. הברית החדשה מצטטת לא פעם את הישנה בניסוחה, ולכן הציטוטים של ה־KJV שונים לעיתים מהברית הישנה שלו עצמו.",
+    "עד שני לתנ״ך: המתרגמים בדקו אותו במקום שבו העברית הייתה סתומה. הברית החדשה מצטטת לא פעם את התנ״ך בניסוחו, ולכן הציטוטים של ה־KJV שונים לעיתים מהתנ״ך שלו עצמו.",
   "Brenton's English translation (1844).": "התרגום האנגלי של Brenton (1844).",
   "c. 100–700": "בערך 100–700",
   "Aramaic paraphrases of the Hebrew read in the synagogue; printed in the Rabbinic Bibles and polyglots the translators used.":
@@ -1425,7 +1425,7 @@ const he: Record<keyof typeof en, Entry> = {
   "Jacob ben Chayyim's edition of the Masoretic text with the Targums: the standard Hebrew Bible of the day.":
     "מהדורתו של Jacob ben Chayyim לנוסח המסורה עם ה־Targums: המקרא העברי הרגיל של זמנו.",
   "The Hebrew text the translators worked from: the KJV's Old Testament is a translation of this edition or a reprint of it.":
-    "הטקסט העברי שממנו עבדו המתרגמים: הברית הישנה של ה־KJV היא תרגום של מהדורה זו או של הדפסה חוזרת שלה.",
+    "הטקסט העברי שממנו עבדו המתרגמים: התנ״ך של ה־KJV הוא תרגום של מהדורה זו או של הדפסה חוזרת שלה.",
   "The same Masoretic text from the Leningrad and Aleppo Codices.": "אותו נוסח מסורה מתוך כתבי היד Leningrad ו־Aleppo.",
   "Alcalá, 1514–17": "Alcalá, 1514–17",
   "Hebrew, Greek, Latin and Aramaic in parallel columns; the first printed Greek New Testament.":
@@ -1454,11 +1454,11 @@ const he: Record<keyof typeof en, Entry> = {
   "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
     "תרגום לטיני פרוטסטנטי מן העברית, עם הלטינית של Tremellius לברית החדשה הסורית.",
   "Consulted for the Old Testament, especially its Latin of difficult Hebrew; some KJV wording follows its sense.":
-    "עיינו בו לברית הישנה, בעיקר בשל הלטינית שלו לעברית הקשה; חלק מניסוחי ה־KJV הולכים אחר משמעותו.",
+    "עיינו בו לתנ״ך, בעיקר בשל הלטינית שלו לעברית הקשה; חלק מניסוחי ה־KJV הולכים אחר משמעותו.",
   "Rome, 1587": "Rome, 1587",
   "The Septuagint printed from Codex Vaticanus.": "ה־Septuagint שהודפס מתוך Codex Vaticanus.",
   "The standard printed Septuagint of the day, used to compare the Greek Old Testament with the Hebrew.":
-    "ה־Septuagint המודפס הרגיל של זמנו, ששימש להשוואת הברית הישנה היוונית לעברית.",
+    "ה־Septuagint המודפס הרגיל של זמנו, ששימש להשוואת התנ״ך היווני לעברית.",
   "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
     "האנגלית של Brenton (1844) מתרגמת נוסח היורד מה־Sixtine; גם היוונית של Rahlfs (1935) נשענת בעיקר על ה־Vaticanus.",
   "The Vulgate as revised under Pope Clement VIII.": "ה־Vulgate כפי שנערך בימי האפיפיור Clement VIII.",
@@ -1476,10 +1476,10 @@ const he: Record<keyof typeof en, Entry> = {
   "The first complete printed English Bible, largely from Tyndale, the Latin and Luther.":
     "המקרא האנגלי המודפס השלם הראשון, בעיקר על פי Tyndale, הלטינית ו־Luther.",
   "Gave the KJV many phrases, and finished the Old Testament books Tyndale didn't live to translate.":
-    "העניק ל־KJV ביטויים רבים, והשלים את ספרי הברית הישנה ש־Tyndale לא זכה לתרגם.",
+    "העניק ל־KJV ביטויים רבים, והשלים את ספרי התנ״ך ש־Tyndale לא זכה לתרגם.",
   "Tyndale's work completed with Coverdale's, by John Rogers.": "עבודתו של Tyndale בהשלמת עבודתו של Coverdale, בידי John Rogers.",
   "Carried Tyndale's Old Testament books (Genesis to 2 Chronicles) into the line of English Bibles that leads to the KJV.":
-    "הכניס את ספרי הברית הישנה של Tyndale (מבראשית עד דברי הימים ב') אל שרשרת המקראות האנגליים המובילה ל־KJV.",
+    "הכניס את ספרי התנ״ך של Tyndale (מבראשית עד דברי הימים ב') אל שרשרת המקראות האנגליים המובילה ל־KJV.",
   "The first English Bible authorised for the churches.": "המקרא האנגלי הראשון שהוסמך לשימוש הכנסיות.",
   "Begins the line of official church Bibles that the Bishops' Bible and then the KJV continued.":
     "פותח את שרשרת המקראות הרשמיים של הכנסייה שה־Bishops' Bible ואחריו ה־KJV המשיכו.",
@@ -1630,18 +1630,18 @@ const he: Record<keyof typeof en, Entry> = {
   "Delete the plan “{name}”?": 'למחוק את התוכנית "{name}"?',
   "Nothing is known about this Bible.": "לא ידוע דבר על כתב הקודש הזה.",
   "Nothing is known about this book.": "לא ידוע דבר על הספר הזה.",
-  "Nothing is known about this devotional.": "לא ידוע דבר על ההתבוננות הזאת.",
+  "Nothing is known about this devotional.": "לא ידוע דבר על ההגות היומית הזאת.",
   "This Bible has no description.": "לכתב הקודש הזה אין תיאור.",
   "This book has no description.": "לספר הזה אין תיאור.",
-  "This devotional has no description.": "להתבוננות הזאת אין תיאור.",
+  "This devotional has no description.": "להגות היומית הזאת אין תיאור.",
   "Sort by song": "מיין לפי שיר",
   "Sort by artist": "מיין לפי אמן",
   "Sort by year": "מיין לפי שנה",
   "Sort by type": "מיין לפי סוג",
   "{n} praise song for today's reading": {
-    one: "{n} שיר תהילה לקריאת היום",
-    two: "{n} שירי תהילה לקריאת היום",
-    other: "{n} שירי תהילה לקריאת היום",
+    one: "{n} שיר הלל לקריאת היום",
+    two: "{n} שירי הלל לקריאת היום",
+    other: "{n} שירי הלל לקריאת היום",
   },
   "{n} worship song for today's reading": {
     one: "{n} שיר השתחוויה לקריאת היום",
@@ -1649,7 +1649,7 @@ const he: Record<keyof typeof en, Entry> = {
     other: "{n} שירי השתחוויה לקריאת היום",
   },
   "About this book: its edition, source and terms": "על הספר הזה: המהדורה, המקור והתנאים",
-  "About this devotional: its edition, source and terms": "על ההתבוננות הזאת: המהדורה, המקור והתנאים",
+  "About this devotional: its edition, source and terms": "על ההגות היומית הזאת: המהדורה, המקור והתנאים",
   "Ask about this chapter, answered from the book": "לשאול על הפרק הזה, והתשובה תינתן מהספר",
   "Ask about this reading, answered from the book": "לשאול על הקריאה הזאת, והתשובה תינתן מהספר",
   "Ask anything about {what}. The chapter goes with the question, and the model can search the rest of {book}{charts} when it needs to.":
@@ -1687,7 +1687,7 @@ const he: Record<keyof typeof en, Entry> = {
   At: "בשעה",
   Automatic: "אוטומטי",
   "Bookmarks, highlights, the journal, the prayer list, reading plans and their steps, your devotional websites, Recent and your place in each book stay the same as in Two-edged Sword on your computer, whenever this device is on the same Wi-Fi.":
-    "סימניות, הדגשות, היומן, רשימת התפילה, תוכניות הקריאה וצעדיהן, אתרי ההתבוננות שלך, רשימת האחרונים ומיקומך בכל ספר נשארים זהים לאלה שב־Two-edged Sword במחשב שלך, בכל עת שהמכשיר הזה מחובר לאותו Wi-Fi.",
+    "סימניות, הדגשות, היומן, רשימת התפילה, תוכניות הקריאה וצעדיהן, אתרי ההגות היומית שלך, רשימת האחרונים ומיקומך בכל ספר נשארים זהים לאלה שב־Two-edged Sword במחשב שלך, בכל עת שהמכשיר הזה מחובר לאותו Wi-Fi.",
   "Choose a reading plan below, and today's reading shows here each day.": "בחר תוכנית קריאה למטה, וקריאת היום תוצג כאן בכל יום.",
   "Choose a voice": "בחירת קול",
   "Couldn't reach the computer at {host}. Check that Two-edged Sword is open on it and that both are on the same Wi-Fi.":

@@ -144,16 +144,16 @@ Bir kelime; anlamını, KJV'nin onu nasıl çevirdiğini, lügatlerinizdeki ve s
 
 ### Adımlar
 
-- **Adımlar** Sessiz zamanı sırayla listeler: dua, okuma, tefekkürler, sevdiğiniz bir kıta, sessizce durmak için bir ara. Bilgisayarla eşitlenirler.
+- **Adımlar** Sessiz zamanı sırayla listeler: dua, okuma, ruhsal okumalar, sevdiğiniz bir kıta, sessizce durmak için bir ara. Bilgisayarla eşitlenirler.
 - Değiştirmek için bir adıma dokunun. **Adım ekle** bir adım ekler. **Ya da şundan başlayın** onları hazır bir sıralamayla değiştirir.
 - **Düzenle** bir adımı kaldırmak için bir çöp kutusu ve taşımak için bir tutamak gösterir.
 - Her adım yaklaşık ne kadar sürdüğünü gösterir.
-- **İbadet** ve **Kapanış ayeti** adımları, şarkıları ve ayeti seçen bilgisayarda eklenir. Eşitlendikten sonra burada görünürler.
+- **Tapınma** ve **Kapanış ayeti** adımları, şarkıları ve ayeti seçen bilgisayarda eklenir. Eşitlendikten sonra burada görünürler.
 <!-- ios -->
-- **İbadet**, bugünün şarkılarını Müzik'te çalar; her birinin okumaya neden uygun olduğunu ve sözlerini zamanında gösterir. Kısa bir geri sayımdan sonra başlarlar ya da **Şarkıları çal**'a dokunun. Kütüphanenizde olmayan şarkılar için Apple Music aboneliği gerekir. İlk seferde uygulamanın Apple Music'i kullanmasına izin verin.
+- **Tapınma**, bugünün şarkılarını Müzik'te çalar; her birinin okumaya neden uygun olduğunu ve sözlerini zamanında gösterir. Kısa bir geri sayımdan sonra başlarlar ya da **Şarkıları çal**'a dokunun. Kütüphanenizde olmayan şarkılar için Apple Music aboneliği gerekir. İlk seferde uygulamanın Apple Music'i kullanmasına izin verin.
 <!-- /ios -->
 <!-- android -->
-- **İbadet**, bugünün şarkılarını Apple Music'te çalar; her birinin okumaya neden uygun olduğunu ve sözlerini zamanında gösterir. Kısa bir geri sayımdan sonra başlarlar ya da **Şarkıları çal**'a dokunun. Apple Music'te abonelikle oturum açılmış olması gerekir.
+- **Tapınma**, bugünün şarkılarını Apple Music'te çalar; her birinin okumaya neden uygun olduğunu ve sözlerini zamanında gösterir. Kısa bir geri sayımdan sonra başlarlar ya da **Şarkıları çal**'a dokunun. Apple Music'te abonelikle oturum açılmış olması gerekir.
 - İlk seferde **Bildirim erişimini aç…** düğmesine dokunun ve Two-edged Sword'u açın. Yalnızca şarkıları başlatmak ve izlemek için kullanılır.
 <!-- /android -->
 - **Kapanış ayeti** günü kapatmak için seçilen kıtayı gösterir. Sesli kullanımda sesli okunur ya da **Şimdi oku**'ya dokunun. **Bitir** Sessiz zamanı bitirir.
@@ -167,14 +167,14 @@ Bir kelime; anlamını, KJV'nin onu nasıl çevirdiğini, lügatlerinizdeki ve s
 - Ekran Oku'da ve Sessiz zaman boyunca, on dakika dokunulmadan geçene kadar açık kalır.
 <!-- /android -->
 
-## Çevrimiçi tefekkürler
+## Çevrimiçi günlük ruhsal okumalar
 
-Our Daily Bread, Heartlight ve kendi web siteleriniz bir Tefekkür adımı olabilir.
+Our Daily Bread, Heartlight ve kendi web siteleriniz bir Günlük ruhsal okuma adımı olabilir.
 
 - **Dinle**: hoparlöre, sonra okumanın başlaması gereken yere dokunun. **Sesli oku** ile Our Daily Bread ve Heartlight kendiliğinden okunur.
 - Koyu temada sayfa koyulaştırılır. Zaten koyu olan bir site için ay simgesi bunu kapatır.
 - **Aa** her sitenin metin boyutunu ayarlar.
-- Bir Tefekkür adımının seçeneklerindeki **Web sitesi ekle…** kendi sitenizi ekler. Her gün değişen bir adres için tarihin geldiği yere `{yyyy}`, `{mm}` ve `{dd}` yazın.
+- Bir Günlük ruhsal okuma adımının seçeneklerindeki **Web sitesi ekle…** kendi sitenizi ekler. Her gün değişen bir adres için tarihin geldiği yere `{yyyy}`, `{mm}` ve `{dd}` yazın.
 - Uygulamanın içinde gösterilmeyen bir site tam ekran açılır. **Bitti** onu kapatır.
 
 ## Dua
@@ -189,11 +189,11 @@ Our Daily Bread, Heartlight ve kendi web siteleriniz bir Tefekkür adımı olabi
 
 ## Kütüphane
 
-- Sekmeler Kutsal Kitapları, Yorumları, Sözlükleri veya Kitapları seçer. Çapraz başvurular yorumlarla, lügatler sözlüklerle, haritalar ve tefekkürler de kitaplarla birliktedir.
+- Sekmeler Kutsal Kitapları, Yorumları, Sözlükleri veya Kitapları seçer. Çapraz başvurular yorumlarla, lügatler sözlüklerle, haritalar ve ruhsal okumalar de kitaplarla birliktedir.
 - **Bu telefonda**: sahip olduklarınız. Çöp kutusu bir modülü kaldırır.
 - **İndirilecekler**: daha fazla ücretsiz modül. Oka dokunun.
 - **ⓘ**: bir modülün Hakkında bölümü: kapağı, kaynağı ve koşulları.
-- **Oku** bir kitabı veya tefekkürü açar. Başka bir yere gitmek için bölüm adına dokunun.
+- **Oku** bir kitabı veya ruhsal okuma kitabını açar. Başka bir yere gitmek için bölüm adına dokunun.
 - Bir kitapta, ayetlerde olduğu gibi seçmek için bir paragrafa dokunun: vurgu, yer imi, not ve kopyalama. Kopyalama kitabı, bölümü ve paragrafı ekler.
 - Bir bölüm başlığının yanındaki not düğmesi tüm bölüm hakkında yazar.
 
@@ -241,7 +241,7 @@ Yan tutulan bir tablette, Kutsal Kitaplar arasında çizgiler olan bir ağaçtı
 
 ## Bilgisayarınızla eşitleyin
 
-Yer imleri, vurgular, günlük, dua listesi, planlar ve adımlar, tefekkür web siteleri, Son kullanılanlar ve her kitapta kaldığınız yer bilgisayarınızdakiyle aynı kalır.
+Yer imleri, vurgular, günlük, dua listesi, planlar ve adımlar, günlük ruhsal okuma siteleri, Son kullanılanlar ve her kitapta kaldığınız yer bilgisayarınızdakiyle aynı kalır.
 
 1. Bilgisayarda Ayarlar › Telefonlar ve tabletler bölümünü açın ve **Bir eşleştirme kodu göster** düğmesine tıklayın.
 2. Burada Ayarlar › Eşitle bölümüne gidin, **Bilgisayarınızla eşleştirin** düğmesine dokunun ve kodu 2 dakika içinde girin.

@@ -1,0 +1,23 @@
+[
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Bli stilla och besinna att jag är Gud. Psaltaren 46:11",
+    "confidence": "high",
+    "reason": "Swedish Bibles number it 11, and Svenska Folkbibeln, an evangelical Bible, has a published wording that also says \"be still\".",
+    "sources": [
+      {
+        "who": "Svenska Folkbibeln",
+        "url": "https://www.biblegateway.com/passage/?search=Psalm+46&version=SFB",
+        "quote": "11 \"Bli stilla och besinna att jag är Gud"
+      },
+      {
+        "who": "Nya Levande Bibeln",
+        "url": "https://www.bibleserver.com/BSV/Psalm46",
+        "quote": "11 \"Bli tysta och stilla, och erkänn att jag är Gud!"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

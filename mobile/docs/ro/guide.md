@@ -144,7 +144,7 @@ Un cuvânt își arată înțelesul, cum îl traduce KJV, intrările din lexicoa
 
 ### Pași
 
-- **Pași** enumeră Timpul de liniște în ordine: rugăciune, citirea, meditațiuni, un pasaj preferat, o pauză pentru a sta în liniște. Se sincronizează cu calculatorul.
+- **Pași** enumeră Timpul de liniște în ordine: rugăciune, citirea, devoționale, un pasaj preferat, o pauză pentru a sta în liniște. Se sincronizează cu calculatorul.
 - Atingeți un pas pentru a-l modifica. **Adaugă un pas** adaugă unul. **Sau porniți de la** îi înlocuiește cu o ordine gata făcută.
 - **Editare** arată un coș pentru a elimina un pas și un mâner pentru a-l muta.
 - Fiecare pas arată cam cât durează.
@@ -167,14 +167,14 @@ Un cuvânt își arată înțelesul, cum îl traduce KJV, intrările din lexicoa
 - Ecranul rămâne aprins în Citire și pe tot parcursul Timpului de liniște, până când trec zece minute fără nicio atingere.
 <!-- /android -->
 
-## Meditațiuni online
+## Devoționale online
 
-Our Daily Bread, Heartlight și site-urile dumneavoastră pot fi un pas Meditațiune.
+Our Daily Bread, Heartlight și site-urile dumneavoastră pot fi un pas Devoțional.
 
 - **Ascultă**: atingeți difuzorul, apoi locul de unde trebuie să înceapă citirea. Cu **Citește cu audio**, Our Daily Bread și Heartlight se citesc singure.
 - În tema întunecată pagina este întunecată. Luna dezactivează acest lucru pentru un site care este deja întunecat.
 - **Aa** stabilește mărimea textului pentru fiecare site.
-- **Adaugă un site…**, în opțiunile unui pas Meditațiune, adaugă unul propriu. Pentru o adresă care se schimbă zilnic, puneți `{yyyy}`, `{mm}` și `{dd}` acolo unde apare data.
+- **Adaugă un site…**, în opțiunile unui pas Devoțional, adaugă unul propriu. Pentru o adresă care se schimbă zilnic, puneți `{yyyy}`, `{mm}` și `{dd}` acolo unde apare data.
 - Un site care nu se afișează în aplicație se deschide pe tot ecranul. **Gata** îl închide.
 
 ## Rugăciune
@@ -189,11 +189,11 @@ Our Daily Bread, Heartlight și site-urile dumneavoastră pot fi un pas Meditaț
 
 ## Bibliotecă
 
-- Filele aleg Biblii, Comentarii, Dicționare sau Cărți. Referințele încrucișate sunt la comentarii, lexicoanele la dicționare, iar hărțile și meditațiunile la cărți.
+- Filele aleg Biblii, Comentarii, Dicționare sau Cărți. Referințele încrucișate sunt la comentarii, lexicoanele la dicționare, iar hărțile și devoționalele la cărți.
 - **Pe acest telefon**: ce aveți. Coșul elimină un modul.
 - **De descărcat**: mai multe module gratuite. Atingeți săgeata.
 - **ⓘ**: secțiunea Despre a unui modul: coperta, sursa și termenii lui.
-- **Citire** deschide o carte sau o meditațiune. Atingeți numele capitolului pentru a merge în altă parte.
+- **Citire** deschide o carte sau un devoțional. Atingeți numele capitolului pentru a merge în altă parte.
 - Într-o carte, atingeți un paragraf pentru a-l alege, ca la versete: evidențiere, marcaj, notă și copiere. Copierea adaugă cartea, capitolul și paragraful.
 - Butonul de notă de lângă titlul unui capitol scrie despre tot capitolul.
 
@@ -241,7 +241,7 @@ Pe o tabletă ținută orizontal este un arbore cu linii între Biblii. Atingeț
 
 ## Sincronizare cu calculatorul
 
-Marcajele, evidențierile, jurnalul, lista de rugăciuni, planurile și pașii, site-urile de meditațiuni, lista Recente și poziția dumneavoastră în fiecare carte rămân la fel ca pe calculator.
+Marcajele, evidențierile, jurnalul, lista de rugăciuni, planurile și pașii, site-urile de devoționale, lista Recente și poziția dumneavoastră în fiecare carte rămân la fel ca pe calculator.
 
 1. Pe calculator, deschideți Setări › Telefoane și tablete și faceți clic pe **Arată un cod de asociere**.
 2. Aici, mergeți la Setări › Sincronizare, atingeți **Asociați cu calculatorul** și introduceți codul în cel mult 2 minute.

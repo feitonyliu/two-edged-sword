@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "gospel (Music genre)",
+    "term": "gospel",
+    "confidence": "low",
+    "reason": "The words in brackets are the genre tags the app looks for (src/worship.ts matches Christian, gospel, worship), and the translation says 'the Gospel message'. Left in English, as hi, te and bn do. This rests on what the string means, not on a published source.",
+    "sources": []
+  },
+  {
+    "topic": "Prayer point",
+    "term": "ចំណុចអធិស្ឋាន",
+    "confidence": "low",
+    "reason": "Neither ចំណុចអធិស្ឋាន nor សំណូមពរអធិស្ឋាន was found on any Khmer church page. The current phrase is clear, and wider than a request.",
+    "sources": [],
+    "keys": [
+      "Prayer point"
+    ]
+  },
+  {
+    "topic": "Praise",
+    "term": "សរសើរ",
+    "confidence": "medium",
+    "reason": "A Khmer Christian song site uses សរសើរ for praising God in its lyrics, beside the fuller សរសើរតម្កើង. A teaching site prefers សរសើរតម្កើង as the noun; both are understood.",
+    "sources": [
+      {
+        "who": "Shade of Grace Cambodia, Khmer Christian song lyrics",
+        "url": "https://song.shadeofgracecambodia.org/2020/01/",
+        "quote": "ច្រៀងបទសរសើរព្រះដ៏មានជ័យ"
+      },
+      {
+        "who": "dkdl.org, article on worship",
+        "url": "https://dkdl.org/?page_id=805",
+        "quote": "ការសរសើរតម្កើង ការអរព្រះគុណ ការបំរើព្រះ"
+      }
+    ],
+    "keys": [
+      "Praise"
+    ]
+  },
+  {
+    "topic": "Quiet time",
+    "term": "ពេលវេលាស្ងប់ស្ងាត់",
+    "confidence": "medium",
+    "reason": "GotQuestions in Khmer says some call this time ពេលស្ងប់ស្ងាត់, the same phrase with the shorter word for time.",
+    "sources": [
+      {
+        "who": "GotQuestions, Khmer",
+        "url": "https://www.gotquestions.org/Khmer/Khmer-now-what.html",
+        "quote": "អ្នកខ្លះហៅសកម្មភាពនេះថាជា “ពេលស្ងប់ស្ងាត់”"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "ចូរស្ងប់ស្ងៀម ហើយដឹងថា យើងជាព្រះ។ ទំនុកតម្កើង ៤៦:១០",
+    "confidence": "low",
+    "reason": "The verse number 10 is confirmed. The 1954 Bible words it differently (ចូរបង្អង់សិន); no modern Khmer Protestant Bible was opened to compare.",
+    "sources": [
+      {
+        "who": "Khmer Old Version 1954, Psalm 46:10, eBible.org",
+        "url": "https://ebible.org/khm-h/PSA046.htm",
+        "quote": "ចូរបង្អង់សិន ឲ្យបានដឹងថា អញជាព្រះ"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

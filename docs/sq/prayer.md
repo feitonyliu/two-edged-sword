@@ -50,4 +50,4 @@ Shënoni rrethin pranë një kërkese kur ajo të jetë përgjigjur. Ajo kalon t
 - **I përgjigjur** e shënon kërkesën si të përgjigjur dhe vazhdon.
 - **Përfundo**, te kërkesa e fundit, e mbyll listën. Pastaj **Fillo nga e para** kthehet te kërkesa e parë, dhe **Mbyll** mbyll.
 
-Për t'u lutur me radhë për listën tuaj në Kohën e heshtjes, shtoni një hap **Lutja** te [hapat](quiet-time.md#steps) e një plani.
+Për t'u lutur me radhë për listën tuaj në Kohën e qetë, shtoni një hap **Lutja** te [hapat](quiet-time.md#steps) e një plani.

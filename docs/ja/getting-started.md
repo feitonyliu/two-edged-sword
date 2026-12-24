@@ -11,7 +11,7 @@
 ウェブサイトの[チュートリアル](https://two-edged-sword.davies.co.za/tutorials/)では、5つの実際の作業を最初から最後まで、手順ごとの画像付きでたどります。
 
 <!-- github -->
-**目次：** [ここから始める](#start-here) · [聖書を読む](#read-the-bible) · [節を研究する](#study-a-verse) · [ギリシャ語とヘブライ語](#greek-and-hebrew) · [翻訳を比較する](#compare-translations) · [検索](#search) · [ハイライト、ブックマーク、メモ](#highlights-bookmarks-and-notes) · [聴く](#listen) · [書物、デボーション、地図](#books-devotionals-and-maps) · [ジャーナルをつける](#keep-a-journal) · [静まる時](#quiet-time) · [礼拝の音楽](#worship-music) · [祈り](#prayer) · [聖書について質問する](#ask-about-scripture) · [翻訳と写本](#translations-and-manuscripts) · [モジュールを追加する](#add-modules) · [自分好みにする](#make-it-yours)
+**目次：** [ここから始める](#start-here) · [聖書を読む](#read-the-bible) · [節を研究する](#study-a-verse) · [ギリシャ語とヘブライ語](#greek-and-hebrew) · [翻訳を比較する](#compare-translations) · [検索](#search) · [ハイライト、ブックマーク、メモ](#highlights-bookmarks-and-notes) · [聴く](#listen) · [書物、デボーション、地図](#books-devotionals-and-maps) · [ジャーナルをつける](#keep-a-journal) · [静思の時](#quiet-time) · [礼拝の音楽](#worship-music) · [祈り](#prayer) · [聖書について質問する](#ask-about-scripture) · [翻訳と写本](#translations-and-manuscripts) · [モジュールを追加する](#add-modules) · [自分好みにする](#make-it-yours)
 <!-- /github -->
 
 ## ここから始める
@@ -39,7 +39,7 @@ macOSは、e-Sword Xのライブラリを読む、書類フォルダを使う（
 
 ### 画面を切り替える
 
-サイドバーには9つの画面があり、⌘1〜⌘9で切り替えられます：[読む](app:read)、[比較](app:compare)、[検索](app:search)、[ことばの研究](app:word)、[ジャーナル](app:journal)、[静まる時](app:plans)、[祈り](app:prayer)、[ライブラリ](app:library)、[KJVの歴史](app:history)。
+サイドバーには9つの画面があり、⌘1〜⌘9で切り替えられます：[読む](app:read)、[比較](app:compare)、[検索](app:search)、[ことばの研究](app:word)、[ジャーナル](app:journal)、[静思の時](app:plans)、[祈り](app:prayer)、[ライブラリ](app:library)、[KJVの歴史](app:history)。
 
 その下には、ブックマークと最近読んだ章が並びます。
 
@@ -191,31 +191,31 @@ KJV+のように名前に+が付いた聖書には、ストロング番号が付
 
 項目は書類 › Two-edged SwordにMarkdownファイルとして保存されるので、メモアプリでも使えます。
 
-## 静まる時
+## 静思の時
 
-毎日の読書プランを、読んだり聴いたりします。詳しくは[静まる時](quiet-time.md)を参照してください。
+毎日の読書プランを、読んだり聴いたりします。詳しくは[静思の時](quiet-time.md)を参照してください。
 
 ### プランを選ぶ
 
-[静まる時を開く](app:plans)
+[静思の時を開く](app:plans)
 
 「1年で聖書全体」などのプランを選ぶか、**プランを作る…** で自分のプランを作ります。
 
-### 静まる時の流れを組む
+### 静思の時の流れを組む
 
 **ステップを追加** で、祈り、礼拝の歌、読み箇所、デボーション、締めくくりの節、お気に入りの箇所、静まるためのひとときを追加できます。ステップはドラッグして移動します。
 
 ### 毎日読む
 
-**読む** でステップを順に進みます。**音声付きで読む** では読み上げます。設定 › 静まる時で、毎日リマインダーを受け取れます。
+**読む** でステップを順に進みます。**音声付きで読む** では読み上げます。設定 › 静思の時で、毎日リマインダーを受け取れます。
 
 ## 礼拝の音楽
 
 自分の音楽から、読んでいる箇所に合う歌が選ばれます。詳しくは[礼拝の音楽](quiet-time.md#worship-music)を参照してください。
 
-### 静まる時に礼拝する
+### 静思の時に礼拝する
 
-静まる時に **礼拝** ステップを追加します。AIアシスタントがその日の読み箇所に合う歌を選び、再生中は歌詞が画面に表示されます。
+静思の時に **礼拝** ステップを追加します。AIアシスタントがその日の読み箇所に合う歌を選び、再生中は歌詞が画面に表示されます。
 
 <!-- mac -->
 歌はライブラリからApple Musicで再生されます。

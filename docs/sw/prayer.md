@@ -50,4 +50,4 @@ Weka tiki kwenye duara kando ya jambo linapojibiwa. Huhamia **Limejibiwa** pamoj
 - **Limejibiwa** huweka alama kwamba jambo limejibiwa na huendelea.
 - **Maliza**, kwenye jambo la mwisho, humaliza orodha. Kisha **Anza tena** hurudi kwenye jambo la kwanza, na **Funga** hufunga.
 
-Ili kuombea orodha yako katika Muda wa Kimya, ongeza hatua ya **Sala** kwenye [hatua](quiet-time.md#steps) za mpango.
+Ili kuombea orodha yako katika Wakati wa Utulivu, ongeza hatua ya **Sala** kwenye [hatua](quiet-time.md#steps) za mpango.

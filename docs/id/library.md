@@ -35,7 +35,7 @@ Jika sebuah modul ada di keduanya, salinan di folder modul Anda yang dipakai.
 
 - Layar ini mendaftarkan setiap modul, beserta ukuran dan fiturnya. ⓘ di samping sebuah modul menampilkan deskripsinya, ketentuannya (domain publik, lisensi terbuka, penggunaan nonkomersial atau pribadi), dan folder asalnya. Modul yang dibuat oleh aplikasi juga memiliki riwayat singkat pengerjaannya.
 - **Di pemilih** menentukan Alkitab mana yang muncul di menu Alkitab. Menu mengelompokkannya menurut bahasa: bahasa Inggris lebih dulu, lalu bahasa lain, lalu bahasa asli.
-- Atur Alkitab bawaan, serta urutan [komentar](app:library#commentaries) dan [kamus](app:library#dictionaries).
+- Atur Alkitab bawaan, serta urutan [tafsiran](app:library#commentaries) dan [kamus](app:library#dictionaries).
 - **Pindai ulang** menemukan modul yang ditambahkan sejak aplikasi dibuka.
 - **Tampilkan di <!-- mac -->Finder<!-- /mac --><!-- github --> (Mac) atau <!-- /github --><!-- windows -->File Explorer<!-- /windows --><!-- github --> (Windows)<!-- /github -->** membuka folder modul Anda.
 <!-- mac -->
@@ -127,7 +127,7 @@ Aplikasi membaca format Mac e-Sword X:
 | Ekstensi | Isi |
 |---|---|
 | `.bbli` | Alkitab |
-| `.cmti` | Komentar |
+| `.cmti` | Tafsiran |
 | `.dcti` | Kamus |
 | `.lexi` | Leksikon |
 | `.refi` | Buku referensi, serta peta dan garis waktu |
@@ -178,7 +178,7 @@ Modul-modul ini domain publik. Yang bertanda e-Sword berasal dari jendela Downlo
 - Greek NT TR+ and WH+ (e-Sword): dua teks Yunani lagi dengan nomor Strong's dan tata bahasa.
 - Greek OT+ dan Hebrew OT+ (e-Sword): Perjanjian Lama dalam bahasa Yunani dan Ibrani, dengan nomor Strong's.
 
-**Komentar**
+**Tafsiran**
 
 - Vincent's Word Studies (e-Sword): catatan tentang kata-kata Yunani, ayat demi ayat. Robertson's Word Pictures (e-Sword) serupa, tetapi tidak seluruhnya domain publik: dua jilid terakhirnya masih dilindungi hak cipta di AS sampai 2028 dan 2029.
 - The Cambridge Bible, Companion Bible karya Bullinger, dan Expositions karya MacLaren (e-Sword); Lange dan Meyer (Bible Support).
@@ -189,12 +189,12 @@ Modul-modul ini domain publik. Yang bertanda e-Sword berasal dari jendela Downlo
 - Faith's Checkbook karya Spurgeon dan khotbah-khotbahnya (Bible Support).
 
 - Unduh sendiri setiap modul: modul e-Sword tidak boleh diteruskan, jadi jangan menyalin milik orang lain.
-- Untuk karya berhak cipta, seperti terjemahan dan komentar modern, [eStudySource](https://estudysource.com/) menjual modul berlisensi berkualitas tinggi.
+- Untuk karya berhak cipta, seperti terjemahan dan tafsiran modern, [eStudySource](https://estudysource.com/) menjual modul berlisensi berkualitas tinggi.
 - Buku yang hanya tersedia sebagai EPUB atau teks biasa harus diubah menjadi `.refi` terlebih dahulu.
 
 ## Terima kasih kepada e-Sword
 
-Rick Meyers telah membagikan e-Sword secara gratis sejak tahun 2000, dan e-Sword telah menghadirkan firman Tuhan, beserta komentar, kamus, dan leksikon hasil kerja seumur hidup, ke tangan jutaan orang. Aplikasi ini membaca format e-Sword X dan, jika Anda memiliki e-Sword X, pustakanya. Semua itu berkat jerih payahnya. Terima kasih, Rick.
+Rick Meyers telah membagikan e-Sword secara gratis sejak tahun 2000, dan e-Sword telah menghadirkan firman Tuhan, beserta tafsiran, kamus, dan leksikon hasil kerja seumur hidup, ke tangan jutaan orang. Aplikasi ini membaca format e-Sword X dan, jika Anda memiliki e-Sword X, pustakanya. Semua itu berkat jerih payahnya. Terima kasih, Rick.
 
 - e-Sword gratis, tetapi bukan milik kita untuk dibagikan. Lisensinya tidak mengizinkan modulnya diteruskan, jadi aplikasi ini tidak pernah menyalinnya, dan tidak ada bagian dari e-Sword yang dibangun di dalamnya.
 - Untuk mendukung karyanya, lihat [e-sword.net](https://www.e-sword.net/support.html).

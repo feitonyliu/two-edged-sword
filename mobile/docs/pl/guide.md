@@ -131,7 +131,7 @@ Słowo pokazuje swoje znaczenie, to, jak KJV je tłumaczy, swoje hasła w Twoich
 - **Słuchaj**: głośnik odczytuje wpis. Ustawienia mogą sprawić, że czytanie przejdzie do następnego.
 - **Synchronizacja**: wpis zmieniony i tutaj, i na komputerze jest zachowywany dwa razy; kopia z telefonu jest oznaczona „(from iPhone)” lub nazwą Twojego urządzenia.
 
-## Czas wyciszenia
+## Cichy czas
 
 - Dzisiejsze fragmenty są u góry. Dotknij jednego, aby go przeczytać, i zaznacz go po przeczytaniu. Zaznaczenia synchronizują się z komputerem.
 - **Czytaj** przechodzi kolejno przez kroki, przyciskiem **Dalej**. **Czytaj z audio** odczytuje je na głos.
@@ -144,7 +144,7 @@ Słowo pokazuje swoje znaczenie, to, jak KJV je tłumaczy, swoje hasła w Twoich
 
 ### Kroki
 
-- **Kroki** wymienia kolejne części czasu wyciszenia: modlitwę, czytanie, rozważania, ulubiony fragment, chwilę ciszy. Synchronizują się z komputerem.
+- **Kroki** wymienia kolejne części cichego czasu: modlitwę, czytanie, rozważania, ulubiony fragment, chwilę ciszy. Synchronizują się z komputerem.
 - Dotknij kroku, aby go zmienić. **Dodaj krok** dodaje nowy. **Albo zacznij od** zastępuje je gotową kolejnością.
 - **Edytuj** pokazuje kosz do usuwania kroku i uchwyt do jego przenoszenia.
 - Każdy krok pokazuje, ile mniej więcej trwa.
@@ -156,7 +156,7 @@ Słowo pokazuje swoje znaczenie, to, jak KJV je tłumaczy, swoje hasła w Twoich
 - **Uwielbienie** odtwarza dzisiejsze pieśni w Apple Music, z wyjaśnieniem, dlaczego każda pasuje do czytania, i tekstem zsynchronizowanym z muzyką. Zaczynają się po krótkim odliczaniu, albo dotknij **Odtwórz pieśni**. Wymaga zalogowania w Apple Music i subskrypcji.
 - Za pierwszym razem dotknij **Włącz dostęp do powiadomień…** i włącz Two-edged Sword. Dostęp służy tylko do uruchamiania i śledzenia pieśni.
 <!-- /android -->
-- **Werset kończący** pokazuje fragment wybrany na zakończenie dnia. Z audio jest odczytywany na głos, albo dotknij **Czytaj teraz**. **Zakończ** kończy czas wyciszenia.
+- **Werset kończący** pokazuje fragment wybrany na zakończenie dnia. Z audio jest odczytywany na głos, albo dotknij **Czytaj teraz**. **Zakończ** kończy cichy czas.
 
 ### Plany
 
@@ -164,7 +164,7 @@ Słowo pokazuje swoje znaczenie, to, jak KJV je tłumaczy, swoje hasła w Twoich
 - **Opcje…** ustawiają datę rozpoczęcia, Biblię, tylko dni robocze i miejsce, od którego plan się zaczyna.
 - Plany z własnym wyborem ksiąg, kalendarz i nadchodzące czytania są na komputerze.
 <!-- android -->
-- Ekran pozostaje włączony w widoku Czytaj i przez cały czas wyciszenia, dopóki nie minie dziesięć minut bez dotknięcia.
+- Ekran pozostaje włączony w widoku Czytaj i przez cały cichy czas, dopóki nie minie dziesięć minut bez dotknięcia.
 <!-- /android -->
 
 ## Rozważania online
@@ -235,7 +235,7 @@ Na tablecie trzymanym poziomo jest to drzewo z liniami między Bibliami. Dotknij
 - **Wygląd**: motyw, język, czcionka i rozmiar tekstu, słowa Jezusa na czerwono i numery wersetów przy kopiowaniu.
 - **Język**: aplikacja używa języka telefonu, dopóki nie wybierzesz innego. Pięćdziesiąt cztery języki oprócz angielskiego; arabski, hebrajski i syryjski czyta się od prawej do lewej.
 - **Słuchanie**: głos, prędkość i to, czy przechodzić do następnego rozdziału lub wpisu w dzienniku.
-- **Czas wyciszenia**: codzienne przypomnienie.
+- **Cichy czas**: codzienne przypomnienie.
 - **Synchronizacja**: parowanie z komputerem.
 - **O Two-edged Sword**: wersja, licencja i strona internetowa.
 

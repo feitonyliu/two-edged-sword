@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Prayer point",
+    "term": "Palvesoov",
+    "confidence": "high",
+    "reason": "Free-church and evangelical sources write 'palvesoov' (or 'palveteema'). Three searches found no Estonian source using 'palvepunkt'.",
+    "avoid": [
+      {
+        "word": "Palvepunkt",
+        "why": "a dot; no Estonian source uses it"
+      }
+    ],
+    "sources": [
+      {
+        "who": "Evangelical Christian and Baptist union's mission centre",
+        "url": "https://misjon.kogudused.ee/palvesoov-misjoni-eest/",
+        "quote": "Nad on saatnud oma palvesoovid"
+      },
+      {
+        "who": "Thesis interviewing Baptist-union pastors, Tallinn (2024)",
+        "url": "https://kus.kogudused.ee/wp-content/uploads/2024/06/Loputoo_Palve_Lisete-Lige.pdf",
+        "quote": "Millised on peamised palvesoovid, mida koguduses tuuakse?"
+      },
+      {
+        "who": "European Evangelical Alliance, week of prayer 2024, Estonian",
+        "url": "https://www.europeanea.org/wp-content/uploads/2024/01/Palvenadal-2024_EST.pdf",
+        "quote": "Palvesoovid"
+      }
+    ],
+    "keys": [
+      "Prayer point"
+    ]
+  },
+  {
+    "topic": "Be still",
+    "term": "Ole vaikne",
+    "confidence": "low",
+    "reason": "Devotionals vary ('Ole tasa!', 'Olge vait'). 'Ole vaikne' is clear and gentler than 'ole vait'.",
+    "sources": [
+      {
+        "who": "Päevasõna, daily devotional",
+        "url": "https://www.paevasona.ee/2015/02/08",
+        "quote": "Ole tasa!"
+      },
+      {
+        "who": "Avatud Piibli Ühing, Piiblivõti",
+        "url": "https://www.avatudpiibel.ee/piiblivoti/2017/11/19",
+        "quote": "Ole vait ja tea, et mina olen Jumal"
+      }
+    ],
+    "keys": [
+      "Be still"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Jätke järele ja teadke, et mina olen Jumal. Ps 46:11",
+    "confidence": "high",
+    "reason": "The current wording isn't the Estonian Bible's. This is the 1997 Bible, and devotionals quote it so. Verse 11 is right.",
+    "sources": [
+      {
+        "who": "Estonian Bible 1997",
+        "url": "https://beblia.com/Bible?Book=19&Chapter=46&Language=Estonian",
+        "quote": "11 'Jätke järele ja teadke, et mina olen Jumal"
+      },
+      {
+        "who": "Päevasõna, daily devotional",
+        "url": "https://www.paevasona.ee/2025/07/19",
+        "quote": "Jätke järele ja teadke, et mina olen Jumal"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

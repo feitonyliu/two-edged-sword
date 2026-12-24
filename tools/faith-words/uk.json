@@ -1,0 +1,86 @@
+[
+  {
+    "topic": "Hebrew",
+    "term": "іврит",
+    "confidence": "medium",
+    "reason": "GotQuestions' Ukrainian Old Testament survey names the language 'іврит'. No Protestant source was found preferring 'давньоєврейська'.",
+    "sources": [
+      {
+        "who": "GotQuestions, Ukrainian",
+        "url": "https://www.gotquestions.org/Ukrainian/Ukrainian-Old-Testament-Survey.html",
+        "quote": "Мовою написання, в основному, був іврит"
+      }
+    ],
+    "keys": [
+      "Hebrew"
+    ]
+  },
+  {
+    "topic": "Quiet time",
+    "term": "Тихий час",
+    "confidence": "high",
+    "reason": "Three Protestant ministries use 'тихий час' for daily time with God, usually in quotation marks or with 'з Богом'. The app's own quotation marks and setting do the same work.",
+    "sources": [
+      {
+        "who": "CBN Emmanuil (Pentecostal/charismatic)",
+        "url": "https://emmanuil.cbn.org/read/tihoe-vremya-s-bogom-pochemu-eto-vazhno",
+        "quote": "«Тихий час» — це щоденна особиста зустріч з Богом"
+      },
+      {
+        "who": "Our Daily Bread, Ukrainian",
+        "url": "https://ukrainian-odb.org/ds/lj852/",
+        "quote": "важливість “тихого часу”"
+      },
+      {
+        "who": "Christian life course on prayer (nlfc.org.ua)",
+        "url": "https://www.nlfc.org.ua/nlc/WSU/Courses/14%20%D0%9F%D0%BE%D1%81%D0%B2%D1%8F%D1%87%D0%B5%D0%BD%D0%B5%20%D1%85%D1%80%D0%B8%D1%81%D1%82%D0%B8%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B5%20%D0%B6%D0%B8%D1%82%D1%82%D1%8F/UW%2014%20%D0%9F%D0%A5%D0%96-05.pdf",
+        "quote": "щодня проводити тихий час з Богом"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "Answered",
+    "term": "Вислухано",
+    "confidence": "high",
+    "reason": "Both main Protestant Bibles use this verb for God answering prayer (Psalm 65:3, 66:19), so readers will know it. Ministries also say 'відповідь на молитву', but no prayer list was found with a set label.",
+    "sources": [
+      {
+        "who": "Ohiienko Bible, Ps 65:3",
+        "url": "https://bolls.life/get-text/UBIO/19/65/",
+        "quote": "Ти, що молитви вислухуєш"
+      },
+      {
+        "who": "Ukrainian Bible Society 2023, Ps 66:19",
+        "url": "https://bolls.life/get-text/CUV23/19/66/",
+        "quote": "Але Бог мене вислухав"
+      }
+    ],
+    "keys": [
+      "Answered"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Вгамуйтеся і пізнайте, що Я — Бог! Пс 46:11",
+    "confidence": "high",
+    "reason": "The Bible Society's 2023 Bible and Ohiienko's both number it 46:11 and begin 'Вгамуйтеся/Вгамуйтесь'; the current wording is in none of the Bibles checked. (Kulish's 1903 Bible has 46:10.)",
+    "sources": [
+      {
+        "who": "Ukrainian Bible Society 2023",
+        "url": "https://bolls.life/get-text/CUV23/19/46/",
+        "quote": "Вгамуйтеся і пізнайте, що Я — Бог!"
+      },
+      {
+        "who": "Ohiienko Bible",
+        "url": "https://bolls.life/get-text/UBIO/19/46/",
+        "quote": "Вгамуйтесь та знайте, що Бог Я"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

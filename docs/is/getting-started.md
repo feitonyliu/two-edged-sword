@@ -11,7 +11,7 @@ Forritið býður þessar leiðsagnir í hvert skipti sem það opnast, þar til
 [Kennsluefnið](https://two-edged-sword.davies.co.za/tutorials/) á vefsvæðinu fylgir fimm raunverulegum verkefnum frá upphafi til enda, með mynd fyrir hvert skref.
 
 <!-- github -->
-**Efni:** [Byrjaðu hér](#start-here) · [Lestu Biblíuna](#read-the-bible) · [Rannsakaðu vers](#study-a-verse) · [Gríska og hebreska](#greek-and-hebrew) · [Berðu saman þýðingar](#compare-translations) · [Leit](#search) · [Auðkenningar, bókamerki og athugasemdir](#highlights-bookmarks-and-notes) · [Hlusta](#listen) · [Bækur, hugvekjur og landakort](#books-devotionals-and-maps) · [Haltu dagbók](#keep-a-journal) · [Kyrrðartími](#quiet-time) · [Tilbeiðslutónlist](#worship-music) · [Bæn](#prayer) · [Spurðu um Ritninguna](#ask-about-scripture) · [Þýðingar og handrit](#translations-and-manuscripts) · [Bættu við einingum](#add-modules) · [Gerðu það að þínu](#make-it-yours)
+**Efni:** [Byrjaðu hér](#start-here) · [Lestu Biblíuna](#read-the-bible) · [Rannsakaðu vers](#study-a-verse) · [Gríska og hebreska](#greek-and-hebrew) · [Berðu saman þýðingar](#compare-translations) · [Leit](#search) · [Auðkenningar, bókamerki og athugasemdir](#highlights-bookmarks-and-notes) · [Hlusta](#listen) · [Bækur, hugvekjur og landakort](#books-devotionals-and-maps) · [Haltu dagbók](#keep-a-journal) · [Kyrrðarstund](#quiet-time) · [Tilbeiðslutónlist](#worship-music) · [Bæn](#prayer) · [Spurðu um Ritninguna](#ask-about-scripture) · [Þýðingar og handrit](#translations-and-manuscripts) · [Bættu við einingum](#add-modules) · [Gerðu það að þínu](#make-it-yours)
 <!-- /github -->
 
 ## Byrjaðu hér
@@ -39,7 +39,7 @@ Ekkert að leyfa: forritið biður ekki um neinar heimildir.
 
 ### Farðu milli skjáa
 
-Hliðarstikan hefur skjáina níu, ⌘1 til ⌘9: [Lesa](app:read), [Bera saman](app:compare), [Leita](app:search), [Orðarannsókn](app:word), [Dagbók](app:journal), [Kyrrðartími](app:plans), [Bæn](app:prayer), [Safn](app:library) og [KJV-saga](app:history).
+Hliðarstikan hefur skjáina níu, ⌘1 til ⌘9: [Lesa](app:read), [Bera saman](app:compare), [Leita](app:search), [Orðarannsókn](app:word), [Dagbók](app:journal), [Kyrrðarstund](app:plans), [Bæn](app:prayer), [Safn](app:library) og [KJV-saga](app:history).
 
 Undir þeim eru bókamerkin þín og nýlegir kaflar.
 
@@ -191,31 +191,31 @@ Athugasemdir þínar um Ritninguna, tengdar versunum sem þær fjalla um. [Dagb�
 
 Færslur eru Markdown-skrár í Documents › Two-edged Sword, svo glósuforrit getur líka notað þær.
 
-## Kyrrðartími
+## Kyrrðarstund
 
-Dagleg lestraráætlun, lesin eða hlustuð á. [Kyrrðartími](quiet-time.md) segir meira.
+Dagleg lestraráætlun, lesin eða hlustuð á. [Kyrrðarstund](quiet-time.md) segir meira.
 
 ### Veldu áætlun
 
-[Opna Kyrrðartíma](app:plans)
+[Opna Kyrrðarstund](app:plans)
 
 Veldu áætlun, eins og Biblíuna á einu ári, eða **Búa til áætlun…** sjálf(ur).
 
-### Skipuleggðu kyrrðartímann þinn
+### Skipuleggðu kyrrðarstundina þína
 
 **Bæta við skrefi** bætir við bæn, tilbeiðslulögum, lesningu, hugvekju, lokaversi, uppáhaldstexta eða hléi til að vera kyrr. Dragðu skref til að færa það.
 
 ### Lestu á hverjum degi
 
-**Lesa** fer í gegnum skrefin; **Lesa með hljóði** les þau upphátt. Stillingar › Kyrrðartími getur minnt þig á á hverjum degi.
+**Lesa** fer í gegnum skrefin; **Lesa með hljóði** les þau upphátt. Stillingar › Kyrrðarstund getur minnt þig á á hverjum degi.
 
 ## Tilbeiðslutónlist
 
 Lög úr þinni eigin tónlist, valin til að passa við það sem þú ert að lesa. [Tilbeiðslutónlist](quiet-time.md#worship-music) segir meira.
 
-### Tilbeiðsla í kyrrðartímanum
+### Tilbeiðsla í kyrrðarstundinni
 
-Bættu **Tilbeiðsla**-skrefi við kyrrðartímann. Gervigreindaraðstoðin velur lög sem passa við lesningu dagsins, og textar þeirra birtast á skjánum meðan þau spila.
+Bættu **Tilbeiðsla**-skrefi við kyrrðarstundina. Gervigreindaraðstoðin velur lög sem passa við lesningu dagsins, og textar þeirra birtast á skjánum meðan þau spila.
 
 <!-- mac -->
 Lögin spilast í Apple Music úr safninu þínu.

@@ -1,0 +1,75 @@
+[
+  {
+    "topic": "Pray through",
+    "term": "ഓരോന്നിനും വേണ്ടി പ്രാർത്ഥിക്കുക",
+    "confidence": "low",
+    "reason": "No source shows a set phrase. 'Pray for each one' says exactly what the button does.",
+    "sources": [],
+    "keys": [
+      "Pray through"
+    ]
+  },
+  {
+    "topic": "Prayer point",
+    "term": "പ്രാർത്ഥനാ വിഷയം",
+    "confidence": "medium",
+    "reason": "A Malayalam Christian news site that covers the Assemblies of God asks readers to send in their പ്രാർത്ഥനാ വിഷയങ്ങൾ. It covers several churches, so it is not counted as a purely Protestant source.",
+    "sources": [
+      {
+        "who": "Disciples News, Malayalam",
+        "url": "https://www.disciplesnews.com/latst-news/3158",
+        "quote": "നിങ്ങളുടെ വ്യക്തിപരവും കുടുംബപരവുമായ പ്രാർത്ഥനാ വിഷയങ്ങൾ ഞങ്ങൾക്കായി അയക്കൂ"
+      }
+    ],
+    "keys": [
+      "Prayer point"
+    ]
+  },
+  {
+    "topic": "Devotional",
+    "term": "ധ്യാനലേഖനം",
+    "confidence": "medium",
+    "reason": "Daily devotionals are titled പ്രതിദിന ധ്യാനം in the two sources found; ധ്യാനലേഖനം was not seen in use, but shares the key word and is clear, and it also fits a single article. If a change is wanted, പ്രതിദിന ധ്യാനം is the evidenced alternative.",
+    "sources": [
+      {
+        "who": "YouVersion plan by Pastor J.P. Vennikulam, Sharon Fellowship (title seen in search results)",
+        "url": "https://www.bible.com/ml/reading-plans/20291-prtdn-dhyn-cntk-jp-vnnnnkkll-bhg-1/day/9",
+        "quote": "പ്രതിദിന ധ്യാന ചിന്തകൾ"
+      },
+      {
+        "who": "Hvartha, daily devotion column",
+        "url": "https://hvartha.com/daily-devotion-984/",
+        "quote": "പ്രതിദിന ധ്യാനം"
+      }
+    ],
+    "keys": [
+      "Devotional"
+    ]
+  },
+  {
+    "topic": "Apocrypha",
+    "term": "അപ്പോക്രിഫ",
+    "confidence": "medium",
+    "reason": "Same spelling as the Malayalam Wikipedia article linked from 'Biblical apocrypha'.",
+    "sources": [
+      {
+        "who": "Malayalam Wikipedia article title (via English Wikipedia language links)",
+        "url": "https://en.wikipedia.org/wiki/Biblical_apocrypha",
+        "quote": "അപ്പോക്രിഫ"
+      }
+    ],
+    "keys": [
+      "Apocrypha"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "മിണ്ടാതിരുന്നു ഞാൻ ദൈവം എന്നു അറിഞ്ഞുകൊൾവിൻ. സങ്കീർത്തനങ്ങൾ 46:10",
+    "confidence": "low",
+    "reason": "The wording of the 1910 Bible, verse 10.",
+    "sources": [],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

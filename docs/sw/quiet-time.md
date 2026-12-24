@@ -1,8 +1,8 @@
 <!-- source: quiet-time.md babb0549f410 -->
 
-# Muda wa Kimya
+# Wakati wa Utulivu
 
-<sub>[Vipengele](features.md) › Muda wa Kimya</sub>
+<sub>[Vipengele](features.md) › Wakati wa Utulivu</sub>
 
 <!-- github -->
 **Yaliyomo:** [Mipango](#plans) · [Hatua](#steps) · [Muziki wa ibada](#worship-music) · [Sala](#prayer) · [Mstari wa kufunga](#closing-verse) · [Kifungu pendwa](#favourite-passage) · [Kikumbusho cha kila siku](#daily-reminder) · [Upau wa menyu](#menu-bar)
@@ -46,7 +46,7 @@ Ukikosa siku, mpango huonyesha umebaki nyuma kwa masomo mangapi. Ubofye, au **So
 - **Fidia masomo**: baki na tarehe, na usome siku ulizokosa pamoja na za leo.
 - **Ruka zote**: weka alama kwamba masomo uliyokosa yamerukwa. Hubaki katika kalenda ili uyasome wakati wowote.
 
-**Fanya hivi kila mara** hufanya chaguo lako kuwa chaguo-msingi. Libadilishe katika Mipangilio › Muda wa Kimya › **Ninapobaki nyuma**. Zaburi, Methali na nyingine moja haubaki nyuma kamwe.
+**Fanya hivi kila mara** hufanya chaguo lako kuwa chaguo-msingi. Libadilishe katika Mipangilio › Wakati wa Utulivu › **Ninapobaki nyuma**. Zaburi, Methali na nyingine moja haubaki nyuma kamwe.
 
 ### Tafakari za mtandaoni
 
@@ -58,7 +58,7 @@ Ukikosa siku, mpango huonyesha umebaki nyuma kwa masomo mangapi. Ubofye, au **So
 
 ## Hatua
 
-Ukurasa wa mpango huorodhesha hatua za Muda wa Kimya kwa mpangilio zinavyokuja. Unaweza kuongeza hatua yoyote, mara nyingi kadiri unavyopenda, kwa mpangilio wowote.
+Ukurasa wa mpango huorodhesha hatua za Wakati wa Utulivu kwa mpangilio zinavyokuja. Unaweza kuongeza hatua yoyote, mara nyingi kadiri unavyopenda, kwa mpangilio wowote.
 
 | Hatua | Kinachofanya |
 |---|---|
@@ -75,13 +75,13 @@ Ukurasa wa mpango huorodhesha hatua za Muda wa Kimya kwa mpangilio zinavyokuja. 
 - Pipa kwenye hatua huiondoa.
 - Bofya hatua ili kuibadilisha katika paneli kando ya orodha: nyimbo ngapi, somo lipi, tafakari ipi, kifungu kipi, kimya kwa muda gani.
 - **Anza kutoka…** hubadilisha hatua kwa mpangilio uliokwisha kuandaliwa.
-- **Muda wote**, chini ya hatua, ni takriban muda ambao Muda wa Kimya huchukua.
+- **Muda wote**, chini ya hatua, ni takriban muda ambao Wakati wa Utulivu huchukua.
 - Hatua ya Kusoma inaweza kuwa sehemu moja ya siku, ili nyimbo au sala ziweze kuwekwa kati ya masomo. Sehemu ambazo hazina hatua ya Kusoma husomwa baada ya ile ya mwisho.
 - Ibada na Mstari wa kufunga huchagua kutoka somo la siku: bila hatua ya Kusoma husema hivyo.
 - Sala huachwa nje wakati orodha yako ya sala iko tupu.
 - Hatua huhifadhiwa pamoja na mpango, na husawazishwa na programu ya simu pamoja nao.
 
-**Ijaribu sasa**, chini ya hatua, huendesha Muda wa Kimya wa leo bila kuweka alama kwamba chochote kimesomwa. **Ijaribu kwa sauti** hufanya vivyo hivyo, kwa kusoma kwa sauti.
+**Ijaribu sasa**, chini ya hatua, huendesha Wakati wa Utulivu wa leo bila kuweka alama kwamba chochote kimesomwa. **Ijaribu kwa sauti** hufanya vivyo hivyo, kwa kusoma kwa sauti.
 
 ## Muziki wa ibada
 
@@ -90,10 +90,10 @@ Ongeza hatua ya **Ibada** kwenye [hatua](#steps) za mpango. Msaidizi wa AI hucha
 - Kila hatua ya Ibada ina idadi yake ya nyimbo, 1 hadi 5, na hucheza nyimbo tofauti.
 - **Aina ya nyimbo** huchagua nyimbo za sifa (zenye mdundo wa furaha), nyimbo za ibada (za taratibu na tulivu zaidi), au zozote.
 - Nyimbo zenye aina ya Christian, Gospel, Worship, Praise, Religious, Inspirational, CCM au Messianic pekee ndizo huchaguliwa.
-- Wimbo ambao Muda wa Kimya umeshaucheza hauchaguliwi tena kwa siku 14.
+- Wimbo ambao Wakati wa Utulivu umeshaucheza hauchaguliwi tena kwa siku 14.
 - Wakati wa hatua ya Ibada, Space au F8 husimamisha nyimbo na F9 huenda kwenye unaofuata.
 - Wimbo unapocheza, jina lake na kitufe cha kusimamisha hukaa kwenye upau wa juu katika kila skrini.
-- Simu au kompyuta kibao iliyosawazishwa hucheza nyimbo zilezile katika Muda wake wa Kimya, zikishachaguliwa hapa. iPhone au iPad huzicheza katika Music; kifaa cha Android huzicheza katika Apple Music.
+- Simu au kompyuta kibao iliyosawazishwa hucheza nyimbo zilezile katika Wakati wake wa Utulivu, zikishachaguliwa hapa. iPhone au iPad huzicheza katika Music; kifaa cha Android huzicheza katika Apple Music.
 <!-- mac -->
 - Nyimbo ambazo Music haiwezi kucheza hazichaguliwi: zile ambazo Apple Music haina tena, na zile zisizowekwa tiki katika Music.
 <!-- /mac -->
@@ -106,7 +106,7 @@ Nyimbo zinapocheza, maneno yake huonekana katika safu ya kusoma. Jina la wimbo, 
 - Maneno yakiwa na muda, mstari unaoimbwa huangazwa na kubaki ukionekana.
 - Wimbo usio na maneno hupata miali ya moto inayowaka taratibu badala yake, ikienda kwa mdundo wa wimbo.
 - Picha hafifu huja na kwenda kando ya maneno, kila moja ikiwa na mstari. Mipangilio › Kusikiliza › **Wakati wimbo unapocheza** huzizima, au mistari yake; **Mistari kutoka** huchagua Biblia.
-- Upau wa Muda wa Kimya huonyesha umefika wapi katika wimbo.
+- Upau wa Wakati wa Utulivu huonyesha umefika wapi katika wimbo.
 - ⌘. ni hali ya kulenga: wimbo katika dirisha zima. Esc huiacha.
 - **Maneno ya wimbo** kwenye upau huyarudisha maneno ikiwa umeenda mahali pengine.
 <!-- mac -->
@@ -122,7 +122,7 @@ Mara ya kwanza, macOS huuliza kama programu inaweza kudhibiti Music.
 
 ## Sala
 
-Ongeza hatua ya **Sala** kwenye [hatua](#steps) za mpango ili kuombea [orodha yako ya sala](prayer.md) kila siku: jambo moja kwa wakati, pamoja na **Ifuatayo**, **Rudi nyuma** na **Limejibiwa**. **Endelea** mwishoni huendeleza Muda wa Kimya.
+Ongeza hatua ya **Sala** kwenye [hatua](#steps) za mpango ili kuombea [orodha yako ya sala](prayer.md) kila siku: jambo moja kwa wakati, pamoja na **Ifuatayo**, **Rudi nyuma** na **Limejibiwa**. **Endelea** mwishoni huendeleza Wakati wa Utulivu.
 
 ## Mstari wa kufunga
 
@@ -130,7 +130,7 @@ Ongeza hatua ya **Mstari wa kufunga** kwenye [hatua](#steps) za mpango. Ni mstar
 
 - Kifungu hufunguka katika kisomaji cha Biblia, kikiwa kimeangaziwa, pamoja na kadi inayoeleza jinsi kinavyojumlisha siku.
 - Kwa sauti, husomwa kwa sauti baada ya kuhesabu kurudi nyuma. **Soma sasa** huruka kusubiri.
-- Kikiwa hatua ya mwisho, hubaki wazi kikimalizika, na **Maliza** humaliza Muda wa Kimya.
+- Kikiwa hatua ya mwisho, hubaki wazi kikimalizika, na **Maliza** humaliza Wakati wa Utulivu.
 - Bila msaidizi wa AI, baraka ya Hesabu 6:24–26 hufunga badala yake.
 - Simu au kompyuta kibao iliyosawazishwa huonyesha mstari uleule wa kufunga.
 
@@ -139,11 +139,11 @@ Ongeza hatua ya **Mstari wa kufunga** kwenye [hatua](#steps) za mpango. Ni mstar
 Kifungu chako mwenyewe, kama Methali 3:5–6, kinachosomwa kila siku. Ongeza hatua ya **Kifungu pendwa** kwenye [hatua](#steps) za mpango, popote unapotaka.
 
 - Andika kifungu na ubofye **Badilisha**.
-- Kikiwa hatua ya mwisho, hubaki wazi kikimalizika, na **Maliza** humaliza Muda wa Kimya.
+- Kikiwa hatua ya mwisho, hubaki wazi kikimalizika, na **Maliza** humaliza Wakati wa Utulivu.
 
 ## Kikumbusho cha kila siku
 
-Kiwashe katika Mipangilio › Muda wa Kimya. Saa unayochagua, ikiwa bado hujasoma, hutuma arifa yenye masomo ya siku.
+Kiwashe katika Mipangilio › Wakati wa Utulivu. Saa unayochagua, ikiwa bado hujasoma, hutuma arifa yenye masomo ya siku.
 
 <!-- mac -->
 Kukiwasha hutuma arifa moja mara moja, ili macOS ikuombe kuziruhusu. Zisipofika, ruhusu Two-edged Sword katika System Settings › Notifications.
@@ -157,7 +157,7 @@ Kufunga dirisha huiacha programu kwenye <!-- mac -->upau wa menyu<!-- /mac --><!
 
 - Somo la leo, mpango na umefika wapi ndani yake. Husema leo inapokamilika.
 - **Siku mfululizo**, **Wiki hii** na **Mpango**: siku ulizosoma mfululizo, siku ulizosoma kati ya saba zilizopita, na maendeleo ya mpango. Bofya yoyote kati yake ili kufungua Mipango.
-- **Anza Muda wa Kimya** (↩). Kitufe cha spika kando yake (⌥↩) huuanzisha kwa kusoma kwa sauti. Leo ikishakamilika husema **Angalia mpango**, na bila mpango **Chagua mpango**.
+- **Anza Wakati wa Utulivu** (↩). Kitufe cha spika kando yake (⌥↩) huuanzisha kwa kusoma kwa sauti. Leo ikishakamilika husema **Angalia mpango**, na bila mpango **Chagua mpango**.
 - **Endelea kusoma** ulipoachia (⌘R), **Ingizo jipya la shajara** (⌘J) na **Tafuta katika Biblia** (⌘F).
 - **Kikumbusho cha kila siku**, ili kukiwasha au kukizima.
 - **Fungua unapoingia**, ili kuanzisha programu kwenye upau wa menyu unapoingia kwenye kompyuta.

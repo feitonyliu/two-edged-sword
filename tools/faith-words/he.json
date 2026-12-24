@@ -1,0 +1,104 @@
+[
+  {
+    "topic": "Devotional",
+    "term": "הגות יומית",
+    "confidence": "high",
+    "reason": "Both an Israeli Messianic ministry and the Israeli Messianic publisher HaGefen use הגות יומית: one for its devotional section, the other for its daily devotional books, Spurgeon included. No source used התבוננות. The plural label is the same words; the count says \"books of\".",
+    "sources": [
+      {
+        "who": "igod.co.il, Israeli Messianic ministry, devotionals section",
+        "url": "https://igod.co.il/devotionals/",
+        "quote": "קטגוריה: הגות יומית"
+      },
+      {
+        "who": "HaGefen Publishing, Israeli Messianic publisher",
+        "url": "https://ha-gefen.org.il/?s=%D7%99%D7%95%D7%9E%D7%99&post_type=product",
+        "quote": "אוצר האמונה, הגות יומית, צ'רלס ספרג'ון"
+      }
+    ],
+    "keys": [
+      "Devotional"
+    ]
+  },
+  {
+    "topic": "Praise",
+    "term": "הלל",
+    "confidence": "high",
+    "reason": "Israeli congregations call praise songs שירי הלל and the praise team צוות ההלל. תהילה was not found in this sense.",
+    "sources": [
+      {
+        "who": "Project Yuval, Messianic song database",
+        "url": "https://yvl.org.il/?force=desktop",
+        "quote": "שירי הלל משיחיים"
+      },
+      {
+        "who": "Peniel Fellowship, Tiberias",
+        "url": "https://penielfellowshipisrael.com/?lang=he&sermonId=0",
+        "quote": "משירי הלל עבריים מקוריים"
+      },
+      {
+        "who": "igod.co.il radio",
+        "url": "https://igod.co.il/radio/",
+        "quote": "מוזיקת הלל משיחית"
+      }
+    ],
+    "keys": [
+      "Praise"
+    ]
+  },
+  {
+    "topic": "Worship",
+    "term": "השתחוויה",
+    "confidence": "medium",
+    "reason": "A congregation uses it for a worship song, and John 4:24 in Hebrew uses the same root.",
+    "sources": [
+      {
+        "who": "Peniel Fellowship, Tiberias",
+        "url": "https://penielfellowshipisrael.com/?lang=he&sermonId=0",
+        "quote": "בשיר השתחוויה חדש זה"
+      }
+    ],
+    "keys": [
+      "Worship"
+    ]
+  },
+  {
+    "topic": "Old Testament",
+    "term": "התנ״ך",
+    "confidence": "high",
+    "reason": "Hebrew-speaking believers write תנ\"ך beside הברית החדשה. No Hebrew source opened used הברית הישנה.",
+    "sources": [
+      {
+        "who": "igod.co.il, Israeli Messianic ministry",
+        "url": "https://igod.co.il/devotionals/%D7%97%D7%A9%D7%99%D7%91%D7%95%D7%AA-%D7%94%D7%9E%D7%A7%D7%A8%D7%90-%D7%91%D7%97%D7%99%D7%99-%D7%94%D7%9E%D7%90%D7%9E%D7%99%D7%9F/",
+        "quote": "כל אזכור של התנ\"ך מתוך עותקי הברית החדשה"
+      },
+      {
+        "who": "HaGefen Publishing",
+        "url": "https://ha-gefen.org.il/",
+        "quote": "תנ\"ך לבני הנעורים"
+      },
+      {
+        "who": "GotQuestions, Hebrew (evangelical)",
+        "url": "https://www.gotquestions.org/Hebrew/Hebrew-racism.html",
+        "quote": "בתנ\"ך, אלוהים מחלק"
+      }
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "הרפו ודעו כי אנכי אלהים. תהילים 46:10",
+    "confidence": "medium",
+    "reason": "The wording is the Masoretic text. Printed Hebrew Bibles number it 46:11, but the app's own Hebrew Bible has it at 46:10, so a reader who looks it up in the app finds it. Change to 46:11 only if that Bible's numbering changes.",
+    "sources": [
+      {
+        "who": "Mechon Mamre Hebrew Bible (Jewish; cited only for the numbering)",
+        "url": "https://mechon-mamre.org/p/pt/pt2646.htm",
+        "quote": "יא הַרְפּוּ וּדְעוּ, כִּי-אָנֹכִי אֱלֹהִים"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

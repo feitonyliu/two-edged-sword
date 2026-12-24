@@ -1,0 +1,54 @@
+[
+  {
+    "topic": "Hebrew",
+    "term": "хебрејски",
+    "confidence": "medium",
+    "reason": "The evangelical source keeps 'hebrejski' for the language and 'jevrejski' for the people, and it can't be read as 'Jewish'. The Bible Society uses both. The app already says хебрејски throughout KJV history, so this also ends a mix.",
+    "sources": [
+      {
+        "who": "GotQuestions, Serbian",
+        "url": "https://www.gotquestions.org/Srpski/orginalno-sveto-pismo.html",
+        "quote": "napisanu na hebrejskom"
+      },
+      {
+        "who": "GotQuestions, Serbian",
+        "url": "https://www.gotquestions.org/Srpski/slavlenje-Boga.html",
+        "quote": "Jedna hebrejska reč"
+      },
+      {
+        "who": "Bible Society of Serbia (also writes 'јеврејског језика')",
+        "url": "https://biblijskodrustvo.org.rs/index.php?catid=1%3Avesti&id=69%3Anajavanoviprevodstarizavet&lang=sr&option=com_content&view=article",
+        "quote": "стручњаком за хебрејски језик"
+      },
+      {
+        "who": "Serbian Wikipedia",
+        "url": "https://sr.wikipedia.org/wiki/Хебрејски_језик",
+        "quote": "Хебрејски језик"
+      }
+    ],
+    "keys": [
+      "Hebrew"
+    ]
+  },
+  {
+    "topic": "Quiet time",
+    "term": "Тихи час",
+    "confidence": "high",
+    "reason": "Both Serbian evangelical articles found on the practice call it 'tihi čas'; none calls it 'tiho vreme'.",
+    "sources": [
+      {
+        "who": "GotQuestions, Serbian",
+        "url": "https://www.gotquestions.org/Srpski/tuhi-cas.html",
+        "quote": "Tihi čas je važan deo svakodnevnog života jednog hrišćanina"
+      },
+      {
+        "who": "Biblijska Nada (Bible Based Hope), Serbian",
+        "url": "https://serbian.biblebasedhope.com/kako-imati-vredan-tihi-cas-sa-gospodom/",
+        "quote": "Kako imati vredan tihi čas sa Gospodom"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  }
+]

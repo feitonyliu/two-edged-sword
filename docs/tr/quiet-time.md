@@ -5,7 +5,7 @@
 <sub>[Özellikler](features.md) › Sessiz zaman</sub>
 
 <!-- github -->
-**İçindekiler:** [Planlar](#plans) · [Adımlar](#steps) · [İbadet müziği](#worship-music) · [Dua](#prayer) · [Kapanış ayeti](#closing-verse) · [Favori kıta](#favourite-passage) · [Günlük hatırlatma](#daily-reminder) · [Menü çubuğu](#menu-bar)
+**İçindekiler:** [Planlar](#plans) · [Adımlar](#steps) · [Tapınma müziği](#worship-music) · [Dua](#prayer) · [Kapanış ayeti](#closing-verse) · [Favori kıta](#favourite-passage) · [Günlük hatırlatma](#daily-reminder) · [Menü çubuğu](#menu-bar)
 <!-- /github -->
 
 ## Planlar
@@ -19,7 +19,7 @@ Bir okuma planı seçin:
 - F. B. Meyer'in Through the Bible Day by Day'i, notları kütüphanenizdeyse.
 - **Plan oluştur…**: kendi planınız. Kitapları, bir başlangıç tarihini, hızı (günde 1 ile 6 bölüm arası, bitirilecek bir tarih ya da yaklaşık 85 ayetlik eşit günler), sırayı (Kutsal Kitap sırası ya da günde bir Eski ve bir Yeni Ahit bölümü) ve **Yalnızca iş günleri**'ni seçin.
 
-Kütüphanenizden tefekkürler ya da çevrimiçi olarak Our Daily Bread ve Heartlight ekleyebilirsiniz.
+Kütüphanenizden ruhsal okumalar ya da çevrimiçi olarak Our Daily Bread ve Heartlight ekleyebilirsiniz.
 
 - **Oku**, günün okumalarını sırayla açar. Günün bir kısmı işaretlendikten sonra **Okumaya devam et** olur ve okunmamış ilk kısımdan başlar.
 - **Sesli oku** onları arka arkaya sesli okur.
@@ -48,11 +48,11 @@ Günleri kaçırdığınızda plan, kaç okuma geride olduğunuzu gösterir. Se�
 
 **Her zaman bunu yap** seçiminizi varsayılan yapar. Bunu Ayarlar › Sessiz zaman › **Geri kaldığımda**'dan değiştirin. Mezmur, Mesel ve bir tane daha planı hiçbir zaman geride kalmaz.
 
-### Çevrimiçi tefekkürler
+### Çevrimiçi günlük ruhsal okumalar
 
-- Tefekkürler listesinde Çevrimiçi altındaki **Web sitesi ekle…**, kendi seçtiğiniz bir siteyi ekler: bir ad ve adresi. Adresi her gün değişen bir sayfa için tarihin geldiği yere `{yyyy}`, `{mm}` ve `{dd}` koyun. × birini kaldırır.
-- Çevrimiçi bir tefekkür okuma sütununda görünür. Uygulamanın içinde görünmeyen bir site kendi penceresinde açılır; **Pencerede aç** bunu her site için yapar.
-- Koyu temada sayfanın renkleri ters çevrilir, ama resimleri renklerini korur. Tefekkürler listesindeki ve sayfanın üstündeki ay düğmesi, zaten koyu olan bir site için bunu kapatır.
+- Günlük ruhsal okumalar listesinde Çevrimiçi altındaki **Web sitesi ekle…**, kendi seçtiğiniz bir siteyi ekler: bir ad ve adresi. Adresi her gün değişen bir sayfa için tarihin geldiği yere `{yyyy}`, `{mm}` ve `{dd}` koyun. × birini kaldırır.
+- Çevrimiçi bir ruhsal okuma okuma sütununda görünür. Uygulamanın içinde görünmeyen bir site kendi penceresinde açılır; **Pencerede aç** bunu her site için yapar.
+- Koyu temada sayfanın renkleri ters çevrilir, ama resimleri renklerini korur. Günlük ruhsal okumalar listesindeki ve sayfanın üstündeki ay düğmesi, zaten koyu olan bir site için bunu kapatır.
 - Sesli kullanımda Our Daily Bread ve Heartlight kendiliğinden sesli okunur. Diğer siteler için sayfanın üstündeki **Dinle**'ye, ardından okumanın başlaması gereken yere tıklayın. Esc iptal eder.
 - ⌘+ ve ⌘− sayfayı büyütür veya küçültür. Her site kendi boyutunu korur.
 
@@ -63,9 +63,9 @@ Bir planın sayfası, Sessiz zaman'ın adımlarını geldikleri sırayla listele
 | Adım | Ne yapar |
 |---|---|
 | Dua | Dua listenizden baştan sona dua edin |
-| İbadet | Müzik kütüphanenizden, bugünün okuması için seçilmiş övgü veya ibadet şarkıları |
+| Tapınma | Müzik kütüphanenizden, bugünün okuması için seçilmiş övgü veya tapınma şarkıları |
 | Okuma | Plandan bugünün okuması: tümü veya bir kısmı |
-| Tefekkür | Bir tefekkürün günlük okuması, kütüphanenizden veya çevrimiçi |
+| Günlük ruhsal okuma | Bir ruhsal okuma kitabının o günkü bölümü, kütüphanenizden veya çevrimiçi |
 | Kapanış ayeti | Günü toparlamak için seçilmiş bir ayet |
 | Favori kıta | Her gün aynı kıta |
 | Sessiz ol | Bir çan sesiyle biten, 1 ile 10 dakika arası sessiz bir ara |
@@ -73,25 +73,25 @@ Bir planın sayfası, Sessiz zaman'ın adımlarını geldikleri sırayla listele
 - **Adım ekle**, yeni adımı seçili olanın arkasına koyar.
 - Taşımak için bir adımı tutamağından sürükleyin. Tutamak seçiliyken ↑ ve ↓ de onu taşır.
 - Bir adımdaki çöp kutusu onu kaldırır.
-- Listenin yanındaki panelde değiştirmek için bir adıma tıklayın: kaç şarkı, hangi okuma, hangi tefekkür, hangi kıta, ne kadar uzun bir ara.
+- Listenin yanındaki panelde değiştirmek için bir adıma tıklayın: kaç şarkı, hangi okuma, hangi ruhsal okuma, hangi kıta, ne kadar uzun bir ara.
 - **Şundan başlayın…** adımları hazır bir sırayla değiştirir.
 - Adımların altındaki **Toplam süre**, Sessiz zaman'ın yaklaşık ne kadar sürdüğüdür.
 - Bir Okuma adımı günün bir kısmı olabilir; böylece şarkılar veya dua okumaların arasına girebilir. Hiçbir Okuma adımına ait olmayan kısımlar sonuncusundan sonra okunur.
-- İbadet ve Kapanış ayeti, günün okumasından seçer: Okuma adımı yoksa bunu söylerler.
+- Tapınma ve Kapanış ayeti, günün okumasından seçer: Okuma adımı yoksa bunu söylerler.
 - Dua listeniz boşken Dua adımı atlanır.
 - Adımlar planla birlikte tutulur ve onunla birlikte telefon uygulamasına eşitlenir.
 
 Adımların altındaki **Şimdi deneyin**, hiçbir şeyi okundu olarak işaretlemeden bugünün Sessiz zamanını çalıştırır. **Sesli deneyin** aynısını sesli okuyarak yapar.
 
-## İbadet müziği
+## Tapınma müziği
 
-Bir planın [adımlarına](#steps) bir **İbadet** adımı ekleyin. Yapay zekâ asistanı Müzik kütüphanenizden günün okumalarına uygun şarkılar seçer ve bir kart her seçimi açıklar. **Şarkıları çal** onları çalar. Aksi halde bir geri sayımdan sonra kendiliğinden başlarlar.
+Bir planın [adımlarına](#steps) bir **Tapınma** adımı ekleyin. Yapay zekâ asistanı Müzik kütüphanenizden günün okumalarına uygun şarkılar seçer ve bir kart her seçimi açıklar. **Şarkıları çal** onları çalar. Aksi halde bir geri sayımdan sonra kendiliğinden başlarlar.
 
-- Her İbadet adımının 1 ile 5 arası kendi şarkı sayısı vardır ve farklı şarkılar çalar.
-- **Şarkı türü**; övgü şarkılarını (hareketli), ibadet şarkılarını (daha yavaş ve sakin) ya da her ikisini seçer.
+- Her Tapınma adımının 1 ile 5 arası kendi şarkı sayısı vardır ve farklı şarkılar çalar.
+- **Şarkı türü**; övgü şarkılarını (hareketli), tapınma şarkılarını (daha yavaş ve sakin) ya da her ikisini seçer.
 - Yalnızca türü Christian, Gospel, Worship, Praise, Religious, Inspirational, CCM veya Messianic olan şarkılar seçilir.
 - Sessiz zaman'ın çaldığı bir şarkı 14 gün boyunca yeniden seçilmez.
-- Bir İbadet adımı sırasında Boşluk veya F8 şarkıları duraklatır, F9 sonrakine geçer.
+- Bir Tapınma adımı sırasında Boşluk veya F8 şarkıları duraklatır, F9 sonrakine geçer.
 - Bir şarkı çalarken adı ve bir duraklatma düğmesi her ekranda üst çubukta durur.
 - Eşitlenmiş bir telefon veya tablet, burada seçildikten sonra aynı şarkıları kendi Sessiz zamanında çalar. iPhone veya iPad onları Müzik'te, Android cihaz ise Apple Music'te çalar.
 <!-- mac -->

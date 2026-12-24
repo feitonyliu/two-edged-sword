@@ -1,0 +1,39 @@
+[
+  {
+    "topic": "Church",
+    "term": "Simbahan",
+    "confidence": "medium",
+    "reason": "Divided: GotQuestions writes iglesya, Our Daily Bread writes simbahan for a church. Neither misleads.",
+    "sources": [
+      {
+        "who": "Our Daily Bread, Filipino",
+        "url": "https://filipino-odb.org/",
+        "quote": "sa fellowship hall ng isang simbahan"
+      },
+      {
+        "who": "GotQuestions Tagalog",
+        "url": "https://www.gotquestions.org/Tagalog/pulong-panalangin.html",
+        "quote": "Mula pa sa umpisa ng Iglesya"
+      }
+    ],
+    "keys": [
+      "Church"
+    ]
+  },
+  {
+    "topic": "Quiet time",
+    "term": "Tahimik na Oras",
+    "confidence": "low",
+    "reason": "No fixed Tagalog name was found. GotQuestions only describes time alone with God.",
+    "sources": [
+      {
+        "who": "GotQuestions Tagalog",
+        "url": "https://www.gotquestions.org/Tagalog/mag-isa-panahon-kasama-Diyos.html",
+        "quote": "maggugol ng panahon na mag-isa kasama ang Diyos"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  }
+]

@@ -2,7 +2,7 @@
 
 # Fitur
 
-Aplikasi pendalaman Alkitab untuk macOS dan Windows, untuk membaca Alkitab, komentar, kamus, dan buku di samping catatan Anda sendiri. Aplikasi ini sudah membawa pustakanya sendiri, jadi langsung berfungsi tanpa memasang apa pun: [panduan Pustaka](library.md#built-in-modules) mendaftarkannya. Aplikasi ini juga membaca modul dalam format e-Sword X: modul yang Anda tambahkan sendiri, dan di Mac juga pustaka e-Sword X jika Anda memilikinya. Modul-modul itu tidak pernah diubah: jurnal, sorotan, dan rencana Anda disimpan terpisah.
+Aplikasi pendalaman Alkitab untuk macOS dan Windows, untuk membaca Alkitab, tafsiran, kamus, dan buku di samping catatan Anda sendiri. Aplikasi ini sudah membawa pustakanya sendiri, jadi langsung berfungsi tanpa memasang apa pun: [panduan Pustaka](library.md#built-in-modules) mendaftarkannya. Aplikasi ini juga membaca modul dalam format e-Sword X: modul yang Anda tambahkan sendiri, dan di Mac juga pustaka e-Sword X jika Anda memilikinya. Modul-modul itu tidak pernah diubah: jurnal, sorotan, dan rencana Anda disimpan terpisah.
 
 <!-- github -->
 **Isi:** [Pertama kali dibuka](#first-run) · [Pembaruan](#updates) · [Di Windows](#on-windows) · [Berpindah-pindah](#getting-around) · [Bahasa](#languages) · [Bantu memeriksa terjemahan](#help-check-a-translation) · [Pengaturan](#settings) · [Sinkronisasi dengan ponsel](#sync-with-your-phone) · [Lisensi dan ucapan terima kasih](#licence-and-credits)
@@ -95,7 +95,7 @@ Di Windows semuanya berfungsi sama, kecuali:
 - Nama kitab di bilah samping, pembaca, dan pemilih ditampilkan dalam bahasa antarmuka: 創世記 dalam bahasa Jepang, Бытие dalam bahasa Rusia.
 - Mengganti bahasa juga mengganti terjemahan bawaan ke Alkitab yang paling banyak dipakai dalam bahasa itu, jika ada di pustaka Anda.
 - العربية (Arab), עברית (Ibrani), dan ܣܘܪܝܝܐ (Suryani) dibaca dari kanan ke kiri: seluruh tata letak dicerminkan, sementara setiap Alkitab tetap memakai arahnya sendiri.
-- Selain Alkitab bawaan, bahasa antarmuka tidak mengubah apa pun. Alkitab, komentar, dan jurnal Anda tetap dalam bahasanya masing-masing, dan tulisan Anda tidak pernah diterjemahkan.
+- Selain Alkitab bawaan, bahasa antarmuka tidak mengubah apa pun. Alkitab, tafsiran, dan jurnal Anda tetap dalam bahasanya masing-masing, dan tulisan Anda tidak pernah diterjemahkan.
 - Panduan bantuan dan aplikasi ponsel juga ditampilkan dalam bahasa antarmuka; aplikasi ponsel mengikuti bahasa ponsel itu sendiri sampai Anda memilih bahasa lain di Pengaturan-nya. Menu aplikasi di Mac untuk sementara masih berbahasa Inggris.
 
 ## Bantu memeriksa terjemahan

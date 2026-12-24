@@ -1,0 +1,70 @@
+[
+  {
+    "topic": "Quiet time",
+    "term": "Ήσυχη ώρα",
+    "confidence": "high",
+    "reason": "Two independent evangelical sources use \"ήσυχη ώρα\" as the name of exactly this practice. \"Ώρα με τον Θεό\" is clear but was not found as a name; the children's material joins the two.",
+    "sources": [
+      {
+        "who": "GotQuestions, Greek",
+        "url": "https://www.gotquestions.org/Greek/Greek-quiet-time.html",
+        "quote": "Τι είναι η ήσυχη ώρα;"
+      },
+      {
+        "who": "GotQuestions, Greek",
+        "url": "https://www.gotquestions.org/Greek/Greek-quiet-time.html",
+        "quote": "Κάθε πιστός χρειάζεται να έχει την δική του ήσυχη ώρα με τον Κύριο."
+      },
+      {
+        "who": "European Child Evangelism Fellowship, Greek",
+        "url": "https://www.teachkids.eu/gr/pdfs/grquiet_time.pdf",
+        "quote": "ΤΙ ΕΙΝΑΙ Η ΗΣΥΧΗ ΩΡΑ ΜΕ ΤΟ ΘΕΟ;"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Ησυχάστε, και γνωρίστε ότι εγώ είμαι ο Θεός. Ψαλμός 46:10",
+    "confidence": "high",
+    "reason": "The modern Greek Bible Protestants use (Filos, Pergamos) has \"Ησυχάστε\" and \"εγώ είμαι ο Θεός\", numbered 46:10. The label's \"Ησυχάσατε\" is the older form and did not match the verse beside it.",
+    "sources": [
+      {
+        "who": "Greek Bible FPB 1994 (Filos)",
+        "url": "https://beblia.com/Bible?Book=19&Chapter=46&Language=GreekModernFPB",
+        "quote": "Ησυχάστε, και γνωρίστε ότι εγώ είμαι ο Θεός"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  },
+  {
+    "topic": "Devotional",
+    "term": "Πνευματικό ανάγνωσμα",
+    "confidence": "low",
+    "reason": "No Greek Protestant publisher's name for a daily devotional was found, and nothing shows the current term is misunderstood.",
+    "sources": [],
+    "keys": [
+      "Devotional"
+    ]
+  },
+  {
+    "topic": "Apocrypha",
+    "term": "Απόκρυφα",
+    "confidence": "medium",
+    "reason": "GotQuestions says this is what Protestants call these books.",
+    "sources": [
+      {
+        "who": "GotQuestions, Greek",
+        "url": "https://www.gotquestions.org/Greek/Greek-which-book.html",
+        "quote": "οι Διαμαρτυρόμενοι αποκαλούν Απόκρυφα"
+      }
+    ],
+    "keys": [
+      "Apocrypha"
+    ]
+  }
+]

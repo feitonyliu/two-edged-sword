@@ -1,0 +1,93 @@
+[
+  {
+    "topic": "Be still",
+    "term": "Stíšenie",
+    "confidence": "high",
+    "reason": "Slovak Protestants use 'stíšenie' for being quiet before God in prayer and Bible reading. It can also name the whole quiet time, but the app calls that 'Tichý čas', which YouVersion's Slovak plan also uses.",
+    "sources": [
+      {
+        "who": "Richard Bennett, Duchovný pokrm (evangelical devotional handbook, Slovak)",
+        "url": "https://www.blueletterbible.org/assets/pdf/bennett_richard/FFF-Slovakian.pdf",
+        "quote": "počas každodenného stíšenia a čítania Biblie"
+      },
+      {
+        "who": "Lutheran church (ECAV) booklet; title seen in search results, file no longer opens",
+        "url": "https://www.ecavza.sk/wp-content/uploads/2022/05/Od-Vstupenia-po-zoslanie-Ducha-Svateho-Denne-stisenia.pdf",
+        "quote": "stíšenia na každý deň"
+      },
+      {
+        "who": "YouVersion, Slovak plan",
+        "url": "https://www.bible.com/sk/reading-plans/28246-be-still-a-simple-guide-to-quiet-times",
+        "quote": "môžeme tráviť tichý čas s Bohom"
+      }
+    ],
+    "keys": [
+      "Be still"
+    ]
+  },
+  {
+    "topic": "Old and New Testament",
+    "term": "Starý zákon / Nový zákon",
+    "confidence": "medium",
+    "reason": "Both names are in Protestant use: evangelical GotQuestions writes 'zákon', the Lutheran confirmation material gives 'zmluva' with 'zákon' in brackets, and biblia.sk labels the Roháček Bible 'Stará zmluva'. Nobody would misunderstand 'zákon'.",
+    "sources": [
+      {
+        "who": "GotQuestions, Slovak",
+        "url": "https://www.gotquestions.org/Slovencina/mena-nazvy-Biblie.html",
+        "quote": "V Starom aj Novom zákone"
+      },
+      {
+        "who": "ECAV confirmation material, seen in search results",
+        "url": "https://www.zemianskekostolany.ecav.sk/",
+        "quote": "Starú zmluvu (Starý zákon) a Novú zmluvu (Nový zákon)"
+      },
+      {
+        "who": "biblia.sk, Roháček Bible (other word)",
+        "url": "https://www.biblia.sk/citanie/roh/ps/46",
+        "quote": "Stará zmluva"
+      }
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Utíchnite a poznajte, že ja som Boh. Žalm 46:11",
+    "confidence": "high",
+    "reason": "The current wording is in none of the Slovak Bibles checked. This is the published text on YouVersion (SLB) and biblia.sk (SEP), and still says 'be still'. Roháček has 'Prestaňte a vedzte, že ja som Bôh'. The number 46:11 is right.",
+    "sources": [
+      {
+        "who": "Slovak Bible (SLB), YouVersion",
+        "url": "https://www.bible.com/it/bible/644/PSA.46.11.SLB",
+        "quote": "Utíchnite a poznajte, že ja som Boh"
+      },
+      {
+        "who": "SEP on biblia.sk, seen in search results",
+        "url": "https://biblia.sk/citanie/sep/z/46",
+        "quote": "Utíchnite a poznajte, že ja som Boh"
+      },
+      {
+        "who": "Roháček, seen in search results",
+        "url": "https://mojabiblia.sk/svatepismo/19/zalmy-kapitola-46/rohackov-preklad/",
+        "quote": "Prestaňte a vedzte, že ja som Bôh"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  },
+  {
+    "topic": "Prayer point",
+    "term": "Modlitebný námet",
+    "confidence": "medium",
+    "reason": "Open Doors' Slovak site uses exactly this word.",
+    "sources": [
+      {
+        "who": "Open Doors, Slovak",
+        "url": "https://opendoors.sk/",
+        "quote": "modlitebný námet na každý deň"
+      }
+    ],
+    "keys": [
+      "Prayer point"
+    ]
+  }
+]

@@ -16,7 +16,7 @@ Aplikacja do studium Biblii dla systemów macOS i Windows, do czytania Biblii, k
 | [Studium](study.md) | Porównywanie przekładów, Szukaj, Studium słowa |
 | [Przekłady i rękopisy](manuscripts.md) | Różnice względem KJV, grecki i hebrajski, Historia KJV, targumy i Talmud |
 | [Dziennik](journal.md) | Wpisy powiązane z wersetami, synchronizowane z aplikacjami do notatek w Markdown, np. [Brainstead](https://brainstead.davies.co.za/), i drukowane jako PDF |
-| [Czas wyciszenia](quiet-time.md) | Plany czytania, muzyka uwielbienia, przypomnienie, pasek menu |
+| [Cichy czas](quiet-time.md) | Plany czytania, muzyka uwielbienia, przypomnienie, pasek menu |
 | [Modlitwa](prayer.md) | Twoja lista modlitewna: kategorie, intencje, wysłuchane modlitwy, modlitwa po kolei |
 | [Zapytaj](ask.md) | Asystent AI i to, co wysyła |
 | [Biblioteka](library.md) | Twoje moduły, dodawanie i budowanie kolejnych |
@@ -117,7 +117,7 @@ Sekcje Ustawień, po kolei:
 - **[Słuchanie](app:settings#listening)**: głos, naturalne głosy offline do pobrania, głosy hebrajskie, greckie i łacińskie, wymowa, szybkość oraz to, co dzieje się podczas czytania na głos: podświetlanie każdego słowa, przechodzenie do następnego rozdziału lub wpisu w dzienniku, czytanie numerów wersetów. Także obrazy pokazywane podczas odtwarzania pieśni, z wersetem pod każdym i Biblią, z której pochodzi.
 - **[Dziennik](app:settings#journal)**: gdzie zapisywane są wpisy, notatki obok wersetów i sprawdzanie gramatyki.
 - **[Asystent AI](app:settings#ai-assistant)**: które narzędzia są zainstalowane, domyślny model, co Zapytaj może czytać i wysyłać, czy podpowiada kolejne pytanie, oraz Twoje rozmowy ([Zapytaj](ask.md)).
-- **[Czas wyciszenia](app:settings#quiet-time)**: codzienne przypomnienie i co robić, gdy masz zaległości.
+- **[Cichy czas](app:settings#quiet-time)**: codzienne przypomnienie i co robić, gdy masz zaległości.
 - **[Telefony i tablety](app:settings#phones-and-tablets)**: parowanie telefonu i sparowane urządzenia, z czasem ostatniej synchronizacji każdego z nich ([Synchronizacja z telefonem](#sync-with-your-phone)).
 - Na dole: wersja aplikacji, jej licencja, **Strona internetowa** i **Sprawdź aktualizacje…**.
 
@@ -128,7 +128,7 @@ Aplikacja na telefon, dla iPhone'a, iPada i Androida, utrzymuje te rzeczy takie 
 - zakładki i podświetlenia
 - dziennik: wpisy napisane lub zmienione na telefonie są zapisywane w Twoich plikach dziennika tutaj
 - listę modlitewną
-- plany czytania, odhaczone dni i kroki czasu wyciszenia
+- plany czytania, odhaczone dni i kroki cichego czasu
 - dodane przez Ciebie strony z rozważaniami
 - listę Ostatnie i rozdział, na którym jesteś w każdej książce
 

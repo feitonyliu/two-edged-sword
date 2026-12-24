@@ -16,7 +16,7 @@ Një aplikacion për studimin e Biblës, për macOS dhe Windows, për të lexuar
 | [Studimi](study.md) | Krahasimi i përkthimeve, Kërko, Studim fjale |
 | [Përkthimet dhe dorëshkrimet](manuscripts.md) | Ndryshimet nga KJV, greqishtja dhe hebraishtja, Historia e KJV, Targumet dhe Talmudi |
 | [Ditari](journal.md) | Hyrje të lidhura me vargje, të mbajtura në hap me aplikacione shënimesh Markdown si [Brainstead](https://brainstead.davies.co.za/), dhe të printuara si PDF |
-| [Koha e heshtjes](quiet-time.md) | Planet e leximit, muzika e adhurimit, kujtesa, shiriti i menuve |
+| [Koha e qetë](quiet-time.md) | Planet e leximit, muzika e adhurimit, kujtesa, shiriti i menuve |
 | [Lutja](prayer.md) | Lista juaj e lutjeve: kategoritë, kërkesat, lutjet e përgjigjura, lutja me radhë |
 | [Pyet](ask.md) | Asistenti AI dhe çfarë dërgon ai |
 | [Biblioteka](library.md) | Modulet tuaja, shtimi dhe ndërtimi i të rejave |
@@ -117,7 +117,7 @@ Seksionet e Cilësimeve, me radhë:
 - **[Dëgjimi](app:settings#listening)**: zëri, zërat natyralë pa internet për t'u shkarkuar, zërat hebraisht, greqisht dhe latinisht, shqiptimet, shpejtësia, dhe gjatë leximit me zë: nxjerr në pah çdo fjalë, vazhdo te kapitulli ose hyrja e ditarit pasardhëse, lexo numrat e vargjeve. Edhe figurat që shfaqen gjatë luajtjes së një kënge, me një varg poshtë secilës dhe Biblën nga vjen.
 - **[Ditari](app:settings#journal)**: ku ruhen hyrjet, shënimet pranë vargjeve dhe kontrolli i gramatikës.
 - **[Asistenti AI](app:settings#ai-assistant)**: cilat mjete janë instaluar, modeli i parazgjedhur, çfarë mund të lexojë dhe dërgojë Pyet, nëse sugjeron një pyetje tjetër, dhe bisedat tuaja ([Pyet](ask.md)).
-- **[Koha e heshtjes](app:settings#quiet-time)**: kujtesa e përditshme, dhe çfarë të bëhet kur mbeteni pas.
+- **[Koha e qetë](app:settings#quiet-time)**: kujtesa e përditshme, dhe çfarë të bëhet kur mbeteni pas.
 - **[Telefonat dhe tabletët](app:settings#phones-and-tablets)**: palësimi i një telefoni, dhe pajisjet e palësuara, me kohën kur u sinkronizua secila për herë të fundit ([Sinkronizimi me telefonin](#sync-with-your-phone)).
 - Në fund: versioni i aplikacionit, licenca e tij, **Faqja e internetit** dhe **Kontrollo për përditësime…**.
 
@@ -128,7 +128,7 @@ Aplikacioni për telefon, për iPhone, iPad dhe Android, i mban këto njësoj si
 - faqeruesit dhe nxjerrjet në pah
 - ditarin: hyrjet e shkruara ose të ndryshuara në telefon ruhen këtu në skedarët e ditarit tuaj
 - listën e lutjeve
-- planet e leximit, ditët e shënuara dhe hapat e Kohës së heshtjes
+- planet e leximit, ditët e shënuara dhe hapat e Kohës së qetë
 - faqet e internetit të meditimeve që keni shtuar
 - Të fundit, dhe kapitullin ku jeni në secilin libër
 

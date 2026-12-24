@@ -1,0 +1,28 @@
+[
+  {
+    "topic": "Quiet time",
+    "term": "灵修时间",
+    "confidence": "high",
+    "reason": "Not among the questions. 等候 names waiting on God in silence, not a daily time of Bible reading and prayer. The usual word is 灵修/靈修; with 时间/時間 it names the time itself and stays apart from the Devotional step. 安静时间 (GotQuestions, Bible Based Hope) is also used, but less clear. \"{n} minute of quiet\" (the silent step) keeps the old wording, where it fits.",
+    "sources": [
+      {
+        "who": "福音影视网 (evangelical), article title",
+        "url": "https://wechat.fuyin.tv/article/show.php?itemid=2154",
+        "quote": "建立个人的灵修时间"
+      },
+      {
+        "who": "Taiwan Navigators (Traditional script, same term)",
+        "url": "https://www.navigators.org.tw/article_detail/88",
+        "quote": "我的靈修時間應該要多長"
+      },
+      {
+        "who": "GotQuestions Chinese (shows the alternative)",
+        "url": "https://www.gotquestions.org/Chinese/Chinese-quiet-time.html",
+        "quote": "安静时间是基督徒日常生活的重要组成部分"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  }
+]

@@ -12,7 +12,7 @@
 
 Lesa sýnir kaflann við hlið rannsóknarspjalds, sem fylgir versinu sem þú velur.
 
-Skjáhvílan og læsingin fara ekki í gang á meðan [Lesa](app:read) eða [Bera saman](app:compare) er fremst, á kyrrðartíma, eða á meðan eitthvað er lesið upphátt. Á Lesa og Bera saman hættir þetta eftir 10 mínútur án þess að músin eða lyklaborðið sé notað.
+Skjáhvílan og læsingin fara ekki í gang á meðan [Lesa](app:read) eða [Bera saman](app:compare) er fremst, í kyrrðarstund, eða á meðan eitthvað er lesið upphátt. Á Lesa og Bera saman hættir þetta eftir 10 mínútur án þess að músin eða lyklaborðið sé notað.
 
 ### Rannsóknarspjaldið
 

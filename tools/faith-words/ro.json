@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Devotional",
+    "term": "Devoțional",
+    "confidence": "high",
+    "reason": "Romanian evangelical sites call a daily reading a 'devoțional', plural 'devoționale'. None opened used 'meditațiune'.",
+    "avoid": [
+      {
+        "word": "Meditațiun",
+        "why": "an old-fashioned form"
+      }
+    ],
+    "sources": [
+      {
+        "who": "Baptist Union of Moldova, Romanian",
+        "url": "https://baptist.org.md/ro/?p=8308",
+        "quote": "Devoţionalul zilei"
+      },
+      {
+        "who": "Devoționale.ro",
+        "url": "https://www.devotionale.ro/devotional-zilnic",
+        "quote": "Devoțional Zilnic"
+      },
+      {
+        "who": "Joyce Meyer Ministries, Romanian",
+        "url": "https://tv.joycemeyer.org/romana/",
+        "quote": "Devotionale"
+      }
+    ],
+    "keys": [
+      "Devotional"
+    ]
+  },
+  {
+    "topic": "Quiet time",
+    "term": "Timp de liniște",
+    "confidence": "high",
+    "reason": "The evangelical name for it; 'timp devoțional' is also used.",
+    "sources": [
+      {
+        "who": "GotQuestions, Romanian",
+        "url": "https://www.gotquestions.org/Romana/timpul-de-liniste.html",
+        "quote": "Ce este un timp de liniște?"
+      },
+      {
+        "who": "Speranță din Scripturi (Bible Based Hope), Romanian",
+        "url": "https://romanian.biblebasedhope.com/cum-sa-ai-un-timp-devotional-de-calitate-cu-domnul/",
+        "quote": "Ce este timpul devoțional?"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Opriți-vă și să știți că Eu sunt Dumnezeu. Psalmul 46:10",
+    "confidence": "high",
+    "reason": "The current wording is in no Romanian Bible found. This is Cornilescu, the Bible Romanian evangelicals mostly use; the NTR also opens with 'Opriți-vă'.",
+    "sources": [
+      {
+        "who": "Cornilescu 1924",
+        "url": "https://beblia.com/Bible?Book=19&Chapter=46&Language=Romanian",
+        "quote": "Opriţi-vă şi să ştiţi că Eu sunt Dumnezeu"
+      },
+      {
+        "who": "Noua Traducere Românească",
+        "url": "https://www.bibleserver.com/NTR/Psalm46",
+        "quote": "Opriți‑vă și recunoașteți că Eu sunt Dumnezeu!"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

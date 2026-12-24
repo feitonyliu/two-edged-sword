@@ -11,7 +11,7 @@
 웹사이트의 [튜토리얼](https://two-edged-sword.davies.co.za/tutorials/)은 실제 작업 다섯 가지를 처음부터 끝까지 단계마다 그림과 함께 보여 줍니다.
 
 <!-- github -->
-**목차:** [여기서 시작](#start-here) · [성경 읽기](#read-the-bible) · [구절 연구](#study-a-verse) · [그리스어와 히브리어](#greek-and-hebrew) · [역본 비교](#compare-translations) · [검색](#search) · [하이라이트, 책갈피, 메모](#highlights-bookmarks-and-notes) · [듣기](#listen) · [책, 묵상, 지도](#books-devotionals-and-maps) · [일지 쓰기](#keep-a-journal) · [고요한 시간](#quiet-time) · [경배 음악](#worship-music) · [기도](#prayer) · [성경에 대해 질문하기](#ask-about-scripture) · [번역과 사본](#translations-and-manuscripts) · [모듈 추가](#add-modules) · [나에게 맞추기](#make-it-yours)
+**목차:** [여기서 시작](#start-here) · [성경 읽기](#read-the-bible) · [구절 연구](#study-a-verse) · [그리스어와 히브리어](#greek-and-hebrew) · [역본 비교](#compare-translations) · [검색](#search) · [하이라이트, 책갈피, 메모](#highlights-bookmarks-and-notes) · [듣기](#listen) · [책, 묵상, 지도](#books-devotionals-and-maps) · [일지 쓰기](#keep-a-journal) · [경건의 시간](#quiet-time) · [경배 음악](#worship-music) · [기도](#prayer) · [성경에 대해 질문하기](#ask-about-scripture) · [번역과 사본](#translations-and-manuscripts) · [모듈 추가](#add-modules) · [나에게 맞추기](#make-it-yours)
 <!-- /github -->
 
 ## 여기서 시작
@@ -39,7 +39,7 @@ macOS가 e-Sword X 서재 읽기, 문서 폴더 사용(일지용), 알림 보내
 
 ### 화면 사이 이동
 
-사이드바에는 아홉 개의 화면이 있으며 ⌘1 ~ ⌘9로 열 수 있습니다: [읽기](app:read), [비교](app:compare), [검색](app:search), [단어 연구](app:word), [일지](app:journal), [고요한 시간](app:plans), [기도](app:prayer), [서재](app:library), [KJV 역사](app:history).
+사이드바에는 아홉 개의 화면이 있으며 ⌘1 ~ ⌘9로 열 수 있습니다: [읽기](app:read), [비교](app:compare), [검색](app:search), [단어 연구](app:word), [일지](app:journal), [경건의 시간](app:plans), [기도](app:prayer), [서재](app:library), [KJV 역사](app:history).
 
 그 아래에는 책갈피와 최근에 읽은 장이 있습니다.
 
@@ -191,31 +191,31 @@ KJV+처럼 이름에 +가 붙은 성경에는 Strong's 번호가 들어 있습�
 
 항목은 문서 › Two-edged Sword에 있는 Markdown 파일이므로 메모 앱에서도 쓸 수 있습니다.
 
-## 고요한 시간
+## 경건의 시간
 
-매일 읽거나 듣는 읽기 계획입니다. 자세한 내용은 [고요한 시간](quiet-time.md)에 있습니다.
+매일 읽거나 듣는 읽기 계획입니다. 자세한 내용은 [경건의 시간](quiet-time.md)에 있습니다.
 
 ### 계획 고르기
 
-[고요한 시간 열기](app:plans)
+[경건의 시간 열기](app:plans)
 
 일 년에 성경 일독 같은 계획을 고르거나, **계획 세우기…**로 나만의 계획을 만드세요.
 
-### 고요한 시간 구성하기
+### 경건의 시간 구성하기
 
 **단계 추가**로 기도, 경배 찬양, 읽기, 묵상, 마무리 구절, 즐겨 찾는 본문, 잠잠히 머무는 시간을 넣습니다. 단계를 드래그하면 옮길 수 있습니다.
 
 ### 매일 읽기
 
-**읽기**는 단계를 차례로 진행하고, **오디오로 읽기**는 소리 내어 읽어 줍니다. 설정 › 고요한 시간에서 매일 알림을 받을 수 있습니다.
+**읽기**는 단계를 차례로 진행하고, **오디오로 읽기**는 소리 내어 읽어 줍니다. 설정 › 경건의 시간에서 매일 알림을 받을 수 있습니다.
 
 ## 경배 음악
 
 읽고 있는 말씀에 맞게 고른 내 음악 속 찬양입니다. 자세한 내용은 [경배 음악](quiet-time.md#worship-music)에 있습니다.
 
-### 고요한 시간의 경배
+### 경건의 시간의 경배
 
-고요한 시간에 **경배** 단계를 넣으세요. AI 어시스턴트가 그날의 읽기에 맞는 찬양을 고르고, 재생되는 동안 가사가 화면에 나옵니다.
+경건의 시간에 **경배** 단계를 넣으세요. AI 어시스턴트가 그날의 읽기에 맞는 찬양을 고르고, 재생되는 동안 가사가 화면에 나옵니다.
 
 <!-- mac -->
 찬양은 내 보관함에서 Apple Music으로 재생됩니다.

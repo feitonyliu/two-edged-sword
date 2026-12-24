@@ -1,0 +1,65 @@
+[
+  {
+    "topic": "The blessing closes",
+    "term": "ܒܘܪܟܬܐ ܡܫܠܡܐ ܠܙܒܢܐ ܕܫܠܝܐ",
+    "confidence": "medium",
+    "reason": "In the Peshitta the passive ܡܫܬܠܡ is usually \"is handed over, betrayed\". The active verb is its word for finishing something, and the app's own bell sentence already uses it. The new wording says the blessing finishes the quiet time.",
+    "sources": [
+      {
+        "who": "Peshitta, Matthew 7:28 (ETCBC text)",
+        "url": "https://raw.githubusercontent.com/ETCBC/syrnt/master/plain/0.1/Matthew.txt",
+        "quote": "ܘܗܘܐ ܕܟܕ ܫܠܡ ܝܫܘܥ ܡܠܐ ܗܠܝܢ"
+      },
+      {
+        "who": "Peshitta, Matthew 20:18 (ETCBC text)",
+        "url": "https://raw.githubusercontent.com/ETCBC/syrnt/master/plain/0.1/Matthew.txt",
+        "quote": "ܘܒܪܗ ܕܐܢܫܐ ܡܫܬܠܡ ܠܪܒܝ ܟܗܢܐ"
+      }
+    ]
+  },
+  {
+    "topic": "Continues, carries on",
+    "term": "ܡܬܐܡܢ",
+    "confidence": "medium",
+    "reason": "Payne Smith gives \"continue, persist\" for the Ethpeel of this root, whose participle is ܡܬܐܡܢ. The form in the app was not found with that meaning. The scan's Syriac letters are garbled, so the form rests on the entry's label (Ethpe.) and should be read by someone who knows Syriac.",
+    "sources": [
+      {
+        "who": "J. Payne Smith, A Compendious Syriac Dictionary",
+        "url": "https://archive.org/stream/compendioussyria00payn/compendioussyria00payn_djvu.txt",
+        "quote": "persist in, continue in, to be constant"
+      }
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "ܫܠܘ ܘܕܥܘ ܕܐܢܐ ܐܢܐ ܐܠܗܐ. ܡܙܡܘܪܐ 46:10",
+    "confidence": "medium",
+    "reason": "The Peshitta itself reads \"turn back, and know\" (46:11), which would not suit a stillness step. The modern Assyrian Bible uses the same root as the app. It is a paraphrase, not the Peshitta's wording.",
+    "sources": [
+      {
+        "who": "Peshitta, Psalm 46:11 (ETCBC text)",
+        "url": "https://raw.githubusercontent.com/ETCBC/peshitta/master/plain/0.2/Psalms.txt",
+        "quote": "ܐܬܦܢܘ ܘܕܥܘ ܕܐܢܐ ܐܢܐ ܐܠܗܐ"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  },
+  {
+    "topic": "Apocrypha",
+    "term": "ܐܦܝܟܪܦܐ",
+    "confidence": "low",
+    "reason": "This spelling was found nowhere. The only other form seen is ܐܒܘܟܪܝܦܝܐ in a Syriac Wikipedia list, which is too weak to change it for.",
+    "sources": [
+      {
+        "who": "Syriac Wikipedia",
+        "url": "https://arc.wikipedia.org/wiki/ܟܬܒܐ_ܩܕܝܫܐ",
+        "quote": "ܐܒܘܟܪܝܦܝܐ"
+      }
+    ],
+    "keys": [
+      "Apocrypha"
+    ]
+  }
+]

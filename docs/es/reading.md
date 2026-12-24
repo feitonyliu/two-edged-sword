@@ -12,7 +12,7 @@
 
 Leer muestra el capítulo junto a un panel de estudio, que sigue al versículo que selecciones.
 
-El salvapantallas y el bloqueo no se activan mientras [Leer](app:read) o [Comparar](app:compare) está al frente, durante el Tiempo a solas o mientras se lee algo en voz alta. En Leer y Comparar esto deja de aplicarse tras 10 minutos sin usar el ratón ni el teclado.
+El salvapantallas y el bloqueo no se activan mientras [Leer](app:read) o [Comparar](app:compare) está al frente, durante el Tiempo a solas con Dios o mientras se lee algo en voz alta. En Leer y Comparar esto deja de aplicarse tras 10 minutos sin usar el ratón ni el teclado.
 
 ### El panel de estudio
 

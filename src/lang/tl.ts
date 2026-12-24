@@ -422,7 +422,7 @@ const tl: Record<keyof typeof en, Entry> = {
   German: "Aleman",
   "Getting started": "Pagsisimula",
   "Getting started walks you through the app a step at a time, beginning with how to find your way around.":
-    "Dadamayan kayo ng Pagsisimula sa app nang isang hakbang bawat oras, simula sa kung paano makikilala ang mga bahagi ng app.",
+    "Gagabayan kayo ng Pagsisimula sa app nang paisa-isang hakbang, simula sa kung paano makikilala ang mga bahagi ng app.",
   "Give me a short prayer drawn from this": "Bigyan ako ng maikling panalangin na hango rito",
   "Go back a step": "Bumalik ng isang hakbang",
   "Go on": "Magpatuloy",

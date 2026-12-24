@@ -12,7 +12,7 @@
 
 Li montre chapit la bò kote yon panèl etid, ki swiv vèsè ou chwazi a.
 
-Ekonomizè ekran an ak vewouyaj la pa limen pandan [Li](app:read) oswa [Konpare](app:compare) devan, pandan Tan kalm, oswa pandan y ap li nenpòt bagay a wo vwa. Sou Li ak Konpare, sa sispann apre 10 minit san ou pa itilize sourit la oswa klavye a.
+Ekonomizè ekran an ak vewouyaj la pa limen pandan [Li](app:read) oswa [Konpare](app:compare) devan, pandan Moman meditasyon, oswa pandan y ap li nenpòt bagay a wo vwa. Sou Li ak Konpare, sa sispann apre 10 minit san ou pa itilize sourit la oswa klavye a.
 
 ### Panèl etid la
 

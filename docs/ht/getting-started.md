@@ -11,7 +11,7 @@ Aplikasyon an ofri gid sa yo chak fwa li louvri, jiskaske ou koche **Pa mande m 
 [Tutoryèl](https://two-edged-sword.davies.co.za/tutorials/) sit wèb la swiv senk vrè travay depi kòmansman rive nan fen, ak yon imaj pou chak etap.
 
 <!-- github -->
-**Sa ki ladan l:** [Kòmanse la a](#start-here) · [Li Bib la](#read-the-bible) · [Etidye yon vèsè](#study-a-verse) · [Grèk ak ebre](#greek-and-hebrew) · [Konpare tradiksyon](#compare-translations) · [Chèche](#search) · [Souliyaj, mak ak nòt](#highlights-bookmarks-and-notes) · [Koute](#listen) · [Liv, devosyonèl ak kat](#books-devotionals-and-maps) · [Kenbe yon jounal](#keep-a-journal) · [Tan kalm](#quiet-time) · [Mizik adorasyon](#worship-music) · [Lapriyè](#prayer) · [Poze kesyon sou Ekriti yo](#ask-about-scripture) · [Tradiksyon ak maniskri](#translations-and-manuscripts) · [Ajoute modil](#add-modules) · [Fè l pa ou](#make-it-yours)
+**Sa ki ladan l:** [Kòmanse la a](#start-here) · [Li Bib la](#read-the-bible) · [Etidye yon vèsè](#study-a-verse) · [Grèk ak ebre](#greek-and-hebrew) · [Konpare tradiksyon](#compare-translations) · [Chèche](#search) · [Souliyaj, mak ak nòt](#highlights-bookmarks-and-notes) · [Koute](#listen) · [Liv, devosyonèl ak kat](#books-devotionals-and-maps) · [Kenbe yon jounal](#keep-a-journal) · [Moman meditasyon](#quiet-time) · [Mizik adorasyon](#worship-music) · [Lapriyè](#prayer) · [Poze kesyon sou Ekriti yo](#ask-about-scripture) · [Tradiksyon ak maniskri](#translations-and-manuscripts) · [Ajoute modil](#add-modules) · [Fè l pa ou](#make-it-yours)
 <!-- /github -->
 
 ## Kòmanse la a
@@ -39,7 +39,7 @@ Pa gen anyen pou pèmèt: aplikasyon an pa mande okenn pèmisyon.
 
 ### Pase de yon ekran a yon lòt
 
-Ba bò kote a gen nèf ekran yo, ⌘1 rive ⌘9: [Li](app:read), [Konpare](app:compare), [Chèche](app:search), [Etid Mo](app:word), [Jounal](app:journal), [Tan kalm](app:plans), [Lapriyè](app:prayer), [Bibliyotèk](app:library) ak [Istwa KJV](app:history).
+Ba bò kote a gen nèf ekran yo, ⌘1 rive ⌘9: [Li](app:read), [Konpare](app:compare), [Chèche](app:search), [Etid Mo](app:word), [Jounal](app:journal), [Moman meditasyon](app:plans), [Lapriyè](app:prayer), [Bibliyotèk](app:library) ak [Istwa KJV](app:history).
 
 Anba yo gen mak ou ak chapit ou fèk li.
 
@@ -191,31 +191,31 @@ Nòt ou sou Ekriti yo, ki lye ak vèsè yo pale de yo. [Jounal](journal.md) gen 
 
 Antre yo se fichye Markdown nan Documents › Two-edged Sword, kidonk yon aplikasyon nòt ka itilize yo tou.
 
-## Tan kalm
+## Moman meditasyon
 
-Yon plan lekti chak jou, pou li oswa pou koute. [Tan kalm](quiet-time.md) gen plis.
+Yon plan lekti chak jou, pou li oswa pou koute. [Moman meditasyon](quiet-time.md) gen plis.
 
 ### Chwazi yon plan
 
-[Louvri Tan kalm](app:plans)
+[Louvri Moman meditasyon](app:plans)
 
 Chwazi yon plan, tankou Bib la nan yon ane, oswa **Fè yon plan…** pa ou.
 
-### Òganize Tan kalm ou
+### Òganize Moman meditasyon ou
 
 **Ajoute yon etap** ajoute lapriyè, chante adorasyon, yon lekti, yon devosyonèl, yon dènye vèsè, yon pasaj prefere oswa yon poz pou rete trankil. Trennen yon etap pou deplase l.
 
 ### Li chak jou
 
-**Li** pase nan etap yo youn apre lòt; **Li ak odyo** li yo a wo vwa. Paramèt › Tan kalm ka fè w sonje chak jou.
+**Li** pase nan etap yo youn apre lòt; **Li ak odyo** li yo a wo vwa. Paramèt › Moman meditasyon ka fè w sonje chak jou.
 
 ## Mizik adorasyon
 
 Chante ki soti nan pwòp mizik ou, chwazi pou ale ak sa w ap li a. [Mizik adorasyon](quiet-time.md#worship-music) gen plis.
 
-### Adorasyon nan Tan kalm
+### Adorasyon nan Moman meditasyon
 
-Ajoute yon etap **Adorasyon** nan Tan kalm. Asistan AI a chwazi chante ki ale ak lekti jou a, epi pawòl yo parèt sou ekran an pandan y ap jwe.
+Ajoute yon etap **Adorasyon** nan Moman meditasyon. Asistan AI a chwazi chante ki ale ak lekti jou a, epi pawòl yo parèt sou ekran an pandan y ap jwe.
 
 <!-- mac -->
 Chante yo jwe nan Apple Music soti nan bibliyotèk ou.
@@ -236,11 +236,11 @@ Lis lapriyè ou, nan kategori pa ou. [Lapriyè](prayer.md) gen plis.
 
 [Louvri Lapriyè](app:prayer)
 
-**Nouvo kategori** ajoute youn; **Ajoute yon sijè lapriyè** ajoute yon sijè lapriyè ladan l. Koche yon sijè lè li jwenn repons.
+**Nouvo kategori** ajoute youn; **Ajoute yon demann lapriyè** ajoute yon demann lapriyè ladan l. Koche yon demann lè li jwenn repons.
 
 ### Priye youn apre lòt
 
-**Priye youn apre lòt** montre sijè yo youn pa youn, pou ou ka priye pou chak youn apre lòt.
+**Priye youn apre lòt** montre demann yo youn pa youn, pou ou ka priye pou chak youn apre lòt.
 
 ## Poze kesyon sou Ekriti yo
 

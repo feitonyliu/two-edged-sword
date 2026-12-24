@@ -45,7 +45,7 @@ const km: Record<keyof typeof en, Entry> = {
   Add: "បន្ថែម",
   "Add a Reading step: this one chooses from the day's reading.": "បន្ថែមជំហានអាន៖ ជំហាននេះជ្រើសរើសពីការអានថ្ងៃនេះ។",
   "Add a devotional website of your own": "បន្ថែមគេហទំព័រអត្ថបទបំប៉នជំនឿរបស់អ្នកផ្ទាល់",
-  "Add a point": "បន្ថែមចំណុច",
+  "Add a point": "បន្ថែមចំណុចអធិស្ឋាន",
   "Add a step": "បន្ថែមជំហាន",
   "Add a tag": "បន្ថែមស្លាក",
   "Add a translation": "បន្ថែមការបកប្រែ",
@@ -666,9 +666,9 @@ const km: Record<keyof typeof en, Entry> = {
   "No suggestions": "គ្មានការណែនាំ",
   "No verses linked": "គ្មានខគម្ពីរដែលបានភ្ជាប់",
   "No worship songs in your Music folder (Christian, gospel or worship genres).":
-    "គ្មានបទចម្រៀងថ្វាយបង្គំនៅក្នុងថតតន្ត្រីរបស់អ្នក (ប្រភេទគ្រិស្តសាសនា ដំណឹងល្អ ឬថ្វាយបង្គំ)។",
+    "គ្មានបទចម្រៀងថ្វាយបង្គំនៅក្នុងថតតន្ត្រីរបស់អ្នក (ប្រភេទ Christian, gospel ឬ worship)។",
   "No worship songs in your Music library (Christian, gospel or worship genres).":
-    "គ្មានបទចម្រៀងថ្វាយបង្គំនៅក្នុងបណ្ណាល័យតន្ត្រីរបស់អ្នក (ប្រភេទគ្រិស្តសាសនា ដំណឹងល្អ ឬថ្វាយបង្គំ)។",
+    "គ្មានបទចម្រៀងថ្វាយបង្គំនៅក្នុងបណ្ណាល័យតន្ត្រីរបស់អ្នក (ប្រភេទ Christian, gospel ឬ worship)។",
   "Non-commercial": "មិនមែនសម្រាប់ពាណិជ្ជកម្ម",
   None: "គ្មាន",
   "None in {module} for this verse.": "គ្មាននៅក្នុង {module} សម្រាប់ខគម្ពីរនេះ។",
@@ -1106,7 +1106,7 @@ const km: Record<keyof typeof en, Entry> = {
   "Through the Bible": "ឆ្លងកាត់ព្រះគម្ពីរ",
   Thu: "ព្រហស្បតិ៍",
   "Tick a point when God answers it. It comes here, with the day, to look back on.":
-    "សម្គាល់ចំណុចមួយនៅពេលដែលព្រះជាម្ចាស់ឆ្លើយតប។ វានឹងមកទីនេះ ជាមួយនឹងថ្ងៃ ដើម្បីមើលថយក្រោយ។",
+    "គូសធីកចំណុចអធិស្ឋានមួយ នៅពេលដែលព្រះជាម្ចាស់ឆ្លើយតប។ វានឹងមកទីនេះ ជាមួយនឹងថ្ងៃ ដើម្បីមើលថយក្រោយ។",
   Title: "ចំណងជើង",
   To: "ទៅ",
   "To come back to it, open the help (press ? or click ? at the top right) and click Getting started at the top.":

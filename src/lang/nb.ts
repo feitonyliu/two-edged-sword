@@ -1402,7 +1402,7 @@ const nb: Record<keyof typeof en, Entry> = {
   "The Hebrew Old Testament as the Masoretes fixed its letters, vowels and accents. The KJV's Old Testament follows it.":
     "Det hebraiske Gamle testamente slik masoretene fastla bokstavene, vokalene og aksentene. KJVs Gamle testamente følger den.",
   "The KJV's Old Testament is translated from it, through the printed Rabbinic Bible. Where the KJV's Old Testament differs from the Septuagint or the Vulgate, it is usually following the Masoretic text.":
-    "KJVs Gamle testamente er oversatt fra den, gjennom den trykte Rabbinic Bible. Der KJVs Gamle testamente avviker fra Septuagint eller Vulgate, følger den som regel den masoretiske teksten.",
+    "KJVs Gamle testamente er oversatt fra den, gjennom den trykte Rabbinic Bible. Der KJVs Gamle testamente avviker fra Septuagint eller Vulgata, følger den som regel den masoretiske teksten.",
   "copies c. 400–1500": "avskrifter ca. 400–1500",
   "The Greek New Testament as most surviving manuscripts give it. The printed Greek editions of the 1500s were made from a handful of late Byzantine copies.":
     "Det greske Nye testamente slik de fleste bevarte håndskrifter gir det. De trykte greske utgavene på 1500-tallet ble laget etter en håndfull sene bysantinske avskrifter.",
@@ -1412,7 +1412,7 @@ const nb: Record<keyof typeof en, Entry> = {
   "The Latin Bible of the Western church for a thousand years; the translators consulted it throughout.":
     "Vestkirkens latinske Bibel i tusen år; oversetterne brukte den hele veien.",
   "The translators read it beside the Hebrew and Greek, and many of its words reached the KJV through earlier English Bibles. Erasmus used it to fill gaps in his Greek, so a few Vulgate readings (the last verses of Revelation) are in the KJV.":
-    "Oversetterne leste den ved siden av hebraisk og gresk, og mange av ordene kom til KJV gjennom tidligere engelske Bibler. Erasmus brukte den til å fylle hull i sin greske tekst, så noen få Vulgate-lesemåter (de siste versene i Åpenbaringen) står i KJV.",
+    "Oversetterne leste den ved siden av hebraisk og gresk, og mange av ordene kom til KJV gjennom tidligere engelske Bibler. Erasmus brukte den til å fylle hull i sin greske tekst, så noen få Vulgata-lesemåter (de siste versene i Åpenbaringen) står i KJV.",
   "A modern critical edition of Jerome's text, not the Clementine the translators knew (it lacks 1 John 5:7 and Acts 8:37).":
     "En moderne kritisk utgave av Hieronymus' tekst, ikke Clementine som oversetterne kjente (den mangler 1 Joh 5,7 og Apg 8,37).",
   "Greek, c. 250–100 BC": "Gresk, ca. 250–100 f.Kr.",
@@ -1474,10 +1474,10 @@ const nb: Record<keyof typeof en, Entry> = {
     "Datidens trykte standard-Septuagint, brukt til å sammenligne det greske Gamle testamente med det hebraiske.",
   "Brenton's English (1844) translates a text descended from the Sixtine; Rahlfs' Greek (1935) also rests mainly on Vaticanus.":
     "Brentons engelsk (1844) oversetter en tekst som stammer fra Sixtine; Rahlfs' greske tekst (1935) hviler også hovedsakelig på Vaticanus.",
-  "The Vulgate as revised under Pope Clement VIII.": "Vulgate slik den ble revidert under pave Klemens VIII.",
+  "The Vulgate as revised under Pope Clement VIII.": "Vulgata slik den ble revidert under pave Klemens VIII.",
   "The Vulgate as the translators knew it (1592), and the Latin behind the Rheims New Testament they also consulted.":
-    "Vulgate slik oversetterne kjente den (1592), og latinen bak Rheims New Testament som de også brukte.",
-  "A modern critical edition of the Vulgate, not the Clementine.": "En moderne kritisk utgave av Vulgate, ikke Clementine.",
+    "Vulgata slik oversetterne kjente den (1592), og latinen bak Rheims New Testament som de også brukte.",
+  "A modern critical edition of the Vulgate, not the Clementine.": "En moderne kritisk utgave av Vulgata, ikke Clementine.",
   "English Bibles before it": "Engelske Bibler før den",
   "Rule 1: follow the Bishops' Bible, “as little altered as the truth of the original will permit”":
     "Regel 1: følg Bishops' Bible, «så lite endret som originalens sannhet tillater»",
@@ -1506,7 +1506,7 @@ const nb: Record<keyof typeof en, Entry> = {
   "The KJV is formally a revision of it: the translators' rules told them to follow it and change it only where the original required.":
     "KJV er formelt en revisjon av den: oversetternes regler ba dem følge den og endre den bare der grunnteksten krevde det.",
   "The Catholic English New Testament from the Vulgate; the translators borrowed some of its words.":
-    "Det katolske engelske Nye testamente etter Vulgate; oversetterne lånte noen av ordene.",
+    "Det katolske engelske Nye testamente etter Vulgata; oversetterne lånte noen av ordene.",
   "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
     "En katolsk konkurrent, men oversetterne brukte den og tok over noen av dens latinske ord.",
   "Challoner's 1750 revision of the Douay-Rheims.": "Challoners revisjon fra 1750 av Douay-Rheims.",

@@ -292,6 +292,58 @@ The interface language is a setting (Settings › Appearance › Language, `sett
   saved choice of it shows English. Cherokee is hidden: most of its dictionary is filler words
   (ᎠᏂᏴᏫᏯ, "people", stands for hundreds of labels) until a speaker can redo it.
 
+### Faith words
+
+A wrong word for prayer, worship or Scripture matters more than any other mistranslation: it can name another religion's practice (Persian «نماز» is Islamic ritual prayer), another church's (a Mass intention) or nothing to do with faith (a dot, for a prayer point). These words are settled from what churches publish, not from a dictionary or anyone's feel for the language, and the evidence is kept in `tools/faith-words/<lang>.json`.
+
+**What the English means**
+
+| Word | Here it means |
+|---|---|
+| Quiet time | Daily time alone with God, reading the Bible and praying |
+| Devotional | A short daily Christian reading, or a book of them |
+| Prayer point | One thing to pray for, on a prayer list |
+| Pray through | Pray for each thing on the list in turn |
+| Answered | God has answered this prayer |
+| Praise, Worship | Kinds of Christian song |
+| Be still | Being quiet before God, as in Psalm 46 |
+| The blessing closes | The time ends with a blessing, not that the blessing is over |
+| Verse | A verse of the Bible, not of a poem or of the Quran |
+| Apocrypha | The books Protestants don't count as Scripture, not the Pseudepigrapha |
+| Church | One's own fellowship, not the building |
+
+**Settling a word**
+
+1. Look for the word in sources written by Protestant, evangelical or Pentecostal Christians who speak the language, best first:
+   - the Bibles they use, for any word in Scripture, a verse's wording and its number (Psalm 46:10 is 46:11 in many)
+   - their churches and ministries: the Assemblies of God, Our Daily Bread, Scripture Union, GotQuestions, prayer guides
+   - hymnals, Christian publishers, that language's Wikipedia, dictionaries.
+2. Note whose usage each source is. The app follows the words Protestant churches use, so where another tradition's word differs, record whose it is, but don't choose it on that alone. A machine-translated site is no evidence.
+3. Give it a confidence: `high` is the published Bible itself or two independent Protestant sources, `medium` is one good source or several weaker ones, `low` is thin or divided evidence.
+4. Change a word only when the evidence is better than the present word's. A tie, or `low` confidence, keeps the present word unless it misleads.
+5. Change it everywhere at once: every string that uses it, inflected, then `docs/<lang>/` and `mobile/docs/<lang>/guide.md`, where a button's name in bold must match the dictionary.
+6. Record it in `tools/faith-words/<lang>.json`, words that were kept as well as words that changed.
+
+**An entry**
+
+```json
+{
+  "topic": "Prayer",
+  "term": "دعا",
+  "confidence": "high",
+  "reason": "The word Persian Bibles and churches use for speaking to God.",
+  "avoid": [{ "word": "نماز", "why": "Islamic ritual prayer" }],
+  "sources": [{ "who": "whose usage it is", "url": "https://…", "quote": "their words" }],
+  "keys": ["Prayer"]
+}
+```
+
+`keys` (optional) are the English strings whose translation must contain `term` exactly as given. `avoid` (optional) are words that may not appear anywhere in that dictionary, so list only ones that are wrong in every sense. `python3 tools/faithwords.py check`, part of `make check`, enforces both, and that the Quiet time reminders in `src-tauri/src/i18n.rs` say what the dictionary does.
+
+**Judging a proposed correction**
+
+You don't need to speak the language. `python3 tools/faithwords.py show <lang>` prints each word with its sources. Ask for the proposal's sources, and take it if they are better by the rules above: a native speaker's word counts, but one with a published source counts more. A word marked `low` needs the least to change it. Record the new sources with the change.
+
 ## Natural offline voices
 
 `src-tauri/src/neural.rs` downloads each model as a list of `Part`s: a URL, a SHA-256, a size and

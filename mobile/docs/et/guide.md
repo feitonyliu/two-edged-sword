@@ -180,12 +180,12 @@ Our Daily Bread, Heartlight ja sinu enda veebisaidid võivad olla mõtiskluse sa
 ## Palve
 
 - Hoia inimesi ja asju, mille eest palvetad, omaenda kategooriates.
-- **Uus kategooria** lisab kategooria. **Lisa palvepunkt** lisab sellesse palvepunkti.
-- Puuduta palvepunkti, et lisada märkus ja salmid, mille üle palvetada.
-- Puuduta palvepunkti pikalt, et seda lohistada, või lohista kategooriat selle päisest.
+- **Uus kategooria** lisab kategooria. **Lisa palvesoov** lisab sellesse palvesoovi.
+- Puuduta palvesoovi, et lisada märkus ja salmid, mille üle palvetada.
+- Puuduta palvesoovi pikalt, et seda lohistada, või lohista kategooriat selle päisest.
 - Puuduta kategooria nime, et see kokku voltida. **⋯** nimetab selle ümber, muudab värvi või kustutab selle.
 - Märgi ring, kui palvele on vastatud. See liigub jaotisse **Vastatud**.
-- **Palveta läbi** näitab ühte palvepunkti korraga. Järgmise jaoks pühi.
+- **Palveta läbi** näitab ühte palvesoovi korraga. Järgmise jaoks pühi.
 
 ## Raamatukogu
 

@@ -50,4 +50,4 @@ Marque o círculo ao lado de um pedido quando ele for respondido. Ele vai para *
 - **Respondido** marca o pedido como respondido e segue adiante.
 - **Concluir**, no último pedido, encerra a lista. Depois, **Começar de novo** volta ao primeiro pedido, e **Fechar** fecha.
 
-Para orar pela sua lista no Tempo a sós, adicione uma etapa **Oração** às [etapas](quiet-time.md#steps) de um plano.
+Para orar pela sua lista no Tempo a sós com Deus, adicione uma etapa **Oração** às [etapas](quiet-time.md#steps) de um plano.

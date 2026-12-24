@@ -131,7 +131,7 @@ Një fjalë tregon kuptimin e saj, si e përkthen KJV, hyrjet e saj në leksikon
 - **Dëgjo**: altoparlanti e lexon hyrjen. Cilësimet mund ta bëjnë të vazhdojë te tjetra.
 - **Sinkronizimi**: një hyrje e ndryshuar si këtu ashtu edhe në kompjuter mbahet dy herë; kopja e telefonit shënohet "(from iPhone)" ose me emrin e pajisjes suaj.
 
-## Koha e heshtjes
+## Koha e qetë
 
 - Pasazhet e sotme janë lart. Prekni njërin për ta lexuar dhe shënojeni kur ta keni lexuar. Shënimet sinkronizohen me kompjuterin.
 - **Lexo** kalon nëpër hapat me radhë, me **Tjetri**. **Lexo me audio** i lexon me zë.
@@ -144,7 +144,7 @@ Një fjalë tregon kuptimin e saj, si e përkthen KJV, hyrjet e saj në leksikon
 
 ### Hapat
 
-- **Hapat** rendit Kohën e heshtjes me radhë: lutja, leximi, meditimet, një pasazh i preferuar, një pushim për të qëndruar në qetësi. Sinkronizohen me kompjuterin.
+- **Hapat** rendit Kohën e qetë me radhë: lutja, leximi, meditimet, një pasazh i preferuar, një pushim për të qëndruar në qetësi. Sinkronizohen me kompjuterin.
 - Prekni një hap për ta ndryshuar. **Shto një hap** shton një. **Ose nisni nga** i zëvendëson me një radhë të gatshme.
 - **Ndrysho** tregon një kosh për të hequr një hap dhe një dorezë për ta zhvendosur.
 - Çdo hap tregon afërsisht sa zgjat.
@@ -156,7 +156,7 @@ Një fjalë tregon kuptimin e saj, si e përkthen KJV, hyrjet e saj në leksikon
 - **Adhurimi** luan këngët e sotme te Apple Music, me arsyen pse secila i përshtatet leximit dhe fjalët e tyre në kohë. Nisin pas një numërimi të shkurtër, ose prekni **Luaj këngët**. Kërkon që të jeni identifikuar në Apple Music, me abonim.
 - Herën e parë, prekni **Aktivizo qasjen te njoftimet…** dhe aktivizoni Two-edged Sword. Përdoret vetëm për të nisur dhe ndjekur këngët.
 <!-- /android -->
-- **Vargu i mbylljes** tregon pasazhin e zgjedhur për të mbyllur ditën. Me audio lexohet me zë, ose prekni **Lexo tani**. **Përfundo** e mbyll Kohën e heshtjes.
+- **Vargu i mbylljes** tregon pasazhin e zgjedhur për të mbyllur ditën. Me audio lexohet me zë, ose prekni **Lexo tani**. **Përfundo** e mbyll Kohën e qetë.
 
 ### Planet
 
@@ -164,7 +164,7 @@ Një fjalë tregon kuptimin e saj, si e përkthen KJV, hyrjet e saj në leksikon
 - **Opsionet…** cakton datën e fillimit, Biblën, vetëm ditët e punës dhe ku nis.
 - Planet me librat që zgjidhni vetë, kalendari dhe Së shpejti janë në kompjuter.
 <!-- android -->
-- Ekrani mbetet i ndezur te Lexo dhe gjatë Kohës së heshtjes, derisa të kalojnë dhjetë minuta pa e prekur.
+- Ekrani mbetet i ndezur te Lexo dhe gjatë Kohës së qetë, derisa të kalojnë dhjetë minuta pa e prekur.
 <!-- /android -->
 
 ## Meditimet online
@@ -235,7 +235,7 @@ Në një tablet të mbajtur horizontalisht është një pemë me vija midis Bibl
 - **Pamja**: motivi, gjuha, shkronjat dhe madhësia e leximit, fjalët e Jezusit me të kuqe, dhe numrat e vargjeve kur kopjoni.
 - **Gjuha**: aplikacioni ndjek gjuhën e telefonit tuaj derisa të zgjidhni një tjetër. Pesëdhjetë e katër gjuhë përveç anglishtes; arabishtja, hebraishtja dhe siriakishtja lexohen nga e djathta në të majtë.
 - **Dëgjimi**: zëri, shpejtësia dhe nëse vazhdon te kapitulli ose hyrja tjetër e ditarit.
-- **Koha e heshtjes**: një kujtesë e përditshme.
+- **Koha e qetë**: një kujtesë e përditshme.
 - **Sinkronizimi**: palësimi me kompjuterin tuaj.
 - **Rreth Two-edged Sword**: versioni, licenca dhe faqja e internetit.
 

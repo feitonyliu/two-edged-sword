@@ -119,7 +119,7 @@ const uk: Record<keyof typeof en, Entry> = {
   "Back to your default translation, {abbrev} (set in Settings)": "Повернутися до вашого типового перекладу, {abbrev} (у налаштуваннях)",
   "Back to {chapter}:{verse}": "Назад до {chapter}:{verse}",
   "Be still": "Затихни",
-  "Be still, and know that I am God. Psalm 46:10": "Затихни й пізнай, що Я — Бог. Пс 46:10",
+  "Be still, and know that I am God. Psalm 46:10": "Вгамуйтеся і пізнайте, що Я — Бог! Пс 46:11",
   "Before the KJV": "До KJV",
   "Behind on a reading plan": "Відставання від плану читання",
   "Behind the words on the Lyrics page, in the artwork's colours.": "За текстом слів на сторінці — у кольорах обкладинки.",

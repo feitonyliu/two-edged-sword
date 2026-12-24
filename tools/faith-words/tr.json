@@ -1,0 +1,97 @@
+[
+  {
+    "topic": "Devotional",
+    "term": "Günlük ruhsal okuma",
+    "confidence": "high",
+    "reason": "Two Turkish evangelical publishers call daily devotionals (günlük) ruhsal okuma. Tefekkür was in none of the Turkish Christian pages opened.",
+    "avoid": [
+      {
+        "word": "Tefekkür",
+        "why": "Islamic and Sufi contemplation"
+      }
+    ],
+    "sources": [
+      {
+        "who": "Müjde Birliği, Turkish evangelical publisher, John Piper's daily devotional",
+        "url": "https://mujdebirligi.com/gunluk-okumalar/",
+        "quote": "Günlük Ruhsal Okumalar (John Piper)"
+      },
+      {
+        "who": "hristiyankitaplar.com, Turkish edition of a 31-day devotional",
+        "url": "https://hristiyankitaplar.com/en/system/files/local_files/kitap_7.pdf?download=1",
+        "quote": "Bu ruhsal okumayı okurken"
+      }
+    ],
+    "keys": [
+      "Devotional"
+    ]
+  },
+  {
+    "topic": "Worship",
+    "term": "Tapınma",
+    "confidence": "high",
+    "reason": "A translator's note in a Turkish church book says tapınma is generally used for just the songs of the Sunday service, which is this sense; ibadet is the whole service. Hymn sites file these songs under Tapınma, and John 4:24 has the same word.",
+    "sources": [
+      {
+        "who": "Toplu İbadet (Matt Merker), Turkish edition, translator's note",
+        "url": "https://tzincil.com/wp-content/uploads/2023/11/TopluIbadet.pdf",
+        "quote": "“tapınma” ifadesi genellikle pazar ibadetinin sadece ilahiler kısmı için kullanılmaktadır"
+      },
+      {
+        "who": "Hristiyan İlahiler, song site",
+        "url": "https://hristiyanilahiler.com/category/tapinma/",
+        "quote": "Kategori Tapınma"
+      },
+      {
+        "who": "Kalkedon Presbyterian church, Turkish",
+        "url": "https://presbiteryen.org/tr/kilise-takvimi-ve-liturjik-ibadet/tapinma-ilahileri",
+        "quote": "Tapınma İlahileri"
+      },
+      {
+        "who": "Turkish Bible, John 4:23",
+        "url": "https://incil.info/kitap/Yuhanna/4",
+        "quote": "içtenlikle tapınanların Baba’ya ruhta ve gerçekte tapınacakları"
+      }
+    ],
+    "keys": [
+      "Worship"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Sakin olun, bilin ki, Tanrı benim! Mez 46:10",
+    "confidence": "high",
+    "reason": "This is the published wording in the standard Turkish Bible, and also in the Turkish World English Bible. The label \"Sessiz ol\" for the step can stay: it means be quiet.",
+    "sources": [
+      {
+        "who": "Kutsal Kitap Yeni Çeviri, Psalm 46:10",
+        "url": "https://incil.info/kitap/Mezmurlar/46",
+        "quote": "“Sakin olun, bilin ki, Tanrı benim!"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  },
+  {
+    "topic": "Quiet time",
+    "term": "Sessiz zaman",
+    "confidence": "high",
+    "reason": "Turkish evangelical sources use exactly this.",
+    "sources": [
+      {
+        "who": "GotQuestions, Turkish",
+        "url": "https://www.gotquestions.org/Turkce/sessiz-zaman-nedir.html",
+        "quote": "Sessiz zaman bir Hristiyan'ın günlük yaşamının önemli bir parçasıdır"
+      },
+      {
+        "who": "Biglife training manual, Turkish",
+        "url": "https://big.life/wp-content/uploads/2024/10/Biglife-SHORT-Training-Manual-TURKISH-v.3-1-1.pdf",
+        "quote": "kişisel bir sessiz zaman geçirmeye"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  }
+]

@@ -12,7 +12,7 @@
 
 Ler mostra o capítulo ao lado de um painel de estudo, que acompanha o versículo que você seleciona.
 
-A proteção de tela e o bloqueio não entram enquanto [Ler](app:read) ou [Comparar](app:compare) estiver em primeiro plano, durante o Tempo a sós ou enquanto algo estiver sendo lido em voz alta. Em Ler e Comparar, isso deixa de valer depois de 10 minutos sem usar o mouse ou o teclado.
+A proteção de tela e o bloqueio não entram enquanto [Ler](app:read) ou [Comparar](app:compare) estiver em primeiro plano, durante o Tempo a sós com Deus ou enquanto algo estiver sendo lido em voz alta. Em Ler e Comparar, isso deixa de valer depois de 10 minutos sem usar o mouse ou o teclado.
 
 ### O painel de estudo
 

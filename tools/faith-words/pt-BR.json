@@ -1,0 +1,44 @@
+[
+  {
+    "topic": "Quiet time",
+    "term": "Tempo a sós com Deus",
+    "confidence": "medium",
+    "reason": "GotQuestions names God when it names the practice, and uses the bare \"tempo a sós\" for parents and children. One clear source plus a weaker one.",
+    "sources": [
+      {
+        "who": "GotQuestions, Portuguese",
+        "url": "https://www.gotquestions.org/Portugues/a-sos-com-Deus.html",
+        "quote": "Por que é importante passar um tempo a sós com Deus?"
+      },
+      {
+        "who": "Giovanni Alecrim, devotional newsletter (church not checked)",
+        "url": "https://cafecomalecrim.substack.com/p/devocional",
+        "quote": "Dedicar um tempo com Deus, a sós"
+      }
+    ],
+    "keys": [
+      "Quiet time"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "Aquietai-vos e sabei que eu sou Deus. Salmo 46:10",
+    "confidence": "high",
+    "reason": "Not asked: the text is given as a quotation but is in the singular, which no Bible opened has. This is the Almeida wording. The step name \"Aquiete-se\" can stay.",
+    "sources": [
+      {
+        "who": "Almeida Revista e Corrigida",
+        "url": "https://www.biblegateway.com/passage/?search=Psalm+46&version=ARC",
+        "quote": "10 Aquietai-vos e sabei que eu sou Deus"
+      },
+      {
+        "who": "Second Portuguese Bible on DailyVerses",
+        "url": "https://dailyverses.net/pt/salmos/46/10",
+        "quote": "Aquietai-vos e sabei que eu sou Deus; sou exaltado entre as nações"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

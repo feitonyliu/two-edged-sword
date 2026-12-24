@@ -68,7 +68,7 @@ Stran načrta našteje korake Tihega časa v vrstnem redu, v katerem si sledijo.
 | Premišljevanje | Dnevno branje premišljevanja, iz vaše knjižnice ali s spleta |
 | Zaključna vrstica | Vrstica, izbrana, da povzame dan |
 | Najljubši odlomek | Isti odlomek vsak dan |
-| Bodi tiho | Tihi premor od 1 do 10 minut, ki ga konča zvonček |
+| Pomiri se | Tihi premor od 1 do 10 minut, ki ga konča zvonček |
 
 - **Dodaj korak** postavi nov korak za izbranega.
 - Korak premaknete tako, da ga povlečete za ročico. Ko je ročica izbrana, ga premikata tudi ↑ in ↓.

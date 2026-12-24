@@ -1,0 +1,76 @@
+[
+  {
+    "topic": "Prayer point",
+    "term": "የጸሎት ርዕስ",
+    "confidence": "medium",
+    "reason": "The only substantial Amharic prayer guides found head their lists of things to pray for የጸሎት ርዕሶች. The one mission page with የጸሎት ነጥቦች looks machine-translated. The guides are Seventh-day Adventist, so this is one good source, not two evangelical ones.",
+    "sources": [
+      {
+        "who": "Ten Days of Prayer 2021, Amharic (Seventh-day Adventist)",
+        "url": "https://cdn.ministerialassociation.org/docs/tendaysofprayer2021/Languages/10%20Days%20of%20Prayer%20(Amharic).pdf",
+        "quote": "ተጨማሪ የጸሎት ርዕሶች"
+      },
+      {
+        "who": "Ten Days of Prayer 2025, Amharic (Seventh-day Adventist)",
+        "url": "https://cdn.ministerialassociation.org/docs/tendaysofprayer2025/Languages/10%20days%20prayer%20Amharic%202025.pdf",
+        "quote": "በአንድ የጸሎት ርዕስ ላይ"
+      },
+      {
+        "who": "Finishing the Task, Amharic page (evangelical; probably machine-translated; evidence for the current word)",
+        "url": "https://finishingthetask.com/am/breakthroughprayer/",
+        "quote": "ወርሃዊ የጸሎት ነጥቦችን"
+      }
+    ],
+    "keys": [
+      "Prayer point"
+    ]
+  },
+  {
+    "topic": "Answered",
+    "term": "ተመልሷል",
+    "confidence": "medium",
+    "reason": "GotQuestions uses the same verb for answered prayer, so beside a prayer it reads as answered.",
+    "sources": [
+      {
+        "who": "GotQuestions, Amharic (evangelical)",
+        "url": "https://www.gotquestions.org/Amharic/Amharic-prayer-answered.html",
+        "quote": "የተመለሰ ጸሎት"
+      }
+    ],
+    "keys": [
+      "Answered"
+    ]
+  },
+  {
+    "topic": "Praise",
+    "term": "ምስጋና",
+    "confidence": "low",
+    "reason": "Evidence is thin. One guide pairs ምስጋና እና ውዳሴ for thanksgiving and praise, so ውዳሴ is not only Orthodox, but nothing shows what song categories are called. The current word is not misleading.",
+    "sources": [
+      {
+        "who": "Ten Days of Prayer 2021, Amharic (Seventh-day Adventist)",
+        "url": "https://cdn.ministerialassociation.org/docs/tendaysofprayer2021/Languages/10%20Days%20of%20Prayer%20(Amharic).pdf",
+        "quote": "ምስጋና እና ውዳሴ"
+      }
+    ],
+    "keys": [
+      "Praise"
+    ]
+  },
+  {
+    "topic": "Be still (Psalm 46)",
+    "term": "ዕረፉ፣ እኔም አምላክ እንደ ሆንሁ እወቁ። መዝሙረ ዳዊት 46:10",
+    "confidence": "high",
+    "reason": "Wording and verse number match the published Amharic Bible.",
+    "sources": [
+      {
+        "who": "Amharic Bible, Psalm 46",
+        "url": "https://www.wordproject.org/bibles/am/19/46.htm",
+        "quote": "10 ዕረፉ፥ እኔም አምላክ እንደ ሆንሁ እወቁ"
+      }
+    ],
+    "keys": [
+      "Be still, and know that I am God. Psalm 46:10"
+    ]
+  }
+]

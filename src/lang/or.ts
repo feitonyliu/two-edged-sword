@@ -117,7 +117,7 @@ const or: Record<keyof typeof en, Entry> = {
   "Back to your default translation, {abbrev} (set in Settings)": "ଆପଣଙ୍କ ଡିଫଲ୍ଟ ଅନୁବାଦ, {abbrev} କୁ ଫେରନ୍ତୁ (ସେଟିଂସ୍‌ରେ ସେଟ୍ କରାଯାଇଛି)",
   "Back to {chapter}:{verse}": "{chapter}:{verse} କୁ ଫେରନ୍ତୁ",
   "Be still": "ଶାନ୍ତ ହୁଅ",
-  "Be still, and know that I am God. Psalm 46:10": "ଶାନ୍ତ ହୁଅ, ଆଉ ଜାଣ ଯେ ମୁଁ ପରମେଶ୍ୱର। ଗୀତସଂହିତା 46:10",
+  "Be still, and know that I am God. Psalm 46:10": "କ୍ଷାନ୍ତ ହୁଅ, ଆମ୍ଭେ ପରମେଶ୍ୱର ଅଟୁ, ଏହା ଜାଣ। ଗୀତସଂହିତା 46:10",
   "Before the KJV": "KJV ପୂର୍ବରୁ",
   "Behind on a reading plan": "ପଠନ ଯୋଜନାରେ ପଛରେ",
   "Behind the words on the Lyrics page, in the artwork's colours.": "ଗୀତର କଥା ପୃଷ୍ଠାରେ ଥିବା ଶବ୍ଦଗୁଡ଼ିକ ପଛରେ, ଚିତ୍ରକଳାର ରଙ୍ଗରେ।",
@@ -669,9 +669,9 @@ const or: Record<keyof typeof en, Entry> = {
   "No suggestions": "କୌଣସି ପରାମର୍ଶ ନାହିଁ",
   "No verses linked": "କୌଣସି ପଦ ଲିଙ୍କ୍ ହୋଇନାହିଁ",
   "No worship songs in your Music folder (Christian, gospel or worship genres).":
-    "ଆପଣଙ୍କ ସଙ୍ଗୀତ ଫୋଲ୍ଡରରେ କୌଣସି ଆରାଧନା ଗୀତ ନାହିଁ (ଖ୍ରୀଷ୍ଟିୟାନ, ସୁସମାଚାର କିମ୍ବା ଆରାଧନା ଧାରା)।",
+    "ଆପଣଙ୍କ Music ଫୋଲ୍ଡରରେ କୌଣସି ଆରାଧନା ଗୀତ ନାହିଁ (Christian, gospel କିମ୍ବା worship ଧାରା)।",
   "No worship songs in your Music library (Christian, gospel or worship genres).":
-    "ଆପଣଙ୍କ ସଙ୍ଗୀତ ପାଠାଗାରରେ କୌଣସି ଆରାଧନା ଗୀତ ନାହିଁ (ଖ୍ରୀଷ୍ଟିୟାନ, ସୁସମାଚାର କିମ୍ବା ଆରାଧନା ଧାରା)।",
+    "ଆପଣଙ୍କ Music ଲାଇବ୍ରେରୀରେ କୌଣସି ଆରାଧନା ଗୀତ ନାହିଁ (Christian, gospel କିମ୍ବା worship ଧାରା)।",
   "Non-commercial": "ଅବ୍ୟବସାୟିକ",
   None: "କିଛି ନାହିଁ",
   "None in {module} for this verse.": "{module} ରେ ଏହି ପଦ ପାଇଁ କିଛି ନାହିଁ।",
@@ -1045,9 +1045,9 @@ const or: Record<keyof typeof en, Entry> = {
   "That's {n} entries. Print up to {max} at a time: narrow it by tag, filter or dates.":
     "ଏହା {n} ଟି ଏଣ୍ଟ୍ରି। ଥରେରେ {max} ପର୍ଯ୍ୟନ୍ତ ପ୍ରିଣ୍ଟ କରନ୍ତୁ: ଟ୍ୟାଗ୍, ଫିଲ୍ଟର କିମ୍ବା ତାରିଖ ଦ୍ୱାରା ଏହାକୁ ସୀମିତ କରନ୍ତୁ।",
   "The AI assistant picks songs from your Music library to suit the day's reading. Each Worship step gets different songs. They start by themselves after a countdown, which leaves time to read why each was chosen.":
-    "AI ସହାୟକ ଆପଣଙ୍କ ସଙ୍ଗୀତ ପାଠାଗାରରୁ ଦିନର ପାଠ ଅନୁଯାୟୀ ଗୀତ ବାଛିଥାଏ। ପ୍ରତ୍ୟେକ ଆରାଧନା ପଦକ୍ଷେପ ପାଇଁ ଭିନ୍ନ ଗୀତ ମିଳେ। ସେଗୁଡ଼ିକ ଓଲଟା ଗଣନା ପରେ ନିଜେ ନିଜେ ଆରମ୍ଭ ହୁଅନ୍ତି, ଯାହା ପ୍ରତ୍ୟେକ ଗୀତ କାହିଁକି ବଛାଯାଇଛି ତାହା ପଢ଼ିବାକୁ ସମୟ ଦିଏ।",
+    "AI ସହାୟକ ଆପଣଙ୍କ Music ଲାଇବ୍ରେରୀରୁ ଦିନର ପାଠ ଅନୁଯାୟୀ ଗୀତ ବାଛିଥାଏ। ପ୍ରତ୍ୟେକ ଆରାଧନା ପଦକ୍ଷେପ ପାଇଁ ଭିନ୍ନ ଗୀତ ମିଳେ। ସେଗୁଡ଼ିକ ଓଲଟା ଗଣନା ପରେ ନିଜେ ନିଜେ ଆରମ୍ଭ ହୁଅନ୍ତି, ଯାହା ପ୍ରତ୍ୟେକ ଗୀତ କାହିଁକି ବଛାଯାଇଛି ତାହା ପଢ଼ିବାକୁ ସମୟ ଦିଏ।",
   "The AI assistant picks them from the worship songs in your Music library.":
-    "AI ସହାୟକ ଆପଣଙ୍କ ସଙ୍ଗୀତ ପାଠାଗାରରେ ଥିବା ଆରାଧନା ଗୀତଗୁଡ଼ିକରୁ ସେଗୁଡ଼ିକୁ ବାଛିଥାଏ।",
+    "AI ସହାୟକ ଆପଣଙ୍କ Music ଲାଇବ୍ରେରୀରେ ଥିବା ଆରାଧନା ଗୀତଗୁଡ଼ିକରୁ ସେଗୁଡ଼ିକୁ ବାଛିଥାଏ।",
   "The English Bibles since the King James": "କିଙ୍ଗ ଜେମ୍ସ ପରେ ଥିବା ଇଂରାଜୀ ବାଇବଲଗୁଡ଼ିକ",
   "The Gospels, a chapter a day": "ସୁସମାଚାର, ଦିନକୁ ଗୋଟିଏ ଅଧ୍ୟାୟ",
   "The Greek and Hebrew words the KJV most often translates “{word}”:":
