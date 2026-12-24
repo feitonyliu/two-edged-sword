@@ -2016,6 +2016,7 @@ const te: Record<keyof typeof en, Entry> = {
   "macOS is blocking access to e-Sword X": "macOS e-Sword X యాక్సెస్‌ను అడ్డుకుంటోంది",
   "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
     "Two-edged Sword మూసి మళ్ళీ తెరవండి, macOS అడిగితే Allow ఎంచుకోండి. అడగకపోతే, System Settings › Privacy & Security › Full Disk Access లో Two-edged Sword ఆన్ చేసి, తర్వాత దాన్ని మళ్ళీ తెరవండి.",
+  Persian: "పర్షియన్",
 };
 
 export default te;

@@ -2038,6 +2038,7 @@ const ko: Record<keyof typeof en, Entry> = {
   "macOS is blocking access to e-Sword X": "macOS가 e-Sword X에 대한 접근을 차단하고 있습니다",
   "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
     "Two-edged Sword를 종료했다가 다시 열고, macOS가 물으면 허용을 선택하세요. 묻지 않으면 시스템 설정 › 개인정보 보호 및 보안 › 전체 디스크 접근 권한에서 Two-edged Sword를 켠 다음 다시 여세요.",
+  Persian: "페르시아어",
 };
 
 export default ko;

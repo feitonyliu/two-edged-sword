@@ -2034,6 +2034,7 @@ const bn: Record<keyof typeof en, Entry> = {
   "macOS is blocking access to e-Sword X": "macOS e-Sword X-এ প্রবেশ আটকাচ্ছে",
   "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
     "Two-edged Sword বন্ধ করে আবার খুলুন, আর macOS জিজ্ঞাসা করলে Allow বেছে নিন। জিজ্ঞাসা না করলে System Settings › Privacy & Security › Full Disk Access-এ Two-edged Sword চালু করুন, তারপর আবার খুলুন।",
+  Persian: "ফার্সি",
 };
 
 export default bn;

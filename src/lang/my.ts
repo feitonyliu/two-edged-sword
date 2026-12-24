@@ -2027,6 +2027,7 @@ const my: Record<keyof typeof en, Entry> = {
   "macOS is blocking access to e-Sword X": "macOS က e-Sword X ကို ဝင်ရောက်ခွင့် ပိတ်ထားသည်",
   "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
     "Two-edged Sword ကို ပိတ်ပြီး ပြန်ဖွင့်ပါ၊ macOS က မေးလျှင် Allow ကို ရွေးပါ။ မမေးလျှင် System Settings › Privacy & Security › Full Disk Access တွင် Two-edged Sword ကို ဖွင့်ပေးပြီး အက်ပ်ကို ပြန်ဖွင့်ပါ။",
+  Persian: "ပါရှန်း",
 };
 
 export default my;

@@ -2029,6 +2029,7 @@ const pa: Record<keyof typeof en, Entry> = {
   "macOS is blocking access to e-Sword X": "macOS e-Sword X ਤੱਕ ਪਹੁੰਚ ਰੋਕ ਰਿਹਾ ਹੈ",
   "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
     "Two-edged Sword ਬੰਦ ਕਰਕੇ ਮੁੜ ਖੋਲ੍ਹੋ, ਅਤੇ ਜੇ macOS ਪੁੱਛੇ ਤਾਂ Allow ਚੁਣੋ। ਜੇ ਨਾ ਪੁੱਛੇ, ਤਾਂ System Settings › Privacy & Security › Full Disk Access ਵਿੱਚ Two-edged Sword ਚਾਲੂ ਕਰੋ, ਫਿਰ ਇਸਨੂੰ ਮੁੜ ਖੋਲ੍ਹੋ।",
+  Persian: "ਫ਼ਾਰਸੀ",
 };
 
 export default pa;

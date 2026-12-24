@@ -424,7 +424,7 @@ fn bible_features(c: &Connection, sample: &str, strongs: bool) -> rusqlite::Resu
 
 /// The language a Bible is written in, judged from the letters outside its markup: what most
 /// of them are written in, once there are at least three. Scripts that span several languages
-/// go further: Cyrillic is told apart by the letters its neighbours do not use, and Latin
+/// go further: Persian is told from Arabic by its extra letters, Cyrillic is told apart by the letters its neighbours do not use, and Latin
 /// script is scored against word lists — English included, so it wins its own Bibles; None
 /// when English wins or nothing does, which the app groups as English. Interlinear Bibles
 /// count as their original language, whose letters usually outnumber the English glosses.
@@ -495,12 +495,42 @@ fn detect_lang(html: &str) -> Option<&'static str> {
     }
     let (best, count) = n.iter().enumerate().max_by_key(|(_, c)| **c)?;
     if *count >= 3 {
+        if NAMES[best] == "Arabic" && is_persian(html) {
+            return Some("Persian");
+        }
         return Some(NAMES[best]);
     }
     if cyr >= 3 {
         return Some(cyrillic_lang(&plain(html)));
     }
     latin_lang(&plain(html)).or_else(|| romanized_chinese(html).then_some("Chinese"))
+}
+
+/// Whether text in Arabic script is Persian: it has the four letters Persian adds to Arabic's (about
+/// 3 in 100 of a Persian Bible's letters, none of an Arabic one's), and next to none of those that
+/// Urdu, Kurdish, Pashto and Uyghur, which have the four too, add besides (about 20 in 100 of theirs).
+/// Those stay grouped as Arabic. The Persian forms of kaf and yeh prove nothing: they are typed in both.
+fn is_persian(html: &str) -> bool {
+    let (mut letters, mut persian, mut others) = (0u32, 0u32, 0u32);
+    let mut tag = false;
+    for ch in html.chars() {
+        match ch {
+            '<' => tag = true,
+            '>' => tag = false,
+            _ if tag => {}
+            'پ' | 'چ' | 'ژ' | 'گ' => {
+                letters += 1;
+                persian += 1;
+            }
+            'ک' | 'ی' | '\u{0620}'..='\u{064A}' => letters += 1,
+            '\u{0672}'..='\u{06D5}' => {
+                letters += 1;
+                others += 1;
+            }
+            _ => {}
+        }
+    }
+    persian * 100 >= letters.max(1) && others * 20 < letters
 }
 
 /// Which Cyrillic language, by the letters only its own alphabet has. Plain Cyrillic with none
@@ -693,6 +723,23 @@ mod tests {
         assert_eq!(detect_lang("ܟܬܒܐ ܕܒܪܝܬ ܫܡܝܢܐ ܘܐܪܥܐ"), Some("Syriac"));
         assert_eq!(detect_lang("初にことばなるかみは"), Some("Japanese"));
         assert_eq!(detect_lang("ᎤᏂᏣᏘᏃ ᏫᏚᎪᎲ ᎤᏌᎯᎸ ᎤᎿᎭᎷᏎᎢ"), Some("Cherokee"));
+    }
+
+    #[test]
+    fn persian_told_from_arabic() {
+        // John 3:16 in each: the Old Persian Version, Van Dyck, and Urdu and Sorani Kurdish of our own.
+        let fa = "زیرا خدا جهان را اینقدر محبت نمود که پسر یگانه خود را داد تا هر که بر او ایمان آورد، هلاک نگردد بلکه حیات جاودانی یابد.";
+        let ar = "لأنه هكذا أحب الله العالم حتى بذل ابنه الوحيد، لكي لا يهلك كل من يؤمن به، بل تكون له الحياة الأبدية.";
+        let ur = "کیونکہ خدا نے دنیا سے ایسی محبت رکھی کہ اس نے اپنا اکلوتا بیٹا بخش دیا تاکہ جو کوئی اس پر ایمان لائے ہلاک نہ ہو بلکہ ہمیشہ کی زندگی پائے، گناہ سے چھوٹے۔";
+        let ku = "چونکە خودا ئەوەندە جیهانی خۆشویست، کوڕە تاقانەکەی خۆی بەخشی، تاکو هەرکەسێک باوەڕی پێ بهێنێت لەناو نەچێت، بەڵکو ژیانی هەتاهەتایی هەبێت.";
+        assert_eq!(detect_lang(fa), Some("Persian"));
+        assert_eq!(detect_lang(ar), Some("Arabic"));
+        // Arabic typed with the Persian kaf and yeh is still Arabic.
+        assert_eq!(detect_lang(&ar.replace('ك', "ک").replace('ي', "ی")), Some("Arabic"));
+        // The letters inside markup don't count.
+        assert_eq!(detect_lang(&format!("<a title='گچپژ گچپژ'>{ar}</a>")), Some("Arabic"));
+        assert_eq!(detect_lang(ur), Some("Arabic"));
+        assert_eq!(detect_lang(ku), Some("Arabic"));
     }
 
     #[test]

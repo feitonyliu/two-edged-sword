@@ -2024,6 +2024,7 @@ const gu: Record<keyof typeof en, Entry> = {
   "macOS is blocking access to e-Sword X": "macOS e-Sword X ની ઍક્સેસ રોકી રહ્યું છે",
   "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
     "Two-edged Sword બંધ કરીને ફરી ખોલો, અને macOS પૂછે તો Allow પસંદ કરો. જો ન પૂછે, તો System Settings › Privacy & Security › Full Disk Access માં Two-edged Sword ચાલુ કરો, પછી તેને ફરી ખોલો.",
+  Persian: "ફારસી",
 };
 
 export default gu;

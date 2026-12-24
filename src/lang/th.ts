@@ -2009,6 +2009,7 @@ const th: Record<keyof typeof en, Entry> = {
   "macOS is blocking access to e-Sword X": "macOS กำลังบล็อกการเข้าถึง e-Sword X",
   "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
     'ปิด Two-edged Sword แล้วเปิดใหม่ และเลือก "อนุญาต" หาก macOS ถาม หากไม่ถาม ให้เปิดสวิตช์ Two-edged Sword ใน System Settings › Privacy & Security › Full Disk Access แล้วเปิดแอปใหม่',
+  Persian: "เปอร์เซีย",
 };
 
 export default th;

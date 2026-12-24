@@ -2051,6 +2051,7 @@ const ta: Record<keyof typeof en, Entry> = {
   "macOS is blocking access to e-Sword X": "macOS e-Sword X-க்கான அணுகலைத் தடுக்கிறது",
   "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
     "Two-edged Sword-ஐ மூடி மீண்டும் திறக்கவும், macOS கேட்டால் Allow என்பதைத் தேர்ந்தெடுக்கவும். கேட்காவிட்டால், System Settings › Privacy & Security › Full Disk Access-இல் Two-edged Sword-ஐ இயக்கி, பிறகு அதை மீண்டும் திறக்கவும்.",
+  Persian: "பாரசீகம்",
 };
 
 export default ta;

@@ -10,6 +10,7 @@ Chinese
 Japanese
 Korean
 Arabic
+Persian
 Hindi
 Bengali
 Punjabi

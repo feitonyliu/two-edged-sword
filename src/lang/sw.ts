@@ -2085,6 +2085,7 @@ const sw: Record<keyof typeof en, Entry> = {
   "macOS is blocking access to e-Sword X": "macOS inazuia ufikiaji wa e-Sword X",
   "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
     "Funga Two-edged Sword kisha uifungue tena, na uchague Allow macOS ikiuliza. Isipouliza, washa Two-edged Sword katika System Settings › Privacy & Security › Full Disk Access, kisha uifungue tena.",
+  Persian: "Kiajemi",
 };
 
 export default sw;

@@ -80,6 +80,7 @@ const chrome: Dict = {
   Japanese: "Japanese",
   Korean: "Korean",
   Arabic: "Arabic",
+  Persian: "Persian",
   Hindi: "Hindi",
   Bengali: "Bengali",
   Punjabi: "Punjabi",

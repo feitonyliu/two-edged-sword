@@ -2006,6 +2006,7 @@ const zhHans: Record<keyof typeof en, Entry> = {
   "macOS is blocking access to e-Sword X": "macOS 正在阻止访问 e-Sword X",
   "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
     "退出并重新打开 Two-edged Sword，如果 macOS 询问，请选择“允许”。如果没有询问，请在“系统设置”›“隐私与安全性”›“完全磁盘访问权限”中打开 Two-edged Sword，然后重新打开它。",
+  Persian: "波斯语",
 };
 
 export default zhHans;

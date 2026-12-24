@@ -2051,6 +2051,7 @@ const ja: Record<keyof typeof en, Entry> = {
   "macOS is blocking access to e-Sword X": "macOSがe-Sword Xへのアクセスをブロックしています",
   "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
     "Two-edged Swordを終了して開き直し、macOSに確認されたら「許可」を選んでください。確認されない場合は、システム設定 › プライバシーとセキュリティ › フルディスクアクセスでTwo-edged Swordをオンにしてから、開き直してください。",
+  Persian: "ペルシア語",
 };
 
 export default ja;

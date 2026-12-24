@@ -2007,6 +2007,7 @@ const zhHant: Record<keyof typeof en, Entry> = {
   "macOS is blocking access to e-Sword X": "macOS 正在阻擋取用 e-Sword X",
   "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
     "結束並重新打開 Two-edged Sword，如果 macOS 詢問，請選擇「允許」。如果沒有詢問，請在「系統設定」›「隱私權與安全性」›「完全取用磁碟」中開啟 Two-edged Sword，然後重新打開它。",
+  Persian: "波斯語",
 };
 
 export default zhHant;
