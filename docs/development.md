@@ -261,7 +261,7 @@ The interface language is a setting (Settings › Appearance › Language, `sett
 - Call `t()`/`pn()` while rendering, never at module top level: a module constant built with
   `t()` freezes English. Module-level tables of strings (the `NAV` array, the tray's status
   lines) are functions called at render time instead.
-- Arabic and Hebrew set `dir="rtl"` on the page. Stylesheets use logical properties
+- Arabic, Hebrew, Persian and Syriac set `dir="rtl"` on the page. Stylesheets use logical properties
   (`margin-inline-start`, `inset-inline-end`, `text-align: start`); `tools/i18ncheck.py` fails
   new physical `left`/`right` declarations. Keep `dir="ltr"` islands where content is
   inherently left-to-right (the verse toolbar, shortcut chips, Bible references).
@@ -291,6 +291,33 @@ The interface language is a setting (Settings › Appearance › Language, `sett
 - `HIDDEN` in `src/i18n.ts` keeps a language out of the menus while its translation is kept; a
   saved choice of it shows English. Cherokee is hidden: most of its dictionary is filler words
   (ᎠᏂᏴᏫᏯ, "people", stands for hundreds of labels) until a speaker can redo it.
+
+### The Table of Nations
+
+Genesis 10 — the Table of Nations — names seventy peoples (seventy-two in the Greek and Samaritan
+texts), the ancient shorthand for the whole human world, each becoming its own tongue. The writers
+who grew up on it — Josephus, Hippolytus, Jerome — matched the names to the peoples and languages
+of their day. The app's language list follows that Table wherever it names a language still
+spoken, and serves many languages the Table never reached.
+
+- **Shem**: Eber → Hebrew (`he`); Aram, Arphaxad and Asshur → Syriac (`syc`); Sheba, Dedan and
+  Joktan's sons → Arabic (`ar`); Elam → Persian (`fa`), as Josephus calls the Elamites Persians.
+- **Ham**: Mizraim → Egyptian, whose last stage Coptic survives only in liturgy; Cush → the
+  Ethiopian church (Ge'ez, and Amharic `am` today); Canaan → Canaanite, whose closest living
+  relative is Hebrew.
+- **Japheth**: Javan and his sons → Greek (`el`), and Kittim → Rome in the later reading, so
+  Latin (`la`); Togarmah → Armenian (`hy`); Gomer and Ashkenaz → the European traditions (French
+  and German); Magog and Meshech → the Scythian and Sarmatian traditions, read later as the
+  Slavic peoples; Tiras → Thracian, whose closest living relative is Albanian (`sq`).
+
+Still missing, in rough order of how well the traditions fit: Kurdish (Madai's closest living
+relative), Tamazight (Put), Ossetian (the last living Scythian language), Georgian (Tubal, by the
+Caucasus reading), Yiddish (Ashkenaz in its medieval sense), Mehri and Soqotri (the living
+descendants of Sheba's tongue) and Coptic (Mizraim's last stage). The rest — Sumerian, Akkadian,
+Elamite, Canaanite, Hittite, Lydian, Phrygian, Sabaean — died without descendants to add.
+
+`tools/get-resources.py` already knows the Persian, Kurdish and Pashto module codes, so a missing
+language above needs interface work only, not library work.
 
 ## Natural offline voices
 

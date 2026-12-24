@@ -14,7 +14,7 @@ import os
 import sys
 
 CODES = {
-    "af", "am", "ar", "be", "bg", "bn", "cs", "da", "de", "el", "es", "et", "fr", "gu", "he",
+    "af", "am", "ar", "be", "bg", "bn", "cs", "da", "de", "el", "es", "et", "fa", "fr", "gu", "he",
     "hi", "hr", "hu", "id", "is", "it", "ja", "ko", "la", "ml", "nb", "nl", "pl", "pt-BR", "ro",
     "ru", "sk", "sl", "sq", "sr", "sv", "sw", "ta", "te", "th", "tl", "tr", "uk", "vi", "zh-Hans",
     "zh-Hant",
