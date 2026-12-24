@@ -13,10 +13,12 @@ machine you'd rather set up in one go, or to fetch the voices once and copy them
 
 The models, their files and their hashes are read from src-tauri/src/neural.rs, so this fetches
 exactly what the app would: every file comes from its pinned source (sherpa-onnx's releases, the
-models' Hugging Face repositories, the app's voice-models release), is checked against its
-SHA-256 before it goes in place, and resumes where an interrupted download stopped. Files already
-installed with the right hash are left alone (--force redownloads). The app picks a voice up the
-next time Settings › Listening opens.
+models' Hugging Face repositories, the app's voice-models release) and is checked against its
+SHA-256 before it goes in place. Each pack is built in a <id>.new folder and swapped into place
+only once every part is there and checked, so an interrupted run never leaves the app seeing a
+half-installed voice; run it again and it resumes where it stopped. Files already installed with
+the right hash are left alone (--force redownloads). The app picks a voice up the next time
+Settings › Listening opens.
 """
 
 import argparse
@@ -59,13 +61,14 @@ def models(path=NEURAL_RS):
 
 
 def neural_root():
-    """The app's neural folder, as src-tauri/src/neural.rs names it: app data, then neural."""
+    """The app's neural folder: model_dir in src-tauri/src/neural.rs is Tauri's app data dir,
+    which is named after the bundle identifier, plus neural."""
     if os.name == "nt":
-        return os.path.join(os.environ.get("APPDATA") or "", "Two-edged Sword", "neural")
+        return os.path.join(os.environ.get("APPDATA") or "", "com.wayned.two-edged-sword", "neural")
     if sys.platform == "darwin":
-        return os.path.expanduser("~/Library/Application Support/Two-edged Sword/neural")
+        return os.path.expanduser("~/Library/Application Support/com.wayned.two-edged-sword/neural")
     base = os.environ.get("XDG_DATA_HOME") or os.path.expanduser("~/.local/share")
-    return os.path.join(base, "Two-edged Sword", "neural")
+    return os.path.join(base, "com.wayned.two-edged-sword", "neural")
 
 
 def digest(path):
@@ -76,43 +79,64 @@ def digest(path):
     return h.hexdigest()
 
 
+_DIGESTS = {}
+
+
+def digest_cached(path):
+    """digest() again for the same unchanged file without hashing it twice."""
+    st = os.stat(path)
+    key = (path, st.st_mtime_ns, st.st_size)
+    if key not in _DIGESTS:
+        _DIGESTS[key] = digest(path)
+    return _DIGESTS[key]
+
+
 def fetch(url, part, label):
     """Download url to the half file `part`, resuming it if it already holds the start.
 
     Returns once the whole file is on disk; leaves the half file in place if not, so the next
     run continues from here."""
-    have = os.path.getsize(part) if os.path.exists(part) else 0
-    req = urllib.request.Request(url, headers=dict(UA))
-    if have:
-        req.add_header("Range", f"bytes={have}-")
-    try:
-        r = urllib.request.urlopen(req, timeout=30)
-    except urllib.error.HTTPError as e:
-        if e.code == 404:
-            sys.exit(f"{label}: that download has moved or gone; check the URL in neural.rs")
-        raise
-    with r:
-        # A server that ignored the Range header answers 200 with the whole file: start over.
-        if have and r.status != 206:
-            have = 0
-        total = have + int(r.headers.get("Content-Length") or 0)
-        with open(part, "ab" if have else "wb") as out:
-            got, mark = have, have // (1 << 22)
-            while chunk := r.read(1 << 16):
-                out.write(chunk)
-                got += len(chunk)
-                if got // (1 << 22) != mark:  # a line about every 4 MB
-                    mark = got // (1 << 22)
-                    pct = f"{got * 100 // total}%" if total else "?"
-                    sys.stderr.write(
-                        f"\r  {label}: {got / (1 << 20):7.0f}"
-                        + (f" of {total / (1 << 20):.0f}" if total else "")
-                        + f" MB  {pct:>4}"
-                    )
-                    sys.stderr.flush()
-            sys.stderr.write("\n")
-        if total and got < total:
-            sys.exit(f"{label}: the connection stopped at {got // (1 << 20)} MB; run it again to resume")
+    for attempt in (1, 2):
+        have = os.path.getsize(part) if os.path.exists(part) else 0
+        req = urllib.request.Request(url, headers=dict(UA))
+        if have:
+            req.add_header("Range", f"bytes={have}-")
+        try:
+            r = urllib.request.urlopen(req, timeout=30)
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                sys.exit(f"{label}: that download has moved or gone; check the URL in neural.rs")
+            if e.code == 416 and have:
+                # The half file is as long as or longer than the real file: one the server
+                # doesn't recognise (an older release, say). Start over, as neural.rs does.
+                os.remove(part)
+                if attempt == 1:
+                    continue
+                sys.exit(f"{label}: the half file keeps not matching the server; delete it and rerun")
+            raise
+        with r:
+            # A server that ignored the Range header answers 200 with the whole file: start over.
+            if have and r.status != 206:
+                have = 0
+            total = have + int(r.headers.get("Content-Length") or 0)
+            with open(part, "ab" if have else "wb") as out:
+                got, mark = have, have // (1 << 22)
+                while chunk := r.read(1 << 16):
+                    out.write(chunk)
+                    got += len(chunk)
+                    if got // (1 << 22) != mark:  # a line about every 4 MB
+                        mark = got // (1 << 22)
+                        pct = f"{got * 100 // total}%" if total else "?"
+                        sys.stderr.write(
+                            f"\r  {label}: {got / (1 << 20):7.0f}"
+                            + (f" of {total / (1 << 20):.0f}" if total else "")
+                            + f" MB  {pct:>4}"
+                        )
+                        sys.stderr.flush()
+                sys.stderr.write("\n")
+            if total and got < total:
+                sys.exit(f"{label}: the connection stopped at {got // (1 << 20)} MB; run it again to resume")
+        return
 
 
 def unpack(part, home):
@@ -132,22 +156,47 @@ def unpack(part, home):
     shutil.rmtree(tmp, ignore_errors=True)
 
 
+def complete(home, model_file, parts):
+    """True when every part already sits in `home` with the right hash (the archive counts by
+    the model file it unpacks, as the app does)."""
+    for _, sha, _, dest in parts:
+        if dest:
+            t = os.path.join(home, dest)
+            if not (os.path.isfile(t) and digest_cached(t) == sha):
+                return False
+        elif not os.path.isfile(os.path.join(home, model_file)):
+            return False
+    return True
+
+
 def install(model, root, force):
-    """One model: every part downloaded, hashed and put where neural.rs says it goes."""
+    """One model: every part downloaded, hashed and placed in a staging folder, which is
+    swapped in whole — the app only ever sees a complete voice or the old one."""
     mid, name, model_file, parts = model
     home = os.path.join(root, mid)
+    stage = os.path.join(root, mid + ".new")
     total = sum(p[2] for p in parts)
+    if not force and complete(home, model_file, parts):
+        print(f"{name} — already installed in {home}")
+        return
     print(f"{name} — {total / 1e6:.0f} MB into {home}")
-    if force and os.path.isdir(home):
-        shutil.rmtree(home)
-    os.makedirs(home, exist_ok=True)
+    if force and os.path.isdir(stage):
+        shutil.rmtree(stage)  # redownload everything; the working voice stays until the swap
+    os.makedirs(stage, exist_ok=True)
     for url, sha, _, dest in parts:
         label = dest or os.path.basename(url)
         if dest:
-            target = os.path.join(home, dest)
+            target = os.path.join(stage, dest)
+            if os.path.isfile(target) and digest_cached(target) == sha:
+                continue  # in the staging folder from an earlier, interrupted run
             os.makedirs(os.path.dirname(target), exist_ok=True)
-            if os.path.isfile(target) and digest(target) == sha:
-                continue  # already there, and it is the right file
+            old = os.path.join(home, dest)
+            if os.path.isfile(old) and digest_cached(old) == sha:
+                try:  # already installed and right: carry it over without redownloading
+                    os.link(old, target)
+                except OSError:
+                    shutil.copy2(old, target)
+                continue
             part = target + ".part"
             fetch(url, part, label)
             if digest(part) != sha:
@@ -155,15 +204,19 @@ def install(model, root, force):
                 sys.exit(f"{label}: the download does not match the SHA-256 in neural.rs; the source may have moved")
             os.replace(part, target)
         else:
-            if os.path.isfile(os.path.join(home, model_file)):
-                continue  # the one archive is already unpacked
+            if os.path.isfile(os.path.join(stage, model_file)):
+                continue  # the one archive is already unpacked here
             part = os.path.join(root, f"{mid}.tar.bz2.part")
             fetch(url, part, label)
             if digest(part) != sha:
                 os.remove(part)
                 sys.exit(f"{label}: the download does not match the SHA-256 in neural.rs; the source may have moved")
-            unpack(part, home)
+            unpack(part, stage)
             os.remove(part)
+    if not os.path.isfile(os.path.join(stage, model_file)):
+        sys.exit(f"{name}: the download did not contain the model; check the URLs in neural.rs")
+    shutil.rmtree(home, ignore_errors=True)
+    os.replace(stage, home)
     print(f"  installed in {home}")
 
 

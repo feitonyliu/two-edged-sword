@@ -115,9 +115,9 @@ Listening downloads each; the computer's own voices need no download.
 
 Every file is pinned by SHA-256 and checked before it is used; [Development › Natural offline
 voices](docs/development.md#natural-offline-voices) lists each source, revision and licence. Each
-pack installs once into a `neural` folder beside your Modules — `%APPDATA%\Two-edged Sword\neural`
-on Windows, `~/Library/Application Support/Two-edged Sword/neural` on a Mac — and works offline
-afterwards. `tools/get-models.py` fetches them from the command line instead, reading the same
+pack installs once into the app's `neural` folder — `%APPDATA%\com.wayned.two-edged-sword\neural`
+on Windows, `~/Library/Application Support/com.wayned.two-edged-sword/neural` on a Mac — and works
+offline afterwards. `tools/get-models.py` fetches them from the command line instead, reading the same
 pinned list the app uses and resuming an interrupted download where it stopped:
 
 ```
