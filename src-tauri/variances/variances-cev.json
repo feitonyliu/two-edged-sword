@@ -3295,7 +3295,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"openly\" from the Father's reward",
-   "note": "As in 6:6, \"openly\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus."
+   "note": "As in 6:6, \"openly\" is in the Textus Receptus but not in Sinaiticus or Vaticanus. Here the Byzantine text does not have it either."
   },
   {
    "book": 40,
@@ -3844,7 +3844,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Verse not in its text: two men in the field",
-   "note": "The verse is in some Western and later manuscripts and the Textus Receptus but not in Sinaiticus, Vaticanus and most witnesses; it is thought to come from Matthew 24:40, where it stands in all texts. The CEV joins it to verse 35 without its words."
+   "note": "The verse is in some Western and later manuscripts and the Textus Receptus but not in Sinaiticus, Vaticanus and most witnesses; the same saying stands in Matthew 24:40. The CEV joins it to verse 35 without its words."
   },
   {
    "book": 42,
@@ -4096,7 +4096,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"as I said unto you\"",
-   "note": "The phrase is in the Byzantine majority, Alexandrinus and Textus Receptus but not in P66, P75, Sinaiticus or Vaticanus. The sense is unchanged."
+   "note": "The phrase is in the Byzantine majority, Alexandrinus and Textus Receptus but not in P75, Sinaiticus or Vaticanus. The sense is unchanged."
   },
   {
    "book": 43,
@@ -4429,7 +4429,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Lord Jesus Christ\" becomes \"Lord Jesus\"",
-   "note": "\"Christ\" is not in some early manuscripts, which the CEV follows. Both speak of faith toward the Lord Jesus."
+   "note": "\"Christ\" is in Sinaiticus, Alexandrinus and the Textus Receptus but not in Vaticanus or the Byzantine text; the CEV follows the latter. Both speak of faith toward the Lord Jesus."
   },
   {
    "book": 44,
@@ -4582,7 +4582,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"if it be of works, then is it no more grace\"",
-   "note": "The words are in the Textus Receptus but not in the earliest Greek manuscripts or the critical text, which the CEV follows. The first half, grace not of works, is kept."
+   "note": "The words are in Vaticanus (in a slightly different form) and the Textus Receptus but not in P46, Sinaiticus, Alexandrinus or the critical text, which the CEV follows. The first half, grace not of works, is kept."
   },
   {
    "book": 45,
@@ -4897,7 +4897,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"fruit of the Spirit\" becomes about light",
-   "note": "The Textus Receptus reads \"fruit of the Spirit\"; P46, Sinaiticus and Vaticanus read \"fruit of the light\". The fruit of the Spirit is still listed in Galatians 5:22."
+   "note": "The Textus Receptus and P46 read \"fruit of the Spirit\"; Sinaiticus and Vaticanus read \"fruit of the light\". The fruit of the Spirit is still listed in Galatians 5:22."
   },
   {
    "book": 49,
@@ -5878,7 +5878,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"God shall wipe away\" becomes \"He will wipe\"",
-   "note": "'God' (ho theos) is in the Textus Receptus but not in Sinaiticus or Alexandrinus; the CEV follows the latter. The referent is still God from 21:3."
+   "note": "'God' (ho theos) is in the Textus Receptus and Alexandrinus but not in Sinaiticus or the Byzantine text; the CEV follows the latter. The referent is still God from 21:3."
   },
   {
    "book": 66,

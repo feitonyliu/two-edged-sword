@@ -1009,7 +1009,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Verse not in its text (woe for devouring widows' houses)",
-   "note": "The verse is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or Bezae; it is likely from Mark 12:40 and Luke 20:47, where it stands."
+   "note": "The verse is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or Bezae; similar words stand in Mark 12:40 and Luke 20:47."
   },
   {
    "book": 40,
@@ -1036,7 +1036,7 @@
    "kind": "prophecy",
    "weight": "major",
    "change": "Doesn't have the fulfilment \"They parted my garments among them\"",
-   "note": "The quotation of Psalm 22:18 is in the Textus Receptus but not in most Greek manuscripts, early or Byzantine; it likely comes from John 19:24, where it stands."
+   "note": "The quotation of Psalm 22:18 is in the Textus Receptus but not in most Greek manuscripts, early or Byzantine; it also stands in John 19:24."
   },
   {
    "book": 40,
@@ -1243,7 +1243,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have the closing \"Amen\"",
-   "note": "\"Amen\" is in the Textus Receptus and many later manuscripts but not in most of the older witnesses to these verses; Darby keeps the verses themselves."
+   "note": "\"Amen\" is in Ephraemi, the Byzantine text and the Textus Receptus but not in Alexandrinus; Darby keeps the verses themselves."
   },
   {
    "book": 42,
@@ -1423,7 +1423,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Verse bracketed as doubtful (\"Two men shall be in the field\")",
-   "note": "The verse is in Bezae, some later manuscripts and the Textus Receptus but not in P75, Sinaiticus, Vaticanus, Alexandrinus or the Byzantine majority; it is likely from Matthew 24:40. Darby keeps the words in brackets as doubtful."
+   "note": "The verse is in Bezae, some later manuscripts and the Textus Receptus but not in P75, Sinaiticus, Vaticanus, Alexandrinus or the Byzantine majority; the same saying stands in Matthew 24:40. Darby keeps the words in brackets as doubtful."
   },
   {
    "book": 42,
@@ -1594,7 +1594,7 @@
    "kind": "trinity",
    "weight": "minor",
    "change": "\"the Holy Ghost\" becomes \"[the] Spirit\"",
-   "note": "The Textus Receptus has \"Holy Spirit\"; P66, P75 and Sinaiticus have \"Spirit\" alone. Neither has \"given\", which the KJV supplies in italics."
+   "note": "The Textus Receptus has \"Holy Spirit\"; P75 and Sinaiticus have \"Spirit\" alone. Neither has \"given\", which the KJV supplies in italics."
   },
   {
    "book": 43,
@@ -1639,7 +1639,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "\"going through the midst of them, and so passed by\" bracketed",
-   "note": "The words are in Alexandrinus, the Byzantine text and the Textus Receptus (and in a fuller form in the first hand of Sinaiticus) but not in P66, P75, Vaticanus or Bezae; similar words stand in Luke 4:30. Darby keeps the words in brackets as doubtful."
+   "note": "The words are in Alexandrinus, the Byzantine text and the Textus Receptus (and in a fuller form in Ephraemi) but not in P66, P75, Sinaiticus, Vaticanus or Bezae; similar words stand in Luke 4:30. Darby keeps the words in brackets as doubtful."
   },
   {
    "book": 43,
@@ -1819,7 +1819,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"preached Christ\" becomes \"preached Jesus\"",
-   "note": "The Textus Receptus has \"Christ\"; nearly all Greek manuscripts have \"Jesus\". He is still preached as the Son of God."
+   "note": "The Byzantine text and the Textus Receptus have \"Christ\"; Sinaiticus, Vaticanus and Alexandrinus have \"Jesus\". He is still preached as the Son of God."
   },
   {
    "book": 44,
@@ -1990,7 +1990,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the name of the Lord\" becomes \"his name\"",
-   "note": "The Textus Receptus has \"of the Lord\"; the early and Byzantine manuscripts have \"his\". The referent is Jesus, \"that Just One\" of verse 14."
+   "note": "The Byzantine text and the Textus Receptus have \"of the Lord\"; Sinaiticus, Vaticanus and Alexandrinus have \"his\". The referent is Jesus, \"that Just One\" of verse 14."
   },
   {
    "book": 44,
@@ -2260,7 +2260,7 @@
    "kind": "deity",
    "weight": "major",
    "change": "Doesn't have \"the Lord\" in \"the second man is the Lord from heaven\"",
-   "note": "\"The Lord\" is in the Byzantine text and the Textus Receptus but not in the first hand of Sinaiticus, Vaticanus, Ephraemi or Bezae; P46 reads \"spiritual\". Darby has \"out of heaven\", and 8:6 calls Christ the one Lord."
+   "note": "\"The Lord\" is in the Byzantine text and the Textus Receptus but not in the first hand of Sinaiticus, Vaticanus, Ephraemi or Claromontanus; P46 reads \"spiritual\". Darby has \"out of heaven\", and 8:6 calls Christ the one Lord."
   },
   {
    "book": 46,
@@ -2296,7 +2296,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"our Lord Jesus Christ\" becomes \"the Lord Jesus\"",
-   "note": "\"Our\" and \"Christ\" are in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus."
+   "note": "\"Our\" and \"Christ\" are in the Textus Receptus, and \"Christ\" in the Byzantine text, but neither is in Sinaiticus or Vaticanus."
   },
   {
    "book": 47,
@@ -2368,7 +2368,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"the fruit of the Spirit\" becomes \"the fruit of the light\"",
-   "note": "The Byzantine text and the Textus Receptus have \"Spirit\", likely from Galatians 5:22; P49, Sinaiticus, Vaticanus and Alexandrinus have \"light\", matching verse 8."
+   "note": "The Byzantine text and the Textus Receptus have \"Spirit\", as does P46; P49, Sinaiticus, Vaticanus and Alexandrinus have \"light\", matching verse 8. The fruit of the Spirit is named in Galatians 5:22."
   },
   {
    "book": 49,
@@ -2386,7 +2386,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the Lord\" becomes \"the Christ\"",
-   "note": "The Textus Receptus has \"the Lord\"; P46, Sinaiticus, Vaticanus, Alexandrinus and the Byzantine majority have \"Christ\"."
+   "note": "The Byzantine text and the Textus Receptus have \"the Lord\"; P46, Sinaiticus, Vaticanus and Alexandrinus have \"Christ\"."
   },
   {
    "book": 49,
@@ -2467,7 +2467,7 @@
    "kind": "atonement",
    "weight": "major",
    "change": "Doesn't have \"through his blood\"",
-   "note": "The phrase is in some later manuscripts and the Textus Receptus but not in Sinaiticus, Vaticanus or the Byzantine majority; it is likely from Ephesians 1:7. Redemption by his blood is stated in Colossians 1:20."
+   "note": "The phrase is in some later manuscripts and the Textus Receptus but not in Sinaiticus, Vaticanus or the Byzantine majority; the same words stand in Ephesians 1:7. Redemption by his blood is stated in Colossians 1:20."
   },
   {
    "book": 51,
@@ -2575,7 +2575,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"Amen\" and the subscription",
-   "note": "The closing \"Amen\" is in the Byzantine text and the Textus Receptus but not in Vaticanus or the first hand of Sinaiticus. The subscriptions are copyists' notes printed in the Textus Receptus, not part of the letters. Darby, like modern editions, doesn't print them."
+   "note": "The closing \"Amen\" is in Sinaiticus, Alexandrinus, the Byzantine text and the Textus Receptus but not in Vaticanus. The subscriptions are copyists' notes printed in the Textus Receptus, not part of the letters. Darby, like modern editions, doesn't print them."
   },
   {
    "book": 53,
@@ -2584,7 +2584,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"the day of Christ\" becomes \"the day of the Lord\"",
-   "note": "The Textus Receptus has \"Christ\"; Sinaiticus, Vaticanus, Alexandrinus and the Byzantine majority have \"the Lord\". The coming of Christ is the subject of verse 1."
+   "note": "The Byzantine text and the Textus Receptus have \"Christ\"; Sinaiticus, Vaticanus and Alexandrinus have \"the Lord\". The coming of Christ is the subject of verse 1."
   },
   {
    "book": 53,
@@ -2746,7 +2746,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Second \"in the Lord\" becomes \"in Christ\"",
-   "note": "The Textus Receptus has \"the Lord\"; Sinaiticus, Alexandrinus and the Byzantine majority have \"Christ\"."
+   "note": "The Byzantine text and the Textus Receptus have \"the Lord\"; Sinaiticus, Alexandrinus and Ephraemi have \"Christ\"."
   },
   {
    "book": 57,
@@ -2755,7 +2755,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"Amen\" and the subscription",
-   "note": "The closing \"Amen\" is in the Byzantine text and the Textus Receptus but not in P87 or the first hand of Sinaiticus. The subscriptions are not part of the letters; they were added by later scribes and printed in the Textus Receptus. Darby, like modern editions, leaves them out."
+   "note": "The closing \"Amen\" is in Sinaiticus, the Byzantine text and the Textus Receptus but not in P87 or Alexandrinus. The subscriptions are not part of the letters; they were added by later scribes and printed in the Textus Receptus. Darby, like modern editions, leaves them out."
   },
   {
    "book": 58,
@@ -2980,7 +2980,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"wise\"; has \"through Jesus Christ our Lord\"",
-   "note": "The Textus Receptus has \"only wise God\"; P72, Sinaiticus, Vaticanus and Alexandrinus don't have \"wise\" but have \"through Jesus Christ our Lord\" and \"before all time\"."
+   "note": "The Textus Receptus has \"only wise God\"; P72, Sinaiticus, Vaticanus and Alexandrinus don't have \"wise\" but have \"through Jesus Christ our Lord\", and all but P72 have \"before all time\"."
   },
   {
    "book": 66,
@@ -2998,7 +2998,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"Christ\" twice after \"Jesus\"",
-   "note": "\"Christ\" is in the Textus Receptus but not in Sinaiticus, Alexandrinus or Ephraemi."
+   "note": "\"Christ\" is in the Textus Receptus but not in Sinaiticus or Ephraemi; Alexandrinus has it only the first time."
   },
   {
    "book": 66,
@@ -3097,7 +3097,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "\"from God\" bracketed as the fire's source",
-   "note": "\"From God\" is in Sinaiticus, the Byzantine text and the Textus Receptus but not in Alexandrinus. Darby keeps the words in brackets as doubtful."
+   "note": "\"From God\" is in the Byzantine text and the Textus Receptus but not in Alexandrinus. Darby keeps the words in brackets as doubtful."
   },
   {
    "book": 66,
@@ -3133,7 +3133,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"God shall wipe away\" becomes \"he shall wipe away\"",
-   "note": "\"God\" is in the Textus Receptus but not in Sinaiticus or Alexandrinus; God is the subject from verse 3."
+   "note": "\"God\" is in the Textus Receptus and Alexandrinus but not in Sinaiticus or the Byzantine text; God is the subject from verse 3."
   },
   {
    "book": 66,
@@ -3142,7 +3142,7 @@
    "kind": "salvation",
    "weight": "minor",
    "change": "Doesn't have \"of them which are saved\" and \"and honour\"",
-   "note": "Both are in the Textus Receptus but not in the early or most Byzantine manuscripts. Only the saved enter the city, as 21:27 says."
+   "note": "Both are in the Textus Receptus but not in Sinaiticus or Alexandrinus; the Byzantine text has \"and honour\" only. Only the saved enter the city, as 21:27 says."
   },
   {
    "book": 66,

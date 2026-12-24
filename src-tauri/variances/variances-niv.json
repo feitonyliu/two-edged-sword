@@ -1819,7 +1819,7 @@
    "kind": "judgment",
    "weight": "major",
    "change": "Whole verse not in its text: woe for devouring widows' houses",
-   "note": "The verse is absent from the earliest manuscripts and is generally held to have been copied in from the parallel accounts at Mark 12:40 and Luke 20:47, where it is undisputed; the NIV follows the shorter text. The condemnation itself is preserved in those parallels."
+   "note": "The verse is in the Byzantine text and the Textus Receptus but not in the earliest manuscripts, which the NIV follows. The same warning stands in Mark 12:40 and Luke 20:47."
   },
   {
    "book": 40,
@@ -2251,7 +2251,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Doesn't have \"which art in heaven\" and \"as in heaven, so in earth\"",
-   "note": "The KJV has the longer form of the Lord's Prayer; Luke's earliest manuscripts have a shorter one, without these phrases or the petition for God's will to be done. All of them stand in Matthew 6:9-10."
+   "note": "The KJV has the longer form of the Lord's Prayer; in Luke, P75 and Vaticanus have a shorter one, without these phrases or the petition for God's will to be done. All of them stand in Matthew 6:9-10."
   },
   {
    "book": 42,
@@ -2305,7 +2305,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Verse not in its text: the custom of releasing one prisoner at the feast",
-   "note": "The verse is not in the earliest manuscripts (including P75, Alexandrinus and Vaticanus); the NIV usually gives it in a footnote. The custom is stated in Matthew 27:15 and Mark 15:6."
+   "note": "The verse is not in P75, Alexandrinus or Vaticanus, though Sinaiticus has it; the NIV usually gives it in a footnote. The custom is stated in Matthew 27:15 and Mark 15:6."
   },
   {
    "book": 42,
@@ -2341,7 +2341,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"and blessing\" or the closing \"Amen\"",
-   "note": "The closing \"Amen\" is in the Byzantine text and the Textus Receptus but not in the earliest manuscripts, which the NIV follows. The KJV has \"praising and blessing\", the NIV \"praising\"; the meaning is the same."
+   "note": "The closing \"Amen\" is in the Byzantine text and the Textus Receptus but not in P75 or Sinaiticus, which the NIV follows. The KJV has \"praising and blessing\", the NIV \"praising\"; the meaning is the same."
   },
   {
    "book": 43,
@@ -2890,7 +2890,7 @@
    "kind": "salvation",
    "weight": "minor",
    "change": "Doesn't have \"Christ\" from \"our Lord Jesus Christ\"",
-   "note": "The earliest manuscripts read \"our Lord Jesus\" without \"Christ,\" and the NIV follows them. Paul's summary of his message here, repentance toward God and faith in the Lord Jesus, is unchanged."
+   "note": "Vaticanus and the Byzantine text read \"our Lord Jesus\" without \"Christ,\" and the NIV follows them; Sinaiticus, Alexandrinus and the Textus Receptus have it. Paul's summary of his message here, repentance toward God and faith in the Lord Jesus, is unchanged."
   },
   {
    "book": 44,
@@ -2908,7 +2908,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Doesn't have \"the multitude must needs come together\"",
-   "note": "This clause, predicting that a crowd will gather, is in the Textus Receptus but absent from the earliest manuscripts, which the NIV follows. No doctrine is affected."
+   "note": "This clause, predicting that a crowd will gather, is in Sinaiticus, Alexandrinus, the Byzantine text and the Textus Receptus but not in Vaticanus or Ephraemi; the NIV follows the latter. No doctrine is affected."
   },
   {
    "book": 44,
@@ -2980,7 +2980,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"our Lord\" from \"Jesus Christ our Lord\"",
-   "note": "The shorter \"Christ Jesus\" is found in the earliest manuscripts; the Byzantine text and Textus Receptus have the fuller title. Christ's lordship is affirmed throughout Romans regardless."
+   "note": "The shorter \"Christ Jesus\" is found in P46, Vaticanus and Alexandrinus; Sinaiticus, the Byzantine text and Textus Receptus have the fuller title. Christ's lordship is affirmed throughout Romans regardless."
   },
   {
    "book": 45,
@@ -3079,7 +3079,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"Christ\" (twice) from \"our Lord Jesus Christ\"",
-   "note": "The earliest manuscripts read the shorter \"our Lord Jesus\" in both places in this verse; the Byzantine text and Textus Receptus have the fuller title."
+   "note": "Vaticanus and Alexandrinus read the shorter \"our Lord Jesus\" in both places in this verse, P46 and Sinaiticus only in the second; the Byzantine text and Textus Receptus have the fuller title twice."
   },
   {
    "book": 46,
@@ -3259,7 +3259,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"that ye should not obey the truth\" and \"among you\"",
-   "note": "Both phrases are in the Byzantine tradition and Textus Receptus but absent from the early Alexandrian manuscripts the NIV follows; the first is thought to echo Galatians 5:7. The sense of the verse is largely unaffected."
+   "note": "Both phrases are in the Byzantine tradition and Textus Receptus but absent from the early Alexandrian manuscripts the NIV follows; similar words to the first stand in Galatians 5:7. The sense of the verse is largely unaffected."
   },
   {
    "book": 48,
@@ -3286,7 +3286,7 @@
    "kind": "deity",
    "weight": "major",
    "change": "Doesn't have \"in Christ Jesus\"",
-   "note": "\"In Christ Jesus\" is in the KJV's text but not in the earliest manuscripts; the same phrase stands in Galatians 5:6. Both teach that what matters is the new creation."
+   "note": "\"In Christ Jesus\" is in the KJV's text and Sinaiticus but not in P46 or Vaticanus; the same phrase stands in Galatians 5:6. Both teach that what matters is the new creation."
   },
   {
    "book": 48,
@@ -3322,7 +3322,7 @@
    "kind": "trinity",
    "weight": "major",
    "change": "\"fruit of the Spirit\" becomes \"fruit of the light\"",
-   "note": "The earliest manuscripts read \"light\" rather than \"Spirit\" here, fitting the surrounding image of walking as children of light; the fruit described (goodness, righteousness, truth) is identical either way."
+   "note": "Sinaiticus, Alexandrinus and Vaticanus read \"light\" here and P46 \"Spirit\"; \"light\" is the reading the NIV follows, fitting the surrounding image of walking as children of light. The fruit described (goodness, righteousness, truth) is identical either way."
   },
   {
    "book": 49,
@@ -3394,7 +3394,7 @@
    "kind": "atonement",
    "weight": "major",
    "change": "Doesn't have \"through his blood\"",
-   "note": "The phrase is in the Byzantine majority and the Textus Receptus but not in Sinaiticus, Vaticanus or most early witnesses; the NIV follows the latter. Redemption through Christ's blood is still stated in Ephesians 1:7."
+   "note": "The phrase is in some later manuscripts and the Textus Receptus but not in Sinaiticus, Vaticanus or the Byzantine majority; the NIV follows the latter. Redemption through Christ's blood is still stated in Ephesians 1:7."
   },
   {
    "book": 51,
@@ -3412,7 +3412,7 @@
    "kind": "judgment",
    "weight": "major",
    "change": "Doesn't have \"on the children of disobedience\"",
-   "note": "The phrase is in the KJV's text but not in the earliest manuscripts of Colossians; it also stands in Ephesians 5:6. Both state God's coming wrath."
+   "note": "The phrase is in the KJV's text and Sinaiticus but not in P46 or Vaticanus; it also stands in Ephesians 5:6. Both state God's coming wrath."
   },
   {
    "book": 51,
@@ -3421,7 +3421,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"as Christ forgave you\" becomes \"as the Lord forgave you\"",
-   "note": "The earliest manuscripts read \"the Lord\" rather than \"Christ\" here; the reference is the same person either way."
+   "note": "P46, Vaticanus and Alexandrinus read \"the Lord\" rather than \"Christ\" here; the reference is the same person either way."
   },
   {
    "book": 51,
@@ -3448,7 +3448,7 @@
    "kind": "deity",
    "weight": "major",
    "change": "Doesn't have \"from God our Father, and the Lord Jesus Christ\"",
-   "note": "The earliest manuscripts the NIV follows end the greeting at \"grace and peace to you\". The fuller greeting stands in Paul's other letters, as in Romans 1:7."
+   "note": "Vaticanus and others, which the NIV follows, end the greeting at \"grace and peace to you\"; Sinaiticus and Alexandrinus have the longer form. The fuller greeting stands in Paul's other letters, as in Romans 1:7."
   },
   {
    "book": 52,
@@ -3520,7 +3520,7 @@
    "kind": "salvation",
    "weight": "major",
    "change": "\"chosen you from the beginning\" becomes \"chose you as firstfruits\"",
-   "note": "This rests on a one-letter difference in the Greek (ap' arches / aparchen); the earliest manuscripts favour \"firstfruits\", which emphasises the Thessalonians' early place among the saved rather than God's eternal choice."
+   "note": "This rests on a one-letter difference in the Greek (ap' arches / aparchen); Vaticanus and Alexandrinus read \"firstfruits\" and Sinaiticus \"from the beginning\". \"Firstfruits\" emphasises the Thessalonians' early place among the saved rather than God's eternal choice."
   },
   {
    "book": 53,
@@ -3619,7 +3619,7 @@
    "kind": "deity",
    "weight": "major",
    "change": "\"The Lord Jesus Christ\" becomes \"The Lord\"",
-   "note": "The earliest manuscripts read simply \"the Lord\" in this closing blessing, without \"Jesus Christ\"; Christ is named throughout the rest of the letter."
+   "note": "Sinaiticus reads simply \"the Lord\" in this closing blessing, Alexandrinus \"the Lord Jesus\", and Ephraemi and the Byzantine text \"the Lord Jesus Christ\". Christ is named throughout the rest of the letter."
   },
   {
    "book": 56,
@@ -3853,7 +3853,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"wise\"; has \"through Jesus Christ our Lord, before all ages\"",
-   "note": "The NIV follows P72, Sinaiticus, Alexandrinus and Vaticanus; the Byzantine majority and the Textus Receptus have \"wise\" and not these phrases. Both give glory to God our Saviour, here through Christ."
+   "note": "The NIV follows Sinaiticus, Alexandrinus and Vaticanus; the Byzantine majority and the Textus Receptus have \"wise\" and not these phrases. Both give glory to God our Saviour, here through Christ."
   },
   {
    "book": 66,
@@ -3961,7 +3961,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Testimony of Jesus Christ\" becomes \"testimony about Jesus\"",
-   "note": "As elsewhere in Revelation, the NIV's underlying text lacks \"Christ\" here where the Byzantine text behind the KJV has it. Jesus is still named plainly as the one testified about."
+   "note": "As elsewhere in Revelation, the NIV's underlying text lacks \"Christ\" here where the Textus Receptus behind the KJV has it. Jesus is still named plainly as the one testified about."
   },
   {
    "book": 66,
@@ -3970,7 +3970,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Doesn't have \"before the throne of God\"",
-   "note": "The phrase locating their blamelessness \"before the throne of God\" is present in the Byzantine text behind the KJV but absent from earlier manuscripts the NIV follows. The moral claim that they are blameless remains in both."
+   "note": "The phrase locating their blamelessness \"before the throne of God\" is in the Textus Receptus behind the KJV but not in the Byzantine text or the earlier manuscripts the NIV follows. The moral claim that they are blameless remains in both."
   },
   {
    "book": 66,

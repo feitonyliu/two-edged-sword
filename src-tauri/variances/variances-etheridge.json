@@ -1297,7 +1297,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"the fruit of the Spirit\" becomes \"the fruits of the light\"",
-   "note": "The Textus Receptus reads \"of the Spirit\"; the Peshitta, which Etheridge translates, reads \"of the light\", as P46, Sinaiticus and Vaticanus do, which fits verse 8 (\"walk as children of light\")."
+   "note": "The Textus Receptus and P46 read \"of the Spirit\"; the Peshitta, which Etheridge translates, reads \"of the light\", as Sinaiticus and Vaticanus do, which fits verse 8 (\"walk as children of light\")."
   },
   {
    "book": 49,
@@ -1360,7 +1360,7 @@
    "kind": "atonement",
    "weight": "major",
    "change": "Doesn't have \"through his blood\"",
-   "note": "The phrase is in the Byzantine majority and the Textus Receptus (from Ephesians 1:7); the Peshitta, which Etheridge translates, lacks it here, as do Sinaiticus, Vaticanus and most early witnesses. Redemption through Christ's blood is still stated in Ephesians 1:7 and Colossians 1:20."
+   "note": "The phrase is in some later manuscripts and the Textus Receptus; the Peshitta, which Etheridge translates, lacks it here, as do Sinaiticus, Vaticanus and the Byzantine majority. Redemption through Christ's blood is still stated in Ephesians 1:7 and Colossians 1:20."
   },
   {
    "book": 51,
@@ -1468,7 +1468,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the Lord Jesus Christ\" becomes \"Jeshu Meshiha\"",
-   "note": "\"Lord\" is in the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in the early Greek manuscripts. He is called \"our Lord\" in verse 2."
+   "note": "\"Lord\" is in Sinaiticus and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in Alexandrinus. He is called \"our Lord\" in verse 2."
   },
   {
    "book": 54,
@@ -1477,7 +1477,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"in Christ\" (\"I speak the truth in Christ\")",
-   "note": "\"In Christ\" is in the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in the early Greek manuscripts. The oath is the same."
+   "note": "\"In Christ\" is in the first hand of Sinaiticus, the Byzantine text and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in Alexandrinus. The oath is the same."
   },
   {
    "book": 54,
@@ -1648,7 +1648,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"in Christ Jesus\" becomes \"in the Meshiha\"",
-   "note": "\"Jesus\" is in the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in the early Greek manuscripts."
+   "note": "\"Jesus\" is in Sinaiticus and the Textus Receptus but not in the Peshitta, which Etheridge translates, nor in Alexandrinus or Vaticanus."
   },
   {
    "book": 61,
@@ -1720,7 +1720,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"Christ\": \"Jeshu hath come in the flesh\"",
-   "note": "The Textus Receptus reads \"Jesus Christ is come in the flesh\"; the Peshitta, which Etheridge translates, has \"Jesus hath come in the flesh\", and the early Greek manuscripts only \"Jesus\". Verse 2 states it in full."
+   "note": "The Textus Receptus reads \"Jesus Christ is come in the flesh\"; the Peshitta, which Etheridge translates, has \"Jesus hath come in the flesh\", and Alexandrinus and Vaticanus only \"Jesus\". Verse 2 states it in full."
   },
   {
    "book": 62,
@@ -1783,7 +1783,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the Lord Jesus Christ\" becomes \"Jeshu Meshiha\"",
-   "note": "\"Lord\" is in the Byzantine text and the Textus Receptus but not in the Syriac Etheridge translates, nor in the early Greek manuscripts. Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
+   "note": "\"Lord\" is in the Byzantine text and the Textus Receptus but not in the Syriac Etheridge translates, nor in Alexandrinus or Vaticanus; Sinaiticus has it. Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
   },
   {
    "book": 63,
@@ -1819,7 +1819,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"the beginning and the ending\"; \"the Lord\" becomes \"Aloha the Lord\"",
-   "note": "Most Greek manuscripts lack the title and read \"the Lord God\", as the Syriac Etheridge translates does; the Textus Receptus follows a few late witnesses. The same title stands in 21:6 and 22:13. Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
+   "note": "Most Greek manuscripts lack the title and read \"the Lord God\", as the Syriac Etheridge translates does; the Textus Receptus follows a few witnesses, among them the first hand of Sinaiticus. The same title stands in 21:6 and 22:13. Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
   },
   {
    "book": 66,
@@ -1963,7 +1963,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"the sound of a millstone shall be heard no more\"",
-   "note": "The clause is in most Greek manuscripts and the Textus Receptus but not in Alexandrinus nor in the Syriac Etheridge translates; verse 21 already pictures the millstone cast into the sea. Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
+   "note": "The clause is in most Greek manuscripts and the Textus Receptus but not in Sinaiticus nor in the Syriac Etheridge translates; verse 21 already pictures the millstone cast into the sea. Etheridge translates this book from a later Syriac version, not the Peshitta, which lacks it."
   },
   {
    "book": 66,

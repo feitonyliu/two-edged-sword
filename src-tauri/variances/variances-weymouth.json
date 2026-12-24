@@ -91,7 +91,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Jesus\" becomes \"He\"",
-   "note": "The Textus Receptus names Jesus here; the critical text, which Weymouth follows, has only the verb, so he supplies \"He\". The referent is plain from context."
+   "note": "The Textus Receptus names Jesus here; the critical text, which Weymouth follows, has only the pronoun \"He\". The referent is plain from context."
   },
   {
    "book": 40,
@@ -172,7 +172,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Jesus' feet\" becomes \"His feet\"",
-   "note": "The Textus Receptus names Jesus here; the critical text, which Weymouth follows, has only the verb, so he supplies \"He\". The referent is plain from context."
+   "note": "The Textus Receptus names Jesus here; the critical text, which Weymouth follows, has only the pronoun \"His\". The referent is plain from context."
   },
   {
    "book": 40,
@@ -442,7 +442,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"as Jesus sat\" becomes \"When He was sitting\"",
-   "note": "The Textus Receptus names Jesus here; the critical text, which Weymouth follows, has only the verb, so he supplies \"He\". The referent is plain from context."
+   "note": "Both the Textus Receptus and the critical text have only the pronoun \"he\" here, where the KJV has \"Jesus\". Both name Jesus later in the verse."
   },
   {
    "book": 41,
@@ -604,7 +604,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"followed Jesus\" becomes \"followed Him\"",
-   "note": "The Textus Receptus names Jesus here; the critical text, which Weymouth follows, has only the verb, so he supplies \"He\". The referent is plain from context."
+   "note": "The Textus Receptus names Jesus here; the critical text, which Weymouth follows, has only the pronoun \"him\". The referent is plain from context."
   },
   {
    "book": 41,
@@ -613,7 +613,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"in the name of the Lord\" after \"the kingdom\"",
-   "note": "\"In the name of the Lord\" (repeated from verse 9) is in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus; Weymouth follows the latter. Verse 9 still blesses him who comes in the Lord's name."
+   "note": "\"In the name of the Lord\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus; Weymouth follows the latter. Verse 9 still blesses him who comes in the Lord's name."
   },
   {
    "book": 41,
@@ -946,7 +946,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"to Jesus\" becomes \"to the Lord\"",
-   "note": "The Textus Receptus reads \"Jesus\"; Sinaiticus and Vaticanus read \"the Lord\", which Weymouth follows. Both name Christ."
+   "note": "The Textus Receptus and Sinaiticus read \"Jesus\"; Papyrus 75 and Vaticanus read \"the Lord\", which Weymouth follows. Both name Christ."
   },
   {
    "book": 42,
@@ -1036,7 +1036,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Jesus' feet\" becomes \"the Lord's feet\"",
-   "note": "The Textus Receptus reads \"Jesus\"; the earliest papyri and Sinaiticus read \"the Lord\", which Weymouth follows. Both name Christ."
+   "note": "The Textus Receptus reads \"Jesus\", with P45 and P75; Sinaiticus and Vaticanus read \"the Lord\", which Weymouth follows. Both name Christ."
   },
   {
    "book": 42,
@@ -1216,7 +1216,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Jesus himself\" becomes \"He Himself\"",
-   "note": "The Textus Receptus names Jesus here; the critical text, which Weymouth follows, has only the verb, so he supplies \"He\". The referent is plain from context."
+   "note": "The Textus Receptus names Jesus here; the critical text, which Weymouth follows, has only autos (\"he himself\"). The referent is plain from context."
   },
   {
    "book": 42,
@@ -1423,7 +1423,7 @@
    "kind": "trinity",
    "weight": "minor",
    "change": "\"the Holy Ghost\" becomes \"the Spirit\"",
-   "note": "Hagion is in the Textus Receptus but not in P66, P75 or Sinaiticus; Weymouth follows the latter. The Holy Spirit is plainly meant."
+   "note": "Hagion is in the Textus Receptus but not in P75 or Sinaiticus; Weymouth follows the latter. The Holy Spirit is plainly meant."
   },
   {
    "book": 43,
@@ -1909,7 +1909,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the Lord Jesus Christ\" becomes \"the Lord Jesus\"",
-   "note": "\"Christ\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus; Weymouth follows the latter. The meaning is unchanged."
+   "note": "\"Christ\" is in the Textus Receptus but not in the Byzantine text, Sinaiticus or Vaticanus; Weymouth follows them. The meaning is unchanged."
   },
   {
    "book": 44,
@@ -2026,7 +2026,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the word of God\" becomes \"the Lord's Message\"",
-   "note": "The Textus Receptus reads \"of God\"; the critical text reads \"of the Lord\", which Weymouth follows. The meaning is unchanged."
+   "note": "The KJV's \"of God\" matches the Latin Vulgate; the Textus Receptus, the Byzantine text and the critical text read \"of the Lord\", which Weymouth follows. The meaning is unchanged."
   },
   {
    "book": 44,
@@ -2035,7 +2035,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"our Lord Jesus Christ\" becomes \"Jesus our Lord\"",
-   "note": "\"Christ\" is in Sinaiticus and the Byzantine text but not in Vaticanus; Weymouth follows the shorter reading. Faith in Jesus as Lord is unchanged."
+   "note": "\"Christ\" is in Sinaiticus, Alexandrinus and the Textus Receptus but not in Vaticanus or the Byzantine text; Weymouth follows the shorter reading. Faith in Jesus as Lord is unchanged."
   },
   {
    "book": 44,
@@ -2485,7 +2485,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Jesus Christ\" becomes \"Christ\"",
-   "note": "\"Jesus\" is in Sinaiticus and the Byzantine text but not in P46 or Vaticanus; Weymouth follows the shorter reading. The meaning is unchanged."
+   "note": "\"Jesus\" is in P46, Sinaiticus and the Byzantine text but not in Alexandrinus or Vaticanus; Weymouth follows the shorter reading. The meaning is unchanged."
   },
   {
    "book": 47,
@@ -2611,7 +2611,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"fruit of the Spirit\" becomes \"effect of the Light\"",
-   "note": "The Textus Receptus reads \"Spirit\"; P46, Sinaiticus and Vaticanus read \"light\", which Weymouth follows. \"The fruit of the Spirit\" still stands in Galatians 5:22."
+   "note": "The Textus Receptus and P46 read \"Spirit\"; Sinaiticus and Vaticanus read \"light\", which Weymouth follows. \"The fruit of the Spirit\" still stands in Galatians 5:22."
   },
   {
    "book": 49,
@@ -2665,7 +2665,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Christ Jesus\" becomes \"Christ\"",
-   "note": "\"Jesus\" is in Sinaiticus and the Byzantine text but not in Vaticanus or Codex Bezae; Weymouth follows the shorter reading. The meaning is unchanged."
+   "note": "\"Jesus\" is in Sinaiticus and the Byzantine text but not in Vaticanus or Codex Claromontanus; Weymouth follows the shorter reading. The meaning is unchanged."
   },
   {
    "book": 50,
@@ -2683,7 +2683,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "\"with you all. Amen\" becomes \"with your spirits\"; doesn't have the subscription",
-   "note": "The critical text reads \"with your spirit\", without \"Amen\"; Weymouth follows the earliest manuscripts. The subscription is a copyist's note."
+   "note": "P46, Sinaiticus and Vaticanus read \"with your spirit\"; \"Amen\" is in P46 and Sinaiticus but not in Vaticanus, which Weymouth follows. The subscription is a copyist's note."
   },
   {
    "book": 51,
@@ -2809,7 +2809,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"Amen\" and the subscription",
-   "note": "The \"Amen\" is in the Byzantine text but not in the earliest manuscripts, and the subscription is a later scribal note; Weymouth follows the earliest manuscripts."
+   "note": "The \"Amen\" is in Sinaiticus, Alexandrinus and the Byzantine text but not in Vaticanus, which Weymouth follows; the subscription is a later scribal note."
   },
   {
    "book": 53,
@@ -3043,7 +3043,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"Amen\" and the subscription",
-   "note": "The \"Amen\" is in the Byzantine text but not in the earliest manuscripts, and the subscription is a later scribal note; Weymouth follows the earliest manuscripts."
+   "note": "The \"Amen\" is in Sinaiticus and the Byzantine text but not in P87 or Alexandrinus, and the subscription is a later scribal note; Weymouth follows the shorter reading."
   },
   {
    "book": 58,
@@ -3367,7 +3367,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"Christ\" twice",
-   "note": "\"Christ\" is in the Textus Receptus and many later manuscripts but not in Sinaiticus or Alexandrinus; Weymouth follows the latter. The meaning is unchanged."
+   "note": "\"Christ\" is in the Textus Receptus and many later manuscripts but not in Sinaiticus or Ephraemi; Weymouth follows the latter. The meaning is unchanged."
   },
   {
    "book": 66,
@@ -3529,7 +3529,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"God\" as the one who wipes tears",
-   "note": "\"God\" is in the Textus Receptus and many later manuscripts but not in Sinaiticus or Alexandrinus; Weymouth follows the latter. God is plainly the subject, from verse 3."
+   "note": "\"God\" is in the Textus Receptus and Alexandrinus but not in Sinaiticus or the Byzantine text; Weymouth follows the latter. God is plainly the subject, from verse 3."
   },
   {
    "book": 66,

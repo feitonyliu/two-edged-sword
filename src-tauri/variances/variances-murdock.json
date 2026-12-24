@@ -64,7 +64,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"the commandment of God\" becomes \"the word of God\"",
-   "note": "The Textus Receptus has \"commandment\"; the Peshitta reads \"word\", as do Sinaiticus and Vaticanus. The honour clause is in verse 5, and the command meant is the fifth."
+   "note": "The Textus Receptus has \"commandment\"; the Peshitta reads \"word\", as do Vaticanus and Bezae, while Sinaiticus has \"law\". The honour clause is in verse 5, and the command meant is the fifth."
   },
   {
    "book": 40,
@@ -361,7 +361,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"Get thee behind me, Satan\"",
-   "note": "The words are in the Byzantine text and the Textus Receptus, from Matthew 4:10, but not in the Peshitta, Sinaiticus or Vaticanus; Jesus' answer from Scripture is kept."
+   "note": "The words are in the Byzantine text and the Textus Receptus but not in the Peshitta, Sinaiticus or Vaticanus; they also stand in Matthew 4:10. Jesus' answer from Scripture is kept."
   },
   {
    "book": 42,
@@ -586,7 +586,7 @@
    "kind": "trinity",
    "weight": "minor",
    "change": "\"the Holy Ghost\" becomes \"the Spirit\"",
-   "note": "\"Holy\" is in the Textus Receptus but not in the Peshitta, P66, P75 or Sinaiticus; the Holy Spirit is plainly meant."
+   "note": "\"Holy\" is in the Textus Receptus but not in the Peshitta, P75 or Sinaiticus; the Holy Spirit is plainly meant."
   },
   {
    "book": 43,
@@ -757,7 +757,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"his Son Jesus\" becomes \"his Son\"",
-   "note": "\"Jesus\" is in the Byzantine text and the Textus Receptus but not in the Peshitta, Sinaiticus, Alexandrinus or Vaticanus; the Son meant is plain."
+   "note": "\"Jesus\" is in the Byzantine text and the Textus Receptus but not in the Peshitta, Sinaiticus or Vaticanus; the Son meant is plain."
   },
   {
    "book": 44,
@@ -1027,7 +1027,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"the multitude must needs come together\"",
-   "note": "The clause is in the Byzantine text and the Textus Receptus but not in the Peshitta, Vaticanus or P74; the sense is unchanged."
+   "note": "The clause is in the Byzantine text and the Textus Receptus but not in the Peshitta or Vaticanus; the sense is unchanged."
   },
   {
    "book": 44,
@@ -1288,7 +1288,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"it pleased God\" becomes \"it pleased him\"",
-   "note": "The Textus Receptus reads \"God\"; the Peshitta, with the early Greek manuscripts, reads only \"him\" (P46 and Vaticanus lack the word). God is plainly meant."
+   "note": "The Textus Receptus, with Sinaiticus and Alexandrinus, reads \"God\"; the Peshitta reads only \"him\", and P46 and Vaticanus lack the word \"God\". God is plainly meant."
   },
   {
    "book": 48,
@@ -1297,7 +1297,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"in Christ Jesus\"",
-   "note": "The Textus Receptus reads \"in Christ Jesus\"; the Peshitta, with the early Greek manuscripts, reads nothing here. The new creation is still in Christ (2 Corinthians 5:17)."
+   "note": "The Textus Receptus, with Sinaiticus and Alexandrinus, reads \"in Christ Jesus\"; the Peshitta, with P46 and Vaticanus, doesn't have the phrase. The new creation is still in Christ (2 Corinthians 5:17)."
   },
   {
    "book": 49,
@@ -1324,7 +1324,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"the fruit of the Spirit\" becomes \"the fruits of the light\"",
-   "note": "The Textus Receptus reads \"Spirit\"; the Peshitta, with P46, Sinaiticus and Vaticanus, reads \"light\", fitting verse 8. The fruit of the Spirit is still listed in Galatians 5:22."
+   "note": "The Textus Receptus and P46 read \"Spirit\"; the Peshitta, with Sinaiticus and Vaticanus, reads \"light\", fitting verse 8. The fruit of the Spirit is still listed in Galatians 5:22."
   },
   {
    "book": 49,
@@ -1396,7 +1396,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"and the Lord Jesus Christ\" from the greeting",
-   "note": "The Textus Receptus reads \"from God our Father and the Lord Jesus Christ\"; the Peshitta, with the early Greek manuscripts, reads \"from God our Father\" alone. Christ is named in verse 1 and verse 3."
+   "note": "The Textus Receptus, with Sinaiticus, reads \"from God our Father and the Lord Jesus Christ\"; the Peshitta, with Vaticanus, reads \"from God our Father\" alone. Christ is named in verse 1 and verse 3."
   },
   {
    "book": 51,
@@ -1459,7 +1459,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"from God our Father, and the Lord Jesus Christ\"",
-   "note": "The Textus Receptus reads the full greeting; the Peshitta, with the early Greek manuscripts, reads \"Grace be with you, and peace\" alone. Both are named earlier in the verse."
+   "note": "The Textus Receptus, with Sinaiticus and Alexandrinus, reads the full greeting; the Peshitta, with Vaticanus, reads \"Grace be with you, and peace\" alone. Both are named earlier in the verse."
   },
   {
    "book": 52,
@@ -1504,7 +1504,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Lord Jesus Christ\" becomes \"the Messiah, Jesus\"",
-   "note": "The Textus Receptus reads \"the Lord Jesus Christ\"; the Peshitta, with the early Greek manuscripts, reads \"Christ Jesus\" without \"Lord\". The same person is meant."
+   "note": "Sinaiticus and the Textus Receptus read \"the Lord Jesus Christ\"; the Peshitta, with Alexandrinus, reads \"Christ Jesus\" without \"Lord\". The same person is meant."
   },
   {
    "book": 54,
@@ -1513,7 +1513,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"in Christ\" (\"I speak the truth\")",
-   "note": "The Textus Receptus reads \"I speak the truth in Christ\"; the Peshitta, with the early Greek manuscripts, reads \"I speak the truth\" alone. Paul's oath is unchanged in force."
+   "note": "The first hand of Sinaiticus and the Textus Receptus read \"I speak the truth in Christ\"; the Peshitta, with Alexandrinus, reads \"I speak the truth\" alone. Paul's oath is unchanged in force."
   },
   {
    "book": 54,
@@ -1522,7 +1522,7 @@
    "kind": "deity",
    "weight": "major",
    "change": "\"God was manifest in the flesh\" becomes \"which was revealed in the flesh\"",
-   "note": "The Peshitta reads \"which\", with Codex Bezae and the Latin; Sinaiticus reads \"who\" and the Byzantine majority and the Textus Receptus \"God\". The KJV says plainly that God came in the flesh, as John 1:1 and 1:14 teach; in both the mystery revealed is Christ."
+   "note": "The Peshitta reads \"which\", with Codex Claromontanus and the Latin; Sinaiticus reads \"who\" and the Byzantine majority and the Textus Receptus \"God\". The KJV says plainly that God came in the flesh, as John 1:1 and 1:14 teach; in both the mystery revealed is Christ."
   },
   {
    "book": 54,
@@ -1774,7 +1774,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"in Christ Jesus\" becomes \"in the Messiah\"",
-   "note": "The Textus Receptus reads \"in Christ Jesus\"; the Peshitta, with the early Greek manuscripts, reads \"in Christ\". The same person is meant."
+   "note": "Sinaiticus and the Textus Receptus read \"in Christ Jesus\"; the Peshitta, with Alexandrinus and Vaticanus, reads \"in Christ\". The same person is meant."
   },
   {
    "book": 61,
@@ -1945,7 +1945,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"the beginning and the ending\"; \"the Lord\" becomes \"the Lord God\"",
-   "note": "Revelation is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. Both agree with the early Greek manuscripts against the Textus Receptus; \"Alpha and Omega\" is kept."
+   "note": "Revelation is not in the Peshitta's canon; Murdock translates it from the later Syriac version printed with it. Both agree with Alexandrinus and most Greek manuscripts against the Textus Receptus; \"Alpha and Omega\" is kept."
   },
   {
    "book": 66,

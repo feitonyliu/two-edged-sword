@@ -4438,7 +4438,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"but he answered nothing\"",
-   "note": "The clause is in the Byzantine text and Textus Receptus but not Sinaiticus or Vaticanus; verse 5 still says he made no answer."
+   "note": "The clause is in the Textus Receptus but not in the Byzantine text, Sinaiticus or Vaticanus; verse 5 still says he made no answer."
   },
   {
    "book": 41,
@@ -5221,7 +5221,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"as I said unto you\"",
-   "note": "The phrase is in the Byzantine text and the Textus Receptus but not in P66, P75 or Vaticanus."
+   "note": "The phrase is in the Byzantine text and the Textus Receptus but not in P75, Sinaiticus or Vaticanus."
   },
   {
    "book": 43,
@@ -5626,7 +5626,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Doesn't have \"who walk not after the flesh, but after the Spirit\"",
-   "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus, and appears to echo 8:4, where it stands in all texts. The condition on \"no condemnation\" is still taught in 8:4."
+   "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus; the same words stand in 8:4. The condition on \"no condemnation\" is still taught there."
   },
   {
    "book": 45,
@@ -5869,7 +5869,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"our Lord Jesus Christ\" becomes \"the Lord Jesus\"",
-   "note": "\"Our\" and \"Christ\" are in the Textus Receptus but not in Sinaiticus or Vaticanus. Minor benediction wording."
+   "note": "\"Christ\" is in the Textus Receptus but not in Sinaiticus or Vaticanus. The KJV's \"our\" renders the Greek article. Minor benediction wording."
   },
   {
    "book": 46,
@@ -5914,7 +5914,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"our Lord Jesus Christ\" becomes \"the Lord Jesus\"",
-   "note": "\"Our\" and \"Christ\" are in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus. The same person is meant."
+   "note": "\"Our\" and \"Christ\" are in the Textus Receptus, and \"Christ\" in the Byzantine text, but neither is in Sinaiticus or Vaticanus. The same person is meant."
   },
   {
    "book": 47,
@@ -6004,7 +6004,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"fruit of the Spirit\" becomes \"the light\"",
-   "note": "The Textus Receptus reads \"Spirit\"; P46, Sinaiticus, Alexandrinus and Vaticanus read \"light\", matching 5:8. \"Fruit of the Spirit\" remains in Galatians 5:22."
+   "note": "The Textus Receptus and P46 read \"Spirit\"; Sinaiticus, Alexandrinus and Vaticanus read \"light\", matching 5:8. \"Fruit of the Spirit\" remains in Galatians 5:22."
   },
   {
    "book": 49,
@@ -6265,7 +6265,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"in Christ\" from \"I speak the truth\"",
-   "note": "\"In Christ\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Alexandrinus or others. The oath of truthfulness remains."
+   "note": "\"In Christ\" is in Sinaiticus (first hand), the Byzantine text and the Textus Receptus but not in Alexandrinus or others. The oath of truthfulness remains."
   },
   {
    "book": 54,
@@ -6499,7 +6499,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"If ye endure\" becomes a command \"Endure\"",
-   "note": "The Textus Receptus reads \"ei\" (if); the critical text reads \"eis\" (for discipline) with P46, Sinaiticus and Alexandrinus. The sense of discipline from God is kept."
+   "note": "The Textus Receptus reads \"ei\" (if); the critical text reads \"eis\" (for discipline) with P13, Sinaiticus and Alexandrinus. The sense of discipline from God is kept."
   },
   {
    "book": 58,
@@ -6634,7 +6634,7 @@
    "kind": "deity",
    "weight": "major",
    "change": "\"Jesus Christ is come in the flesh\" becomes \"this about Jesus\"",
-   "note": "The Byzantine text and Textus Receptus repeat \"Christ is come in the flesh\"; Sinaiticus, Vaticanus and Alexandrinus read only \"Jesus\". The GNB points back to verse 2, where the incarnation is still stated."
+   "note": "The Byzantine text and Textus Receptus repeat \"Christ is come in the flesh\", as does Sinaiticus with \"Lord\" for \"Christ\"; Vaticanus and Alexandrinus read only \"Jesus\". The GNB points back to verse 2, where the incarnation is still stated."
   },
   {
    "book": 62,
@@ -6742,7 +6742,7 @@
    "kind": "deity",
    "weight": "major",
    "change": "Doesn't have \"wise\"; has \"through Jesus Christ our Lord\" and \"all ages past\"",
-   "note": "These phrases are in Sinaiticus, Vaticanus, Alexandrinus and early papyri; the Byzantine text and Textus Receptus have \"wise\" and the shorter form. Both give glory to God our Saviour, here through Christ."
+   "note": "These phrases are in Sinaiticus, Vaticanus and Alexandrinus; the Byzantine text and Textus Receptus have \"wise\" and the shorter form. Both give glory to God our Saviour, here through Christ."
   },
   {
    "book": 66,
@@ -6769,7 +6769,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Jesus Christ\" becomes \"Jesus\", twice",
-   "note": "The Textus Receptus has \"Christou\" in both places; Sinaiticus, Alexandrinus and the critical text read only \"Jesus\"."
+   "note": "The Textus Receptus has \"Christou\" in both places; Sinaiticus, Ephraemi and the critical text read only \"Jesus\"."
   },
   {
    "book": 66,
@@ -6859,7 +6859,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Jesus Christ\" becomes \"Jesus\"",
-   "note": "The Textus Receptus has \"Christou\"; Sinaiticus, Alexandrinus and C read only \"Jesus\"."
+   "note": "The Textus Receptus has \"Christou\"; P47, Alexandrinus and C read only \"Jesus\"."
   },
   {
    "book": 66,
@@ -6949,7 +6949,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"God shall wipe away\" becomes \"He will wipe away\"",
-   "note": "The Textus Receptus has \"ho theos\" (God); Alexandrinus and the critical text don't. \"He\" is still God, from verse 3."
+   "note": "The Textus Receptus and Alexandrinus have \"ho theos\" (God); Sinaiticus and the critical text don't. \"He\" is still God, from verse 3."
   },
   {
    "book": 66,

@@ -1090,7 +1090,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have the name \"Jesus\"",
-   "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
+   "note": "The name is in the Textus Receptus but not in Sinaiticus, Vaticanus, other early witnesses or the Byzantine majority; the ESV follows these. The referent is still plain from context."
   },
   {
    "book": 40,
@@ -1099,7 +1099,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have the name \"Jesus\"",
-   "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
+   "note": "The name is in Sinaiticus, the Byzantine majority and the Textus Receptus but not in Vaticanus, which the ESV follows. The referent is still plain from context."
   },
   {
    "book": 40,
@@ -1135,7 +1135,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have the name \"Jesus\"",
-   "note": "The name is in the Textus Receptus and the Byzantine majority but not in Sinaiticus, Vaticanus and other early witnesses; the ESV follows the latter. The referent is still plain from context."
+   "note": "The name is in the Textus Receptus; Sinaiticus, Vaticanus, other early witnesses and the Byzantine majority have only a pronoun, as the ESV does. The referent is still plain from context."
   },
   {
    "book": 40,
@@ -2008,7 +2008,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"and both are preserved\"",
-   "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus and other early witnesses; it may have come in from Matthew 9:17, where it stands in both texts."
+   "note": "The clause is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus and other early witnesses; it also stands in Matthew 9:17."
   },
   {
    "book": 42,
@@ -2026,7 +2026,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"to Jesus\" becomes \"to the Lord\"",
-   "note": "The critical text reads kyrion (Sinaiticus, Vaticanus) where the Textus Receptus reads Iēsoun; the person meant is the same and the title Lord is kept."
+   "note": "The critical text reads kyrion (Papyrus 75, Vaticanus) where the Textus Receptus and Sinaiticus read Iēsoun; the person meant is the same and the title Lord is kept."
   },
   {
    "book": 42,
@@ -2098,7 +2098,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Jesus' feet\" becomes \"the Lord's feet\"",
-   "note": "The critical text reads kyriou (P75, Sinaiticus, Vaticanus) where the Textus Receptus reads Iēsou; the same person is meant."
+   "note": "The critical text reads kyriou (Sinaiticus, Vaticanus) where the Textus Receptus, with P75, reads Iēsou; the same person is meant."
   },
   {
    "book": 42,
@@ -2143,7 +2143,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"scribes and Pharisees, hypocrites\"",
-   "note": "The words are in the Byzantine text and the Textus Receptus but not in P75, Sinaiticus or Vaticanus; they likely come from Matthew 23:27. The woe is still addressed to the Pharisees (v. 42-43)."
+   "note": "The words are in the Byzantine text and the Textus Receptus but not in P75, Sinaiticus or Vaticanus; similar words stand in Matthew 23:27. The woe is still addressed to the Pharisees (v. 42-43)."
   },
   {
    "book": 42,
@@ -2152,7 +2152,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"the kingdom of God\" becomes \"his kingdom\"",
-   "note": "The critical text reads autou (P75, Sinaiticus, Vaticanus) where the Textus Receptus reads tou theou; \"his\" refers to the Father of verse 30, so the sense is the same."
+   "note": "The critical text reads autou (Sinaiticus, Vaticanus) where the Textus Receptus reads tou theou; \"his\" refers to the Father of verse 30, so the sense is the same."
   },
   {
    "book": 42,
@@ -2197,7 +2197,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Whole verse not in its text",
-   "note": "The verse is in Codex Bezae, Latin and Syriac witnesses and the Textus Receptus but not in P75, Sinaiticus, Vaticanus or Alexandrinus; it likely comes from Matthew 24:40, where both texts have it."
+   "note": "The verse is in Codex Bezae, Latin and Syriac witnesses and the Textus Receptus but not in P75, Sinaiticus, Vaticanus or Alexandrinus; the same saying stands in Matthew 24:40."
   },
   {
    "book": 42,
@@ -2215,7 +2215,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"when they see him\"",
-   "note": "Idontes is in Alexandrinus, the Byzantine text and the Textus Receptus but not in P75, Sinaiticus or Vaticanus; the parable's point is unchanged."
+   "note": "Idontes is in Alexandrinus, the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus or Ephraemi; the parable's point is unchanged."
   },
   {
    "book": 42,
@@ -2287,7 +2287,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"in letters of Greek, and Latin, and Hebrew\"",
-   "note": "The words are in Sinaiticus (corrected), the Byzantine text and the Textus Receptus but not in P75 or Vaticanus; John 19:20 gives the three languages in both texts."
+   "note": "The words are in Sinaiticus, the Byzantine text and the Textus Receptus but not in P75 or Vaticanus; John 19:20 gives the three languages in both texts."
   },
   {
    "book": 42,
@@ -2314,7 +2314,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"praising and\" and the closing \"Amen\"",
-   "note": "The critical text follows P75, Sinaiticus and Vaticanus; the Textus Receptus has the fuller wording found in Alexandrinus and the Byzantine text."
+   "note": "P75, Sinaiticus and Vaticanus don't have \"praising and\", and P75 and Sinaiticus don't have \"Amen\"; the Textus Receptus has the fuller wording found in Alexandrinus and the Byzantine text."
   },
   {
    "book": 43,
@@ -2521,7 +2521,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Bracketed; doesn't have \"as though he heard them not\"",
-   "note": "Part of the passage the ESV encloses in double brackets, as absent from P66, P75, Sinaiticus and Vaticanus. The closing phrase is in some later manuscripts behind the Textus Receptus but not in most copies of the passage."
+   "note": "Part of the passage the ESV encloses in double brackets, as absent from P66, P75, Sinaiticus and Vaticanus. The closing phrase is in the Byzantine text and the Textus Receptus but not in Codex Bezae."
   },
   {
    "book": 43,
@@ -2548,7 +2548,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Bracketed; doesn't have \"convicted by their own conscience\"",
-   "note": "Part of the passage the ESV encloses in double brackets, as absent from P66, P75, Sinaiticus and Vaticanus. The phrase about conscience is in the Textus Receptus and some manuscripts but not in D or most copies of the passage."
+   "note": "Part of the passage the ESV encloses in double brackets, as absent from P66, P75, Sinaiticus and Vaticanus. The phrase about conscience is in the Byzantine text and the Textus Receptus but not in D."
   },
   {
    "book": 43,
@@ -2692,7 +2692,7 @@
    "kind": "deity",
    "weight": "major",
    "change": "\"his Son Jesus\" becomes \"his servant\"",
-   "note": "Pais is rendered servant, as in 3:13, and Iēsoun is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Alexandrinus or Vaticanus."
+   "note": "Pais is rendered servant, as in 3:13, and Iēsoun is in the Byzantine text and the Textus Receptus but not in Sinaiticus or Vaticanus."
   },
   {
    "book": 44,
@@ -2944,7 +2944,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Word of the Lord Jesus\" becomes \"word of the Lord\"",
-   "note": "Iēsou is in the Textus Receptus but not in the early manuscripts or most witnesses. Both have the title Lord."
+   "note": "Iēsou is in the Byzantine text and the Textus Receptus but not in the early manuscripts. Both have the title Lord."
   },
   {
    "book": 44,
@@ -3061,7 +3061,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"our Lord\" after Christ Jesus",
-   "note": "Tō kyriō hēmōn is in the Textus Receptus but not in the early Alexandrian manuscripts. The same title closes the chapter in 6:23."
+   "note": "Tō kyriō hēmōn is in Sinaiticus, the Byzantine text and the Textus Receptus but not in P46, Alexandrinus or Vaticanus. The same title closes the chapter in 6:23."
   },
   {
    "book": 45,
@@ -3070,7 +3070,7 @@
    "kind": "salvation",
    "weight": "major",
    "change": "Doesn't have \"who walk not after the flesh, but after the Spirit\"",
-   "note": "The clause is in the Textus Receptus and later manuscripts but not in Sinaiticus or Vaticanus; it appears to come from 8:4, where every version still has it. Without it, the verse states freedom from condemnation without a condition."
+   "note": "The clause is in the Textus Receptus and later manuscripts but not in Sinaiticus or Vaticanus; the same words stand in 8:4. Without it, the verse states freedom from condemnation without a condition."
   },
   {
    "book": 45,
@@ -3097,7 +3097,7 @@
    "kind": "salvation",
    "weight": "major",
    "change": "Doesn't have second half, \"if it be of works\" clause",
-   "note": "The second half is in the Byzantine text and the Textus Receptus but not in the early Alexandrian manuscripts. The contrast of grace and works is still made in the first half and in 4:4-5."
+   "note": "The second half is in Vaticanus (in a slightly different form), the Byzantine text and the Textus Receptus but not in P46, Sinaiticus or Alexandrinus. The contrast of grace and works is still made in the first half and in 4:4-5."
   },
   {
    "book": 45,
@@ -3277,7 +3277,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"for the earth is the Lord's, and the fulness thereof\"",
-   "note": "The Textus Receptus repeats the quotation of Psalm 24:1 from 10:26; the early manuscripts do not. It still stands in 10:26."
+   "note": "The quotation of Psalm 24:1 is in the Textus Receptus here as well as in 10:26; the early manuscripts have it in 10:26 only."
   },
   {
    "book": 46,
@@ -3439,7 +3439,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"The Lord Jesus\" becomes \"Jesus\"",
-   "note": "Kyriou is in the Textus Receptus but not in the early manuscripts. Verse 5 calls him Christ Jesus the Lord."
+   "note": "Kyriou is in Sinaiticus and the Textus Receptus but not in P46, Alexandrinus or Vaticanus. The next verse calls him our Lord Jesus Christ."
   },
   {
    "book": 48,
@@ -3475,7 +3475,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"Fruit of the Spirit\" becomes \"fruit of light\"",
-   "note": "The Textus Receptus reads pneumatos; the early manuscripts read phōtos, which fits the light of 5:8. \"Fruit of the Spirit\" still stands in Galatians 5:22."
+   "note": "The Textus Receptus and P46 read pneumatos; Sinaiticus, Alexandrinus and Vaticanus read phōtos, which fits the light of 5:8. \"Fruit of the Spirit\" still stands in Galatians 5:22."
   },
   {
    "book": 49,
@@ -3565,7 +3565,7 @@
    "kind": "atonement",
    "weight": "major",
    "change": "Doesn't have \"through his blood\"",
-   "note": "The phrase is in some later manuscripts and the Textus Receptus but not in the early manuscripts or the Byzantine majority; it likely comes from Ephesians 1:7, where every version has it. Peace through his blood is still stated in 1:20."
+   "note": "The phrase is in some later manuscripts and the Textus Receptus but not in the early manuscripts or the Byzantine majority; the same words stand in Ephesians 1:7. Peace through his blood is still stated in 1:20."
   },
   {
    "book": 51,
@@ -3592,7 +3592,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Christ forgave you\" becomes \"the Lord has forgiven you\"",
-   "note": "The Textus Receptus reads Christos; the early manuscripts read kyrios. The same person is meant."
+   "note": "The Textus Receptus reads Christos; P46, Vaticanus and Alexandrinus read kyrios. The same person is meant."
   },
   {
    "book": 51,
@@ -3682,7 +3682,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"Christ\" from \"gospel of our Lord Jesus\"",
-   "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter. The title appears again in 1:12."
+   "note": "The Textus Receptus has it; the critical text, following Vaticanus, does not, and the ESV follows the latter. The title appears again in 1:12."
   },
   {
    "book": 53,
@@ -3700,7 +3700,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Day of Christ\" becomes \"day of the Lord\"",
-   "note": "The Textus Receptus reads Christou; most manuscripts, early and Byzantine, read kyriou. The reference to Christ's return is unchanged."
+   "note": "The Byzantine text and the Textus Receptus read Christou; Sinaiticus, Vaticanus and Alexandrinus read kyriou. The reference to Christ's return is unchanged."
   },
   {
    "book": 53,
@@ -3754,7 +3754,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"in Christ\" from \"I speak the truth\"",
-   "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter. The oath by Christ is kept in Romans 9:1."
+   "note": "The first hand of Sinaiticus and the Textus Receptus have it; the critical text, following Alexandrinus and others, does not, and the ESV follows the latter. The oath by Christ is kept in Romans 9:1."
   },
   {
    "book": 54,
@@ -4042,7 +4042,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"Jesus\" and closing \"Amen\"",
-   "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter."
+   "note": "Sinaiticus and the Textus Receptus have both; the critical text, following Alexandrinus and Vaticanus, does not, and the ESV follows the latter."
   },
   {
    "book": 61,
@@ -4069,7 +4069,7 @@
    "kind": "deity",
    "weight": "major",
    "change": "Doesn't have \"Christ is come in the flesh\"",
-   "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter. The confession of Christ come in the flesh is still stated in 4:2."
+   "note": "The Textus Receptus has it, as does Sinaiticus with \"Lord\" for \"Christ\"; the critical text, following Alexandrinus and Vaticanus, does not, and the ESV follows the latter. The confession of Christ come in the flesh is still stated in 4:2."
   },
   {
    "book": 62,
@@ -4095,8 +4095,8 @@
    "verse": 8,
    "kind": "trinity",
    "weight": "major",
-   "change": "Doesn't have \"in earth\" and \"in one\"",
-   "note": "Part of the Johannine Comma: the Textus Receptus reads \"in earth\" to pair with 5:7's \"in heaven\"; Greek manuscripts generally lack both."
+   "change": "Doesn't have \"in earth\"; \"agree in one\" becomes \"agree\"",
+   "note": "\"In earth\" is part of the Johannine Comma: the Textus Receptus has it to pair with 5:7's \"in heaven\"; Greek manuscripts generally lack both. \"In one\" is in all the Greek."
   },
   {
    "book": 62,
@@ -4177,7 +4177,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"wise\"; has \"through Jesus Christ our Lord\"",
-   "note": "The ESV follows P72, Sinaiticus, A, B and C, which have these phrases but not \"wise\" (as in Romans 16:27); the Byzantine majority and Textus Receptus read as the KJV. Both give glory to God our Saviour, here through Christ."
+   "note": "The ESV follows P72, Sinaiticus, A, B and C, which have \"through Jesus Christ our Lord\" but not \"wise\" (as in Romans 16:27); the Byzantine majority and Textus Receptus read as the KJV. Both give glory to God our Saviour, here through Christ."
   },
   {
    "book": 66,
@@ -4375,7 +4375,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"God\" as the one who wipes tears",
-   "note": "The Textus Receptus has it; the critical text, following early Alexandrian witnesses, does not, and the ESV follows the latter. God remains the subject from 21:3."
+   "note": "The Textus Receptus and Alexandrinus have it; the critical text, with Sinaiticus and the Byzantine text, does not, and the ESV follows the latter. God remains the subject from 21:3."
   },
   {
    "book": 66,

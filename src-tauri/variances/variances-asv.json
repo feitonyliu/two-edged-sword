@@ -937,7 +937,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Jesus\" becomes \"he\"",
-   "note": "The Textus Receptus names Jesus here; the critical text, which the ASV follows, has only the verb, so the ASV supplies \"he\". The referent is plain from context."
+   "note": "The Textus Receptus names Jesus here; the critical text, which the ASV follows, has only the pronoun \"he\". The referent is plain from context."
   },
   {
    "book": 40,
@@ -1171,7 +1171,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"even Christ\"; \"Master\" becomes \"teacher\"",
-   "note": "\"Even Christ\" is in the Textus Receptus but not in Sinaiticus or Vaticanus, probably from verse 10, where the ASV keeps \"even the Christ\"."
+   "note": "\"Even Christ\" is in the Textus Receptus but not in Sinaiticus or Vaticanus. In verse 10 the ASV has \"even the Christ\"."
   },
   {
    "book": 40,
@@ -1639,7 +1639,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Jesus\" becomes \"the Lord\"",
-   "note": "The Textus Receptus has Iēsoun; Sinaiticus and Vaticanus have Kyrion. Both refer to Christ."
+   "note": "The Textus Receptus and Sinaiticus have Iēsoun; Papyrus 75 and Vaticanus have Kyrion. Both refer to Christ."
   },
   {
    "book": 42,
@@ -2215,7 +2215,7 @@
    "kind": "salvation",
    "weight": "minor",
    "change": "\"believe not\" becomes \"keep them not\"",
-   "note": "The Textus Receptus has pisteusē (believe); Sinaiticus, Vaticanus and most manuscripts have phylaxē (keep). Belief is still the subject of verse 46."
+   "note": "The Byzantine text and the Textus Receptus have pisteusē (believe); P66, Sinaiticus and Vaticanus have phylaxē (keep). Belief is still the subject of verse 46."
   },
   {
    "book": 43,
@@ -2593,7 +2593,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the word of God\" becomes \"the word of the Lord\"",
-   "note": "The KJV's \"of God\" follows some printed editions; most Greek manuscripts, with Sinaiticus and Vaticanus, have tou kyriou."
+   "note": "The KJV's \"of God\" matches the Latin Vulgate; most Greek manuscripts, with Sinaiticus and Vaticanus, have tou kyriou."
   },
   {
    "book": 44,
@@ -3025,7 +3025,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Lord Jesus\" becomes \"Jesus\"",
-   "note": "\"Lord\" is in the Textus Receptus; the early manuscripts lack it."
+   "note": "\"Lord\" is in Sinaiticus and the Textus Receptus; P46, Alexandrinus and Vaticanus lack it."
   },
   {
    "book": 48,
@@ -3061,7 +3061,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"Fruit of the Spirit\" becomes \"fruit of the light\"",
-   "note": "The Textus Receptus reads \"Spirit\"; P46, Sinaiticus, Alexandrinus and Vaticanus read \"light\", which fits 5:8. The fruit of the Spirit is still named in Galatians 5:22."
+   "note": "The Textus Receptus and P46 read \"Spirit\"; Sinaiticus, Alexandrinus and Vaticanus read \"light\", which fits 5:8. The fruit of the Spirit is still named in Galatians 5:22."
   },
   {
    "book": 49,
@@ -3331,7 +3331,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Lord Jesus Christ\" becomes \"Christ Jesus\"",
-   "note": "\"Lord\" is in the Textus Receptus but not in the early manuscripts."
+   "note": "\"Lord\" is in Sinaiticus, the Byzantine text and the Textus Receptus but not in Alexandrinus."
   },
   {
    "book": 54,
@@ -3340,7 +3340,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"in Christ\" from \"I speak the truth\"",
-   "note": "\"In Christ\" is in the Byzantine text and Textus Receptus but not in Sinaiticus, Alexandrinus and other early witnesses."
+   "note": "\"In Christ\" is in Sinaiticus (first hand), the Byzantine text and the Textus Receptus but not in Alexandrinus and other early witnesses."
   },
   {
    "book": 54,
@@ -3745,7 +3745,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"Christ\" twice",
-   "note": "\"Christ\" is in the Textus Receptus in both places but not in the early manuscripts."
+   "note": "\"Christ\" is in the Textus Receptus in both places but not in Sinaiticus or Ephraemi; Alexandrinus has it only the first time."
   },
   {
    "book": 66,

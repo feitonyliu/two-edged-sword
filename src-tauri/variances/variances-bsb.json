@@ -1099,7 +1099,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Jesus the Christ\" becomes \"the Christ\"",
-   "note": "The Byzantine majority, the Textus Receptus and the first hand of Sinaiticus have \"Jesus the Christ\"; Vaticanus and a corrector of Sinaiticus have \"the Christ\". He is still identified as the Christ."
+   "note": "The Byzantine majority and the Textus Receptus have \"Jesus the Christ\"; Sinaiticus and Vaticanus have \"the Christ\". He is still identified as the Christ."
   },
   {
    "book": 40,
@@ -1558,7 +1558,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "Names \"Semei… Joseph… Juda\" become \"Semein… Josech… Joda\"",
-   "note": "The critical text follows Papyrus 75, Sinaiticus and Vaticanus for the spellings; the Textus Receptus has Semei, Joseph and Juda."
+   "note": "The critical text follows Papyrus 4, Sinaiticus and Vaticanus for the spellings; the Textus Receptus has Semei, Joseph and Juda."
   },
   {
    "book": 42,
@@ -1630,7 +1630,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"to Jesus\" becomes \"to ask the Lord\"",
-   "note": "The Textus Receptus reads \"Jesus\"; Sinaiticus, Vaticanus and others read \"the Lord\". Only the way he is named differs."
+   "note": "The Textus Receptus and Sinaiticus read \"Jesus\"; Papyrus 75 and Vaticanus read \"the Lord\". Only the way he is named differs."
   },
   {
    "book": 42,
@@ -1666,7 +1666,7 @@
    "kind": "salvation",
    "weight": "major",
    "change": "Doesn't have \"the Son of man is not come to destroy men's lives\"",
-   "note": "The sentence is in some later manuscripts and the Textus Receptus but not in Papyrus 75, Sinaiticus, Vaticanus or the Byzantine majority. The same purpose is stated in Luke 19:10."
+   "note": "The sentence is in the Byzantine text and the Textus Receptus but not in Papyrus 75, Sinaiticus or Vaticanus. The same purpose is stated in Luke 19:10."
   },
   {
    "book": 42,
@@ -1882,7 +1882,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"and blessing\" and the closing \"Amen\"",
-   "note": "The Textus Receptus has \"praising and blessing\" and \"Amen\"; the earliest manuscripts have one verb and no \"Amen\"."
+   "note": "The Textus Receptus has \"praising and blessing\" and \"Amen\"; Papyrus 75, Sinaiticus and Vaticanus have one verb, and Papyrus 75 and Sinaiticus have no \"Amen\"."
   },
   {
    "book": 43,
@@ -1981,7 +1981,7 @@
    "kind": "trinity",
    "weight": "minor",
    "change": "\"the Holy Ghost was not yet given\" becomes \"the Spirit\"",
-   "note": "The Textus Receptus reads \"Holy Spirit\"; Papyrus 66, Sinaiticus and others read \"Spirit\". The same Spirit is meant."
+   "note": "The Textus Receptus reads \"Holy Spirit\"; Papyrus 75, Sinaiticus and others read \"Spirit\". The same Spirit is meant."
   },
   {
    "book": 43,
@@ -2053,7 +2053,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"as I said unto you\"",
-   "note": "The words are in Alexandrinus, the Byzantine text and the Textus Receptus but not in Papyrus 66, Papyrus 75, Sinaiticus or Vaticanus."
+   "note": "The words are in Alexandrinus, the Byzantine text and the Textus Receptus but not in Papyrus 75, Sinaiticus or Vaticanus."
   },
   {
    "book": 43,
@@ -2080,7 +2080,7 @@
    "kind": "salvation",
    "weight": "minor",
    "change": "\"believe not\" becomes \"does not keep them\"",
-   "note": "The Textus Receptus reads \"believe not\"; Papyrus 66, Sinaiticus, Vaticanus and the Byzantine majority read \"keep not\". Verses 44-46 still centre on believing."
+   "note": "The Byzantine majority and the Textus Receptus read \"believe not\"; Papyrus 66, Sinaiticus and Vaticanus read \"keep not\". Verses 44-46 still centre on believing."
   },
   {
    "book": 43,
@@ -2098,7 +2098,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "The second \"body of Jesus\" becomes \"His body\"",
-   "note": "The Textus Receptus reads \"of Jesus\"; Sinaiticus, Vaticanus and others read \"his\". The referent is plain."
+   "note": "The Textus Receptus reads \"of Jesus\"; Papyrus 66 and Vaticanus read \"his\". The referent is plain."
   },
   {
    "book": 43,
@@ -2548,7 +2548,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"gospel of Christ\" becomes \"the gospel\"",
-   "note": "\"Of Christ\" is in the Byzantine text and the Textus Receptus but not in Papyrus 46, Sinaiticus, Vaticanus and other early witnesses. The gospel is \"concerning his Son\" in verse 3."
+   "note": "\"Of Christ\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus, Vaticanus, Alexandrinus and other early witnesses. The gospel is \"concerning his Son\" in verse 3."
   },
   {
    "book": 45,
@@ -3079,7 +3079,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"fearing God\" becomes \"fear of the Lord\"",
-   "note": "The Textus Receptus reads \"God\"; Papyrus 46, Sinaiticus, Vaticanus and Alexandrinus read \"the Lord\"."
+   "note": "The Textus Receptus and Papyrus 46 read \"God\"; Sinaiticus, Vaticanus and Alexandrinus read \"the Lord\"."
   },
   {
    "book": 51,
@@ -3187,7 +3187,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have closing \"Amen\" and the subscription",
-   "note": "The \"Amen\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus (original), Vaticanus or Alexandrinus. The subscription is a later scribal note in the Textus Receptus, not part of the letter in any early manuscript."
+   "note": "The \"Amen\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus (original) or Vaticanus. The subscription is a later scribal note in the Textus Receptus, not part of the letter in any early manuscript."
   },
   {
    "book": 54,
@@ -3538,7 +3538,7 @@
    "kind": "deity",
    "weight": "major",
    "change": "Doesn't have \"Christ is come in the flesh\"",
-   "note": "The words are in Sinaiticus, the Byzantine majority and the Textus Receptus but not in Vaticanus or Alexandrinus. The full confession stands in verse 2."
+   "note": "The words are in Sinaiticus (with \"Lord\" for \"Christ\"), the Byzantine majority and the Textus Receptus but not in Vaticanus or Alexandrinus. The full confession stands in verse 2."
   },
   {
    "book": 62,
@@ -3555,8 +3555,8 @@
    "verse": 8,
    "kind": "trinity",
    "weight": "minor",
-   "change": "Doesn't have \"in earth\" and \"in one\"",
-   "note": "The words belong with the heavenly witnesses of verse 7 and are in the same manuscripts; without it the three witnesses are the Spirit, the water and the blood."
+   "change": "Doesn't have \"in earth\"; \"agree in one\" becomes \"are in agreement\"",
+   "note": "\"In earth\" belongs with the heavenly witnesses of verse 7 and is in the same manuscripts; \"in one\" is in all the Greek. The three witnesses are still the Spirit, the water and the blood."
   },
   {
    "book": 62,
@@ -3637,7 +3637,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"wise\"; has \"through Jesus Christ our Lord\"",
-   "note": "The critical text, from Papyrus 72, Sinaiticus, Vaticanus and Alexandrinus, has \"through Jesus Christ our Lord\" and \"before all time\" but not \"wise\", which is also in Romans 16:27."
+   "note": "The critical text, from Sinaiticus, Vaticanus and Alexandrinus, has \"through Jesus Christ our Lord\" and \"before all time\" but not \"wise\", which is also in Romans 16:27."
   },
   {
    "book": 66,
@@ -3664,7 +3664,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"Christ\" twice after \"Jesus\"",
-   "note": "\"Christ\" (both times) is in the Byzantine text and the Textus Receptus but not in Sinaiticus or Alexandrinus."
+   "note": "\"Christ\" (both times) is in the Byzantine text and the Textus Receptus but not in Sinaiticus or Ephraemi; Alexandrinus has it only the first time."
   },
   {
    "book": 66,
@@ -3835,7 +3835,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"God\" as the one who wipes away tears",
-   "note": "\"God\" is in the Byzantine text and the Textus Receptus but not in Alexandrinus. God is the subject of verse 3."
+   "note": "\"God\" is in the Textus Receptus and Alexandrinus but not in Sinaiticus or the Byzantine text. God is the subject of verse 3."
   },
   {
    "book": 66,
@@ -3844,7 +3844,7 @@
    "kind": "salvation",
    "weight": "minor",
    "change": "Doesn't have \"of them which are saved\" and \"honour\"",
-   "note": "Both are in a few late manuscripts and the Textus Receptus but not in Sinaiticus, Alexandrinus or the Byzantine majority."
+   "note": "\"Of them which are saved\" is in a few late manuscripts and the Textus Receptus; \"honour\" is also in the Byzantine text. Sinaiticus and Alexandrinus have neither."
   },
   {
    "book": 66,

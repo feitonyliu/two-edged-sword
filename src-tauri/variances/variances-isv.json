@@ -3016,7 +3016,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "\"Jesus\" becomes \"He\"",
-   "note": "The name is in the Textus Receptus but not in Sinaiticus, Vaticanus and some other early witnesses; the referent is plain."
+   "note": "The name is in the Textus Receptus but not in P66, P75 or Vaticanus; the referent is plain."
   },
   {
    "book": 43,
@@ -3205,7 +3205,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"in the world\"; \"thy name\" made \"the authority\"",
-   "note": "'In the world' is in the Textus Receptus but not in the earliest manuscripts, and they read 'your name which you gave me'; the ISV renders 'name' as 'authority'."
+   "note": "'In the world' is in the Textus Receptus but not in the earliest manuscripts, and Papyrus 66 and Vaticanus read 'your name which you gave me'; the ISV renders 'name' as 'authority'."
   },
   {
    "book": 43,
@@ -3502,7 +3502,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "Doesn't have \"Christ\" from \"our Lord Jesus Christ\"",
-   "note": "'Christ' is in the Textus Receptus and most manuscripts but not in Vaticanus and a few others, which the ISV follows."
+   "note": "'Christ' is in Sinaiticus, Alexandrinus and the Textus Receptus but not in Vaticanus or the Byzantine text; the ISV follows the latter."
   },
   {
    "book": 44,
@@ -3772,7 +3772,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"for the earth is the Lord's, and the fulness thereof\"",
-   "note": "The quotation is repeated from verse 26 in the Textus Receptus and later manuscripts but not in the early ones; it is still in verse 26."
+   "note": "The quotation of Psalm 24:1 is in the Textus Receptus and later manuscripts here as well as in verse 26; the early ones have it in verse 26 only."
   },
   {
    "book": 46,
@@ -3970,7 +3970,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"fruit of the Spirit\" becomes \"fruit that the light produces\"",
-   "note": "The Textus Receptus reads \"Spirit\", likely from Galatians 5:22; the critical text, following early papyri and Alexandrian witnesses, reads \"light\", which fits 5:8. The fruit of the Spirit is still named in Galatians 5:22."
+   "note": "The Textus Receptus and P46 read \"Spirit\"; the critical text, following P49, Sinaiticus and Vaticanus, reads \"light\", which fits 5:8. The fruit of the Spirit is still named in Galatians 5:22."
   },
   {
    "book": 49,
@@ -4186,7 +4186,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Lord Jesus Christ\" becomes \"the Messiah Jesus\"",
-   "note": "The Textus Receptus reads \"Lord Jesus Christ\"; the critical text, with early witnesses, reads \"Christ Jesus\". The next verse calls him our Lord."
+   "note": "Sinaiticus and the Textus Receptus read \"Lord Jesus Christ\"; the critical text, with Alexandrinus, reads \"Christ Jesus\". The next verse calls him our Lord."
   },
   {
    "book": 54,
@@ -4195,7 +4195,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"in Christ\" from \"I speak the truth\"",
-   "note": "\"In Christ\" is in the Byzantine text and the Textus Receptus but not in Sinaiticus and other early witnesses. Paul's oath of truthfulness is otherwise kept."
+   "note": "\"In Christ\" is in Sinaiticus (first hand), the Byzantine text and the Textus Receptus but not in Alexandrinus and other early witnesses. Paul's oath of truthfulness is otherwise kept."
   },
   {
    "book": 54,
@@ -4384,7 +4384,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"in heaven\"; \"me in my bonds\" becomes \"the prisoners\"",
-   "note": "The Textus Receptus reads \"my bonds\" and \"in heaven\"; the critical text, with early witnesses, reads \"the prisoners\" and lacks \"in heaven\". The better, lasting possession is kept."
+   "note": "The Textus Receptus reads \"my bonds\" (as Sinaiticus does) and \"in heaven\"; the critical text, with Papyrus 13 and Alexandrinus, reads \"the prisoners\" and lacks \"in heaven\". The better, lasting possession is kept."
   },
   {
    "book": 58,
@@ -4465,7 +4465,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"Jesus\" and the closing \"Amen\"",
-   "note": "\"Jesus\" and \"Amen\" are in the Textus Receptus but not in the early witnesses the critical text follows. The benediction is otherwise kept."
+   "note": "\"Jesus\" and \"Amen\" are in Sinaiticus and the Textus Receptus but not in Alexandrinus or Vaticanus, which the critical text follows. The benediction is otherwise kept."
   },
   {
    "book": 61,
@@ -4501,7 +4501,7 @@
    "kind": "deity",
    "weight": "major",
    "change": "Doesn't have \"Christ is come in the flesh\"; reads \"acknowledge Jesus\"",
-   "note": "The Textus Receptus repeats the confession of 4:2; the critical text, following Sinaiticus, Alexandrinus and Vaticanus, reads only \"confesses not Jesus\". The incarnation is still confessed in 4:2."
+   "note": "The Textus Receptus repeats the confession of 4:2, as does Sinaiticus with \"Lord\" for \"Christ\"; the critical text, following Alexandrinus and Vaticanus, reads only \"confesses not Jesus\". The incarnation is still confessed in 4:2."
   },
   {
    "book": 62,
@@ -4537,7 +4537,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"that ye may believe on the name of the Son\"",
-   "note": "The Textus Receptus has the closing clause; the critical text, following Sinaiticus, Vaticanus and others, lacks it and has \"to you who believe\" earlier. Belief in the Son's name is still stated."
+   "note": "The Textus Receptus has the closing clause; the critical text, following Sinaiticus, Vaticanus and others, lacks it and has \"to you who believe\" after \"that ye may know\". Belief in the Son's name is still stated."
   },
   {
    "book": 62,
@@ -4564,7 +4564,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the Lord Jesus Christ\" becomes \"Jesus the Messiah\"",
-   "note": "The Textus Receptus reads \"the Lord Jesus Christ\"; the critical text, with early witnesses, lacks \"Lord\". It also reads \"with us\" for \"with you\"."
+   "note": "The Textus Receptus reads \"the Lord Jesus Christ\"; the critical text, with Alexandrinus and Vaticanus, lacks \"Lord\". It also reads \"with us\" for \"with you\"."
   },
   {
    "book": 63,
@@ -4771,7 +4771,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"God shall wipe away\" becomes \"He will wipe\"",
-   "note": "\"God\" is in the Textus Receptus but not in the early witnesses the critical text follows. The subject is plain from 21:3."
+   "note": "\"God\" is in the Textus Receptus and Alexandrinus but not in Sinaiticus, the Byzantine text or the critical text. The subject is plain from 21:3."
   },
   {
    "book": 66,

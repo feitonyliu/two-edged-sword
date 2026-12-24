@@ -1270,7 +1270,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Lord\" becomes \"Rabboni\"",
-   "note": "The Vulgate reads Rabboni, as do Sinaiticus and Vaticanus (Rabbouni, \"my Master\"); the Textus Receptus has Kyrie (Lord)."
+   "note": "The Vulgate reads Rabboni. The Textus Receptus has the same word (Rabbouni, \"my Master\"), as do Sinaiticus and Vaticanus; the KJV renders it \"Lord\"."
   },
   {
    "book": 41,
@@ -1630,7 +1630,7 @@
    "kind": "trinity",
    "weight": "minor",
    "change": "\"the Holy Ghost was not yet given\" becomes \"the Spirit\"",
-   "note": "The Vulgate reads Spiritus without Sanctus, as do Sinaiticus, P75 and the first hand of P66. The Textus Receptus and Vaticanus have \"Holy\". The Spirit meant is the same."
+   "note": "The Vulgate reads Spiritus without Sanctus, as do Sinaiticus and P75. The Textus Receptus, the first hand of P66 and Vaticanus have \"Holy\". The Spirit meant is the same."
   },
   {
    "book": 43,
@@ -2350,7 +2350,7 @@
    "kind": "judgment",
    "weight": "minor",
    "change": "\"We shall not all sleep\" becomes \"We shall all indeed rise again\"",
-   "note": "The Vulgate reads omnes quidem resurgemus, sed non omnes immutabimur, from a Greek variant (in Bezae); the Textus Receptus and most manuscripts have \"we shall not all sleep, but we shall all be changed\". Both teach the resurrection and transformation at the last trumpet."
+   "note": "The Vulgate reads omnes quidem resurgemus, sed non omnes immutabimur, from a Greek variant (in Claromontanus); the Textus Receptus and most manuscripts have \"we shall not all sleep, but we shall all be changed\". Both teach the resurrection and transformation at the last trumpet."
   },
   {
    "book": 46,
@@ -2710,7 +2710,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"the Lord is faithful\" becomes \"God is faithful\"",
-   "note": "The Vulgate reads Deus, as do a few Greek manuscripts (Alexandrinus, Bezae); the Textus Receptus and most have ho kyrios (the Lord), which in Paul usually means Christ."
+   "note": "The Vulgate reads Deus, as do a few Greek manuscripts (Alexandrinus, Claromontanus); the Textus Receptus and most have ho kyrios (the Lord), which in Paul usually means Christ."
   },
   {
    "book": 53,
@@ -2935,7 +2935,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"me in my bonds\" becomes \"them in bands\"; doesn't have \"in heaven\"",
-   "note": "The Vulgate reads vinctis (the prisoners), as do Alexandrinus and Bezae (desmiois), and lacks \"in heaven\" with P46, Sinaiticus and others; the Textus Receptus has desmois mou and en ouranois."
+   "note": "The Vulgate reads vinctis (the prisoners), as do Alexandrinus and Claromontanus (desmiois), and lacks \"in heaven\" with P46, Sinaiticus and others; the Textus Receptus has desmois mou and en ouranois."
   },
   {
    "book": 58,
@@ -3187,7 +3187,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Jesus Christ\" becomes \"Christ Jesus\", then just \"Jesus\"",
-   "note": "The Vulgate reads in Christo Jesu and testimonium Jesu; the early Greek manuscripts have only Iesou in both places, while the Textus Receptus has \"Jesus Christ\" twice."
+   "note": "The Vulgate reads in Christo Jesu and testimonium Jesu; Sinaiticus and Ephraemi have only Iesou in both places, while the Textus Receptus has \"Jesus Christ\" twice."
   },
   {
    "book": 66,
@@ -3295,7 +3295,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Fear God\" becomes \"Fear the Lord\"",
-   "note": "The Vulgate reads Timete Dominum (the Lord); the Greek manuscripts generally, and the Textus Receptus, have ton theon (God). The same divine person is meant; only the title differs."
+   "note": "The Vulgate reads Timete Dominum (the Lord), and the Byzantine text also has \"the Lord\"; the early Greek manuscripts, and the Textus Receptus, have ton theon (God). The same divine person is meant; only the title differs."
   },
   {
    "book": 66,

@@ -37,7 +37,7 @@
    "kind": "omission",
    "weight": "major",
    "change": "Doesn't have the doxology \"For thine is the kingdom… for ever\"",
-   "note": "The Rheims follows the Vulgate, which ends the prayer \"deliver us from evil. Amen.\", as do Sinaiticus and Vaticanus; the doxology is in the Byzantine text and the Textus Receptus."
+   "note": "The Rheims follows the Vulgate, which ends the prayer \"deliver us from evil. Amen.\" Sinaiticus and Vaticanus also end at \"evil\", without \"Amen\"; the doxology is in the Byzantine text and the Textus Receptus."
   },
   {
    "book": 40,
@@ -325,7 +325,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Lord\" becomes \"Rabboni\"",
-   "note": "The Rheims follows the Vulgate's Rabboni, as do Sinaiticus and Vaticanus (Rabbouni, \"my Master\"); the Textus Receptus has Kyrie (Lord)."
+   "note": "The Rheims follows the Vulgate's Rabboni. The Textus Receptus has the same word (Rabbouni, \"my Master\"), as do Sinaiticus and Vaticanus; the KJV renders it \"Lord\"."
   },
   {
    "book": 41,
@@ -784,7 +784,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"son of Jonas\" becomes \"Simon of John\"",
-   "note": "The Rheims follows the Vulgate (Simon Joannis), as Sinaiticus and Vaticanus read Ioannou; the Textus Receptus has Iona. The man meant is the same."
+   "note": "The Rheims follows the Vulgate (Simon Joannis), as Vaticanus and Sinaiticus (corrected) read Ioannou; the Textus Receptus has Iona. The man meant is the same."
   },
   {
    "book": 43,
@@ -1684,7 +1684,7 @@
    "kind": "omission",
    "weight": "minor",
    "change": "Doesn't have \"in Christ\" from \"I speak the truth\"",
-   "note": "\"In Christ\" is in the Textus Receptus but not in the Vulgate, which the Rheims follows, or in the first hand of Sinaiticus and Alexandrinus."
+   "note": "\"In Christ\" is in the first hand of Sinaiticus and the Textus Receptus but not in the Vulgate, which the Rheims follows, or in Alexandrinus."
   },
   {
    "book": 54,
@@ -1864,7 +1864,7 @@
    "kind": "other",
    "weight": "minor",
    "change": "\"me in my bonds\" becomes \"them in bonds\"; doesn't have \"in heaven\"",
-   "note": "The Rheims follows the Vulgate's vinctis (the prisoners), as do Alexandrinus and Bezae, and lacks \"in heaven\" with P46 and Sinaiticus; the Textus Receptus has desmois mou and en ouranois."
+   "note": "The Rheims follows the Vulgate's vinctis (the prisoners), as do Alexandrinus and Claromontanus, and lacks \"in heaven\" with P46 and Sinaiticus; the Textus Receptus has desmois mou and en ouranois."
   },
   {
    "book": 58,
@@ -2089,7 +2089,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Jesus Christ\" becomes \"Christ Jesus\", then just \"Jesus\"",
-   "note": "The Rheims follows the Vulgate's in Christo Jesu and testimonium Jesu; the early Greek manuscripts have only Iesou in both places, the Textus Receptus \"Jesus Christ\" twice."
+   "note": "The Rheims follows the Vulgate's in Christo Jesu and testimonium Jesu; Sinaiticus and Ephraemi have only Iesou in both places, the Textus Receptus \"Jesus Christ\" twice."
   },
   {
    "book": 66,
@@ -2143,7 +2143,7 @@
    "kind": "deity",
    "weight": "minor",
    "change": "\"Fear God\" becomes \"Fear our Lord\"",
-   "note": "The Rheims follows the Vulgate's Timete Dominum; the Greek manuscripts generally, and the Textus Receptus, have ton theon (God). Only the title differs."
+   "note": "The Rheims follows the Vulgate's Timete Dominum, and the Byzantine text also has \"the Lord\"; the early Greek manuscripts, and the Textus Receptus, have ton theon (God). Only the title differs."
   },
   {
    "book": 66,
