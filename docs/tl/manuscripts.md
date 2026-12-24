@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Mga salin at manuskrito
 
@@ -10,7 +10,7 @@
 
 ## Mga pagkakaiba sa KJV
 
-Kapag isang talata bawat linya (**Talata**, sa tabi ng **Parapo** sa reader), minamarkahan ng **≠** sa tabi ng isang talata kung saan naiiba ang kahulugan ng salin sa KJV, gaya ng isang parirala na inalis o isang pangalan ng Diyos na binago. Minamarkahan ng malabong ≠ ang maliit na pagkakaiba. Nakatago ang ≠ sa focus mode.
+Kapag isang talata bawat linya (**Talata**, sa tabi ng **Parapo** sa reader), minamarkahan ng **≠** sa tabi ng isang talata kung saan naiiba ang kahulugan ng salin sa KJV, gaya ng isang parirala na wala rito o ibang pangalan ng Diyos. Minamarkahan ng malabong ≠ ang maliit na pagkakaiba. Nakatago ang ≠ sa focus mode.
 
 I-click ito para makita ang dalawang pagbasa, kung ano ang nagbago, at kung bakit (karaniwan ay kung aling mga manuskrito ang sinusunod ng bawat isa).
 

@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Prijevodi i rukopisi
 
@@ -10,7 +10,7 @@
 
 ## Razlike u odnosu na KJV
 
-Kad su reci jedan po retku (**Redak**, pokraj **Odlomak** u čitaču), **≠** pokraj retka označava gdje se prijevod po značenju razlikuje od KJV-a, primjerice izostavljen izraz ili promijenjeno Božje ime. Blijedi ≠ označava manju razliku. U načinu fokusa ≠ je skriven.
+Kad su reci jedan po retku (**Redak**, pokraj **Odlomak** u čitaču), **≠** pokraj retka označava gdje se prijevod po značenju razlikuje od KJV-a, primjerice izraz kojega u njemu nema ili drukčije Božje ime. Blijedi ≠ označava manju razliku. U načinu fokusa ≠ je skriven.
 
 Klikni ga da vidiš oba čitanja, što se promijenilo i zašto (obično koje rukopise svaki slijedi).
 

@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Übersetzungen und Handschriften
 
@@ -10,7 +10,7 @@
 
 ## Unterschiede zur KJV
 
-Bei einem Vers pro Zeile (**Vers**, neben **Absatz** im Lesebereich) kennzeichnet ein **≠** neben einem Vers, wo die Übersetzung im Sinn von der KJV abweicht, etwa eine ausgelassene Wendung oder ein geänderter Gottesname. Ein blasses ≠ kennzeichnet einen geringfügigen Unterschied. Im Fokusmodus ist das ≠ ausgeblendet.
+Bei einem Vers pro Zeile (**Vers**, neben **Absatz** im Lesebereich) kennzeichnet ein **≠** neben einem Vers, wo die Übersetzung im Sinn von der KJV abweicht, etwa eine Wendung, die sie nicht hat, oder ein anderer Gottesname. Ein blasses ≠ kennzeichnet einen geringfügigen Unterschied. Im Fokusmodus ist das ≠ ausgeblendet.
 
 Klicken Sie darauf, um beide Lesarten zu sehen, was sich geändert hat und warum (meist, welchen Handschriften jede folgt).
 

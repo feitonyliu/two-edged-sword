@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Þýðingar og handrit
 
@@ -10,7 +10,7 @@
 
 ## Frávik frá KJV
 
-Þegar versin eru eitt í línu (**Vers**, við hlið **Málsgrein** í lesaranum) merkir **≠** við hlið vers hvar þýðingin víkur að merkingu frá KJV, til dæmis þar sem orðasambandi er sleppt eða nafni Guðs er breytt. Dauft ≠ merkir minni háttar mun. ≠ er falið í einbeitingarham.
+Þegar versin eru eitt í línu (**Vers**, við hlið **Málsgrein** í lesaranum) merkir **≠** við hlið vers hvar þýðingin víkur að merkingu frá KJV, til dæmis orðasamband sem hún hefur ekki eða annað nafn Guðs. Dauft ≠ merkir minni háttar mun. ≠ er falið í einbeitingarham.
 
 Smelltu á það til að sjá báða leshættina, hverju var breytt og hvers vegna (oftast hvaða handritum hvor fylgir).
 

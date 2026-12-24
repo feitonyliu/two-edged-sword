@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Fordítások és kéziratok
 
@@ -10,7 +10,7 @@
 
 ## Eltérések a KJV-től
 
-Ha soronként egy igét mutat (**Ige**, az olvasóban a **Bekezdés** mellett), az ige melletti **≠** jelzi, hol tér el a fordítás jelentésében a KJV-től, például egy kihagyott kifejezésnél vagy Isten megváltoztatott nevénél. A halvány ≠ kisebb eltérést jelez. Fókusz módban a ≠ rejtve van.
+Ha soronként egy igét mutat (**Ige**, az olvasóban a **Bekezdés** mellett), az ige melletti **≠** jelzi, hol tér el a fordítás jelentésében a KJV-től, például egy olyan kifejezésnél, amely nincs benne, vagy Isten egy másik nevénél. A halvány ≠ kisebb eltérést jelez. Fókusz módban a ≠ rejtve van.
 
 Kattintson rá, hogy lássa mindkét olvasatot, mi változott, és miért (általában az, hogy melyik kéziratokat követi az egyes fordítás).
 

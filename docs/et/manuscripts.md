@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Tõlked ja käsikirjad
 
@@ -10,7 +10,7 @@
 
 ## Erinevused KJV-st
 
-Kui salmid on üks rea kohta (lugejas **Salm**, nupu **Lõik** kõrval), märgib salmi kõrval olev **≠** kohta, kus tõlge erineb tähenduselt KJV-st, näiteks välja jäetud fraas või muudetud Jumala nimi. Kahvatu ≠ märgib väikest erinevust. Fookusrežiimis on ≠ peidetud.
+Kui salmid on üks rea kohta (lugejas **Salm**, nupu **Lõik** kõrval), märgib salmi kõrval olev **≠** kohta, kus tõlge erineb tähenduselt KJV-st, näiteks fraas, mida selles ei ole, või teistsugune Jumala nimi. Kahvatu ≠ märgib väikest erinevust. Fookusrežiimis on ≠ peidetud.
 
 Klõpsa sellel, et näha mõlemat lugemisviisi, mis muutus ja miks (tavaliselt see, milliseid käsikirju kumbki järgib).
 

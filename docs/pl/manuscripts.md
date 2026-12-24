@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Przekłady i rękopisy
 
@@ -10,7 +10,7 @@
 
 ## Różnice względem KJV
 
-Gdy wersety są wyświetlane po jednym w wierszu (**Werset**, obok **Akapit** w czytniku), znak **≠** przy wersecie oznacza, że przekład różni się znaczeniem od KJV, np. pomija frazę lub zmienia imię Boże. Blady znak ≠ oznacza drobną różnicę. W trybie skupienia znak ≠ jest ukryty.
+Gdy wersety są wyświetlane po jednym w wierszu (**Werset**, obok **Akapit** w czytniku), znak **≠** przy wersecie oznacza, że przekład różni się znaczeniem od KJV, np. nie ma jakiejś frazy lub ma inne imię Boże. Blady znak ≠ oznacza drobną różnicę. W trybie skupienia znak ≠ jest ukryty.
 
 Kliknij go, aby zobaczyć oba brzmienia, co się zmieniło i dlaczego (zwykle za którymi rękopisami idzie każdy z przekładów).
 

@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Bản dịch và bản chép tay
 
@@ -10,7 +10,7 @@
 
 ## Khác biệt so với bản KJV
 
-Khi hiển thị mỗi câu một dòng (**Câu**, bên cạnh **Đoạn văn** trong trình đọc), dấu **≠** bên cạnh một câu đánh dấu chỗ bản dịch khác về ý nghĩa so với bản KJV, chẳng hạn một cụm từ bị lược bỏ hoặc một danh xưng của Đức Chúa Trời bị thay đổi. Dấu ≠ mờ đánh dấu một khác biệt nhỏ. Dấu ≠ bị ẩn trong chế độ tập trung.
+Khi hiển thị mỗi câu một dòng (**Câu**, bên cạnh **Đoạn văn** trong trình đọc), dấu **≠** bên cạnh một câu đánh dấu chỗ bản dịch khác về ý nghĩa so với bản KJV, chẳng hạn một cụm từ mà bản dịch không có hoặc một danh xưng khác của Đức Chúa Trời. Dấu ≠ mờ đánh dấu một khác biệt nhỏ. Dấu ≠ bị ẩn trong chế độ tập trung.
 
 Bấm vào dấu đó để xem cả hai cách đọc, điều gì đã thay đổi, và vì sao (thường là mỗi bản theo những bản chép tay nào).
 

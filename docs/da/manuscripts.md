@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Oversættelser og håndskrifter
 
@@ -10,7 +10,7 @@
 
 ## Forskelle fra KJV
 
-Med ét vers pr. linje (**Vers**, ved siden af **Afsnit** i læseren) markerer et **≠** ved et vers, hvor oversættelsen afviger i betydning fra KJV, f.eks. en udeladt vending eller et ændret gudsnavn. Et svagt ≠ markerer en mindre forskel. ≠ er skjult i fokustilstand.
+Med ét vers pr. linje (**Vers**, ved siden af **Afsnit** i læseren) markerer et **≠** ved et vers, hvor oversættelsen afviger i betydning fra KJV, f.eks. en vending, den ikke har, eller et andet gudsnavn. Et svagt ≠ markerer en mindre forskel. ≠ er skjult i fokustilstand.
 
 Klik på det for at se begge læsemåder, hvad der er ændret, og hvorfor (som regel hvilke håndskrifter hver følger).
 

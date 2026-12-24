@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Terjemahan dan naskah
 
@@ -10,7 +10,7 @@
 
 ## Perbedaan dari KJV
 
-Dengan satu ayat per baris (**Ayat**, di samping **Paragraf** di pembaca), tanda **≠** di samping ayat menandai tempat terjemahan itu berbeda makna dari KJV, seperti frasa yang dihilangkan atau nama Allah yang diubah. Tanda ≠ yang samar menandai perbedaan kecil. Tanda ≠ disembunyikan dalam mode fokus.
+Dengan satu ayat per baris (**Ayat**, di samping **Paragraf** di pembaca), tanda **≠** di samping ayat menandai tempat terjemahan itu berbeda makna dari KJV, seperti frasa yang tidak ada di dalamnya atau nama Allah yang berbeda. Tanda ≠ yang samar menandai perbedaan kecil. Tanda ≠ disembunyikan dalam mode fokus.
 
 Klik tanda itu untuk melihat kedua bacaan, apa yang berubah, dan alasannya (biasanya naskah mana yang diikuti masing-masing).
 

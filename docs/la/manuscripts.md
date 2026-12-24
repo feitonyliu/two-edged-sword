@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Translationes et codices
 
@@ -10,7 +10,7 @@
 
 ## Differentiae a KJV
 
-Versibus singulis per lineam (**Versus**, iuxta **Paragraphus** in lectore), **≠** iuxta versum notat ubi translatio sensu a KJV differt, velut locutione omissa aut nomine Dei mutato. ≠ pallidum differentiam minorem notat. ≠ in modo intento celatur.
+Versibus singulis per lineam (**Versus**, iuxta **Paragraphus** in lectore), **≠** iuxta versum notat ubi translatio sensu a KJV differt, velut locutione quam non habet aut alio nomine Dei. ≠ pallidum differentiam minorem notat. ≠ in modo intento celatur.
 
 Id preme ut ambas lectiones videas, quid mutatum sit, et cur (plerumque quos codices utraque sequatur).
 

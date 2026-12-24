@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Traducciones y manuscritos
 
@@ -10,7 +10,7 @@
 
 ## Diferencias con la KJV
 
-Con un versículo por línea (**Versículo**, junto a **Párrafo** en el lector), un **≠** junto a un versículo marca dónde la traducción difiere en significado de la KJV, como una frase omitida o un nombre de Dios cambiado. Un ≠ tenue marca una diferencia menor. El ≠ se oculta en el modo de enfoque.
+Con un versículo por línea (**Versículo**, junto a **Párrafo** en el lector), un **≠** junto a un versículo marca dónde la traducción difiere en significado de la KJV, como una frase que no tiene o un nombre de Dios distinto. Un ≠ tenue marca una diferencia menor. El ≠ se oculta en el modo de enfoque.
 
 Haz clic en él para ver ambas lecturas, qué cambió y por qué (normalmente, qué manuscritos sigue cada una).
 

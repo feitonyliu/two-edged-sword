@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Vertalings en manuskripte
 
@@ -10,7 +10,7 @@
 
 ## Verskille van die KJV
 
-Met een vers per reël (**Vers**, langs **Paragraaf** in die leser) merk 'n **≠** langs 'n vers waar die vertaling in betekenis van die KJV verskil, soos 'n frase wat weggelaat is of 'n Naam van God wat verander is. 'n Dowwe ≠ merk 'n klein verskil. Die ≠ word in fokusmodus versteek.
+Met een vers per reël (**Vers**, langs **Paragraaf** in die leser) merk 'n **≠** langs 'n vers waar die vertaling in betekenis van die KJV verskil, soos 'n frase wat dit nie het nie of 'n ander Naam van God. 'n Dowwe ≠ merk 'n klein verskil. Die ≠ word in fokusmodus versteek.
 
 Klik daarop om albei lesings te sien, wat verander het, en waarom (gewoonlik watter manuskripte elkeen volg).
 

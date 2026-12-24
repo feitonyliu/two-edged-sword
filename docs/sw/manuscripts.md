@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Tafsiri na miswada
 
@@ -10,7 +10,7 @@
 
 ## Tofauti na KJV
 
-Mistari ikiwa mmoja kwa kila mstari (**Mstari**, kando ya **Paragrafu** katika kisomaji), **≠** kando ya mstari huonyesha mahali tafsiri inapotofautiana kimaana na KJV, kama kirai kilichoachwa au jina la Mungu lililobadilishwa. ≠ hafifu huonyesha tofauti ndogo. ≠ hufichwa katika hali ya kulenga.
+Mistari ikiwa mmoja kwa kila mstari (**Mstari**, kando ya **Paragrafu** katika kisomaji), **≠** kando ya mstari huonyesha mahali tafsiri inapotofautiana kimaana na KJV, kama kirai ambacho haina au jina tofauti la Mungu. ≠ hafifu huonyesha tofauti ndogo. ≠ hufichwa katika hali ya kulenga.
 
 Ibofye uone masomo yote mawili, kilichobadilika, na kwa nini (kwa kawaida ni miswada ipi kila moja inafuata).
 

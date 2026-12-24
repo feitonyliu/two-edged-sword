@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Tradiksyon ak maniskri
 
@@ -10,7 +10,7 @@
 
 ## Diferans ak KJV a
 
-Lè vèsè yo youn pa liy (**Vèsè**, bò kote **Paragraf** nan lektè a), yon **≠** bò kote yon vèsè make kote tradiksyon an pa vle di menm bagay ak KJV a, tankou yon fraz ki manke oswa yon non Bondye ki chanje. Yon ≠ ki pal make yon ti diferans. ≠ a kache nan mòd konsantrasyon.
+Lè vèsè yo youn pa liy (**Vèsè**, bò kote **Paragraf** nan lektè a), yon **≠** bò kote yon vèsè make kote tradiksyon an pa vle di menm bagay ak KJV a, tankou yon fraz li pa genyen oswa yon lòt non pou Bondye. Yon ≠ ki pal make yon ti diferans. ≠ a kache nan mòd konsantrasyon.
 
 Klike sou li pou wè de lekti yo, sa ki chanje, ak poukisa (souvan, ki maniskri chak swiv).
 

@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Përkthimet dhe dorëshkrimet
 
@@ -10,7 +10,7 @@
 
 ## Ndryshimet nga KJV
 
-Kur vargjet janë një për rresht (**Vargu**, pranë **Paragrafi** në lexues), një **≠** pranë një vargu shënon ku përkthimi ndryshon në kuptim nga KJV, si një frazë e lënë jashtë ose një emër i ndryshuar i Perëndisë. Një ≠ e zbehtë shënon një ndryshim të vogël. Në modalitetin e përqendrimit ≠ fshihet.
+Kur vargjet janë një për rresht (**Vargu**, pranë **Paragrafi** në lexues), një **≠** pranë një vargu shënon ku përkthimi ndryshon në kuptim nga KJV, si një frazë që ai nuk e ka ose një emër tjetër i Perëndisë. Një ≠ e zbehtë shënon një ndryshim të vogël. Në modalitetin e përqendrimit ≠ fshihet.
 
 Klikojeni për të parë të dy leximet, çfarë ndryshoi dhe pse (zakonisht cilët dorëshkrime ndjek secili).
 

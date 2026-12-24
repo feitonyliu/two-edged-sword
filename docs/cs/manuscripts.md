@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Překlady a rukopisy
 
@@ -10,7 +10,7 @@
 
 ## Rozdíly oproti KJV
 
-Když jsou verše každý na samostatném řádku (**Verš**, vedle **Odstavec** ve čtečce), označuje **≠** vedle verše místo, kde se překlad liší významem od KJV, například vynechaná fráze nebo změněné Boží jméno. Slabé ≠ označuje menší rozdíl. V režimu soustředění je ≠ skryté.
+Když jsou verše každý na samostatném řádku (**Verš**, vedle **Odstavec** ve čtečce), označuje **≠** vedle verše místo, kde se překlad liší významem od KJV, například fráze, kterou nemá, nebo jiné Boží jméno. Slabé ≠ označuje menší rozdíl. V režimu soustředění je ≠ skryté.
 
 Kliknutím na něj uvidíte obě čtení, co se změnilo a proč (obvykle podle toho, které rukopisy každý překlad sleduje).
 

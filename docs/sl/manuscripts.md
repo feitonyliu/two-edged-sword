@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Prevodi in rokopisi
 
@@ -10,7 +10,7 @@
 
 ## Razlike od KJV
 
-Kadar je vsaka vrstica v svoji vrsti (**Vrstica**, ob **Odstavek** v bralniku), **≠** ob vrstici označi, kje se prevod po pomenu razlikuje od KJV, na primer izpuščena besedna zveza ali spremenjeno Božje ime. Bled ≠ označi manjšo razliko. V osredotočenem načinu je ≠ skrit.
+Kadar je vsaka vrstica v svoji vrsti (**Vrstica**, ob **Odstavek** v bralniku), **≠** ob vrstici označi, kje se prevod po pomenu razlikuje od KJV, na primer besedna zveza, ki je nima, ali drugačno Božje ime. Bled ≠ označi manjšo razliko. V osredotočenem načinu je ≠ skrit.
 
 Kliknite ga, da vidite obe branji, kaj se je spremenilo in zakaj (navadno po katerih rokopisih se ravna vsak).
 

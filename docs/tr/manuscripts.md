@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Çeviriler ve el yazmaları
 
@@ -10,7 +10,7 @@
 
 ## KJV'den farklar
 
-Ayetler her satıra bir ayet olarak gösterildiğinde (okuyucuda **Paragraf**'ın yanındaki **Ayet**), bir ayetin yanındaki **≠**, çevirinin anlamca KJV'den ayrıldığı yeri gösterir; örneğin atlanmış bir ifade veya Tanrı'nın değiştirilmiş bir adı. Soluk bir ≠ küçük bir farkı gösterir. ≠ odak modunda gizlenir.
+Ayetler her satıra bir ayet olarak gösterildiğinde (okuyucuda **Paragraf**'ın yanındaki **Ayet**), bir ayetin yanındaki **≠**, çevirinin anlamca KJV'den ayrıldığı yeri gösterir; örneğin onda bulunmayan bir ifade veya Tanrı'nın farklı bir adı. Soluk bir ≠ küçük bir farkı gösterir. ≠ odak modunda gizlenir.
 
 Her iki okumayı, neyin değiştiğini ve nedenini (genellikle her birinin hangi el yazmalarını izlediğini) görmek için ona tıklayın.
 

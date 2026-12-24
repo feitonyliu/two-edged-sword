@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Traduceri și manuscrise
 
@@ -10,7 +10,7 @@
 
 ## Diferențe față de KJV
 
-Cu câte un verset pe rând (**Verset**, lângă **Paragraf** în cititor), un **≠** lângă un verset marchează locul în care traducerea diferă ca sens de KJV, de exemplu o expresie omisă sau un nume al lui Dumnezeu schimbat. Un ≠ estompat marchează o diferență minoră. ≠ este ascuns în modul concentrare.
+Cu câte un verset pe rând (**Verset**, lângă **Paragraf** în cititor), un **≠** lângă un verset marchează locul în care traducerea diferă ca sens de KJV, de exemplu o expresie pe care nu o are sau un alt nume al lui Dumnezeu. Un ≠ estompat marchează o diferență minoră. ≠ este ascuns în modul concentrare.
 
 Faceți clic pe el pentru a vedea ambele lecturi, ce s-a schimbat și de ce (de obicei, ce manuscrise urmează fiecare).
 

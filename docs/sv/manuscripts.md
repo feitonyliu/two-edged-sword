@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Översättningar och handskrifter
 
@@ -10,7 +10,7 @@
 
 ## Skillnader mot KJV
 
-Med en vers per rad (**Vers**, bredvid **Stycke** i läsaren) markerar ett **≠** bredvid en vers var översättningen skiljer sig i betydelse från KJV, till exempel en utelämnad fras eller ett ändrat gudsnamn. Ett svagt ≠ markerar en mindre skillnad. ≠ döljs i fokusläge.
+Med en vers per rad (**Vers**, bredvid **Stycke** i läsaren) markerar ett **≠** bredvid en vers var översättningen skiljer sig i betydelse från KJV, till exempel en fras den inte har eller ett annat gudsnamn. Ett svagt ≠ markerar en mindre skillnad. ≠ döljs i fokusläge.
 
 Klicka på det för att se båda läsarterna, vad som ändrats och varför (oftast vilka handskrifter var och en följer).
 

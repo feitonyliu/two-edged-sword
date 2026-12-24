@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Vertalingen en handschriften
 
@@ -10,7 +10,7 @@
 
 ## Verschillen met de KJV
 
-Met één vers per regel (**Vers**, naast **Alinea** in de lezer) markeert een **≠** naast een vers waar de vertaling in betekenis afwijkt van de KJV, zoals een weggelaten zinsdeel of een veranderde naam van God. Een vage ≠ markeert een klein verschil. In de focusmodus is de ≠ verborgen.
+Met één vers per regel (**Vers**, naast **Alinea** in de lezer) markeert een **≠** naast een vers waar de vertaling in betekenis afwijkt van de KJV, zoals een zinsdeel dat ze niet heeft of een andere naam van God. Een vage ≠ markeert een klein verschil. In de focusmodus is de ≠ verborgen.
 
 Klik erop om beide lezingen te zien, wat er veranderd is, en waarom (meestal welke handschriften elke vertaling volgt).
 

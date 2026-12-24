@@ -1,4 +1,4 @@
-<!-- source: manuscripts.md 410c4cdc8214 -->
+<!-- source: manuscripts.md 5555b0b1a792 -->
 
 # Traductions et manuscrits
 
@@ -10,7 +10,7 @@
 
 ## Différences avec la KJV
 
-Avec un verset par ligne (**Verset**, à côté de **Paragraphe** dans le lecteur), un **≠** à côté d'un verset signale que la traduction diffère de la KJV quant au sens, par exemple une expression omise ou un nom de Dieu changé. Un ≠ pâle signale une différence mineure. Le ≠ est masqué en mode concentration.
+Avec un verset par ligne (**Verset**, à côté de **Paragraphe** dans le lecteur), un **≠** à côté d'un verset signale que la traduction diffère de la KJV quant au sens, par exemple une expression qu'elle n'a pas ou un nom de Dieu différent. Un ≠ pâle signale une différence mineure. Le ≠ est masqué en mode concentration.
 
 Cliquez dessus pour voir les deux leçons, ce qui a changé et pourquoi (en général, quels manuscrits chacune suit).
 
