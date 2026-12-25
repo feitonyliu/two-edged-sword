@@ -4,6 +4,9 @@ The app is built with Tauri 2: a React and TypeScript frontend, built by Vite, a
 The Rust side reads the modules (e-Sword X's SQLite formats, read-only), keeps the search index,
 writes the journal, reads aloud and runs the AI tools for Ask. The frontend draws every screen.
 
+[SPEC.md](SPEC.md) numbers every thing the app promises, with the code that does it and how it
+is checked: read it before changing a feature, and keep it true when you do.
+
 **Contents:** [Commands](#commands) · [Security checks](#security-checks) · [Where things live](#where-things-live) · [Signing and Full Disk Access](#signing-and-full-disk-access) · [Open at Login](#open-at-login) · [Help](#help) · [Writing the docs](#writing-the-docs) · [Screenshots](#screenshots) · [The product page](#the-product-page) · [Differences from the KJV](#differences-from-the-kjv) · [Building modules](#building-modules) · [Writing modules](#writing-modules) · [Reference book format](#reference-book-format) · [The code](#the-code) · [The phone app](#the-phone-app) · [Licensed Bibles](#licensed-bibles)
 
 ## Commands
