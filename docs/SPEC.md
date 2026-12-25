@@ -564,7 +564,10 @@ Checked automatically today: GEN-1/2, NAV-2/5/7, READ-9/11/17, STU-4/6/7/8/11, M
 LIS-6/7/12, JRN-1/4/5/6/10/12/13/15/16/17, PRA-5, QTM-1/2/3/5/10/16, ASK-1/2/8,
 LIB-2/5/6/7, SYN-1/2/3/4, SET-3/5, I18N-1/3/6/8, PLAT-2/11/12, PRV-3.
 
-`manual:` everywhere else. Phase 4 turns the manual pointers that can run headless into
-tests: fixture-module tests for content/study/search/index, vitest suites for the pure
-frontend layer (`spoken.ts`, `refs.ts`, `wordAt.ts`, `plans.ts`, `i18n.ts`, `state.tsx`),
-and unit tests for `updates.rs` and the assistant's streaming parser.
+`manual:` everywhere else. Since then the headless ones have landed: an invented fixture
+module library (`library::fixture`) lets `content`, `search` and `index` tests run on any
+machine (`content::fixture_tests`, `search::fixture_tests`, `index::tests::the_fixture_*`),
+`tools/spoken_test.ts` and `tools/prayer_test.ts` join the node suites, and `updates.rs`
+and the assistant's file naming have unit tests. What stays manual needs a real machine:
+`wordAt.ts` (hit-testing needs a laid-out DOM), `state.tsx` (React), the updater's install
+path, and everything that needs ears, eyes or a mouse.

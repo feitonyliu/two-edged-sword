@@ -14,14 +14,14 @@ import { useKeepAwake } from "./awake";
 import { book, stepChapter } from "./bible";
 import { escHtml, speechBlocks } from "./dom";
 import { entryParas, entrySpoken } from "./entries";
-import { docSegments, listNumbers, plainText, titleSkip } from "./esword";
+import { docSegments, listNumbers, plainText, speechText, titleSkip } from "./esword";
 import { t } from "./i18n";
 import { bibleSizes } from "./sizes";
 import { useApp } from "./state";
 import { Icon } from "./icons";
 import { Dialog } from "./ui";
 import { cmdKey, isLinux, isMac } from "./keys";
-import { defaultVoice, isLatin, pronPairs, scriptOf, speakable, speechText, spokenChapter, voicesFor } from "./spoken";
+import { defaultVoice, isLatin, pronPairs, scriptOf, speakable, spokenChapter, voicesFor } from "./spoken";
 import { bookName } from "./booknames";
 export { voiceOnline, voicesFor } from "./spoken";
 

@@ -514,4 +514,18 @@ mod tests {
             assert!(super::SYSTEM.contains(words), "missing: {words}");
         }
     }
+
+    /// What the app says it is doing when the model opens a file.
+    #[test]
+    fn names_a_file_as_the_user_would() {
+        assert_eq!(super::stem("help").as_deref(), Some("the help"));
+        assert_eq!(super::stem("docs/help").as_deref(), Some("the help"));
+        assert_eq!(super::stem("help/index.txt").as_deref(), Some("the help"));
+        assert_eq!(super::stem("books/Matthew Henry.txt").as_deref(), Some("Matthew Henry"));
+        assert_eq!(super::stem("index"), None, "the folder itself isn't a file");
+        assert_eq!(super::stem(""), None);
+        assert_eq!(super::reading(Some("books/Spurgeon.txt")).as_deref(), Some("Reading Spurgeon"));
+        assert_eq!(super::reading(Some("help")).as_deref(), Some("Reading the help"));
+        assert_eq!(super::reading(None), None);
+    }
 }
