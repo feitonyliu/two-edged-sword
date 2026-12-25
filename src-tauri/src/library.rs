@@ -176,7 +176,8 @@ pub fn local(file: &str) -> Option<Library> {
 /// The folders to read, in order: the app's own modules before e-Sword's copies of them.
 pub fn dirs(esword: bool) -> Vec<(Source, PathBuf)> {
     let mut d = vec![(Source::App, app_dir()), (Source::Bundled, bundled_dir())];
-    if esword {
+    // e-Sword X is a Mac app: there's no folder of its own to read elsewhere.
+    if esword && !cfg!(target_os = "linux") {
         d.push((Source::Esword, esword_dir()));
     }
     d

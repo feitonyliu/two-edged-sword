@@ -20,7 +20,7 @@ import { bibleSizes } from "./sizes";
 import { useApp } from "./state";
 import { Icon } from "./icons";
 import { Dialog } from "./ui";
-import { cmdKey, isMac } from "./keys";
+import { cmdKey, isLinux, isMac } from "./keys";
 import { defaultVoice, isLatin, pronPairs, scriptOf, speakable, speechText, spokenChapter, voicesFor } from "./spoken";
 import { bookName } from "./booknames";
 export { voiceOnline, voicesFor } from "./spoken";
@@ -180,9 +180,11 @@ export function NoVoiceHost() {
         <div>
           <div className="confirm-title">{title}</div>
           <div className="confirm-detail">
-            {isMac
-              ? t("More voices: System Settings › Accessibility › Spoken Content › System Voice › Manage Voices.")
-              : t("More voices: Windows Settings › Time & language › Speech › Add voices.")}{" "}
+            {/* Linux's web view has no voices of its own to point at: only the download is offered. */}
+            {!isLinux &&
+              (isMac
+                ? t("More voices: System Settings › Accessibility › Spoken Content › System Voice › Manage Voices.")
+                : t("More voices: Windows Settings › Time & language › Speech › Add voices."))}{" "}
             {t("Or download a natural one under Natural offline voices in Settings › Listening.")}
           </div>
         </div>

@@ -419,7 +419,12 @@ fn look_for(name: &str, extra: &[&str]) -> Option<PathBuf> {
     if let Some(p) = places.into_iter().find(|p| p.is_file()) {
         return Some(p);
     }
-    let out = crate::process::output_within(Command::new("/bin/zsh").args(["-lc", &format!("command -v {name}")]), ASK_SHELL).ok()?;
+    // zsh on macOS; the user's own login shell elsewhere (bash on most Linux installs).
+    #[cfg(target_os = "macos")]
+    let shell = "/bin/zsh".to_string();
+    #[cfg(not(target_os = "macos"))]
+    let shell = std::env::var("SHELL").unwrap_or_else(|_| "/bin/bash".into());
+    let out = crate::process::output_within(Command::new(shell).args(["-lc", &format!("command -v {name}")]), ASK_SHELL).ok()?;
     let s = String::from_utf8_lossy(&out.stdout).trim().to_string();
     (!s.is_empty() && PathBuf::from(&s).is_file()).then(|| PathBuf::from(s))
 }
