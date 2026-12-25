@@ -155,7 +155,10 @@ app's Library afterwards.
 The language list follows the Table of Nations (Genesis 10): the seventy peoples of the world,
 each becoming its own tongue. Hebrew, Syriac and Arabic answer its Shem; Greek, Latin, Armenian
 and the European languages its Japheth; Amharic its Cush; and Persian its Elam, as Josephus read
-it. The full mapping — and the handful of Table languages still missing — is in
+it. Most of the Table's own languages are dead — the list follows the lines that still speak. The
+point is not the count but the promise: "a great multitude, which no man could number, of all
+nations, and kindreds, and people, and tongues" stand before the throne (Revelation 7:9). The
+full mapping, the dead languages and the scriptures behind all of it are in
 [development.md](docs/development.md#the-table-of-nations).
 
 ## Quick start
