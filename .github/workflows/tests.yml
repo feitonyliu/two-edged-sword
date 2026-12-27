@@ -1,0 +1,78 @@
+# Copyright © 2026 Wayne Davies. Free software under the GNU General Public License, version 3 or later.
+# SPDX-License-Identifier: GPL-3.0-or-later. See LICENSE in the project root.
+
+# make check on all four platforms: the Rust tests (the fixture library means they run with no
+# e-Sword modules installed), the TypeScript check, every node suite, and the doc checkers.
+# Clippy runs on Linux, the phone's TypeScript on macOS; Intel macOS gets its own runner.
+
+name: Tests
+on:
+  push:
+    branches: [ci, main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-26, macos-26-intel, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Linux libraries
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+      - uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Rust tests
+        run: cargo test --lib
+        working-directory: src-tauri
+      - name: Rust format
+        run: cargo fmt --check
+        working-directory: src-tauri
+      - name: Clippy
+        if: runner.os == 'Linux'
+        run: cargo clippy --all-targets -- -D warnings
+        working-directory: src-tauri
+      - name: TypeScript
+        run: npx tsc --noEmit -p tsconfig.json
+      - name: Phone TypeScript
+        if: runner.os == 'macOS'
+        run: npx tsc --noEmit -p tsconfig.json
+        working-directory: mobile
+      - name: Node suites
+        shell: bash
+        run: |
+          shopt -s nullglob
+          for f in tools/*_test.ts; do
+            echo "::group::$f"
+            node --experimental-strip-types "$f"
+            echo "::endgroup::"
+          done
+      - name: Doc checkers
+        shell: bash
+        run: |
+          py=python3
+          [ "$RUNNER_OS" = Windows ] && py=python
+          $py tools/i18ncheck.py
+          $py tools/dictcheck.py validate
+          $py tools/faithwords.py check
+          $py tools/helpcheck.py
