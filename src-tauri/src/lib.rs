@@ -6,6 +6,8 @@
 #![cfg_attr(not(target_os = "macos"), allow(dead_code, unused_imports, unused_variables))]
 
 mod assistant;
+// ONNX Runtime has no builds for Intel Macs (Cargo.toml), so neither are these.
+#[cfg(not(all(target_os = "macos", target_arch = "x86_64")))]
 mod blue;
 mod books;
 mod content;
@@ -43,6 +45,7 @@ mod neural;
 mod pdf;
 #[cfg(target_os = "macos")]
 mod platform;
+#[cfg(not(all(target_os = "macos", target_arch = "x86_64")))]
 mod pocket;
 mod process;
 #[cfg(target_os = "macos")]

@@ -196,7 +196,9 @@ is empty and the no-voices dialog offers only the download. Code: `src/webSpeech
 (`synth()` absent), `src/speech.tsx` (`NoVoiceHost`). Check: `manual:` Linux.
 **LIS-6** Natural offline voices download once from Settings › Listening: Kokoro (eight
 languages), Greek Pocket (eight voices), Hebrew BlueTTS (fifteen voices), each with its
-size shown; every file pinned by SHA-256 and checked. Code: `src-tauri/src/neural.rs`,
+size shown; every file pinned by SHA-256 and checked. On Intel Macs only Kokoro is offered:
+the other two run on ONNX Runtime, which publishes no Intel Mac builds (`models()`).
+Code: `src-tauri/src/neural.rs`,
 `blue.rs`, `pocket.rs`, `tools/get-models.py`. Check:
 `neural::tests::every_part_is_pinned_to_a_known_source`,
 `neural::tests::a_download_that_does_not_match_its_checksum_is_deleted`,
