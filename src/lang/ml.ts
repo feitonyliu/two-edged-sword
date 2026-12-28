@@ -446,7 +446,7 @@ const ml: Record<keyof typeof en, Entry> = {
   "Neural (offline)": "ന്യൂറൽ (ഓഫ്‌ലൈൻ)",
   "Natural offline voices": "സ്വാഭാവിക ഓഫ്‌ലൈൻ ശബ്ദങ്ങൾ",
   "Kokoro speaks English, Chinese, Spanish, French, Italian, Japanese, Portuguese and Hindi without the internet. Downloaded once; then choose a voice above.":
-    "ഇന്റർനെറ്റ് ഇല്ലാതെ ഇംഗ്ലീഷ്, ചൈനീസ്, സ്പാനിഷ്, ഫ്രഞ്ച്, ഇറ്റാലിയൻ, ജപ്പാനീസ്, പോർച്ചുഗീസ്, ഹിന്ദി എന്നീ ഭാഷകളിൽ കൊകോറോ സംസാരിക്കുന്നു. ഒരിക്കൽ ഡൗൺലോഡ് ചെയ്ത ശേഷം മുകളിൽ നിന്ന് ഒരു ശബ്ദം തിരഞ്ഞെടുക്കുക.",
+    "ഇന്റർനെറ്റ് ഇല്ലാതെ ഇംഗ്ലീഷ്, ചൈനീസ്, സ്പാനിഷ്, ഫ്രഞ്ച്, ഇറ്റാലിയൻ, ജാപ്പനീസ്, പോർച്ചുഗീസ്, ഹിന്ദി എന്നീ ഭാഷകളിൽ കൊകോറോ സംസാരിക്കുന്നു. ഒരിക്കൽ ഡൗൺലോഡ് ചെയ്ത ശേഷം മുകളിൽ നിന്ന് ഒരു ശബ്ദം തിരഞ്ഞെടുക്കുക.",
   "Downloading… {pct}%": "ഡൗൺലോഡ് ചെയ്യുന്നു… {pct}%",
   Download: "ഡൗൺലോഡ്",
   Help: "സഹായം",

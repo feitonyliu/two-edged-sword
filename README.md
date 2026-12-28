@@ -109,7 +109,7 @@ Listening downloads each; the computer's own voices need no download.
 
 | Voice | Size | Where it comes from |
 |---|---|---|
-| **Kokoro** — English, Chinese, Spanish, French, Italian, Japanese, Portuguese and Hindi | 132 MB | [sherpa-onnx's releases](https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models) |
+| **Kokoro** — English, Chinese, Spanish, French, Italian, Japanese, Portuguese and Hindi | 132 MB | A copy of [sherpa-onnx's archive](https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models), on the app's [`voice-models-1` release](https://github.com/waynetd777/two-edged-sword/releases/tag/voice-models-1) |
 | **Hebrew (BlueTTS)** — fifteen voices, reading the unpointed text | 521 MB | Hugging Face [`notmax123/BlueV3-onnx`](https://huggingface.co/notmax123/BlueV3-onnx) at a fixed commit, with the Renikud model from the app's [`voice-models-1` release](https://github.com/waynetd777/two-edged-sword/releases/tag/voice-models-1) |
 | **Greek (Pocket)** — eight voices, polytonic and monotonic | 465 MB | Hugging Face [`MaTsaou/pocket-tts-greek-onnx`](https://huggingface.co/MaTsaou/pocket-tts-greek-onnx) at a fixed commit, with the eight voice states from the same release |
 

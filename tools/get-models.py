@@ -12,8 +12,8 @@ machine you'd rather set up in one go, or to fetch the voices once and copy them
   get-models.py --dest FOLDER          install into another folder (default: the app's neural/)
 
 The models, their files and their hashes are read from src-tauri/src/neural.rs, so this fetches
-exactly what the app would: every file comes from its pinned source (sherpa-onnx's releases, the
-models' Hugging Face repositories, the app's voice-models release) and is checked against its
+exactly what the app would: every file comes from its pinned source (the models'
+Hugging Face repositories, the app's voice-models release) and is checked against its
 SHA-256 before it goes in place. Each pack is built in a <id>.new folder and swapped into place
 only once every part is there and checked, so an interrupted run never leaves the app seeing a
 half-installed voice; run it again and it resumes where it stopped. Files already installed with

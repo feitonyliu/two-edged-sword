@@ -349,10 +349,14 @@ You don't need to speak the language. `python3 tools/faithwords.py show <lang>` 
 `src-tauri/src/neural.rs` downloads each model as a list of `Part`s: a URL, a SHA-256, a size and
 where the file goes. Nothing is unpacked or used until its SHA-256 matches.
 
-- Files come from their original source at a fixed revision: sherpa-onnx's releases for Kokoro,
-  `notmax123/BlueV3-onnx` for Hebrew, `MaTsaou/pocket-tts-greek-onnx` for Greek. Hugging Face URLs
-  use `/resolve/<commit>/`, never a branch name, and a test enforces it.
-- Files no source publishes are on this repository's `voice-models-1` release: the int8
+- Files come from their original source at a fixed revision: `notmax123/BlueV3-onnx` for
+  Hebrew, `MaTsaou/pocket-tts-greek-onnx` for Greek. Hugging Face URLs use
+  `/resolve/<commit>/`, never a branch name, and a test enforces it.
+- Kokoro is our own copy, on this repository's `voice-models-1` release, of the archive in
+  sherpa-onnx's `tts-models` release. They replace that file under the same name, which breaks
+  every download that has its old SHA-256. To take a newer one, upload it under a new name, so
+  released apps keep working.
+- Files no source publishes are on the same release: the int8
   RenikudPlus model (Apache-2.0, quantised from `notmax123/RenikudPlus`) and the eight Greek voice
   states. Their licence and source go in that release's notes.
 - To change a model, download the new files, take each one's `shasum -a 256` and size, and update
