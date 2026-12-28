@@ -173,8 +173,10 @@ syriac/sedra.py's SEDRA), but for Vulg-C+, Targum+ and Ps-Jon+ (below).
             (CC BY-SA 4.0, credited to Hebrew Wikisource as it asks); MAM+'s English, Strong's numbers and grammar
             are WLC+'s (CC BY 4.0) (tools/mam).
   targum_aramaic, pseudojonathan_aramaic, pseudojonathan_english  Sefaria's export, named versions only, each
-            checked against the licence Sefaria's API gives it (tools/sefaria's open_targum): Onkelos from Torat Emet
-            ("Onkelos <book>", public domain; not the Sifsei Chachomim Chumash, CC BY-NC), Jonathan on the Prophets and
+            checked against the licence Sefaria's API gives it (tools/sefaria's open_targum): Onkelos from the Yemenite
+            Taj text at Hebrew Wikisource (CC BY-SA 4.0, so the module's Torah is shared under it too) — Sefaria's
+            public-domain "Onkelos <book>" (Torat Emet, toratemetfreeware.com) was removed and re-licensed CC BY-NC in
+            2026, and is used again if it ever returns — Jonathan on the Prophets and
             the Writings' Targums from the Mikraot Gedolot (public domain), Chronicles from Wikisource (public domain),
             Pseudo-Jonathan from Torat Emet (public domain), its English Etheridge's (1862, public domain) with the
             Sefaria Community Translation (CC0) where Etheridge has no verse. Targum (English) and the
