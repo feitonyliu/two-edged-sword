@@ -331,7 +331,12 @@ def open_text(tocmap, title, lang, wanted):
             continue
         vt = meta[0]["versionTitle"]  # as Sefaria spells it (a trailing space and all), which names its file
         path = "/".join(tocmap[title] + [title, lang, vt + ".json"])
-        doc = json.loads(get(EXPORT + urllib.parse.quote(path), path))
+        try:
+            doc = json.loads(get(EXPORT + urllib.parse.quote(path), path))
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                continue  # listed by the API but its export file is gone: a version not there is skipped
+            raise
         for lic in (meta[0].get("license"), doc.get("license")):
             if (lic or "").strip() not in LICENCE_NAMES:
                 sys.exit(
