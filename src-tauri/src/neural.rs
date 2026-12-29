@@ -53,8 +53,9 @@ struct Model {
 
 /// One file a model is made of: where it comes from, at a pinned revision, and its SHA-256, which
 /// is checked before the file is unpacked or put in place. Each comes from its original source
-/// where that publishes it (sherpa-onnx's releases, the model's own Hugging Face repository at a
-/// fixed commit); files no source publishes are on this repository's `voice-models-1` release.
+/// where that publishes it at a fixed revision (the model's own Hugging Face repository at a
+/// commit); files no source publishes, or whose source replaces them in place (Kokoro), are on this
+/// repository's `voice-models-1` release.
 /// Sources and licences: docs/reading.md › Natural offline voices, and docs/development.md.
 struct Part {
     url: &'static str,
@@ -95,7 +96,7 @@ const KOKORO: &[(&str, &str)] = &[
     ("bm_fable", "en-GB"),
     ("bm_george", "en-GB"),
     ("bm_lewis", "en-GB"),
-    ("ef_dora", "fr"),
+    ("ef_dora", "es"),
     ("em_alex", "es"),
     ("ff_siwis", "fr"),
     ("hf_alpha", "hi"),
@@ -155,9 +156,9 @@ const POCKET_VOICES: &[(&str, &str)] = &[
 ];
 
 const KOKORO_PARTS: &[Part] = &[Part {
-    // k2-fsa re-uploads this asset under the same `tts-models` tag (it is not immutable), so the
-    // hash tracks their current upload; if Kokoro downloads start failing "damaged", re-check it.
-    url: "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-int8-multi-lang-v1_0.tar.bz2",
+    // Our own copy of sherpa-onnx's archive: they replace theirs under the same name (they did on
+    // 2026-12-26), and every download then failed its checksum.
+    url: "https://github.com/waynetd777/two-edged-sword/releases/download/voice-models-1/kokoro-int8-multi-lang-v1_0.tar.bz2",
     sha256: "986f8279096a8feeba7debbb229c9d878cb52caed46ad53279b2a0557bf121d7",
     size: 132371493,
     dest: "",
@@ -1526,6 +1527,26 @@ mod tests {
         Box::leak(s.into_boxed_str())
     }
 
+    /// Kokoro's names say their language: the first letter ("ef_dora" is Spanish).
+    #[test]
+    fn kokoro_voices_have_their_names_language() {
+        for (name, lang) in KOKORO {
+            let want = match &name[..1] {
+                "a" => "en-US",
+                "b" => "en-GB",
+                "e" => "es",
+                "f" => "fr",
+                "h" => "hi",
+                "i" => "it",
+                "j" => "ja",
+                "p" => "pt-BR",
+                "z" => "zh-CN",
+                _ => "",
+            };
+            assert_eq!(*lang, want, "{name}");
+        }
+    }
+
     #[test]
     fn every_part_is_pinned_to_a_known_source() {
         for m in MODELS {
@@ -1537,8 +1558,8 @@ mod tests {
                     p.url
                 );
                 assert!(p.size > 0, "{}: no size", p.url);
-                let known = p.url.starts_with("https://github.com/k2-fsa/sherpa-onnx/releases/download/")
-                    || p.url.starts_with("https://github.com/waynetd777/two-edged-sword/releases/download/")
+                // Not sherpa-onnx's releases: files there change under the same name.
+                let known = p.url.starts_with("https://github.com/waynetd777/two-edged-sword/releases/download/")
                     || p.url.starts_with("https://huggingface.co/");
                 assert!(known, "{}: not a known source", p.url);
                 if let Some(rest) = p.url.strip_prefix("https://huggingface.co/") {
