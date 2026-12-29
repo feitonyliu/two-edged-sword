@@ -673,7 +673,7 @@ const DICT: &[(&str, &str, &str)] = &[
     ("fa", "The computer couldn't start listening for the phone on this network.", "رایانه نتوانست در این شبکه به شنود تلفن همراه بپردازد."),
     ("fa", "Quiet Time", "وقت خلوت"),
     ("fa", "You'll be reminded at {at} if today's reading isn't done.", "اگر مطالعه امروز انجام نشده باشد، در {at} به شما یادآوری خواهد شد."),
-    ("fa", "Time for your Quiet Time.", "زمان وقت خلوت شما فرا رسیده است."),
+    ("fa", "Time for your Quiet Time.", "زمان خلوت شما فرا رسیده است."),
     ("fa", "Today: {today}", "امروز: {today}"),
 ];
 

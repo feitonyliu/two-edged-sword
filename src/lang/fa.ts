@@ -22,8 +22,8 @@ const fa: Record<keyof typeof en, Entry> = {
   "365 days of similar length": "۳۶۵ روز با طول مشابه",
   "89 days": "۸۹ روز",
   "90 days of similar length": "۹۰ روز با طول مشابه",
-  "A Catholic rival, yet the translators consulted it and took some of its Latin-derived words.":
-    "رقیبی کاتولیک، اما مترجمان از آن استفاده کردند و برخی واژگان لاتین‌ریشه آن را به کار بردند.",
+  "A Catholic translation, yet the translators consulted it and took some of its Latin-derived words.":
+    "ترجمه‌ای کاتولیک، اما مترجمان از آن استفاده کردند و برخی واژگان لاتین‌ریشه آن را به کار بردند.",
   "A Greek or Hebrew word: its meaning and every use": "یک واژه یونانی یا عبری: معنی و تمام کاربردهای آن",
   "A Protestant Latin translation from the Hebrew, with Tremellius' Latin of the Syriac New Testament.":
     "ترجمه لاتین پروتستان از عبری، همراه با ترجمه لاتین ترملیوس از عهد جدید سریانی.",
@@ -605,7 +605,7 @@ const fa: Record<keyof typeof en, Entry> = {
   Grey: "خاکستری",
   Group: "گروه",
   Gujarati: "گجراتی",
-  Haitian: "هائیتی",
+  "Haitian Creole": "کریول هائیتی",
   "Has the Apocrypha": "دارای اسفار مکشوفه",
   "Has the Apocrypha (hover for which)": "دارای اسفار مکمل (برای مشاهده موارد، نشانگر را نگه دارید)",
   Heading: "سربرگ",
@@ -988,7 +988,7 @@ const fa: Record<keyof typeof en, Entry> = {
   "Note: a journal entry quoting this, linked to it": "یادداشت: یک ورودی دفتر خاطرات که این را نقل‌قول کرده و به آن پیوند داده شده است",
   Notes: "یادداشت‌ها",
   "Notes on {ref}": "یادداشت‌ها درباره {ref}",
-  "Nothing answered yet": "هنوز پاسخی داده نشده",
+  "No answers marked yet": "هنوز هیچ پاسخی علامت‌گذاری نشده است",
   "Nothing here.": "اینجا چیزی نیست.",
   "Nothing in the KJV or the lexicon matches “{q}”.": "هیچ موردی در KJV یا واژه‌نامه با «{q}» مطابقت ندارد.",
   "Nothing in the help matches “{q}”. Ask can look further.":
@@ -1804,8 +1804,8 @@ const fa: Record<keyof typeof en, Entry> = {
   "Whole journal": "کل دفتر خاطرات",
   "Whole words only": "فقط کلمات کامل",
   Window: "پنجره",
-  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI or Google) with your questions.":
-    "با روشن بودن «جستجو در کتابخانه من»، یک گفتگو درباره یک متن می‌تواند از ورودی‌های دفتر خاطرات شما که به آن مرتبط هستند نیز استفاده کند: دعاهای شما، یادداشت‌ها و موعظه‌ها. آن‌ها همراه با سؤالات شما به هوش مصنوعی (Anthropic، OpenAI یا Google) ارسال می‌شوند.",
+  "With Search my library on, a chat about a passage can also draw on your journal entries linked to it: your prayers, notes and sermons. They go to the AI (Anthropic, OpenAI, GitHub or Google) with your questions.":
+    "با روشن بودن «جستجو در کتابخانه من»، یک گفتگو درباره یک متن می‌تواند از ورودی‌های دفتر خاطرات شما که به آن مرتبط هستند نیز استفاده کند: دعاهای شما، یادداشت‌ها و موعظه‌ها. آن‌ها همراه با سؤالات شما به هوش مصنوعی (Anthropic، OpenAI، GitHub یا Google) ارسال می‌شوند.",
   "With entries starting “{text}”": "با ورودی‌هایی که با «{text}» شروع می‌شوند",
   "With it and {names} in your library, compare them here.": "با وجود آن و {names} در کتابخانه شما، آن‌ها را اینجا مقایسه کنید.",
   "With spelling, by Harper, on this Mac: a blue underline, and a click explains it.":
@@ -2062,6 +2062,10 @@ const fa: Record<keyof typeof en, Entry> = {
     "← → تصاویر · space توقف · t تم · w کلمات (بدون شعله‌ها) · v آیات · c رنگ‌ها · b ضرب · r شروع مجدد",
   "⌘C or Copy on the verse toolbar. The reference and translation always go on the last line.":
     "⌘C یا کپی در نوار ابزار آیه. ارجاع و ترجمه همیشه در خط آخر قرار می‌گیرند.",
+  Persian: "فارسی",
+  "macOS is blocking access to e-Sword X": "macOS دسترسی به e-Sword X را مسدود کرده است",
+  "Quit and reopen Two-edged Sword, and choose Allow if macOS asks. If it doesn’t ask, turn on Two-edged Sword in System Settings › Privacy & Security › Full Disk Access, then reopen it.":
+    "از Two-edged Sword خارج شوید و دوباره آن را باز کنید، و اگر macOS پرسید، «اجازه دادن» را انتخاب کنید. اگر نپرسید، Two-edged Sword را در تنظیمات سیستم › حریم خصوصی و امنیت › دسترسی کامل به دیسک روشن کنید، سپس دوباره آن را باز کنید.",
 };
 
 export default fa;
