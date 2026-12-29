@@ -691,6 +691,8 @@ Its docstring lists them and their licences.
     `pseudojonathan_aramaic`, `pseudojonathan_english`; `open_targum` in `tools/sefaria`). These
     take named Sefaria versions only (`open_versions`), each checked against the licence Sefaria's
     API gives it. A version that isn't public domain, CC0, CC BY or CC BY-SA stops the build.
+    The Aramaic Targum is no longer built: Sefaria removed its public-domain Onkelos in 2026, so
+    `tools/core` takes the module we had already made from the `build-sources-1` release.
 - Each of these runs inside `shipping()`, so it reads only the built-in modules.
 - **The map book**, `maps.refi`, built with `tools/maps/build.py`. Its maps are drawn from
   OpenBible.info's places, NASA and USGS terrain (Mapzen's Terrain Tiles) and Natural Earth's

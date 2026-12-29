@@ -172,9 +172,11 @@ syriac/sedra.py's SEDRA), but for Vulg-C+, Targum+ and Ps-Jon+ (below).
   mam, mam+  Miqra according to the Masorah, from Hebrew Wikisource through github.com/bdenckla/MAM-basics
             (CC BY-SA 4.0, credited to Hebrew Wikisource as it asks); MAM+'s English, Strong's numbers and grammar
             are WLC+'s (CC BY 4.0) (tools/mam).
-  targum_aramaic, pseudojonathan_aramaic, pseudojonathan_english  Sefaria's export, named versions only, each
-            checked against the licence Sefaria's API gives it (tools/sefaria's open_targum): Onkelos from Torat Emet
-            ("Onkelos <book>", public domain; not the Sifsei Chachomim Chumash, CC BY-NC), Jonathan on the Prophets and
+  targum_aramaic  Our own module as built in October 2026, kept on this repository's build-sources-1 release: Sefaria
+            has since removed the public-domain Onkelos in it.
+  pseudojonathan_aramaic, pseudojonathan_english  Sefaria's export. These and targum_aramaic take named versions only,
+            each checked against the licence Sefaria's API gives it (tools/sefaria's open_targum): Onkelos from Torat
+            Emet ("Onkelos <book>", public domain; not the Sifsei Chachomim Chumash, CC BY-NC), Jonathan on the Prophets and
             the Writings' Targums from the Mikraot Gedolot (public domain), Chronicles from Wikisource (public domain),
             Pseudo-Jonathan from Torat Emet (public domain), its English Etheridge's (1862, public domain) with the
             Sefaria Community Translation (CC0) where Etheridge has no verse. Targum (English) and the
@@ -4011,12 +4013,23 @@ def write_targum(name):
         sf.open_targum(name, into=BUNDLED)
 
 
-# The Targums from public-domain and CC0 versions only (each checked against Sefaria's own licence for it);
+# The Aramaic Targum as we built it from Sefaria's public-domain versions. Sefaria removed its Onkelos in 2026, and the
+# openly licensed text left there is another one (CC BY-SA, vocalised differently), which Targum+ isn't made from.
+TARGUM_URL = "https://github.com/waynetd777/two-edged-sword/releases/download/build-sources-1/targum_aramaic.bbli"
+TARGUM_SHA256 = "f60eff1b9dbbb3bd0631841a1f9d37eb92f882047dbb22aa724347c7bea481c8"
+
+
+def write_targum_aramaic():
+    data = fetch_to(TARGUM_URL, CACHE / "targum_aramaic.bbli", sha256=TARGUM_SHA256).read_bytes()
+    (BUNDLED / "targum_aramaic.bbli").write_bytes(data)
+    print("targum_aramaic.bbli: our kept copy")
+
+
+MORE["targum_aramaic"] = ("targum_aramaic.bbli", write_targum_aramaic)
+
+# The other Targums from public-domain and CC0 versions only (each checked against Sefaria's own licence for it);
 # they read only the KJV's chapter lengths. Targum (English) is left out (NC versions).
-MORE |= {
-    n: (f"{n}.bbli", lambda n=n: write_targum(n))
-    for n in ("targum_aramaic", "pseudojonathan_aramaic", "pseudojonathan_english")
-}
+MORE |= {n: (f"{n}.bbli", lambda n=n: write_targum(n)) for n in ("pseudojonathan_aramaic", "pseudojonathan_english")}
 
 
 def write_ccel(name):
