@@ -40,7 +40,7 @@ test: check
 PLUGIN := mobile/plugins/tes-native
 
 ## Check the code, desktop and phone: rustfmt and clippy (the phone's for iOS too), Prettier and ESLint,
-## ruff (the Python tools), SwiftLint and ktlint (the phone plugin). Fails on any warning.
+## ruff (the Python tools), SwiftLint (the tools and the phone plugin) and ktlint (the phone plugin). Fails on any warning.
 lint:
 	cd src-tauri && cargo fmt --check && cargo clippy --all-targets -- -D warnings
 	cd mobile/src-tauri && cargo fmt --check && cargo clippy --all-targets -- -D warnings
@@ -49,6 +49,7 @@ lint:
 	npx prettier --check .
 	npx eslint . --max-warnings 0
 	ruff check . && ruff format --check .
+	swiftlint lint --strict --quiet
 	cd $(PLUGIN) && swiftlint lint --strict --quiet && ktlint "android/src/main/**/*.kt"
 
 ## Format the Rust, TypeScript, Python, Swift and Kotlin.
