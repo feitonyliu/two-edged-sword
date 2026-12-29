@@ -43,8 +43,8 @@ from modules import CACHES, LIBRARY, chapter_lengths, fetch, module  # noqa: E40
 CACHE = CACHES / "vulgate"
 # Bitbucket deleted clementinetextproject/text (its archive endpoints answer 410), so the repository at
 # the commit this was built from, edc85da058be, is re-hosted here from Software Heritage's copy of it,
-# the 74 files verified against its listing; the asset should move to waynetd777's own release.
-SOURCE = "https://github.com/feitonyliu/two-edged-sword/releases/download/build-sources-1/clementine-text.zip"
+# the 74 files verified against its listing.
+SOURCE = "https://github.com/waynetd777/two-edged-sword/releases/download/build-sources-1/clementine-text.zip"
 SOURCE_SHA256 = "5c21232d88d4eece9402a966221c9f14d036997267ff51241ede1cb816aaff76"
 
 # The project's file names, in e-Sword's book order: 1–66, then the deuterocanon as latin.bbli numbers it.

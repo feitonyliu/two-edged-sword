@@ -106,7 +106,9 @@ is checked: read it before changing a feature, and keep it true when you do.
   - **Open at Login**: an XDG autostart entry (`login_linux.rs`), started with `--login` as on
     Windows. An app run from inside an AppImage offers nothing, as its path changes every launch.
   - **Keeping the display awake**: `systemd-inhibit` while reading aloud (`inhibit` in
-    `lib.rs`); where there is no systemd the display sleeps as it likes.
+    `lib.rs`), ending with the app; where there is no systemd the display sleeps as it likes.
+  - **Media keys and Now Playing**: not yet. The desktop's shared place for them is MPRIS, over
+    D-Bus; `media_linux.rs` is where it would go.
   - **The tray**: the desktop's notification area (appindicator). A desktop that draws none —
     GNOME without an extension — leaves the window's close button hiding it, with nothing in the
     bar to bring it back; the desktop's own task list is the way in.
@@ -388,6 +390,8 @@ where the file goes. Nothing is unpacked or used until its SHA-256 matches.
   sherpa-onnx's `tts-models` release. They replace that file under the same name, which breaks
   every download that has its old SHA-256. To take a newer one, upload it under a new name, so
   released apps keep working.
+- On an Intel Mac only Kokoro is offered: Hebrew and Greek run on ONNX Runtime, which publishes no
+  Intel Mac builds (`models()` in `neural.rs`).
 - Files no source publishes are on the same release: the int8
   RenikudPlus model (Apache-2.0, quantised from `notmax123/RenikudPlus`) and the eight Greek voice
   states. Their licence and source go in that release's notes.

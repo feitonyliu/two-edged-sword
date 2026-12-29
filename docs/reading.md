@@ -151,8 +151,6 @@ Settings › Listening › **Natural offline voices** downloads natural voices t
 - **Greek (Pocket)**: eight Greek voices. They read at their own pace, so the speed control doesn't change them.
 - **Hebrew (BlueTTS)**: fifteen Hebrew voices.
 
-On an Intel Mac only Kokoro is offered: the other two run on ONNX Runtime, which publishes no Intel Mac builds.
-
 Choose one in the player's voice menu or in Settings › Listening, under **Neural (offline)**. These voices must not be used to impersonate a real person.
 
 The speaker beside a Hebrew or Greek word uses the voice chosen for that language in Settings › Listening.

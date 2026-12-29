@@ -485,8 +485,9 @@ fn keep_awake(on: bool) -> Result<(), String> {
     return inhibit(on);
 }
 
-/// While reading aloud on Linux, `systemd-inhibit` holds the screen from blanking until it dies
-/// (the job caffeinate does on macOS). Where there is no systemd, nothing is held and Ok: the
+/// While reading aloud on Linux, `systemd-inhibit` holds the screen from blanking (the job
+/// caffeinate does on macOS). It holds for as long as the command it runs, and that is a `tail`
+/// that ends when the app does (caffeinate's `-w`), so a crash or a quit can't leave it behind. Where there is no systemd, nothing is held and Ok: the
 /// display sleeps as it likes, which is what a computer without a power manager does anyway.
 #[cfg(target_os = "linux")]
 fn inhibit(on: bool) -> Result<(), String> {
@@ -499,9 +500,9 @@ fn inhibit(on: bool) -> Result<(), String> {
                 return Ok(());
             }
         }
-        // The inhibitor ends with its program, and the program ends with the app if it dies.
         *c = std::process::Command::new("systemd-inhibit")
-            .args(["--what=idle", "--mode=block", "--who", "Two-edged Sword", "sleep", "infinity"])
+            .args(["--what=idle", "--mode=block", "--who", "Two-edged Sword", "tail", "-f", "/dev/null"])
+            .arg(format!("--pid={}", std::process::id()))
             .spawn()
             .ok();
     } else if let Some(mut ch) = c.take() {
