@@ -42,6 +42,7 @@ PLUGIN := mobile/plugins/tes-native
 ## Check the code, desktop and phone: rustfmt and clippy (the phone's for iOS too), Prettier and ESLint,
 ## ruff (the Python tools), SwiftLint (the tools and the phone plugin) and ktlint (the phone plugin). Fails on any warning.
 lint:
+	node tools/tauri-versions.mjs
 	cd src-tauri && cargo fmt --check && cargo clippy --all-targets -- -D warnings
 	cd mobile/src-tauri && cargo fmt --check && cargo clippy --all-targets -- -D warnings
 	cd mobile/src-tauri && cargo clippy --target aarch64-apple-ios -- -D warnings
